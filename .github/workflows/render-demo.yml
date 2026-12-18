@@ -39,18 +39,18 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/qnunhtxv.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/wen5ojc6.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219b-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-1219-done
+            touch .batch-sync-1219b-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219-done
-            git commit -m "feat: fast-paced cartoon batch 2026-12-19 (11 episodes) + ranking tool [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219b-done
+            git commit -m "fix: stack stat card under headline; sync batch 2026-12-19 [skip ci]" || true
             git push
           else
             echo "sync skipped"
