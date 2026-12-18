@@ -1,38 +1,73 @@
-name: Render demo episode
+name: Render daily batch
 
-# Builds the demo episode from source on a clean machine:
-#   1. fetches the demo images + fonts
-#   2. generates the voice-over (edge-tts) and the music/sfx (synth)
-#   3. commits the generated assets back to main (so the repo is complete)
-#   4. renders pixels-demo.mp4 and attaches it to the "pixels-demo" release
+# Renders every episode of the current batch on clean GitHub runners.
+#   1. prepare: (optional) unpack a source tarball, fetch images/fonts, generate voice-over
+#               (edge-tts) + music/sfx, commit the generated assets back to main ([skip ci])
+#   2. render : one parallel job per episode -> out/<slug>.mp4 (65 s, 1080x1920, 30 fps)
+#   3. publish: download all videos and attach them to the batch release
 #
-# Runs on every push that touches code/scripts/episode JSON, and on demand.
+# Triggers: push that touches src/episodes/batch.json, or manual "Run workflow".
+# The batch episode list is the BATCH_SLUGS env and the `render` matrix.
 
 on:
   workflow_dispatch:
+    inputs:
+      sync_url:
+        description: 'Optional: URL of a source tarball to unpack and commit first (seed a batch)'
+        required: false
+        default: ''
   push:
     branches: [main]
-    paths-ignore:
-      - 'public/**'
-      - 'src/episodes/generated/**'
-      - 'pixels-demo.mp4'
-      - 'README.md'
-      - '.github/**'
+    paths:
+      - 'src/episodes/batch.json'
 
 permissions:
   contents: write
 
 concurrency:
-  group: render-demo
+  group: render-batch
   cancel-in-progress: false
 
+env:
+  BATCH_SLUGS: >-
+    exag-cheap-charger
+    exag-nuclear-earbuds
+    exag-lightning-phone
+    exag-combine-lawn
+    exag-liquid-nitrogen-soda
+    exag-hurricane-hands
+    whatif-internet-day
+    whatif-no-battery-phone
+    whatif-computers-never-existed
+    explainer-wifi-radio
+    explainer-touchscreen
+  RELEASE_TAG: batch-2026-12-18
+
 jobs:
-  render:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Sync source update (optional)
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.sync_url != '' }}
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "${{ github.event.inputs.sync_url }}"
+          rm -f scripts/fetch-demo-assets.mjs
+          tar xzf /tmp/sync.tar.gz -C .
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src scripts README.md package.json tsconfig.json remotion.config.ts .github
+          if git diff --cached --quiet; then
+            echo "nothing to sync"
+          else
+            git commit -m "feat: batch 2026-12-18 engine + 11 episodes [skip ci]"
+            git push
+          fi
 
       - name: Setup Node 24
         uses: actions/setup-node@v4
@@ -44,25 +79,32 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: |
-          npm install --no-audit --no-fund
-          pip install edge-tts
+      - name: Install Python deps
+        run: pip install edge-tts
 
-      - name: Fetch demo images and fonts
-        run: node scripts/fetch-demo-assets.mjs
+      - name: Fetch images and fonts
+        run: node scripts/fetch-assets.mjs
 
       - name: Generate voice-over (edge-tts)
         run: |
-          for attempt in 1 2 3; do
-            python3 scripts/tts.py how-pixels-make-a-screen && break
-            echo "tts attempt $attempt failed, retrying..."
-            sleep 5
+          fail=0
+          for slug in $BATCH_SLUGS; do
+            ok=0
+            for attempt in 1 2 3; do
+              if python3 scripts/tts.py "$slug"; then ok=1; break; fi
+              echo "tts attempt $attempt flagged an issue for $slug, retrying..."
+              sleep 4
+            done
+            if [ ! -f "src/episodes/generated/$slug.audio.json" ]; then
+              echo "TTS FAILED (no audio): $slug"; fail=1
+            elif [ "$ok" -ne 1 ]; then
+              echo "WARNING: $slug still reports a small overflow after 3 attempts; continuing with it"
+            fi
           done
-          test -f src/episodes/generated/how-pixels-make-a-screen.audio.json
+          exit $fail
 
       - name: Generate music bed and sound effects
-        run: node scripts/generate-sfx.mjs 61
+        run: node scripts/generate-sfx.mjs 66
 
       - name: Commit generated assets back to main
         run: |
@@ -72,26 +114,95 @@ jobs:
           if git diff --cached --quiet; then
             echo "no asset changes"
           else
-            git commit -m "chore: regenerate demo assets and voice-over [skip ci]"
+            git commit -m "chore: regenerate batch assets and voice-over [skip ci]"
             git push
           fi
 
-      - name: Render demo episode (1080x1920, 30 fps, H.264 + AAC)
-        run: node scripts/render.mjs how-pixels-make-a-screen pixels-demo.mp4
-
-      - name: Upload rendered video as workflow artifact
+      - name: Upload assets for the render jobs
         uses: actions/upload-artifact@v4
         with:
-          name: pixels-demo
-          path: pixels-demo.mp4
+          name: assets
+          path: |
+            public
+            src/episodes/generated
           if-no-files-found: error
 
-      - name: Attach video to the pixels-demo release
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        slug:
+          - exag-cheap-charger
+          - exag-nuclear-earbuds
+          - exag-lightning-phone
+          - exag-combine-lawn
+          - exag-liquid-nitrogen-soda
+          - exag-hurricane-hands
+          - whatif-internet-day
+          - whatif-no-battery-phone
+          - whatif-computers-never-existed
+          - explainer-wifi-radio
+          - explainer-touchscreen
+    steps:
+      - name: Checkout main (includes committed assets)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Download prepared assets
+        uses: actions/download-artifact@v4
+        with:
+          name: assets
+          path: .
+
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.slug }}
+          path: out/${{ matrix.slug }}.mp4
+          if-no-files-found: error
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download all rendered videos
+        uses: actions/download-artifact@v4
+        with:
+          path: videos
+          pattern: video-*
+          merge-multiple: true
+
+      - name: List videos
+        run: ls -la videos
+
+      - name: Attach videos to the batch release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if ! gh release view pixels-demo >/dev/null 2>&1; then
-            gh release create pixels-demo --title "How pixels make a screen - demo episode" \
-              --notes "Demo episode of Tech in 60 (@tylian.dev): How pixels make a screen. 60.0 s, 1080x1920, 30 fps, H.264 + AAC. Built by the Render demo episode workflow."
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-18 (11 episodes, 65 s)" \
+              --notes "Daily batch for 2026-12-18. 11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC.
+          Categories: 6 exaggerated myth-busting, 3 what-if, 2 explainers.
+          Experiments: exag-cheap-charger (POV hook), exag-nuclear-earbuds (8-bit pixel-art style), whatif-no-battery-phone (pop captions), explainer-touchscreen (2D cartoon in a 3D room).
+          Full list with publish slots: src/episodes/batch.json"
           fi
-          gh release upload pixels-demo pixels-demo.mp4 --clobber
+          gh release upload "$RELEASE_TAG" videos/*.mp4 --clobber
