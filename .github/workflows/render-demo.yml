@@ -1,17 +1,5 @@
 name: Render daily batch
 
-# Renders every episode of the current batch on clean GitHub runners.
-#   1. prepare: (optional one-time) unpack a source tarball, generate music/sfx,
-#               commit generated assets back to main ([skip ci])
-#   2. sanity : render sample frames of every episode and fail on any text/badge
-#               overlap or safe-zone exit
-#   3. render : one parallel job per episode -> out/<slug>.mp4 (65 s, 1080x1920, 30 fps)
-#   4. publish: download all videos, build one contact sheet per episode, attach
-#               videos + contact sheets to the batch release
-#
-# Triggers: push that touches src/episodes/batch.json, or manual "Run workflow".
-# The batch episode list is the BATCH_SLUGS env and the `render` matrix.
-
 on:
   workflow_dispatch:
   push:
@@ -45,11 +33,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
-
       - name: Sync source update (once, from SYNC_URL)
         env:
           SYNC_URL: https://pomf2.lain.la/f/gzhjj5te.tar.gz
@@ -68,15 +54,11 @@ jobs:
           else
             echo "sync skipped"
           fi
-
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
-
       - name: Generate music bed and sound effects
         run: node scripts/generate-sfx.mjs 66
-
       - name: Commit generated assets back to main
         run: |
           git config user.name "techin60-bot"
@@ -88,9 +70,7 @@ jobs:
             git commit -m "chore: regenerate batch assets and voice-over [skip ci]"
             git push
           fi
-
-      - name: Upload assets for the render jobs
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: assets
           path: |
@@ -103,22 +83,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Checkout main (includes synced source)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
-
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
-
-      - name: Install dependencies
-        run: npm install --no-audit --no-fund
-
-      - name: Ensure headless Chrome
-        run: npx remotion browser ensure
-
+      - run: npm install --no-audit --no-fund
+      - run: npx remotion browser ensure
       - name: Visual sanity check (all 10 episodes)
         run: node scripts/sanity.mjs
 
@@ -141,30 +113,20 @@ jobs:
           - explainer-wifi-radio
           - explainer-touchscreen
     steps:
-      - name: Checkout main (includes committed assets)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
-
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
-
-      - name: Install dependencies
-        run: npm install --no-audit --no-fund
-
-      - name: Download prepared assets
-        uses: actions/download-artifact@v4
+      - run: npm install --no-audit --no-fund
+      - uses: actions/download-artifact@v4
         with:
           name: assets
           path: .
-
       - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
         run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
-
-      - name: Upload video artifact
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: video-${{ matrix.slug }}
           path: out/${{ matrix.slug }}.mp4
@@ -175,19 +137,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Download all rendered videos
-        uses: actions/download-artifact@v4
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
         with:
           path: videos
           pattern: video-*
           merge-multiple: true
-
       - name: List videos
         run: ls -la videos
-
       - name: Verify format (65.0 s, 1080x1920, 30 fps, h264 + aac)
         run: |
           fail=0
@@ -200,7 +159,6 @@ jobs:
             awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }' || { echo "BAD DURATION $f: $dur"; fail=1; }
           done
           exit $fail
-
       - name: Build one contact sheet per episode
         run: |
           mkdir -p sheets
@@ -211,7 +169,6 @@ jobs:
               -frames:v 1 -q:v 3 "sheets/${slug}-contact-sheet.jpg"
           done
           ls -la sheets
-
       - name: Attach videos and contact sheets to the batch release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
