@@ -1,10 +1,13 @@
 name: Render daily batch
 
 # Renders every episode of the current batch on clean GitHub runners.
-#   1. prepare: (optional one-time) unpack a source tarball, fetch images/fonts, generate
-#               voice-over (edge-tts) + music/sfx, commit the generated assets back to main
-#   2. render : one parallel job per episode -> out/<slug>.mp4 (65 s, 1080x1920, 30 fps)
-#   3. publish: download all videos and attach them to the batch release
+#   1. prepare: (optional one-time) unpack a source tarball, generate music/sfx,
+#               commit generated assets back to main ([skip ci])
+#   2. sanity : render sample frames of every episode and fail on any text/badge
+#               overlap or safe-zone exit
+#   3. render : one parallel job per episode -> out/<slug>.mp4 (65 s, 1080x1920, 30 fps)
+#   4. publish: download all videos, build one contact sheet per episode, attach
+#               videos + contact sheets to the batch release
 #
 # Triggers: push that touches src/episodes/batch.json, or manual "Run workflow".
 # The batch episode list is the BATCH_SLUGS env and the `render` matrix.
@@ -25,7 +28,6 @@ concurrency:
 
 env:
   BATCH_SLUGS: >-
-    exag-cheap-charger
     exag-nuclear-earbuds
     exag-lightning-phone
     exag-combine-lawn
@@ -36,12 +38,12 @@ env:
     whatif-computers-never-existed
     explainer-wifi-radio
     explainer-touchscreen
-  RELEASE_TAG: batch-2026-12-18
+  RELEASE_TAG: batch-2026-12-18-v2
 
 jobs:
   prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -50,18 +52,18 @@ jobs:
 
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/rrbf1uwf.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/3dtutunb.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-v2-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-done
+            touch .batch-sync-v2-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json tsconfig.json remotion.config.ts .batch-sync-done
-            git commit -m "feat: batch 2026-12-18 engine + 11 episodes [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts .batch-sync-v2-done
+            git commit -m "feat: flat-vector cartoon v2 engine + 10 remade episodes [skip ci]" || true
             git push
           else
             echo "sync skipped"
@@ -71,35 +73,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-
-      - name: Setup Python 3.12
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Install Python deps
-        run: pip install edge-tts
-
-      - name: Fetch images and fonts
-        run: node scripts/fetch-assets.mjs
-
-      - name: Generate voice-over (edge-tts)
-        run: |
-          fail=0
-          for slug in $BATCH_SLUGS; do
-            ok=0
-            for attempt in 1 2 3; do
-              if python3 scripts/tts.py "$slug"; then ok=1; break; fi
-              echo "tts attempt $attempt flagged an issue for $slug, retrying..."
-              sleep 4
-            done
-            if [ ! -f "src/episodes/generated/$slug.audio.json" ]; then
-              echo "TTS FAILED (no audio): $slug"; fail=1
-            elif [ "$ok" -ne 1 ]; then
-              echo "WARNING: $slug still reports a small overflow after 3 attempts; continuing with it"
-            fi
-          done
-          exit $fail
 
       - name: Generate music bed and sound effects
         run: node scripts/generate-sfx.mjs 66
@@ -125,15 +98,38 @@ jobs:
             src/episodes/generated
           if-no-files-found: error
 
-  render:
+  sanity:
     needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout main (includes synced source)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Ensure headless Chrome
+        run: npx remotion browser ensure
+
+      - name: Visual sanity check (all 10 episodes)
+        run: node scripts/sanity.mjs
+
+  render:
+    needs: [prepare, sanity]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
         slug:
-          - exag-cheap-charger
           - exag-nuclear-earbuds
           - exag-lightning-phone
           - exag-combine-lawn
@@ -192,15 +188,41 @@ jobs:
       - name: List videos
         run: ls -la videos
 
-      - name: Attach videos to the batch release
+      - name: Verify format (65.0 s, 1080x1920, 30 fps, h264 + aac)
+        run: |
+          fail=0
+          for f in videos/*.mp4; do
+            echo "== $f"
+            ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+            ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            echo "duration=$dur"
+            awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }' || { echo "BAD DURATION $f: $dur"; fail=1; }
+          done
+          exit $fail
+
+      - name: Build one contact sheet per episode
+        run: |
+          mkdir -p sheets
+          for f in videos/*.mp4; do
+            slug=$(basename "$f" .mp4)
+            ffmpeg -y -loglevel error -i "$f" \
+              -vf "select='eq(n\,60)+eq(n\,360)+eq(n\,660)+eq(n\,960)+eq(n\,1260)+eq(n\,1560)',scale=540:960,tile=3x2" \
+              -frames:v 1 -q:v 3 "sheets/${slug}-contact-sheet.jpg"
+          done
+          ls -la sheets
+
+      - name: Attach videos and contact sheets to the batch release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-18 (11 episodes, 65 s)" \
-              --notes "Daily batch for 2026-12-18. 11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC.
-          Categories: 6 exaggerated myth-busting, 3 what-if, 2 explainers.
-          Experiments: exag-cheap-charger (POV hook), exag-nuclear-earbuds (8-bit pixel-art style), whatif-no-battery-phone (pop captions), explainer-touchscreen (2D cartoon in a 3D room).
-          Full list with publish slots: src/episodes/batch.json"
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-18 v2 (10 episodes, 65 s)" \
+              --notes "Remade batch for 2026-12-18 in one cohesive 2D flat-vector cartoon explainer style.
+          10 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice + music + SFX.
+          Every scene is custom-drawn vector art in code with a recurring cartoon mascot, continuous motion, and human-friendly numbers (5.5B).
+          Includes one contact sheet per episode for review.
+          exag-cheap-charger (08:00) stays on the original batch-2026-12-18 release.
+          See src/episodes/batch.json for the full list with publish slots."
           fi
-          gh release upload "$RELEASE_TAG" videos/*.mp4 --clobber
+          gh release upload "$RELEASE_TAG" videos/*.mp4 sheets/*.jpg --clobber
