@@ -1,0 +1,13 @@
+{
+  "name": "techin60",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tech in 60 - Remotion video engine for @tylian.dev daily TikTok videos",
+  "scripts": {
+    "studio": "remotion studio",
+    "tts": "node scripts/generate-audio.mjs",
+    "sfx": "node scripts/generate-sfx.mjs",
+    "render": "node scripts/render.mjs",
+    "build": "node scripts/render.mjs"
+  }
+}
