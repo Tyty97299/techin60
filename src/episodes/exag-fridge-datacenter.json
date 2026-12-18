@@ -1,0 +1,272 @@
+{
+  "slug": "exag-fridge-datacenter",
+  "title": "Keeping One Can Cold With a Data Center",
+  "topic": "Data-center heat, waste-heat reuse, and cooling",
+  "episodeNumber": 25,
+  "category": "exaggerated",
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.3,
+  "experiment": "Hook formula experiment: absurd-pairing cold open (best of 5 scored candidates)",
+  "captionStyle": "lowerThird",
+  "publishAt": "09:04",
+  "accent": "#38E1FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.43,
+      "art": "fridge",
+      "variant": "fridge",
+      "kicker": "ABSURD PAIRING",
+      "headline": {
+        "text": "ONE COLD CAN",
+        "highlight": "ONE COLD CAN",
+        "size": 100
+      },
+      "voice": "A data center makes enough heat for 12,000 homes. So can it keep one can cold? Data centers use about 415 terawatt hours of electricity a year.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "DATA CENTER POWER, 2024",
+        "value": 415,
+        "display": "415",
+        "label": "TWH",
+        "note": "about 1.5% of world electricity"
+      }
+    },
+    {
+      "id": "datacenter",
+      "type": "cartoon",
+      "seconds": 6.73,
+      "art": "fridge",
+      "variant": "datacenter",
+      "kicker": "SERVER ROOM",
+      "headline": {
+        "text": "HEAT FACTORY",
+        "highlight": "HEAT",
+        "size": 100
+      },
+      "voice": "A data center is a warehouse of servers. Every server draws power and turns it into heat. Cooling systems then move that heat outside.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "type": "cartoon",
+      "seconds": 9.08,
+      "art": "fridge",
+      "variant": "heat",
+      "kicker": "LIQUID COOLING",
+      "headline": {
+        "text": "45-70 C",
+        "highlight": "45-70 C",
+        "size": 100
+      },
+      "voice": "Liquid cooling captures heat at 45 to 70 degrees Celsius. That is warm enough to heat buildings. In Stockholm, over 30 data centers feed a district heating network.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "type": "cartoon",
+      "seconds": 7.94,
+      "art": "fridge",
+      "variant": "reuse",
+      "kicker": "ODENSE, DENMARK",
+      "headline": {
+        "text": "12,000 HOMES",
+        "highlight": "12,000 HOMES",
+        "size": 100
+      },
+      "voice": "In Odense, Denmark, a Meta data center recovers about 45 megawatts of heat. That is enough for more than 12,000 homes. Your can is a tiny customer.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "type": "cartoon",
+      "seconds": 8.42,
+      "art": "fridge",
+      "variant": "city",
+      "kicker": "WASTE HEAT REUSE",
+      "headline": {
+        "text": "6,000 HOMES",
+        "highlight": "6,000 HOMES",
+        "size": 100
+      },
+      "voice": "Waste heat reuse is real. Microsoft in Denmark heats about 6,000 homes. In Finland, Fortum plans up to 180 megawatts of heat recovery.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 6.61,
+      "art": "fridge",
+      "variant": "math",
+      "kicker": "ENERGY MATH",
+      "headline": {
+        "text": "1 KWH IN, 1 KWH HEAT",
+        "highlight": "1 KWH",
+        "size": 100
+      },
+      "voice": "One kilowatt hour of server power becomes about one kilowatt hour of heat. A fridge moves heat, it does not make cold. You still need a heat pump.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "type": "cartoon",
+      "seconds": 8.63,
+      "art": "fridge",
+      "variant": "globe",
+      "kicker": "GLOBAL FOOTPRINT",
+      "headline": {
+        "text": "PUE 1.4",
+        "highlight": "1.4",
+        "size": 100
+      },
+      "voice": "Data centers were about 1.5 percent of global electricity in 2024. Average power usage effectiveness is 1.4. That means 40 percent overhead.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.26,
+      "art": "fridge",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A FRIDGE",
+        "highlight": "FRIDGE",
+        "size": 100
+      },
+      "voice": "So yes, a data center can keep a can cold. But it is built to heat a town, not chill a soda. Use a fridge. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

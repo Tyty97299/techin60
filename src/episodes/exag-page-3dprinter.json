@@ -1,0 +1,272 @@
+{
+  "slug": "exag-page-3dprinter",
+  "title": "Printing One Page of Text With a 3D Printer",
+  "topic": "3D printing layers, paper thickness, and plastic use",
+  "episodeNumber": 27,
+  "category": "exaggerated",
+  "hookStyle": "comparison",
+  "hookType": "comparison",
+  "hookScore": 8.3,
+  "experiment": "Caption style: none (headline, kicker and badges carry the text)",
+  "captionStyle": "none",
+  "publishAt": "11:12",
+  "accent": "#B388FF",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+50%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.04,
+      "art": "printer",
+      "variant": "printer",
+      "kicker": "COMPARISON",
+      "headline": {
+        "text": "0.1 MM VS 0.2 MM",
+        "highlight": "0.2 MM",
+        "size": 100
+      },
+      "voice": "A sheet of paper is 0.1 millimetres. One 3D printed layer is already 0.2. So printing one page would be one layer.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "PAPER VS PRINT",
+        "value": 0.2,
+        "display": "0.2",
+        "label": "MM PER LAYER",
+        "note": "paper is about 0.1 mm thick"
+      }
+    },
+    {
+      "id": "printer",
+      "type": "cartoon",
+      "seconds": 9.59,
+      "art": "printer",
+      "variant": "printer",
+      "kicker": "HOW FDM WORKS",
+      "headline": {
+        "text": "MELT AND LAY",
+        "highlight": "MELT",
+        "size": 100
+      },
+      "voice": "Fused deposition modeling melts plastic filament and lays it down line by line. A typical nozzle is 0.4 millimetres wide. Layers are usually 0.1 to 0.3 millimetres.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "layers",
+      "type": "cartoon",
+      "seconds": 7.23,
+      "art": "printer",
+      "variant": "layers",
+      "kicker": "PRINTING TEXT",
+      "headline": {
+        "text": "ONE LAYER THICK",
+        "highlight": "ONE LAYER",
+        "size": 100
+      },
+      "voice": "To print a page, the printer would draw every letter as raised plastic. At 0.2 millimetres per layer, one layer is thicker than paper.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "thin",
+      "type": "cartoon",
+      "seconds": 8.8,
+      "art": "printer",
+      "variant": "thin",
+      "kicker": "PLASTIC MATH",
+      "headline": {
+        "text": "15.5 G OF PLA",
+        "highlight": "15.5 G",
+        "size": 100
+      },
+      "voice": "Paper is about 0.1 millimetres thick. A solid A4 page at 0.2 millimetres needs about 15.5 grams of PLA. That is a lot of plastic for one page.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 7.01,
+      "art": "printer",
+      "variant": "speed",
+      "kicker": "PRINT SPEED",
+      "headline": {
+        "text": "500 MM/S",
+        "highlight": "500 MM/S",
+        "size": 100
+      },
+      "voice": "A fast consumer printer moves up to 500 millimetres per second. But it still has to trace every letter. Text is thousands of tiny moves.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "plastic",
+      "type": "cartoon",
+      "seconds": 7.67,
+      "art": "printer",
+      "variant": "plastic",
+      "kicker": "PLA FILAMENT",
+      "headline": {
+        "text": "1.75 MM",
+        "highlight": "1.75 MM",
+        "size": 100
+      },
+      "voice": "PLA filament is 1.75 millimetres wide and melts around 200 degrees Celsius. The nozzle adds layer after layer, then it cools and hardens.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "type": "cartoon",
+      "seconds": 8.44,
+      "art": "printer",
+      "variant": "history",
+      "kicker": "SINCE 1983",
+      "headline": {
+        "text": "DECADES OLD",
+        "highlight": "DECADES",
+        "size": 100
+      },
+      "voice": "Chuck Hull invented stereolithography in 1983 and patented it in 1984. Scott Crump patented FDM in 1992. Printing has been around for decades.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.32,
+      "art": "printer",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "PAPER STILL WINS",
+        "highlight": "PAPER",
+        "size": 100
+      },
+      "voice": "So a 3D printer can print a page. It would be thick, plastic, and slow. Paper still wins. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

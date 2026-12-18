@@ -1,0 +1,276 @@
+{
+  "slug": "whatif-see-wifi",
+  "title": "What If You Could See Wi-Fi Signals?",
+  "topic": "Wi-Fi wavelengths, bands, and what signals would look like",
+  "episodeNumber": 33,
+  "category": "whatIf",
+  "hookStyle": "direct-address",
+  "hookType": "direct-address",
+  "hookScore": 8.3,
+  "experiment": "Comment prompt: Comment WIFI if you want part 2",
+  "captionStyle": "lowerThird",
+  "publishAt": "17:36",
+  "accent": "#38E1FF",
+  "accent2": "#B388FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.16,
+      "art": "seewifi",
+      "variant": "radio",
+      "kicker": "DIRECT ADDRESS",
+      "headline": {
+        "text": "SEE THE INVISIBLE",
+        "highlight": "INVISIBLE",
+        "size": 100
+      },
+      "voice": "You are surrounded by invisible Wi-Fi right now. Here is what it looks like. Your router would glow. Every phone, laptop, and doorbell would light up the room.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "2.4 GHZ WAVELENGTH",
+        "value": 12.5,
+        "display": "12.5",
+        "label": "CENTIMETRES",
+        "note": "5 GHz is about 6 cm"
+      }
+    },
+    {
+      "id": "radio",
+      "type": "cartoon",
+      "seconds": 10.28,
+      "art": "seewifi",
+      "variant": "radio",
+      "kicker": "RADIO WAVES",
+      "headline": {
+        "text": "12.5 CM",
+        "highlight": "12.5 CM",
+        "size": 100
+      },
+      "voice": "Wi-Fi is radio. It uses 2.4, 5, or 6 gigahertz. At 2.4 gigahertz, the wavelength is about 12.5 centimetres. At 5 gigahertz, about 6 centimetres.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "routerPhone",
+      "type": "cartoon",
+      "seconds": 7.21,
+      "art": "seewifi",
+      "variant": "routerPhone",
+      "kicker": "EVERY DIRECTION",
+      "headline": {
+        "text": "WAVES BOUNCE",
+        "highlight": "BOUNCE",
+        "size": 100
+      },
+      "voice": "Your router sends signals in all directions. Walls absorb and reflect them. You would see waves bouncing off furniture and leaking through windows.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "waveBits",
+      "type": "cartoon",
+      "seconds": 6.89,
+      "art": "seewifi",
+      "variant": "waveBits",
+      "kicker": "PACKETS",
+      "headline": {
+        "text": "STROBE LIGHT",
+        "highlight": "STROBE",
+        "size": 100
+      },
+      "voice": "Wi-Fi is not a smooth glow. It is bursts of data. Every packet would flash. Video calls would strobe. Downloads would look like a waterfall.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "twoBands",
+      "type": "cartoon",
+      "seconds": 6.91,
+      "art": "seewifi",
+      "variant": "twoBands",
+      "kicker": "SHARED AIR",
+      "headline": {
+        "text": "MICROWAVE LEAK",
+        "highlight": "MICROWAVE",
+        "size": 100
+      },
+      "voice": "The 2.4 gigahertz band is shared with Bluetooth and microwave ovens. You would see your microwave leak. You would see every neighbour's router too.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "wavelength",
+      "type": "cartoon",
+      "seconds": 9.66,
+      "art": "seewifi",
+      "variant": "wavelength",
+      "kicker": "WHY YOU CANNOT",
+      "headline": {
+        "text": "180,000X LONGER",
+        "highlight": "180,000X",
+        "size": 100
+      },
+      "voice": "Human eyes see light from about 380 to 700 nanometres. A 12.5 centimetre wave is about 180,000 times longer than red light. Your eyes cannot see it.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "type": "cartoon",
+      "seconds": 8.48,
+      "art": "seewifi",
+      "variant": "walls",
+      "kicker": "THE TRADE-OFF",
+      "headline": {
+        "text": "2.4 GHZ PENETRATES BEST",
+        "highlight": "2.4 GHZ",
+        "size": 100
+      },
+      "voice": "Walls would block some colours more than others. 2.4 gigahertz penetrates best. 5 gigahertz is faster but weaker through walls. You would see the trade-off.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 4.51,
+      "art": "seewifi",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "A DEBUGGING SUPERPOWER",
+        "highlight": "SUPERPOWER",
+        "size": 100
+      },
+      "voice": "So seeing Wi-Fi would be a superpower for debugging. But it would also be blinding. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60. Comment WIFI if you want part 2.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ],
+      "commentPrompt": {
+        "keyword": "WIFI",
+        "text": "Comment WIFI if you want part 2"
+      }
+    }
+  ]
+}

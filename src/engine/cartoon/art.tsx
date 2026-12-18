@@ -921,7 +921,298 @@ const Touch: React.FC<ArtProps> = ({t, accent, variant}) => {
   );
 };
 
+/* ------------------------------------------------------------------ */
+/* 2026-12-20 art families (data-driven layouts)                       */
+/* ------------------------------------------------------------------ */
+const Printer3D: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-150} y={-170} width={300} height={30} rx={12} fill={WHITE} stroke={INK} strokeWidth={7} />
+    <rect x={-150} y={-170} width={30} height={330} rx={12} fill={WHITE} stroke={INK} strokeWidth={7} />
+    <rect x={120} y={-170} width={30} height={330} rx={12} fill={WHITE} stroke={INK} strokeWidth={7} />
+    <rect x={-120} y={140} width={270} height={30} rx={12} fill={WHITE} stroke={INK} strokeWidth={7} />
+    <rect x={-40 + Math.sin(t * 2.2) * 70} y={-140} width={80} height={56} rx={12} fill={accent} stroke={INK} strokeWidth={7} />
+    <path d={`M ${Math.sin(t * 2.2) * 70} -84 L ${Math.sin(t * 2.2) * 70} -30`} stroke={INK} strokeWidth={7} strokeLinecap="round" />
+    {[0, 1, 2, 3, 4].map((i) => (
+      <rect key={i} x={-78} y={110 - i * 22} width={156} height={18} rx={6} fill={i === 4 ? accent : WHITE} stroke={INK} strokeWidth={5} opacity={0.55 + 0.45 * Math.abs(Math.sin(t * 1.6 + i * 0.5))} />
+    ))}
+  </G>
+);
+const PageSheet: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.5) * 4}>
+    <rect x={-95} y={-125} width={190} height={250} rx={14} fill={WHITE} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <line key={i} x1={-60} y1={-80 + i * 30} x2={i === 5 ? 10 : 60} y2={-80 + i * 30} stroke={i === 1 ? accent : INK} strokeWidth={8} strokeLinecap="round" opacity={0.75} />
+    ))}
+  </G>
+);
+const Volcano: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -190 150 L -60 -110 L 60 -110 L 190 150 Z" fill="#6B5B7A" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    <path d="M -60 -110 L 60 -110 L 34 -60 L -34 -60 Z" fill="#FF7A3D" stroke={INK} strokeWidth={6} />
+    <path d={`M -34 -60 Q -10 ${-20 + Math.sin(t * 3) * 10} -50 40 Q -20 90 -70 150`} fill="none" stroke={accent} strokeWidth={16} strokeLinecap="round" />
+    <path d={`M 34 -60 Q 20 ${-10 + Math.cos(t * 3) * 10} 54 60 Q 30 110 80 150`} fill="none" stroke="#FF7A3D" strokeWidth={14} strokeLinecap="round" />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 0.5 + i / 3) % 1;
+      return <circle key={i} cx={-20 + i * 24 + Math.sin(t * 2 + i) * 18} cy={-130 - p * 110} r={18 + p * 16} fill={WHITE} stroke={INK} strokeWidth={5} opacity={1 - p} />;
+    })}
+  </G>
+);
+const Toast: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 2) * 6}>
+    <path d="M -80 -40 Q -96 -110 -30 -110 Q 0 -140 30 -110 Q 96 -110 80 -40 L 80 80 Q 80 110 50 110 L -50 110 Q -80 110 -80 80 Z" fill="#E8A85C" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    <path d="M -50 -50 Q -60 -86 -24 -86 Q 0 -104 24 -86 Q 60 -86 50 -50 L 50 60 Q 50 80 30 80 L -30 80 Q -50 80 -50 60 Z" fill="#FFE2A8" stroke={INK} strokeWidth={5} />
+    <circle cx={-22} cy={0} r={7} fill={INK} /><circle cx={22} cy={0} r={7} fill={INK} />
+    <path d="M -16 26 Q 0 42 16 26" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+  </G>
+);
+const Bike: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <circle cx={-110} cy={60} r={72} fill="none" stroke={INK} strokeWidth={14} />
+    <circle cx={110} cy={60} r={72} fill="none" stroke={INK} strokeWidth={14} />
+    <circle cx={-110} cy={60} r={58} fill="none" stroke={accent} strokeWidth={6} strokeDasharray="14 12" strokeDashoffset={-t * 80} />
+    <circle cx={110} cy={60} r={58} fill="none" stroke={accent} strokeWidth={6} strokeDasharray="14 12" strokeDashoffset={-t * 80} />
+    <path d="M -110 60 L -30 -40 L 70 -40 L 110 60 M -30 -40 L 10 60 L 70 -40 M 10 60 L -110 60" fill="none" stroke={INK} strokeWidth={10} strokeLinejoin="round" />
+    <path d="M 70 -40 L 84 -86 L 118 -86" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+    <rect x={-52} y={-58} width={44} height={16} rx={8} fill={accent} stroke={INK} strokeWidth={6} />
+  </G>
+);
+const Airbag: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => {
+  const k = 0.86 + 0.14 * Math.abs(Math.sin(t * 2.4));
+  return (
+    <G x={x} y={y} s={s}>
+      <circle cx={0} cy={40} r={150} fill="none" stroke={INK} strokeWidth={18} />
+      <circle cx={0} cy={40} r={150} fill="none" stroke={accent} strokeWidth={8} />
+      <path d="M -150 40 L 150 40 M 0 -110 L 0 190" stroke={INK} strokeWidth={12} />
+      <ellipse cx={0} cy={40} rx={120 * k} ry={110 * k} fill={WHITE} stroke={INK} strokeWidth={8} />
+      <ellipse cx={-34} cy={10} rx={26} ry={20} fill={accent} opacity={0.35} />
+      <path d="M -60 40 Q 0 80 60 40" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+    </G>
+  );
+};
+const HoloScreen: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.4) * 5}>
+    <rect x={-130} y={-90} width={260} height={180} rx={22} fill={withAlpha(accent, 0.22)} stroke={accent} strokeWidth={8} />
+    <rect x={-96} y={-56} width={192} height={112} rx={14} fill={WHITE} opacity={0.55} stroke={INK} strokeWidth={5} />
+    <line x1={-64} y1={-24} x2={40} y2={-24} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    <line x1={-64} y1={8} x2={70} y2={8} stroke={accent} strokeWidth={8} strokeLinecap="round" />
+    <line x1={-64} y1={40} x2={10} y2={40} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    {[0, 1, 2, 3].map((i) => (
+      <circle key={i} cx={-90 + i * 60} cy={130 + Math.sin(t * 3 + i) * 8} r={7} fill={accent} opacity={0.7} />
+    ))}
+  </G>
+);
+
+type DecProp = 'sun' | 'phone' | 'fridge' | 'can' | 'server' | 'fan' | 'house' | 'train' | 'envelope' | 'globe' | 'clock' | 'rocket' | 'reactor' | 'bolt' | 'battery' | 'shield' | 'warning' | 'arrow' | 'cable' | 'sparkle' | 'speedo' | 'cloud' | 'chip' | 'wave' | 'satellite' | 'router' | 'wifi' | 'dish' | 'factory' | 'socket' | 'cord' | 'watch' | 'droplet' | 'printer' | 'page' | 'volcano' | 'toast' | 'bike' | 'airbag' | 'holo' | 'super' | 'brick' | 'hands' | 'finger' | 'check' | 'cross';
+const DEC20: Record<string, Record<string, [DecProp, number, number, number][]>> = {
+  sun: {
+    sun: [['sun', 540, 880, 1.5], ['phone', 540, 1160, 0.75]],
+    beam: [['sun', 300, 800, 1.0], ['arrow', 540, 900, 0.8], ['phone', 800, 1080, 0.7]],
+    math: [['sun', 360, 900, 1.1], ['bolt', 720, 860, 0.8], ['battery', 720, 1120, 0.8]],
+    panel: [['sun', 540, 760, 0.9], ['factory', 360, 1120, 0.7], ['bolt', 780, 1060, 0.6]],
+    battery: [['battery', 520, 1000, 1.1], ['sun', 800, 820, 0.6], ['clock', 280, 900, 0.6]],
+    heat: [['phone', 520, 1020, 0.95], ['sun', 800, 840, 0.7], ['warning', 300, 900, 0.55]],
+    globe: [['globe', 540, 1020, 0.95], ['sun', 800, 800, 0.7], ['arrow', 540, 780, 0.55]],
+    deadpan: [['phone', 520, 1000, 0.95], ['sun', 800, 1140, 0.5], ['clock', 280, 900, 0.55]],
+  },
+  fridge: {
+    fridge: [['fridge', 420, 1000, 0.95], ['can', 780, 1080, 0.75]],
+    datacenter: [['server', 320, 1020, 0.72], ['server', 540, 1020, 0.72], ['server', 760, 1020, 0.72], ['can', 540, 780, 0.6]],
+    heat: [['server', 380, 1020, 0.85], ['fan', 760, 900, 0.65], ['can', 760, 1140, 0.6]],
+    reuse: [['server', 360, 1020, 0.8], ['house', 760, 1040, 0.7], ['arrow', 560, 900, 0.55]],
+    city: [['house', 320, 1040, 0.6], ['house', 540, 1040, 0.6], ['house', 760, 1040, 0.6], ['server', 540, 780, 0.5]],
+    math: [['server', 380, 1020, 0.85], ['bolt', 760, 880, 0.62], ['clock', 760, 1120, 0.55]],
+    globe: [['globe', 540, 1020, 0.95], ['server', 800, 880, 0.48], ['can', 280, 900, 0.55]],
+    deadpan: [['fridge', 520, 1000, 0.95], ['server', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  train: {
+    train: [['train', 540, 1060, 0.95], ['envelope', 540, 780, 0.6]],
+    bits: [['envelope', 420, 1000, 0.9], ['chip', 760, 900, 0.62], ['phone', 760, 1140, 0.55]],
+    load: [['train', 540, 1080, 0.9], ['server', 800, 860, 0.48], ['globe', 280, 900, 0.5]],
+    speed: [['train', 420, 1060, 0.8], ['speedo', 780, 980, 0.72]],
+    fuel: [['train', 520, 1060, 0.9], ['droplet', 800, 860, 0.55], ['clock', 280, 900, 0.55]],
+    fiber: [['globe', 520, 1020, 0.9], ['cable', 520, 800, 0.65], ['envelope', 800, 920, 0.5]],
+    math: [['train', 380, 1060, 0.72], ['envelope', 760, 900, 0.65], ['clock', 760, 1140, 0.55]],
+    deadpan: [['train', 520, 1060, 0.9], ['phone', 800, 860, 0.5], ['clock', 280, 900, 0.55]],
+  },
+  printer: {
+    printer: [['printer', 540, 1000, 0.95], ['page', 800, 860, 0.5]],
+    layers: [['printer', 520, 1000, 0.9], ['page', 800, 1100, 0.55]],
+    thin: [['page', 420, 1000, 0.85], ['printer', 760, 980, 0.62]],
+    speed: [['printer', 420, 1000, 0.82], ['speedo', 780, 980, 0.7]],
+    plastic: [['printer', 520, 1000, 0.9], ['droplet', 800, 860, 0.55], ['sparkle', 300, 900, 0.55]],
+    history: [['printer', 520, 1000, 0.9], ['clock', 800, 880, 0.6], ['page', 280, 1080, 0.5]],
+    math: [['printer', 380, 1000, 0.8], ['page', 760, 900, 0.62], ['clock', 760, 1140, 0.55]],
+    deadpan: [['printer', 520, 1000, 0.9], ['page', 800, 860, 0.5], ['clock', 280, 900, 0.55]],
+  },
+  volcano: {
+    volcano: [['volcano', 540, 1020, 1.0], ['toast', 800, 860, 0.55]],
+    lava: [['volcano', 520, 1020, 0.95], ['toast', 800, 1080, 0.55]],
+    heat: [['volcano', 420, 1020, 0.85], ['toast', 760, 900, 0.65], ['warning', 780, 1160, 0.45]],
+    bread: [['toast', 420, 1000, 0.95], ['volcano', 780, 1080, 0.55]],
+    maillard: [['toast', 520, 1000, 0.95], ['sparkle', 800, 860, 0.55], ['clock', 280, 900, 0.55]],
+    flow: [['volcano', 420, 1020, 0.85], ['speedo', 780, 980, 0.7]],
+    math: [['volcano', 380, 1020, 0.78], ['toast', 760, 900, 0.6], ['clock', 760, 1140, 0.55]],
+    deadpan: [['toast', 520, 1000, 0.95], ['volcano', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  bikerocket: {
+    bike: [['bike', 520, 1040, 0.95], ['rocket', 800, 840, 0.55]],
+    pump: [['bike', 420, 1060, 0.85], ['rocket', 780, 960, 0.65]],
+    pressure: [['rocket', 420, 1000, 0.85], ['speedo', 780, 980, 0.72]],
+    turbopump: [['rocket', 520, 1000, 0.9], ['fan', 800, 880, 0.55], ['bolt', 300, 900, 0.55]],
+    tire: [['bike', 520, 1040, 0.95], ['warning', 800, 860, 0.55]],
+    math: [['bike', 380, 1060, 0.78], ['rocket', 760, 900, 0.58], ['clock', 760, 1140, 0.55]],
+    real: [['bike', 520, 1040, 0.95], ['socket', 800, 900, 0.55], ['cord', 660, 1040, 0.5]],
+    deadpan: [['bike', 520, 1040, 0.95], ['rocket', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  fusion: {
+    reactor: [['reactor', 540, 1000, 1.0], ['phone', 800, 860, 0.5]],
+    shot: [['reactor', 420, 1000, 0.85], ['bolt', 760, 880, 0.65], ['sparkle', 780, 1140, 0.5]],
+    gain: [['reactor', 380, 1000, 0.82], ['battery', 760, 900, 0.65], ['arrow', 560, 900, 0.5]],
+    temp: [['reactor', 520, 1000, 0.9], ['sun', 800, 860, 0.65]],
+    led: [['phone', 420, 1000, 0.9], ['reactor', 780, 1000, 0.62]],
+    math: [['reactor', 380, 1000, 0.8], ['clock', 760, 900, 0.62], ['battery', 760, 1140, 0.55]],
+    grid: [['reactor', 420, 1000, 0.82], ['house', 780, 1040, 0.62], ['cable', 600, 900, 0.5]],
+    deadpan: [['phone', 520, 1000, 0.95], ['reactor', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  airbag: {
+    airbag: [['airbag', 540, 1000, 1.0], ['phone', 800, 860, 0.5]],
+    crash: [['airbag', 420, 1000, 0.85], ['speedo', 780, 900, 0.68], ['phone', 780, 1140, 0.5]],
+    chem: [['airbag', 420, 1000, 0.85], ['chip', 780, 900, 0.58], ['droplet', 780, 1140, 0.5]],
+    inflate: [['airbag', 520, 1000, 0.95], ['clock', 800, 860, 0.58]],
+    hot: [['airbag', 420, 1000, 0.85], ['warning', 780, 880, 0.55], ['fan', 780, 1140, 0.55]],
+    gforce: [['airbag', 520, 1000, 0.95], ['speedo', 800, 880, 0.62], ['shield', 300, 900, 0.55]],
+    math: [['airbag', 380, 1000, 0.8], ['phone', 760, 900, 0.58], ['clock', 760, 1140, 0.55]],
+    deadpan: [['phone', 520, 1000, 0.95], ['airbag', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  hologram: {
+    holo: [['holo', 540, 940, 1.0], ['phone', 540, 1240, 0.55]],
+    parallax: [['holo', 420, 900, 0.82], ['globe', 780, 1080, 0.55], ['sparkle', 780, 820, 0.5]],
+    pixels: [['holo', 520, 940, 0.95], ['chip', 800, 860, 0.55], ['warning', 300, 900, 0.5]],
+    lightfield: [['holo', 420, 940, 0.85], ['sun', 780, 860, 0.55], ['arrow', 600, 1080, 0.5]],
+    air: [['holo', 520, 940, 0.95], ['cloud', 800, 1140, 0.5], ['sparkle', 300, 900, 0.5]],
+    glasses: [['holo', 420, 960, 0.85], ['phone', 780, 1040, 0.65]],
+    math: [['holo', 380, 940, 0.8], ['clock', 760, 900, 0.58], ['chip', 760, 1140, 0.55]],
+    deadpan: [['phone', 520, 1000, 0.95], ['holo', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  infinite: {
+    phone: [['phone', 540, 1000, 1.0], ['battery', 800, 860, 0.6]],
+    plugged: [['socket', 420, 1000, 0.9], ['cord', 620, 1000, 0.7], ['phone', 800, 1000, 0.65]],
+    portable: [['battery', 520, 1000, 1.05], ['bolt', 800, 860, 0.6]],
+    everyRoom: [['house', 380, 1040, 0.7], ['battery', 760, 1000, 0.7], ['sparkle', 760, 780, 0.5]],
+    battery: [['battery', 520, 1000, 1.1], ['clock', 800, 880, 0.6], ['sparkle', 300, 900, 0.55]],
+    numbers: [['server', 380, 1020, 0.8], ['battery', 760, 1000, 0.7], ['bolt', 760, 800, 0.5]],
+    default: [['globe', 520, 1020, 0.9], ['battery', 800, 880, 0.55], ['warning', 300, 900, 0.5]],
+    deadpan: [['phone', 520, 1000, 0.95], ['battery', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  seewifi: {
+    radio: [['router', 420, 1040, 0.9], ['wifi', 420, 820, 0.8], ['phone', 800, 1080, 0.6]],
+    routerPhone: [['router', 360, 1020, 0.8], ['wifi', 360, 800, 0.7], ['phone', 760, 1040, 0.75]],
+    waveBits: [['wave', 520, 1000, 0.95], ['router', 800, 880, 0.5], ['chip', 300, 900, 0.5]],
+    twoBands: [['router', 380, 1020, 0.8], ['wifi', 380, 800, 0.7], ['wave', 760, 1040, 0.65]],
+    wavelength: [['wave', 520, 1000, 0.95], ['sun', 800, 860, 0.55], ['clock', 300, 900, 0.5]],
+    walls: [['brick', 520, 1040, 0.9], ['router', 300, 900, 0.55], ['phone', 800, 1120, 0.55]],
+    default: [['router', 400, 1040, 0.85], ['phone', 720, 1080, 0.7], ['wifi', 560, 820, 0.65]],
+    deadpan: [['phone', 520, 1000, 0.95], ['wifi', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  tired: {
+    chip: [['chip', 520, 1000, 1.0], ['clock', 800, 860, 0.6]],
+    human: [['super', 420, 1020, 0.75], ['fan', 780, 900, 0.62], ['warning', 780, 1140, 0.5]],
+    stillRuns: [['chip', 420, 1000, 0.85], ['speedo', 780, 980, 0.7]],
+    paper: [['server', 420, 1020, 0.82], ['warning', 780, 900, 0.58], ['chip', 780, 1140, 0.5]],
+    noForecasts: [['server', 360, 1020, 0.75], ['server', 760, 1020, 0.75], ['fan', 560, 820, 0.55]],
+    moon: [['super', 520, 1020, 0.82], ['clock', 800, 880, 0.6]],
+    default: [['chip', 520, 1000, 0.95], ['fan', 800, 900, 0.6], ['clock', 300, 900, 0.5]],
+    deadpan: [['super', 520, 1020, 0.8], ['fan', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  gps: {
+    orbit: [['globe', 540, 1080, 0.9], ['satellite', 540, 760, 0.65]],
+    dish: [['dish', 420, 1040, 0.95], ['satellite', 780, 800, 0.5]],
+    radio: [['satellite', 520, 900, 0.85], ['wave', 520, 1140, 0.7], ['phone', 800, 1120, 0.5]],
+    walls: [['phone', 420, 1020, 0.9], ['satellite', 780, 860, 0.6], ['arrow', 600, 960, 0.5]],
+    bars: [['phone', 520, 1020, 0.95], ['satellite', 800, 860, 0.55], ['clock', 300, 900, 0.5]],
+    globe: [['globe', 420, 1040, 0.8], ['satellite', 760, 860, 0.55], ['satellite', 760, 1140, 0.45]],
+    default: [['phone', 520, 1020, 0.95], ['satellite', 800, 880, 0.55], ['check', 300, 900, 0.55]],
+    deadpan: [['phone', 520, 1000, 0.95], ['satellite', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  nfc: {
+    chip: [['phone', 420, 1020, 0.9], ['chip', 780, 1000, 0.7]],
+    finger: [['phone', 520, 1020, 0.95], ['finger', 520, 860, 0.75]],
+    grid: [['phone', 420, 1020, 0.9], ['shield', 780, 1000, 0.65]],
+    charge: [['phone', 420, 1020, 0.9], ['clock', 780, 900, 0.62], ['bolt', 780, 1140, 0.5]],
+    gloves: [['phone', 420, 1020, 0.9], ['router', 780, 1000, 0.65]],
+    sampling: [['phone', 420, 1020, 0.9], ['wave', 780, 1000, 0.7]],
+    default: [['phone', 520, 1020, 0.95], ['check', 800, 880, 0.58], ['sparkle', 300, 900, 0.5]],
+    deadpan: [['phone', 520, 1000, 0.95], ['chip', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+  ssd: {
+    globe: [['globe', 520, 1020, 0.9], ['chip', 800, 880, 0.55], ['clock', 300, 900, 0.5]],
+    fiber: [['cable', 520, 1000, 0.95], ['chip', 800, 880, 0.55], ['arrow', 520, 800, 0.5]],
+    sat: [['chip', 520, 1000, 0.95], ['clock', 800, 880, 0.6], ['bolt', 300, 900, 0.5]],
+    lag: [['chip', 420, 1000, 0.85], ['clock', 780, 980, 0.7]],
+    light: [['chip', 420, 1000, 0.85], ['speedo', 780, 980, 0.7]],
+    chip: [['server', 380, 1020, 0.8], ['chip', 760, 1000, 0.7], ['bolt', 760, 800, 0.5]],
+    default: [['chip', 520, 1000, 0.95], ['check', 800, 880, 0.58], ['sparkle', 300, 900, 0.5]],
+    deadpan: [['chip', 520, 1000, 0.95], ['clock', 800, 1140, 0.45], ['clock', 280, 900, 0.55]],
+  },
+};
+const renderDecProp = (name: DecProp, t: number, accent: string, x: number, y: number, s: number) => {
+  switch (name) {
+    case 'sun': return <Sun t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'phone': return <Phone t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'fridge': return <Fridge t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'can': return <Can t={t} accent={accent} x={x} y={y} s={s} frost />;
+    case 'server': return <ServerRack t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'fan': return <Fan t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'house': return <House t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'train': return <Train t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'envelope': return <Envelope t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'globe': return <Globe t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'clock': return <Clock t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'rocket': return <Rocket t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'reactor': return <Reactor t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'bolt': return <Bolt t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'battery': return <BatteryIcon t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'shield': return <Shield t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'warning': return <Warning t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'arrow': return <Arrow t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'cable': return <Cable t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'sparkle': return <Sparkle t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'speedo': return <Speedometer t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'cloud': return <Cloud t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'chip': return <Chip t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'wave': return <Wave t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'satellite': return <Satellite t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'router': return <Router t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'wifi': return <WifiArcs t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'dish': return <Dish t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'factory': return <Factory t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'socket': return <Socket t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'cord': return <Cord t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'watch': return <Watch t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'droplet': return <Droplet t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'printer': return <Printer3D t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'page': return <PageSheet t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'volcano': return <Volcano t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'toast': return <Toast t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'bike': return <Bike t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'airbag': return <Airbag t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'holo': return <HoloScreen t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'super': return <Supercomputer t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'brick': return <BrickWall t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'hands': return <Hands t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'finger': return <Finger t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'check': return <IconBadge kind="check" t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'cross': return <IconBadge kind="x" t={t} accent={accent} x={x} y={y} s={s} />;
+  }
+};
+const Dec20Art: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  const fam = DEC20[art];
+  const items = fam?.[variant] || fam?.[Object.keys(fam || {})[0]] || [];
+  return <G>{items.map(([name, x, y, s], i) => <React.Fragment key={i}>{renderDecProp(name, t, accent, x, y, s)}</React.Fragment>)}</G>;
+};
+
 export const CartoonArt: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  if (DEC20[art]) return <Dec20Art art={art} variant={variant} t={t} accent={accent} />;
   switch (art) {
     case 'nuclear':
       return <Nuclear t={t} accent={accent} variant={variant} />;

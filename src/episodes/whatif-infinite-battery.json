@@ -1,0 +1,272 @@
+{
+  "slug": "whatif-infinite-battery",
+  "title": "What If Batteries Never Ran Out?",
+  "topic": "Infinite battery scenario, battery cycles, and grid storage",
+  "episodeNumber": 32,
+  "category": "whatIf",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "16:32",
+  "accent": "#7CF2C8",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.95,
+      "art": "infinite",
+      "variant": "phone",
+      "kicker": "WHAT IF",
+      "headline": {
+        "text": "NO CHARGERS, EVER",
+        "highlight": "NO CHARGERS",
+        "size": 100
+      },
+      "voice": "What if your phone battery never ran out? No chargers. No cables. No low battery warnings. Ever. How would the world change?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "PHONE BATTERY",
+        "value": 12,
+        "display": "12-17",
+        "label": "WATT HOURS",
+        "note": "lasts a day or two today"
+      }
+    },
+    {
+      "id": "phone",
+      "type": "cartoon",
+      "seconds": 7.37,
+      "art": "infinite",
+      "variant": "phone",
+      "kicker": "PHONE LIFE",
+      "headline": {
+        "text": "CHARGE ONCE",
+        "highlight": "ONCE",
+        "size": 100
+      },
+      "voice": "A phone battery holds about 12 to 17 watt hours. It lasts a day or two. With an infinite battery, you would charge once and never again.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "plugged",
+      "type": "cartoon",
+      "seconds": 7.41,
+      "art": "infinite",
+      "variant": "plugged",
+      "kicker": "NO MORE CABLES",
+      "headline": {
+        "text": "CHARGERS DISAPPEAR",
+        "highlight": "DISAPPEAR",
+        "size": 100
+      },
+      "voice": "Chargers, cables, and power banks would disappear. Airports would lose their charging stations. Hotel rooms would not need outlets by the bed.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "portable",
+      "type": "cartoon",
+      "seconds": 7.9,
+      "art": "infinite",
+      "variant": "portable",
+      "kicker": "ELECTRIC CARS",
+      "headline": {
+        "text": "57 KWH PACKS GONE",
+        "highlight": "57 KWH",
+        "size": 100
+      },
+      "voice": "Electric cars would not need big battery packs. Today an EV pack holds about 57 kilowatt hours. An infinite cell would weigh almost nothing.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "everyRoom",
+      "type": "cartoon",
+      "seconds": 7.25,
+      "art": "infinite",
+      "variant": "everyRoom",
+      "kicker": "EVERY MACHINE",
+      "headline": {
+        "text": "DECADES OF POWER",
+        "highlight": "DECADES",
+        "size": 100
+      },
+      "voice": "Drones could fly for days. Satellites would not need solar panels. Medical implants would last a lifetime. Remote sensors could run for decades.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "type": "cartoon",
+      "seconds": 9.18,
+      "art": "infinite",
+      "variant": "battery",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "500-1,000 CYCLES",
+        "highlight": "500-1,000",
+        "size": 100
+      },
+      "voice": "But batteries are not just storage. They have limited cycles. An iPhone battery is rated for about 500 to 1,000 charge cycles. Infinite cycles changes everything.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "type": "cartoon",
+      "seconds": 8.23,
+      "art": "infinite",
+      "variant": "numbers",
+      "kicker": "GRID STORAGE",
+      "headline": {
+        "text": "108 GIGAWATTS",
+        "highlight": "108 GW",
+        "size": 100
+      },
+      "voice": "The world added about 108 gigawatts of grid storage in 2025. Most of it is lithium iron phosphate. Infinite batteries would make that obsolete.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 6.81,
+      "art": "infinite",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "ENERGY STILL COMES FROM SOMEWHERE",
+        "highlight": "SOMEWHERE",
+        "size": 100
+      },
+      "voice": "The catch is materials and safety. An infinite battery still has to be charged. The energy has to come from somewhere. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

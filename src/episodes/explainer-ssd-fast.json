@@ -1,0 +1,272 @@
+{
+  "slug": "explainer-ssd-fast",
+  "title": "Why an SSD Feels Instant",
+  "topic": "SSD vs HDD latency, NVMe queues, and flash memory",
+  "episodeNumber": 38,
+  "category": "explainer",
+  "hookStyle": "secret",
+  "hookType": "secret",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "22:56",
+  "accent": "#7CF2C8",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+55%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 9.62,
+      "art": "ssd",
+      "variant": "globe",
+      "kicker": "SECRET",
+      "headline": {
+        "text": "65,535 QUEUES",
+        "highlight": "65,535 QUEUES",
+        "size": 100
+      },
+      "voice": "The secret to SSD speed is parallelism. 65,535 queues and 65,535 commands each. Why does an SSD feel instant? No moving parts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "NVMe QUEUES",
+        "value": 65535,
+        "display": "65,535",
+        "label": "QUEUES",
+        "note": "each with 65,535 commands"
+      }
+    },
+    {
+      "id": "globe",
+      "type": "cartoon",
+      "seconds": 8.7,
+      "art": "ssd",
+      "variant": "globe",
+      "kicker": "HARD DRIVE",
+      "headline": {
+        "text": "4.17 MS ROTATION",
+        "highlight": "4.17 MS",
+        "size": 100
+      },
+      "voice": "A 7,200 rpm hard drive spins 120 times a second. The disk must rotate to the right spot. That latency averages about 4.17 milliseconds.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fiber",
+      "type": "cartoon",
+      "seconds": 6.06,
+      "art": "ssd",
+      "variant": "fiber",
+      "kicker": "SEEK TIME",
+      "headline": {
+        "text": "10-17 MS RANDOM",
+        "highlight": "10-17 MS",
+        "size": 100
+      },
+      "voice": "Then the read head moves. Seek time adds about 8 to 10 milliseconds. Random access is around 10 to 17 milliseconds.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "type": "cartoon",
+      "seconds": 7.62,
+      "art": "ssd",
+      "variant": "sat",
+      "kicker": "FLASH MEMORY",
+      "headline": {
+        "text": "20-200 MICROSECONDS",
+        "highlight": "20-200 US",
+        "size": 100
+      },
+      "voice": "An SSD stores data in flash memory. Reading is electrical. Latency is about 20 to 200 microseconds. That is roughly 100 times faster.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "lag",
+      "type": "cartoon",
+      "seconds": 9.04,
+      "art": "ssd",
+      "variant": "lag",
+      "kicker": "SEQUENTIAL SPEED",
+      "headline": {
+        "text": "160 VS 7,000 MB/S",
+        "highlight": "7,000 MB/S",
+        "size": 100
+      },
+      "voice": "Sequential speed differs too. A hard drive does about 160 megabytes per second. A SATA SSD does 550. A PCIe 4.0 NVMe drive hits 7,000.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "type": "cartoon",
+      "seconds": 9.38,
+      "art": "ssd",
+      "variant": "light",
+      "kicker": "NVME",
+      "headline": {
+        "text": "DIRECT TO THE CPU",
+        "highlight": "DIRECT",
+        "size": 100
+      },
+      "voice": "NVMe talks directly to the CPU over PCIe. It supports 65,535 queues, each with 65,535 commands. Hard drives use one queue.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "chip",
+      "type": "cartoon",
+      "seconds": 6.06,
+      "art": "ssd",
+      "variant": "chip",
+      "kicker": "GARBAGE COLLECTION",
+      "headline": {
+        "text": "ERASE BLOCKS, WRITE PAGES",
+        "highlight": "ERASE BLOCKS",
+        "size": 100
+      },
+      "voice": "Flash cannot overwrite in place. It erases blocks and writes new pages. Garbage collection and TRIM keep it fast.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 4.62,
+      "art": "ssd",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "NO MOVING PARTS",
+        "highlight": "NO MOVING PARTS",
+        "size": 100
+      },
+      "voice": "So an SSD feels instant because it has no moving parts and a faster bus. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

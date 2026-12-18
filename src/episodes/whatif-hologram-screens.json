@@ -1,0 +1,272 @@
+{
+  "slug": "whatif-hologram-screens",
+  "title": "What If Screens Floated in the Air?",
+  "topic": "Holograms, light fields, pixels per degree, and AR glasses",
+  "episodeNumber": 34,
+  "category": "whatIf",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.3,
+  "experiment": "Visual experiment: new hologram art family with floating light-field screens",
+  "captionStyle": "lowerThird",
+  "publishAt": "18:40",
+  "accent": "#B388FF",
+  "accent2": "#FF7AD9",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.15,
+      "art": "hologram",
+      "variant": "holo",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "100,000 PIXELS ACROSS",
+        "highlight": "100,000",
+        "size": 100
+      },
+      "voice": "Floating screens need 100,000 pixels across. Your phone has about 1,000. What if screens floated in the air instead of sitting on glass?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "FULL-PARALLAX LIGHT FIELD",
+        "value": 100000,
+        "display": "100,000",
+        "label": "PIXELS ACROSS",
+        "note": "1,000 views x 1,000 views"
+      }
+    },
+    {
+      "id": "holo",
+      "type": "cartoon",
+      "seconds": 7.54,
+      "art": "hologram",
+      "variant": "holo",
+      "kicker": "WHAT IS A HOLOGRAM",
+      "headline": {
+        "text": "LIGHT FIELD",
+        "highlight": "LIGHT FIELD",
+        "size": 100
+      },
+      "voice": "A hologram is a light field. It sends different light in different directions. That is how your eyes see depth. A flat screen sends the same light everywhere.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "parallax",
+      "type": "cartoon",
+      "seconds": 7.91,
+      "art": "hologram",
+      "variant": "parallax",
+      "kicker": "MOTION PARALLAX",
+      "headline": {
+        "text": "EACH EYE, ITS OWN VIEW",
+        "highlight": "EACH EYE",
+        "size": 100
+      },
+      "voice": "For realistic 3D, each eye needs its own view. Move your head and the view must change. That is called motion parallax. It needs many light rays.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "pixels",
+      "type": "cartoon",
+      "seconds": 7.59,
+      "art": "hologram",
+      "variant": "pixels",
+      "kicker": "RESOLUTION",
+      "headline": {
+        "text": "60 PIXELS PER DEGREE",
+        "highlight": "60 PIXELS",
+        "size": 100
+      },
+      "voice": "Human vision resolves about 60 pixels per degree. A 100 degree field of view needs about 6,000 pixels across each eye. That is a lot of resolution.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "lightfield",
+      "type": "cartoon",
+      "seconds": 8.29,
+      "art": "hologram",
+      "variant": "lightfield",
+      "kicker": "THE PANEL",
+      "headline": {
+        "text": "100,000 X 100,000",
+        "highlight": "100,000 X 100,000",
+        "size": 100
+      },
+      "voice": "A full-parallax light field with 1,000 by 1,000 views would need a 100,000 by 100,000 pixel panel. Today's displays are around 4K or 8K.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "type": "cartoon",
+      "seconds": 7.49,
+      "art": "hologram",
+      "variant": "air",
+      "kicker": "MID-AIR IMAGE",
+      "headline": {
+        "text": "UNDER 10% EFFICIENT",
+        "highlight": "UNDER 10%",
+        "size": 100
+      },
+      "voice": "Some displays create a real image in mid-air with lenses or mirrors. Optical efficiency is often below 10 percent. The image is dim.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "glasses",
+      "type": "cartoon",
+      "seconds": 8.53,
+      "art": "hologram",
+      "variant": "glasses",
+      "kicker": "AR GLASSES",
+      "headline": {
+        "text": "11 TO 38 DEGREES",
+        "highlight": "38 DEGREES",
+        "size": 100
+      },
+      "voice": "Holographic AR glasses are improving. A 2024 prototype had under 11 degrees field of view. A 2025 version reached 38 degrees. Still narrow.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 6.6,
+      "art": "hologram",
+      "variant": "math",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "GLASSES FIRST, THEN LIGHT FIELDS",
+        "highlight": "GLASSES FIRST",
+        "size": 100
+      },
+      "voice": "So floating screens are coming, but slowly. They will start as glasses and small light fields. Not a full desk in the air. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

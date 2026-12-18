@@ -1,0 +1,272 @@
+{
+  "slug": "whatif-tired-computers",
+  "title": "What If Computers Got Tired Like People?",
+  "topic": "CPU throttling, sleep states, and memory errors",
+  "episodeNumber": 35,
+  "category": "whatIf",
+  "hookStyle": "comparison",
+  "hookType": "comparison",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "19:44",
+  "accent": "#7CF2C8",
+  "accent2": "#FFB020",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.63,
+      "art": "tired",
+      "variant": "chip",
+      "kicker": "COMPARISON",
+      "headline": {
+        "text": "100 C AND SLEEPY",
+        "highlight": "100 C",
+        "size": 100
+      },
+      "voice": "A tired person yawns. A tired CPU at 100 degrees drops its clock and sleeps. What if computers got tired like people?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "CPU THROTTLE LIMIT",
+        "value": 100,
+        "display": "100-110",
+        "label": "DEGREES C",
+        "note": "then the CPU shuts down"
+      }
+    },
+    {
+      "id": "chip",
+      "type": "cartoon",
+      "seconds": 8.84,
+      "art": "tired",
+      "variant": "chip",
+      "kicker": "SLEEP STATES",
+      "headline": {
+        "text": "C0 TO C10",
+        "highlight": "C0 TO C10",
+        "size": 100
+      },
+      "voice": "A CPU already has states like sleep. C-states range from C0, fully awake, to deep sleep states like C10. Deeper sleep saves power but takes longer to wake.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "type": "cartoon",
+      "seconds": 8.35,
+      "art": "tired",
+      "variant": "human",
+      "kicker": "HEAT IS TIREDNESS",
+      "headline": {
+        "text": "THROTTLE, THEN SHUT DOWN",
+        "highlight": "THROTTLE",
+        "size": 100
+      },
+      "voice": "A human feels tired when the body runs low on energy. A computer gets hot. At 100 to 110 degrees Celsius, Intel CPUs throttle and then shut down.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "stillRuns",
+      "type": "cartoon",
+      "seconds": 10.28,
+      "art": "tired",
+      "variant": "stillRuns",
+      "kicker": "SLOWING DOWN",
+      "headline": {
+        "text": "6.0 TO 3.2 GHZ",
+        "highlight": "6.0 TO 3.2 GHZ",
+        "size": 100
+      },
+      "voice": "A tired computer might lower its clock. A Core i9-14900K runs up to 6.0 gigahertz. Under heavy load it drops to base clocks and uses less power.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "type": "cartoon",
+      "seconds": 7.32,
+      "art": "tired",
+      "variant": "paper",
+      "kicker": "MISTAKES",
+      "headline": {
+        "text": "8.2% OF DIMMS",
+        "highlight": "8.2%",
+        "size": 100
+      },
+      "voice": "It would also make mistakes. Memory errors happen. Google found about 8.2 percent of DIMMs see at least one correctable error per year.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "noForecasts",
+      "type": "cartoon",
+      "seconds": 7.3,
+      "art": "tired",
+      "variant": "noForecasts",
+      "kicker": "NAPS",
+      "headline": {
+        "text": "SERVERS NEVER SLEEP",
+        "highlight": "NEVER SLEEP",
+        "size": 100
+      },
+      "voice": "Some computers would need naps. Data centers could shift work to cooler hours. But servers are built to run all night. Sleep is not in their job description.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "type": "cartoon",
+      "seconds": 7.64,
+      "art": "tired",
+      "variant": "moon",
+      "kicker": "NO DREAMS",
+      "headline": {
+        "text": "JUST FANS",
+        "highlight": "JUST FANS",
+        "size": 100
+      },
+      "voice": "Humans need sleep to consolidate memories. A computer does not dream. It just cools down and waits for the next instruction. No dreams, just fans.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 4.74,
+      "art": "tired",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "NEVER ASK FOR A DAY OFF",
+        "highlight": "DAY OFF",
+        "size": 100
+      },
+      "voice": "So tired computers would be slower and hotter. But they would never ask for a day off. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

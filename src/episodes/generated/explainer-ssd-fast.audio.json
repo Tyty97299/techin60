@@ -1,0 +1,989 @@
+{
+  "slug": "explainer-ssd-fast",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+55%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/explainer-ssd-fast/hook.mp3",
+      "voice": "The secret to SSD speed is parallelism. 65,535 queues and 65,535 commands each. Why does an SSD feel instant? No moving parts.",
+      "duration": 9.456,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.065,
+          "end": 0.105
+        },
+        {
+          "text": "secret",
+          "start": 0.113,
+          "end": 0.387
+        },
+        {
+          "text": "to",
+          "start": 0.387,
+          "end": 0.492
+        },
+        {
+          "text": "SSD",
+          "start": 0.5,
+          "end": 0.903
+        },
+        {
+          "text": "speed",
+          "start": 0.903,
+          "end": 1.218
+        },
+        {
+          "text": "is",
+          "start": 1.435,
+          "end": 1.492
+        },
+        {
+          "text": "parallelism.",
+          "start": 1.5,
+          "end": 2.024
+        },
+        {
+          "text": "65,535",
+          "start": 2.282,
+          "end": 4.073
+        },
+        {
+          "text": "queues",
+          "start": 4.089,
+          "end": 4.452
+        },
+        {
+          "text": "and",
+          "start": 4.605,
+          "end": 4.718
+        },
+        {
+          "text": "65,535",
+          "start": 4.726,
+          "end": 6.403
+        },
+        {
+          "text": "commands",
+          "start": 6.403,
+          "end": 6.685
+        },
+        {
+          "text": "each.",
+          "start": 6.686,
+          "end": 6.944
+        },
+        {
+          "text": "Why",
+          "start": 7.21,
+          "end": 7.258
+        },
+        {
+          "text": "does",
+          "start": 7.258,
+          "end": 7.323
+        },
+        {
+          "text": "an",
+          "start": 7.331,
+          "end": 7.403
+        },
+        {
+          "text": "SSD",
+          "start": 7.411,
+          "end": 7.871
+        },
+        {
+          "text": "feel",
+          "start": 7.879,
+          "end": 8.089
+        },
+        {
+          "text": "instant?",
+          "start": 8.089,
+          "end": 8.363
+        },
+        {
+          "text": "No",
+          "start": 8.613,
+          "end": 8.694
+        },
+        {
+          "text": "moving",
+          "start": 8.694,
+          "end": 8.871
+        },
+        {
+          "text": "parts.",
+          "start": 8.871,
+          "end": 9.202
+        }
+      ]
+    },
+    "globe": {
+      "audio": "audio/explainer-ssd-fast/globe.mp3",
+      "voice": "A 7,200 rpm hard drive spins 120 times a second. The disk must rotate to the right spot. That latency averages about 4.17 milliseconds.",
+      "duration": 8.544,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.065,
+          "end": 0.097
+        },
+        {
+          "text": "7,200 rpm",
+          "start": 0.097,
+          "end": 1.79
+        },
+        {
+          "text": "hard",
+          "start": 1.79,
+          "end": 1.96
+        },
+        {
+          "text": "drive",
+          "start": 1.96,
+          "end": 2.218
+        },
+        {
+          "text": "spins",
+          "start": 2.323,
+          "end": 2.629
+        },
+        {
+          "text": "120",
+          "start": 2.629,
+          "end": 3.258
+        },
+        {
+          "text": "times",
+          "start": 3.266,
+          "end": 3.476
+        },
+        {
+          "text": "a",
+          "start": 3.476,
+          "end": 3.5
+        },
+        {
+          "text": "second.",
+          "start": 3.508,
+          "end": 3.831
+        },
+        {
+          "text": "The",
+          "start": 4.089,
+          "end": 4.145
+        },
+        {
+          "text": "disk",
+          "start": 4.145,
+          "end": 4.355
+        },
+        {
+          "text": "must",
+          "start": 4.363,
+          "end": 4.5
+        },
+        {
+          "text": "rotate",
+          "start": 4.5,
+          "end": 4.903
+        },
+        {
+          "text": "to",
+          "start": 4.911,
+          "end": 4.96
+        },
+        {
+          "text": "the",
+          "start": 4.96,
+          "end": 5.008
+        },
+        {
+          "text": "right",
+          "start": 5.008,
+          "end": 5.153
+        },
+        {
+          "text": "spot.",
+          "start": 5.153,
+          "end": 5.468
+        },
+        {
+          "text": "That",
+          "start": 5.734,
+          "end": 5.863
+        },
+        {
+          "text": "latency",
+          "start": 5.863,
+          "end": 6.185
+        },
+        {
+          "text": "averages",
+          "start": 6.194,
+          "end": 6.516
+        },
+        {
+          "text": "about",
+          "start": 6.516,
+          "end": 6.686
+        },
+        {
+          "text": "4.17",
+          "start": 6.694,
+          "end": 7.782
+        },
+        {
+          "text": "milliseconds.",
+          "start": 7.79,
+          "end": 8.29
+        }
+      ]
+    },
+    "fiber": {
+      "audio": "audio/explainer-ssd-fast/fiber.mp3",
+      "voice": "Then the read head moves. Seek time adds about 8 to 10 milliseconds. Random access is around 10 to 17 milliseconds.",
+      "duration": 5.904,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.056,
+          "end": 0.097
+        },
+        {
+          "text": "the",
+          "start": 0.097,
+          "end": 0.145
+        },
+        {
+          "text": "read",
+          "start": 0.145,
+          "end": 0.314
+        },
+        {
+          "text": "head",
+          "start": 0.315,
+          "end": 0.468
+        },
+        {
+          "text": "moves.",
+          "start": 0.468,
+          "end": 0.806
+        },
+        {
+          "text": "Seek",
+          "start": 1.073,
+          "end": 1.226
+        },
+        {
+          "text": "time",
+          "start": 1.226,
+          "end": 1.419
+        },
+        {
+          "text": "adds",
+          "start": 1.516,
+          "end": 1.677
+        },
+        {
+          "text": "about",
+          "start": 1.677,
+          "end": 1.839
+        },
+        {
+          "text": "8",
+          "start": 1.944,
+          "end": 2.105
+        },
+        {
+          "text": "to",
+          "start": 2.21,
+          "end": 2.282
+        },
+        {
+          "text": "10",
+          "start": 2.282,
+          "end": 2.508
+        },
+        {
+          "text": "milliseconds.",
+          "start": 2.508,
+          "end": 3.081
+        },
+        {
+          "text": "Random",
+          "start": 3.339,
+          "end": 3.54
+        },
+        {
+          "text": "access",
+          "start": 3.54,
+          "end": 3.935
+        },
+        {
+          "text": "is",
+          "start": 3.992,
+          "end": 4.081
+        },
+        {
+          "text": "around",
+          "start": 4.089,
+          "end": 4.379
+        },
+        {
+          "text": "10",
+          "start": 4.387,
+          "end": 4.621
+        },
+        {
+          "text": "to",
+          "start": 4.726,
+          "end": 4.782
+        },
+        {
+          "text": "17",
+          "start": 4.79,
+          "end": 5.153
+        },
+        {
+          "text": "milliseconds.",
+          "start": 5.153,
+          "end": 5.653
+        }
+      ]
+    },
+    "sat": {
+      "audio": "audio/explainer-ssd-fast/sat.mp3",
+      "voice": "An SSD stores data in flash memory. Reading is electrical. Latency is about 20 to 200 microseconds. That is roughly 100 times faster.",
+      "duration": 7.464,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "An",
+          "start": 0.048,
+          "end": 0.121
+        },
+        {
+          "text": "SSD",
+          "start": 0.121,
+          "end": 0.548
+        },
+        {
+          "text": "stores",
+          "start": 0.556,
+          "end": 0.79
+        },
+        {
+          "text": "data",
+          "start": 0.798,
+          "end": 1.089
+        },
+        {
+          "text": "in",
+          "start": 1.274,
+          "end": 1.339
+        },
+        {
+          "text": "flash",
+          "start": 1.347,
+          "end": 1.613
+        },
+        {
+          "text": "memory.",
+          "start": 1.613,
+          "end": 1.919
+        },
+        {
+          "text": "Reading",
+          "start": 2.186,
+          "end": 2.444
+        },
+        {
+          "text": "is",
+          "start": 2.492,
+          "end": 2.556
+        },
+        {
+          "text": "electrical.",
+          "start": 2.556,
+          "end": 2.952
+        },
+        {
+          "text": "Latency",
+          "start": 3.21,
+          "end": 3.702
+        },
+        {
+          "text": "is",
+          "start": 3.814,
+          "end": 3.887
+        },
+        {
+          "text": "about",
+          "start": 3.887,
+          "end": 4.064
+        },
+        {
+          "text": "20",
+          "start": 4.073,
+          "end": 4.331
+        },
+        {
+          "text": "to",
+          "start": 4.339,
+          "end": 4.419
+        },
+        {
+          "text": "200",
+          "start": 4.5,
+          "end": 4.831
+        },
+        {
+          "text": "microseconds.",
+          "start": 4.831,
+          "end": 5.468
+        },
+        {
+          "text": "That",
+          "start": 5.734,
+          "end": 5.79
+        },
+        {
+          "text": "is",
+          "start": 5.798,
+          "end": 5.887
+        },
+        {
+          "text": "roughly",
+          "start": 5.887,
+          "end": 6.218
+        },
+        {
+          "text": "100",
+          "start": 6.29,
+          "end": 6.613
+        },
+        {
+          "text": "times",
+          "start": 6.613,
+          "end": 6.814
+        },
+        {
+          "text": "faster.",
+          "start": 6.814,
+          "end": 7.218
+        }
+      ]
+    },
+    "lag": {
+      "audio": "audio/explainer-ssd-fast/lag.mp3",
+      "voice": "Sequential speed differs too. A hard drive does about 160 megabytes per second. A SATA SSD does 550. A PCIe 4.0 NVMe drive hits 7,000.",
+      "duration": 8.88,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Sequential",
+          "start": 0.065,
+          "end": 0.331
+        },
+        {
+          "text": "speed",
+          "start": 0.331,
+          "end": 0.556
+        },
+        {
+          "text": "differs",
+          "start": 0.565,
+          "end": 0.782
+        },
+        {
+          "text": "too.",
+          "start": 0.782,
+          "end": 1.008
+        },
+        {
+          "text": "A",
+          "start": 1.274,
+          "end": 1.306
+        },
+        {
+          "text": "hard",
+          "start": 1.306,
+          "end": 1.476
+        },
+        {
+          "text": "drive",
+          "start": 1.476,
+          "end": 1.75
+        },
+        {
+          "text": "does",
+          "start": 1.871,
+          "end": 1.96
+        },
+        {
+          "text": "about",
+          "start": 1.96,
+          "end": 2.153
+        },
+        {
+          "text": "160",
+          "start": 2.161,
+          "end": 2.718
+        },
+        {
+          "text": "megabytes",
+          "start": 2.718,
+          "end": 3.064
+        },
+        {
+          "text": "per",
+          "start": 3.064,
+          "end": 3.153
+        },
+        {
+          "text": "second.",
+          "start": 3.153,
+          "end": 3.484
+        },
+        {
+          "text": "A",
+          "start": 3.742,
+          "end": 3.774
+        },
+        {
+          "text": "SATA",
+          "start": 3.782,
+          "end": 4.089
+        },
+        {
+          "text": "SSD",
+          "start": 4.097,
+          "end": 4.565
+        },
+        {
+          "text": "does",
+          "start": 4.71,
+          "end": 4.944
+        },
+        {
+          "text": "550.",
+          "start": 5.008,
+          "end": 5.702
+        },
+        {
+          "text": "A",
+          "start": 5.952,
+          "end": 5.984
+        },
+        {
+          "text": "PCIe",
+          "start": 5.984,
+          "end": 6.387
+        },
+        {
+          "text": "4.0",
+          "start": 6.395,
+          "end": 7.137
+        },
+        {
+          "text": "NVMe drive",
+          "start": 7.145,
+          "end": 7.831
+        },
+        {
+          "text": "hits",
+          "start": 7.839,
+          "end": 8.04
+        },
+        {
+          "text": "7,000.",
+          "start": 8.073,
+          "end": 8.613
+        }
+      ]
+    },
+    "light": {
+      "audio": "audio/explainer-ssd-fast/light.mp3",
+      "voice": "NVMe talks directly to the CPU over PCIe. It supports 65,535 queues, each with 65,535 commands. Hard drives use one queue.",
+      "duration": 9.216,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "NVMe",
+          "start": 0.056,
+          "end": 0.411
+        },
+        {
+          "text": "talks",
+          "start": 0.411,
+          "end": 0.621
+        },
+        {
+          "text": "directly",
+          "start": 0.629,
+          "end": 0.96
+        },
+        {
+          "text": "to",
+          "start": 0.968,
+          "end": 1.024
+        },
+        {
+          "text": "the",
+          "start": 1.032,
+          "end": 1.089
+        },
+        {
+          "text": "CPU",
+          "start": 1.097,
+          "end": 1.516
+        },
+        {
+          "text": "over",
+          "start": 1.597,
+          "end": 1.726
+        },
+        {
+          "text": "PCIe.",
+          "start": 1.726,
+          "end": 2.137
+        },
+        {
+          "text": "It",
+          "start": 2.403,
+          "end": 2.452
+        },
+        {
+          "text": "supports",
+          "start": 2.452,
+          "end": 2.782
+        },
+        {
+          "text": "65,535",
+          "start": 2.839,
+          "end": 4.863
+        },
+        {
+          "text": "queues,",
+          "start": 4.863,
+          "end": 5.21
+        },
+        {
+          "text": "each",
+          "start": 5.524,
+          "end": 5.661
+        },
+        {
+          "text": "with",
+          "start": 5.661,
+          "end": 5.758
+        },
+        {
+          "text": "65,535",
+          "start": 5.766,
+          "end": 7.435
+        },
+        {
+          "text": "commands.",
+          "start": 7.444,
+          "end": 7.887
+        },
+        {
+          "text": "Hard",
+          "start": 8.145,
+          "end": 8.25
+        },
+        {
+          "text": "drives",
+          "start": 8.25,
+          "end": 8.468
+        },
+        {
+          "text": "use",
+          "start": 8.468,
+          "end": 8.581
+        },
+        {
+          "text": "one",
+          "start": 8.581,
+          "end": 8.71
+        },
+        {
+          "text": "queue.",
+          "start": 8.71,
+          "end": 8.952
+        }
+      ]
+    },
+    "chip": {
+      "audio": "audio/explainer-ssd-fast/chip.mp3",
+      "voice": "Flash cannot overwrite in place. It erases blocks and writes new pages. Garbage collection and TRIM keep it fast.",
+      "duration": 5.904,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Flash",
+          "start": 0.089,
+          "end": 0.331
+        },
+        {
+          "text": "cannot",
+          "start": 0.339,
+          "end": 0.653
+        },
+        {
+          "text": "overwrite",
+          "start": 0.661,
+          "end": 1.048
+        },
+        {
+          "text": "in",
+          "start": 1.129,
+          "end": 1.194
+        },
+        {
+          "text": "place.",
+          "start": 1.202,
+          "end": 1.597
+        },
+        {
+          "text": "It",
+          "start": 1.847,
+          "end": 1.887
+        },
+        {
+          "text": "erases",
+          "start": 1.887,
+          "end": 2.194
+        },
+        {
+          "text": "blocks",
+          "start": 2.202,
+          "end": 2.621
+        },
+        {
+          "text": "and",
+          "start": 2.79,
+          "end": 2.952
+        },
+        {
+          "text": "writes",
+          "start": 2.96,
+          "end": 3.153
+        },
+        {
+          "text": "new",
+          "start": 3.161,
+          "end": 3.274
+        },
+        {
+          "text": "pages.",
+          "start": 3.282,
+          "end": 3.694
+        },
+        {
+          "text": "Garbage",
+          "start": 3.96,
+          "end": 4.137
+        },
+        {
+          "text": "collection",
+          "start": 4.137,
+          "end": 4.492
+        },
+        {
+          "text": "and",
+          "start": 4.589,
+          "end": 4.645
+        },
+        {
+          "text": "TRIM",
+          "start": 4.645,
+          "end": 4.968
+        },
+        {
+          "text": "keep",
+          "start": 5.073,
+          "end": 5.21
+        },
+        {
+          "text": "it",
+          "start": 5.21,
+          "end": 5.258
+        },
+        {
+          "text": "fast.",
+          "start": 5.258,
+          "end": 5.653
+        }
+      ]
+    },
+    "default": {
+      "audio": "audio/explainer-ssd-fast/default.mp3",
+      "voice": "So an SSD feels instant because it has no moving parts and a faster bus. Follow for more.",
+      "duration": 4.464,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.056,
+          "end": 0.169
+        },
+        {
+          "text": "an",
+          "start": 0.169,
+          "end": 0.218
+        },
+        {
+          "text": "SSD",
+          "start": 0.218,
+          "end": 0.629
+        },
+        {
+          "text": "feels",
+          "start": 0.629,
+          "end": 0.863
+        },
+        {
+          "text": "instant",
+          "start": 0.863,
+          "end": 1.161
+        },
+        {
+          "text": "because",
+          "start": 1.339,
+          "end": 1.613
+        },
+        {
+          "text": "it",
+          "start": 1.621,
+          "end": 1.677
+        },
+        {
+          "text": "has",
+          "start": 1.677,
+          "end": 1.823
+        },
+        {
+          "text": "no",
+          "start": 1.823,
+          "end": 2.008
+        },
+        {
+          "text": "moving",
+          "start": 2.008,
+          "end": 2.242
+        },
+        {
+          "text": "parts",
+          "start": 2.242,
+          "end": 2.605
+        },
+        {
+          "text": "and",
+          "start": 2.71,
+          "end": 2.79
+        },
+        {
+          "text": "a",
+          "start": 2.798,
+          "end": 2.823
+        },
+        {
+          "text": "faster",
+          "start": 2.831,
+          "end": 3.129
+        },
+        {
+          "text": "bus.",
+          "start": 3.129,
+          "end": 3.46
+        },
+        {
+          "text": "Follow",
+          "start": 3.758,
+          "end": 3.903
+        },
+        {
+          "text": "for",
+          "start": 3.911,
+          "end": 3.992
+        },
+        {
+          "text": "more.",
+          "start": 3.992,
+          "end": 4.21
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/explainer-ssd-fast/endcard.mp3",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "duration": 3.0,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.097,
+          "end": 0.258
+        },
+        {
+          "text": "Tech",
+          "start": 0.258,
+          "end": 0.427
+        },
+        {
+          "text": "in",
+          "start": 0.427,
+          "end": 0.5
+        },
+        {
+          "text": "60",
+          "start": 0.508,
+          "end": 0.887
+        },
+        {
+          "text": "for",
+          "start": 1.016,
+          "end": 1.113
+        },
+        {
+          "text": "more",
+          "start": 1.121,
+          "end": 1.419
+        },
+        {
+          "text": "fast",
+          "start": 1.565,
+          "end": 1.806
+        },
+        {
+          "text": "tech",
+          "start": 1.806,
+          "end": 1.944
+        },
+        {
+          "text": "facts",
+          "start": 1.944,
+          "end": 2.298
+        },
+        {
+          "text": "every",
+          "start": 2.403,
+          "end": 2.54
+        },
+        {
+          "text": "day.",
+          "start": 2.54,
+          "end": 2.75
+        }
+      ]
+    }
+  }
+}

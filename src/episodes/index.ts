@@ -45,6 +45,36 @@ import explFingerAudio from './generated/explainer-fingerprint-sensor.audio.json
 import explFinger from './explainer-fingerprint-sensor.json';
 import explCloudAudio from './generated/explainer-cloud-where.audio.json';
 import explCloud from './explainer-cloud-where.json';
+import exagPhoneSunAudio from './generated/exag-phone-sun.audio.json';
+import exagPhoneSun from './exag-phone-sun.json';
+import exagFridgeDcAudio from './generated/exag-fridge-datacenter.audio.json';
+import exagFridgeDc from './exag-fridge-datacenter.json';
+import exagTextTrainAudio from './generated/exag-text-train.audio.json';
+import exagTextTrain from './exag-text-train.json';
+import exagPage3dAudio from './generated/exag-page-3dprinter.audio.json';
+import exagPage3d from './exag-page-3dprinter.json';
+import exagToastVolcanoAudio from './generated/exag-toast-volcano.audio.json';
+import exagToastVolcano from './exag-toast-volcano.json';
+import exagBikeRocketAudio from './generated/exag-bike-rocket.audio.json';
+import exagBikeRocket from './exag-bike-rocket.json';
+import exagFlashlightFusionAudio from './generated/exag-flashlight-fusion.audio.json';
+import exagFlashlightFusion from './exag-flashlight-fusion.json';
+import exagAirbagPhoneAudio from './generated/exag-airbag-phone.audio.json';
+import exagAirbagPhone from './exag-airbag-phone.json';
+import whatifInfiniteBatteryAudio from './generated/whatif-infinite-battery.audio.json';
+import whatifInfiniteBattery from './whatif-infinite-battery.json';
+import whatifSeeWifiAudio from './generated/whatif-see-wifi.audio.json';
+import whatifSeeWifi from './whatif-see-wifi.json';
+import whatifHologramAudio from './generated/whatif-hologram-screens.audio.json';
+import whatifHologram from './whatif-hologram-screens.json';
+import whatifTiredAudio from './generated/whatif-tired-computers.audio.json';
+import whatifTired from './whatif-tired-computers.json';
+import explGpsAudio from './generated/explainer-gps.audio.json';
+import explGps from './explainer-gps.json';
+import explNfcAudio from './generated/explainer-nfc-tap.audio.json';
+import explNfc from './explainer-nfc-tap.json';
+import explSsdAudio from './generated/explainer-ssd-fast.audio.json';
+import explSsd from './explainer-ssd-fast.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -83,6 +113,21 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'whatif-million-x-computer': entry(whatifMillion, whatifMillionAudio),
   'explainer-fingerprint-sensor': entry(explFinger, explFingerAudio),
   'explainer-cloud-where': entry(explCloud, explCloudAudio),
+  'exag-phone-sun': entry(exagPhoneSun, exagPhoneSunAudio),
+  'exag-fridge-datacenter': entry(exagFridgeDc, exagFridgeDcAudio),
+  'exag-text-train': entry(exagTextTrain, exagTextTrainAudio),
+  'exag-page-3dprinter': entry(exagPage3d, exagPage3dAudio),
+  'exag-toast-volcano': entry(exagToastVolcano, exagToastVolcanoAudio),
+  'exag-bike-rocket': entry(exagBikeRocket, exagBikeRocketAudio),
+  'exag-flashlight-fusion': entry(exagFlashlightFusion, exagFlashlightFusionAudio),
+  'exag-airbag-phone': entry(exagAirbagPhone, exagAirbagPhoneAudio),
+  'whatif-infinite-battery': entry(whatifInfiniteBattery, whatifInfiniteBatteryAudio),
+  'whatif-see-wifi': entry(whatifSeeWifi, whatifSeeWifiAudio),
+  'whatif-hologram-screens': entry(whatifHologram, whatifHologramAudio),
+  'whatif-tired-computers': entry(whatifTired, whatifTiredAudio),
+  'explainer-gps': entry(explGps, explGpsAudio),
+  'explainer-nfc-tap': entry(explNfc, explNfcAudio),
+  'explainer-ssd-fast': entry(explSsd, explSsdAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

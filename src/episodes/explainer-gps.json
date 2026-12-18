@@ -1,0 +1,276 @@
+{
+  "slug": "explainer-gps",
+  "title": "How Your Phone Knows Where You Are",
+  "topic": "GPS satellites, trilateration, timing, and accuracy",
+  "episodeNumber": 36,
+  "category": "explainer",
+  "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 8.3,
+  "experiment": "Comment prompt: Comment GPS if you want part 2",
+  "captionStyle": "lowerThird",
+  "publishAt": "20:48",
+  "accent": "#38E1FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.35,
+      "art": "gps",
+      "variant": "orbit",
+      "kicker": "QUESTION",
+      "headline": {
+        "text": "20,200 KM UP",
+        "highlight": "20,200 KM",
+        "size": 100
+      },
+      "voice": "How does your phone know where you are? It listens to satellites 20,200 kilometres above Earth. Each one broadcasts the time. Your phone does the math.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "GPS ORBIT ALTITUDE",
+        "value": 20200,
+        "display": "20,200",
+        "label": "KILOMETRES",
+        "note": "orbits Earth twice a day"
+      }
+    },
+    {
+      "id": "orbit",
+      "type": "cartoon",
+      "seconds": 7.3,
+      "art": "gps",
+      "variant": "orbit",
+      "kicker": "THE CONSTELLATION",
+      "headline": {
+        "text": "24+ SATELLITES",
+        "highlight": "24+",
+        "size": 100
+      },
+      "voice": "The US GPS constellation has at least 24 operational satellites. It usually flies about 31. Each orbits Earth twice a day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "dish",
+      "type": "cartoon",
+      "seconds": 6.71,
+      "art": "gps",
+      "variant": "dish",
+      "kicker": "ATOMIC CLOCKS",
+      "headline": {
+        "text": "EXACT TIME",
+        "highlight": "EXACT TIME",
+        "size": 100
+      },
+      "voice": "Each satellite carries atomic clocks. It broadcasts its position and the exact time. Your phone receives the signal and measures how long it took.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "type": "cartoon",
+      "seconds": 7.39,
+      "art": "gps",
+      "variant": "radio",
+      "kicker": "SPEED OF LIGHT",
+      "headline": {
+        "text": "67 MILLISECONDS",
+        "highlight": "67 MS",
+        "size": 100
+      },
+      "voice": "Radio waves travel at the speed of light. A signal from overhead takes about 67 milliseconds to reach you. Your phone turns delay into distance.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "type": "cartoon",
+      "seconds": 6.95,
+      "art": "gps",
+      "variant": "walls",
+      "kicker": "TRILATERATION",
+      "headline": {
+        "text": "THREE SPHERES",
+        "highlight": "THREE SPHERES",
+        "size": 100
+      },
+      "voice": "One satellite gives a sphere of positions. Two spheres intersect in a circle. Three narrow it to two points. A fourth fixes your clock.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "bars",
+      "type": "cartoon",
+      "seconds": 6.51,
+      "art": "gps",
+      "variant": "bars",
+      "kicker": "FOUR SATELLITES",
+      "headline": {
+        "text": "1 US = 300 M",
+        "highlight": "300 M",
+        "size": 100
+      },
+      "voice": "Your phone needs at least four satellites. Three for position, one for timing. A one microsecond timing error is about 300 metres.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "type": "cartoon",
+      "seconds": 11.13,
+      "art": "gps",
+      "variant": "globe",
+      "kicker": "OTHER SYSTEMS",
+      "headline": {
+        "text": "GLONASS + GALILEO",
+        "highlight": "GALILEO",
+        "size": 100
+      },
+      "voice": "Other systems help too. GLONASS has 24 satellites at 19,140 kilometres. Galileo has 24 at 23,222 kilometres. More satellites means better accuracy.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 7.76,
+      "art": "gps",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "3 M HORIZONTAL, 5 M VERTICAL",
+        "highlight": "3 M",
+        "size": 100
+      },
+      "voice": "GPS is accurate to about 3 metres horizontally and 5 metres vertically, 95 percent of the time. That is how your phone knows. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60. Comment GPS if you want part 2.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ],
+      "commentPrompt": {
+        "keyword": "GPS",
+        "text": "Comment GPS if you want part 2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "slug": "exag-toast-volcano",
+  "title": "Making Toast With a Volcano",
+  "topic": "Lava temperature, bread baking, and the Maillard reaction",
+  "episodeNumber": 28,
+  "category": "exaggerated",
+  "hookStyle": "warning",
+  "hookType": "warning",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "12:16",
+  "accent": "#FF5A3D",
+  "accent2": "#FFB020",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 8.31,
+      "art": "volcano",
+      "variant": "volcano",
+      "kicker": "WARNING",
+      "headline": {
+        "text": "1,170 C LAVA",
+        "highlight": "1,170 C",
+        "size": 100
+      },
+      "voice": "Never toast bread on lava. The crust burns before the middle cooks. Kilauea lava is about 1,170 degrees Celsius. Bread browns at 120.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "KILAUEA LAVA",
+        "value": 1170,
+        "display": "1,170",
+        "label": "DEGREES C",
+        "note": "bread browns from about 120 C"
+      }
+    },
+    {
+      "id": "volcano",
+      "type": "cartoon",
+      "seconds": 10.33,
+      "art": "volcano",
+      "variant": "volcano",
+      "kicker": "MOLTEN ROCK",
+      "headline": {
+        "text": "1,000-1,250 C",
+        "highlight": "1,000-1,250 C",
+        "size": 100
+      },
+      "voice": "Lava is molten rock. Basalt lava runs about 1,000 to 1,250 degrees Celsius. Rhyolite is cooler, around 700 to 900. Either way, it is hotter than an oven.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "lava",
+      "type": "cartoon",
+      "seconds": 7.72,
+      "art": "volcano",
+      "variant": "lava",
+      "kicker": "FLOW SPEED",
+      "headline": {
+        "text": "UNDER 1 KM/H",
+        "highlight": "1 KM/H",
+        "size": 100
+      },
+      "voice": "A lava flow front usually moves slower than one kilometre per hour. On steep slopes it can reach 10 kilometres per hour. In a channel or tube, over 30.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "type": "cartoon",
+      "seconds": 9.04,
+      "art": "volcano",
+      "variant": "heat",
+      "kicker": "MAILLARD REACTION",
+      "headline": {
+        "text": "140-165 C",
+        "highlight": "140-165 C",
+        "size": 100
+      },
+      "voice": "Bread browns through the Maillard reaction. It starts around 120 degrees Celsius and is best at 140 to 165. Above 176, it chars.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "type": "cartoon",
+      "seconds": 7.37,
+      "art": "volcano",
+      "variant": "bread",
+      "kicker": "INSIDE THE BREAD",
+      "headline": {
+        "text": "98 C CORE",
+        "highlight": "98 C",
+        "size": 100
+      },
+      "voice": "Inside the bread, the crumb sets around 98 degrees Celsius. The crust dries and browns. A volcano burns the outside before the middle cooks.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "maillard",
+      "type": "cartoon",
+      "seconds": 6.77,
+      "art": "volcano",
+      "variant": "maillard",
+      "kicker": "FLAVOR",
+      "headline": {
+        "text": "CHARCOAL, NOT TOAST",
+        "highlight": "CHARCOAL",
+        "size": 100
+      },
+      "voice": "That browning creates flavor and aroma. But at lava temperatures, the crust carbonizes in seconds. You get charcoal, not toast.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "type": "cartoon",
+      "seconds": 6.21,
+      "art": "volcano",
+      "variant": "flow",
+      "kicker": "TOO CLOSE",
+      "headline": {
+        "text": "HUNDREDS OF DEGREES",
+        "highlight": "HUNDREDS",
+        "size": 100
+      },
+      "voice": "You also need to get close. Lava radiates intense heat. The air above a flow can be hundreds of degrees. A toaster is safer.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.35,
+      "art": "volcano",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A TOASTER",
+        "highlight": "TOASTER",
+        "size": 100
+      },
+      "voice": "So a volcano can toast bread, once. Then it turns it to ash. Use a toaster at 160. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

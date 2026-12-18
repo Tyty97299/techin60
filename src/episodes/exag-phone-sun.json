@@ -1,0 +1,276 @@
+{
+  "slug": "exag-phone-sun",
+  "title": "Charging Your Phone With the Entire Sun",
+  "topic": "Solar power, phone battery energy, and why the charger is the bottleneck",
+  "episodeNumber": 24,
+  "category": "exaggerated",
+  "hookStyle": "number-shock",
+  "hookType": "number-shock",
+  "hookScore": 8.3,
+  "experiment": "Visual experiment: multi-prop scene composition (hero + 2 supporting props) vs single hero prop",
+  "captionStyle": "lowerThird",
+  "publishAt": "08:00",
+  "accent": "#FFB020",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.81,
+      "art": "sun",
+      "variant": "sun",
+      "kicker": "NUMBER SHOCK",
+      "headline": {
+        "text": "174 PETAWATTS",
+        "highlight": "174 PETAWATTS",
+        "size": 100
+      },
+      "voice": "174 petawatts of sunlight hit Earth. So can the whole Sun charge one phone? A phone battery holds about 12 watt hours.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "SUNLIGHT ON EARTH",
+        "value": 174,
+        "display": "174",
+        "label": "PETAWATTS",
+        "note": "sunlight hitting Earth"
+      }
+    },
+    {
+      "id": "beam",
+      "type": "cartoon",
+      "seconds": 8.95,
+      "art": "sun",
+      "variant": "beam",
+      "kicker": "TINY BATTERY",
+      "headline": {
+        "text": "12 WATT HOURS",
+        "highlight": "12 WATT HOURS",
+        "size": 100
+      },
+      "voice": "A phone battery holds about 12 watt hours. That is 43,200 joules. The Sun delivers that much energy to Earth in a tiny fraction of a second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 7.36,
+      "art": "sun",
+      "variant": "math",
+      "kicker": "DO THE MATH",
+      "headline": {
+        "text": "174,000,000 GW",
+        "highlight": "174,000,000",
+        "size": 100
+      },
+      "voice": "Earth intercepts about 174 petawatts of sunlight. One petawatt is a million billion watts. Your charger delivers maybe 20 watts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "panel",
+      "type": "cartoon",
+      "seconds": 7.88,
+      "art": "sun",
+      "variant": "panel",
+      "kicker": "SOLAR PANELS",
+      "headline": {
+        "text": "27% LAB CELLS",
+        "highlight": "27%",
+        "size": 100
+      },
+      "voice": "Solar panels convert sunlight at up to about 27 percent in the best lab cells. Commercial panels do around 20 percent. Then you need the right voltage.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "type": "cartoon",
+      "seconds": 7.04,
+      "art": "sun",
+      "variant": "battery",
+      "kicker": "CHARGE TIME",
+      "headline": {
+        "text": "UNDER AN HOUR",
+        "highlight": "UNDER AN HOUR",
+        "size": 100
+      },
+      "voice": "At 20 watts, a 12 watt hour battery charges in under an hour. The Sun is not the problem. The charger and the battery are the bottleneck.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "type": "cartoon",
+      "seconds": 7.43,
+      "art": "sun",
+      "variant": "heat",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "HEAT AGES CELLS",
+        "highlight": "HEAT",
+        "size": 100
+      },
+      "voice": "Extra energy does not become more charge. It becomes heat. A phone battery heats up, and heat ages the cells. More power is not better.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "type": "cartoon",
+      "seconds": 8.46,
+      "art": "sun",
+      "variant": "globe",
+      "kicker": "WHOLE PLANET",
+      "headline": {
+        "text": "1,361 W PER M2",
+        "highlight": "1,361 W",
+        "size": 100
+      },
+      "voice": "Sunlight is spread across the whole planet. A phone-sized panel catches a tiny slice. About 1,361 watts per square metre at the top of the atmosphere.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.92,
+      "art": "sun",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "THE SUN ALREADY DOES",
+        "highlight": "ALREADY",
+        "size": 100
+      },
+      "voice": "So the Sun can charge your phone. It already does, through solar power. The limit is your panel and battery, not the star. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.15,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60. Comment SUN or PLUG: which charges faster?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ],
+      "commentPrompt": {
+        "keyword": "SUN",
+        "text": "Comment SUN or PLUG: which charges faster?"
+      }
+    }
+  ]
+}

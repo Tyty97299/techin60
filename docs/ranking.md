@@ -38,23 +38,30 @@ npm run rank -- analytics/metrics.json --json
 
 If no file exists yet, the script prints the expected path and schema and exits 0. It is safe to run before today's numbers are in.
 
-## 3. Score
+## 3. Score: multiples of the account average
 
-Each episode gets a 0-100 score:
+Each reel is compared with the account average across all rows in the file:
 
-- 45% views (normalised to the best episode in the set)
-- 25% engagement rate: `(likes + comments + shares) / views`
-- 20% watch-through: average watch percentage
-- 10% comments (normalised)
+- `viewsMultiple = views / account average views`
+- `engagementMultiple = engagement rate / account average engagement rate`
+- `viralityMultiple = 0.7 * viewsMultiple + 0.3 * engagementMultiple`
 
-The script prints the ranked table tagged with the hook type (`hookType`, from `docs/hooks.md`) and hook score each episode used, plus average score by hook type, by hook style, and by category, and a short guidance block for the next batch. When you rewrite a winning hook for the next batch, score the candidates first with `scripts/score-hooks.mjs` (see `docs/hooks.md`).
+A reel above 1.00x beat the account average. The script prints the ranked table tagged with the hook type (`hookType`, from `docs/hooks.md`) and hook score each episode used, plus average multiple by hook type, lane, posting time, captions and experiment, and a short guidance block for the next batch. Use `--json` for the full machine-readable list.
 
 ## 4. Use it for the next batch
 
-1. After today's videos have run for a day, export views/likes/comments/watch time into `analytics/metrics.json`.
+1. After the videos have run for a day, export views/likes/comments/watch time into `analytics/metrics.json`.
 2. Run `npm run rank`.
-3. Take the top hook type and top category. Write the next batch's cold opens with that hook type, and vary the others across the 26 formulas in `docs/hooks.md`.
-4. Keep one or two experiments in each batch so the ranking keeps learning. Record the experiment in the episode JSON (`experiment` field) and in `src/episodes/batch.json`. For the 2026-12-20 batch, the comment prompt flag (`commentPrompt` on the endcard scene) is planned for 2-3 episodes.
-5. Re-run the ranking after the new batch and compare.
+3. Run `npm run plan` to generate `docs/weekly-plan.md` (topics + hook formulas for the next 7 days).
+4. Run `npm run review` to generate `docs/profile-review.md` (what worked by hook type, lane, topic, posting time and captions; what to change next week).
+5. Keep one or two experiments in each batch so the ranking keeps learning. Record the experiment in the episode JSON (`experiment` field) and in `src/episodes/batch.json`.
+6. Re-run `rank`, `plan` and `review` after the new batch and compare.
 
-For the 2026-12-19 batch, the planned experiments are: bold claim cold open (`exag-email-print-factory`), no captions (`exag-screen-carwash`), question hook (`whatif-morse-internet`), and a different mascot role (`explainer-cloud-where`). Once 2026-12-18 numbers exist, compare these against the baseline hooks before locking the 2026-12-20 hooks.
+If `analytics/metrics.json` has no usable rows yet, all three scripts still run: `rank` prints the expected schema, and `plan` / `review` write markdown that says no metrics are available and fall back to `analytics/hook-scores.jsonl`, the hook rubric and the batch metadata.
+
+## 5. 2026-12-20 batch experiments
+
+- Caption-style test: `exag-page-3dprinter` has `captionStyle: "none"` (headline, kicker and badges carry the text).
+- Visual test: `exag-phone-sun` uses multi-prop scene compositions (hero + supporting props) instead of a single hero prop.
+- Hook variation: 15 episodes span 9 hook types (`number-shock`, `absurd-pairing`, `comparison`, `warning`, `bold-claim`, `what-if`, `direct-address`, `question`, `secret`).
+- Comment prompts inside the outro: `exag-phone-sun` (SUN), `whatif-see-wifi` (WIFI), `explainer-gps` (GPS).

@@ -1,0 +1,272 @@
+{
+  "slug": "exag-text-train",
+  "title": "Sending One Text Message by Freight Train",
+  "topic": "SMS size, freight train facts, and why the internet wins",
+  "episodeNumber": 26,
+  "category": "exaggerated",
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "10:08",
+  "accent": "#FF7A3D",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.18,
+      "art": "train",
+      "variant": "train",
+      "kicker": "ABSURD PAIRING",
+      "headline": {
+        "text": "140 BYTES BY RAIL",
+        "highlight": "140 BYTES",
+        "size": 100
+      },
+      "voice": "One text message is 140 bytes. A freight train weighs 4,000 tons. Send it by rail. What could go wrong?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "ONE SMS",
+        "value": 140,
+        "display": "140",
+        "label": "BYTES",
+        "note": "1,120 bits, or 160 GSM characters"
+      }
+    },
+    {
+      "id": "train",
+      "type": "cartoon",
+      "seconds": 9.72,
+      "art": "train",
+      "variant": "train",
+      "kicker": "TINY DATA",
+      "headline": {
+        "text": "1,120 BITS",
+        "highlight": "1,120 BITS",
+        "size": 100
+      },
+      "voice": "A standard SMS is 140 octets, or 1,120 bits. That is 160 characters in the old GSM alphabet. Your text is a tiny speck of data.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "bits",
+      "type": "cartoon",
+      "seconds": 6.99,
+      "art": "train",
+      "variant": "bits",
+      "kicker": "SCALE CHECK",
+      "headline": {
+        "text": "7.1 BILLION TEXTS",
+        "highlight": "7.1 BILLION",
+        "size": 100
+      },
+      "voice": "One terabyte is about 7.1 billion text messages. A single text is so small that a train car could carry trillions of copies.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "type": "cartoon",
+      "seconds": 9.67,
+      "art": "train",
+      "variant": "load",
+      "kicker": "THE FREIGHT",
+      "headline": {
+        "text": "5,300 FEET LONG",
+        "highlight": "5,300 FEET",
+        "size": 100
+      },
+      "voice": "The median US Class I freight train is about 5,300 feet long. The average train carries about 3,979 tons of freight. That is a lot of steel for one text.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 8.53,
+      "art": "train",
+      "variant": "speed",
+      "kicker": "TRAIN SPEED",
+      "headline": {
+        "text": "20 MPH AVERAGE",
+        "highlight": "20 MPH",
+        "size": 100
+      },
+      "voice": "Mainline freight trains run 40 to 70 miles per hour. But network average speed is closer to 20 miles per hour. It stops, waits, and switches tracks.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "type": "cartoon",
+      "seconds": 7.28,
+      "art": "train",
+      "variant": "fuel",
+      "kicker": "FUEL EFFICIENCY",
+      "headline": {
+        "text": "500 MILES PER GALLON",
+        "highlight": "500 MILES",
+        "size": 100
+      },
+      "voice": "US freight railroads move a ton of freight about 500 miles on one gallon of fuel. That is efficient for cargo. It is absurd for one text.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fiber",
+      "type": "cartoon",
+      "seconds": 6.81,
+      "art": "train",
+      "variant": "fiber",
+      "kicker": "THE INTERNET",
+      "headline": {
+        "text": "200,000 KM/S",
+        "highlight": "200,000 KM/S",
+        "size": 100
+      },
+      "voice": "Your real text rides fiber at about 200,000 kilometres per second. It crosses an ocean in seconds. No locomotive required.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.92,
+      "art": "train",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "MILLIONS OF TIMES FASTER",
+        "highlight": "MILLIONS",
+        "size": 100
+      },
+      "voice": "So the train would arrive eventually. But your text would be late. The internet wins by a factor of millions. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

@@ -1,132 +1,192 @@
 {
-  "batch": "2026-12-19",
-  "release": "batch-2026-12-19-v2",
+  "batch": "2026-12-20",
+  "release": "batch-2026-12-20",
   "counts": {
-    "exaggerated": 6,
-    "whatIf": 3,
-    "explainer": 2
+    "exaggerated": 8,
+    "whatIf": 4,
+    "explainer": 3
   },
-  "experiments": 4,
+  "experiments": 6,
   "style": "flat-vector cartoon explainer, no background music, voice-first with SFX only, +40% narrator, composition change every 1.7 s",
   "experimentList": [
     {
-      "slug": "exag-screen-carwash",
-      "experiment": "no captions"
+      "slug": "exag-phone-sun",
+      "experiment": "Visual experiment: multi-prop scene composition (hero + 2 supporting props) vs single hero prop"
     },
     {
-      "slug": "exag-password-supercomputer",
-      "experiment": "comment prompt: Comment PICK: 4 words or 12 random?"
+      "slug": "exag-fridge-datacenter",
+      "experiment": "Hook formula experiment: absurd-pairing cold open (best of 5 scored candidates)"
     },
     {
-      "slug": "whatif-morse-internet",
-      "experiment": "comment prompt: Comment MORSE if you want part 2"
+      "slug": "exag-page-3dprinter",
+      "experiment": "Caption style: none (headline, kicker and badges carry the text)"
     },
     {
-      "slug": "explainer-cloud-where",
-      "experiment": "different mascot role (tour guide)"
+      "slug": "whatif-see-wifi",
+      "experiment": "Comment prompt: Comment WIFI if you want part 2"
+    },
+    {
+      "slug": "whatif-hologram-screens",
+      "experiment": "Visual experiment: new hologram art family with floating light-field screens"
+    },
+    {
+      "slug": "explainer-gps",
+      "experiment": "Comment prompt: Comment GPS if you want part 2"
     }
   ],
   "episodes": [
     {
-      "slug": "exag-email-print-factory",
-      "title": "Printing One Email on a Giant Newspaper Printing Press",
+      "slug": "exag-phone-sun",
+      "title": "Charging Your Phone With the Entire Sun",
       "category": "exaggerated",
       "publishAt": "08:00",
       "seconds": 65,
       "hookType": "number-shock",
-      "hookScore": 6.7
-    },
-    {
-      "slug": "exag-wifi-satellite",
-      "title": "Getting One More Wi-Fi Bar by Launching Your Own Satellite",
-      "category": "exaggerated",
-      "publishAt": "09:15",
-      "seconds": 65,
-      "hookType": "question",
-      "hookScore": 7
-    },
-    {
-      "slug": "exag-watch-windfarm",
-      "title": "Charging Your Smartwatch With a Giant Wind Farm",
-      "category": "exaggerated",
-      "publishAt": "10:30",
-      "seconds": 65,
-      "hookType": "number-shock",
-      "hookScore": 6.7
-    },
-    {
-      "slug": "exag-phone-arctic",
-      "title": "Cooling Your Overheating Phone With an Antarctic Ice Shelf",
-      "category": "exaggerated",
-      "publishAt": "11:45",
-      "seconds": 65,
-      "hookType": "question",
-      "hookScore": 7
-    },
-    {
-      "slug": "exag-screen-carwash",
-      "title": "Washing Your Phone Screen in a Car Wash",
-      "category": "exaggerated",
-      "publishAt": "13:00",
-      "seconds": 65,
-      "hookType": "question",
-      "hookScore": 7
-    },
-    {
-      "slug": "exag-password-supercomputer",
-      "title": "Cracking Your Password With a Supercomputer",
-      "category": "exaggerated",
-      "publishAt": "14:15",
-      "seconds": 65,
-      "hookType": "challenge",
-      "hookScore": 7,
+      "hookScore": 8.3,
+      "experiment": "Visual experiment: multi-prop scene composition (hero + 2 supporting props) vs single hero prop",
       "commentPrompt": true
     },
     {
-      "slug": "whatif-morse-internet",
-      "title": "What If the Internet Ran on Morse Code?",
-      "category": "whatIf",
-      "publishAt": "15:30",
+      "slug": "exag-fridge-datacenter",
+      "title": "Keeping One Can Cold With a Data Center",
+      "category": "exaggerated",
+      "publishAt": "09:04",
       "seconds": 65,
-      "hookType": "number-shock",
-      "hookScore": 6.3,
-      "commentPrompt": true
+      "hookType": "absurd-pairing",
+      "hookScore": 8.3,
+      "experiment": "Hook formula experiment: absurd-pairing cold open (best of 5 scored candidates)"
     },
     {
-      "slug": "whatif-data-instant",
-      "title": "What If All Data Moved Instantly?",
-      "category": "whatIf",
-      "publishAt": "16:45",
+      "slug": "exag-text-train",
+      "title": "Sending One Text Message by Freight Train",
+      "category": "exaggerated",
+      "publishAt": "10:08",
+      "seconds": 65,
+      "hookType": "absurd-pairing",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "exag-page-3dprinter",
+      "title": "Printing One Page of Text With a 3D Printer",
+      "category": "exaggerated",
+      "publishAt": "11:12",
       "seconds": 65,
       "hookType": "comparison",
-      "hookScore": 6.6
+      "hookScore": 8.3,
+      "experiment": "Caption style: none (headline, kicker and badges carry the text)"
     },
     {
-      "slug": "whatif-million-x-computer",
-      "title": "What If a Computer Was a Million Times Faster?",
+      "slug": "exag-toast-volcano",
+      "title": "Making Toast With a Volcano",
+      "category": "exaggerated",
+      "publishAt": "12:16",
+      "seconds": 65,
+      "hookType": "warning",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "exag-bike-rocket",
+      "title": "Pumping a Bike Tire With a Rocket Engine",
+      "category": "exaggerated",
+      "publishAt": "13:20",
+      "seconds": 65,
+      "hookType": "comparison",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "exag-flashlight-fusion",
+      "title": "Running Your Phone Flashlight on a Fusion Reactor",
+      "category": "exaggerated",
+      "publishAt": "14:24",
+      "seconds": 65,
+      "hookType": "bold-claim",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "exag-airbag-phone",
+      "title": "Protecting Your Phone With a Car Airbag",
+      "category": "exaggerated",
+      "publishAt": "15:28",
+      "seconds": 65,
+      "hookType": "number-shock",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "whatif-infinite-battery",
+      "title": "What If Batteries Never Ran Out?",
       "category": "whatIf",
-      "publishAt": "18:00",
+      "publishAt": "16:32",
       "seconds": 65,
-      "hookType": "question",
-      "hookScore": 7
+      "hookType": "what-if",
+      "hookScore": 8.3,
+      "experiment": ""
     },
     {
-      "slug": "explainer-fingerprint-sensor",
-      "title": "How Your Phone Knows You Touched It",
-      "category": "explainer",
-      "publishAt": "19:15",
+      "slug": "whatif-see-wifi",
+      "title": "What If You Could See Wi-Fi Signals?",
+      "category": "whatIf",
+      "publishAt": "17:36",
       "seconds": 65,
-      "hookType": "question",
-      "hookScore": 6.5
+      "hookType": "direct-address",
+      "hookScore": 8.3,
+      "experiment": "Comment prompt: Comment WIFI if you want part 2",
+      "commentPrompt": true
     },
     {
-      "slug": "explainer-cloud-where",
-      "title": "Where Is the Cloud, Really?",
+      "slug": "whatif-hologram-screens",
+      "title": "What If Screens Floated in the Air?",
+      "category": "whatIf",
+      "publishAt": "18:40",
+      "seconds": 65,
+      "hookType": "bold-claim",
+      "hookScore": 8.3,
+      "experiment": "Visual experiment: new hologram art family with floating light-field screens"
+    },
+    {
+      "slug": "whatif-tired-computers",
+      "title": "What If Computers Got Tired Like People?",
+      "category": "whatIf",
+      "publishAt": "19:44",
+      "seconds": 65,
+      "hookType": "comparison",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "explainer-gps",
+      "title": "How Your Phone Knows Where You Are",
       "category": "explainer",
-      "publishAt": "20:30",
+      "publishAt": "20:48",
       "seconds": 65,
       "hookType": "question",
-      "hookScore": 6.8
+      "hookScore": 8.3,
+      "experiment": "Comment prompt: Comment GPS if you want part 2",
+      "commentPrompt": true
+    },
+    {
+      "slug": "explainer-nfc-tap",
+      "title": "How Tap-to-Pay Works",
+      "category": "explainer",
+      "publishAt": "21:52",
+      "seconds": 65,
+      "hookType": "number-shock",
+      "hookScore": 8.3,
+      "experiment": ""
+    },
+    {
+      "slug": "explainer-ssd-fast",
+      "title": "Why an SSD Feels Instant",
+      "category": "explainer",
+      "publishAt": "22:56",
+      "seconds": 65,
+      "hookType": "secret",
+      "hookScore": 8.3,
+      "experiment": ""
     }
   ]
 }

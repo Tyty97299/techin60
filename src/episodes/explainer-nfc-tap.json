@@ -1,0 +1,272 @@
+{
+  "slug": "explainer-nfc-tap",
+  "title": "How Tap-to-Pay Works",
+  "topic": "NFC radio, secure element, tokenization, and one-time cryptograms",
+  "episodeNumber": 37,
+  "category": "explainer",
+  "hookStyle": "number-shock",
+  "hookType": "number-shock",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "21:52",
+  "accent": "#FFB020",
+  "accent2": "#FF7A3D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 9.2,
+      "art": "nfc",
+      "variant": "chip",
+      "kicker": "NUMBER SHOCK",
+      "headline": {
+        "text": "13.56 MHZ",
+        "highlight": "13.56 MHZ",
+        "size": 100
+      },
+      "voice": "13.56 megahertz. 4 centimetres. One one-time code per tap. How does tap-to-pay work? You hold your phone near a terminal. It beeps. Money moves.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "NFC RADIO",
+        "value": 13.56,
+        "display": "13.56",
+        "label": "MEGAHERTZ",
+        "note": "range about 4 centimetres"
+      }
+    },
+    {
+      "id": "chip",
+      "type": "cartoon",
+      "seconds": 8.99,
+      "art": "nfc",
+      "variant": "chip",
+      "kicker": "NFC RADIO",
+      "headline": {
+        "text": "4 CENTIMETRES",
+        "highlight": "4 CENTIMETRES",
+        "size": 100
+      },
+      "voice": "NFC uses radio at 13.56 megahertz. It works at about 4 centimetres. The terminal powers the phone's chip through the radio field. No battery needed for the card.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "finger",
+      "type": "cartoon",
+      "seconds": 7.16,
+      "art": "nfc",
+      "variant": "finger",
+      "kicker": "SECURE ELEMENT",
+      "headline": {
+        "text": "SEPARATE CHIP",
+        "highlight": "SEPARATE CHIP",
+        "size": 100
+      },
+      "voice": "Your phone has a secure element. It is a separate chip that stores your payment applet. The terminal talks directly to that chip over a dedicated bus.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 7.09,
+      "art": "nfc",
+      "variant": "grid",
+      "kicker": "TOKENIZATION",
+      "headline": {
+        "text": "NO REAL CARD NUMBER",
+        "highlight": "TOKEN",
+        "size": 100
+      },
+      "voice": "Your real card number is not stored on the phone. A token replaces it. The token is a device account number, unique to your phone. It is useless if copied.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "type": "cartoon",
+      "seconds": 6.86,
+      "art": "nfc",
+      "variant": "charge",
+      "kicker": "ONE-TIME CODE",
+      "headline": {
+        "text": "FRESH CRYPTOGRAM",
+        "highlight": "FRESH",
+        "size": 100
+      },
+      "voice": "Each transaction creates a fresh cryptogram. It is a one-time code. A thief who records it cannot replay it. The next tap needs a new code.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "gloves",
+      "type": "cartoon",
+      "seconds": 6.52,
+      "art": "nfc",
+      "variant": "gloves",
+      "kicker": "THE CONVERSATION",
+      "headline": {
+        "text": "UNDER ONE SECOND",
+        "highlight": "UNDER ONE SECOND",
+        "size": 100
+      },
+      "voice": "The terminal and phone run a short conversation. They agree on the amount and the cryptogram. Then the payment network checks it. All in under a second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "sampling",
+      "type": "cartoon",
+      "seconds": 8.99,
+      "art": "nfc",
+      "variant": "sampling",
+      "kicker": "DATA RATE",
+      "headline": {
+        "text": "106-424 KBIT/S",
+        "highlight": "424 KBIT/S",
+        "size": 100
+      },
+      "voice": "NFC data rates are 106, 212, or 424 kilobits per second. That is slow, but enough for a tiny payment message. The tap only needs a few bytes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "type": "cartoon",
+      "seconds": 6.29,
+      "art": "nfc",
+      "variant": "default",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "TINY RADIO, SECURE CHIP",
+        "highlight": "SECURE CHIP",
+        "size": 100
+      },
+      "voice": "So tap-to-pay is a tiny radio link, a secure chip, and a one-time code. Fast, and hard to copy. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

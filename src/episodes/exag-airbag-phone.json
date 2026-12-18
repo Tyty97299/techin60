@@ -1,0 +1,272 @@
+{
+  "slug": "exag-airbag-phone",
+  "title": "Protecting Your Phone With a Car Airbag",
+  "topic": "Airbag chemistry, inflation speed, and crash forces",
+  "episodeNumber": 31,
+  "category": "exaggerated",
+  "hookStyle": "number-shock",
+  "hookType": "number-shock",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "15:28",
+  "accent": "#FF5A8A",
+  "accent2": "#FFB020",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.13,
+      "art": "airbag",
+      "variant": "airbag",
+      "kicker": "NUMBER SHOCK",
+      "headline": {
+        "text": "50 MS TO INFLATE",
+        "highlight": "50 MS",
+        "size": 100
+      },
+      "voice": "A 50 kilometre per hour crash stops in 50 milliseconds. An airbag inflates in under 50. So can it save your phone?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "AIRBAG INFLATION",
+        "value": 50,
+        "display": "50",
+        "label": "MILLISECONDS",
+        "note": "driver side about 33 ms"
+      }
+    },
+    {
+      "id": "airbag",
+      "type": "cartoon",
+      "seconds": 7.88,
+      "art": "airbag",
+      "variant": "airbag",
+      "kicker": "HOW IT WORKS",
+      "headline": {
+        "text": "BAG + INFLATOR",
+        "highlight": "INFLATOR",
+        "size": 100
+      },
+      "voice": "An airbag is a fabric bag folded behind the steering wheel or dashboard. A crash sensor triggers an inflator. The bag fills with nitrogen gas in a blink.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "crash",
+      "type": "cartoon",
+      "seconds": 8.31,
+      "art": "airbag",
+      "variant": "crash",
+      "kicker": "THE CRASH",
+      "headline": {
+        "text": "28 G",
+        "highlight": "28 G",
+        "size": 100
+      },
+      "voice": "At 50 kilometres per hour, a car covers about 14 metres per second. Stopping in 50 milliseconds means about 28 g of deceleration. That is violent.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "type": "cartoon",
+      "seconds": 10.62,
+      "art": "airbag",
+      "variant": "chem",
+      "kicker": "THE CHEMISTRY",
+      "headline": {
+        "text": "130 G SODIUM AZIDE",
+        "highlight": "130 G",
+        "size": 100
+      },
+      "voice": "The inflator uses sodium azide. Two molecules of sodium azide make two sodium atoms and three nitrogen molecules. About 130 grams of sodium azide fills a 67 litre bag.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "inflate",
+      "type": "cartoon",
+      "seconds": 8.39,
+      "art": "airbag",
+      "variant": "inflate",
+      "kicker": "INFLATION TIME",
+      "headline": {
+        "text": "33 MS DRIVER",
+        "highlight": "33 MS",
+        "size": 100
+      },
+      "voice": "The reaction is fast. The gas expands and the bag bursts out. The whole inflation takes about 33 milliseconds for the driver and 50 for the passenger.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "hot",
+      "type": "cartoon",
+      "seconds": 7.62,
+      "art": "airbag",
+      "variant": "hot",
+      "kicker": "HOT GAS",
+      "headline": {
+        "text": "700 C CHAMBER",
+        "highlight": "700 C",
+        "size": 100
+      },
+      "voice": "The inflator chamber can reach about 700 degrees Celsius. A filter cools the gas before it reaches the bag. The bag surface stays below about 80 degrees.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "gforce",
+      "type": "cartoon",
+      "seconds": 6.72,
+      "art": "airbag",
+      "variant": "gforce",
+      "kicker": "PHONE VS PERSON",
+      "headline": {
+        "text": "LAUNCHED ACROSS THE CAR",
+        "highlight": "LAUNCHED",
+        "size": 100
+      },
+      "voice": "The bag spreads the force over a larger area and a longer time. For a phone, the bag would launch it across the car. A phone is not a person.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 5.43,
+      "art": "airbag",
+      "variant": "math",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A CASE",
+        "highlight": "CASE",
+        "size": 100
+      },
+      "voice": "So the airbag would protect your phone from hitting the dash. Then it would throw it through the window. Use a case. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

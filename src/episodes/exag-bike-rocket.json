@@ -1,0 +1,272 @@
+{
+  "slug": "exag-bike-rocket",
+  "title": "Pumping a Bike Tire With a Rocket Engine",
+  "topic": "Rocket turbopump pressures vs bike tire pressure",
+  "episodeNumber": 29,
+  "category": "exaggerated",
+  "hookStyle": "comparison",
+  "hookType": "comparison",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "13:20",
+  "accent": "#38E1FF",
+  "accent2": "#B388FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 8.06,
+      "art": "bikerocket",
+      "variant": "bike",
+      "kicker": "COMPARISON",
+      "headline": {
+        "text": "7 BAR VS 501 BAR",
+        "highlight": "501 BAR",
+        "size": 100
+      },
+      "voice": "Your bike tire holds 7 bar. The RS-25 oxygen pump pushes 501 bar. That is over 7,000 psi. Can a rocket pump your tire?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "RS-25 OXYGEN PUMP",
+        "value": 501,
+        "display": "501",
+        "label": "BAR",
+        "note": "about 7,270 psi"
+      }
+    },
+    {
+      "id": "bike",
+      "type": "cartoon",
+      "seconds": 7.13,
+      "art": "bikerocket",
+      "variant": "bike",
+      "kicker": "BIKE TIRE",
+      "headline": {
+        "text": "80-110 PSI",
+        "highlight": "80-110 PSI",
+        "size": 100
+      },
+      "voice": "Bike tires hold 80 to 110 psi, or about 6 to 8 bar. That is a small pressure. A floor pump does the job in a minute.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "pump",
+      "type": "cartoon",
+      "seconds": 9.14,
+      "art": "bikerocket",
+      "variant": "pump",
+      "kicker": "RS-25 TURBOPUMP",
+      "headline": {
+        "text": "433 BAR",
+        "highlight": "433 BAR",
+        "size": 100
+      },
+      "voice": "The RS-25 engine had a hydrogen turbopump discharging at 433 bar. The oxygen pump reached 501 bar. That is over 7,000 psi.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "pressure",
+      "type": "cartoon",
+      "seconds": 8.84,
+      "art": "bikerocket",
+      "variant": "pressure",
+      "kicker": "POWER",
+      "headline": {
+        "text": "53 MEGAWATTS",
+        "highlight": "53 MEGAWATTS",
+        "size": 100
+      },
+      "voice": "The RS-25 turbopump produced about 53 megawatts. It moved around 514 kilograms of propellant per second. That is a power plant in a rocket.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "turbopump",
+      "type": "cartoon",
+      "seconds": 7.48,
+      "art": "bikerocket",
+      "variant": "turbopump",
+      "kicker": "HOW IT SPINS",
+      "headline": {
+        "text": "TENS OF THOUSANDS OF RPM",
+        "highlight": "RPM",
+        "size": 100
+      },
+      "voice": "A turbopump spins at tens of thousands of revolutions per minute. It burns fuel to drive a turbine. Then the turbine spins the pump. It is not gentle.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "tire",
+      "type": "cartoon",
+      "seconds": 6.95,
+      "art": "bikerocket",
+      "variant": "tire",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "TIRE BURSTS",
+        "highlight": "BURSTS",
+        "size": 100
+      },
+      "voice": "A bike tire is not built for thousands of psi. It would burst long before the rocket pump reached full pressure. You need a regulator and a gauge.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 8.23,
+      "art": "bikerocket",
+      "variant": "math",
+      "kicker": "EVEN A SMALLER ENGINE",
+      "headline": {
+        "text": "97 BAR",
+        "highlight": "97 BAR",
+        "size": 100
+      },
+      "voice": "Even a smaller engine, like Merlin 1D, runs at about 97 bar chamber pressure. That is still 1,400 psi. Your tire needs 7 bar.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "type": "cartoon",
+      "seconds": 5.27,
+      "art": "bikerocket",
+      "variant": "real",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A FLOOR PUMP",
+        "highlight": "FLOOR PUMP",
+        "size": 100
+      },
+      "voice": "So the rocket can pump your tire, briefly. Then the tire explodes. Use a floor pump. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

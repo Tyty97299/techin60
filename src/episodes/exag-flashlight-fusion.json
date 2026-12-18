@@ -1,0 +1,272 @@
+{
+  "slug": "exag-flashlight-fusion",
+  "title": "Running Your Phone Flashlight on a Fusion Reactor",
+  "topic": "NIF fusion net gain, laser energy, and what it could power",
+  "episodeNumber": 30,
+  "category": "exaggerated",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.3,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "14:24",
+  "accent": "#FFD34D",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+50%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 9.58,
+      "art": "fusion",
+      "variant": "reactor",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "478 YEARS OF LIGHT",
+        "highlight": "478 YEARS",
+        "size": 100
+      },
+      "voice": "One fusion shot could run your phone flashlight for 478 years. In 2022, a fusion reactor released 3.15 megajoules from 2.05 megajoules of laser energy.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "NIF, APRIL 2025",
+        "value": 8.6,
+        "display": "8.6",
+        "label": "MEGAJOULES",
+        "note": "from 2.08 MJ of laser energy, gain 4.13"
+      }
+    },
+    {
+      "id": "reactor",
+      "type": "cartoon",
+      "seconds": 7.18,
+      "art": "fusion",
+      "variant": "reactor",
+      "kicker": "HOW NIF WORKS",
+      "headline": {
+        "text": "192 LASERS",
+        "highlight": "192 LASERS",
+        "size": 100
+      },
+      "voice": "The National Ignition Facility fired 192 lasers at a fuel capsule. The target reached over 100 million degrees. Fusion began.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "shot",
+      "type": "cartoon",
+      "seconds": 6.99,
+      "art": "fusion",
+      "variant": "shot",
+      "kicker": "NET GAIN",
+      "headline": {
+        "text": "3.15 MJ FROM 2.05 MJ",
+        "highlight": "3.15 MJ",
+        "size": 100
+      },
+      "voice": "In 2025, NIF reached 8.6 megajoules from 2.08 megajoules of laser energy. That is a gain of 4.13.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "gain",
+      "type": "cartoon",
+      "seconds": 6.62,
+      "art": "fusion",
+      "variant": "gain",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "LASER ENERGY, NOT WALL PLUG",
+        "highlight": "NOT WALL PLUG",
+        "size": 100
+      },
+      "voice": "But that gain counts laser energy, not wall-plug electricity. The lasers are inefficient. The facility draws more power than it makes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "temp",
+      "type": "cartoon",
+      "seconds": 6.79,
+      "art": "fusion",
+      "variant": "temp",
+      "kicker": "STAR POWER",
+      "headline": {
+        "text": "100 MILLION C",
+        "highlight": "100 MILLION C",
+        "size": 100
+      },
+      "voice": "Fusion powers the Sun. Hydrogen nuclei fuse into helium and release energy. On Earth, we need extreme heat and pressure.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "led",
+      "type": "cartoon",
+      "seconds": 9.97,
+      "art": "fusion",
+      "variant": "led",
+      "kicker": "PHONE FLASHLIGHT",
+      "headline": {
+        "text": "0.1-0.5 WATTS",
+        "highlight": "0.5 WATTS",
+        "size": 100
+      },
+      "voice": "A phone flashlight LED uses about 0.1 to 0.5 watts. At 0.5 watts, 3.15 megajoules runs it for 1.75 million hours. That is 200 years.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 7.89,
+      "art": "fusion",
+      "variant": "math",
+      "kicker": "THE MATH",
+      "headline": {
+        "text": "1.75 MILLION HOURS",
+        "highlight": "1.75 MILLION",
+        "size": 100
+      },
+      "voice": "At 8.6 megajoules, it is about 478 years. But the reactor cannot run continuously. NIF fires a few shots a day, not a steady current.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 6.08,
+      "art": "fusion",
+      "variant": "grid",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "AN EXPERIMENT, NOT A BATTERY",
+        "highlight": "EXPERIMENT",
+        "size": 100
+      },
+      "voice": "So fusion could power your flashlight for centuries, if you could plug in. Today, it is an experiment, not a battery. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 3.9,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}
