@@ -1,0 +1,704 @@
+{
+  "slug": "exag-cheap-charger",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/exag-cheap-charger/hook.mp3",
+      "voice": "You bought a two dollar charger. Tonight, it burns down your whole street.",
+      "duration": 4.2,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.081,
+          "end": 0.15
+        },
+        {
+          "text": "bought",
+          "start": 0.15,
+          "end": 0.347
+        },
+        {
+          "text": "a",
+          "start": 0.347,
+          "end": 0.405
+        },
+        {
+          "text": "two",
+          "start": 0.405,
+          "end": 0.694
+        },
+        {
+          "text": "dollar",
+          "start": 0.706,
+          "end": 0.984
+        },
+        {
+          "text": "charger.",
+          "start": 0.984,
+          "end": 1.47
+        },
+        {
+          "text": "Tonight,",
+          "start": 1.84,
+          "end": 2.199
+        },
+        {
+          "text": "it",
+          "start": 2.442,
+          "end": 2.535
+        },
+        {
+          "text": "burns",
+          "start": 2.535,
+          "end": 2.824
+        },
+        {
+          "text": "down",
+          "start": 2.836,
+          "end": 3.079
+        },
+        {
+          "text": "your",
+          "start": 3.079,
+          "end": 3.171
+        },
+        {
+          "text": "whole",
+          "start": 3.183,
+          "end": 3.426
+        },
+        {
+          "text": "street.",
+          "start": 3.426,
+          "end": 3.866
+        }
+      ]
+    },
+    "escalate-fire": {
+      "audio": "audio/exag-cheap-charger/escalate-fire.mp3",
+      "voice": "One cheap charger, one hot night. First the window, then grandpa's shed.",
+      "duration": 4.512,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.093,
+          "end": 0.22
+        },
+        {
+          "text": "cheap",
+          "start": 0.22,
+          "end": 0.417
+        },
+        {
+          "text": "charger,",
+          "start": 0.417,
+          "end": 0.822
+        },
+        {
+          "text": "one",
+          "start": 0.845,
+          "end": 1.019
+        },
+        {
+          "text": "hot",
+          "start": 1.03,
+          "end": 1.25
+        },
+        {
+          "text": "night.",
+          "start": 1.262,
+          "end": 1.609
+        },
+        {
+          "text": "First",
+          "start": 2.014,
+          "end": 2.211
+        },
+        {
+          "text": "the",
+          "start": 2.211,
+          "end": 2.292
+        },
+        {
+          "text": "window,",
+          "start": 2.292,
+          "end": 2.72
+        },
+        {
+          "text": "then",
+          "start": 2.975,
+          "end": 3.113
+        },
+        {
+          "text": "grandpa's",
+          "start": 3.113,
+          "end": 3.738
+        },
+        {
+          "text": "shed.",
+          "start": 3.738,
+          "end": 4.155
+        }
+      ]
+    },
+    "pixel-explosion": {
+      "audio": "audio/exag-cheap-charger/pixel-explosion.mp3",
+      "voice": "Two dollars. One USB port. Total neighborhood removal. Clean burn guaranteed.",
+      "duration": 5.568,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.093,
+          "end": 0.22
+        },
+        {
+          "text": "dollars.",
+          "start": 0.22,
+          "end": 0.764
+        },
+        {
+          "text": "One",
+          "start": 1.146,
+          "end": 1.319
+        },
+        {
+          "text": "USB",
+          "start": 1.319,
+          "end": 1.748
+        },
+        {
+          "text": "port.",
+          "start": 1.759,
+          "end": 2.141
+        },
+        {
+          "text": "Total",
+          "start": 2.523,
+          "end": 2.812
+        },
+        {
+          "text": "neighborhood",
+          "start": 2.812,
+          "end": 3.287
+        },
+        {
+          "text": "removal.",
+          "start": 3.287,
+          "end": 3.819
+        },
+        {
+          "text": "Clean",
+          "start": 4.178,
+          "end": 4.41
+        },
+        {
+          "text": "burn",
+          "start": 4.41,
+          "end": 4.653
+        },
+        {
+          "text": "guaranteed.",
+          "start": 4.653,
+          "end": 5.231
+        }
+      ]
+    },
+    "deadpan-deal": {
+      "audio": "audio/exag-cheap-charger/deadpan-deal.mp3",
+      "voice": "No safety marks. No fuse. No problem. Your house was getting old anyway.",
+      "duration": 5.088,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.093,
+          "end": 0.266
+        },
+        {
+          "text": "safety",
+          "start": 0.266,
+          "end": 0.625
+        },
+        {
+          "text": "marks.",
+          "start": 0.637,
+          "end": 1.134
+        },
+        {
+          "text": "No",
+          "start": 1.493,
+          "end": 1.632
+        },
+        {
+          "text": "fuse.",
+          "start": 1.643,
+          "end": 2.118
+        },
+        {
+          "text": "No",
+          "start": 2.488,
+          "end": 2.616
+        },
+        {
+          "text": "problem.",
+          "start": 2.616,
+          "end": 3.044
+        },
+        {
+          "text": "Your",
+          "start": 3.426,
+          "end": 3.518
+        },
+        {
+          "text": "house",
+          "start": 3.53,
+          "end": 3.808
+        },
+        {
+          "text": "was",
+          "start": 3.819,
+          "end": 3.924
+        },
+        {
+          "text": "getting",
+          "start": 3.935,
+          "end": 4.143
+        },
+        {
+          "text": "old",
+          "start": 4.144,
+          "end": 4.306
+        },
+        {
+          "text": "anyway.",
+          "start": 4.306,
+          "end": 4.745
+        }
+      ]
+    },
+    "guarantee": {
+      "audio": "audio/exag-cheap-charger/guarantee.mp3",
+      "voice": "Clean burn guaranteed. That is what the box would say.",
+      "duration": 2.928,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Clean",
+          "start": 0.093,
+          "end": 0.336
+        },
+        {
+          "text": "burn",
+          "start": 0.336,
+          "end": 0.567
+        },
+        {
+          "text": "guaranteed.",
+          "start": 0.567,
+          "end": 1.146
+        },
+        {
+          "text": "That",
+          "start": 1.516,
+          "end": 1.586
+        },
+        {
+          "text": "is",
+          "start": 1.586,
+          "end": 1.667
+        },
+        {
+          "text": "what",
+          "start": 1.678,
+          "end": 1.759
+        },
+        {
+          "text": "the",
+          "start": 1.759,
+          "end": 1.817
+        },
+        {
+          "text": "box",
+          "start": 1.829,
+          "end": 2.13
+        },
+        {
+          "text": "would",
+          "start": 2.13,
+          "end": 2.222
+        },
+        {
+          "text": "say.",
+          "start": 2.234,
+          "end": 2.593
+        }
+      ]
+    },
+    "real-risk": {
+      "audio": "audio/exag-cheap-charger/real-risk.mp3",
+      "voice": "Here is the truth. A cheap charger can skip the fuse and the safety tests. It can catch fire.",
+      "duration": 6.144,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.104,
+          "end": 0.289
+        },
+        {
+          "text": "is",
+          "start": 0.567,
+          "end": 0.671
+        },
+        {
+          "text": "the",
+          "start": 0.671,
+          "end": 0.729
+        },
+        {
+          "text": "truth.",
+          "start": 0.729,
+          "end": 1.238
+        },
+        {
+          "text": "A",
+          "start": 1.597,
+          "end": 1.643
+        },
+        {
+          "text": "cheap",
+          "start": 1.643,
+          "end": 1.852
+        },
+        {
+          "text": "charger",
+          "start": 1.852,
+          "end": 2.245
+        },
+        {
+          "text": "can",
+          "start": 2.257,
+          "end": 2.361
+        },
+        {
+          "text": "skip",
+          "start": 2.361,
+          "end": 2.627
+        },
+        {
+          "text": "the",
+          "start": 2.627,
+          "end": 2.697
+        },
+        {
+          "text": "fuse",
+          "start": 2.697,
+          "end": 3.287
+        },
+        {
+          "text": "and",
+          "start": 3.484,
+          "end": 3.576
+        },
+        {
+          "text": "the",
+          "start": 3.576,
+          "end": 3.646
+        },
+        {
+          "text": "safety",
+          "start": 3.657,
+          "end": 4.028
+        },
+        {
+          "text": "tests.",
+          "start": 4.028,
+          "end": 4.537
+        },
+        {
+          "text": "It",
+          "start": 4.907,
+          "end": 4.965
+        },
+        {
+          "text": "can",
+          "start": 4.977,
+          "end": 5.069
+        },
+        {
+          "text": "catch",
+          "start": 5.069,
+          "end": 5.359
+        },
+        {
+          "text": "fire.",
+          "start": 5.359,
+          "end": 5.799
+        }
+      ]
+    },
+    "real-charger": {
+      "audio": "audio/exag-cheap-charger/real-charger.mp3",
+      "voice": "Good chargers limit the voltage to about five volts, and they must pass safety tests. Cheap ones may not.",
+      "duration": 6.192,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Good",
+          "start": 0.093,
+          "end": 0.289
+        },
+        {
+          "text": "chargers",
+          "start": 0.301,
+          "end": 0.729
+        },
+        {
+          "text": "limit",
+          "start": 0.729,
+          "end": 1.042
+        },
+        {
+          "text": "the",
+          "start": 1.042,
+          "end": 1.111
+        },
+        {
+          "text": "voltage",
+          "start": 1.111,
+          "end": 1.574
+        },
+        {
+          "text": "to",
+          "start": 1.586,
+          "end": 1.725
+        },
+        {
+          "text": "about",
+          "start": 1.725,
+          "end": 1.956
+        },
+        {
+          "text": "five",
+          "start": 1.968,
+          "end": 2.326
+        },
+        {
+          "text": "volts,",
+          "start": 2.338,
+          "end": 2.789
+        },
+        {
+          "text": "and",
+          "start": 3.032,
+          "end": 3.113
+        },
+        {
+          "text": "they",
+          "start": 3.125,
+          "end": 3.194
+        },
+        {
+          "text": "must",
+          "start": 3.206,
+          "end": 3.495
+        },
+        {
+          "text": "pass",
+          "start": 3.507,
+          "end": 3.831
+        },
+        {
+          "text": "safety",
+          "start": 3.831,
+          "end": 4.178
+        },
+        {
+          "text": "tests.",
+          "start": 4.178,
+          "end": 4.722
+        },
+        {
+          "text": "Cheap",
+          "start": 5.104,
+          "end": 5.255
+        },
+        {
+          "text": "ones",
+          "start": 5.266,
+          "end": 5.405
+        },
+        {
+          "text": "may",
+          "start": 5.417,
+          "end": 5.532
+        },
+        {
+          "text": "not.",
+          "start": 5.532,
+          "end": 5.845
+        }
+      ]
+    },
+    "advice": {
+      "audio": "audio/exag-cheap-charger/advice.mp3",
+      "voice": "So buy from a known brand, look for a safety mark, and never charge on a soft bed.",
+      "duration": 4.56,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.093,
+          "end": 0.231
+        },
+        {
+          "text": "buy",
+          "start": 0.232,
+          "end": 0.394
+        },
+        {
+          "text": "from",
+          "start": 0.405,
+          "end": 0.521
+        },
+        {
+          "text": "a",
+          "start": 0.521,
+          "end": 0.544
+        },
+        {
+          "text": "known",
+          "start": 0.544,
+          "end": 0.799
+        },
+        {
+          "text": "brand,",
+          "start": 0.799,
+          "end": 1.192
+        },
+        {
+          "text": "look",
+          "start": 1.458,
+          "end": 1.562
+        },
+        {
+          "text": "for",
+          "start": 1.562,
+          "end": 1.678
+        },
+        {
+          "text": "a",
+          "start": 1.678,
+          "end": 1.725
+        },
+        {
+          "text": "safety",
+          "start": 1.725,
+          "end": 2.095
+        },
+        {
+          "text": "mark,",
+          "start": 2.095,
+          "end": 2.477
+        },
+        {
+          "text": "and",
+          "start": 2.732,
+          "end": 2.859
+        },
+        {
+          "text": "never",
+          "start": 2.87,
+          "end": 3.102
+        },
+        {
+          "text": "charge",
+          "start": 3.113,
+          "end": 3.449
+        },
+        {
+          "text": "on",
+          "start": 3.449,
+          "end": 3.507
+        },
+        {
+          "text": "a",
+          "start": 3.518,
+          "end": 3.553
+        },
+        {
+          "text": "soft",
+          "start": 3.553,
+          "end": 3.935
+        },
+        {
+          "text": "bed.",
+          "start": 3.935,
+          "end": 4.224
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/exag-cheap-charger/endcard.mp3",
+      "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
+      "duration": 4.944,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.127,
+          "end": 0.405
+        },
+        {
+          "text": "Tech",
+          "start": 0.417,
+          "end": 0.648
+        },
+        {
+          "text": "in",
+          "start": 0.648,
+          "end": 0.741
+        },
+        {
+          "text": "60",
+          "start": 0.752,
+          "end": 1.319
+        },
+        {
+          "text": "for",
+          "start": 1.505,
+          "end": 1.667
+        },
+        {
+          "text": "more",
+          "start": 1.667,
+          "end": 2.06
+        },
+        {
+          "text": "real",
+          "start": 2.072,
+          "end": 2.407
+        },
+        {
+          "text": "tech",
+          "start": 2.419,
+          "end": 2.766
+        },
+        {
+          "text": "in",
+          "start": 3.183,
+          "end": 3.333
+        },
+        {
+          "text": "65 seconds",
+          "start": 3.333,
+          "end": 4.595
+        }
+      ]
+    }
+  }
+}

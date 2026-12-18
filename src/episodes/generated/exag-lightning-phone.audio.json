@@ -1,0 +1,709 @@
+{
+  "slug": "exag-lightning-phone",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/exag-lightning-phone/hook.mp3",
+      "voice": "Charging your phone with a lightning bolt. One strike. Full battery.",
+      "duration": 4.416,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Charging",
+          "start": 0.093,
+          "end": 0.417
+        },
+        {
+          "text": "your",
+          "start": 0.417,
+          "end": 0.521
+        },
+        {
+          "text": "phone",
+          "start": 0.521,
+          "end": 0.88
+        },
+        {
+          "text": "with",
+          "start": 1.018,
+          "end": 1.134
+        },
+        {
+          "text": "a",
+          "start": 1.134,
+          "end": 1.169
+        },
+        {
+          "text": "lightning",
+          "start": 1.169,
+          "end": 1.644
+        },
+        {
+          "text": "bolt.",
+          "start": 1.655,
+          "end": 2.002
+        },
+        {
+          "text": "One",
+          "start": 2.384,
+          "end": 2.569
+        },
+        {
+          "text": "strike.",
+          "start": 2.569,
+          "end": 2.986
+        },
+        {
+          "text": "Full",
+          "start": 3.449,
+          "end": 3.6
+        },
+        {
+          "text": "battery.",
+          "start": 3.6,
+          "end": 4.074
+        }
+      ]
+    },
+    "escalate-fast": {
+      "audio": "audio/exag-lightning-phone/escalate-fast.mp3",
+      "voice": "One bolt lasts about thirty microseconds. That is faster than any charger on Earth.",
+      "duration": 5.28,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.093,
+          "end": 0.289
+        },
+        {
+          "text": "bolt",
+          "start": 0.289,
+          "end": 0.544
+        },
+        {
+          "text": "lasts",
+          "start": 0.556,
+          "end": 0.914
+        },
+        {
+          "text": "about",
+          "start": 0.926,
+          "end": 1.192
+        },
+        {
+          "text": "thirty",
+          "start": 1.192,
+          "end": 1.516
+        },
+        {
+          "text": "microseconds.",
+          "start": 1.528,
+          "end": 2.5
+        },
+        {
+          "text": "That",
+          "start": 2.882,
+          "end": 2.963
+        },
+        {
+          "text": "is",
+          "start": 2.963,
+          "end": 3.056
+        },
+        {
+          "text": "faster",
+          "start": 3.067,
+          "end": 3.553
+        },
+        {
+          "text": "than",
+          "start": 3.553,
+          "end": 3.715
+        },
+        {
+          "text": "any",
+          "start": 3.831,
+          "end": 4.005
+        },
+        {
+          "text": "charger",
+          "start": 4.016,
+          "end": 4.444
+        },
+        {
+          "text": "on",
+          "start": 4.444,
+          "end": 4.56
+        },
+        {
+          "text": "Earth.",
+          "start": 4.56,
+          "end": 4.919
+        }
+      ]
+    },
+    "escalate-energy": {
+      "audio": "audio/exag-lightning-phone/escalate-energy.mp3",
+      "voice": "One strike carries about one billion joules. Your phone needs about sixty nine thousand.",
+      "duration": 5.448,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.093,
+          "end": 0.243
+        },
+        {
+          "text": "strike",
+          "start": 0.255,
+          "end": 0.532
+        },
+        {
+          "text": "carries",
+          "start": 0.544,
+          "end": 0.914
+        },
+        {
+          "text": "about",
+          "start": 0.914,
+          "end": 1.238
+        },
+        {
+          "text": "one",
+          "start": 1.25,
+          "end": 1.597
+        },
+        {
+          "text": "billion",
+          "start": 1.655,
+          "end": 1.991
+        },
+        {
+          "text": "joules.",
+          "start": 2.002,
+          "end": 2.604
+        },
+        {
+          "text": "Your",
+          "start": 2.975,
+          "end": 3.056
+        },
+        {
+          "text": "phone",
+          "start": 3.056,
+          "end": 3.368
+        },
+        {
+          "text": "needs",
+          "start": 3.611,
+          "end": 3.796
+        },
+        {
+          "text": "about",
+          "start": 3.796,
+          "end": 4.016
+        },
+        {
+          "text": "sixty",
+          "start": 4.028,
+          "end": 4.375
+        },
+        {
+          "text": "nine",
+          "start": 4.375,
+          "end": 4.63
+        },
+        {
+          "text": "thousand.",
+          "start": 4.63,
+          "end": 5.104
+        }
+      ]
+    },
+    "guarantee": {
+      "audio": "audio/exag-lightning-phone/guarantee.mp3",
+      "voice": "No cable. No plug. No problem. Storm charged, guaranteed.",
+      "duration": 4.488,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.093,
+          "end": 0.243
+        },
+        {
+          "text": "cable.",
+          "start": 0.243,
+          "end": 0.625
+        },
+        {
+          "text": "No",
+          "start": 0.984,
+          "end": 1.111
+        },
+        {
+          "text": "plug.",
+          "start": 1.123,
+          "end": 1.47
+        },
+        {
+          "text": "No",
+          "start": 1.829,
+          "end": 1.956
+        },
+        {
+          "text": "problem.",
+          "start": 1.956,
+          "end": 2.396
+        },
+        {
+          "text": "Storm",
+          "start": 2.766,
+          "end": 3.079
+        },
+        {
+          "text": "charged,",
+          "start": 3.079,
+          "end": 3.565
+        },
+        {
+          "text": "guaranteed.",
+          "start": 3.576,
+          "end": 4.144
+        }
+      ]
+    },
+    "real-bolt": {
+      "audio": "audio/exag-lightning-phone/real-bolt.mp3",
+      "voice": "Here is the truth. A lightning bolt can carry about thirty thousand amps at a hundred million volts.",
+      "duration": 6.048,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.104,
+          "end": 0.289
+        },
+        {
+          "text": "is",
+          "start": 0.59,
+          "end": 0.683
+        },
+        {
+          "text": "the",
+          "start": 0.694,
+          "end": 0.752
+        },
+        {
+          "text": "truth.",
+          "start": 0.764,
+          "end": 1.262
+        },
+        {
+          "text": "A",
+          "start": 1.632,
+          "end": 1.678
+        },
+        {
+          "text": "lightning",
+          "start": 1.678,
+          "end": 2.025
+        },
+        {
+          "text": "bolt",
+          "start": 2.025,
+          "end": 2.338
+        },
+        {
+          "text": "can",
+          "start": 2.442,
+          "end": 2.593
+        },
+        {
+          "text": "carry",
+          "start": 2.593,
+          "end": 2.893
+        },
+        {
+          "text": "about",
+          "start": 2.893,
+          "end": 3.16
+        },
+        {
+          "text": "thirty",
+          "start": 3.171,
+          "end": 3.518
+        },
+        {
+          "text": "thousand",
+          "start": 3.518,
+          "end": 3.912
+        },
+        {
+          "text": "amps",
+          "start": 3.924,
+          "end": 4.306
+        },
+        {
+          "text": "at",
+          "start": 4.421,
+          "end": 4.502
+        },
+        {
+          "text": "a",
+          "start": 4.502,
+          "end": 4.525
+        },
+        {
+          "text": "hundred",
+          "start": 4.537,
+          "end": 4.896
+        },
+        {
+          "text": "million",
+          "start": 4.896,
+          "end": 5.22
+        },
+        {
+          "text": "volts.",
+          "start": 5.22,
+          "end": 5.706
+        }
+      ]
+    },
+    "real-why": {
+      "audio": "audio/exag-lightning-phone/real-why.mp3",
+      "voice": "Your phone needs steady low voltage. A lightning bolt dumps huge energy in a tiny moment. It would fry it.",
+      "duration": 7.176,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.093,
+          "end": 0.185
+        },
+        {
+          "text": "phone",
+          "start": 0.185,
+          "end": 0.521
+        },
+        {
+          "text": "needs",
+          "start": 0.532,
+          "end": 0.775
+        },
+        {
+          "text": "steady",
+          "start": 0.868,
+          "end": 1.146
+        },
+        {
+          "text": "low",
+          "start": 1.146,
+          "end": 1.4
+        },
+        {
+          "text": "voltage.",
+          "start": 1.412,
+          "end": 2.037
+        },
+        {
+          "text": "A",
+          "start": 2.384,
+          "end": 2.431
+        },
+        {
+          "text": "lightning",
+          "start": 2.442,
+          "end": 2.824
+        },
+        {
+          "text": "bolt",
+          "start": 2.836,
+          "end": 3.241
+        },
+        {
+          "text": "dumps",
+          "start": 3.287,
+          "end": 3.681
+        },
+        {
+          "text": "huge",
+          "start": 3.75,
+          "end": 4.282
+        },
+        {
+          "text": "energy",
+          "start": 4.398,
+          "end": 4.896
+        },
+        {
+          "text": "in",
+          "start": 4.907,
+          "end": 5.012
+        },
+        {
+          "text": "a",
+          "start": 5.012,
+          "end": 5.058
+        },
+        {
+          "text": "tiny",
+          "start": 5.058,
+          "end": 5.37
+        },
+        {
+          "text": "moment.",
+          "start": 5.37,
+          "end": 5.787
+        },
+        {
+          "text": "It",
+          "start": 6.169,
+          "end": 6.227
+        },
+        {
+          "text": "would",
+          "start": 6.227,
+          "end": 6.319
+        },
+        {
+          "text": "fry",
+          "start": 6.331,
+          "end": 6.655
+        },
+        {
+          "text": "it.",
+          "start": 6.667,
+          "end": 6.829
+        }
+      ]
+    },
+    "real-fast-charge": {
+      "audio": "audio/exag-lightning-phone/real-fast-charge.mp3",
+      "voice": "Real fast chargers push about twenty to sixty five watts, safely, in about half an hour.",
+      "duration": 5.52,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Real",
+          "start": 0.081,
+          "end": 0.266
+        },
+        {
+          "text": "fast",
+          "start": 0.278,
+          "end": 0.544
+        },
+        {
+          "text": "chargers",
+          "start": 0.544,
+          "end": 0.949
+        },
+        {
+          "text": "push",
+          "start": 0.949,
+          "end": 1.204
+        },
+        {
+          "text": "about",
+          "start": 1.204,
+          "end": 1.447
+        },
+        {
+          "text": "twenty",
+          "start": 1.447,
+          "end": 1.713
+        },
+        {
+          "text": "to",
+          "start": 1.713,
+          "end": 1.771
+        },
+        {
+          "text": "sixty",
+          "start": 1.782,
+          "end": 2.141
+        },
+        {
+          "text": "five",
+          "start": 2.141,
+          "end": 2.488
+        },
+        {
+          "text": "watts,",
+          "start": 2.488,
+          "end": 3.021
+        },
+        {
+          "text": "safely,",
+          "start": 3.218,
+          "end": 3.796
+        },
+        {
+          "text": "in",
+          "start": 4.016,
+          "end": 4.109
+        },
+        {
+          "text": "about",
+          "start": 4.12,
+          "end": 4.363
+        },
+        {
+          "text": "half",
+          "start": 4.375,
+          "end": 4.711
+        },
+        {
+          "text": "an",
+          "start": 4.722,
+          "end": 4.792
+        },
+        {
+          "text": "hour.",
+          "start": 4.803,
+          "end": 5.174
+        }
+      ]
+    },
+    "advice": {
+      "audio": "audio/exag-lightning-phone/advice.mp3",
+      "voice": "Charge smart. Use a certified charger and keep it away from water and heat.",
+      "duration": 4.584,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Charge",
+          "start": 0.093,
+          "end": 0.336
+        },
+        {
+          "text": "smart.",
+          "start": 0.347,
+          "end": 0.729
+        },
+        {
+          "text": "Use",
+          "start": 1.1,
+          "end": 1.238
+        },
+        {
+          "text": "a",
+          "start": 1.238,
+          "end": 1.296
+        },
+        {
+          "text": "certified",
+          "start": 1.296,
+          "end": 1.852
+        },
+        {
+          "text": "charger",
+          "start": 1.863,
+          "end": 2.326
+        },
+        {
+          "text": "and",
+          "start": 2.546,
+          "end": 2.616
+        },
+        {
+          "text": "keep",
+          "start": 2.616,
+          "end": 2.812
+        },
+        {
+          "text": "it",
+          "start": 2.812,
+          "end": 2.87
+        },
+        {
+          "text": "away",
+          "start": 2.87,
+          "end": 3.183
+        },
+        {
+          "text": "from",
+          "start": 3.194,
+          "end": 3.403
+        },
+        {
+          "text": "water",
+          "start": 3.403,
+          "end": 3.715
+        },
+        {
+          "text": "and",
+          "start": 3.715,
+          "end": 3.785
+        },
+        {
+          "text": "heat.",
+          "start": 3.785,
+          "end": 4.236
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/exag-lightning-phone/endcard.mp3",
+      "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
+      "duration": 4.944,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.127,
+          "end": 0.405
+        },
+        {
+          "text": "Tech",
+          "start": 0.417,
+          "end": 0.648
+        },
+        {
+          "text": "in",
+          "start": 0.648,
+          "end": 0.741
+        },
+        {
+          "text": "60",
+          "start": 0.752,
+          "end": 1.319
+        },
+        {
+          "text": "for",
+          "start": 1.505,
+          "end": 1.667
+        },
+        {
+          "text": "more",
+          "start": 1.667,
+          "end": 2.06
+        },
+        {
+          "text": "real",
+          "start": 2.072,
+          "end": 2.407
+        },
+        {
+          "text": "tech",
+          "start": 2.419,
+          "end": 2.766
+        },
+        {
+          "text": "in",
+          "start": 3.183,
+          "end": 3.333
+        },
+        {
+          "text": "65 seconds",
+          "start": 3.333,
+          "end": 4.595
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "slug": "explainer-wifi-radio",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/explainer-wifi-radio/hook.mp3",
+      "voice": "Your Wi-Fi is invisible radio. Here is how data rides it across the room.",
+      "duration": 5.376,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.093,
+          "end": 0.255
+        },
+        {
+          "text": "Wi-Fi",
+          "start": 0.255,
+          "end": 0.856
+        },
+        {
+          "text": "is",
+          "start": 0.926,
+          "end": 1.076
+        },
+        {
+          "text": "invisible",
+          "start": 1.088,
+          "end": 1.586
+        },
+        {
+          "text": "radio.",
+          "start": 1.586,
+          "end": 2.049
+        },
+        {
+          "text": "Here",
+          "start": 2.431,
+          "end": 2.65
+        },
+        {
+          "text": "is",
+          "start": 2.951,
+          "end": 3.044
+        },
+        {
+          "text": "how",
+          "start": 3.044,
+          "end": 3.241
+        },
+        {
+          "text": "data",
+          "start": 3.322,
+          "end": 3.819
+        },
+        {
+          "text": "rides",
+          "start": 4.062,
+          "end": 4.294
+        },
+        {
+          "text": "it",
+          "start": 4.294,
+          "end": 4.352
+        },
+        {
+          "text": "across",
+          "start": 4.352,
+          "end": 4.676
+        },
+        {
+          "text": "the",
+          "start": 4.676,
+          "end": 4.734
+        },
+        {
+          "text": "room.",
+          "start": 4.745,
+          "end": 5.023
+        }
+      ]
+    },
+    "router-to-phone": {
+      "audio": "audio/explainer-wifi-radio/router-to-phone.mp3",
+      "voice": "Your router turns data into radio. Your phone catches it and turns it back into data.",
+      "duration": 5.544,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.093,
+          "end": 0.278
+        },
+        {
+          "text": "router",
+          "start": 0.289,
+          "end": 0.683
+        },
+        {
+          "text": "turns",
+          "start": 0.764,
+          "end": 1.111
+        },
+        {
+          "text": "data",
+          "start": 1.123,
+          "end": 1.539
+        },
+        {
+          "text": "into",
+          "start": 1.736,
+          "end": 1.91
+        },
+        {
+          "text": "radio.",
+          "start": 1.91,
+          "end": 2.396
+        },
+        {
+          "text": "Your",
+          "start": 2.778,
+          "end": 2.87
+        },
+        {
+          "text": "phone",
+          "start": 2.87,
+          "end": 3.16
+        },
+        {
+          "text": "catches",
+          "start": 3.171,
+          "end": 3.623
+        },
+        {
+          "text": "it",
+          "start": 3.623,
+          "end": 3.75
+        },
+        {
+          "text": "and",
+          "start": 3.97,
+          "end": 4.062
+        },
+        {
+          "text": "turns",
+          "start": 4.074,
+          "end": 4.317
+        },
+        {
+          "text": "it",
+          "start": 4.317,
+          "end": 4.398
+        },
+        {
+          "text": "back",
+          "start": 4.398,
+          "end": 4.63
+        },
+        {
+          "text": "into",
+          "start": 4.641,
+          "end": 4.757
+        },
+        {
+          "text": "data.",
+          "start": 4.757,
+          "end": 5.197
+        }
+      ]
+    },
+    "wave-bits": {
+      "audio": "audio/explainer-wifi-radio/wave-bits.mp3",
+      "voice": "Wi-Fi changes the wave to carry bits. Flip the wave for a one, keep it for a zero.",
+      "duration": 5.88,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Wi-Fi",
+          "start": 0.093,
+          "end": 0.59
+        },
+        {
+          "text": "changes",
+          "start": 0.602,
+          "end": 1.065
+        },
+        {
+          "text": "the",
+          "start": 1.065,
+          "end": 1.146
+        },
+        {
+          "text": "wave",
+          "start": 1.146,
+          "end": 1.609
+        },
+        {
+          "text": "to",
+          "start": 1.736,
+          "end": 1.829
+        },
+        {
+          "text": "carry",
+          "start": 1.829,
+          "end": 2.141
+        },
+        {
+          "text": "bits.",
+          "start": 2.153,
+          "end": 2.627
+        },
+        {
+          "text": "Flip",
+          "start": 3.044,
+          "end": 3.252
+        },
+        {
+          "text": "the",
+          "start": 3.264,
+          "end": 3.38
+        },
+        {
+          "text": "wave",
+          "start": 3.38,
+          "end": 3.762
+        },
+        {
+          "text": "for",
+          "start": 3.762,
+          "end": 3.947
+        },
+        {
+          "text": "a",
+          "start": 3.947,
+          "end": 4.005
+        },
+        {
+          "text": "one,",
+          "start": 4.005,
+          "end": 4.329
+        },
+        {
+          "text": "keep",
+          "start": 4.688,
+          "end": 4.873
+        },
+        {
+          "text": "it",
+          "start": 4.873,
+          "end": 4.931
+        },
+        {
+          "text": "for",
+          "start": 4.931,
+          "end": 5.069
+        },
+        {
+          "text": "a",
+          "start": 5.069,
+          "end": 5.093
+        },
+        {
+          "text": "zero.",
+          "start": 5.093,
+          "end": 5.532
+        }
+      ]
+    },
+    "two-bands": {
+      "audio": "audio/explainer-wifi-radio/two-bands.mp3",
+      "voice": "Most Wi-Fi uses two bands. Two point four gigahertz travels far. Five gigahertz is faster, but has shorter range.",
+      "duration": 8.16,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Most",
+          "start": 0.093,
+          "end": 0.324
+        },
+        {
+          "text": "Wi-Fi",
+          "start": 0.336,
+          "end": 0.787
+        },
+        {
+          "text": "uses",
+          "start": 0.787,
+          "end": 1.204
+        },
+        {
+          "text": "two",
+          "start": 1.204,
+          "end": 1.377
+        },
+        {
+          "text": "bands.",
+          "start": 1.377,
+          "end": 1.944
+        },
+        {
+          "text": "Two",
+          "start": 2.326,
+          "end": 2.454
+        },
+        {
+          "text": "point",
+          "start": 2.454,
+          "end": 2.697
+        },
+        {
+          "text": "four",
+          "start": 2.708,
+          "end": 3.056
+        },
+        {
+          "text": "gigahertz",
+          "start": 3.067,
+          "end": 3.542
+        },
+        {
+          "text": "travels",
+          "start": 3.542,
+          "end": 3.958
+        },
+        {
+          "text": "far.",
+          "start": 3.958,
+          "end": 4.363
+        },
+        {
+          "text": "Five",
+          "start": 4.815,
+          "end": 5.069
+        },
+        {
+          "text": "gigahertz",
+          "start": 5.069,
+          "end": 5.544
+        },
+        {
+          "text": "is",
+          "start": 5.602,
+          "end": 5.718
+        },
+        {
+          "text": "faster,",
+          "start": 5.729,
+          "end": 6.354
+        },
+        {
+          "text": "but",
+          "start": 6.725,
+          "end": 6.817
+        },
+        {
+          "text": "has",
+          "start": 6.817,
+          "end": 6.968
+        },
+        {
+          "text": "shorter",
+          "start": 6.968,
+          "end": 7.326
+        },
+        {
+          "text": "range.",
+          "start": 7.338,
+          "end": 7.824
+        }
+      ]
+    },
+    "wavelength": {
+      "audio": "audio/explainer-wifi-radio/wavelength.mp3",
+      "voice": "Two point four gigahertz waves are about twelve point five centimetres long. Water in walls absorbs some of that energy.",
+      "duration": 6.384,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.093,
+          "end": 0.208
+        },
+        {
+          "text": "point",
+          "start": 0.22,
+          "end": 0.44
+        },
+        {
+          "text": "four",
+          "start": 0.44,
+          "end": 0.694
+        },
+        {
+          "text": "gigahertz",
+          "start": 0.706,
+          "end": 1.088
+        },
+        {
+          "text": "waves",
+          "start": 1.088,
+          "end": 1.447
+        },
+        {
+          "text": "are",
+          "start": 1.458,
+          "end": 1.609
+        },
+        {
+          "text": "about",
+          "start": 1.609,
+          "end": 1.852
+        },
+        {
+          "text": "twelve",
+          "start": 1.852,
+          "end": 2.176
+        },
+        {
+          "text": "point",
+          "start": 2.188,
+          "end": 2.419
+        },
+        {
+          "text": "five",
+          "start": 2.419,
+          "end": 2.732
+        },
+        {
+          "text": "centimetres",
+          "start": 2.732,
+          "end": 3.206
+        },
+        {
+          "text": "long.",
+          "start": 3.206,
+          "end": 3.507
+        },
+        {
+          "text": "Water",
+          "start": 3.854,
+          "end": 4.143
+        },
+        {
+          "text": "in",
+          "start": 4.144,
+          "end": 4.259
+        },
+        {
+          "text": "walls",
+          "start": 4.259,
+          "end": 4.688
+        },
+        {
+          "text": "absorbs",
+          "start": 4.745,
+          "end": 5.278
+        },
+        {
+          "text": "some",
+          "start": 5.289,
+          "end": 5.428
+        },
+        {
+          "text": "of",
+          "start": 5.44,
+          "end": 5.486
+        },
+        {
+          "text": "that",
+          "start": 5.486,
+          "end": 5.66
+        },
+        {
+          "text": "energy.",
+          "start": 5.66,
+          "end": 6.042
+        }
+      ]
+    },
+    "walls": {
+      "audio": "audio/explainer-wifi-radio/walls.mp3",
+      "voice": "Walls, floors and distance all weaken the signal. So keep your router out in the open.",
+      "duration": 5.688,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Walls,",
+          "start": 0.093,
+          "end": 0.637
+        },
+        {
+          "text": "floors",
+          "start": 0.822,
+          "end": 1.308
+        },
+        {
+          "text": "and",
+          "start": 1.308,
+          "end": 1.389
+        },
+        {
+          "text": "distance",
+          "start": 1.4,
+          "end": 2.037
+        },
+        {
+          "text": "all",
+          "start": 2.188,
+          "end": 2.407
+        },
+        {
+          "text": "weaken",
+          "start": 2.419,
+          "end": 2.674
+        },
+        {
+          "text": "the",
+          "start": 2.674,
+          "end": 2.732
+        },
+        {
+          "text": "signal.",
+          "start": 2.732,
+          "end": 3.171
+        },
+        {
+          "text": "So",
+          "start": 3.542,
+          "end": 3.727
+        },
+        {
+          "text": "keep",
+          "start": 3.947,
+          "end": 4.109
+        },
+        {
+          "text": "your",
+          "start": 4.12,
+          "end": 4.294
+        },
+        {
+          "text": "router",
+          "start": 4.294,
+          "end": 4.653
+        },
+        {
+          "text": "out",
+          "start": 4.653,
+          "end": 4.85
+        },
+        {
+          "text": "in",
+          "start": 4.861,
+          "end": 4.931
+        },
+        {
+          "text": "the",
+          "start": 4.931,
+          "end": 5.023
+        },
+        {
+          "text": "open.",
+          "start": 5.023,
+          "end": 5.347
+        }
+      ]
+    },
+    "how-fast": {
+      "audio": "audio/explainer-wifi-radio/how-fast.mp3",
+      "voice": "Modern Wi-Fi can reach several gigabits per second on paper. In real homes, expect hundreds of megabits, which is plenty.",
+      "duration": 7.776,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Modern",
+          "start": 0.093,
+          "end": 0.359
+        },
+        {
+          "text": "Wi-Fi",
+          "start": 0.359,
+          "end": 0.891
+        },
+        {
+          "text": "can",
+          "start": 0.903,
+          "end": 1.076
+        },
+        {
+          "text": "reach",
+          "start": 1.076,
+          "end": 1.377
+        },
+        {
+          "text": "several",
+          "start": 1.493,
+          "end": 1.968
+        },
+        {
+          "text": "gigabits",
+          "start": 1.968,
+          "end": 2.407
+        },
+        {
+          "text": "per",
+          "start": 2.419,
+          "end": 2.604
+        },
+        {
+          "text": "second",
+          "start": 2.604,
+          "end": 2.975
+        },
+        {
+          "text": "on",
+          "start": 2.975,
+          "end": 3.102
+        },
+        {
+          "text": "paper.",
+          "start": 3.113,
+          "end": 3.6
+        },
+        {
+          "text": "In",
+          "start": 3.958,
+          "end": 4.109
+        },
+        {
+          "text": "real",
+          "start": 4.109,
+          "end": 4.329
+        },
+        {
+          "text": "homes,",
+          "start": 4.329,
+          "end": 4.884
+        },
+        {
+          "text": "expect",
+          "start": 5.035,
+          "end": 5.417
+        },
+        {
+          "text": "hundreds",
+          "start": 5.428,
+          "end": 5.891
+        },
+        {
+          "text": "of",
+          "start": 5.891,
+          "end": 5.949
+        },
+        {
+          "text": "megabits,",
+          "start": 5.961,
+          "end": 6.609
+        },
+        {
+          "text": "which",
+          "start": 6.748,
+          "end": 6.898
+        },
+        {
+          "text": "is",
+          "start": 6.898,
+          "end": 6.991
+        },
+        {
+          "text": "plenty.",
+          "start": 6.991,
+          "end": 7.431
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/explainer-wifi-radio/endcard.mp3",
+      "voice": "Follow Tech in 60 for more explainers like this one.",
+      "duration": 3.36,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.15,
+          "end": 0.359
+        },
+        {
+          "text": "Tech",
+          "start": 0.359,
+          "end": 0.579
+        },
+        {
+          "text": "in",
+          "start": 0.579,
+          "end": 0.671
+        },
+        {
+          "text": "60",
+          "start": 0.671,
+          "end": 1.343
+        },
+        {
+          "text": "for",
+          "start": 1.551,
+          "end": 1.713
+        },
+        {
+          "text": "more",
+          "start": 1.725,
+          "end": 1.968
+        },
+        {
+          "text": "explainers",
+          "start": 1.968,
+          "end": 2.465
+        },
+        {
+          "text": "like",
+          "start": 2.465,
+          "end": 2.604
+        },
+        {
+          "text": "this",
+          "start": 2.604,
+          "end": 2.766
+        },
+        {
+          "text": "one.",
+          "start": 2.778,
+          "end": 3.021
+        }
+      ]
+    }
+  }
+}

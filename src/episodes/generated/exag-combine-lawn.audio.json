@@ -1,0 +1,739 @@
+{
+  "slug": "exag-combine-lawn",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/exag-combine-lawn/hook.mp3",
+      "voice": "Mowing your lawn with a combine harvester. Thirteen point eight metres of cutting bar.",
+      "duration": 4.944,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Mowing",
+          "start": 0.093,
+          "end": 0.301
+        },
+        {
+          "text": "your",
+          "start": 0.301,
+          "end": 0.417
+        },
+        {
+          "text": "lawn",
+          "start": 0.417,
+          "end": 0.81
+        },
+        {
+          "text": "with",
+          "start": 1.042,
+          "end": 1.181
+        },
+        {
+          "text": "a",
+          "start": 1.181,
+          "end": 1.227
+        },
+        {
+          "text": "combine",
+          "start": 1.227,
+          "end": 1.597
+        },
+        {
+          "text": "harvester.",
+          "start": 1.597,
+          "end": 2.153
+        },
+        {
+          "text": "Thirteen",
+          "start": 2.581,
+          "end": 2.963
+        },
+        {
+          "text": "point",
+          "start": 2.963,
+          "end": 3.333
+        },
+        {
+          "text": "eight",
+          "start": 3.438,
+          "end": 3.634
+        },
+        {
+          "text": "metres",
+          "start": 3.646,
+          "end": 3.97
+        },
+        {
+          "text": "of",
+          "start": 3.97,
+          "end": 4.016
+        },
+        {
+          "text": "cutting",
+          "start": 4.016,
+          "end": 4.248
+        },
+        {
+          "text": "bar.",
+          "start": 4.248,
+          "end": 4.606
+        }
+      ]
+    },
+    "escalate-pass": {
+      "audio": "audio/exag-combine-lawn/escalate-pass.mp3",
+      "voice": "One pass and the grass is gone. Also the hedge, the fence, and the trampoline.",
+      "duration": 5.016,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.093,
+          "end": 0.336
+        },
+        {
+          "text": "pass",
+          "start": 0.347,
+          "end": 0.787
+        },
+        {
+          "text": "and",
+          "start": 0.799,
+          "end": 0.845
+        },
+        {
+          "text": "the",
+          "start": 0.845,
+          "end": 0.903
+        },
+        {
+          "text": "grass",
+          "start": 0.903,
+          "end": 1.285
+        },
+        {
+          "text": "is",
+          "start": 1.285,
+          "end": 1.366
+        },
+        {
+          "text": "gone.",
+          "start": 1.366,
+          "end": 1.655
+        },
+        {
+          "text": "Also",
+          "start": 2.037,
+          "end": 2.268
+        },
+        {
+          "text": "the",
+          "start": 2.268,
+          "end": 2.338
+        },
+        {
+          "text": "hedge,",
+          "start": 2.338,
+          "end": 2.859
+        },
+        {
+          "text": "the",
+          "start": 3.056,
+          "end": 3.148
+        },
+        {
+          "text": "fence,",
+          "start": 3.16,
+          "end": 3.785
+        },
+        {
+          "text": "and",
+          "start": 3.947,
+          "end": 4.028
+        },
+        {
+          "text": "the",
+          "start": 4.039,
+          "end": 4.097
+        },
+        {
+          "text": "trampoline.",
+          "start": 4.097,
+          "end": 4.687
+        }
+      ]
+    },
+    "real-mower": {
+      "audio": "audio/exag-combine-lawn/real-mower.mp3",
+      "voice": "A normal push mower cuts about half a metre in one go. Big difference.",
+      "duration": 4.728,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.058,
+          "end": 0.104
+        },
+        {
+          "text": "normal",
+          "start": 0.104,
+          "end": 0.509
+        },
+        {
+          "text": "push",
+          "start": 0.521,
+          "end": 0.787
+        },
+        {
+          "text": "mower",
+          "start": 0.787,
+          "end": 1.042
+        },
+        {
+          "text": "cuts",
+          "start": 1.042,
+          "end": 1.354
+        },
+        {
+          "text": "about",
+          "start": 1.366,
+          "end": 1.586
+        },
+        {
+          "text": "half",
+          "start": 1.597,
+          "end": 1.898
+        },
+        {
+          "text": "a",
+          "start": 1.898,
+          "end": 1.933
+        },
+        {
+          "text": "metre",
+          "start": 1.944,
+          "end": 2.407
+        },
+        {
+          "text": "in",
+          "start": 2.535,
+          "end": 2.674
+        },
+        {
+          "text": "one",
+          "start": 2.674,
+          "end": 2.928
+        },
+        {
+          "text": "go.",
+          "start": 2.928,
+          "end": 3.275
+        },
+        {
+          "text": "Big",
+          "start": 3.657,
+          "end": 3.819
+        },
+        {
+          "text": "difference.",
+          "start": 3.831,
+          "end": 4.398
+        }
+      ]
+    },
+    "guarantee": {
+      "audio": "audio/exag-combine-lawn/guarantee.mp3",
+      "voice": "Clean cut guaranteed. Grain tank included. Your neighbors will love it.",
+      "duration": 4.296,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Clean",
+          "start": 0.093,
+          "end": 0.336
+        },
+        {
+          "text": "cut",
+          "start": 0.336,
+          "end": 0.556
+        },
+        {
+          "text": "guaranteed.",
+          "start": 0.567,
+          "end": 1.146
+        },
+        {
+          "text": "Grain",
+          "start": 1.505,
+          "end": 1.829
+        },
+        {
+          "text": "tank",
+          "start": 1.829,
+          "end": 2.141
+        },
+        {
+          "text": "included.",
+          "start": 2.141,
+          "end": 2.639
+        },
+        {
+          "text": "Your",
+          "start": 3.021,
+          "end": 3.09
+        },
+        {
+          "text": "neighbors",
+          "start": 3.102,
+          "end": 3.426
+        },
+        {
+          "text": "will",
+          "start": 3.426,
+          "end": 3.53
+        },
+        {
+          "text": "love",
+          "start": 3.53,
+          "end": 3.762
+        },
+        {
+          "text": "it.",
+          "start": 3.762,
+          "end": 3.935
+        }
+      ]
+    },
+    "real-machine": {
+      "audio": "audio/exag-combine-lawn/real-machine.mp3",
+      "voice": "Here is the truth. A big combine weighs around twenty tonnes and costs more than a house.",
+      "duration": 5.856,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.104,
+          "end": 0.289
+        },
+        {
+          "text": "is",
+          "start": 0.625,
+          "end": 0.718
+        },
+        {
+          "text": "the",
+          "start": 0.718,
+          "end": 0.787
+        },
+        {
+          "text": "truth.",
+          "start": 0.787,
+          "end": 1.308
+        },
+        {
+          "text": "A",
+          "start": 1.667,
+          "end": 1.725
+        },
+        {
+          "text": "big",
+          "start": 1.725,
+          "end": 1.933
+        },
+        {
+          "text": "combine",
+          "start": 1.933,
+          "end": 2.454
+        },
+        {
+          "text": "weighs",
+          "start": 2.465,
+          "end": 2.743
+        },
+        {
+          "text": "around",
+          "start": 2.743,
+          "end": 3.021
+        },
+        {
+          "text": "twenty",
+          "start": 3.021,
+          "end": 3.31
+        },
+        {
+          "text": "tonnes",
+          "start": 3.31,
+          "end": 3.808
+        },
+        {
+          "text": "and",
+          "start": 4.062,
+          "end": 4.19
+        },
+        {
+          "text": "costs",
+          "start": 4.19,
+          "end": 4.653
+        },
+        {
+          "text": "more",
+          "start": 4.653,
+          "end": 4.826
+        },
+        {
+          "text": "than",
+          "start": 4.826,
+          "end": 4.896
+        },
+        {
+          "text": "a",
+          "start": 4.907,
+          "end": 4.931
+        },
+        {
+          "text": "house.",
+          "start": 4.942,
+          "end": 5.498
+        }
+      ]
+    },
+    "real-grain": {
+      "audio": "audio/exag-combine-lawn/real-grain.mp3",
+      "voice": "It is built to cut and thresh grain like wheat and corn. Short grass would just get scalped and ripped out.",
+      "duration": 6.216,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.093,
+          "end": 0.15
+        },
+        {
+          "text": "is",
+          "start": 0.15,
+          "end": 0.255
+        },
+        {
+          "text": "built",
+          "start": 0.255,
+          "end": 0.486
+        },
+        {
+          "text": "to",
+          "start": 0.486,
+          "end": 0.602
+        },
+        {
+          "text": "cut",
+          "start": 0.602,
+          "end": 0.926
+        },
+        {
+          "text": "and",
+          "start": 1.018,
+          "end": 1.134
+        },
+        {
+          "text": "thresh",
+          "start": 1.192,
+          "end": 1.62
+        },
+        {
+          "text": "grain",
+          "start": 1.62,
+          "end": 1.991
+        },
+        {
+          "text": "like",
+          "start": 1.991,
+          "end": 2.164
+        },
+        {
+          "text": "wheat",
+          "start": 2.164,
+          "end": 2.5
+        },
+        {
+          "text": "and",
+          "start": 2.72,
+          "end": 2.812
+        },
+        {
+          "text": "corn.",
+          "start": 2.812,
+          "end": 3.229
+        },
+        {
+          "text": "Short",
+          "start": 3.6,
+          "end": 3.831
+        },
+        {
+          "text": "grass",
+          "start": 3.831,
+          "end": 4.224
+        },
+        {
+          "text": "would",
+          "start": 4.225,
+          "end": 4.317
+        },
+        {
+          "text": "just",
+          "start": 4.317,
+          "end": 4.444
+        },
+        {
+          "text": "get",
+          "start": 4.456,
+          "end": 4.572
+        },
+        {
+          "text": "scalped",
+          "start": 4.583,
+          "end": 5.15
+        },
+        {
+          "text": "and",
+          "start": 5.162,
+          "end": 5.301
+        },
+        {
+          "text": "ripped",
+          "start": 5.301,
+          "end": 5.544
+        },
+        {
+          "text": "out.",
+          "start": 5.556,
+          "end": 5.856
+        }
+      ]
+    },
+    "real-mow": {
+      "audio": "audio/exag-combine-lawn/real-mow.mp3",
+      "voice": "A sharp mower blade cuts cleanly. Never cut more than one third of the grass.",
+      "duration": 4.632,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.081,
+          "end": 0.116
+        },
+        {
+          "text": "sharp",
+          "start": 0.116,
+          "end": 0.347
+        },
+        {
+          "text": "mower",
+          "start": 0.347,
+          "end": 0.544
+        },
+        {
+          "text": "blade",
+          "start": 0.544,
+          "end": 0.868
+        },
+        {
+          "text": "cuts",
+          "start": 0.868,
+          "end": 1.134
+        },
+        {
+          "text": "cleanly.",
+          "start": 1.146,
+          "end": 1.655
+        },
+        {
+          "text": "Never",
+          "start": 2.025,
+          "end": 2.199
+        },
+        {
+          "text": "cut",
+          "start": 2.199,
+          "end": 2.419
+        },
+        {
+          "text": "more",
+          "start": 2.431,
+          "end": 2.743
+        },
+        {
+          "text": "than",
+          "start": 2.743,
+          "end": 2.917
+        },
+        {
+          "text": "one",
+          "start": 2.917,
+          "end": 3.229
+        },
+        {
+          "text": "third",
+          "start": 3.241,
+          "end": 3.611
+        },
+        {
+          "text": "of",
+          "start": 3.611,
+          "end": 3.646
+        },
+        {
+          "text": "the",
+          "start": 3.646,
+          "end": 3.704
+        },
+        {
+          "text": "grass.",
+          "start": 3.704,
+          "end": 4.294
+        }
+      ]
+    },
+    "advice": {
+      "audio": "audio/exag-combine-lawn/advice.mp3",
+      "voice": "So keep the combine on the farm, and use a mower for your lawn.",
+      "duration": 3.768,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.093,
+          "end": 0.255
+        },
+        {
+          "text": "keep",
+          "start": 0.266,
+          "end": 0.417
+        },
+        {
+          "text": "the",
+          "start": 0.417,
+          "end": 0.509
+        },
+        {
+          "text": "combine",
+          "start": 0.509,
+          "end": 0.949
+        },
+        {
+          "text": "on",
+          "start": 0.949,
+          "end": 1.019
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.088
+        },
+        {
+          "text": "farm,",
+          "start": 1.088,
+          "end": 1.47
+        },
+        {
+          "text": "and",
+          "start": 1.921,
+          "end": 2.037
+        },
+        {
+          "text": "use",
+          "start": 2.315,
+          "end": 2.5
+        },
+        {
+          "text": "a",
+          "start": 2.512,
+          "end": 2.546
+        },
+        {
+          "text": "mower",
+          "start": 2.558,
+          "end": 2.928
+        },
+        {
+          "text": "for",
+          "start": 2.928,
+          "end": 3.044
+        },
+        {
+          "text": "your",
+          "start": 3.056,
+          "end": 3.148
+        },
+        {
+          "text": "lawn.",
+          "start": 3.148,
+          "end": 3.426
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/exag-combine-lawn/endcard.mp3",
+      "voice": "Follow Tech in 60 for one real tech story every day.",
+      "duration": 4.008,
+      "voiceStart": 0.25,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.139,
+          "end": 0.347
+        },
+        {
+          "text": "Tech",
+          "start": 0.347,
+          "end": 0.59
+        },
+        {
+          "text": "in",
+          "start": 0.59,
+          "end": 0.694
+        },
+        {
+          "text": "60",
+          "start": 0.694,
+          "end": 1.25
+        },
+        {
+          "text": "for",
+          "start": 1.482,
+          "end": 1.655
+        },
+        {
+          "text": "one",
+          "start": 1.667,
+          "end": 2.002
+        },
+        {
+          "text": "real",
+          "start": 2.002,
+          "end": 2.303
+        },
+        {
+          "text": "tech",
+          "start": 2.315,
+          "end": 2.558
+        },
+        {
+          "text": "story",
+          "start": 2.558,
+          "end": 2.986
+        },
+        {
+          "text": "every",
+          "start": 3.137,
+          "end": 3.345
+        },
+        {
+          "text": "day.",
+          "start": 3.345,
+          "end": 3.669
+        }
+      ]
+    }
+  }
+}
