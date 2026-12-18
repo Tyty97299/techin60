@@ -94,7 +94,7 @@ export const CartoonSceneView: React.FC<{
 
   const topForHeadline = kicker ? 338 : 272;
   const topForStat = kicker ? 400 : 360;
-  const topForBadges = stat ? 930 : kicker ? 590 : 520;
+  const topForBadges = stat ? 1010 : kicker ? 590 : 520;
 
   return (
     <AbsoluteFill style={{background: CREAM, overflow: 'hidden'}}>
@@ -140,8 +140,9 @@ export const CartoonSceneView: React.FC<{
 
       {/* text overlay: kicker, headline, stat card, badges */}
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 1920, pointerEvents: 'none'}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
         {kicker ? (
-          <div style={{position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', justifyContent: 'center'}}>
+          <div style={{display: 'flex', justifyContent: 'center'}}>
             <div
               data-sanity="1"
               style={{
@@ -168,10 +169,11 @@ export const CartoonSceneView: React.FC<{
         {headlineText ? (
           <div
             style={{
-              position: 'absolute',
-              left: 60,
-              right: 60,
-              top: topForHeadline,
+              width: '100%',
+              boxSizing: 'border-box',
+              paddingLeft: 60,
+              paddingRight: 60,
+              marginTop: kicker ? 34 : 22,
               display: 'flex',
               flexWrap: 'wrap',
               justifyContent: 'center',
@@ -205,10 +207,9 @@ export const CartoonSceneView: React.FC<{
         {stat ? (
           <div
             style={{
-              position: 'absolute',
-              left: 70,
-              right: 70,
-              top: topForStat,
+              width: 940,
+              boxSizing: 'border-box',
+              marginTop: 26,
               background: WHITE,
               border: `5px solid ${INK}`,
               borderRadius: 36,
@@ -293,6 +294,7 @@ export const CartoonSceneView: React.FC<{
             ) : null}
           </div>
         ) : null}
+        </div>
 
         {scene.badges?.length ? (
           <div
