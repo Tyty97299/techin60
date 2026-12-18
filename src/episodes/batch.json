@@ -1,19 +1,19 @@
 {
-  "batch": "2026-12-18",
-  "release": "batch-2026-12-18",
-  "counts": {"exaggerated": 6, "whatIf": 3, "explainer": 2},
-  "experiments": 4,
+  "batch": "2026-12-18-v2",
+  "release": "batch-2026-12-18-v2",
+  "counts": {"exaggerated": 5, "whatIf": 3, "explainer": 2},
+  "experiments": 0,
+  "style": "flat-vector cartoon explainer (one cohesive style, recurring mascot)",
   "episodes": [
-    {"slug": "exag-cheap-charger", "title": "POV: You Bought a $2 Charger", "category": "exaggerated", "experiment": true, "tests": "Hook style: POV (vs shock-claim baseline)", "publishAt": "08:00", "seconds": 65},
-    {"slug": "exag-nuclear-earbuds", "title": "Charging Your Earbuds With a Nuclear Power Plant", "category": "exaggerated", "experiment": true, "tests": "Visual style: 8-bit pixel-art animation (vs photoreal baseline)", "publishAt": "09:30", "seconds": 65},
-    {"slug": "exag-lightning-phone", "title": "Charging Your Phone With a Lightning Bolt", "category": "exaggerated", "experiment": false, "tests": "baseline: shock claim hook, clean captions, photoreal + diagrams", "publishAt": "11:00", "seconds": 65},
-    {"slug": "exag-combine-lawn", "title": "Mowing Your Lawn With a Combine Harvester", "category": "exaggerated", "experiment": false, "tests": "baseline: shock claim hook, clean captions, photoreal + diagrams", "publishAt": "12:30", "seconds": 65},
-    {"slug": "exag-liquid-nitrogen-soda", "title": "Chilling Your Soda With Liquid Nitrogen", "category": "exaggerated", "experiment": false, "tests": "baseline: shock claim hook, clean captions, photoreal + diagrams", "publishAt": "14:00", "seconds": 65},
-    {"slug": "exag-hurricane-hands", "title": "Drying Your Hands With a Hurricane", "category": "exaggerated", "experiment": false, "tests": "baseline: shock claim hook, clean captions, photoreal + diagrams", "publishAt": "15:30", "seconds": 65},
-    {"slug": "whatif-internet-day", "title": "What If the Internet Shut Down for a Day?", "category": "whatIf", "experiment": false, "tests": "baseline: question hook, clean captions, photoreal + diagrams", "publishAt": "17:00", "seconds": 65},
-    {"slug": "whatif-no-battery-phone", "title": "What If Your Phone Had No Battery?", "category": "whatIf", "experiment": true, "tests": "Caption style: big word-by-word pop captions (vs clean lower-third baseline)", "publishAt": "18:30", "seconds": 65},
-    {"slug": "whatif-computers-never-existed", "title": "What If Computers Never Existed?", "category": "whatIf", "experiment": false, "tests": "baseline: question hook, clean captions, photoreal + pixel-art", "publishAt": "20:00", "seconds": 65},
-    {"slug": "explainer-wifi-radio", "title": "How Wi-Fi Turns Data Into Radio Waves", "category": "explainer", "experiment": false, "tests": "baseline: zoom-in explainer, clean captions, code diagram", "publishAt": "21:30", "seconds": 65},
-    {"slug": "explainer-touchscreen", "title": "How Your Phone Knows You Touched It", "category": "explainer", "experiment": true, "tests": "Visual style: 2D cartoon character in a 3D room with 3D camera moves (vs photoreal zoom baseline)", "publishAt": "23:00", "seconds": 65}
+    {"slug": "exag-nuclear-earbuds", "title": "Charging Your Earbuds With a Nuclear Power Plant", "category": "exaggerated", "publishAt": "09:30", "seconds": 65},
+    {"slug": "exag-lightning-phone", "title": "Charging Your Phone With a Lightning Bolt", "category": "exaggerated", "publishAt": "11:00", "seconds": 65},
+    {"slug": "exag-combine-lawn", "title": "Mowing Your Lawn With a Combine Harvester", "category": "exaggerated", "publishAt": "12:30", "seconds": 65},
+    {"slug": "exag-liquid-nitrogen-soda", "title": "Chilling Your Soda With Liquid Nitrogen", "category": "exaggerated", "publishAt": "14:00", "seconds": 65},
+    {"slug": "exag-hurricane-hands", "title": "Drying Your Hands With a Hurricane", "category": "exaggerated", "publishAt": "15:30", "seconds": 65},
+    {"slug": "whatif-internet-day", "title": "What If the Internet Shut Down for a Day?", "category": "whatIf", "publishAt": "17:00", "seconds": 65},
+    {"slug": "whatif-no-battery-phone", "title": "What If Your Phone Had No Battery?", "category": "whatIf", "publishAt": "18:30", "seconds": 65},
+    {"slug": "whatif-computers-never-existed", "title": "What If Computers Never Existed?", "category": "whatIf", "publishAt": "20:00", "seconds": 65},
+    {"slug": "explainer-wifi-radio", "title": "How Wi-Fi Turns Data Into Radio Waves", "category": "explainer", "publishAt": "21:30", "seconds": 65},
+    {"slug": "explainer-touchscreen", "title": "How Your Phone Knows You Touched It", "category": "explainer", "publishAt": "23:00", "seconds": 65}
   ]
 }
