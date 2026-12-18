@@ -5,9 +5,10 @@
   "description": "Tech in 60 - Remotion video engine for @tylian.dev daily TikTok videos",
   "scripts": {
     "studio": "remotion studio",
-    "tts": "node scripts/generate-audio.mjs",
+    "assets": "node scripts/fetch-demo-assets.mjs",
+    "tts": "python3 scripts/tts.py",
     "sfx": "node scripts/generate-sfx.mjs",
-    "render": "node scripts/render.mjs",
-    "build": "node scripts/render.mjs"
+    "stills": "node scripts/stills.mjs",
+    "render": "node scripts/render.mjs"
   }
 }

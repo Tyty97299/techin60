@@ -1,0 +1,97 @@
+name: Render demo episode
+
+# Builds the demo episode from source on a clean machine:
+#   1. fetches the demo images + fonts
+#   2. generates the voice-over (edge-tts) and the music/sfx (synth)
+#   3. commits the generated assets back to main (so the repo is complete)
+#   4. renders pixels-demo.mp4 and attaches it to the "pixels-demo" release
+#
+# Runs on every push that touches code/scripts/episode JSON, and on demand.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'public/**'
+      - 'src/episodes/generated/**'
+      - 'pixels-demo.mp4'
+      - 'README.md'
+      - '.github/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-demo
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          pip install edge-tts
+
+      - name: Fetch demo images and fonts
+        run: node scripts/fetch-demo-assets.mjs
+
+      - name: Generate voice-over (edge-tts)
+        run: |
+          for attempt in 1 2 3; do
+            python3 scripts/tts.py how-pixels-make-a-screen && break
+            echo "tts attempt $attempt failed, retrying..."
+            sleep 5
+          done
+          test -f src/episodes/generated/how-pixels-make-a-screen.audio.json
+
+      - name: Generate music bed and sound effects
+        run: node scripts/generate-sfx.mjs 61
+
+      - name: Commit generated assets back to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets public/fonts public/audio public/music public/sfx src/episodes/generated
+          if git diff --cached --quiet; then
+            echo "no asset changes"
+          else
+            git commit -m "chore: regenerate demo assets and voice-over [skip ci]"
+            git push
+          fi
+
+      - name: Render demo episode (1080x1920, 30 fps, H.264 + AAC)
+        run: node scripts/render.mjs how-pixels-make-a-screen pixels-demo.mp4
+
+      - name: Upload rendered video as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pixels-demo
+          path: pixels-demo.mp4
+          if-no-files-found: error
+
+      - name: Attach video to the pixels-demo release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view pixels-demo >/dev/null 2>&1; then
+            gh release create pixels-demo --title "How pixels make a screen - demo episode" \
+              --notes "Demo episode of Tech in 60 (@tylian.dev): How pixels make a screen. 60.0 s, 1080x1920, 30 fps, H.264 + AAC. Built by the Render demo episode workflow."
+          fi
+          gh release upload pixels-demo pixels-demo.mp4 --clobber
