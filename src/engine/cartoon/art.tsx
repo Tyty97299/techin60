@@ -1,0 +1,929 @@
+import React from 'react';
+import {
+  Arrow,
+  BatteryIcon,
+  Bolt,
+  BrickWall,
+  Cable,
+  Can,
+  Chip,
+  Clock,
+  Cloud,
+  Combine,
+  Cord,
+  CREAM,
+  Dewar,
+  Earbud,
+  EarbudCase,
+  Factory,
+  FilingCabinet,
+  Finger,
+  Fog,
+  Fridge,
+  G,
+  Globe,
+  Glove,
+  GrassTuft,
+  HandDryer,
+  Hands,
+  House,
+  Hurricane,
+  IceBucket,
+  IconBadge,
+  INK,
+  Mower,
+  Moon,
+  Phone,
+  Reactor,
+  Rocket,
+  Router,
+  ServerRack,
+  Shield,
+  SlideRule,
+  Socket,
+  Sparkle,
+  Speedometer,
+  StormCloud,
+  Sun,
+  Train,
+  Trampoline,
+  Tree,
+  Typewriter,
+  Wave,
+  Wheat,
+  WHITE,
+  WifiArcs,
+  withAlpha,
+} from './props';
+
+type ArtProps = {t: number; accent: string; variant: string};
+
+const PaperStack: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    {[0, 1, 2, 3].map((i) => (
+      <g key={i} transform={`rotate(${(i - 1.5) * 3 + Math.sin(t * 2 + i) * 1.5} 0 ${-i * 16})`}>
+        <rect x={-90} y={-i * 16 - 14} width={180} height={26} rx={8} fill={WHITE} stroke={INK} strokeWidth={6} />
+        <line x1={-60} y1={-i * 16 - 1} x2={40} y2={-i * 16 - 1} stroke={accent} strokeWidth={5} strokeLinecap="round" />
+      </g>
+    ))}
+  </G>
+);
+
+const Warning: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M 0 -70 L 76 62 L -76 62 Z" fill={accent} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    <rect x={-8} y={-26} width={16} height={48} rx={8} fill={INK} />
+    <circle cx={0} cy={42} r={10} fill={INK} />
+    <circle cx={0} cy={0} r={96} fill={accent} opacity={0.12 + 0.08 * Math.sin(t * 4)} />
+  </G>
+);
+
+const Shards: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    {[0, 1, 2, 3, 4, 5].map((i) => {
+      const a = (i / 6) * Math.PI * 2 + t * 0.6;
+      const r = 150 + Math.sin(t * 3 + i) * 20;
+      return <path key={i} d="M 0 -18 L 22 10 L -14 16 Z" fill={i % 2 ? accent : WHITE} stroke={INK} strokeWidth={5} strokeLinejoin="round" transform={`translate(${Math.cos(a) * r} ${Math.sin(a) * r * 0.7}) rotate(${a * 60})`} />;
+    })}
+  </G>
+);
+
+const PeopleDots: React.FC<{t: number; accent: string}> = ({t, accent}) => (
+  <G>
+    {Array.from({length: 18}).map((_, i) => {
+      const a = (i / 18) * Math.PI * 2 + t * 0.25;
+      const r = 300 + (i % 3) * 34;
+      return (
+        <g key={i} transform={`translate(${540 + Math.cos(a) * r} ${1000 + Math.sin(a) * r * 0.82})`}>
+          <circle cx={0} cy={-10} r={13} fill={i % 2 ? accent : WHITE} stroke={INK} strokeWidth={5} />
+          <path d="M -18 20 Q 0 0 18 20 Z" fill={i % 2 ? accent : WHITE} stroke={INK} strokeWidth={5} />
+        </g>
+      );
+    })}
+  </G>
+);
+
+const GridScreen: React.FC<{t: number; accent: string; x: number; y: number; s: number}> = ({t, accent, x, y, s}) => (
+  <G x={x} y={y} s={s}>
+    {Array.from({length: 5}).map((_, r) =>
+      Array.from({length: 4}).map((_, c) => {
+        const on = Math.sin(t * 6 + r * 1.3 + c * 0.9) > 0.3;
+        return <rect key={`${r}-${c}`} x={-66 + c * 34} y={-140 + r * 52} width={28} height={44} rx={7} fill={on ? WHITE : withAlpha(WHITE, 0.35)} stroke={INK} strokeWidth={4} />;
+      }),
+    )}
+  </G>
+);
+
+/* ---------------------------- families ---------------------------- */
+
+const Nuclear: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'reactor') {
+    return (
+      <G>
+        <Reactor t={t} accent={accent} x={500} y={1000} s={1.0} />
+        <EarbudCase t={t} accent={accent} x={850} y={1190} s={0.55} open />
+        <Bolt t={t} accent="#FFD34D" x={170} y={1120} s={0.4} />
+      </G>
+    );
+  }
+  if (variant === 'earbuds') {
+    return (
+      <G>
+        <EarbudCase t={t} accent={accent} x={540} y={1010} s={1.5} open level={0.9} />
+        <Earbud t={t} accent={accent} x={230} y={880} s={1.1} rot={-18} />
+        <Earbud t={t} accent={accent} x={850} y={880} s={1.1} rot={18} />
+        <BatteryIcon t={t} accent={accent} x={540} y={1240} s={1.0} level={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'math') {
+    return (
+      <G>
+        <Reactor t={t} accent={accent} x={330} y={1010} s={0.72} />
+        <Clock t={t} accent={accent} x={790} y={860} s={1.1} />
+        <EarbudCase t={t} accent={accent} x={790} y={1130} s={0.95} open />
+        <Sparkle t={t} accent={accent} x={620} y={800} s={1.0} />
+        <Sparkle t={t} accent={accent} x={940} y={1010} s={0.8} delay={1} />
+      </G>
+    );
+  }
+  if (variant === 'guarantee') {
+    return (
+      <G>
+        <EarbudCase t={t} accent={accent} x={540} y={1040} s={1.5} open level={1} />
+        <Shield t={t} accent={accent} x={850} y={860} s={0.85} />
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.1} />
+        <Sparkle t={t} accent="#FFD34D" x={880} y={1140} s={0.9} delay={1.2} />
+      </G>
+    );
+  }
+  if (variant === 'steady') {
+    return (
+      <G>
+        <Reactor t={t} accent={accent} x={330} y={1020} s={0.78} />
+        <G x={770} y={1000}>
+          <rect x={-190} y={-150} width={380} height={300} rx={34} fill={WHITE} stroke={INK} strokeWidth={7} />
+          <line x1={-150} y1={-40} x2={150} y2={-40} stroke={accent} strokeWidth={14} strokeLinecap="round" />
+          <Wave t={t} accent="#FF7A7A" x={0} y={70} s={1} freq={2.2} amp={34} w={300} />
+          <circle cx={-150} cy={-40} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+          <circle cx={150} cy={-40} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+        </G>
+      </G>
+    );
+  }
+  if (variant === 'charger') {
+    return (
+      <G>
+        <Socket t={t} accent={accent} x={190} y={900} s={0.9} />
+        <Cord t={t} accent={accent} x={390} y={1010} s={0.55} tangled={false} />
+        <G x={470} y={1020}>
+          <rect x={-90} y={-80} width={180} height={160} rx={34} fill={WHITE} stroke={INK} strokeWidth={7} />
+          <rect x={-50} y={-30} width={100} height={60} rx={16} fill={accent} stroke={INK} strokeWidth={5} />
+          <Bolt t={t} accent="#FFD34D" x={0} y={0} s={0.22} glow={false} />
+        </G>
+        <Cord t={t} accent={accent} x={640} y={1080} s={0.5} tangled={false} />
+        <EarbudCase t={t} accent={accent} x={830} y={1100} s={0.95} open />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <EarbudCase t={t} accent={accent} x={540} y={1050} s={1.45} open level={1} />
+      <Clock t={t} accent={accent} x={850} y={860} s={0.95} />
+      <Sparkle t={t} accent="#FFD34D" x={220} y={900} s={1.0} />
+      <Sparkle t={t} accent="#FFD34D" x={860} y={1180} s={0.8} delay={0.8} />
+    </G>
+  );
+};
+
+const Lightning: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'bolt') {
+    return (
+      <G>
+        <StormCloud t={t} accent={accent} x={540} y={760} s={1.15} />
+        <Bolt t={t} accent="#FFD34D" x={540} y={1020} s={1.05} />
+        <Phone t={t} accent={accent} x={540} y={1190} s={0.62} rot={-8}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.9} />
+        </Phone>
+      </G>
+    );
+  }
+  if (variant === 'fast') {
+    return (
+      <G>
+        <Clock t={t} accent={accent} x={280} y={900} s={1.25} />
+        <Bolt t={t} accent="#FFD34D" x={540} y={1010} s={0.8} />
+        <Phone t={t} accent={accent} x={790} y={1080} s={0.8} rot={6}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.95} />
+        </Phone>
+        <Arrow t={t} accent={accent} x={540} y={1200} s={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'energy') {
+    return (
+      <G>
+        <Bolt t={t} accent="#FFD34D" x={300} y={1000} s={1.25} />
+        <Phone t={t} accent={accent} x={770} y={1040} s={0.95} rot={4}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.8} />
+        </Phone>
+        <Arrow t={t} accent={accent} x={540} y={1200} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'guarantee') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1050} s={1.05} rot={-4}>
+          <Bolt t={t} accent="#FFD34D" x={0} y={-10} s={0.55} />
+        </Phone>
+        <Shield t={t} accent={accent} x={840} y={860} s={0.85} />
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.1} />
+        <Sparkle t={t} accent="#FFD34D" x={860} y={1160} s={0.9} delay={1} />
+      </G>
+    );
+  }
+  if (variant === 'realBolt') {
+    return (
+      <G>
+        <StormCloud t={t} accent={accent} x={540} y={760} s={1.15} />
+        <Bolt t={t} accent="#FFD34D" x={540} y={1030} s={1.0} />
+        <Speedometer t={t} accent={accent} x={800} y={1190} s={0.85} value={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'fry') {
+    return (
+      <G>
+        <Bolt t={t} accent="#FFD34D" x={300} y={900} s={0.85} />
+        <Phone t={t} accent={accent} x={560} y={1080} s={1.05} rot={8} dead>
+          <path d="M -50 -60 L 10 -20 L -30 20 L 30 70" fill="none" stroke="#FF5A5A" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M 50 -70 L -10 -30 L 30 10 L -20 60" fill="none" stroke="#FF5A5A" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+        </Phone>
+        {[0, 1, 2].map((i) => {
+          const age = (t * 0.7 + i / 3) % 1;
+          return <circle key={i} cx={640 + age * 60 + Math.sin(age * 6 + i) * 16} cy={860 - age * 130} r={18 + age * 28} fill="#C9D2E6" stroke={INK} strokeWidth={5} opacity={(1 - age) * 0.85} />;
+        })}
+        <Sparkle t={t} accent="#FF5A5A" x={800} y={880} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'fastCharge') {
+    return (
+      <G>
+        <G x={300} y={1000}>
+          <rect x={-90} y={-80} width={180} height={160} rx={34} fill={WHITE} stroke={INK} strokeWidth={7} />
+          <rect x={-50} y={-30} width={100} height={60} rx={16} fill={accent} stroke={INK} strokeWidth={5} />
+          <Bolt t={t} accent="#FFD34D" x={0} y={0} s={0.22} glow={false} />
+        </G>
+        <Cord t={t} accent={accent} x={500} y={1080} s={0.55} tangled={false} />
+        <Phone t={t} accent={accent} x={790} y={1060} s={0.9} rot={4}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.85} />
+        </Phone>
+        <Shield t={t} accent={accent} x={850} y={840} s={0.7} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Phone t={t} accent={accent} x={540} y={1050} s={0.95} rot={-3}>
+        <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.9} />
+      </Phone>
+      <Shield t={t} accent={accent} x={830} y={880} s={0.85} />
+      <IconBadge kind="check" t={t} accent={accent} x={240} y={900} s={0.8} />
+      <Sparkle t={t} accent="#FFD34D" x={860} y={1180} s={0.8} />
+    </G>
+  );
+};
+
+const CombineArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'combine') {
+    return (
+      <G>
+        <Combine t={t} accent={accent} x={540} y={1000} s={1.0} />
+        <GrassTuft t={t} accent={accent} x={180} y={1200} s={1.0} />
+        <House t={t} accent={accent} x={860} y={900} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'pass') {
+    return (
+      <G>
+        <Combine t={t} accent={accent} x={500} y={980} s={0.95} />
+        <Trampoline t={t} accent={accent} x={830} y={1130} s={0.8} />
+        <House t={t} accent={accent} x={860} y={820} s={0.5} />
+        <GrassTuft t={t} accent={accent} x={200} y={1210} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'mower') {
+    return (
+      <G>
+        <Mower t={t} accent={accent} x={300} y={1080} s={1.05} />
+        <Combine t={t} accent={accent} x={740} y={1000} s={0.55} />
+        <Arrow t={t} accent={accent} x={540} y={1200} s={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'guarantee') {
+    return (
+      <G>
+        <Combine t={t} accent={accent} x={540} y={1020} s={1.0} />
+        <Wheat t={t} accent={accent} x={860} y={1060} s={0.85} />
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.1} />
+        <Sparkle t={t} accent="#FFD34D" x={860} y={860} s={0.9} delay={1} />
+      </G>
+    );
+  }
+  if (variant === 'realMachine') {
+    return (
+      <G>
+        <Combine t={t} accent={accent} x={540} y={1000} s={1.05} />
+        <Wheat t={t} accent={accent} x={180} y={1100} s={1.0} />
+        <Wheat t={t} accent={accent} x={880} y={1100} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'grain') {
+    return (
+      <G>
+        <Wheat t={t} accent={accent} x={320} y={1020} s={1.35} />
+        <GrassTuft t={t} accent={accent} x={760} y={1140} s={1.5} />
+        <IconBadge kind="check" t={t} accent={accent} x={320} y={820} s={0.7} />
+        <Arrow t={t} accent={accent} x={540} y={1200} s={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'mow') {
+    return (
+      <G>
+        <GrassTuft t={t} accent={accent} x={540} y={1140} s={2.0} n={9} />
+        <Mower t={t} accent={accent} x={280} y={1000} s={0.8} />
+        <Clock t={t} accent={accent} x={830} y={880} s={0.9} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Mower t={t} accent={accent} x={540} y={1080} s={1.25} />
+      <House t={t} accent={accent} x={840} y={900} s={0.6} />
+      <Combine t={t} accent={accent} x={190} y={900} s={0.38} />
+      <Sparkle t={t} accent="#FFD34D" x={860} y={1180} s={0.8} />
+    </G>
+  );
+};
+
+const Soda: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'can') {
+    return (
+      <G>
+        <Can t={t} accent={accent} x={380} y={1020} s={1.3} />
+        <Dewar t={t} accent={accent} x={770} y={1000} s={1.0} />
+        <Fog t={t} accent={accent} x={540} y={1250} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'cold') {
+    return (
+      <G>
+        <Can t={t} accent={accent} x={540} y={1020} s={1.4} frost />
+        <Clock t={t} accent={accent} x={830} y={860} s={0.95} />
+        <Fog t={t} accent={accent} x={540} y={1250} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'shatter') {
+    return (
+      <G>
+        <Can t={t} accent={accent} x={540} y={1020} s={1.3} frost />
+        <path d="M 500 900 L 540 980 L 510 1040 L 560 1120" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+        <Shards t={t} accent={accent} x={540} y={1040} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'guarantee') {
+    return (
+      <G>
+        <Can t={t} accent={accent} x={540} y={1020} s={1.4} frost />
+        <Shield t={t} accent={accent} x={840} y={880} s={0.85} />
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.1} />
+        <Sparkle t={t} accent="#FFD34D" x={860} y={1180} s={0.9} delay={1} />
+      </G>
+    );
+  }
+  if (variant === 'boil') {
+    return (
+      <G>
+        <Dewar t={t} accent={accent} x={540} y={1020} s={1.3} />
+        <Fog t={t} accent={accent} x={540} y={1250} s={1.0} />
+        {[0, 1, 2, 3].map((i) => {
+          const age = (t * 0.9 + i / 4) % 1;
+          return <circle key={i} cx={470 + i * 46} cy={-120 - age * 80} r={10 + age * 14} fill={WHITE} stroke={INK} strokeWidth={4} opacity={1 - age} />;
+        })}
+      </G>
+    );
+  }
+  if (variant === 'expand') {
+    return (
+      <G>
+        <Dewar t={t} accent={accent} x={280} y={1020} s={1.0} />
+        <Cloud t={t} accent={accent} x={760} y={980} s={1.7} />
+        <Arrow t={t} accent={accent} x={520} y={1200} s={0.9} />
+        <Warning t={t} accent="#FF7A7A" x={820} y={820} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'danger') {
+    return (
+      <G>
+        <Hands t={t} accent={accent} x={540} y={1040} s={1.1} wet={false} />
+        <Dewar t={t} accent={accent} x={840} y={980} s={0.8} />
+        <Warning t={t} accent="#FF7A7A" x={240} y={880} s={0.8} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <IceBucket t={t} accent={accent} x={330} y={1080} s={1.1} />
+      <Fridge t={t} accent={accent} x={770} y={1020} s={1.0} />
+      <Sparkle t={t} accent="#FFD34D" x={540} y={860} s={1.0} />
+    </G>
+  );
+};
+
+const HurricaneArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'storm') {
+    return (
+      <G>
+        <Hurricane t={t} accent={accent} x={540} y={980} s={1.0} />
+        <Tree t={t} accent={accent} x={190} y={1160} s={0.8} />
+        <House t={t} accent={accent} x={860} y={1080} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'cat5') {
+    return (
+      <G>
+        <Hurricane t={t} accent={accent} x={540} y={900} s={1.1} />
+        <Hands t={t} accent={accent} x={540} y={1190} s={0.8} wet={false} />
+        <House t={t} accent={accent} x={870} y={1120} s={0.5} rot={12} />
+      </G>
+    );
+  }
+  if (variant === 'dryer') {
+    return (
+      <G>
+        <HandDryer t={t} accent={accent} x={540} y={900} s={1.1} />
+        <Hands t={t} accent={accent} x={540} y={1170} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'guarantee') {
+    return (
+      <G>
+        <Hands t={t} accent={accent} x={540} y={1060} s={1.2} wet={false} />
+        <IconBadge kind="check" t={t} accent={accent} x={840} y={880} s={0.85} />
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.1} />
+        <Sparkle t={t} accent="#FFD34D" x={860} y={1180} s={0.9} delay={1} />
+      </G>
+    );
+  }
+  if (variant === 'realStorm') {
+    return (
+      <G>
+        <Hurricane t={t} accent={accent} x={540} y={980} s={1.0} />
+        <Speedometer t={t} accent={accent} x={820} y={1190} s={0.85} value={0.75} />
+      </G>
+    );
+  }
+  if (variant === 'energy') {
+    return (
+      <G>
+        <Hurricane t={t} accent={accent} x={310} y={980} s={0.8} />
+        <Factory t={t} accent={accent} x={780} y={1020} s={0.9} />
+        <Arrow t={t} accent={accent} x={540} y={1210} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'works') {
+    return (
+      <G>
+        <HandDryer t={t} accent={accent} x={540} y={900} s={1.0} />
+        <Hands t={t} accent={accent} x={540} y={1170} s={0.9} />
+        <Wave t={t} accent={accent} x={540} y={1080} s={0.8} freq={2} amp={22} w={420} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <HandDryer t={t} accent={accent} x={300} y={960} s={0.9} />
+      <Clock t={t} accent={accent} x={770} y={900} s={0.95} />
+      <Hands t={t} accent={accent} x={770} y={1130} s={0.7} wet={false} />
+    </G>
+  );
+};
+
+const Internet: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'globe') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={540} y={1000} s={1.1} />
+        <Phone t={t} accent={accent} x={830} y={1170} s={0.55} rot={8}>
+          <IconBadge kind="wifi" t={t} accent={accent} x={0} y={-10} s={0.7} />
+        </Phone>
+        <IconBadge kind="map" t={t} accent={accent} x={210} y={880} s={0.75} />
+      </G>
+    );
+  }
+  if (variant === 'billions') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={540} y={1000} s={1.1} />
+        <PeopleDots t={t} accent={accent} />
+      </G>
+    );
+  }
+  if (variant === 'services') {
+    return (
+      <G>
+        <IconBadge kind="map" t={t} accent={accent} x={360} y={880} s={1.05} crossed />
+        <IconBadge kind="card" t={t} accent={accent} x={720} y={880} s={1.05} crossed />
+        <IconBadge kind="play" t={t} accent={accent} x={360} y={1130} s={1.05} crossed />
+        <IconBadge kind="car" t={t} accent={accent} x={720} y={1130} s={1.05} crossed />
+      </G>
+    );
+  }
+  if (variant === 'slowdown') {
+    return (
+      <G>
+        <IconBadge kind="shop" t={t} accent={accent} x={360} y={880} s={1.05} crossed />
+        <IconBadge kind="bank" t={t} accent={accent} x={720} y={880} s={1.05} crossed />
+        <IconBadge kind="hospital" t={t} accent={accent} x={360} y={1130} s={1.05} crossed />
+        <IconBadge kind="plane" t={t} accent={accent} x={720} y={1130} s={1.05} crossed />
+      </G>
+    );
+  }
+  if (variant === 'network') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={280} y={1000} s={0.9} seed={1} />
+        <ServerRack t={t} accent={accent} x={540} y={1000} s={0.9} seed={2} />
+        <ServerRack t={t} accent={accent} x={800} y={1000} s={0.9} seed={3} />
+        <Cable t={t} accent={accent} x={540} y={1230} s={0.9} />
+        <Globe t={t} accent={accent} x={870} y={820} s={0.38} nodes={false} />
+      </G>
+    );
+  }
+  if (variant === 'cable') {
+    return (
+      <G>
+        <Cable t={t} accent={accent} x={540} y={1040} s={1.1} cut />
+        <Globe t={t} accent={accent} x={280} y={860} s={0.5} />
+        <IconBadge kind="wifi" t={t} accent={accent} x={810} y={900} s={0.75} crossed />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <IconBadge kind="phone" t={t} accent={accent} x={340} y={1000} s={1.25} />
+      <IconBadge kind="emergency" t={t} accent={accent} x={740} y={1000} s={1.25} />
+      <Arrow t={t} accent={accent} x={540} y={1200} s={0.85} />
+      <Sparkle t={t} accent="#FFD34D" x={540} y={820} s={1.0} />
+    </G>
+  );
+};
+
+const Battery: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'phone') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1020} s={1.15} dead>
+          <BatteryIcon t={t} accent="#FF6B6B" x={0} y={-10} s={0.9} level={0.03} />
+          <path d="M -30 70 L 30 70" stroke={WHITE} strokeWidth={8} strokeLinecap="round" />
+        </Phone>
+        <Sparkle t={t} accent={accent} x={840} y={860} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'plugged') {
+    return (
+      <G>
+        <Socket t={t} accent={accent} x={200} y={880} s={0.9} />
+        <Cord t={t} accent={accent} x={520} y={1060} s={1.0} tangled />
+        <Phone t={t} accent={accent} x={830} y={1080} s={0.8} rot={6}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.6} />
+        </Phone>
+        <Sparkle t={t} accent="#FF7A7A" x={420} y={880} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'portable') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={300} y={1000} s={0.85} rot={-6} dead>
+          <BatteryIcon t={t} accent="#FF6B6B" x={0} y={-10} s={0.85} level={0.03} />
+        </Phone>
+        <IconBadge kind="car" t={t} accent={accent} x={760} y={880} s={0.9} crossed />
+        <Clock t={t} accent={accent} x={760} y={1130} s={0.9} />
+        <Cord t={t} accent={accent} x={540} y={1210} s={0.8} tangled={false} />
+      </G>
+    );
+  }
+  if (variant === 'everyRoom') {
+    return (
+      <G>
+        <House t={t} accent={accent} x={540} y={980} s={1.2} />
+        <Cord t={t} accent={accent} x={540} y={1190} s={1.0} tangled />
+        <IconBadge kind="plane" t={t} accent={accent} x={860} y={850} s={0.65} crossed />
+        <IconBadge kind="car" t={t} accent={accent} x={220} y={850} s={0.65} crossed />
+      </G>
+    );
+  }
+  if (variant === 'battery') {
+    return (
+      <G>
+        <BatteryIcon t={t} accent={accent} x={540} y={960} s={2.0} level={0.8} />
+        <Wave t={t} accent={accent} x={540} y={1180} s={0.9} freq={2} amp={22} w={440} />
+        <Sparkle t={t} accent="#FFD34D" x={850} y={850} s={1.0} />
+      </G>
+    );
+  }
+  if (variant === 'numbers') {
+    return (
+      <G>
+        <BatteryIcon t={t} accent={accent} x={540} y={1000} s={2.2} level={0.9} />
+        <Phone t={t} accent={accent} x={840} y={1140} s={0.5} rot={8}>
+          <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.9} />
+        </Phone>
+        <Sparkle t={t} accent="#FFD34D" x={220} y={880} s={1.0} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Phone t={t} accent={accent} x={540} y={1040} s={1.0} rot={-3}>
+        <BatteryIcon t={t} accent="#3DDC84" x={0} y={-10} s={0.85} level={0.9} />
+      </Phone>
+      <BatteryIcon t={t} accent={accent} x={260} y={880} s={0.8} level={0.9} />
+      <Chip t={t} accent={accent} x={820} y={900} s={0.7} />
+      <Arrow t={t} accent={accent} x={540} y={1210} s={0.8} />
+    </G>
+  );
+};
+
+const Computer: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'noComputers') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={300} y={1000} s={0.85} rot={-6} dead>
+          <IconBadge kind="wifi" t={t} accent={accent} x={0} y={-10} s={0.7} crossed />
+        </Phone>
+        <IconBadge kind="game" t={t} accent={accent} x={760} y={880} s={0.9} crossed />
+        <IconBadge kind="play" t={t} accent={accent} x={760} y={1130} s={0.9} crossed />
+      </G>
+    );
+  }
+  if (variant === 'paper') {
+    return (
+      <G>
+        <Typewriter t={t} accent={accent} x={340} y={1020} s={1.0} />
+        <FilingCabinet t={t} accent={accent} x={780} y={1020} s={1.0} />
+        <PaperStack t={t} accent={accent} x={540} y={1240} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'noForecasts') {
+    return (
+      <G>
+        <IconBadge kind="weather" t={t} accent={accent} x={360} y={880} s={1.05} crossed />
+        <IconBadge kind="gps" t={t} accent={accent} x={720} y={880} s={1.05} crossed />
+        <IconBadge kind="card" t={t} accent={accent} x={360} y={1130} s={1.05} crossed />
+        <IconBadge kind="mri" t={t} accent={accent} x={720} y={1130} s={1.05} crossed />
+      </G>
+    );
+  }
+  if (variant === 'moon') {
+    return (
+      <G>
+        <Moon t={t} accent={accent} x={340} y={960} s={1.0} />
+        <Rocket t={t} accent={accent} x={760} y={1000} s={0.9} />
+        <Chip t={t} accent={accent} x={540} y={1210} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'human') {
+    return (
+      <G>
+        <SlideRule t={t} accent={accent} x={540} y={1080} s={1.0} />
+        <PaperStack t={t} accent={accent} x={300} y={980} s={0.9} />
+        <Clock t={t} accent={accent} x={830} y={900} s={0.9} />
+        <Sparkle t={t} accent="#FFD34D" x={830} y={1160} s={0.9} />
+      </G>
+    );
+  }
+  if (variant === 'stillRuns') {
+    return (
+      <G>
+        <Train t={t} accent={accent} x={320} y={1040} s={0.9} />
+        <Factory t={t} accent={accent} x={770} y={1020} s={0.9} />
+        <Wheat t={t} accent={accent} x={540} y={1180} s={0.7} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Globe t={t} accent={accent} x={300} y={980} s={0.7} />
+      <Chip t={t} accent={accent} x={760} y={980} s={0.95} />
+      <IconBadge kind="check" t={t} accent={accent} x={540} y={1200} s={0.8} />
+      <Sparkle t={t} accent="#FFD34D" x={860} y={820} s={1.0} />
+    </G>
+  );
+};
+
+const Wifi: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'radio') {
+    return (
+      <G>
+        <Router t={t} accent={accent} x={340} y={1040} s={1.0} />
+        <WifiArcs t={t} accent={accent} x={470} y={1000} s={1.0} />
+        <Phone t={t} accent={accent} x={820} y={1060} s={0.8} rot={6}>
+          <IconBadge kind="wifi" t={t} accent={accent} x={0} y={-10} s={0.7} />
+        </Phone>
+      </G>
+    );
+  }
+  if (variant === 'routerPhone') {
+    return (
+      <G>
+        <Router t={t} accent={accent} x={300} y={1040} s={1.0} />
+        <WifiArcs t={t} accent={accent} x={440} y={1000} s={1.0} />
+        <Phone t={t} accent={accent} x={810} y={1060} s={0.8} rot={6}>
+          <IconBadge kind="wifi" t={t} accent={accent} x={0} y={-10} s={0.7} />
+        </Phone>
+        <Arrow t={t} accent={accent} x={540} y={1220} s={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'waveBits') {
+    return (
+      <G>
+        <Wave t={t} accent={accent} x={540} y={900} s={1.0} freq={4} amp={70} w={620} />
+        <Wave t={t} accent={INK} x={540} y={1120} s={1.0} freq={4} amp={70} phase={3.14} w={620} />
+        {[0, 1, 2, 3, 4, 5].map((i) => (
+          <circle key={i} cx={240 + i * 120} cy={1010} r={16} fill={i % 2 ? accent : WHITE} stroke={INK} strokeWidth={6} />
+        ))}
+      </G>
+    );
+  }
+  if (variant === 'twoBands') {
+    return (
+      <G>
+        <Wave t={t} accent={accent} x={540} y={880} s={1.0} freq={2} amp={52} w={560} />
+        <Wave t={t} accent={INK} x={540} y={1120} s={1.0} freq={6} amp={52} w={560} />
+        <Router t={t} accent={accent} x={180} y={1000} s={0.65} />
+        <Phone t={t} accent={accent} x={880} y={1000} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'wavelength') {
+    return (
+      <G>
+        <Wave t={t} accent={accent} x={500} y={900} s={1.0} freq={2.5} amp={60} w={520} />
+        <BrickWall t={t} accent={accent} x={790} y={1080} s={0.9} />
+        <Router t={t} accent={accent} x={220} y={1060} s={0.75} />
+        <WifiArcs t={t} accent={accent} x={330} y={1020} s={0.7} />
+      </G>
+    );
+  }
+  if (variant === 'walls') {
+    return (
+      <G>
+        <Router t={t} accent={accent} x={220} y={1040} s={0.9} />
+        <WifiArcs t={t} accent={accent} x={340} y={1000} s={0.85} />
+        <BrickWall t={t} accent={accent} x={560} y={1020} s={1.0} />
+        <Phone t={t} accent={accent} x={860} y={1060} s={0.7} rot={6} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Speedometer t={t} accent={accent} x={540} y={1000} s={1.3} value={0.85} />
+      <Router t={t} accent={accent} x={230} y={1190} s={0.7} />
+      <Phone t={t} accent={accent} x={850} y={1190} s={0.6} rot={6} />
+    </G>
+  );
+};
+
+const Touch: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'finger') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1060} s={1.1}>
+          <GridScreen t={t} accent={accent} x={0} y={0} s={1} />
+        </Phone>
+        <Finger t={t} accent={accent} x={540} y={900} s={1.0} press={0.5 + 0.5 * Math.sin(t * 3)} />
+        {[0, 1, 2].map((i) => {
+          const age = (t * 0.9 + i / 3) % 1;
+          return <circle key={i} cx={540} cy={1040} r={40 + age * 150} fill="none" stroke={accent} strokeWidth={8} opacity={(1 - age) * 0.8} />;
+        })}
+      </G>
+    );
+  }
+  if (variant === 'grid') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1040} s={1.25}>
+          <GridScreen t={t} accent={accent} x={0} y={0} s={1.05} />
+        </Phone>
+        <Sparkle t={t} accent="#FFD34D" x={840} y={860} s={1.0} />
+        <Sparkle t={t} accent="#FFD34D" x={230} y={1180} s={0.9} delay={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'charge') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1080} s={1.0}>
+          <GridScreen t={t} accent={accent} x={0} y={0} s={0.9} />
+        </Phone>
+        <Finger t={t} accent={accent} x={540} y={900} s={1.0} press={0.5 + 0.5 * Math.sin(t * 3)} />
+        <Bolt t={t} accent="#FFD34D" x={260} y={880} s={0.45} />
+        {[0, 1, 2].map((i) => {
+          const age = (t * 0.8 + i / 3) % 1;
+          return <circle key={i} cx={540} cy={1040} r={40 + age * 150} fill="none" stroke={accent} strokeWidth={8} opacity={(1 - age) * 0.8} />;
+        })}
+      </G>
+    );
+  }
+  if (variant === 'chip') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={540} y={1000} s={1.2} />
+        <Phone t={t} accent={accent} x={830} y={1140} s={0.5} rot={8} />
+        <Arrow t={t} accent={accent} x={540} y={1220} s={0.8} />
+      </G>
+    );
+  }
+  if (variant === 'gloves') {
+    return (
+      <G>
+        <Glove t={t} accent={accent} x={540} y={960} s={1.1} />
+        <Phone t={t} accent={accent} x={540} y={1140} s={0.9}>
+          <GridScreen t={t} accent={accent} x={0} y={0} s={0.8} />
+        </Phone>
+        {[0, 1, 2, 3].map((i) => {
+          const age = (t * 1.2 + i / 4) % 1;
+          return <path key={i} d={`M ${240 + i * 180} ${820 + age * 60} q -14 22 0 36 q 14 -14 0 -36`} fill={accent} stroke={INK} strokeWidth={5} opacity={1 - age} />;
+        })}
+      </G>
+    );
+  }
+  if (variant === 'sampling') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1040} s={1.1}>
+          <GridScreen t={t} accent={accent} x={0} y={0} s={1} />
+        </Phone>
+        <Clock t={t} accent={accent} x={830} y={860} s={0.95} />
+        <Sparkle t={t} accent="#FFD34D" x={230} y={880} s={1.0} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Phone t={t} accent={accent} x={540} y={1060} s={1.1}>
+        <GridScreen t={t} accent={accent} x={0} y={0} s={1} />
+      </Phone>
+      <Finger t={t} accent={accent} x={540} y={900} s={0.95} press={0.5 + 0.5 * Math.sin(t * 3)} />
+      <Sparkle t={t} accent="#FFD34D" x={840} y={880} s={1.0} />
+      <Sparkle t={t} accent="#FFD34D" x={230} y={1180} s={0.9} delay={0.8} />
+    </G>
+  );
+};
+
+export const CartoonArt: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  switch (art) {
+    case 'nuclear':
+      return <Nuclear t={t} accent={accent} variant={variant} />;
+    case 'lightning':
+      return <Lightning t={t} accent={accent} variant={variant} />;
+    case 'combine':
+      return <CombineArt t={t} accent={accent} variant={variant} />;
+    case 'soda':
+      return <Soda t={t} accent={accent} variant={variant} />;
+    case 'hurricane':
+      return <HurricaneArt t={t} accent={accent} variant={variant} />;
+    case 'internet':
+      return <Internet t={t} accent={accent} variant={variant} />;
+    case 'battery':
+      return <Battery t={t} accent={accent} variant={variant} />;
+    case 'computer':
+      return <Computer t={t} accent={accent} variant={variant} />;
+    case 'wifi':
+      return <Wifi t={t} accent={accent} variant={variant} />;
+    case 'touch':
+      return <Touch t={t} accent={accent} variant={variant} />;
+    default:
+      return <Globe t={t} accent={accent} x={540} y={1000} s={1.0} />;
+  }
+};

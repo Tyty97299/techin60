@@ -1,0 +1,111 @@
+{
+  "slug": "exag-email-print-factory",
+  "title": "Printing One Email on a Giant Newspaper Printing Press",
+  "topic": "How small an email really is, and how newspaper presses work",
+  "episodeNumber": 13,
+  "category": "exaggerated",
+  "hookStyle": "bold claim",
+  "experiment": "Visual style: newsreel black-and-white look for the overkill part, full colour returns for the real facts (vs full-colour baseline)",
+  "captionStyle": "lowerThird",
+  "publishAt": "08:00",
+  "accent": "#FFB347",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "look": "newsreel",
+      "asset": "assets/email_press.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.2,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.56},
+      "headline": {"text": "ONE EMAIL. ONE GIANT PRESS.", "highlight": "GIANT PRESS", "size": 108},
+      "voice": "To print one email, we fire up a giant newspaper press. Every copy must be perfect.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "click"}]
+    },
+    {
+      "id": "overkill-press",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "look": "newsreel",
+      "variant": "printingPress",
+      "headline": {"text": "70,000 COPIES AN HOUR", "highlight": "70,000", "size": 112},
+      "voice": "This press prints about 70,000 newspapers every hour. Your email gets the full print run.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "click"}, {"at": 3.2, "name": "pop"}]
+    },
+    {
+      "id": "overkill-roll",
+      "type": "kenBurnsImage",
+      "seconds": 8,
+      "look": "newsreel",
+      "asset": "assets/email_press.jpg",
+      "tilt3d": {"fromRotateY": -12, "toRotateY": 10, "fromRotateX": 4, "toRotateX": 0, "fromZ": -40, "toZ": 70},
+      "fromZoom": 1.18,
+      "toZoom": 1.34,
+      "fromFocus": {"x": 0.42, "y": 0.56},
+      "toFocus": {"x": 0.55, "y": 0.5},
+      "headline": {"text": "PAPER BY THE TON", "highlight": "TON", "size": 122},
+      "voice": "Newsprint comes on rolls that weigh over a ton. Each copy needs fresh ink, rollers, and drying time.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}]
+    },
+    {
+      "id": "overkill-trucks",
+      "type": "pixelArt",
+      "seconds": 9,
+      "look": "newsreel",
+      "variant": "printingPress",
+      "headline": {"text": "LOAD THE TRUCKS", "highlight": "TRUCKS", "size": 116},
+      "voice": "Then we stack the copies, load them on trucks, and drive your email across town.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "pop"}, {"at": 3.8, "name": "click"}]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "look": "newsreel",
+      "asset": "assets/email_press.jpg",
+      "fromZoom": 1.26,
+      "toZoom": 1.1,
+      "fromFocus": {"x": 0.55, "y": 0.48},
+      "toFocus": {"x": 0.45, "y": 0.52},
+      "headline": {"text": "ALL THAT... FOR ONE EMAIL?", "highlight": "ONE EMAIL", "size": 102},
+      "voice": "That is a lot of work for one message. But the press never asks why. It just prints.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.6, "name": "pop"}]
+    },
+    {
+      "id": "real-tiny",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "printingPress",
+      "headline": {"text": "REAL EMAIL: A FEW KILOBYTES", "highlight": "FEW KILOBYTES", "size": 100},
+      "voice": "Here is the truth. A short email is only a few kilobytes of text. It fits on less than one page.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+    },
+    {
+      "id": "real-how",
+      "type": "kenBurnsImage",
+      "seconds": 8.5,
+      "asset": "assets/whatif_server_room.jpg",
+      "tilt3d": {"fromRotateY": 12, "toRotateY": -10, "fromRotateX": 2, "toRotateX": 0, "fromZ": -30, "toZ": 80},
+      "fromZoom": 1.1,
+      "toZoom": 1.24,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.46},
+      "headline": {"text": "IT MOVES AT LIGHT SPEED", "highlight": "LIGHT SPEED", "size": 108},
+      "voice": "Your real email goes to a data center, then rides fiber cables to your friend in seconds.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "click"}, {"at": 3.8, "name": "ding"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for more everyday tech, every day.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}

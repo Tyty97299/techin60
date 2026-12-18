@@ -18,6 +18,26 @@ export type SfxCue = {
   volume?: number;
 };
 
+/** Full-scene colour treatment: black-and-white newsreel film, or green CRT monitor. */
+export type LookType = 'newsreel' | 'crt';
+
+/** A big on-screen punch word (used when captions are off). */
+export type PunchWordConfig = {
+  text: string;
+  /** Seconds after the scene starts. */
+  at: number;
+  /** How long the word stays on screen. Default 1.9. */
+  seconds?: number;
+  /** 'accent' (default) or 'white'. */
+  color?: 'accent' | 'white';
+  /** Font size in px. Default 210 (auto-shrinks for long words). */
+  size?: number;
+  /** Degrees of tilt. Default -4 or 4. */
+  rotate?: number;
+  /** Absolute top in px. Default 950. */
+  top?: number;
+};
+
 export type HeadlineConfig = {
   text: string;
   /** Word (or words) in the text that gets the accent colour. */
@@ -51,6 +71,8 @@ export type StatConfig = {
   note?: string;
   startAt?: number;
   countSeconds?: number;
+  /** Human-friendly display override, e.g. "5.5B" instead of 5,500 million. */
+  display?: string;
 };
 
 type SceneBase = {
@@ -65,6 +87,10 @@ type SceneBase = {
   voiceTail?: number;
   /** One-shot sound effects, timed in seconds after the scene starts. */
   sfx?: SfxCue[];
+  /** Full-scene colour look (newsreel black-and-white, green CRT). No look = full colour. */
+  look?: LookType;
+  /** Big punch words shown over the scene (works with captionStyle "none"). */
+  punchWords?: PunchWordConfig[];
 };
 
 /** (a) Full-screen image with a slow Ken Burns zoom / pan. */
@@ -147,6 +173,36 @@ export type WaveBitsConfig = {
   cycles?: number;
   /** Seconds per bit. Default 0.55. */
   bitSeconds?: number;
+  /** Bottom labels and right-hand status pill (optional). */
+  zeroLabel?: string;
+  oneLabel?: string;
+  pill?: string;
+};
+
+/** Code-drawn CRT terminal scene: typed lines, optional Morse symbol strip. */
+export type TerminalConfig = {
+  /** Small header line inside the terminal, e.g. "MORSE-NET // TTY-01". */
+  kicker?: string;
+  /** Big title typed at the top of the screen. */
+  title?: string;
+  /** Lines typed one after another, with a blinking cursor. */
+  lines: string[];
+  prompt?: string;
+  /** Seconds per typed character. Default 0.045. */
+  charSeconds?: number;
+  /** Pause between lines in seconds. Default 0.4. */
+  lineGap?: number;
+  /** Optional Morse string of dots, dashes and spaces, e.g. "... --- ...". */
+  morse?: string;
+  /** Caption under the Morse symbols. */
+  morseLabel?: string;
+  /** Bottom status text when there is no Morse strip. */
+  footer?: string;
+};
+
+export type TerminalScene = SceneBase & {
+  type: 'terminal';
+  config: TerminalConfig;
 };
 
 /** (c) Code-drawn animated diagrams in the brand look. */
@@ -159,7 +215,23 @@ export type DiagramScene = SceneBase & {
 /** (f) 8-bit pixel-art animation drawn entirely in code on a canvas. */
 export type PixelArtScene = SceneBase & {
   type: 'pixelArt';
-  variant: 'reactor' | 'earbuds' | 'explosion' | 'touchGrid' | 'wifi' | 'phoneBattery' | 'typewriter';
+  variant:
+    | 'reactor'
+    | 'earbuds'
+    | 'explosion'
+    | 'touchGrid'
+    | 'wifi'
+    | 'phoneBattery'
+    | 'typewriter'
+    | 'printingPress'
+    | 'satellite'
+    | 'windFarm'
+    | 'iceShelf'
+    | 'carWash'
+    | 'supercomputer'
+    | 'morse'
+    | 'fingerprint'
+    | 'chip';
   headline?: HeadlineConfig;
   /** Accent colour for the pixel scene. */
   color?: string;
@@ -168,10 +240,12 @@ export type PixelArtScene = SceneBase & {
 /** (g) 2D cartoon character living in a 3D room, with a moving 3D camera. */
 export type Cartoon3DScene = SceneBase & {
   type: 'cartoon3d';
-  variant?: 'livingRoom';
+  variant?: 'livingRoom' | 'dataCenter';
   headline?: HeadlineConfig;
-  /** What the character holds: a glowing phone or a charger. */
-  prop?: 'phone' | 'charger';
+  /** What the character holds: a glowing phone, a charger, or nothing. */
+  prop?: 'phone' | 'charger' | 'none';
+  /** Walk in place (legs and arms swing). */
+  walk?: boolean;
   /** Camera move: start and end yaw (deg), pitch (deg) and dolly (px). */
   fromYaw?: number;
   toYaw?: number;
@@ -179,6 +253,32 @@ export type Cartoon3DScene = SceneBase & {
   toPitch?: number;
   fromDolly?: number;
   toDolly?: number;
+};
+
+/** (h) Flat-vector cartoon scene: custom SVG art, a recurring mascot and beat-based layout changes. */
+export type CartoonLayout = 'hero' | 'focus' | 'wide';
+export type CartoonMascotPose = 'shocked' | 'point' | 'shrug' | 'hold' | 'think' | 'cheer' | 'wave' | 'cool';
+export type CartoonBeat = {
+  /** Seconds after the scene starts. */
+  at: number;
+  layout?: CartoonLayout;
+  pose?: CartoonMascotPose;
+  /** Optional headline override for this beat. */
+  headline?: string;
+  kicker?: string;
+};
+
+export type CartoonScene = SceneBase & {
+  type: 'cartoon';
+  /** Illustration family, e.g. "nuclear", "lightning", "wifi". */
+  art: string;
+  /** Variant inside the family, e.g. "reactor", "earbuds". */
+  variant: string;
+  headline?: HeadlineConfig;
+  kicker?: string;
+  stat?: StatConfig;
+  badges?: string[];
+  beats?: CartoonBeat[];
 };
 
 /** (d) Bold kinetic text over an optional image (or a dark brand backdrop). */
@@ -193,6 +293,8 @@ export type KineticTextScene = SceneBase & {
 /** (e) End card with "TECH IN 60" and @tylian.dev. */
 export type EndCardScene = SceneBase & {
   type: 'endCard';
+  /** "cartoon" uses the flat-vector mascot end card. */
+  variant?: 'cartoon';
   headline?: string;
   cta?: string;
   handle?: string;
@@ -207,7 +309,9 @@ export type Scene =
   | KineticTextScene
   | EndCardScene
   | PixelArtScene
-  | Cartoon3DScene;
+  | Cartoon3DScene
+  | TerminalScene
+  | CartoonScene;
 
 export type EpisodeScript = {
   slug: string;

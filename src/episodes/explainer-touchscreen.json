@@ -14,101 +14,188 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "cartoon3d",
+      "type": "cartoon",
       "seconds": 6.5,
-      "variant": "livingRoom",
-      "prop": "phone",
-      "fromYaw": -24,
-      "toYaw": 10,
-      "fromPitch": 8,
-      "toPitch": 2,
-      "fromDolly": -160,
-      "toDolly": 60,
-      "headline": {"text": "YOUR PHONE FEELS YOUR FINGER", "highlight": "FEELS", "size": 100},
-      "voice": "Your phone feels your finger before you even tap. Here is how a touchscreen works.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.6, "name": "pop"}]
+      "art": "touch",
+      "variant": "finger",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "YOUR PHONE FEELS YOUR FINGER",
+        "highlight": "FEELS",
+        "size": 100
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "pop"
+        }
+      ],
+      "voice": "Your phone feels your finger before you even tap. Here is how a touchscreen works."
     },
     {
       "id": "grid",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 8.5,
-      "variant": "touchGrid",
-      "headline": {"text": "A GRID OF TINY ELECTRODES", "highlight": "ELECTRODES", "size": 100},
-      "voice": "Under the glass sits a grid of tiny transparent electrodes. The phone checks them hundreds of times every second.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.9, "name": "click"}]
+      "art": "touch",
+      "variant": "grid",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "A GRID OF TINY ELECTRODES",
+        "highlight": "ELECTRODES",
+        "size": 100
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.9,
+          "name": "click"
+        }
+      ],
+      "voice": "Under the glass sits a grid of tiny transparent electrodes. The phone checks them hundreds of times every second."
     },
     {
       "id": "finger-charge",
-      "type": "cartoon3d",
+      "type": "cartoon",
       "seconds": 9,
-      "variant": "livingRoom",
-      "prop": "phone",
-      "fromYaw": 16,
-      "toYaw": -8,
-      "fromPitch": 4,
-      "toPitch": 8,
-      "fromDolly": 120,
-      "toDolly": -60,
-      "headline": {"text": "YOUR FINGER CARRIES CHARGE", "highlight": "CHARGE", "size": 100},
-      "voice": "Your body can conduct electricity. When your finger gets close, it changes the small electric charge on the grid.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.4, "name": "pop"}]
+      "art": "touch",
+      "variant": "charge",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "YOUR FINGER CARRIES CHARGE",
+        "highlight": "CHARGE",
+        "size": 100
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.4,
+          "name": "pop"
+        }
+      ],
+      "voice": "Your body can conduct electricity. When your finger gets close, it changes the small electric charge on the grid."
     },
     {
       "id": "chip-measures",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 9,
-      "variant": "touchGrid",
-      "headline": {"text": "IT MEASURES THE CHANGE", "highlight": "CHANGE", "size": 112},
-      "voice": "The chip measures that tiny change in charge. It works out exactly where you touched, and which finger.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}]
+      "art": "touch",
+      "variant": "chip",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "IT MEASURES THE CHANGE",
+        "highlight": "CHANGE",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "click"
+        }
+      ],
+      "voice": "The chip measures that tiny change in charge. It works out exactly where you touched, and which finger."
     },
     {
       "id": "gloves",
-      "type": "cartoon3d",
+      "type": "cartoon",
       "seconds": 9,
-      "variant": "livingRoom",
-      "prop": "charger",
-      "fromYaw": -10,
-      "toYaw": 18,
-      "fromPitch": 6,
-      "toPitch": 2,
-      "fromDolly": -100,
-      "toDolly": 140,
-      "headline": {"text": "WHY GLOVES DO NOT WORK", "highlight": "GLOVES", "size": 104},
-      "voice": "That is why winter gloves do not work. They block the charge. Water drops can confuse the screen too.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.0, "name": "pop"}]
+      "art": "touch",
+      "variant": "gloves",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "WHY GLOVES DO NOT WORK",
+        "highlight": "GLOVES",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.0,
+          "name": "pop"
+        }
+      ],
+      "voice": "That is why winter gloves do not work. They block the charge. Water drops can confuse the screen too."
     },
     {
       "id": "fast-sampling",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 8,
-      "variant": "touchGrid",
-      "headline": {"text": "240 READS PER SECOND", "highlight": "240", "size": 124},
-      "voice": "Modern phones read touch up to two hundred forty times a second. That is why it feels instant.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "ding"}]
+      "art": "touch",
+      "variant": "sampling",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "240 READS PER SECOND",
+        "highlight": "240",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "ding"
+        }
+      ],
+      "voice": "Modern phones read touch up to two hundred forty times a second. That is why it feels instant."
     },
     {
       "id": "remember",
-      "type": "cartoon3d",
+      "type": "cartoon",
       "seconds": 8.5,
-      "variant": "livingRoom",
-      "prop": "phone",
-      "fromYaw": 8,
-      "toYaw": -14,
-      "fromPitch": 2,
-      "toPitch": 6,
-      "fromDolly": 160,
-      "toDolly": -40,
-      "headline": {"text": "NEXT TIME YOU TAP", "highlight": "TAP", "size": 120},
-      "voice": "Next time you tap, remember: your phone is measuring a tiny electric change on a hidden grid.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "pop"}]
+      "art": "touch",
+      "variant": "remember",
+      "kicker": "EXPLAINER",
+      "headline": {
+        "text": "NEXT TIME YOU TAP",
+        "highlight": "TAP",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.6,
+          "name": "pop"
+        }
+      ],
+      "voice": "Next time you tap, remember: your phone is measuring a tiny electric change on a hidden grid."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 for more explainers like this one.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

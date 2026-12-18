@@ -13,111 +13,220 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6,
-      "asset": "assets/exag_lightning_city.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.2,
-      "fromFocus": {"x": 0.5, "y": 0.42},
-      "toFocus": {"x": 0.5, "y": 0.5},
-      "headline": {"text": "CHARGING YOUR PHONE WITH LIGHTNING", "highlight": "LIGHTNING", "size": 104},
-      "voice": "Charging your phone with a lightning bolt. One strike. Full battery.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 1.4, "name": "pop"}]
+      "art": "lightning",
+      "variant": "bolt",
+      "kicker": "ONE STRIKE. FULL BATTERY.",
+      "headline": {
+        "text": "CHARGING YOUR PHONE WITH LIGHTNING",
+        "highlight": "LIGHTNING",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "pop"
+        }
+      ],
+      "voice": "Charging your phone with a lightning bolt. One strike. Full battery."
     },
     {
       "id": "escalate-fast",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_lightning_city.jpg",
-      "tilt3d": {"fromRotateY": -12, "toRotateY": 10, "fromRotateX": 6, "toRotateX": -2, "fromZ": -40, "toZ": 80},
-      "fromZoom": 1.18,
-      "toZoom": 1.34,
-      "fromFocus": {"x": 0.52, "y": 0.46},
-      "toFocus": {"x": 0.48, "y": 0.5},
-      "headline": {"text": "ZERO TO FULL IN 30 MICROSECONDS", "highlight": "30 MICROSECONDS", "size": 96},
-      "voice": "One bolt lasts about thirty microseconds. That is faster than any charger on Earth.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.8, "name": "click"}]
+      "art": "lightning",
+      "variant": "fast",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "ZERO TO FULL IN 30 MICROSECONDS",
+        "highlight": "30 MICROSECONDS",
+        "size": 96
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.8,
+          "name": "click"
+        }
+      ],
+      "voice": "One bolt lasts about thirty microseconds. That is faster than any charger on Earth."
     },
     {
       "id": "escalate-energy",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 7.5,
-      "variant": "explosion",
-      "headline": {"text": "1 BILLION JOULES. ONE PHONE.", "highlight": "1 BILLION JOULES", "size": 100},
-      "voice": "One strike carries about one billion joules. Your phone needs about sixty nine thousand.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "pop"}, {"at": 3.6, "name": "click"}]
+      "art": "lightning",
+      "variant": "energy",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "1 BILLION JOULES. ONE PHONE.",
+        "highlight": "1 BILLION JOULES",
+        "size": 100
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.6,
+          "name": "click"
+        }
+      ],
+      "voice": "One strike carries about one billion joules. Your phone needs about sixty nine thousand."
     },
     {
       "id": "guarantee",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 5.5,
-      "asset": "assets/exag_phone_charging.jpg",
-      "lines": [
-        {"text": "STORM CHARGED", "highlight": "STORM"},
-        {"text": "GUARANTEED"}
+      "art": "lightning",
+      "variant": "guarantee",
+      "kicker": "NO CABLE NEEDED",
+      "headline": {
+        "text": "STORM CHARGED GUARANTEED",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "pop"
+        }
       ],
-      "footer": "NO CABLE NEEDED",
-      "voice": "No cable. No plug. No problem. Storm charged, guaranteed.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "pop"}]
+      "voice": "No cable. No plug. No problem. Storm charged, guaranteed."
     },
     {
       "id": "real-bolt",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_lightning_city.jpg",
-      "fromZoom": 1.26,
-      "toZoom": 1.08,
-      "fromFocus": {"x": 0.45, "y": 0.4},
-      "toFocus": {"x": 0.5, "y": 0.46},
-      "stat": {"kicker": "REAL LIGHTNING", "value": 30000, "label": "amps in one bolt", "note": "often cited near 100 million volts, gone in 30 microseconds", "countSeconds": 1.5},
-      "voice": "Here is the truth. A lightning bolt can carry about thirty thousand amps at a hundred million volts.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "art": "lightning",
+      "variant": "realBolt",
+      "kicker": "REAL SCIENCE",
+      "stat": {
+        "kicker": "REAL LIGHTNING",
+        "value": 30000,
+        "label": "amps in one bolt",
+        "note": "often cited near 100 million volts, gone in 30 microseconds",
+        "countSeconds": 1.5
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "voice": "Here is the truth. A lightning bolt can carry about thirty thousand amps at a hundred million volts."
     },
     {
       "id": "real-why",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_phone_charging.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.54},
-      "headline": {"text": "WHY IT WOULD FRY YOUR PHONE", "highlight": "FRY", "size": 104},
-      "voice": "Your phone needs steady low voltage. A lightning bolt dumps huge energy in a tiny moment. It would fry it.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.2, "name": "click"}]
+      "art": "lightning",
+      "variant": "fry",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "WHY IT WOULD FRY YOUR PHONE",
+        "highlight": "FRY",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.2,
+          "name": "click"
+        }
+      ],
+      "voice": "Your phone needs steady low voltage. A lightning bolt dumps huge energy in a tiny moment. It would fry it."
     },
     {
       "id": "real-fast-charge",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/exag_phone_charging.jpg",
-      "lines": [
-        {"text": "REAL FAST CHARGING", "highlight": "FAST"},
-        {"text": "20 - 65 WATTS"}
+      "art": "lightning",
+      "variant": "fastCharge",
+      "kicker": "SAFE, STEADY, ABOUT 30 MINUTES",
+      "headline": {
+        "text": "REAL FAST CHARGING 20 - 65 WATTS",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "pop"
+        },
+        {
+          "at": 3.4,
+          "name": "ding"
+        }
       ],
-      "footer": "SAFE, STEADY, ABOUT 30 MINUTES",
-      "voice": "Real fast chargers push about twenty to sixty five watts, safely, in about half an hour.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "pop"}, {"at": 3.4, "name": "ding"}]
+      "voice": "Real fast chargers push about twenty to sixty five watts, safely, in about half an hour."
     },
     {
       "id": "advice",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6,
-      "asset": "assets/exag_charger_safe.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.55, "y": 0.56},
-      "headline": {"text": "CHARGE SMART", "highlight": "SMART", "size": 120},
-      "voice": "Charge smart. Use a certified charger and keep it away from water and heat.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "click"}]
+      "art": "lightning",
+      "variant": "advice",
+      "kicker": "REAL ADVICE",
+      "headline": {
+        "text": "CHARGE SMART",
+        "highlight": "SMART",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "click"
+        }
+      ],
+      "voice": "Charge smart. Use a certified charger and keep it away from water and heat."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

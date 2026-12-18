@@ -1,0 +1,108 @@
+{
+  "slug": "exag-wifi-satellite",
+  "title": "Getting One More Wi-Fi Bar by Launching Your Own Satellite",
+  "topic": "How Wi-Fi signal strength really works",
+  "episodeNumber": 14,
+  "category": "exaggerated",
+  "hookStyle": "bold claim",
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "09:15",
+  "accent": "#38E1FF",
+  "accent2": "#8AF7FF",
+  "voice": "en-GB-OliverNeural",
+  "rate": "+16%",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/wifi_satellite.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.45},
+      "toFocus": {"x": 0.5, "y": 0.52},
+      "headline": {"text": "ONE MORE BAR. LAUNCH A SATELLITE.", "highlight": "LAUNCH A SATELLITE", "size": 102},
+      "voice": "Your Wi-Fi shows two bars. Want three? Launch your own satellite.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+    },
+    {
+      "id": "overkill-rocket",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "satellite",
+      "headline": {"text": "CLEAR THE PAD", "highlight": "PAD", "size": 126},
+      "voice": "Build a rocket, fill it with fuel, and put your router in orbit. That should add one bar.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.8, "name": "click"}, {"at": 4.0, "name": "pop"}]
+    },
+    {
+      "id": "overkill-orbit",
+      "type": "kenBurnsImage",
+      "seconds": 8,
+      "asset": "assets/wifi_satellite.jpg",
+      "tilt3d": {"fromRotateY": -12, "toRotateY": 10, "fromRotateX": 4, "toRotateX": -2, "fromZ": -40, "toZ": 70},
+      "fromZoom": 1.16,
+      "toZoom": 1.3,
+      "fromFocus": {"x": 0.5, "y": 0.46},
+      "toFocus": {"x": 0.52, "y": 0.38},
+      "headline": {"text": "550 KILOMETRES UP", "highlight": "550", "size": 124},
+      "voice": "Low Earth orbit is about 550 kilometres up. The satellite circles the planet in about 90 minutes.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.0, "name": "click"}]
+    },
+    {
+      "id": "overkill-ground",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "satellite",
+      "headline": {"text": "A DISH ON YOUR ROOF", "highlight": "DISH", "size": 116},
+      "voice": "You also need a ground dish, a clear view of the sky, and a power budget for mission control.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "pop"}, {"at": 2.6, "name": "click"}]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/wifi_router_home.jpg",
+      "fromZoom": 1.05,
+      "toZoom": 1.2,
+      "fromFocus": {"x": 0.5, "y": 0.52},
+      "toFocus": {"x": 0.5, "y": 0.45},
+      "headline": {"text": "TWO BARS. STILL.", "highlight": "STILL", "size": 132},
+      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+    },
+    {
+      "id": "real-wifi",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "wifi",
+      "headline": {"text": "WI-FI IS SHORT-RANGE RADIO", "highlight": "SHORT-RANGE", "size": 104},
+      "voice": "Here is the real science. Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+    },
+    {
+      "id": "real-fix",
+      "type": "diagram",
+      "seconds": 8.5,
+      "diagram": "waveBits",
+      "config": {
+        "kicker": "WI-FI SIGNAL",
+        "title": "WAVES AND WALLS",
+        "bits": "101100101",
+        "cycles": 7,
+        "bitSeconds": 0.55,
+        "pill": "2.4 GHz ≈ 12.5 cm"
+      },
+      "voice": "Walls and distance weaken the signal. Move closer, switch to a mesh node, or plug in a cable.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}, {"at": 4.0, "name": "ding"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60. One more tech myth busted every day.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}

@@ -13,101 +13,198 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/whatif_server_room.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.52},
-      "headline": {"text": "WHAT IF THE INTERNET STOPPED?", "highlight": "INTERNET", "size": 108},
-      "voice": "What if the internet stopped for a whole day? No messages, no maps, no videos.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.3, "name": "click"}]
+      "art": "internet",
+      "variant": "globe",
+      "kicker": "WHAT IF...",
+      "headline": {
+        "text": "WHAT IF THE INTERNET STOPPED?",
+        "highlight": "INTERNET",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "click"
+        }
+      ],
+      "voice": "What if the internet stopped for a whole day? No messages, no maps, no videos."
     },
     {
       "id": "billions",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/whatif_server_room.jpg",
-      "tilt3d": {"fromRotateY": -12, "toRotateY": 10, "fromRotateX": 5, "toRotateX": -2, "fromZ": -50, "toZ": 80},
-      "fromZoom": 1.08,
-      "toZoom": 1.2,
-      "stat": {"kicker": "ONLINE TODAY", "value": 5500, "label": "million people", "note": "about 5.5 billion people use the internet", "countSeconds": 1.5},
-      "voice": "About five and a half billion people use the internet. All of them would notice.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "art": "internet",
+      "variant": "billions",
+      "kicker": "THE NUMBERS",
+      "stat": {
+        "kicker": "ONLINE TODAY",
+        "value": 5.5,
+        "display": "5.5B",
+        "label": "people online",
+        "note": "about 5.5 billion people use the internet",
+        "countSeconds": 1.5
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "voice": "About five and a half billion people use the internet. All of them would notice."
     },
     {
       "id": "no-services",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/whatif_city_phones.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.58},
-      "headline": {"text": "NO MAPS. NO PAYMENTS. NO STREAMING.", "highlight": "NO PAYMENTS", "size": 92},
-      "voice": "No maps. No ride apps. No streaming. Card payments and mobile payments would stop working.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "click"}]
+      "art": "internet",
+      "variant": "services",
+      "kicker": "WHAT IF...",
+      "headline": {
+        "text": "NO MAPS. NO PAYMENTS. NO STREAMING.",
+        "highlight": "NO PAYMENTS",
+        "size": 92
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        }
+      ],
+      "voice": "No maps. No ride apps. No streaming. Card payments and mobile payments would stop working."
     },
     {
       "id": "slow-down",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8.5,
-      "asset": "assets/whatif_city_phones.jpg",
-      "fromZoom": 1.18,
-      "toZoom": 1.32,
-      "fromFocus": {"x": 0.48, "y": 0.52},
-      "toFocus": {"x": 0.56, "y": 0.6},
-      "headline": {"text": "SHOPS, BANKS, HOSPITALS SLOW DOWN", "highlight": "SLOW DOWN", "size": 92},
-      "voice": "Shops that only take card would close. Banks, hospitals and airlines depend on online systems too.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.6, "name": "pop"}]
+      "art": "internet",
+      "variant": "slowdown",
+      "kicker": "WHAT IF...",
+      "headline": {
+        "text": "SHOPS, BANKS, HOSPITALS SLOW DOWN",
+        "highlight": "SLOW DOWN",
+        "size": 92
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.6,
+          "name": "pop"
+        }
+      ],
+      "voice": "Shops that only take card would close. Banks, hospitals and airlines depend on online systems too."
     },
     {
       "id": "not-one-thing",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9,
-      "asset": "assets/whatif_server_room.jpg",
-      "fromZoom": 1.22,
-      "toZoom": 1.06,
-      "fromFocus": {"x": 0.5, "y": 0.55},
-      "toFocus": {"x": 0.5, "y": 0.48},
-      "headline": {"text": "THE INTERNET IS NOT ONE MACHINE", "highlight": "NOT ONE MACHINE", "size": 92},
-      "voice": "But the internet is not one machine. It is millions of networks, data centres and undersea cables.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.0, "name": "click"}]
+      "art": "internet",
+      "variant": "network",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "THE INTERNET IS NOT ONE MACHINE",
+        "highlight": "NOT ONE MACHINE",
+        "size": 92
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.0,
+          "name": "click"
+        }
+      ],
+      "voice": "But the internet is not one machine. It is millions of networks, data centres and undersea cables."
     },
     {
       "id": "one-cable",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 8.5,
-      "asset": "assets/whatif_city_phones.jpg",
-      "lines": [
-        {"text": "ONE CUT CABLE", "highlight": "ONE"},
-        {"text": "CAN SLOW A REGION"}
+      "art": "internet",
+      "variant": "cable",
+      "kicker": "SMALL OUTAGES HAPPEN EVERY YEAR",
+      "headline": {
+        "text": "ONE CUT CABLE CAN SLOW A REGION",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "pop"
+        }
       ],
-      "footer": "SMALL OUTAGES HAPPEN EVERY YEAR",
-      "voice": "So one cut cable can slow a region. But a full global shutdown for a day is very unlikely.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "pop"}]
+      "voice": "So one cut cable can slow a region. But a full global shutdown for a day is very unlikely."
     },
     {
       "id": "still-works",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 10,
-      "asset": "assets/whatif_server_room.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.54},
-      "headline": {"text": "WHAT STILL WORKS", "highlight": "STILL", "size": 120},
-      "callouts": [{"label": "PHONE CALLS", "sub": "older phone networks still run", "x": 0.34, "y": 0.62, "position": "above", "radius": 0, "startAt": 0.8}, {"label": "EMERGENCY LINES", "sub": "mostly still work", "x": 0.66, "y": 0.66, "position": "above", "radius": 0, "startAt": 2.6}],
-      "voice": "Phone calls and emergency lines would mostly still work, because they use older phone networks. When the internet returns, services recover fast.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.8, "name": "click"}, {"at": 2.6, "name": "click"}]
+      "art": "internet",
+      "variant": "stillWorks",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "WHAT STILL WORKS",
+        "highlight": "STILL",
+        "size": 108
+      },
+      "badges": [
+        "PHONE CALLS",
+        "EMERGENCY LINES"
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.8,
+          "name": "click"
+        },
+        {
+          "at": 2.6,
+          "name": "click"
+        }
+      ],
+      "voice": "Phone calls and emergency lines would mostly still work, because they use older phone networks. When the internet returns, services recover fast."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 and imagine tomorrow's tech with us.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

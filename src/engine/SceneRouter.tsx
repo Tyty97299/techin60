@@ -1,10 +1,13 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Captions} from './components/Captions';
+import {LookLayer} from './components/LookLayer';
 import {PopCaptions} from './components/PopCaptions';
+import {PunchWords} from './components/PunchWords';
 import type {Palette} from './theme';
 import type {
   Cartoon3DScene as Cartoon3DSceneType,
+  CartoonScene as CartoonSceneType,
   ColorCounterConfig,
   DiagramScene,
   EpisodeScript,
@@ -16,9 +19,12 @@ import type {
   Scene,
   SceneAudio,
   EndCardScene as EndCardSceneType,
+  TerminalScene as TerminalSceneType,
   WaveBitsConfig,
 } from './types';
 import {Cartoon3DScene} from './scenes/Cartoon3DScene';
+import {CartoonEndCard} from './scenes/CartoonEndCard';
+import {CartoonScene} from './scenes/CartoonScene';
 import {ColorCounterDiagram} from './scenes/ColorCounterDiagram';
 import {EndCardScene} from './scenes/EndCardScene';
 import {KenBurnsScene} from './scenes/KenBurnsScene';
@@ -26,6 +32,7 @@ import {KineticTextScene} from './scenes/KineticTextScene';
 import {PixelArtScene} from './scenes/PixelArtScene';
 import {PushInScene} from './scenes/PushInScene';
 import {RgbMixDiagram} from './scenes/RgbMixDiagram';
+import {TerminalScene} from './scenes/TerminalScene';
 import {WaveBitsDiagram} from './scenes/WaveBitsDiagram';
 
 /** Assets shown on the end card: the first four image assets of the episode. */
@@ -76,23 +83,37 @@ export const SceneRouter: React.FC<{
     case 'cartoon3d':
       visual = <Cartoon3DScene scene={scene as Cartoon3DSceneType} palette={palette} />;
       break;
+    case 'terminal':
+      visual = <TerminalScene scene={scene as TerminalSceneType} palette={palette} />;
+      break;
+    case 'cartoon':
+      visual = <CartoonScene scene={scene as CartoonSceneType} palette={palette} />;
+      break;
     case 'kineticText':
       visual = <KineticTextScene scene={scene as KineticTextSceneType} palette={palette} />;
       break;
     case 'endCard':
-      visual = <EndCardScene scene={scene as EndCardSceneType} palette={palette} stripAssets={stripAssets} />;
+      visual =
+        (scene as EndCardSceneType).variant === 'cartoon' ? (
+          <CartoonEndCard scene={scene as EndCardSceneType} palette={palette} />
+        ) : (
+          <EndCardScene scene={scene as EndCardSceneType} palette={palette} stripAssets={stripAssets} />
+        );
       break;
     default:
       visual = <AbsoluteFill style={{background: '#05070C'}} />;
   }
   return (
-    <AbsoluteFill>
-      {visual}
-      {captionStyle === 'pop' ? (
-        <PopCaptions scene={scene} audio={audio} accent={palette.accent} />
-      ) : captionStyle === 'none' ? null : (
-        <Captions scene={scene} audio={audio} accent={palette.accent} />
-      )}
-    </AbsoluteFill>
+    <LookLayer look={scene.look}>
+      <AbsoluteFill>
+        {visual}
+        {scene.punchWords?.length ? <PunchWords words={scene.punchWords} accent={palette.accent} /> : null}
+        {captionStyle === 'pop' ? (
+          <PopCaptions scene={scene} audio={audio} accent={palette.accent} />
+        ) : captionStyle === 'none' ? null : (
+          <Captions scene={scene} audio={audio} accent={palette.accent} />
+        )}
+      </AbsoluteFill>
+    </LookLayer>
   );
 };

@@ -13,25 +13,16 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6,
-      "asset": "assets/exag_ln2_lab.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.45
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.55
-      },
+      "art": "soda",
+      "variant": "can",
+      "kicker": "MINUS 196 DEGREES",
       "headline": {
         "text": "SODA + LIQUID NITROGEN",
         "highlight": "LIQUID NITROGEN",
         "size": 104
       },
-      "voice": "Chilling your soda with liquid nitrogen. Minus one hundred ninety six degrees.",
       "sfx": [
         {
           "at": 0.05,
@@ -41,29 +32,21 @@
           "at": 2.6,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "Chilling your soda with liquid nitrogen. Minus one hundred ninety six degrees."
     },
     {
       "id": "escalate-cold",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.0,
-      "asset": "assets/exag_soda_frozen.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.2,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.46
-      },
+      "art": "soda",
+      "variant": "cold",
+      "kicker": "OVERKILL MODE",
       "headline": {
         "text": "ICE COLD IN 3 SECONDS",
         "highlight": "3 SECONDS",
-        "size": 112
+        "size": 108
       },
-      "voice": "Ice cold in three seconds. Frost on the can. Fog on the floor.",
       "sfx": [
         {
           "at": 0,
@@ -73,37 +56,21 @@
           "at": 1.0,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "Ice cold in three seconds. Frost on the can. Fog on the floor."
     },
     {
       "id": "escalate-shatter",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 7,
-      "asset": "assets/exag_soda_frozen.jpg",
-      "tilt3d": {
-        "fromRotateY": -12,
-        "toRotateY": 12,
-        "fromRotateX": 5,
-        "toRotateX": -2,
-        "fromZ": -50,
-        "toZ": 80
-      },
-      "fromZoom": 1.22,
-      "toZoom": 1.38,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.42
-      },
-      "toFocus": {
-        "x": 0.54,
-        "y": 0.5
-      },
+      "art": "soda",
+      "variant": "shatter",
+      "kicker": "OVERKILL MODE",
       "headline": {
         "text": "IT MAY ALSO SHATTER",
         "highlight": "SHATTER",
-        "size": 112
+        "size": 108
       },
-      "voice": "It may also crack the can, or shatter frozen glass. Cryogenic freshness, guaranteed.",
       "sfx": [
         {
           "at": 0,
@@ -113,24 +80,20 @@
           "at": 2.2,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "It may also crack the can, or shatter frozen glass. Cryogenic freshness, guaranteed."
     },
     {
       "id": "guarantee",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 6.0,
-      "asset": "assets/exag_soda_frozen.jpg",
-      "lines": [
-        {
-          "text": "-196 DEGREES",
-          "highlight": "-196"
-        },
-        {
-          "text": "FROZEN FRESH"
-        }
-      ],
-      "footer": "CRYOGENIC FRESHNESS GUARANTEED",
-      "voice": "Cryogenic freshness guaranteed. No freezer needed. No fingers recommended.",
+      "art": "soda",
+      "variant": "guarantee",
+      "kicker": "CRYOGENIC FRESHNESS GUARANTEED",
+      "headline": {
+        "text": "-196 DEGREES FROZEN FRESH",
+        "size": 104
+      },
       "sfx": [
         {
           "at": 0,
@@ -140,29 +103,20 @@
           "at": 1.4,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "Cryogenic freshness guaranteed. No freezer needed. No fingers recommended."
     },
     {
       "id": "real-boil",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9,
-      "asset": "assets/exag_ln2_lab.jpg",
-      "fromZoom": 1.24,
-      "toZoom": 1.06,
-      "fromFocus": {
-        "x": 0.46,
-        "y": 0.42
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
+      "art": "soda",
+      "variant": "boil",
+      "kicker": "LIQUID NITROGEN BOILS AT -196°C",
       "headline": {
         "text": "THE REAL SCIENCE",
-        "highlight": "REAL",
-        "size": 120
+        "size": 104
       },
-      "voice": "Here is the truth. Liquid nitrogen boils at minus 196 degrees Celsius. It freezes things fast.",
       "sfx": [
         {
           "at": 0,
@@ -172,23 +126,16 @@
           "at": 0.4,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "Here is the truth. Liquid nitrogen boils at minus 196 degrees Celsius. It freezes things fast."
     },
     {
       "id": "real-expand",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_ln2_lab.jpg",
-      "fromZoom": 1.1,
-      "toZoom": 1.22,
-      "fromFocus": {
-        "x": 0.42,
-        "y": 0.56
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.62
-      },
+      "art": "soda",
+      "variant": "expand",
+      "kicker": "REAL SCIENCE",
       "stat": {
         "kicker": "1 LITRE BECOMES",
         "value": 700,
@@ -196,7 +143,6 @@
         "note": "in a sealed bottle, that pressure can make it burst",
         "countSeconds": 1.5
       },
-      "voice": "One litre becomes about seven hundred litres of gas. In a sealed bottle, that can make it burst.",
       "sfx": [
         {
           "at": 0,
@@ -206,29 +152,21 @@
           "at": 0.4,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "One litre becomes about seven hundred litres of gas. In a sealed bottle, that can make it burst."
     },
     {
       "id": "real-danger",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/exag_soda_frozen.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.54
-      },
+      "art": "soda",
+      "variant": "danger",
+      "kicker": "REAL SCIENCE",
       "headline": {
         "text": "AND IT CAN HURT YOU",
         "highlight": "HURT",
-        "size": 116
+        "size": 108
       },
-      "voice": "It also causes frostbite in seconds, and it can push out the air in a room.",
       "sfx": [
         {
           "at": 0,
@@ -238,29 +176,21 @@
           "at": 1.2,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "It also causes frostbite in seconds, and it can push out the air in a room."
     },
     {
       "id": "advice",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 7,
-      "asset": "assets/exag_soda_ice.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.46
-      },
+      "art": "soda",
+      "variant": "advice",
+      "kicker": "REAL ADVICE",
       "headline": {
         "text": "THE RIGHT WAY",
         "highlight": "RIGHT",
-        "size": 120
+        "size": 108
       },
-      "voice": "So use ice and water, or the fridge. They cool a can safely in minutes.",
       "sfx": [
         {
           "at": 0,
@@ -270,11 +200,13 @@
           "at": 0.4,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "So use ice and water, or the fridge. They cool a can safely in minutes."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
       "sfx": [

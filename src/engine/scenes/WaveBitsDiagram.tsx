@@ -119,10 +119,10 @@ export const WaveBitsDiagram: React.FC<{scene: DiagramScene; config: WaveBitsCon
         <circle cx={dotX} cy={dotY} r={26} fill={palette.accent} opacity={0.3} />
         {/* labels */}
         <text x={0} y={H - 34} fontFamily={theme.fonts.mono} fontWeight={700} fontSize={30} fill={theme.dim}>
-          SAME PHASE = 0
+          {config.zeroLabel ?? 'SAME PHASE = 0'}
         </text>
         <text x={W} y={H - 34} textAnchor="end" fontFamily={theme.fonts.mono} fontWeight={700} fontSize={30} fill={theme.dim}>
-          FLIPPED 180° = 1
+          {config.oneLabel ?? 'FLIPPED 180° = 1'}
         </text>
       </svg>
 
@@ -143,7 +143,7 @@ export const WaveBitsDiagram: React.FC<{scene: DiagramScene; config: WaveBitsCon
           BIT {String(bitNow + 1).padStart(2, '0')} / {String(n).padStart(2, '0')}
         </div>
         <div style={{fontFamily: theme.fonts.mono, fontWeight: 700, fontSize: 34, color: theme.ink, padding: '14px 26px', borderRadius: 18, background: 'rgba(255,255,255,0.06)'}}>
-          2.4 GHz ≈ 12.5 cm
+          {config.pill ?? '2.4 GHz ≈ 12.5 cm'}
         </div>
       </div>
     </AbsoluteFill>

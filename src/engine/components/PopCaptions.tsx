@@ -58,6 +58,7 @@ export const PopCaptions: React.FC<{
 
   return (
     <div
+      data-sanity="1"
       style={{
         position: 'absolute',
         left: 46,
@@ -91,12 +92,12 @@ export const PopCaptions: React.FC<{
               lineHeight: 1.04,
               letterSpacing: 1,
               textTransform: 'uppercase',
-              color: hot ? accent : '#FFFFFF',
+              color: hot ? accent : '#FFFDF7',
               opacity: clamp(s * 1.8, 0, 1),
               transform: `scale(${scale}) rotate(${rot}deg)`,
               transformOrigin: '50% 85%',
               textShadow:
-                '0 6px 0 #05070C, 0 -6px 0 #05070C, 6px 0 0 #05070C, -6px 0 0 #05070C, 5px 5px 0 #05070C, -5px 5px 0 #05070C, 5px -5px 0 #05070C, -5px -5px 0 #05070C, 0 16px 34px rgba(0,0,0,0.75)',
+                '0 6px 0 #12203A, 0 -6px 0 #12203A, 6px 0 0 #12203A, -6px 0 0 #12203A, 5px 5px 0 #12203A, -5px 5px 0 #12203A, 5px -5px 0 #12203A, -5px -5px 0 #12203A, 0 16px 0 rgba(18,32,58,0.35)',
             }}
           >
             {w.text}

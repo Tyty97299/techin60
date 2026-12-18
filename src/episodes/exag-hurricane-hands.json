@@ -13,115 +13,213 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6,
-      "asset": "assets/exag_hurricane_space.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.2,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.46},
-      "headline": {"text": "DRYING YOUR HANDS WITH A HURRICANE", "highlight": "HURRICANE", "size": 98},
-      "voice": "Drying your hands with a hurricane. Winds over 250 kilometres per hour.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 2.0, "name": "pop"}]
+      "art": "hurricane",
+      "variant": "storm",
+      "kicker": "WINDS OVER 250 KM/H",
+      "headline": {
+        "text": "DRYING YOUR HANDS WITH A HURRICANE",
+        "highlight": "HURRICANE",
+        "size": 98
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.0,
+          "name": "pop"
+        }
+      ],
+      "voice": "Drying your hands with a hurricane. Winds over 250 kilometres per hour."
     },
     {
       "id": "escalate-cat5",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_hurricane_space.jpg",
-      "tilt3d": {"fromRotateY": 14, "toRotateY": -10, "fromRotateX": 5, "toRotateX": -2, "fromZ": -50, "toZ": 90},
-      "fromZoom": 1.16,
-      "toZoom": 1.32,
-      "fromFocus": {"x": 0.5, "y": 0.52},
-      "toFocus": {"x": 0.48, "y": 0.44},
-      "headline": {"text": "CATEGORY 5 DRYNESS", "highlight": "CATEGORY 5", "size": 116},
-      "voice": "Category five dryness. It dries your hands, your sink, and your entire house.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}]
+      "art": "hurricane",
+      "variant": "cat5",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "CATEGORY 5 DRYNESS",
+        "highlight": "CATEGORY 5",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "click"
+        }
+      ],
+      "voice": "Category five dryness. It dries your hands, your sink, and your entire house."
     },
     {
       "id": "real-dryer",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_hand_dryer.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.55},
-      "headline": {"text": "YOUR DRYER: 2,000 WATTS", "highlight": "2,000 WATTS", "size": 108},
-      "voice": "A normal hand dryer uses about two thousand watts. The hurricane uses a bit more.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.6, "name": "pop"}]
+      "art": "hurricane",
+      "variant": "dryer",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "YOUR DRYER: 2,000 WATTS",
+        "highlight": "2,000 WATTS",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.6,
+          "name": "pop"
+        }
+      ],
+      "voice": "A normal hand dryer uses about two thousand watts. The hurricane uses a bit more."
     },
     {
       "id": "guarantee",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 5.5,
-      "asset": "assets/exag_hurricane_space.jpg",
-      "lines": [
-        {"text": "BONE DRY", "highlight": "DRY"},
-        {"text": "GUARANTEED"}
+      "art": "hurricane",
+      "variant": "guarantee",
+      "kicker": "SIDE EFFECTS: FLYING AWAY",
+      "headline": {
+        "text": "BONE DRY GUARANTEED",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "pop"
+        }
       ],
-      "footer": "SIDE EFFECTS: FLYING AWAY",
-      "voice": "Bone dry guaranteed. Side effects may include flying away.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "pop"}]
+      "voice": "Bone dry guaranteed. Side effects may include flying away."
     },
     {
       "id": "real-storm",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_hurricane_space.jpg",
-      "fromZoom": 1.26,
-      "toZoom": 1.08,
-      "fromFocus": {"x": 0.46, "y": 0.46},
-      "toFocus": {"x": 0.5, "y": 0.5},
-      "headline": {"text": "WHAT A HURRICANE REALLY IS", "highlight": "REALLY", "size": 98},
-      "voice": "Here is the truth. A hurricane is a huge storm with winds of at least 119 kilometres per hour.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "art": "hurricane",
+      "variant": "realStorm",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "WHAT A HURRICANE REALLY IS",
+        "highlight": "REALLY",
+        "size": 98
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "voice": "Here is the truth. A hurricane is a huge storm with winds of at least 119 kilometres per hour."
     },
     {
       "id": "real-energy",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_hurricane_space.jpg",
-      "fromZoom": 1.1,
-      "toZoom": 1.22,
-      "fromFocus": {"x": 0.52, "y": 0.52},
-      "toFocus": {"x": 0.48, "y": 0.46},
-      "stat": {"kicker": "HURRICANE ENERGY", "value": 200, "label": "times world daily electricity", "note": "scientists compare a hurricane's heat energy to 200 times global power use per day", "countSeconds": 1.5},
-      "voice": "Scientists say a hurricane's energy is many times the world's daily electricity use.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "art": "hurricane",
+      "variant": "energy",
+      "kicker": "REAL SCIENCE",
+      "stat": {
+        "kicker": "HURRICANE ENERGY",
+        "value": 200,
+        "label": "times world daily electricity",
+        "note": "scientists compare a hurricane's heat energy to 200 times global power use per day",
+        "countSeconds": 1.5
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "voice": "Scientists say a hurricane's energy is many times the world's daily electricity use."
     },
     {
       "id": "real-works",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/exag_hand_dryer.jpg",
-      "fromZoom": 1.12,
-      "toZoom": 1.24,
-      "fromFocus": {"x": 0.5, "y": 0.56},
-      "toFocus": {"x": 0.5, "y": 0.62},
-      "headline": {"text": "HOW A DRYER WORKS", "highlight": "WORKS", "size": 116},
-      "voice": "A hand dryer blows warm air. The air takes the water off your skin as it evaporates.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "click"}]
+      "art": "hurricane",
+      "variant": "works",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "HOW A DRYER WORKS",
+        "highlight": "WORKS",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.6,
+          "name": "click"
+        }
+      ],
+      "voice": "A hand dryer blows warm air. The air takes the water off your skin as it evaporates."
     },
     {
       "id": "advice",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 7,
-      "asset": "assets/exag_hand_dryer.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.54},
-      "headline": {"text": "FASTEST WAY TO DRY", "highlight": "FASTEST", "size": 112},
-      "voice": "For clean hands, warm air for forty seconds works. A paper towel is faster.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "click"}]
+      "art": "hurricane",
+      "variant": "advice",
+      "kicker": "REAL ADVICE",
+      "headline": {
+        "text": "FASTEST WAY TO DRY",
+        "highlight": "FASTEST",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "click"
+        }
+      ],
+      "voice": "For clean hands, warm air for forty seconds works. A paper towel is faster."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60. One real tech story, every single day.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

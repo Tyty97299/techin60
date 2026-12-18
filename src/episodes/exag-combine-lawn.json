@@ -13,116 +13,216 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6,
-      "asset": "assets/exag_combine_street.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.55},
-      "headline": {"text": "MOWING THE LAWN WITH A COMBINE", "highlight": "COMBINE", "size": 104},
-      "voice": "Mowing your lawn with a combine harvester. Thirteen point eight metres of cutting bar.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 2.4, "name": "pop"}]
+      "art": "combine",
+      "variant": "combine",
+      "kicker": "13.8 METRES OF CUTTING BAR",
+      "headline": {
+        "text": "MOWING THE LAWN WITH A COMBINE",
+        "highlight": "COMBINE",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.4,
+          "name": "pop"
+        }
+      ],
+      "voice": "Mowing your lawn with a combine harvester. Thirteen point eight metres of cutting bar."
     },
     {
       "id": "escalate-pass",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_combine_street.jpg",
-      "tilt3d": {"fromRotateY": 12, "toRotateY": -10, "fromRotateX": 4, "toRotateX": -2, "fromZ": -50, "toZ": 90},
-      "fromZoom": 1.16,
-      "toZoom": 1.32,
-      "fromFocus": {"x": 0.5, "y": 0.56},
-      "toFocus": {"x": 0.62, "y": 0.62},
-      "headline": {"text": "ONE PASS. PLUS THE TRAMPOLINE.", "highlight": "TRAMPOLINE", "size": 92},
-      "voice": "One pass and the grass is gone. Also the hedge, the fence, and the trampoline.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.8, "name": "pop"}]
+      "art": "combine",
+      "variant": "pass",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "ONE PASS. PLUS THE TRAMPOLINE.",
+        "highlight": "TRAMPOLINE",
+        "size": 92
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.8,
+          "name": "pop"
+        }
+      ],
+      "voice": "One pass and the grass is gone. Also the hedge, the fence, and the trampoline."
     },
     {
       "id": "real-mower",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_lawn_mower.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.6},
-      "toFocus": {"x": 0.52, "y": 0.68},
-      "headline": {"text": "YOUR MOWER: 0.5 METRES", "highlight": "0.5 METRES", "size": 110},
-      "callouts": [{"label": "0.5 m", "sub": "normal cutting width", "x": 0.52, "y": 0.7, "position": "above", "radius": 90, "startAt": 1.0}],
-      "voice": "A normal push mower cuts about half a metre in one go. Big difference.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.0, "name": "click"}]
+      "art": "combine",
+      "variant": "mower",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "YOUR MOWER: 0.5 METRES",
+        "highlight": "0.5 METRES",
+        "size": 108
+      },
+      "badges": [
+        "BIG DIFFERENCE"
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        }
+      ],
+      "voice": "A normal push mower cuts about half a metre in one go. Big difference."
     },
     {
       "id": "guarantee",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 5.5,
-      "asset": "assets/exag_combine_street.jpg",
-      "lines": [
-        {"text": "13.8 METRES", "highlight": "13.8"},
-        {"text": "FOR A 6 METRE LAWN"}
+      "art": "combine",
+      "variant": "guarantee",
+      "kicker": "CLEAN CUT GUARANTEED",
+      "headline": {
+        "text": "13.8 METRES FOR A 6 METRE LAWN",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "pop"
+        }
       ],
-      "footer": "CLEAN CUT GUARANTEED",
-      "voice": "Clean cut guaranteed. Grain tank included. Your neighbors will love it.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "pop"}]
+      "voice": "Clean cut guaranteed. Grain tank included. Your neighbors will love it."
     },
     {
       "id": "real-machine",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_combine_street.jpg",
-      "fromZoom": 1.26,
-      "toZoom": 1.08,
-      "fromFocus": {"x": 0.4, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.52},
-      "stat": {"kicker": "A BIG COMBINE", "value": 20, "label": "tonnes of machine", "note": "it costs more than most houses", "countSeconds": 1.3},
-      "voice": "Here is the truth. A big combine weighs around twenty tonnes and costs more than a house.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "art": "combine",
+      "variant": "realMachine",
+      "kicker": "REAL SCIENCE",
+      "stat": {
+        "kicker": "A BIG COMBINE",
+        "value": 20,
+        "label": "tonnes of machine",
+        "note": "it costs more than most houses",
+        "countSeconds": 1.3
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "voice": "Here is the truth. A big combine weighs around twenty tonnes and costs more than a house."
     },
     {
       "id": "real-grain",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.5,
-      "asset": "assets/exag_lawn_mower.jpg",
-      "fromZoom": 1.2,
-      "toZoom": 1.06,
-      "fromFocus": {"x": 0.5, "y": 0.62},
-      "toFocus": {"x": 0.5, "y": 0.55},
-      "headline": {"text": "BUILT FOR GRAIN, NOT GRASS", "highlight": "GRAIN", "size": 104},
-      "voice": "It is built to cut and thresh grain like wheat and corn. Short grass would just get scalped and ripped out.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.4, "name": "click"}]
+      "art": "combine",
+      "variant": "grain",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "BUILT FOR GRAIN, NOT GRASS",
+        "highlight": "GRAIN",
+        "size": 104
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.4,
+          "name": "click"
+        }
+      ],
+      "voice": "It is built to cut and thresh grain like wheat and corn. Short grass would just get scalped and ripped out."
     },
     {
       "id": "real-mow",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8,
-      "asset": "assets/exag_lawn_mower.jpg",
-      "fromZoom": 1.1,
-      "toZoom": 1.22,
-      "fromFocus": {"x": 0.56, "y": 0.7},
-      "toFocus": {"x": 0.6, "y": 0.76},
-      "headline": {"text": "ONE THIRD RULE", "highlight": "ONE THIRD", "size": 120},
-      "voice": "A sharp mower blade cuts cleanly. Never cut more than one third of the grass.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "pop"}]
+      "art": "combine",
+      "variant": "mow",
+      "kicker": "REAL ADVICE",
+      "headline": {
+        "text": "ONE THIRD RULE",
+        "highlight": "ONE THIRD",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.6,
+          "name": "pop"
+        }
+      ],
+      "voice": "A sharp mower blade cuts cleanly. Never cut more than one third of the grass."
     },
     {
       "id": "advice",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 7,
-      "asset": "assets/exag_lawn_mower.jpg",
-      "fromZoom": 1.06,
-      "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.6},
-      "toFocus": {"x": 0.5, "y": 0.66},
-      "headline": {"text": "KEEP IT SIMPLE", "highlight": "SIMPLE", "size": 120},
-      "voice": "So keep the combine on the farm, and use a mower for your lawn.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "click"}]
+      "art": "combine",
+      "variant": "advice",
+      "kicker": "REAL ADVICE",
+      "headline": {
+        "text": "KEEP IT SIMPLE",
+        "highlight": "SIMPLE",
+        "size": 108
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "click"
+        }
+      ],
+      "voice": "So keep the combine on the farm, and use a mower for your lawn."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 for one real tech story every day.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "slug": "exag-watch-windfarm",
+  "title": "Charging Your Smartwatch With a Giant Wind Farm",
+  "topic": "Smartwatch batteries and how wind power works",
+  "episodeNumber": 15,
+  "category": "exaggerated",
+  "hookStyle": "bold claim",
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "10:30",
+  "accent": "#2BE06B",
+  "accent2": "#FFD34D",
+  "voice": "en-AU-WilliamMultilingualNeural",
+  "rate": "+8%",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/watch_windfarm.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.56},
+      "headline": {"text": "ONE WATCH. ONE WIND FARM.", "highlight": "WIND FARM", "size": 108},
+      "voice": "Your smartwatch is low on battery. So you build a giant wind farm to charge it.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+    },
+    {
+      "id": "overkill-turbine",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "windFarm",
+      "headline": {"text": "3 MEGAWATTS PER TURBINE", "highlight": "3 MEGAWATTS", "size": 104},
+      "voice": "One modern wind turbine can make about three megawatts at full power. That is a lot of electricity.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.6, "name": "pop"}]
+    },
+    {
+      "id": "overkill-math",
+      "type": "kenBurnsImage",
+      "seconds": 8,
+      "asset": "assets/watch_windfarm.jpg",
+      "tilt3d": {"fromRotateY": -10, "toRotateY": 12, "fromRotateX": 3, "toRotateX": 0, "fromZ": -40, "toZ": 70},
+      "fromZoom": 1.16,
+      "toZoom": 1.3,
+      "fromFocus": {"x": 0.5, "y": 0.58},
+      "toFocus": {"x": 0.5, "y": 0.5},
+      "stat": {
+        "kicker": "ONE TURBINE AT FULL POWER",
+        "value": 700,
+        "label": "watches every second",
+        "note": "3 MW ≈ 833 Wh per second",
+        "countSeconds": 1.5
+      },
+      "voice": "At full power, one turbine makes enough energy to charge about 700 smartwatches every second.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+    },
+    {
+      "id": "overkill-cables",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "windFarm",
+      "headline": {"text": "NOW BUILD THE GRID", "highlight": "GRID", "size": 118},
+      "voice": "But wind does not blow all the time. You need cables, transformers, and a grid to move the power.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.8, "name": "pop"}]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/watch_windfarm.jpg",
+      "fromZoom": 1.26,
+      "toZoom": 1.1,
+      "fromFocus": {"x": 0.42, "y": 0.62},
+      "toFocus": {"x": 0.5, "y": 0.5},
+      "headline": {"text": "YOUR WATCH NEEDS 1 WATT HOUR", "highlight": "1 WATT HOUR", "size": 96},
+      "voice": "Your watch only needs about one watt hour. The wind farm is busy powering whole towns.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+    },
+    {
+      "id": "real-watch",
+      "type": "cartoon3d",
+      "seconds": 9,
+      "variant": "livingRoom",
+      "prop": "charger",
+      "fromYaw": -22,
+      "toYaw": 12,
+      "fromPitch": 7,
+      "toPitch": 1,
+      "fromDolly": -150,
+      "toDolly": 80,
+      "headline": {"text": "A TINY BATTERY", "highlight": "TINY", "size": 124},
+      "voice": "Here is the real number. A smartwatch battery holds about one watt hour. A small charger fills it in about an hour.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "ding"}, {"at": 3.4, "name": "click"}]
+    },
+    {
+      "id": "real-grid",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "windFarm",
+      "headline": {"text": "WIND POWERS THE GRID", "highlight": "GRID", "size": 116},
+      "voice": "Wind farms feed the shared electricity grid. The grid is steady, but wind power rises and falls with the weather.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}, {"at": 4.0, "name": "ding"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for a new tech fact every day.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}

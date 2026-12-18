@@ -14,25 +14,16 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_nuclear_plant.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.45
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.52
-      },
+      "art": "nuclear",
+      "variant": "reactor",
+      "kicker": "ONE REACTOR. TWO TINY EARBUDS.",
       "headline": {
         "text": "EARBUDS × NUCLEAR PLANT",
         "highlight": "NUCLEAR PLANT",
-        "size": 110
+        "size": 108
       },
-      "voice": "Charging your earbuds with a nuclear power plant. One reactor. Two tiny earbuds.",
       "sfx": [
         {
           "at": 0.05,
@@ -42,19 +33,21 @@
           "at": 2.8,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "Charging your earbuds with a nuclear power plant. One reactor. Two tiny earbuds."
     },
     {
       "id": "pixel-reactor",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 6.5,
+      "art": "nuclear",
       "variant": "reactor",
+      "kicker": "NUCLEAR POWER",
       "headline": {
         "text": "ONE REACTOR = 1,000 MW",
         "highlight": "1,000 MW",
-        "size": 112
+        "size": 108
       },
-      "voice": "A real reactor makes about one thousand megawatts. That is power for a whole city.",
       "sfx": [
         {
           "at": 0,
@@ -64,19 +57,21 @@
           "at": 0.6,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "A real reactor makes about one thousand megawatts. That is power for a whole city."
     },
     {
       "id": "pixel-earbuds",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 6.5,
+      "art": "nuclear",
       "variant": "earbuds",
+      "kicker": "TINY BATTERY",
       "headline": {
         "text": "YOUR CASE: 2 WATT HOURS",
         "highlight": "2 WATT HOURS",
         "size": 104
       },
-      "voice": "Your earbud case holds about two watt hours. That is a tiny amount of energy.",
       "sfx": [
         {
           "at": 0,
@@ -86,23 +81,16 @@
           "at": 3.4,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "Your earbud case holds about two watt hours. That is a tiny amount of energy."
     },
     {
       "id": "one-second-math",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/exag_earbuds_case.jpg",
-      "fromZoom": 1.05,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.48
-      },
+      "art": "nuclear",
+      "variant": "math",
+      "kicker": "DO THE MATH",
       "stat": {
         "kicker": "IN ONE SECOND",
         "value": 278,
@@ -110,7 +98,6 @@
         "note": "enough for over 100,000 earbud cases",
         "countSeconds": 1.6
       },
-      "voice": "In one second, that reactor makes about two hundred seventy eight kilowatt hours.",
       "sfx": [
         {
           "at": 0,
@@ -120,19 +107,21 @@
           "at": 0.3,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "In one second, that reactor makes about two hundred seventy eight kilowatt hours."
     },
     {
       "id": "guarantee",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 5.0,
-      "variant": "earbuds",
+      "art": "nuclear",
+      "variant": "guarantee",
+      "kicker": "OVERKILL MODE",
       "headline": {
         "text": "CLEAN ENERGY. GUARANTEED.",
         "highlight": "GUARANTEED",
         "size": 104
       },
-      "voice": "Clean energy. Zero cables. Full charge guaranteed.",
       "sfx": [
         {
           "at": 0,
@@ -142,19 +131,21 @@
           "at": 1.8,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "Clean energy. Zero cables. Full charge guaranteed."
     },
     {
       "id": "real-steady",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 9,
-      "variant": "reactor",
+      "art": "nuclear",
+      "variant": "steady",
+      "kicker": "REAL SCIENCE",
       "headline": {
         "text": "THE REAL CATCH",
         "highlight": "REAL",
-        "size": 120
+        "size": 108
       },
-      "voice": "But here is the catch. Nuclear plants run at steady power. They cannot jump up and down.",
       "sfx": [
         {
           "at": 0,
@@ -164,37 +155,21 @@
           "at": 0.4,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "But here is the catch. Nuclear plants run at steady power. They cannot jump up and down."
     },
     {
       "id": "real-charger",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 10,
-      "asset": "assets/exag_earbuds_case.jpg",
-      "tilt3d": {
-        "fromRotateY": -12,
-        "toRotateY": 10,
-        "fromRotateX": 4,
-        "toRotateX": 0,
-        "fromZ": -40,
-        "toZ": 70
-      },
-      "fromZoom": 1.1,
-      "toZoom": 1.24,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.55
-      },
-      "toFocus": {
-        "x": 0.52,
-        "y": 0.48
-      },
+      "art": "nuclear",
+      "variant": "charger",
+      "kicker": "REAL SCIENCE",
       "headline": {
         "text": "THE BOTTLENECK IS THE CHARGER",
         "highlight": "CHARGER",
         "size": 96
       },
-      "voice": "Your charger is the bottleneck. It turns wall power into a safe low voltage for your earbuds.",
       "sfx": [
         {
           "at": 0,
@@ -204,29 +179,21 @@
           "at": 1.2,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "Your charger is the bottleneck. It turns wall power into a safe low voltage for your earbuds."
     },
     {
       "id": "real-advice",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 8.5,
-      "asset": "assets/exag_phone_charging.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.16,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.56
-      },
+      "art": "nuclear",
+      "variant": "advice",
+      "kicker": "REAL ADVICE",
       "headline": {
         "text": "PLUG IN. THAT IS ALL.",
         "highlight": "ALL",
-        "size": 120
+        "size": 108
       },
-      "voice": "A normal wall charger fills your earbuds in about an hour. It uses a tiny amount of energy.",
       "sfx": [
         {
           "at": 0,
@@ -236,11 +203,13 @@
           "at": 0.3,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "A normal wall charger fills your earbuds in about an hour. It uses a tiny amount of energy."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60. We explain the tech you use every day.",
       "sfx": [

@@ -8,6 +8,7 @@ import type {Palette} from '../theme';
 export const BrandTag: React.FC<{palette: Palette; episodeNumber?: number}> = ({palette, episodeNumber}) => {
   return (
     <div
+      data-sanity="1"
       style={{
         position: 'absolute',
         top: SAFE.top,

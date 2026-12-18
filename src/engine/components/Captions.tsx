@@ -58,13 +58,14 @@ export const Captions: React.FC<{
       }}
     >
       <div
+        data-sanity="1"
         style={{
           maxWidth: 920,
           padding: '16px 30px 18px',
-          borderRadius: 28,
-          background: 'rgba(5,7,12,0.80)',
-          border: '1.5px solid rgba(255,255,255,0.12)',
-          boxShadow: '0 14px 40px rgba(0,0,0,0.45)',
+          borderRadius: 30,
+          background: '#FFFDF7',
+          border: '5px solid #12203A',
+          boxShadow: '0 10px 0 rgba(18,32,58,0.22)',
           textAlign: 'center',
           fontFamily: theme.fonts.body,
           fontWeight: 800,
@@ -80,9 +81,9 @@ export const Captions: React.FC<{
             <span
               key={`${w.text}-${i}`}
               style={{
-                color: isCurrent ? accent : isSpoken ? theme.ink : theme.dim,
+                color: isCurrent ? accent : isSpoken ? '#12203A' : '#5B6B85',
                 opacity: i > current + 3 ? 0.72 : 1,
-                textShadow: isCurrent ? `0 0 22px ${accent}66` : undefined,
+                WebkitTextStroke: isCurrent ? '1.2px #12203A' : undefined,
               }}
             >
               {w.text}

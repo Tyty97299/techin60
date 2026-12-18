@@ -13,25 +13,16 @@
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 6.5,
-      "asset": "assets/03_person_at_screen.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.2,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.45
-      },
+      "art": "computer",
+      "variant": "noComputers",
+      "kicker": "WHAT IF...",
       "headline": {
         "text": "WHAT IF COMPUTERS NEVER EXISTED?",
         "highlight": "NEVER",
         "size": 104
       },
-      "voice": "What if computers never existed? No smartphones, no internet, no video games.",
       "sfx": [
         {
           "at": 0.05,
@@ -41,19 +32,21 @@
           "at": 0.3,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "What if computers never existed? No smartphones, no internet, no video games."
     },
     {
       "id": "paper",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 8,
-      "variant": "typewriter",
+      "art": "computer",
+      "variant": "paper",
+      "kicker": "WHAT IF...",
       "headline": {
         "text": "EVERYTHING ON PAPER",
         "highlight": "PAPER",
-        "size": 120
+        "size": 108
       },
-      "voice": "Every letter would be typed on paper. Bills, accounts and maps would live in filing cabinets.",
       "sfx": [
         {
           "at": 0,
@@ -63,29 +56,21 @@
           "at": 1.8,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "Every letter would be typed on paper. Bills, accounts and maps would live in filing cabinets."
     },
     {
       "id": "no-forecasts",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9.0,
-      "asset": "assets/whatif_city_phones.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.58
-      },
+      "art": "computer",
+      "variant": "noForecasts",
+      "kicker": "WHAT IF...",
       "headline": {
         "text": "NO FORECASTS. NO GPS. NO MRI.",
         "highlight": "NO MRI",
         "size": 102
       },
-      "voice": "No weather forecasts. No GPS. No card payments. No MRI scans, which need computers to build the pictures.",
       "sfx": [
         {
           "at": 0,
@@ -95,24 +80,20 @@
           "at": 2.4,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "No weather forecasts. No GPS. No card payments. No MRI scans, which need computers to build the pictures."
     },
     {
       "id": "moon",
-      "type": "kineticText",
+      "type": "cartoon",
       "seconds": 8.5,
-      "asset": "assets/whatif_city_phones.jpg",
-      "lines": [
-        {
-          "text": "NO MOON LANDING",
-          "highlight": "MOON"
-        },
-        {
-          "text": "AS WE KNOW IT"
-        }
-      ],
-      "footer": "APOLLO FLEW WITH A GUIDANCE COMPUTER",
-      "voice": "Even the Moon landing needed a computer. The Apollo guidance computer was tiny, but it flew the ship.",
+      "art": "computer",
+      "variant": "moon",
+      "kicker": "APOLLO FLEW WITH A GUIDANCE COMPUTER",
+      "headline": {
+        "text": "NO MOON LANDING AS WE KNOW IT",
+        "size": 104
+      },
       "sfx": [
         {
           "at": 0,
@@ -122,29 +103,21 @@
           "at": 1.2,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "Even the Moon landing needed a computer. The Apollo guidance computer was tiny, but it flew the ship."
     },
     {
       "id": "human-computers",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9,
-      "asset": "assets/01_living_room.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.46
-      },
+      "art": "computer",
+      "variant": "human",
+      "kicker": "REAL HISTORY",
       "headline": {
         "text": "A COMPUTER WAS ONCE A PERSON",
         "highlight": "A PERSON",
         "size": 96
       },
-      "voice": "The word computer once meant a person. Mostly women did long calculations by hand, with slide rules and paper.",
       "sfx": [
         {
           "at": 0,
@@ -154,19 +127,21 @@
           "at": 0.4,
           "name": "ding"
         }
-      ]
+      ],
+      "voice": "The word computer once meant a person. Mostly women did long calculations by hand, with slide rules and paper."
     },
     {
       "id": "still-runs",
-      "type": "pixelArt",
+      "type": "cartoon",
       "seconds": 8.5,
-      "variant": "typewriter",
+      "art": "computer",
+      "variant": "stillRuns",
+      "kicker": "WHAT IF...",
       "headline": {
         "text": "SLOWER, BUT IT STILL RUNS",
         "highlight": "SLOWER",
-        "size": 112
+        "size": 108
       },
-      "voice": "Trains, farms and factories would still run, but much slower. Plans and stock lists would be kept by hand.",
       "sfx": [
         {
           "at": 0,
@@ -176,29 +151,21 @@
           "at": 2.4,
           "name": "click"
         }
-      ]
+      ],
+      "voice": "Trains, farms and factories would still run, but much slower. Plans and stock lists would be kept by hand."
     },
     {
       "id": "miss-this",
-      "type": "kenBurnsImage",
+      "type": "cartoon",
       "seconds": 9,
-      "asset": "assets/03_person_at_screen.jpg",
-      "fromZoom": 1.2,
-      "toZoom": 1.06,
-      "fromFocus": {
-        "x": 0.52,
-        "y": 0.48
-      },
-      "toFocus": {
-        "x": 0.5,
-        "y": 0.52
-      },
+      "art": "computer",
+      "variant": "missThis",
+      "kicker": "REAL SCIENCE",
       "headline": {
         "text": "WE WOULD MISS THIS",
         "highlight": "THIS",
-        "size": 120
+        "size": 108
       },
-      "voice": "So we would still have science and art. We would just lose the tool that now helps us learn and build.",
       "sfx": [
         {
           "at": 0,
@@ -208,11 +175,13 @@
           "at": 1.4,
           "name": "pop"
         }
-      ]
+      ],
+      "voice": "So we would still have science and art. We would just lose the tool that now helps us learn and build."
     },
     {
       "id": "endcard",
       "type": "endCard",
+      "variant": "cartoon",
       "seconds": 6.5,
       "voice": "Follow Tech in 60. Tomorrow's tech, sixty five seconds at a time.",
       "sfx": [

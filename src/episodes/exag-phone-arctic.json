@@ -1,0 +1,108 @@
+{
+  "slug": "exag-phone-arctic",
+  "title": "Cooling Your Overheating Phone With an Antarctic Ice Shelf",
+  "topic": "Why phones overheat and how to cool them safely",
+  "episodeNumber": 16,
+  "category": "exaggerated",
+  "hookStyle": "bold claim",
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "11:45",
+  "accent": "#7DF3FF",
+  "accent2": "#FF8A1F",
+  "voice": "en-CA-LiamNeural",
+  "rate": "+12%",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/phone_ice_shelf.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.56},
+      "headline": {"text": "HOT PHONE? USE ANTARCTICA.", "highlight": "ANTARCTICA", "size": 108},
+      "voice": "Your phone feels hot. The fix? Lay it on an Antarctic ice shelf.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+    },
+    {
+      "id": "overkill-ship",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "iceShelf",
+      "headline": {"text": "SHIP IT SOUTH", "highlight": "SOUTH", "size": 124},
+      "voice": "Pack the phone, fly it south, and cross the Southern Ocean to the coldest ice on Earth.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.8, "name": "pop"}]
+    },
+    {
+      "id": "overkill-shelf",
+      "type": "kenBurnsImage",
+      "seconds": 8,
+      "asset": "assets/phone_ice_shelf.jpg",
+      "tilt3d": {"fromRotateY": 12, "toRotateY": -10, "fromRotateX": 4, "toRotateX": 0, "fromZ": -40, "toZ": 70},
+      "fromZoom": 1.16,
+      "toZoom": 1.3,
+      "fromFocus": {"x": 0.48, "y": 0.52},
+      "toFocus": {"x": 0.52, "y": 0.44},
+      "headline": {"text": "THE ROSS ICE SHELF", "highlight": "ROSS", "size": 122},
+      "voice": "The Ross Ice Shelf is about half a million square kilometres. It is ice up to hundreds of metres thick.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "click"}]
+    },
+    {
+      "id": "overkill-risks",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "iceShelf",
+      "headline": {"text": "PENGUINS. BLIZZARDS. ICE.", "highlight": "BLIZZARDS", "size": 104},
+      "voice": "Now you need a permit, a heated case, and a rescue team for when the phone slips into the sea.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "pop"}, {"at": 3.6, "name": "click"}]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/phone_ice_shelf.jpg",
+      "fromZoom": 1.26,
+      "toZoom": 1.1,
+      "fromFocus": {"x": 0.52, "y": 0.56},
+      "toFocus": {"x": 0.5, "y": 0.5},
+      "headline": {"text": "WARM AGAIN IN MINUTES", "highlight": "WARM", "size": 116},
+      "voice": "The phone cools fast. Then it warms up again the moment it boots. The ice shelf is not helping.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+    },
+    {
+      "id": "real-heat",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "phoneBattery",
+      "headline": {"text": "HEAT IS THE ENEMY", "highlight": "HEAT", "size": 124},
+      "voice": "Here is what really happens. Heat slows the chip and ages the battery. Phones use graphite and vapor chambers to spread it.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}, {"at": 3.6, "name": "click"}]
+    },
+    {
+      "id": "real-fix",
+      "type": "cartoon3d",
+      "seconds": 8.5,
+      "variant": "livingRoom",
+      "prop": "phone",
+      "fromYaw": 18,
+      "toYaw": -10,
+      "fromPitch": 4,
+      "toPitch": 8,
+      "fromDolly": 100,
+      "toDolly": -110,
+      "headline": {"text": "COOL IT SAFELY", "highlight": "SAFELY", "size": 124},
+      "voice": "Take off the case, stop charging, and move to a cool spot. Do not use a freezer or ice.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "click"}, {"at": 4.0, "name": "ding"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for more real tech fixes every day.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}
