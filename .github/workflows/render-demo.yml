@@ -16,17 +16,18 @@ concurrency:
 
 env:
   BATCH_SLUGS: >-
-    exag-nuclear-earbuds
-    exag-lightning-phone
-    exag-combine-lawn
-    exag-liquid-nitrogen-soda
-    exag-hurricane-hands
-    whatif-internet-day
-    whatif-no-battery-phone
-    whatif-computers-never-existed
-    explainer-wifi-radio
-    explainer-touchscreen
-  RELEASE_TAG: batch-2026-12-18-v2
+    exag-email-print-factory
+    exag-wifi-satellite
+    exag-watch-windfarm
+    exag-phone-arctic
+    exag-screen-carwash
+    exag-password-supercomputer
+    whatif-morse-internet
+    whatif-data-instant
+    whatif-million-x-computer
+    explainer-fingerprint-sensor
+    explainer-cloud-where
+  RELEASE_TAG: batch-2026-12-19
 
 jobs:
   prepare:
@@ -38,18 +39,18 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/gzhjj5te.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/qnunhtxv.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-v3-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-v3-done
+            touch .batch-sync-1219-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts .batch-sync-v3-done
-            git commit -m "feat: flat-vector cartoon v2 engine + 10 remade episodes [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219-done
+            git commit -m "feat: fast-paced cartoon batch 2026-12-19 (11 episodes) + ranking tool [skip ci]" || true
             git push
           else
             echo "sync skipped"
@@ -91,7 +92,7 @@ jobs:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - run: npx remotion browser ensure
-      - name: Visual sanity check (all 10 episodes)
+      - name: Visual sanity check (all 11 episodes)
         run: node scripts/sanity.mjs
 
   render:
@@ -102,16 +103,17 @@ jobs:
       fail-fast: false
       matrix:
         slug:
-          - exag-nuclear-earbuds
-          - exag-lightning-phone
-          - exag-combine-lawn
-          - exag-liquid-nitrogen-soda
-          - exag-hurricane-hands
-          - whatif-internet-day
-          - whatif-no-battery-phone
-          - whatif-computers-never-existed
-          - explainer-wifi-radio
-          - explainer-touchscreen
+          - exag-email-print-factory
+          - exag-wifi-satellite
+          - exag-watch-windfarm
+          - exag-phone-arctic
+          - exag-screen-carwash
+          - exag-password-supercomputer
+          - whatif-morse-internet
+          - whatif-data-instant
+          - whatif-million-x-computer
+          - explainer-fingerprint-sensor
+          - explainer-cloud-where
     steps:
       - uses: actions/checkout@v4
         with:
@@ -174,12 +176,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-18 v2 (10 episodes, 65 s)" \
-              --notes "Remade batch for 2026-12-18 in one cohesive 2D flat-vector cartoon explainer style.
-          10 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice + music + SFX.
-          Every scene is custom-drawn vector art in code with a recurring cartoon mascot, continuous motion, and human-friendly numbers (5.5B).
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-19 (11 episodes, fast cartoon)" \
+              --notes "Batch for 2026-12-19 in the flat-vector cartoon style, with fast TikTok pacing.
+          11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+20% narrator) + music + SFX.
+          Compositions change every 2.2 s. Dense true scripts with real numbers.
           Includes one contact sheet per episode for review.
-          exag-cheap-charger (08:00) stays on the original batch-2026-12-18 release.
-          See src/episodes/batch.json for the full list with publish slots."
+          Experiments: bold claim cold open (exag-email-print-factory), no captions (exag-screen-carwash),
+          question hook (whatif-morse-internet), tour-guide mascot (explainer-cloud-where).
+          Ranking tool: scripts/rank-episodes.mjs + docs/ranking.md.
+          See src/episodes/batch.json for publish slots."
           fi
           gh release upload "$RELEASE_TAG" videos/*.mp4 sheets/*.jpg --clobber
