@@ -15,7 +15,7 @@ export const renderEpisodeHtml = (slug: string, samples: Sample[]): string => {
   if (!entry) throw new Error(`Unknown episode ${slug}`);
   const {script} = entry;
   const palette = getPalette(script);
-  const captionTop = script.captionStyle === 'pop' ? 1320 : 1360;
+  const captionTop = script.captionStyle === 'pop' ? 1320 : script.captionStyle === 'none' ? null : 1360;
 
   const frames = samples
     .map((s) => {
@@ -37,7 +37,9 @@ export const renderEpisodeHtml = (slug: string, samples: Sample[]): string => {
           {!isEnd ? (
             <div data-sanity="1" style={{position: 'absolute', left: 56, top: 170, width: 380, height: 62}} />
           ) : null}
-          <div data-sanity="1" style={{position: 'absolute', left: 50, top: captionTop, width: 980, height: 1560 - captionTop}} />
+          {captionTop !== null ? (
+            <div data-sanity="1" style={{position: 'absolute', left: 50, top: captionTop, width: 980, height: 1560 - captionTop}} />
+          ) : null}
         </div>,
       );
     })

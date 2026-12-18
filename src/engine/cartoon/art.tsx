@@ -6,6 +6,8 @@ import {
   BrickWall,
   Cable,
   Can,
+  CarWash,
+  Cloth,
   Chip,
   Clock,
   Cloud,
@@ -13,11 +15,17 @@ import {
   Cord,
   CREAM,
   Dewar,
+  Dice,
+  Dish,
+  Droplet,
   Earbud,
   EarbudCase,
+  Envelope,
   Factory,
+  Fan,
   FilingCabinet,
   Finger,
+  Fingerprint,
   Fog,
   Fridge,
   G,
@@ -28,31 +36,43 @@ import {
   Hands,
   House,
   Hurricane,
+  IceShelf,
   IceBucket,
   IconBadge,
   INK,
+  Key,
   Mower,
   Moon,
+  MorseKey,
+  NewspaperPress,
+  Padlock,
+  Penguin,
   Phone,
   Reactor,
   Rocket,
   Router,
+  Satellite,
   ServerRack,
   Shield,
+  Ship,
   SlideRule,
   Socket,
   Sparkle,
   Speedometer,
   StormCloud,
   Sun,
+  Supercomputer,
   Train,
   Trampoline,
   Tree,
+  Truck,
   Typewriter,
+  Watch,
   Wave,
   Wheat,
   WHITE,
   WifiArcs,
+  WindTurbine,
   withAlpha,
 } from './props';
 
@@ -923,7 +943,776 @@ export const CartoonArt: React.FC<{art: string; variant: string; t: number; acce
       return <Wifi t={t} accent={accent} variant={variant} />;
     case 'touch':
       return <Touch t={t} accent={accent} variant={variant} />;
+    case 'email':
+      return <EmailArt t={t} accent={accent} variant={variant} />;
+    case 'satellite':
+      return <SatelliteArt t={t} accent={accent} variant={variant} />;
+    case 'windfarm':
+      return <WindfarmArt t={t} accent={accent} variant={variant} />;
+    case 'arctic':
+      return <ArcticArt t={t} accent={accent} variant={variant} />;
+    case 'carwash':
+      return <CarwashArt t={t} accent={accent} variant={variant} />;
+    case 'password':
+      return <PasswordArt t={t} accent={accent} variant={variant} />;
+    case 'morse':
+      return <MorseArt t={t} accent={accent} variant={variant} />;
+    case 'instant':
+      return <InstantArt t={t} accent={accent} variant={variant} />;
+    case 'millionx':
+      return <MillionxArt t={t} accent={accent} variant={variant} />;
+    case 'fingerprint':
+      return <FingerprintArt t={t} accent={accent} variant={variant} />;
+    case 'cloud':
+      return <CloudArt t={t} accent={accent} variant={variant} />;
     default:
       return <Globe t={t} accent={accent} x={540} y={1000} s={1.0} />;
   }
+};
+/* ------------------------------------------------------------------ */
+/* 2026-12-19 art families                                             */
+/* ------------------------------------------------------------------ */
+
+const EmailArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'press') {
+    return (
+      <G>
+        <NewspaperPress t={t} accent={accent} x={540} y={1040} s={0.9} />
+        <Envelope t={t} accent={accent} x={540} y={760} s={0.55} rot={-6} />
+      </G>
+    );
+  }
+  if (variant === 'roll') {
+    return (
+      <G>
+        <NewspaperPress t={t} accent={accent} x={520} y={1040} s={0.88} />
+        <Envelope t={t} accent={accent} x={800} y={820} s={0.55} rot={8} />
+      </G>
+    );
+  }
+  if (variant === 'truck') {
+    return (
+      <G>
+        <Truck t={t} accent={accent} x={540} y={1060} s={0.95} />
+        <Envelope t={t} accent={accent} x={540} y={800} s={0.6} rot={-5} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <NewspaperPress t={t} accent={accent} x={520} y={1060} s={0.85} />
+        <Clock t={t} accent={accent} x={800} y={820} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'tiny') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={540} y={1020} s={1.0} />
+        <Envelope t={t} accent={accent} x={540} y={800} s={0.6} rot={-6} />
+      </G>
+    );
+  }
+  if (variant === 'fiber') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={540} y={1020} s={0.9} />
+        <Cable t={t} accent={accent} x={540} y={820} s={0.7} />
+        <Envelope t={t} accent={accent} x={800} y={900} s={0.5} rot={8} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <ServerRack t={t} accent={accent} x={480} y={1020} s={0.85} />
+      <Clock t={t} accent={accent} x={780} y={900} s={0.6} />
+      <Envelope t={t} accent={accent} x={780} y={1120} s={0.55} rot={-8} />
+    </G>
+  );
+};
+
+const SatelliteArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'bars') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={620} y={1000} s={1.0} />
+        <WifiArcs t={t} accent={accent} x={620} y={780} s={0.75} />
+        <Router t={t} accent={accent} x={300} y={1120} s={0.65} />
+      </G>
+    );
+  }
+  if (variant === 'rocket') {
+    return (
+      <G>
+        <Rocket t={t} accent={accent} x={540} y={1000} s={1.0} />
+        <Router t={t} accent={accent} x={300} y={1160} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'orbit') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={540} y={1060} s={0.9} />
+        <Satellite t={t} accent={accent} x={540} y={780} s={0.65} />
+      </G>
+    );
+  }
+  if (variant === 'dish') {
+    return (
+      <G>
+        <Dish t={t} accent={accent} x={520} y={1040} s={1.05} />
+        <Satellite t={t} accent={accent} x={780} y={800} s={0.45} />
+      </G>
+    );
+  }
+  if (variant === 'radio') {
+    return (
+      <G>
+        <Router t={t} accent={accent} x={520} y={1060} s={0.95} />
+        <WifiArcs t={t} accent={accent} x={520} y={820} s={0.85} />
+        <Phone t={t} accent={accent} x={800} y={1120} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'walls') {
+    return (
+      <G>
+        <BrickWall t={t} accent={accent} x={540} y={1040} s={0.95} />
+        <Router t={t} accent={accent} x={280} y={900} s={0.55} />
+        <Phone t={t} accent={accent} x={800} y={1120} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Router t={t} accent={accent} x={400} y={1040} s={0.85} />
+      <Phone t={t} accent={accent} x={720} y={1080} s={0.7} />
+      <Cable t={t} accent={accent} x={560} y={860} s={0.65} />
+      <IconBadge t={t} accent={accent} x={780} y={820} s={0.55} kind="check" />
+    </G>
+  );
+};
+
+const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'farm') {
+    return (
+      <G>
+        <WindTurbine t={t} accent={accent} x={400} y={980} s={0.85} />
+        <WindTurbine t={t} accent={accent} x={700} y={1020} s={0.7} speed={1.2} />
+        <Watch t={t} accent={accent} x={800} y={1200} s={0.45} />
+      </G>
+    );
+  }
+  if (variant === 'turbine') {
+    return (
+      <G>
+        <WindTurbine t={t} accent={accent} x={520} y={1000} s={1.0} />
+        <Bolt t={t} accent={accent} x={800} y={840} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'math') {
+    return (
+      <G>
+        <WindTurbine t={t} accent={accent} x={360} y={1000} s={0.8} />
+        <Watch t={t} accent={accent} x={700} y={1040} s={0.8} />
+        <Clock t={t} accent={accent} x={700} y={780} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Watch t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <WindTurbine t={t} accent={accent} x={800} y={1060} s={0.5} />
+        <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'watch') {
+    return (
+      <G>
+        <Watch t={t} accent={accent} x={500} y={1000} s={1.0} />
+        <Socket t={t} accent={accent} x={780} y={1120} s={0.6} />
+        <Cord t={t} accent={accent} x={660} y={1060} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'wind') {
+    return (
+      <G>
+        <WindTurbine t={t} accent={accent} x={300} y={1050} s={0.62} />
+        <WindTurbine t={t} accent={accent} x={540} y={980} s={0.85} speed={1.1} />
+        <WindTurbine t={t} accent={accent} x={780} y={1050} s={0.62} speed={0.9} />
+        <Cloud t={t} accent={accent} x={300} y={780} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <WindTurbine t={t} accent={accent} x={360} y={1000} s={0.82} />
+      <Factory t={t} accent={accent} x={720} y={1040} s={0.72} />
+      <Cable t={t} accent={accent} x={540} y={1120} s={0.65} />
+    </G>
+  );
+};
+
+const ArcticArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'ice') {
+    return (
+      <G>
+        <IceShelf t={t} accent={accent} x={540} y={1100} s={0.95} />
+        <Phone t={t} accent={accent} x={540} y={800} s={0.65} />
+      </G>
+    );
+  }
+  if (variant === 'ship') {
+    return (
+      <G>
+        <Ship t={t} accent={accent} x={540} y={1080} s={0.95} />
+        <Phone t={t} accent={accent} x={780} y={800} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'shelf') {
+    return (
+      <G>
+        <IceShelf t={t} accent={accent} x={520} y={1080} s={0.95} />
+        <Globe t={t} accent={accent} x={780} y={800} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'risks') {
+    return (
+      <G>
+        <IceShelf t={t} accent={accent} x={540} y={1120} s={0.9} />
+        <Penguin t={t} accent={accent} x={300} y={900} s={0.6} />
+        <Warning t={t} accent={accent} x={780} y={860} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <IceShelf t={t} accent={accent} x={800} y={1140} s={0.5} />
+        <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'heat') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Fan t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Warning t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'fix') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Cloth t={t} accent={accent} x={780} y={1060} s={0.6} />
+        <Fan t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+      <BatteryIcon t={t} accent={accent} x={780} y={900} s={0.65} />
+      <Shield t={t} accent={accent} x={300} y={900} s={0.6} />
+    </G>
+  );
+};
+
+const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'wash') {
+    return (
+      <G>
+        <CarWash t={t} accent={accent} x={540} y={1000} s={0.95} />
+        <Phone t={t} accent={accent} x={540} y={1080} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'brushes') {
+    return (
+      <G>
+        <CarWash t={t} accent={accent} x={520} y={1020} s={0.95} />
+        <Warning t={t} accent={accent} x={800} y={820} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'jets') {
+    return (
+      <G>
+        <CarWash t={t} accent={accent} x={520} y={1020} s={0.95} />
+        <Droplet t={t} accent={accent} x={800} y={840} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'soap') {
+    return (
+      <G>
+        <CarWash t={t} accent={accent} x={540} y={1020} s={0.95} />
+        <Droplet t={t} accent={accent} x={300} y={860} s={0.55} />
+        <Warning t={t} accent={accent} x={800} y={860} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <CarWash t={t} accent={accent} x={800} y={1140} s={0.5} />
+        <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'coating') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Droplet t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Sparkle t={t} accent={accent} x={300} y={900} s={0.6} />
+      </G>
+    );
+  }
+  if (variant === 'clean') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Cloth t={t} accent={accent} x={760} y={1060} s={0.68} />
+        <Droplet t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+      <Shield t={t} accent={accent} x={780} y={920} s={0.68} />
+      <Droplet t={t} accent={accent} x={300} y={900} s={0.55} />
+    </G>
+  );
+};
+
+const PasswordArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'lock') {
+    return (
+      <G>
+        <Padlock t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Supercomputer t={t} accent={accent} x={800} y={1140} s={0.42} />
+      </G>
+    );
+  }
+  if (variant === 'super') {
+    return (
+      <G>
+        <Supercomputer t={t} accent={accent} x={520} y={1000} s={0.9} />
+        <Padlock t={t} accent={accent} x={800} y={820} s={0.42} />
+      </G>
+    );
+  }
+  if (variant === 'speed') {
+    return (
+      <G>
+        <Supercomputer t={t} accent={accent} x={400} y={1000} s={0.78} />
+        <Speedometer t={t} accent={accent} x={760} y={1000} s={0.72} />
+      </G>
+    );
+  }
+  if (variant === 'energy') {
+    return (
+      <G>
+        <Supercomputer t={t} accent={accent} x={400} y={1000} s={0.78} />
+        <Bolt t={t} accent={accent} x={760} y={860} s={0.62} />
+        <Fan t={t} accent={accent} x={760} y={1120} s={0.58} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Padlock t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Supercomputer t={t} accent={accent} x={800} y={1140} s={0.42} />
+        <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'entropy') {
+    return (
+      <G>
+        <Padlock t={t} accent={accent} x={400} y={1000} s={0.82} />
+        <Dice t={t} accent={accent} x={720} y={1020} s={0.75} />
+        <Key t={t} accent={accent} x={720} y={800} s={0.42} rot={-12} />
+      </G>
+    );
+  }
+  if (variant === 'length') {
+    return (
+      <G>
+        <Key t={t} accent={accent} x={520} y={1000} s={0.95} rot={-8} />
+        <Padlock t={t} accent={accent} x={800} y={860} s={0.48} />
+        <Dice t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Chip t={t} accent={accent} x={520} y={1000} s={0.95} />
+      <Padlock t={t} accent={accent} x={780} y={900} s={0.52} />
+      <Clock t={t} accent={accent} x={300} y={900} s={0.55} />
+    </G>
+  );
+};
+
+const MorseArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'key') {
+    return (
+      <G>
+        <MorseKey t={t} accent={accent} x={520} y={1020} s={0.95} />
+        <Globe t={t} accent={accent} x={780} y={820} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'speed') {
+    return (
+      <G>
+        <MorseKey t={t} accent={accent} x={400} y={1020} s={0.85} />
+        <Clock t={t} accent={accent} x={760} y={940} s={0.68} />
+      </G>
+    );
+  }
+  if (variant === 'photo') {
+    return (
+      <G>
+        <MorseKey t={t} accent={accent} x={360} y={1020} s={0.8} />
+        <Phone t={t} accent={accent} x={720} y={1020} s={0.78} />
+        <Wave t={t} accent={accent} x={720} y={780} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'stream') {
+    return (
+      <G>
+        <MorseKey t={t} accent={accent} x={360} y={1020} s={0.8} />
+        <Wave t={t} accent={accent} x={720} y={1000} s={0.85} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <MorseKey t={t} accent={accent} x={520} y={1020} s={0.9} />
+        <ServerRack t={t} accent={accent} x={800} y={1080} s={0.52} />
+        <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'bits') {
+    return (
+      <G>
+        <Wave t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Chip t={t} accent={accent} x={780} y={900} s={0.52} />
+        <MorseKey t={t} accent={accent} x={300} y={1100} s={0.45} />
+      </G>
+    );
+  }
+  if (variant === 'packets') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={520} y={1000} s={0.85} />
+        <Cable t={t} accent={accent} x={520} y={820} s={0.65} />
+        <Globe t={t} accent={accent} x={780} y={900} s={0.52} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <MorseKey t={t} accent={accent} x={520} y={1020} s={0.95} />
+      <IconBadge t={t} accent={accent} x={780} y={860} s={0.58} kind="check" />
+    </G>
+  );
+};
+
+const InstantArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'globe') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Bolt t={t} accent={accent} x={780} y={860} s={0.58} />
+        <Clock t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'fiber') {
+    return (
+      <G>
+        <Cable t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Globe t={t} accent={accent} x={780} y={900} s={0.52} />
+        <Arrow t={t} accent={accent} x={520} y={800} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'sat') {
+    return (
+      <G>
+        <Satellite t={t} accent={accent} x={540} y={900} s={0.85} />
+        <Globe t={t} accent={accent} x={540} y={1180} s={0.5} />
+        <Clock t={t} accent={accent} x={800} y={800} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'lag') {
+    return (
+      <G>
+        <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Clock t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Wave t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Clock t={t} accent={accent} x={780} y={920} s={0.58} />
+        <Speedometer t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'light') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Speedometer t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Bolt t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+      <Speedometer t={t} accent={accent} x={780} y={920} s={0.62} />
+      <Clock t={t} accent={accent} x={300} y={900} s={0.55} />
+    </G>
+  );
+};
+
+const MillionxArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'chip') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={520} y={1000} s={1.0} />
+        <Bolt t={t} accent={accent} x={780} y={860} s={0.58} />
+        <Speedometer t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'laptop') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Speedometer t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Clock t={t} accent={accent} x={300} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'super') {
+    return (
+      <G>
+        <Supercomputer t={t} accent={accent} x={520} y={1000} s={0.9} />
+        <Chip t={t} accent={accent} x={800} y={840} s={0.48} />
+      </G>
+    );
+  }
+  if (variant === 'weather') {
+    return (
+      <G>
+        <Cloud t={t} accent={accent} x={420} y={900} s={0.85} />
+        <Sun t={t} accent={accent} x={720} y={880} s={0.75} />
+        <Wave t={t} accent={accent} x={540} y={1140} s={0.65} />
+      </G>
+    );
+  }
+  if (variant === 'deadpan') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Clock t={t} accent={accent} x={780} y={920} s={0.58} />
+        <Warning t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'bottleneck') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={380} y={1000} s={0.85} />
+        <Arrow t={t} accent={accent} x={640} y={1000} s={0.7} />
+        <ServerRack t={t} accent={accent} x={820} y={1100} s={0.42} />
+      </G>
+    );
+  }
+  if (variant === 'heat') {
+    return (
+      <G>
+        <Chip t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Fan t={t} accent={accent} x={780} y={920} s={0.62} />
+        <Warning t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+      <Chip t={t} accent={accent} x={780} y={920} s={0.52} />
+      <Sparkle t={t} accent={accent} x={300} y={900} s={0.58} />
+    </G>
+  );
+};
+
+const FingerprintArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'finger') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Finger t={t} accent={accent} x={780} y={900} s={0.65} />
+        <Phone t={t} accent={accent} x={300} y={1020} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'grid') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Chip t={t} accent={accent} x={780} y={920} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'charge') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={400} y={1000} s={0.85} />
+        <Finger t={t} accent={accent} x={720} y={1000} s={0.7} />
+        <Bolt t={t} accent={accent} x={720} y={780} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'template') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={400} y={1000} s={0.85} />
+        <ServerRack t={t} accent={accent} x={760} y={1060} s={0.58} />
+        <Arrow t={t} accent={accent} x={580} y={900} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'ultrasonic') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={400} y={1000} s={0.85} />
+        <Wave t={t} accent={accent} x={740} y={1000} s={0.78} />
+      </G>
+    );
+  }
+  if (variant === 'wet') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={400} y={1000} s={0.85} />
+        <Droplet t={t} accent={accent} x={720} y={1020} s={0.68} />
+        <Warning t={t} accent={accent} x={760} y={800} s={0.5} />
+      </G>
+    );
+  }
+  if (variant === 'twins') {
+    return (
+      <G>
+        <Fingerprint t={t} accent={accent} x={360} y={1000} s={0.72} />
+        <Fingerprint t={t} accent={accent} x={720} y={1000} s={0.72} />
+        <IconBadge t={t} accent={accent} x={540} y={800} s={0.55} kind="check" />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Fingerprint t={t} accent={accent} x={400} y={1000} s={0.85} />
+      <Clock t={t} accent={accent} x={740} y={1020} s={0.68} />
+      <Sparkle t={t} accent={accent} x={760} y={800} s={0.55} />
+    </G>
+  );
+};
+
+const CloudArt: React.FC<ArtProps> = ({t, accent, variant}) => {
+  if (variant === 'tour') {
+    return (
+      <G>
+        <Cloud t={t} accent={accent} x={520} y={900} s={0.95} />
+        <ServerRack t={t} accent={accent} x={520} y={1140} s={0.65} />
+        <Arrow t={t} accent={accent} x={780} y={900} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'datacenter') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={340} y={1040} s={0.75} />
+        <ServerRack t={t} accent={accent} x={540} y={1040} s={0.75} />
+        <ServerRack t={t} accent={accent} x={740} y={1040} s={0.75} />
+        <Cloud t={t} accent={accent} x={540} y={780} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'racks') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Cable t={t} accent={accent} x={780} y={1000} s={0.55} />
+        <Fan t={t} accent={accent} x={300} y={900} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'globe') {
+    return (
+      <G>
+        <Globe t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <ServerRack t={t} accent={accent} x={780} y={920} s={0.48} />
+        <Cable t={t} accent={accent} x={520} y={800} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'cables') {
+    return (
+      <G>
+        <Cable t={t} accent={accent} x={520} y={1000} s={0.95} />
+        <Globe t={t} accent={accent} x={780} y={920} s={0.52} />
+      </G>
+    );
+  }
+  if (variant === 'copies') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={360} y={1000} s={0.72} />
+        <ServerRack t={t} accent={accent} x={720} y={1000} s={0.72} />
+        <Arrow t={t} accent={accent} x={540} y={1000} s={0.55} />
+      </G>
+    );
+  }
+  if (variant === 'energy') {
+    return (
+      <G>
+        <ServerRack t={t} accent={accent} x={400} y={1000} s={0.82} />
+        <Bolt t={t} accent={accent} x={720} y={900} s={0.62} />
+        <Fan t={t} accent={accent} x={720} y={1120} s={0.58} />
+      </G>
+    );
+  }
+  return (
+    <G>
+      <Cloud t={t} accent={accent} x={520} y={880} s={0.85} />
+      <Phone t={t} accent={accent} x={520} y={1140} s={0.6} />
+      <Clock t={t} accent={accent} x={780} y={920} s={0.52} />
+    </G>
+  );
 };

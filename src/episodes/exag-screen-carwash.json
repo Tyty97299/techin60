@@ -1,0 +1,264 @@
+{
+  "slug": "exag-screen-carwash",
+  "title": "Washing Your Phone Screen in a Car Wash",
+  "topic": "How to clean a phone screen without damaging it",
+  "episodeNumber": 17,
+  "category": "exaggerated",
+  "hookStyle": "bold claim",
+  "experiment": "Captions: none (headline, kicker and badges carry the text)",
+  "captionStyle": "none",
+  "publishAt": "13:00",
+  "accent": "#FF6B9A",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.77,
+      "art": "carwash",
+      "variant": "wash",
+      "kicker": "NO CAPTIONS",
+      "headline": {
+        "text": "CAR WASH YOUR PHONE?",
+        "highlight": "CAR WASH",
+        "size": 104
+      },
+      "voice": "Your phone screen is greasy. The fix? Drive it through a car wash. Brushes, soap, and high-pressure water.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.0,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "overkill-brushes",
+      "type": "cartoon",
+      "seconds": 6.28,
+      "art": "carwash",
+      "variant": "brushes",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "SPINNING BRUSHES",
+        "highlight": "BRUSHES",
+        "size": 104
+      },
+      "voice": "Spinning brushes scrub the glass. Grit and sand can scratch it. A screen is not a car body.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.2,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-jets",
+      "type": "cartoon",
+      "seconds": 8.04,
+      "art": "carwash",
+      "variant": "jets",
+      "kicker": "HIGH-PRESSURE JETS",
+      "headline": {
+        "text": "WATER FINDS THE SEALS",
+        "highlight": "SEALS",
+        "size": 104
+      },
+      "voice": "High-pressure jets can push water past the seals. Water resistance is tested in still water, not a jet wash.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "pop"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "overkill-soap",
+      "type": "cartoon",
+      "seconds": 6.61,
+      "art": "carwash",
+      "variant": "soap",
+      "kicker": "SOAP AND WAX",
+      "headline": {
+        "text": "HARSH CHEMICALS",
+        "highlight": "CHEMICALS",
+        "size": 104
+      },
+      "voice": "Car soap and wax leave a film. Harsh cleaners can wear the coating that repels oil and fingerprints.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "cartoon",
+      "seconds": 6.83,
+      "art": "carwash",
+      "variant": "deadpan",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "STILL GREASY",
+        "highlight": "GREASY",
+        "size": 104
+      },
+      "voice": "After all that, the screen is still greasy. And now it is wet. Here is the real science.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.0,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-coating",
+      "type": "cartoon",
+      "seconds": 6.99,
+      "art": "carwash",
+      "variant": "coating",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "OLEOPHOBIC COATING",
+        "highlight": "OLEOPHOBIC",
+        "size": 104
+      },
+      "voice": "Most screens have an oleophobic coating. It repels oil. That is why a dry cloth wipes fingerprints away.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "real-clean",
+      "type": "cartoon",
+      "seconds": 7.79,
+      "art": "carwash",
+      "variant": "clean",
+      "kicker": "THE RIGHT WAY",
+      "headline": {
+        "text": "MICROFIBER AND WATER",
+        "highlight": "MICROFIBER",
+        "size": 104
+      },
+      "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-ip",
+      "type": "cartoon",
+      "seconds": 9.59,
+      "art": "carwash",
+      "variant": "ip",
+      "kicker": "IP68 IS NOT A CAR WASH",
+      "headline": {
+        "text": "STILL WATER ONLY",
+        "highlight": "STILL WATER",
+        "size": 104
+      },
+      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "MICROFIBER",
+        "LITTLE WATER",
+        "NO JETS"
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

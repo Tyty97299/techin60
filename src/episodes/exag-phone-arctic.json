@@ -10,99 +10,253 @@
   "publishAt": "11:45",
   "accent": "#7DF3FF",
   "accent2": "#FF8A1F",
-  "voice": "en-CA-LiamNeural",
-  "rate": "+12%",
-  "voiceStart": 0.25,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
-      "seconds": 6.5,
-      "asset": "assets/phone_ice_shelf.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.56},
-      "headline": {"text": "HOT PHONE? USE ANTARCTICA.", "highlight": "ANTARCTICA", "size": 108},
-      "voice": "Your phone feels hot. The fix? Lay it on an Antarctic ice shelf.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.97,
+      "art": "arctic",
+      "variant": "ice",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "HOT PHONE? USE ANTARCTICA.",
+        "highlight": "ANTARCTICA",
+        "size": 104
+      },
+      "voice": "Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south, and cross the Southern Ocean.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "overkill-ship",
-      "type": "pixelArt",
-      "seconds": 8.5,
-      "variant": "iceShelf",
-      "headline": {"text": "SHIP IT SOUTH", "highlight": "SOUTH", "size": 124},
-      "voice": "Pack the phone, fly it south, and cross the Southern Ocean to the coldest ice on Earth.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.8, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.39,
+      "art": "arctic",
+      "variant": "ship",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "SHIP IT SOUTH",
+        "highlight": "SOUTH",
+        "size": 104
+      },
+      "voice": "The Ross Ice Shelf covers four hundred and eighty-seven thousand square kilometres. That is about the size of France.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "overkill-shelf",
-      "type": "kenBurnsImage",
-      "seconds": 8,
-      "asset": "assets/phone_ice_shelf.jpg",
-      "tilt3d": {"fromRotateY": 12, "toRotateY": -10, "fromRotateX": 4, "toRotateX": 0, "fromZ": -40, "toZ": 70},
-      "fromZoom": 1.16,
-      "toZoom": 1.3,
-      "fromFocus": {"x": 0.48, "y": 0.52},
-      "toFocus": {"x": 0.52, "y": 0.44},
-      "headline": {"text": "THE ROSS ICE SHELF", "highlight": "ROSS", "size": 122},
-      "voice": "The Ross Ice Shelf is about half a million square kilometres. It is ice up to hundreds of metres thick.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "click"}]
+      "type": "cartoon",
+      "seconds": 7.26,
+      "art": "arctic",
+      "variant": "shelf",
+      "kicker": "THE ROSS ICE SHELF",
+      "headline": {
+        "text": "300 TO 500 M THICK",
+        "highlight": "300 TO 500 M",
+        "size": 104
+      },
+      "voice": "The ice is three hundred to five hundred metres thick in the middle. Near the grounding line it reaches over a kilometre.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        }
+      ],
+      "stat": {
+        "kicker": "ROSS ICE SHELF",
+        "value": 487000,
+        "display": "487,000 KM\u00b2",
+        "label": "OF ICE",
+        "note": "about the size of France"
+      }
     },
     {
       "id": "overkill-risks",
-      "type": "pixelArt",
-      "seconds": 9,
-      "variant": "iceShelf",
-      "headline": {"text": "PENGUINS. BLIZZARDS. ICE.", "highlight": "BLIZZARDS", "size": 104},
-      "voice": "Now you need a permit, a heated case, and a rescue team for when the phone slips into the sea.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "pop"}, {"at": 3.6, "name": "click"}]
+      "type": "cartoon",
+      "seconds": 7.61,
+      "art": "arctic",
+      "variant": "risks",
+      "kicker": "PENGUINS. BLIZZARDS. ICE.",
+      "headline": {
+        "text": "A PERMIT AND A RESCUE TEAM",
+        "highlight": "RESCUE TEAM",
+        "size": 104
+      },
+      "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "pop"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "overkill-deadpan",
-      "type": "kenBurnsImage",
-      "seconds": 9,
-      "asset": "assets/phone_ice_shelf.jpg",
-      "fromZoom": 1.26,
-      "toZoom": 1.1,
-      "fromFocus": {"x": 0.52, "y": 0.56},
-      "toFocus": {"x": 0.5, "y": 0.5},
-      "headline": {"text": "WARM AGAIN IN MINUTES", "highlight": "WARM", "size": 116},
-      "voice": "The phone cools fast. Then it warms up again the moment it boots. The ice shelf is not helping.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 6.88,
+      "art": "arctic",
+      "variant": "deadpan",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "WARM AGAIN IN MINUTES",
+        "highlight": "WARM",
+        "size": 104
+      },
+      "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.0,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-heat",
-      "type": "pixelArt",
-      "seconds": 9,
-      "variant": "phoneBattery",
-      "headline": {"text": "HEAT IS THE ENEMY", "highlight": "HEAT", "size": 124},
-      "voice": "Here is what really happens. Heat slows the chip and ages the battery. Phones use graphite and vapor chambers to spread it.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}, {"at": 3.6, "name": "click"}]
+      "type": "cartoon",
+      "seconds": 7.26,
+      "art": "arctic",
+      "variant": "heat",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "HEAT IS THE ENEMY",
+        "highlight": "HEAT",
+        "size": 104
+      },
+      "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "real-fix",
-      "type": "cartoon3d",
-      "seconds": 8.5,
-      "variant": "livingRoom",
-      "prop": "phone",
-      "fromYaw": 18,
-      "toYaw": -10,
-      "fromPitch": 4,
-      "toPitch": 8,
-      "fromDolly": 100,
-      "toDolly": -110,
-      "headline": {"text": "COOL IT SAFELY", "highlight": "SAFELY", "size": 124},
-      "voice": "Take off the case, stop charging, and move to a cool spot. Do not use a freezer or ice.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "click"}, {"at": 4.0, "name": "ding"}]
+      "type": "cartoon",
+      "seconds": 8.16,
+      "art": "arctic",
+      "variant": "fix",
+      "kicker": "COOL IT SAFELY",
+      "headline": {
+        "text": "CASE OFF. STOP CHARGING.",
+        "highlight": "STOP CHARGING",
+        "size": 104
+      },
+      "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-battery",
+      "type": "cartoon",
+      "seconds": 7.37,
+      "art": "arctic",
+      "variant": "battery",
+      "kicker": "BATTERY CARE",
+      "headline": {
+        "text": "KEEP IT NEAR ROOM TEMP",
+        "highlight": "ROOM TEMP",
+        "size": 104
+      },
+      "voice": "Most phones charge best between zero and thirty-five degrees Celsius. Keep it near room temperature and it lasts longer.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ]
     },
     {
       "id": "endcard",
       "type": "endCard",
-      "seconds": 6.5,
-      "voice": "Follow Tech in 60 for more real tech fixes every day.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

@@ -23,6 +23,28 @@ import explWifiAudio from './generated/explainer-wifi-radio.audio.json';
 import explWifi from './explainer-wifi-radio.json';
 import explTouchAudio from './generated/explainer-touchscreen.audio.json';
 import explTouch from './explainer-touchscreen.json';
+import exagEmailAudio from './generated/exag-email-print-factory.audio.json';
+import exagEmail from './exag-email-print-factory.json';
+import exagWifiAudio from './generated/exag-wifi-satellite.audio.json';
+import exagWifi from './exag-wifi-satellite.json';
+import exagWindAudio from './generated/exag-watch-windfarm.audio.json';
+import exagWind from './exag-watch-windfarm.json';
+import exagArcticAudio from './generated/exag-phone-arctic.audio.json';
+import exagArctic from './exag-phone-arctic.json';
+import exagCarwashAudio from './generated/exag-screen-carwash.audio.json';
+import exagCarwash from './exag-screen-carwash.json';
+import exagPasswordAudio from './generated/exag-password-supercomputer.audio.json';
+import exagPassword from './exag-password-supercomputer.json';
+import whatifMorseAudio from './generated/whatif-morse-internet.audio.json';
+import whatifMorse from './whatif-morse-internet.json';
+import whatifDataAudio from './generated/whatif-data-instant.audio.json';
+import whatifData from './whatif-data-instant.json';
+import whatifMillionAudio from './generated/whatif-million-x-computer.audio.json';
+import whatifMillion from './whatif-million-x-computer.json';
+import explFingerAudio from './generated/explainer-fingerprint-sensor.audio.json';
+import explFinger from './explainer-fingerprint-sensor.json';
+import explCloudAudio from './generated/explainer-cloud-where.audio.json';
+import explCloud from './explainer-cloud-where.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -50,6 +72,17 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'whatif-computers-never-existed': entry(whatifComputers, whatifComputersAudio),
   'explainer-wifi-radio': entry(explWifi, explWifiAudio),
   'explainer-touchscreen': entry(explTouch, explTouchAudio),
+  'exag-email-print-factory': entry(exagEmail, exagEmailAudio),
+  'exag-wifi-satellite': entry(exagWifi, exagWifiAudio),
+  'exag-watch-windfarm': entry(exagWind, exagWindAudio),
+  'exag-phone-arctic': entry(exagArctic, exagArcticAudio),
+  'exag-screen-carwash': entry(exagCarwash, exagCarwashAudio),
+  'exag-password-supercomputer': entry(exagPassword, exagPasswordAudio),
+  'whatif-morse-internet': entry(whatifMorse, whatifMorseAudio),
+  'whatif-data-instant': entry(whatifData, whatifDataAudio),
+  'whatif-million-x-computer': entry(whatifMillion, whatifMillionAudio),
+  'explainer-fingerprint-sensor': entry(explFinger, explFingerAudio),
+  'explainer-cloud-where': entry(explCloud, explCloudAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

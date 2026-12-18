@@ -10,105 +10,253 @@
   "publishAt": "10:30",
   "accent": "#2BE06B",
   "accent2": "#FFD34D",
-  "voice": "en-AU-WilliamMultilingualNeural",
-  "rate": "+8%",
-  "voiceStart": 0.25,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
-      "seconds": 6.5,
-      "asset": "assets/watch_windfarm.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.56},
-      "headline": {"text": "ONE WATCH. ONE WIND FARM.", "highlight": "WIND FARM", "size": 108},
-      "voice": "Your smartwatch is low on battery. So you build a giant wind farm to charge it.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.15,
+      "art": "windfarm",
+      "variant": "farm",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "ONE WATCH. ONE WIND FARM.",
+        "highlight": "WIND FARM",
+        "size": 104
+      },
+      "voice": "Your smartwatch is low. So you build a giant wind farm. One turbine can make three megawatts at full power.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "overkill-turbine",
-      "type": "pixelArt",
-      "seconds": 8.5,
-      "variant": "windFarm",
-      "headline": {"text": "3 MEGAWATTS PER TURBINE", "highlight": "3 MEGAWATTS", "size": 104},
-      "voice": "One modern wind turbine can make about three megawatts at full power. That is a lot of electricity.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.6, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.64,
+      "art": "windfarm",
+      "variant": "turbine",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "3 MEGAWATTS PER TURBINE",
+        "highlight": "3 MEGAWATTS",
+        "size": 104
+      },
+      "voice": "Three megawatts is three million joules every second. That is a lot of electricity for one tiny watch.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "overkill-math",
-      "type": "kenBurnsImage",
-      "seconds": 8,
-      "asset": "assets/watch_windfarm.jpg",
-      "tilt3d": {"fromRotateY": -10, "toRotateY": 12, "fromRotateX": 3, "toRotateX": 0, "fromZ": -40, "toZ": 70},
-      "fromZoom": 1.16,
-      "toZoom": 1.3,
-      "fromFocus": {"x": 0.5, "y": 0.58},
-      "toFocus": {"x": 0.5, "y": 0.5},
-      "stat": {
-        "kicker": "ONE TURBINE AT FULL POWER",
-        "value": 700,
-        "label": "watches every second",
-        "note": "3 MW ≈ 833 Wh per second",
-        "countSeconds": 1.5
+      "type": "cartoon",
+      "seconds": 8.55,
+      "art": "windfarm",
+      "variant": "math",
+      "kicker": "DO THE MATH",
+      "headline": {
+        "text": "ABOUT 700 WATCHES A SECOND",
+        "highlight": "700 WATCHES",
+        "size": 104
       },
-      "voice": "At full power, one turbine makes enough energy to charge about 700 smartwatches every second.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "voice": "A watch battery holds about one point two watt hours. At full power, one turbine could charge about seven hundred watches every second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "stat": {
+        "kicker": "ONE 3 MW TURBINE AT FULL POWER",
+        "value": 700,
+        "display": "~700",
+        "label": "WATCHES / SECOND",
+        "note": "each watch battery is about 1.2 Wh"
+      }
     },
     {
-      "id": "overkill-cables",
-      "type": "pixelArt",
-      "seconds": 9,
-      "variant": "windFarm",
-      "headline": {"text": "NOW BUILD THE GRID", "highlight": "GRID", "size": 118},
-      "voice": "But wind does not blow all the time. You need cables, transformers, and a grid to move the power.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "click"}, {"at": 3.8, "name": "pop"}]
+      "id": "overkill-grid",
+      "type": "cartoon",
+      "seconds": 7.91,
+      "art": "windfarm",
+      "variant": "grid",
+      "kicker": "NOW BUILD THE GRID",
+      "headline": {
+        "text": "CABLES AND TRANSFORMERS",
+        "highlight": "GRID",
+        "size": 104
+      },
+      "voice": "Now build cables, transformers, and a grid. Wind does not blow all the time. Output rises and falls with the weather.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "overkill-deadpan",
-      "type": "kenBurnsImage",
-      "seconds": 9,
-      "asset": "assets/watch_windfarm.jpg",
-      "fromZoom": 1.26,
-      "toZoom": 1.1,
-      "fromFocus": {"x": 0.42, "y": 0.62},
-      "toFocus": {"x": 0.5, "y": 0.5},
-      "headline": {"text": "YOUR WATCH NEEDS 1 WATT HOUR", "highlight": "1 WATT HOUR", "size": 96},
-      "voice": "Your watch only needs about one watt hour. The wind farm is busy powering whole towns.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.97,
+      "art": "windfarm",
+      "variant": "deadpan",
+      "kicker": "YOUR WATCH NEEDS 1.2 WH",
+      "headline": {
+        "text": "THE FARM POWERS TOWNS",
+        "highlight": "TOWNS",
+        "size": 104
+      },
+      "voice": "Your watch only needs about one point two watt hours. The wind farm is busy powering whole towns. Here is the real number.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.2,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-watch",
-      "type": "cartoon3d",
-      "seconds": 9,
-      "variant": "livingRoom",
-      "prop": "charger",
-      "fromYaw": -22,
-      "toYaw": 12,
-      "fromPitch": 7,
-      "toPitch": 1,
-      "fromDolly": -150,
-      "toDolly": 80,
-      "headline": {"text": "A TINY BATTERY", "highlight": "TINY", "size": 124},
-      "voice": "Here is the real number. A smartwatch battery holds about one watt hour. A small charger fills it in about an hour.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.6, "name": "ding"}, {"at": 3.4, "name": "click"}]
+      "type": "cartoon",
+      "seconds": 6.68,
+      "art": "windfarm",
+      "variant": "watch",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "A TINY BATTERY",
+        "highlight": "TINY",
+        "size": 104
+      },
+      "voice": "A smartwatch battery holds about one watt hour. A small charger fills it in about an hour. That is all you need.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "real-wind",
+      "type": "cartoon",
+      "seconds": 7.48,
+      "art": "windfarm",
+      "variant": "wind",
+      "kicker": "WIND IS VARIABLE",
+      "headline": {
+        "text": "30 TO 40 PERCENT",
+        "highlight": "30 TO 40",
+        "size": 104
+      },
+      "voice": "A modern onshore turbine averages only thirty to forty percent of its full power. Sometimes the wind stops.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-grid",
-      "type": "pixelArt",
-      "seconds": 8.5,
-      "variant": "windFarm",
-      "headline": {"text": "WIND POWERS THE GRID", "highlight": "GRID", "size": 116},
-      "voice": "Wind farms feed the shared electricity grid. The grid is steady, but wind power rises and falls with the weather.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}, {"at": 4.0, "name": "ding"}]
+      "type": "cartoon",
+      "seconds": 6.52,
+      "art": "windfarm",
+      "variant": "grid",
+      "kicker": "THE GRID BALANCES IT",
+      "headline": {
+        "text": "WIND FEEDS THE GRID",
+        "highlight": "GRID",
+        "size": 104
+      },
+      "voice": "Wind farms feed the shared grid. The grid balances supply and demand. Your watch just needs a small charger.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ]
     },
     {
       "id": "endcard",
       "type": "endCard",
-      "seconds": 6.5,
-      "voice": "Follow Tech in 60 for a new tech fact every day.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

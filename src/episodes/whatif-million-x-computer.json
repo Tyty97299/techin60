@@ -1,0 +1,271 @@
+{
+  "slug": "whatif-million-x-computer",
+  "title": "What If a Computer Was a Million Times Faster?",
+  "topic": "Exascale computing, bottlenecks, heat, and what speed buys",
+  "episodeNumber": 21,
+  "category": "whatIf",
+  "hookStyle": "question",
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "18:00",
+  "accent": "#FF5C7A",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.77,
+      "art": "millionx",
+      "variant": "chip",
+      "kicker": "WHAT IF...",
+      "headline": {
+        "text": "A MILLION TIMES FASTER?",
+        "highlight": "MILLION TIMES",
+        "size": 104
+      },
+      "voice": "What if a computer was a million times faster? Your laptop does about a trillion calculations per second. Multiply by a million.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "overkill-laptop",
+      "type": "cartoon",
+      "seconds": 7.44,
+      "art": "millionx",
+      "variant": "laptop",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "ONE QUINTILLION PER SECOND",
+        "highlight": "QUINTILLION",
+        "size": 104
+      },
+      "voice": "One quintillion calculations per second. That is one exaflop. El Capitan already does one point eight exaflops.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-super",
+      "type": "cartoon",
+      "seconds": 6.03,
+      "art": "millionx",
+      "variant": "super",
+      "kicker": "A MILLION TIMES EL CAPITAN",
+      "headline": {
+        "text": "1.8 YOTTAFLOPS",
+        "highlight": "1.8 YOTTAFLOPS",
+        "size": 104
+      },
+      "voice": "A million times El Capitan would be about one point eight yottaflops. That is a one with twenty-four zeros.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "EL CAPITAN x 1,000,000",
+        "value": 1.8,
+        "display": "~1.8",
+        "label": "YOTTAFLOPS",
+        "note": "a 1 with 24 zeros"
+      }
+    },
+    {
+      "id": "overkill-weather",
+      "type": "cartoon",
+      "seconds": 8.34,
+      "art": "millionx",
+      "variant": "weather",
+      "kicker": "WHAT IT COULD DO",
+      "headline": {
+        "text": "BETTER FORECASTS",
+        "highlight": "FORECASTS",
+        "size": 104
+      },
+      "voice": "It could model every cloud, every ocean eddy, and every protein fold. Weather forecasts would get sharper. Drug discovery would speed up.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "cartoon",
+      "seconds": 7.56,
+      "art": "millionx",
+      "variant": "deadpan",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "THE CHIP STILL WAITS",
+        "highlight": "WAITS",
+        "size": 104
+      },
+      "voice": "After all that, the chip still waits for data. Here is the real bottleneck. Memory and data movement are slower than the math.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.0,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-bottleneck",
+      "type": "cartoon",
+      "seconds": 7.27,
+      "art": "millionx",
+      "variant": "bottleneck",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "DATA MOVEMENT IS SLOW",
+        "highlight": "DATA MOVEMENT",
+        "size": 104
+      },
+      "voice": "A fast chip waiting for memory is like a race car in traffic. Moving data costs time and energy. That is the real limit.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "real-heat",
+      "type": "cartoon",
+      "seconds": 7.29,
+      "art": "millionx",
+      "variant": "heat",
+      "kicker": "HEAT AND POWER",
+      "headline": {
+        "text": "TENS OF MEGAWATTS",
+        "highlight": "MEGAWATTS",
+        "size": 104
+      },
+      "voice": "Exascale machines use tens of megawatts. That is enough power for thousands of homes. Cooling is a huge part of the design.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-uses",
+      "type": "cartoon",
+      "seconds": 8.2,
+      "art": "millionx",
+      "variant": "uses",
+      "kicker": "SPEED IS A TOOL",
+      "headline": {
+        "text": "SIMULATE, DON'T GUESS",
+        "highlight": "SIMULATE",
+        "size": 104
+      },
+      "voice": "Speed is a tool. It lets us simulate fusion, climate, and proteins instead of guessing. The win is better questions, not bigger numbers.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "FASTER MATH",
+        "SLOWER MEMORY",
+        "MORE HEAT"
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

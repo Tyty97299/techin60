@@ -1,0 +1,268 @@
+{
+  "slug": "explainer-fingerprint-sensor",
+  "title": "How Your Phone Knows You Touched It",
+  "topic": "Capacitive, optical, and ultrasonic fingerprint sensors",
+  "episodeNumber": 22,
+  "category": "explainer",
+  "hookStyle": "question",
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "19:15",
+  "accent": "#4DD0E1",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.33,
+      "art": "fingerprint",
+      "variant": "finger",
+      "kicker": "HOW IT WORKS",
+      "headline": {
+        "text": "YOUR FINGER IS THE KEY",
+        "highlight": "FINGER",
+        "size": 104
+      },
+      "voice": "Your phone knows your finger in a fraction of a second. No password. No PIN. Just a touch. How does it work?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.0,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 7.58,
+      "art": "fingerprint",
+      "variant": "grid",
+      "kicker": "A TINY GRID",
+      "headline": {
+        "text": "THOUSANDS OF CAPACITORS",
+        "highlight": "CAPACITORS",
+        "size": 104
+      },
+      "voice": "Under the glass is a grid of tiny capacitor plates. Each one measures a small change in electrical charge.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "type": "cartoon",
+      "seconds": 8.23,
+      "art": "fingerprint",
+      "variant": "charge",
+      "kicker": "RIDGES AND VALLEYS",
+      "headline": {
+        "text": "RIDGE TOUCHES. VALLEY DOES NOT.",
+        "highlight": "RIDGE",
+        "size": 104
+      },
+      "voice": "A fingerprint ridge touches the sensor. A valley leaves a tiny air gap. The sensor reads the difference as a pattern.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "template",
+      "type": "cartoon",
+      "seconds": 7.66,
+      "art": "fingerprint",
+      "variant": "template",
+      "kicker": "A TEMPLATE, NOT A PHOTO",
+      "headline": {
+        "text": "IT STORES THE PATTERN",
+        "highlight": "TEMPLATE",
+        "size": 104
+      },
+      "voice": "Your phone does not store a photo of your finger. It stores a mathematical template. That template is much harder to reuse.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "ultrasonic",
+      "type": "cartoon",
+      "seconds": 7.06,
+      "art": "fingerprint",
+      "variant": "ultrasonic",
+      "kicker": "OTHER SENSORS",
+      "headline": {
+        "text": "SOUND OR LIGHT",
+        "highlight": "SOUND",
+        "size": 104
+      },
+      "voice": "Some sensors use ultrasonic sound waves. Others use light. All of them map the same ridges and valleys.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "wet",
+      "type": "cartoon",
+      "seconds": 7.94,
+      "art": "fingerprint",
+      "variant": "wet",
+      "kicker": "WHEN IT FAILS",
+      "headline": {
+        "text": "WET OR DRY FINGERS",
+        "highlight": "WET OR DRY",
+        "size": 104
+      },
+      "voice": "Wet fingers, dry skin, or a thick screen protector can confuse the sensor. Clean, dry fingers work best.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "twins",
+      "type": "cartoon",
+      "seconds": 6.84,
+      "art": "fingerprint",
+      "variant": "twins",
+      "kicker": "EVEN IDENTICAL TWINS",
+      "headline": {
+        "text": "DIFFERENT PRINTS",
+        "highlight": "DIFFERENT",
+        "size": 104
+      },
+      "voice": "Even identical twins have different fingerprints. The pattern forms before birth. It is not just your DNA.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "type": "cartoon",
+      "seconds": 7.26,
+      "art": "fingerprint",
+      "variant": "fast",
+      "kicker": "FAST AND SAFE",
+      "headline": {
+        "text": "A FRACTION OF A SECOND",
+        "highlight": "FRACTION",
+        "size": 104
+      },
+      "voice": "The whole check takes a fraction of a second. It is convenient, not perfect. Use a strong PIN as a backup.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "CAPACITIVE",
+        "ULTRASONIC",
+        "OPTICAL"
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

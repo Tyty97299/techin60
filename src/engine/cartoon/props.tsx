@@ -1057,3 +1057,308 @@ export const Arrow: React.FC<{t: number; accent: string; x?: number; y?: number;
     <path d="M 44 -26 L 78 0 L 44 26" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
   </G>
 );
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-19 props                                                    */
+/* ------------------------------------------------------------------ */
+
+export const Envelope: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number; rot?: number}> = ({t, accent, x = 0, y = 0, s = 1, rot = 0}) => (
+  <G x={x} y={y} s={s} rot={rot}>
+    <R x={-110} y={-72} w={220} h={144} r={20} fill={WHITE} />
+    <path d="M -104 -64 L 0 14 L 104 -64" fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <circle cx={0} cy={14} r={20 + 2 * Math.sin(t * 4)} fill={accent} stroke={INK} strokeWidth={5} />
+    <path d="M -6 14 L -1 20 L 8 8" fill="none" stroke={WHITE} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+  </G>
+);
+
+export const NewspaperPress: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => {
+  const roll = (t * 90) % 360;
+  return (
+    <G x={x} y={y} s={s}>
+      <R x={-260} y={-150} w={520} h={300} r={36} fill={WHITE} />
+      <R x={-230} y={-120} w={460} h={70} r={20} fill={accent} />
+      {[-150, 0, 150].map((cx, i) => (
+        <g key={i} transform={`rotate(${roll * (i % 2 ? -1 : 1)} ${cx} 40)`}>
+          <circle cx={cx} cy={40} r={58} fill={CREAM} stroke={INK} strokeWidth={SW} />
+          <line x1={cx - 40} y1={40} x2={cx + 40} y2={40} stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          <line x1={cx} y1={0} x2={cx} y2={80} stroke={INK} strokeWidth={6} strokeLinecap="round" />
+        </g>
+      ))}
+      <path d="M -230 110 Q -120 150 0 110 Q 120 70 230 110" fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      <path d="M -230 110 Q -120 150 0 110 Q 120 70 230 110" fill="none" stroke={accent} strokeWidth={7} strokeLinecap="round" />
+      {[0, 1, 2].map((i) => {
+        const age = (t * 0.8 + i / 3) % 1;
+        return (
+          <g key={i} transform={`translate(${230 + age * 110} ${-40 - age * 80}) rotate(${age * 40 - 10})`} opacity={1 - age}>
+            <rect x={-34} y={-44} width={68} height={88} rx={8} fill={WHITE} stroke={INK} strokeWidth={5} />
+            <line x1={-22} y1={-24} x2={22} y2={-24} stroke={accent} strokeWidth={6} strokeLinecap="round" />
+            <line x1={-22} y1={-6} x2={18} y2={-6} stroke={INK} strokeWidth={5} strokeLinecap="round" />
+            <line x1={-22} y1={12} x2={10} y2={12} stroke={INK} strokeWidth={5} strokeLinecap="round" />
+          </g>
+        );
+      })}
+    </G>
+  );
+};
+
+export const Truck: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <R x={-220} y={-90} w={260} h={150} r={22} fill={accent} />
+    <path d="M 40 -50 L 130 -50 L 190 10 L 190 60 L 40 60 Z" fill={WHITE} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <rect x={72} y={-28} width={70} height={44} rx={10} fill="#BFE8FF" stroke={INK} strokeWidth={5} />
+    {[-140, -20, 120].map((cx, i) => (
+      <g key={i}>
+        <circle cx={cx} cy={72} r={34} fill={INK} />
+        <circle cx={cx} cy={72} r={14} fill={accent} />
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => {
+      const age = (t * 1.2 + i / 3) % 1;
+      return <line key={i} x1={-260 - age * 60} y1={-40 + i * 34} x2={-220 - age * 60} y2={-40 + i * 34} stroke={INK} strokeWidth={6} strokeLinecap="round" opacity={1 - age} />;
+    })}
+  </G>
+);
+
+export const Satellite: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.4) * 6}>
+    <rect x={-150} y={-46} width={110} height={92} rx={12} fill={accent} stroke={INK} strokeWidth={SW} />
+    <rect x={40} y={-46} width={110} height={92} rx={12} fill={accent} stroke={INK} strokeWidth={SW} />
+    {[-120, -80, 80, 120].map((lx) => (
+      <line key={lx} x1={lx} y1={-44} x2={lx} y2={44} stroke={INK} strokeWidth={4} opacity={0.5} />
+    ))}
+    <R x={-48} y={-64} w={96} h={128} r={22} fill={WHITE} />
+    <circle cx={0} cy={0} r={22} fill={accent} stroke={INK} strokeWidth={5} />
+    <path d="M 0 -64 L 0 -104" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    <path d="M -34 -104 Q 0 -140 34 -104" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    {[0, 1, 2].map((i) => {
+      const age = (t * 0.9 + i / 3) % 1;
+      return <path key={i} d={`M ${-40 - age * 60} ${-120 - age * 40} Q ${0 - age * 60} ${-160 - age * 40} ${40 - age * 60} ${-120 - age * 40}`} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={1 - age} />;
+    })}
+  </G>
+);
+
+export const Dish: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -120 -40 Q 0 120 120 -40 Q 0 -10 -120 -40 Z" fill={WHITE} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -90 -22 Q 0 70 90 -22" fill="none" stroke={accent} strokeWidth={10} strokeLinecap="round" />
+    <line x1={0} y1={10} x2={0} y2={120} stroke={INK} strokeWidth={12} strokeLinecap="round" />
+    <line x1={-70} y1={130} x2={70} y2={130} stroke={INK} strokeWidth={12} strokeLinecap="round" />
+    <circle cx={0} cy={-46} r={14} fill={accent} stroke={INK} strokeWidth={5} />
+    {[0, 1, 2].map((i) => {
+      const age = (t * 0.8 + i / 3) % 1;
+      return <path key={i} d={`M ${-30 - age * 50} ${-70 - age * 40} Q 0 ${-110 - age * 40} ${30 + age * 50} ${-70 - age * 40}`} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={1 - age} />;
+    })}
+  </G>
+);
+
+export const WindTurbine: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number; speed?: number}> = ({t, accent, x = 0, y = 0, s = 1, speed = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -18 240 L -8 -120 L 8 -120 L 18 240 Z" fill={WHITE} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <R x={-34} y={-150} w={68} h={44} r={18} fill={accent} />
+    <g transform={`rotate(${t * 110 * speed} 0 -128)`}>
+      {[0, 120, 240].map((a) => (
+        <path key={a} d="M 0 -128 Q 26 -230 6 -330 Q -18 -230 0 -128 Z" fill={WHITE} stroke={INK} strokeWidth={SW} strokeLinejoin="round" transform={`rotate(${a} 0 -128)`} />
+      ))}
+    </g>
+    <circle cx={0} cy={-128} r={18} fill={accent} stroke={INK} strokeWidth={SW} />
+  </G>
+);
+
+export const Watch: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number; level?: number}> = ({t, accent, x = 0, y = 0, s = 1, level = 0.8}) => (
+  <G x={x} y={y} s={s}>
+    <R x={-52} y={-190} w={104} h={120} r={26} fill={accent} />
+    <R x={-52} y={70} w={104} h={120} r={26} fill={accent} />
+    <R x={-96} y={-112} w={192} h={224} r={46} fill={WHITE} />
+    <R x={-74} y={-88} w={148} h={176} r={32} fill={INK} />
+    <circle cx={0} cy={-10} r={46} fill="none" stroke={accent} strokeWidth={12} strokeDasharray={`${289 * level} 289`} transform="rotate(-90)" />
+    <line x1={0} y1={-10} x2={0} y2={-44} stroke={WHITE} strokeWidth={8} strokeLinecap="round" />
+    <line x1={0} y1={-10} x2={28} y2={6} stroke={accent} strokeWidth={8} strokeLinecap="round" />
+    <circle cx={0} cy={-10} r={9} fill={WHITE} />
+    <circle cx={76} cy={-56} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+  </G>
+);
+
+export const IceShelf: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -280 80 L -240 -40 L -150 -90 L -60 -50 L 20 -110 L 120 -70 L 210 -100 L 280 20 L 260 100 L -260 100 Z" fill="#DDF6FF" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -240 -40 L -150 -90 L -60 -50 L 20 -110 L 120 -70 L 210 -100 L 240 -20" fill="none" stroke={accent} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M -300 120 Q -220 90 -140 120 T 20 120 T 180 120 T 320 120 L 320 210 L -300 210 Z" fill="#9ED8FF" stroke={INK} strokeWidth={SW} />
+    {[0, 1, 2].map((i) => {
+      const age = (t * 0.5 + i / 3) % 1;
+      return <path key={i} d={`M ${-180 + i * 180} ${-130 - age * 60} q -14 20 0 34 q 14 -14 0 -34`} fill={WHITE} stroke={INK} strokeWidth={5} opacity={1 - age} />;
+    })}
+  </G>
+);
+
+export const Ship: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 2) * 3}>
+    <path d="M -220 20 L 220 20 L 170 110 L -170 110 Z" fill={accent} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <R x={-90} y={-90} w={180} h={110} r={18} fill={WHITE} />
+    {[-50, 0, 50].map((cx) => (
+      <circle key={cx} cx={cx} cy={-36} r={16} fill="#BFE8FF" stroke={INK} strokeWidth={5} />
+    ))}
+    <line x1={0} y1={-90} x2={0} y2={-170} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    <path d="M 0 -170 L 70 -140 L 0 -110 Z" fill={accent} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    <path d="M -300 130 Q -220 100 -140 130 T 20 130 T 180 130 T 320 130" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+  </G>
+);
+
+export const Penguin: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 3) * 4}>
+    <ellipse cx={0} cy={0} rx={62} ry={86} fill={INK} />
+    <ellipse cx={0} cy={18} rx={38} ry={58} fill={WHITE} />
+    <circle cx={-20} cy={-36} r={9} fill={WHITE} />
+    <circle cx={20} cy={-36} r={9} fill={WHITE} />
+    <circle cx={-18} cy={-34} r={4} fill={INK} />
+    <circle cx={22} cy={-34} r={4} fill={INK} />
+    <path d="M -14 -18 L 14 -18 L 0 0 Z" fill={accent} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+    <path d="M -50 10 Q -90 30 -60 60" fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+    <path d="M 50 10 Q 90 30 60 60" fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+    <ellipse cx={-26} cy={88} rx={24} ry={10} fill={accent} stroke={INK} strokeWidth={5} />
+    <ellipse cx={26} cy={88} rx={24} ry={10} fill={accent} stroke={INK} strokeWidth={5} />
+  </G>
+);
+
+export const CarWash: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -230 170 L -230 -80 Q -230 -170 -140 -170 L 140 -170 Q 230 -170 230 -80 L 230 170" fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" />
+    <path d="M -230 170 L -230 -80 Q -230 -170 -140 -170 L 140 -170 Q 230 -170 230 -80 L 230 170" fill="none" stroke={accent} strokeWidth={18} strokeLinecap="round" />
+    {[-120, 120].map((cx, i) => (
+      <g key={cx} transform={`rotate(${t * 240 * (i ? -1 : 1)} ${cx} -40)`}>
+        <circle cx={cx} cy={-40} r={62} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        {Array.from({length: 8}).map((_, k) => {
+          const a = (k / 8) * Math.PI * 2;
+          return <line key={k} x1={cx + Math.cos(a) * 22} y1={-40 + Math.sin(a) * 22} x2={cx + Math.cos(a) * 58} y2={-40 + Math.sin(a) * 58} stroke={accent} strokeWidth={10} strokeLinecap="round" />;
+        })}
+        <circle cx={cx} cy={-40} r={20} fill={accent} stroke={INK} strokeWidth={5} />
+      </g>
+    ))}
+    {[0, 1, 2, 3, 4].map((i) => {
+      const age = (t * 1.4 + i / 5) % 1;
+      return <path key={i} d={`M ${-160 + i * 80} ${-130 + age * 240} q -10 16 0 26 q 10 -10 0 -26`} fill="#9ED8FF" stroke={INK} strokeWidth={4} opacity={1 - age} />;
+    })}
+  </G>
+);
+
+export const Cloth: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 2) * 4}>
+    <path d="M -130 -60 L 110 -80 L 140 60 L -100 84 Z" fill={accent} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -100 -30 L 100 -48 M -86 0 L 112 -18 M -72 30 L 124 12" stroke={WHITE} strokeWidth={8} strokeLinecap="round" opacity={0.7} />
+    <path d="M -130 -60 L -100 84 L -130 100 L -160 -44 Z" fill={WHITE} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+  </G>
+);
+
+export const Droplet: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M 0 -90 Q 70 10 70 50 Q 70 110 0 110 Q -70 110 -70 50 Q -70 10 0 -90 Z" fill="#9ED8FF" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -30 40 Q -30 76 0 84" fill="none" stroke={WHITE} strokeWidth={10} strokeLinecap="round" />
+    <circle cx={0} cy={50 + Math.sin(t * 4) * 6} r={10} fill={accent} opacity={0.8} />
+  </G>
+);
+
+export const Padlock: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number; open?: boolean}> = ({t, accent, x = 0, y = 0, s = 1, open}) => (
+  <G x={x} y={y} s={s}>
+    <path d={open ? 'M -50 -40 L -50 -110 Q -50 -170 0 -170 Q 50 -170 50 -110' : 'M -50 -40 L -50 -110 Q -50 -170 0 -170 Q 50 -170 50 -110 L 50 -40'} fill="none" stroke={INK} strokeWidth={26} strokeLinecap="round" />
+    <path d={open ? 'M -50 -40 L -50 -110 Q -50 -170 0 -170 Q 50 -170 50 -110' : 'M -50 -40 L -50 -110 Q -50 -170 0 -170 Q 50 -170 50 -110 L 50 -40'} fill="none" stroke={accent} strokeWidth={12} strokeLinecap="round" />
+    <R x={-96} y={-50} w={192} h={170} r={34} fill={accent} />
+    <circle cx={0} cy={20} r={22} fill={INK} />
+    <rect x={-8} y={30} width={16} height={44} rx={8} fill={INK} />
+    <circle cx={0} cy={20} r={40 + 4 * Math.sin(t * 4)} fill={WHITE} opacity={0.18} />
+  </G>
+);
+
+export const Key: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number; rot?: number}> = ({t, accent, x = 0, y = 0, s = 1, rot = 0}) => (
+  <G x={x} y={y} s={s} rot={rot}>
+    <circle cx={-90} cy={0} r={58} fill="none" stroke={INK} strokeWidth={28} />
+    <circle cx={-90} cy={0} r={58} fill="none" stroke={accent} strokeWidth={14} />
+    <line x1={-34} y1={0} x2={140} y2={0} stroke={INK} strokeWidth={28} strokeLinecap="round" />
+    <line x1={-34} y1={0} x2={140} y2={0} stroke={accent} strokeWidth={14} strokeLinecap="round" />
+    <path d="M 80 0 L 80 42 M 120 0 L 120 42" stroke={INK} strokeWidth={20} strokeLinecap="round" />
+    <path d="M 80 0 L 80 42 M 120 0 L 120 42" stroke={accent} strokeWidth={9} strokeLinecap="round" />
+  </G>
+);
+
+export const Dice: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.6) * 8}>
+    <R x={-90} y={-90} w={180} h={180} r={34} fill={WHITE} />
+    {[[-44, -44], [44, -44], [0, 0], [-44, 44], [44, 44]].map(([dx, dy], i) => (
+      <circle key={i} cx={dx} cy={dy} r={15} fill={i === 2 ? accent : INK} />
+    ))}
+  </G>
+);
+
+export const Supercomputer: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    {[-180, 0, 180].map((cx, i) => (
+      <g key={i}>
+        <R x={cx - 76} y={-190} w={152} h={380} r={22} fill={INK} />
+        {Array.from({length: 7}).map((_, k) => (
+          <g key={k}>
+            <rect x={cx - 58} y={-164 + k * 46} width={116} height={32} rx={8} fill="#22345A" stroke="#3A5280" strokeWidth={3} />
+            <circle cx={cx - 38} cy={-148 + k * 46} r={6} fill={accent} opacity={Math.sin(t * 6 + k * 1.4 + i) > 0 ? 1 : 0.25} />
+            <circle cx={cx - 18} cy={-148 + k * 46} r={6} fill="#3DDC84" opacity={Math.sin(t * 5 + k * 2 + i) > 0.1 ? 1 : 0.25} />
+            <rect x={cx} y={-154 + k * 46} width={48} height={8} rx={4} fill="#3A5280" />
+          </g>
+        ))}
+      </g>
+    ))}
+    <path d="M -260 -220 Q 0 -300 260 -220" fill="none" stroke={accent} strokeWidth={10} strokeLinecap="round" strokeDasharray="20 18" strokeDashoffset={-t * 80} />
+    <circle cx={0} cy={-250} r={18} fill={accent} stroke={INK} strokeWidth={5} />
+  </G>
+);
+
+export const MorseKey: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => {
+  const press = Math.max(0, Math.sin(t * 7)) * 14;
+  return (
+    <G x={x} y={y} s={s}>
+      <R x={-190} y={60} w={380} h={60} r={20} fill={accent} />
+      <R x={-140} y={-10} w={70} h={80} r={16} fill={WHITE} />
+      <line x1={-105} y1={0} x2={150} y2={-60 + press} stroke={INK} strokeWidth={22} strokeLinecap="round" />
+      <line x1={-105} y1={0} x2={150} y2={-60 + press} stroke={accent} strokeWidth={10} strokeLinecap="round" />
+      <circle cx={160} cy={-64 + press} r={34} fill={INK} />
+      <circle cx={160} cy={-64 + press} r={18} fill={accent} />
+      <circle cx={-105} cy={0} r={16} fill={WHITE} stroke={INK} strokeWidth={5} />
+      {press > 4 ? (
+        <g>
+          <path d="M 190 -100 L 230 -140 M 210 -70 L 260 -90 M 180 -130 L 200 -180" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+        </g>
+      ) : null}
+    </G>
+  );
+};
+
+export const Fingerprint: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <R x={-150} y={-170} w={300} h={340} r={54} fill={WHITE} />
+    {[0, 1, 2, 3, 4, 5].map((i) => {
+      const r = 34 + i * 22;
+      const dash = 40 + i * 8;
+      return (
+        <path
+          key={i}
+          d={`M 0 ${-r * 0.7} Q ${r} ${-r * 0.7} ${r} 0 Q ${r} ${r * 0.9} 0 ${r * 0.9} Q ${-r} ${r * 0.9} ${-r} 0 Q ${-r} ${-r * 0.7} 0 ${-r * 0.7}`}
+          fill="none"
+          stroke={i % 2 ? accent : INK}
+          strokeWidth={9}
+          strokeLinecap="round"
+          strokeDasharray={`${dash} ${18 + i * 4}`}
+          strokeDashoffset={t * (i % 2 ? 30 : -30)}
+        />
+      );
+    })}
+    <circle cx={0} cy={0} r={180 + 8 * Math.sin(t * 4)} fill={accent} opacity={0.1} />
+  </G>
+);
+
+export const Fan: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <circle cx={0} cy={0} r={120} fill={WHITE} stroke={INK} strokeWidth={SW} />
+    <g transform={`rotate(${t * 300})`}>
+      {[0, 120, 240].map((a) => (
+        <path key={a} d="M 0 0 Q 30 -70 0 -100 Q -30 -70 0 0 Z" fill={accent} stroke={INK} strokeWidth={5} strokeLinejoin="round" transform={`rotate(${a})`} />
+      ))}
+    </g>
+    <circle cx={0} cy={0} r={22} fill={INK} />
+    <circle cx={0} cy={0} r={10} fill={accent} />
+  </G>
+);

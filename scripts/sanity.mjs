@@ -20,16 +20,17 @@ const require = createRequire(import.meta.url);
 const esbuild = require('esbuild');
 
 const ALL = [
-  'exag-nuclear-earbuds',
-  'exag-lightning-phone',
-  'exag-combine-lawn',
-  'exag-liquid-nitrogen-soda',
-  'exag-hurricane-hands',
-  'whatif-internet-day',
-  'whatif-no-battery-phone',
-  'whatif-computers-never-existed',
-  'explainer-wifi-radio',
-  'explainer-touchscreen',
+  'exag-email-print-factory',
+  'exag-wifi-satellite',
+  'exag-watch-windfarm',
+  'exag-phone-arctic',
+  'exag-screen-carwash',
+  'exag-password-supercomputer',
+  'whatif-morse-internet',
+  'whatif-data-instant',
+  'whatif-million-x-computer',
+  'explainer-fingerprint-sensor',
+  'explainer-cloud-where',
 ];
 const slugs = process.argv.slice(2).length ? process.argv.slice(2) : ALL;
 

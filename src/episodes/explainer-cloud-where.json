@@ -1,0 +1,275 @@
+{
+  "slug": "explainer-cloud-where",
+  "title": "Where Is the Cloud, Really?",
+  "topic": "Data centers, undersea cables, copies, and latency",
+  "episodeNumber": 23,
+  "category": "explainer",
+  "hookStyle": "question",
+  "experiment": "Mascot role: tour guide (mascot points and presents each stop)",
+  "captionStyle": "lowerThird",
+  "publishAt": "20:30",
+  "accent": "#7C9CFF",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.24,
+      "art": "cloud",
+      "variant": "tour",
+      "kicker": "CLOUD TOUR",
+      "headline": {
+        "text": "WHERE IS THE CLOUD?",
+        "highlight": "CLOUD",
+        "size": 104
+      },
+      "voice": "Where is the cloud? It is not in the sky. It is in buildings full of servers. Let us take a quick tour.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.0,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "datacenter",
+      "type": "cartoon",
+      "seconds": 7.47,
+      "art": "cloud",
+      "variant": "datacenter",
+      "kicker": "STOP 1: DATA CENTER",
+      "headline": {
+        "text": "ROOMS FULL OF SERVERS",
+        "highlight": "SERVERS",
+        "size": 104
+      },
+      "voice": "A data center is a warehouse of servers. Racks stand in rows. Fans and cooling keep them from overheating.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "racks",
+      "type": "cartoon",
+      "seconds": 7.19,
+      "art": "cloud",
+      "variant": "racks",
+      "kicker": "STOP 2: THE RACK",
+      "headline": {
+        "text": "YOUR FILE LIVES HERE",
+        "highlight": "YOUR FILE",
+        "size": 104
+      },
+      "voice": "Your photo is stored on drives in a rack like this. The cloud is just someone else's computer, in a very big room.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "type": "cartoon",
+      "seconds": 7.28,
+      "art": "cloud",
+      "variant": "globe",
+      "kicker": "STOP 3: MANY REGIONS",
+      "headline": {
+        "text": "COPIES ACROSS THE WORLD",
+        "highlight": "COPIES",
+        "size": 104
+      },
+      "voice": "Big cloud services keep copies in many regions. If one data center fails, another copy takes over.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "cables",
+      "type": "cartoon",
+      "seconds": 7.71,
+      "art": "cloud",
+      "variant": "cables",
+      "kicker": "STOP 4: UNDER THE SEA",
+      "headline": {
+        "text": "99% OF OCEAN TRAFFIC",
+        "highlight": "99%",
+        "size": 104
+      },
+      "voice": "About ninety-nine percent of intercontinental internet traffic runs through undersea fiber cables. Not satellites.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "INTERCONTINENTAL INTERNET TRAFFIC",
+        "value": 99,
+        "display": "99%",
+        "label": "UNDERSEA CABLES",
+        "note": "fiber cables on the ocean floor"
+      }
+    },
+    {
+      "id": "copies",
+      "type": "cartoon",
+      "seconds": 7.31,
+      "art": "cloud",
+      "variant": "copies",
+      "kicker": "COPIES KEEP YOU SAFE",
+      "headline": {
+        "text": "THREE COPIES OR MORE",
+        "highlight": "COPIES",
+        "size": 104
+      },
+      "voice": "When you save a file, the service may keep several copies. That is why a broken drive does not lose your photo.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "type": "cartoon",
+      "seconds": 8.66,
+      "art": "cloud",
+      "variant": "energy",
+      "kicker": "THE COST",
+      "headline": {
+        "text": "1.5% OF WORLD ELECTRICITY",
+        "highlight": "1.5%",
+        "size": 104
+      },
+      "voice": "Data centers used about one point five percent of the world's electricity in twenty twenty-four. That is four hundred and fifteen terawatt hours.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "latency",
+      "type": "cartoon",
+      "seconds": 8.04,
+      "art": "cloud",
+      "variant": "latency",
+      "kicker": "THE DISTANCE YOU FEEL",
+      "headline": {
+        "text": "LATENCY IS THE WAIT",
+        "highlight": "LATENCY",
+        "size": 104
+      },
+      "voice": "The farther the data center, the longer the wait. That is latency. Cloud providers build close to users to keep it low.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "DATA CENTERS",
+        "UNDERSEA CABLES",
+        "LATENCY"
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "whatif-morse-internet",
+  "title": "What If the Internet Ran on Morse Code?",
+  "topic": "Morse code speed, bits, and why the internet uses packets",
+  "episodeNumber": 19,
+  "category": "whatIf",
+  "hookStyle": "question",
+  "experiment": "Hook: question hook (vs bold claim baseline)",
+  "captionStyle": "lowerThird",
+  "publishAt": "15:30",
+  "accent": "#FFD34D",
+  "accent2": "#FF8A1F",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 8.43,
+      "art": "morse",
+      "variant": "key",
+      "kicker": "WHAT IF...",
+      "headline": {
+        "text": "THE INTERNET RAN ON MORSE CODE?",
+        "highlight": "MORSE CODE",
+        "size": 104
+      },
+      "voice": "What if the internet ran on Morse code? Dots, dashes, and a telegraph key. No screens. No packets. Just clicks.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "overkill-speed",
+      "type": "cartoon",
+      "seconds": 6.97,
+      "art": "morse",
+      "variant": "speed",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "20 TO 30 WORDS A MINUTE",
+        "highlight": "20 TO 30",
+        "size": 104
+      },
+      "voice": "A skilled operator sends about twenty to thirty words a minute. Your Wi-Fi sends millions of bits every second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-photo",
+      "type": "cartoon",
+      "seconds": 6.71,
+      "art": "morse",
+      "variant": "photo",
+      "kicker": "ONE PHOTO",
+      "headline": {
+        "text": "MILLIONS OF CHARACTERS",
+        "highlight": "MILLIONS",
+        "size": 104
+      },
+      "voice": "One phone photo holds millions of characters. At Morse speed, sending it would take days. Maybe weeks.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-stream",
+      "type": "cartoon",
+      "seconds": 7.87,
+      "art": "morse",
+      "variant": "stream",
+      "kicker": "ONE STREAM",
+      "headline": {
+        "text": "NO PACKETS, NO ADDRESSES",
+        "highlight": "NO PACKETS",
+        "size": 104
+      },
+      "voice": "Morse is one stream. No packets. No addresses. No error correction. One noise burst can erase a whole message.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "overkill-deadpan",
+      "type": "cartoon",
+      "seconds": 7.2,
+      "art": "morse",
+      "variant": "deadpan",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "THE WEB WOULD CRAWL",
+        "highlight": "CRAWL",
+        "size": 104
+      },
+      "voice": "After all that, the web would crawl. Here is the real science. The internet breaks data into small packets.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.0,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-bits",
+      "type": "cartoon",
+      "seconds": 7.7,
+      "art": "morse",
+      "variant": "bits",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "BITS, NOT LETTERS",
+        "highlight": "BITS",
+        "size": 104
+      },
+      "voice": "Every packet carries bits and an address. Routers send each packet by the best path. Lost packets get resent.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        },
+        {
+          "at": 3.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "real-packets",
+      "type": "cartoon",
+      "seconds": 7.14,
+      "art": "morse",
+      "variant": "packets",
+      "kicker": "PACKETS WIN",
+      "headline": {
+        "text": "MILLIONS OF PATHS",
+        "highlight": "MILLIONS",
+        "size": 104
+      },
+      "voice": "One megabyte is eight million bits. Fiber moves them at about two hundred thousand kilometres per second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-sos",
+      "type": "cartoon",
+      "seconds": 7.88,
+      "art": "morse",
+      "variant": "sos",
+      "kicker": "STILL ALIVE",
+      "headline": {
+        "text": "SOS: ... --- ...",
+        "highlight": "SOS",
+        "size": 104
+      },
+      "voice": "Morse is not dead. SOS is three dots, three dashes, three dots. Pilots and ships still learn it today.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "SOS",
+        "... --- ...",
+        "STILL USED"
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

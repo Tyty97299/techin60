@@ -10,99 +10,254 @@
   "publishAt": "09:15",
   "accent": "#38E1FF",
   "accent2": "#8AF7FF",
-  "voice": "en-GB-OliverNeural",
-  "rate": "+16%",
-  "voiceStart": 0.25,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+20%",
+  "voiceStart": 0.08,
+  "voiceTail": 0.12,
   "scenes": [
     {
       "id": "hook",
-      "type": "kenBurnsImage",
-      "seconds": 6.5,
-      "asset": "assets/wifi_satellite.jpg",
-      "fromZoom": 1.04,
-      "toZoom": 1.18,
-      "fromFocus": {"x": 0.5, "y": 0.45},
-      "toFocus": {"x": 0.5, "y": 0.52},
-      "headline": {"text": "ONE MORE BAR. LAUNCH A SATELLITE.", "highlight": "LAUNCH A SATELLITE", "size": 102},
-      "voice": "Your Wi-Fi shows two bars. Want three? Launch your own satellite.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.6,
+      "art": "satellite",
+      "variant": "bars",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "ONE MORE BAR? LAUNCH A SATELLITE.",
+        "highlight": "LAUNCH A SATELLITE",
+        "size": 104
+      },
+      "voice": "Your Wi-Fi shows two bars. Want three? Launch your own satellite. Build a rocket and put your router in orbit.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "pop"
+        },
+        {
+          "at": 3.0,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "overkill-rocket",
-      "type": "pixelArt",
-      "seconds": 8.5,
-      "variant": "satellite",
-      "headline": {"text": "CLEAR THE PAD", "highlight": "PAD", "size": 126},
-      "voice": "Build a rocket, fill it with fuel, and put your router in orbit. That should add one bar.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.8, "name": "click"}, {"at": 4.0, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 6.51,
+      "art": "satellite",
+      "variant": "rocket",
+      "kicker": "OVERKILL MODE",
+      "headline": {
+        "text": "CLEAR THE PAD",
+        "highlight": "CLEAR",
+        "size": 104
+      },
+      "voice": "Fill the rocket with fuel. Pack the router. Low Earth orbit is about five hundred and fifty kilometres up.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.8,
+          "name": "click"
+        },
+        {
+          "at": 3.8,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "overkill-orbit",
-      "type": "kenBurnsImage",
-      "seconds": 8,
-      "asset": "assets/wifi_satellite.jpg",
-      "tilt3d": {"fromRotateY": -12, "toRotateY": 10, "fromRotateX": 4, "toRotateX": -2, "fromZ": -40, "toZ": 70},
-      "fromZoom": 1.16,
-      "toZoom": 1.3,
-      "fromFocus": {"x": 0.5, "y": 0.46},
-      "toFocus": {"x": 0.52, "y": 0.38},
-      "headline": {"text": "550 KILOMETRES UP", "highlight": "550", "size": 124},
-      "voice": "Low Earth orbit is about 550 kilometres up. The satellite circles the planet in about 90 minutes.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.0, "name": "click"}]
+      "type": "cartoon",
+      "seconds": 7.35,
+      "art": "satellite",
+      "variant": "orbit",
+      "kicker": "550 KM UP",
+      "headline": {
+        "text": "90 MINUTE ORBIT",
+        "highlight": "90 MINUTE",
+        "size": 104
+      },
+      "voice": "The satellite circles Earth in about ninety minutes. It needs a dish, a clear sky view, and mission control.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        }
+      ],
+      "stat": {
+        "kicker": "LOW EARTH ORBIT",
+        "value": 550,
+        "display": "550 KM",
+        "label": "UP",
+        "note": "one orbit takes about 90 minutes"
+      }
     },
     {
-      "id": "overkill-ground",
-      "type": "pixelArt",
-      "seconds": 9,
-      "variant": "satellite",
-      "headline": {"text": "A DISH ON YOUR ROOF", "highlight": "DISH", "size": 116},
-      "voice": "You also need a ground dish, a clear view of the sky, and a power budget for mission control.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "pop"}, {"at": 2.6, "name": "click"}]
+      "id": "overkill-dish",
+      "type": "cartoon",
+      "seconds": 7.07,
+      "art": "satellite",
+      "variant": "dish",
+      "kicker": "GROUND STATION",
+      "headline": {
+        "text": "A DISH ON YOUR ROOF",
+        "highlight": "DISH",
+        "size": 104
+      },
+      "voice": "You also need a ground dish and a power budget. Satellite internet adds delay. Your phone still shows two bars.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "pop"
+        },
+        {
+          "at": 3.0,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "overkill-deadpan",
-      "type": "kenBurnsImage",
-      "seconds": 9,
-      "asset": "assets/wifi_router_home.jpg",
-      "fromZoom": 1.05,
-      "toZoom": 1.2,
-      "fromFocus": {"x": 0.5, "y": 0.52},
-      "toFocus": {"x": 0.5, "y": 0.45},
-      "headline": {"text": "TWO BARS. STILL.", "highlight": "STILL", "size": 132},
-      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 3.4, "name": "pop"}]
+      "type": "cartoon",
+      "seconds": 7.07,
+      "art": "satellite",
+      "variant": "bars",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "TWO BARS. STILL.",
+        "highlight": "STILL",
+        "size": 104
+      },
+      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them. Here is why.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.0,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-wifi",
-      "type": "pixelArt",
-      "seconds": 9,
-      "variant": "wifi",
-      "headline": {"text": "WI-FI IS SHORT-RANGE RADIO", "highlight": "SHORT-RANGE", "size": 104},
-      "voice": "Here is the real science. Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "type": "cartoon",
+      "seconds": 9.94,
+      "art": "satellite",
+      "variant": "radio",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "WI-FI IS SHORT-RANGE RADIO",
+        "highlight": "SHORT-RANGE",
+        "size": 104
+      },
+      "voice": "Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres. Two point four gigahertz has a twelve centimetre wave.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ],
+      "badges": [
+        "2.4 GHz",
+        "5 GHz",
+        "METRES, NOT KM"
+      ]
+    },
+    {
+      "id": "real-walls",
+      "type": "cartoon",
+      "seconds": 7.66,
+      "art": "satellite",
+      "variant": "walls",
+      "kicker": "WALLS AND DISTANCE",
+      "headline": {
+        "text": "SIGNAL DROPS FAST",
+        "highlight": "DROPS",
+        "size": 104
+      },
+      "voice": "Walls absorb and reflect the signal. Distance weakens it. That is why one room is fast and the next is slow.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-fix",
-      "type": "diagram",
-      "seconds": 8.5,
-      "diagram": "waveBits",
-      "config": {
-        "kicker": "WI-FI SIGNAL",
-        "title": "WAVES AND WALLS",
-        "bits": "101100101",
-        "cycles": 7,
-        "bitSeconds": 0.55,
-        "pill": "2.4 GHz ≈ 12.5 cm"
+      "type": "cartoon",
+      "seconds": 6.7,
+      "art": "satellite",
+      "variant": "fix",
+      "kicker": "REAL FIX",
+      "headline": {
+        "text": "MOVE CLOSER OR PLUG IN",
+        "highlight": "PLUG IN",
+        "size": 104
       },
-      "voice": "Walls and distance weaken the signal. Move closer, switch to a mesh node, or plug in a cable.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}, {"at": 4.0, "name": "ding"}]
+      "voice": "Move closer. Add a mesh node. Or plug in a cable. That adds a real bar. No rocket required.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        },
+        {
+          "at": 3.6,
+          "name": "ding"
+        }
+      ]
     },
     {
       "id": "endcard",
       "type": "endCard",
-      "seconds": 6.5,
-      "voice": "Follow Tech in 60. One more tech myth busted every day.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "variant": "cartoon",
+      "seconds": 5.1,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

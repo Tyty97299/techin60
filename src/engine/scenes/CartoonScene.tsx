@@ -23,9 +23,9 @@ const hash = (n: number) => {
 };
 
 const autoBeats = (duration: number): CartoonBeat[] => {
-  const n = Math.max(1, Math.ceil(duration / 2.8));
+  const n = Math.max(1, Math.ceil(duration / 2.2));
   return Array.from({length: n}).map((_, i) => ({
-    at: i * 2.8,
+    at: i * 2.2,
     layout: AUTO_LAYOUTS[i % AUTO_LAYOUTS.length],
     pose: AUTO_POSES[i % AUTO_POSES.length],
   }));
