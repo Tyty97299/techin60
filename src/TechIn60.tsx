@@ -2,10 +2,9 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {BrandTag, ProgressBar} from './engine/components/Overlays';
 import {ensureFonts} from './engine/fonts';
-import {clamp} from './engine/kit';
 import {getStripAssets, SceneRouter} from './engine/SceneRouter';
 import {AUDIO, getPalette, theme} from './engine/theme';
-import {getSceneTimings, getTotalFrames} from './engine/timing';
+import {getSceneTimings} from './engine/timing';
 import {EPISODES} from './episodes';
 
 /**
@@ -24,34 +23,7 @@ export const EpisodeComposition: React.FC<{slug: string}> = ({slug}) => {
   const {script, audio} = entry;
   const palette = getPalette(script);
   const timings = getSceneTimings(script, audio);
-  const totalFrames = getTotalFrames(script);
-  const totalSeconds = totalFrames / fps;
   const stripAssets = getStripAssets(script);
-  const t = frame / fps;
-
-  // Speech intervals (seconds) for ducking the music under the voice.
-  const speech = timings
-    .filter((s) => Boolean(s.audio))
-    .map((s) => {
-      const start = s.from / fps + (s.audio?.voiceStart ?? 0);
-      return [start, start + (s.audio?.duration ?? 0)] as const;
-    });
-
-  const musicVolume = (f: number): number => {
-    const time = f / fps;
-    let dist = Infinity;
-    for (const [start, end] of speech) {
-      if (time >= start && time <= end) {
-        dist = 0;
-        break;
-      }
-      dist = Math.min(dist, Math.abs(time - start), Math.abs(time - end));
-    }
-    const open = clamp(dist / 0.35, 0, 1);
-    const fadeIn = clamp(time / AUDIO.musicFadeIn, 0, 1);
-    const fadeOut = clamp((totalSeconds - time) / AUDIO.musicFadeOut, 0, 1);
-    return (AUDIO.musicSpeaking + (AUDIO.musicOpen - AUDIO.musicSpeaking) * open) * fadeIn * fadeOut;
-  };
 
   // Hide the corner brand tag on the end card (it has its own big lockup).
   const endCard = timings.find((s) => s.scene.type === 'endCard');
@@ -88,8 +60,7 @@ export const EpisodeComposition: React.FC<{slug: string}> = ({slug}) => {
         )),
       )}
 
-      {/* background music bed, ducked under the voice */}
-      <Audio src={staticFile('music/techin60-bed.wav')} volume={musicVolume} />
+      {/* No background music bed: voice-first mix with SFX only. */}
 
       {!onEndCard ? <BrandTag palette={palette} episodeNumber={script.episodeNumber} /> : null}
       <ProgressBar palette={palette} />

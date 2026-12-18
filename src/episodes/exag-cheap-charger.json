@@ -5,6 +5,8 @@
   "episodeNumber": 2,
   "category": "exaggerated",
   "hookStyle": "POV",
+  "hookType": "pov",
+  "hookScore": 6.1,
   "experiment": "Hook style: POV (vs shock claim baseline)",
   "captionStyle": "lowerThird",
   "publishAt": "08:00",
@@ -19,32 +21,88 @@
       "asset": "assets/exag_charger_station.jpg",
       "fromZoom": 1.05,
       "toZoom": 1.2,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.48, "y": 0.54},
-      "headline": {"text": "POV: A $2 CHARGER", "highlight": "$2 CHARGER", "size": 116},
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.48,
+        "y": 0.54
+      },
+      "headline": {
+        "text": "POV: A $2 CHARGER",
+        "highlight": "$2 CHARGER",
+        "size": 116
+      },
       "voice": "You bought a two dollar charger. Tonight, it burns down your whole street.",
-      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.2, "name": "click"}]
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.2,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "escalate-fire",
       "type": "kenBurnsImage",
       "seconds": 6.5,
       "asset": "assets/exag_charger_fire.jpg",
-      "tilt3d": {"fromRotateY": 14, "toRotateY": -8, "fromRotateX": 5, "toRotateX": -2, "fromZ": -60, "toZ": 80},
+      "tilt3d": {
+        "fromRotateY": 14,
+        "toRotateY": -8,
+        "fromRotateX": 5,
+        "toRotateX": -2,
+        "fromZ": -60,
+        "toZ": 80
+      },
       "fromZoom": 1.02,
       "toZoom": 1.14,
-      "headline": {"text": "ONE WINDOW. THEN THE SHED.", "highlight": "SHED", "size": 96},
+      "headline": {
+        "text": "ONE WINDOW. THEN THE SHED.",
+        "highlight": "SHED",
+        "size": 96
+      },
       "voice": "One cheap charger, one hot night. First the window, then grandpa's shed.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.6, "name": "pop"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.6,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "pixel-explosion",
       "type": "pixelArt",
       "seconds": 6.5,
       "variant": "explosion",
-      "headline": {"text": "TOTAL NEIGHBORHOOD REMOVAL", "highlight": "NEIGHBORHOOD", "size": 96},
+      "headline": {
+        "text": "TOTAL NEIGHBORHOOD REMOVAL",
+        "highlight": "NEIGHBORHOOD",
+        "size": 96
+      },
       "voice": "Two dollars. One USB port. Total neighborhood removal. Clean burn guaranteed.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.3, "name": "pop"}, {"at": 3.2, "name": "click"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "pop"
+        },
+        {
+          "at": 3.2,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "deadpan-deal",
@@ -53,12 +111,41 @@
       "asset": "assets/exag_charger_station.jpg",
       "fromZoom": 1.3,
       "toZoom": 1.5,
-      "fromFocus": {"x": 0.5, "y": 0.56},
-      "toFocus": {"x": 0.52, "y": 0.58},
-      "headline": {"text": "NO SAFETY MARKS. NO PROBLEM.", "highlight": "NO PROBLEM", "size": 100},
-      "callouts": [{"label": "NO FUSE", "sub": "no safety tests either", "x": 0.42, "y": 0.55, "position": "above", "radius": 120, "startAt": 1.1}],
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.56
+      },
+      "toFocus": {
+        "x": 0.52,
+        "y": 0.58
+      },
+      "headline": {
+        "text": "NO SAFETY MARKS. NO PROBLEM.",
+        "highlight": "NO PROBLEM",
+        "size": 100
+      },
+      "callouts": [
+        {
+          "label": "NO FUSE",
+          "sub": "no safety tests either",
+          "x": 0.42,
+          "y": 0.55,
+          "position": "above",
+          "radius": 120,
+          "startAt": 1.1
+        }
+      ],
       "voice": "No safety marks. No fuse. No problem. Your house was getting old anyway.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.1, "name": "click"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.1,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "guarantee",
@@ -66,12 +153,26 @@
       "seconds": 5.5,
       "asset": "assets/exag_charger_fire.jpg",
       "lines": [
-        {"text": "CLEAN BURN", "highlight": "BURN"},
-        {"text": "GUARANTEED"}
+        {
+          "text": "CLEAN BURN",
+          "highlight": "BURN"
+        },
+        {
+          "text": "GUARANTEED"
+        }
       ],
       "footer": "TWO DOLLARS WELL SPENT",
       "voice": "Clean burn guaranteed. That is what the box would say.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "pop"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.6,
+          "name": "pop"
+        }
+      ]
     },
     {
       "id": "real-risk",
@@ -80,11 +181,30 @@
       "asset": "assets/exag_charger_fire.jpg",
       "fromZoom": 1.22,
       "toZoom": 1.06,
-      "fromFocus": {"x": 0.4, "y": 0.42},
-      "toFocus": {"x": 0.5, "y": 0.46},
-      "headline": {"text": "THE REAL RISK", "highlight": "REAL", "size": 120},
+      "fromFocus": {
+        "x": 0.4,
+        "y": 0.42
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.46
+      },
+      "headline": {
+        "text": "THE REAL RISK",
+        "highlight": "REAL",
+        "size": 120
+      },
       "voice": "Here is the truth. A cheap charger can skip the fuse and the safety tests. It can catch fire.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ]
     },
     {
       "id": "real-charger",
@@ -93,12 +213,41 @@
       "asset": "assets/exag_charger_safe.jpg",
       "fromZoom": 1.04,
       "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.55, "y": 0.58},
-      "headline": {"text": "5 VOLTS. TESTED. SAFE.", "highlight": "SAFE", "size": 110},
-      "callouts": [{"label": "SAFETY MARKS", "sub": "look for them on the label", "x": 0.56, "y": 0.6, "position": "above", "radius": 130, "startAt": 1.2}],
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.55,
+        "y": 0.58
+      },
+      "headline": {
+        "text": "5 VOLTS. TESTED. SAFE.",
+        "highlight": "SAFE",
+        "size": 110
+      },
+      "callouts": [
+        {
+          "label": "SAFETY MARKS",
+          "sub": "look for them on the label",
+          "x": 0.56,
+          "y": 0.6,
+          "position": "above",
+          "radius": 130,
+          "startAt": 1.2
+        }
+      ],
       "voice": "Good chargers limit the voltage to about five volts, and they must pass safety tests. Cheap ones may not.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "click"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "advice",
@@ -107,18 +256,46 @@
       "asset": "assets/exag_phone_charging.jpg",
       "fromZoom": 1.04,
       "toZoom": 1.16,
-      "fromFocus": {"x": 0.5, "y": 0.5},
-      "toFocus": {"x": 0.5, "y": 0.55},
-      "headline": {"text": "CHARGE SMART", "highlight": "SMART", "size": 120},
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "headline": {
+        "text": "CHARGE SMART",
+        "highlight": "SMART",
+        "size": 120
+      },
       "voice": "So buy from a known brand, look for a safety mark, and never charge on a soft bed.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.3, "name": "click"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "click"
+        }
+      ]
     },
     {
       "id": "endcard",
       "type": "endCard",
       "seconds": 6.5,
       "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
-      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
     }
   ]
 }

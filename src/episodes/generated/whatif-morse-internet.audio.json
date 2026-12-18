@@ -1,877 +1,1157 @@
 {
   "slug": "whatif-morse-internet",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
+  "rate": "+40%",
   "scenes": {
     "hook": {
       "audio": "audio/whatif-morse-internet/hook.mp3",
-      "voice": "What if the internet ran on Morse code? Dots, dashes, and a telegraph key. No screens. No packets. Just clicks.",
-      "duration": 7.32,
-      "voiceStart": 0.08,
+      "voice": "20 to 30 words a minute. That is your new internet speed. What if the internet ran on Morse code? Dots, dashes, and a telegraph key. Just clicks.",
+      "duration": 7.44,
+      "voiceStart": 0.06,
       "words": [
         {
-          "text": "What",
-          "start": 0.083,
-          "end": 0.146
+          "text": "20",
+          "start": 0.062,
+          "end": 0.214
         },
         {
-          "text": "if",
-          "start": 0.156,
-          "end": 0.219
+          "text": "to",
+          "start": 0.214,
+          "end": 0.268
         },
         {
-          "text": "the",
-          "start": 0.219,
-          "end": 0.281
+          "text": "30",
+          "start": 0.277,
+          "end": 0.598
         },
         {
-          "text": "internet",
-          "start": 0.281,
-          "end": 0.708
-        },
-        {
-          "text": "ran",
-          "start": 0.833,
-          "end": 1.062
-        },
-        {
-          "text": "on",
-          "start": 1.062,
-          "end": 1.156
-        },
-        {
-          "text": "Morse",
-          "start": 1.156,
-          "end": 1.448
-        },
-        {
-          "text": "code?",
-          "start": 1.448,
-          "end": 1.812
-        },
-        {
-          "text": "Dots,",
-          "start": 2.156,
-          "end": 2.531
-        },
-        {
-          "text": "dashes,",
-          "start": 2.698,
-          "end": 3.135
-        },
-        {
-          "text": "and",
-          "start": 3.146,
-          "end": 3.208
+          "text": "words",
+          "start": 0.652,
+          "end": 0.857
         },
         {
           "text": "a",
-          "start": 3.208,
-          "end": 3.25
+          "start": 0.857,
+          "end": 0.884
+        },
+        {
+          "text": "minute.",
+          "start": 0.884,
+          "end": 1.179
+        },
+        {
+          "text": "That",
+          "start": 1.482,
+          "end": 1.554
+        },
+        {
+          "text": "is",
+          "start": 1.554,
+          "end": 1.625
+        },
+        {
+          "text": "your",
+          "start": 1.625,
+          "end": 1.696
+        },
+        {
+          "text": "new",
+          "start": 1.696,
+          "end": 1.866
+        },
+        {
+          "text": "internet",
+          "start": 1.866,
+          "end": 2.098
+        },
+        {
+          "text": "speed.",
+          "start": 2.098,
+          "end": 2.393
+        },
+        {
+          "text": "What",
+          "start": 2.67,
+          "end": 2.714
+        },
+        {
+          "text": "if",
+          "start": 2.714,
+          "end": 2.759
+        },
+        {
+          "text": "the",
+          "start": 2.759,
+          "end": 2.821
+        },
+        {
+          "text": "internet",
+          "start": 2.821,
+          "end": 3.152
+        },
+        {
+          "text": "ran",
+          "start": 3.277,
+          "end": 3.527
+        },
+        {
+          "text": "on",
+          "start": 3.527,
+          "end": 3.607
+        },
+        {
+          "text": "Morse",
+          "start": 3.607,
+          "end": 3.839
+        },
+        {
+          "text": "code?",
+          "start": 3.839,
+          "end": 4.134
+        },
+        {
+          "text": "Dots,",
+          "start": 4.42,
+          "end": 4.768
+        },
+        {
+          "text": "dashes,",
+          "start": 4.893,
+          "end": 5.402
+        },
+        {
+          "text": "and",
+          "start": 5.554,
+          "end": 5.625
+        },
+        {
+          "text": "a",
+          "start": 5.634,
+          "end": 5.679
         },
         {
           "text": "telegraph",
-          "start": 3.26,
-          "end": 3.75
+          "start": 5.679,
+          "end": 6.107
         },
         {
           "text": "key.",
-          "start": 3.76,
-          "end": 4.073
-        },
-        {
-          "text": "No",
-          "start": 4.396,
-          "end": 4.552
-        },
-        {
-          "text": "screens.",
-          "start": 4.562,
-          "end": 5.062
-        },
-        {
-          "text": "No",
-          "start": 5.396,
-          "end": 5.542
-        },
-        {
-          "text": "packets.",
-          "start": 5.542,
-          "end": 6.125
+          "start": 6.107,
+          "end": 6.375
         },
         {
           "text": "Just",
-          "start": 6.438,
-          "end": 6.562
+          "start": 6.661,
+          "end": 6.777
         },
         {
           "text": "clicks.",
-          "start": 6.562,
-          "end": 7.021
+          "start": 6.786,
+          "end": 7.179
         }
       ]
     },
     "overkill-speed": {
       "audio": "audio/whatif-morse-internet/overkill-speed.mp3",
-      "voice": "A skilled operator sends about twenty to thirty words a minute. Your Wi-Fi sends millions of bits every second.",
-      "duration": 6.024,
-      "voiceStart": 0.08,
+      "voice": "A skilled operator sends about 20 to 30 words a minute. Your Wi-Fi sends millions of bits every second. That is a huge gap. Morse is slow. The gap is millions of times.",
+      "duration": 8.76,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.083,
-          "end": 0.125
+          "start": 0.062,
+          "end": 0.107
         },
         {
           "text": "skilled",
-          "start": 0.135,
-          "end": 0.427
+          "start": 0.107,
+          "end": 0.357
         },
         {
           "text": "operator",
-          "start": 0.438,
-          "end": 0.875
+          "start": 0.366,
+          "end": 0.804
         },
         {
           "text": "sends",
-          "start": 1.021,
-          "end": 1.271
+          "start": 0.964,
+          "end": 1.196
         },
         {
           "text": "about",
-          "start": 1.271,
-          "end": 1.51
+          "start": 1.205,
+          "end": 1.393
         },
         {
-          "text": "twenty",
-          "start": 1.521,
-          "end": 1.844
+          "text": "20",
+          "start": 1.393,
+          "end": 1.652
         },
         {
           "text": "to",
-          "start": 1.854,
-          "end": 1.927
+          "start": 1.652,
+          "end": 1.723
         },
         {
-          "text": "thirty",
-          "start": 1.927,
-          "end": 2.25
+          "text": "30",
+          "start": 1.732,
+          "end": 1.973
         },
         {
           "text": "words",
-          "start": 2.25,
-          "end": 2.479
+          "start": 1.973,
+          "end": 2.152
         },
         {
           "text": "a",
-          "start": 2.479,
-          "end": 2.5
+          "start": 2.161,
+          "end": 2.179
         },
         {
           "text": "minute.",
-          "start": 2.51,
-          "end": 2.833
+          "start": 2.188,
+          "end": 2.464
         },
         {
           "text": "Your",
-          "start": 3.167,
-          "end": 3.312
+          "start": 2.75,
+          "end": 2.884
         },
         {
           "text": "Wi-Fi",
-          "start": 3.312,
-          "end": 3.74
+          "start": 2.884,
+          "end": 3.268
         },
         {
           "text": "sends",
-          "start": 3.75,
-          "end": 4.021
+          "start": 3.277,
+          "end": 3.545
         },
         {
           "text": "millions",
-          "start": 4.021,
-          "end": 4.51
+          "start": 3.554,
+          "end": 3.982
         },
         {
           "text": "of",
-          "start": 4.51,
-          "end": 4.594
+          "start": 3.982,
+          "end": 4.054
         },
         {
           "text": "bits",
-          "start": 4.604,
-          "end": 4.937
+          "start": 4.062,
+          "end": 4.321
         },
         {
           "text": "every",
-          "start": 5.104,
-          "end": 5.302
+          "start": 4.464,
+          "end": 4.616
         },
         {
           "text": "second.",
-          "start": 5.302,
-          "end": 5.698
+          "start": 4.616,
+          "end": 4.964
+        },
+        {
+          "text": "That",
+          "start": 5.259,
+          "end": 5.312
+        },
+        {
+          "text": "is",
+          "start": 5.312,
+          "end": 5.375
+        },
+        {
+          "text": "a",
+          "start": 5.375,
+          "end": 5.393
+        },
+        {
+          "text": "huge",
+          "start": 5.402,
+          "end": 5.768
+        },
+        {
+          "text": "gap.",
+          "start": 5.768,
+          "end": 6.054
+        },
+        {
+          "text": "Morse",
+          "start": 6.339,
+          "end": 6.491
+        },
+        {
+          "text": "is",
+          "start": 6.491,
+          "end": 6.562
+        },
+        {
+          "text": "slow.",
+          "start": 6.571,
+          "end": 6.857
+        },
+        {
+          "text": "The",
+          "start": 7.143,
+          "end": 7.188
+        },
+        {
+          "text": "gap",
+          "start": 7.196,
+          "end": 7.411
+        },
+        {
+          "text": "is",
+          "start": 7.482,
+          "end": 7.589
+        },
+        {
+          "text": "millions",
+          "start": 7.598,
+          "end": 8.009
+        },
+        {
+          "text": "of",
+          "start": 8.009,
+          "end": 8.045
+        },
+        {
+          "text": "times.",
+          "start": 8.054,
+          "end": 8.491
         }
       ]
     },
     "overkill-photo": {
       "audio": "audio/whatif-morse-internet/overkill-photo.mp3",
-      "voice": "One phone photo holds millions of characters. At Morse speed, sending it would take days. Maybe weeks.",
+      "voice": "One phone photo holds millions of characters. At Morse speed, sending it would take days. One photo, one very long click.",
       "duration": 5.784,
-      "voiceStart": 0.08,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "One",
-          "start": 0.094,
-          "end": 0.25
+          "start": 0.08,
+          "end": 0.223
         },
         {
           "text": "phone",
-          "start": 0.26,
-          "end": 0.469
+          "start": 0.223,
+          "end": 0.411
         },
         {
           "text": "photo",
-          "start": 0.469,
-          "end": 0.802
+          "start": 0.411,
+          "end": 0.723
         },
         {
           "text": "holds",
-          "start": 0.802,
-          "end": 1.104
+          "start": 0.732,
+          "end": 0.982
         },
         {
           "text": "millions",
-          "start": 1.115,
-          "end": 1.625
+          "start": 0.991,
+          "end": 1.455
         },
         {
           "text": "of",
-          "start": 1.635,
-          "end": 1.677
+          "start": 1.455,
+          "end": 1.491
         },
         {
           "text": "characters.",
-          "start": 1.677,
-          "end": 2.26
+          "start": 1.5,
+          "end": 2.0
         },
         {
           "text": "At",
-          "start": 2.604,
-          "end": 2.667
+          "start": 2.286,
+          "end": 2.348
         },
         {
           "text": "Morse",
-          "start": 2.667,
-          "end": 2.885
+          "start": 2.348,
+          "end": 2.527
         },
         {
           "text": "speed,",
-          "start": 2.885,
-          "end": 3.271
+          "start": 2.527,
+          "end": 2.839
         },
         {
           "text": "sending",
-          "start": 3.51,
-          "end": 3.708
+          "start": 3.125,
+          "end": 3.295
         },
         {
           "text": "it",
-          "start": 3.708,
-          "end": 3.75
+          "start": 3.295,
+          "end": 3.33
         },
         {
           "text": "would",
-          "start": 3.76,
-          "end": 3.833
+          "start": 3.33,
+          "end": 3.393
         },
         {
           "text": "take",
-          "start": 3.833,
-          "end": 4.021
+          "start": 3.393,
+          "end": 3.554
         },
         {
           "text": "days.",
-          "start": 4.031,
-          "end": 4.458
+          "start": 3.554,
+          "end": 3.92
         },
         {
-          "text": "Maybe",
-          "start": 4.781,
-          "end": 4.99
+          "text": "One",
+          "start": 4.205,
+          "end": 4.321
         },
         {
-          "text": "weeks.",
-          "start": 4.99,
-          "end": 5.479
+          "text": "photo,",
+          "start": 4.33,
+          "end": 4.643
+        },
+        {
+          "text": "one",
+          "start": 4.652,
+          "end": 4.821
+        },
+        {
+          "text": "very",
+          "start": 4.821,
+          "end": 5.0
+        },
+        {
+          "text": "long",
+          "start": 5.0,
+          "end": 5.214
+        },
+        {
+          "text": "click.",
+          "start": 5.223,
+          "end": 5.509
         }
       ]
     },
     "overkill-stream": {
       "audio": "audio/whatif-morse-internet/overkill-stream.mp3",
-      "voice": "Morse is one stream. No packets. No addresses. No error correction. One noise burst can erase a whole message.",
-      "duration": 6.816,
-      "voiceStart": 0.08,
+      "voice": "Morse is one stream. No packets. No addresses. No error correction. One noise burst can erase a whole message. Every click is a single wire.",
+      "duration": 7.704,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Morse",
-          "start": 0.083,
-          "end": 0.333
+          "start": 0.071,
+          "end": 0.277
         },
         {
           "text": "is",
-          "start": 0.344,
-          "end": 0.438
+          "start": 0.286,
+          "end": 0.366
         },
         {
           "text": "one",
-          "start": 0.448,
-          "end": 0.667
+          "start": 0.375,
+          "end": 0.598
         },
         {
           "text": "stream.",
-          "start": 0.677,
-          "end": 1.021
+          "start": 0.598,
+          "end": 0.902
         },
         {
           "text": "No",
-          "start": 1.354,
-          "end": 1.49
+          "start": 1.179,
+          "end": 1.286
         },
         {
           "text": "packets.",
-          "start": 1.5,
-          "end": 2.052
+          "start": 1.286,
+          "end": 1.777
         },
         {
           "text": "No",
-          "start": 2.385,
-          "end": 2.531
+          "start": 2.045,
+          "end": 2.17
         },
         {
           "text": "addresses.",
-          "start": 2.531,
-          "end": 3.073
+          "start": 2.17,
+          "end": 2.616
         },
         {
           "text": "No",
-          "start": 3.406,
-          "end": 3.594
+          "start": 2.893,
+          "end": 3.062
         },
         {
           "text": "error",
-          "start": 3.688,
-          "end": 3.885
+          "start": 3.223,
+          "end": 3.402
         },
         {
           "text": "correction.",
-          "start": 3.885,
-          "end": 4.344
+          "start": 3.402,
+          "end": 3.786
         },
         {
           "text": "One",
-          "start": 4.677,
-          "end": 4.833
+          "start": 4.08,
+          "end": 4.259
         },
         {
           "text": "noise",
-          "start": 4.844,
-          "end": 5.094
+          "start": 4.259,
+          "end": 4.482
         },
         {
           "text": "burst",
-          "start": 5.104,
-          "end": 5.375
+          "start": 4.491,
+          "end": 4.759
         },
         {
           "text": "can",
-          "start": 5.375,
-          "end": 5.448
+          "start": 4.768,
+          "end": 4.839
         },
         {
           "text": "erase",
-          "start": 5.448,
-          "end": 5.76
+          "start": 4.839,
+          "end": 5.143
         },
         {
           "text": "a",
-          "start": 5.771,
-          "end": 5.802
+          "start": 5.188,
+          "end": 5.214
         },
         {
           "text": "whole",
-          "start": 5.802,
-          "end": 6.01
+          "start": 5.223,
+          "end": 5.429
         },
         {
           "text": "message.",
-          "start": 6.01,
-          "end": 6.51
+          "start": 5.429,
+          "end": 5.857
+        },
+        {
+          "text": "Every",
+          "start": 6.134,
+          "end": 6.339
+        },
+        {
+          "text": "click",
+          "start": 6.339,
+          "end": 6.616
+        },
+        {
+          "text": "is",
+          "start": 6.777,
+          "end": 6.839
+        },
+        {
+          "text": "a",
+          "start": 6.839,
+          "end": 6.875
+        },
+        {
+          "text": "single",
+          "start": 6.884,
+          "end": 7.143
+        },
+        {
+          "text": "wire.",
+          "start": 7.143,
+          "end": 7.438
         }
       ]
     },
     "overkill-deadpan": {
       "audio": "audio/whatif-morse-internet/overkill-deadpan.mp3",
-      "voice": "After all that, the web would crawl. Here is the real science. The internet breaks data into small packets.",
-      "duration": 6.216,
-      "voiceStart": 0.08,
+      "voice": "After all that, the web would crawl. Here is the real science. The internet breaks data into small packets. Packets find their own way.",
+      "duration": 6.432,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "After",
-          "start": 0.083,
-          "end": 0.323
+          "start": 0.071,
+          "end": 0.277
         },
         {
           "text": "all",
-          "start": 0.333,
-          "end": 0.51
+          "start": 0.277,
+          "end": 0.429
         },
         {
           "text": "that,",
-          "start": 0.521,
-          "end": 0.74
+          "start": 0.438,
+          "end": 0.625
         },
         {
           "text": "the",
-          "start": 0.75,
-          "end": 0.812
+          "start": 0.625,
+          "end": 0.688
         },
         {
           "text": "web",
-          "start": 0.823,
-          "end": 1.0
+          "start": 0.688,
+          "end": 0.857
         },
         {
           "text": "would",
-          "start": 1.0,
-          "end": 1.094
+          "start": 0.866,
+          "end": 0.946
         },
         {
           "text": "crawl.",
-          "start": 1.094,
-          "end": 1.5
+          "start": 0.955,
+          "end": 1.286
         },
         {
           "text": "Here",
-          "start": 1.854,
-          "end": 2.031
+          "start": 1.589,
+          "end": 1.714
         },
         {
           "text": "is",
-          "start": 2.323,
-          "end": 2.396
+          "start": 1.955,
+          "end": 2.018
         },
         {
           "text": "the",
-          "start": 2.406,
-          "end": 2.479
+          "start": 2.027,
+          "end": 2.089
         },
         {
           "text": "real",
-          "start": 2.49,
-          "end": 2.823
+          "start": 2.089,
+          "end": 2.357
         },
         {
           "text": "science.",
-          "start": 2.823,
-          "end": 3.396
+          "start": 2.366,
+          "end": 2.848
         },
         {
           "text": "The",
-          "start": 3.74,
-          "end": 3.802
+          "start": 3.143,
+          "end": 3.214
         },
         {
           "text": "internet",
-          "start": 3.812,
-          "end": 4.104
+          "start": 3.223,
+          "end": 3.482
         },
         {
           "text": "breaks",
-          "start": 4.104,
-          "end": 4.396
+          "start": 3.482,
+          "end": 3.741
         },
         {
           "text": "data",
-          "start": 4.396,
-          "end": 4.802
+          "start": 3.75,
+          "end": 4.062
         },
         {
           "text": "into",
-          "start": 4.917,
-          "end": 5.094
+          "start": 4.116,
+          "end": 4.312
         },
         {
           "text": "small",
-          "start": 5.094,
-          "end": 5.365
+          "start": 4.312,
+          "end": 4.554
         },
         {
           "text": "packets.",
-          "start": 5.365,
-          "end": 5.906
+          "start": 4.562,
+          "end": 5.054
+        },
+        {
+          "text": "Packets",
+          "start": 5.339,
+          "end": 5.58
+        },
+        {
+          "text": "find",
+          "start": 5.58,
+          "end": 5.732
+        },
+        {
+          "text": "their",
+          "start": 5.732,
+          "end": 5.812
+        },
+        {
+          "text": "own",
+          "start": 5.812,
+          "end": 5.911
+        },
+        {
+          "text": "way.",
+          "start": 5.92,
+          "end": 6.161
         }
       ]
     },
     "real-bits": {
       "audio": "audio/whatif-morse-internet/real-bits.mp3",
-      "voice": "Every packet carries bits and an address. Routers send each packet by the best path. Lost packets get resent.",
-      "duration": 6.672,
-      "voiceStart": 0.08,
+      "voice": "Every packet carries bits and an address. Routers send each packet by the best path. Lost packets get resent. That is why the web survives.",
+      "duration": 6.984,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Every",
-          "start": 0.073,
-          "end": 0.271
+          "start": 0.062,
+          "end": 0.223
         },
         {
           "text": "packet",
-          "start": 0.271,
-          "end": 0.677
+          "start": 0.223,
+          "end": 0.554
         },
         {
           "text": "carries",
-          "start": 0.677,
-          "end": 1.031
+          "start": 0.562,
+          "end": 0.848
         },
         {
           "text": "bits",
-          "start": 1.031,
-          "end": 1.396
+          "start": 0.857,
+          "end": 1.223
         },
         {
           "text": "and",
-          "start": 1.594,
-          "end": 1.708
+          "start": 1.402,
+          "end": 1.482
         },
         {
           "text": "an",
-          "start": 1.719,
-          "end": 1.792
+          "start": 1.491,
+          "end": 1.545
         },
         {
           "text": "address.",
-          "start": 1.792,
-          "end": 2.354
+          "start": 1.545,
+          "end": 2.027
         },
         {
           "text": "Routers",
-          "start": 2.677,
-          "end": 2.937
+          "start": 2.312,
+          "end": 2.545
         },
         {
           "text": "send",
-          "start": 2.938,
-          "end": 3.24
+          "start": 2.545,
+          "end": 2.786
         },
         {
           "text": "each",
-          "start": 3.385,
-          "end": 3.542
+          "start": 2.911,
+          "end": 3.045
         },
         {
           "text": "packet",
-          "start": 3.552,
-          "end": 4.031
+          "start": 3.054,
+          "end": 3.464
         },
         {
           "text": "by",
-          "start": 4.031,
-          "end": 4.135
+          "start": 3.464,
+          "end": 3.545
         },
         {
           "text": "the",
-          "start": 4.135,
-          "end": 4.208
+          "start": 3.545,
+          "end": 3.598
         },
         {
           "text": "best",
-          "start": 4.208,
-          "end": 4.49
+          "start": 3.598,
+          "end": 3.821
         },
         {
           "text": "path.",
-          "start": 4.49,
-          "end": 4.906
+          "start": 3.83,
+          "end": 4.161
         },
         {
           "text": "Lost",
-          "start": 5.24,
-          "end": 5.458
+          "start": 4.455,
+          "end": 4.643
         },
         {
           "text": "packets",
-          "start": 5.458,
-          "end": 5.812
+          "start": 4.652,
+          "end": 4.937
         },
         {
           "text": "get",
-          "start": 5.812,
-          "end": 5.948
+          "start": 4.938,
+          "end": 5.054
         },
         {
           "text": "resent.",
-          "start": 5.948,
-          "end": 6.344
+          "start": 5.054,
+          "end": 5.384
+        },
+        {
+          "text": "That",
+          "start": 5.679,
+          "end": 5.732
+        },
+        {
+          "text": "is",
+          "start": 5.732,
+          "end": 5.786
+        },
+        {
+          "text": "why",
+          "start": 5.795,
+          "end": 5.929
+        },
+        {
+          "text": "the",
+          "start": 5.929,
+          "end": 5.991
+        },
+        {
+          "text": "web",
+          "start": 6.0,
+          "end": 6.161
+        },
+        {
+          "text": "survives.",
+          "start": 6.161,
+          "end": 6.723
         }
       ]
     },
     "real-packets": {
       "audio": "audio/whatif-morse-internet/real-packets.mp3",
-      "voice": "One megabyte is eight million bits. Fiber moves them at about two hundred thousand kilometres per second.",
-      "duration": 6.168,
-      "voiceStart": 0.08,
+      "voice": "One megabyte is eight million bits. Fiber moves them at about 200,000 kilometres per second. That is two thirds of light speed. Morse cannot compete.",
+      "duration": 7.584,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "One",
-          "start": 0.094,
-          "end": 0.24
+          "start": 0.071,
+          "end": 0.196
         },
         {
           "text": "megabyte",
-          "start": 0.24,
-          "end": 0.687
+          "start": 0.196,
+          "end": 0.571
         },
         {
           "text": "is",
-          "start": 0.948,
-          "end": 1.115
+          "start": 0.75,
+          "end": 0.884
         },
         {
           "text": "eight",
-          "start": 1.229,
-          "end": 1.365
+          "start": 0.973,
+          "end": 1.125
         },
         {
           "text": "million",
-          "start": 1.375,
-          "end": 1.646
+          "start": 1.134,
+          "end": 1.366
         },
         {
           "text": "bits.",
-          "start": 1.656,
-          "end": 2.052
+          "start": 1.375,
+          "end": 1.732
         },
         {
           "text": "Fiber",
-          "start": 2.427,
-          "end": 2.74
+          "start": 2.054,
+          "end": 2.304
         },
         {
           "text": "moves",
-          "start": 2.74,
-          "end": 3.042
+          "start": 2.304,
+          "end": 2.589
         },
         {
           "text": "them",
-          "start": 3.042,
-          "end": 3.292
+          "start": 2.589,
+          "end": 2.777
         },
         {
           "text": "at",
-          "start": 3.521,
-          "end": 3.594
+          "start": 2.92,
+          "end": 2.982
         },
         {
           "text": "about",
-          "start": 3.594,
-          "end": 3.854
+          "start": 2.982,
+          "end": 3.205
         },
         {
-          "text": "two",
-          "start": 3.979,
-          "end": 4.187
-        },
-        {
-          "text": "hundred",
-          "start": 4.188,
-          "end": 4.5
-        },
-        {
-          "text": "thousand",
-          "start": 4.51,
-          "end": 4.875
+          "text": "200,000",
+          "start": 3.312,
+          "end": 4.018
         },
         {
           "text": "kilometres",
-          "start": 4.875,
-          "end": 5.312
+          "start": 4.027,
+          "end": 4.393
         },
         {
           "text": "per",
-          "start": 5.312,
-          "end": 5.438
+          "start": 4.393,
+          "end": 4.5
         },
         {
           "text": "second.",
-          "start": 5.448,
-          "end": 5.854
+          "start": 4.5,
+          "end": 4.866
+        },
+        {
+          "text": "That",
+          "start": 5.152,
+          "end": 5.205
+        },
+        {
+          "text": "is",
+          "start": 5.205,
+          "end": 5.295
+        },
+        {
+          "text": "two",
+          "start": 5.295,
+          "end": 5.518
+        },
+        {
+          "text": "thirds",
+          "start": 5.518,
+          "end": 5.804
+        },
+        {
+          "text": "of",
+          "start": 5.804,
+          "end": 5.848
+        },
+        {
+          "text": "light",
+          "start": 5.848,
+          "end": 6.0
+        },
+        {
+          "text": "speed.",
+          "start": 6.0,
+          "end": 6.295
+        },
+        {
+          "text": "Morse",
+          "start": 6.589,
+          "end": 6.723
+        },
+        {
+          "text": "cannot",
+          "start": 6.723,
+          "end": 6.955
+        },
+        {
+          "text": "compete.",
+          "start": 6.955,
+          "end": 7.295
         }
       ]
     },
     "real-sos": {
       "audio": "audio/whatif-morse-internet/real-sos.mp3",
-      "voice": "Morse is not dead. SOS is three dots, three dashes, three dots. Pilots and ships still learn it today.",
-      "duration": 6.816,
-      "voiceStart": 0.08,
+      "voice": "Morse is not dead. SOS is three dots, three dashes, three dots. Pilots and ships still learn it today. Dots and dashes still save lives.",
+      "duration": 7.368,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Morse",
           "start": 0.062,
-          "end": 0.25
+          "end": 0.232
         },
         {
           "text": "is",
-          "start": 0.25,
-          "end": 0.333
+          "start": 0.232,
+          "end": 0.304
         },
         {
           "text": "not",
-          "start": 0.333,
-          "end": 0.542
+          "start": 0.304,
+          "end": 0.5
         },
         {
           "text": "dead.",
-          "start": 0.542,
-          "end": 0.792
+          "start": 0.5,
+          "end": 0.723
         },
         {
           "text": "SOS",
-          "start": 1.135,
-          "end": 1.635
+          "start": 1.018,
+          "end": 1.438
         },
         {
           "text": "is",
-          "start": 1.698,
-          "end": 1.854
+          "start": 1.446,
+          "end": 1.554
         },
         {
           "text": "three",
-          "start": 1.865,
-          "end": 2.281
+          "start": 1.562,
+          "end": 1.893
         },
         {
           "text": "dots,",
-          "start": 2.281,
-          "end": 2.729
+          "start": 1.893,
+          "end": 2.277
         },
         {
           "text": "three",
-          "start": 2.917,
-          "end": 3.177
+          "start": 2.411,
+          "end": 2.625
         },
         {
           "text": "dashes,",
-          "start": 3.177,
-          "end": 3.583
+          "start": 2.625,
+          "end": 2.991
         },
         {
           "text": "three",
-          "start": 3.604,
-          "end": 3.875
+          "start": 3.0,
+          "end": 3.241
         },
         {
           "text": "dots.",
-          "start": 3.875,
-          "end": 4.271
+          "start": 3.241,
+          "end": 3.58
         },
         {
           "text": "Pilots",
-          "start": 4.604,
-          "end": 4.979
+          "start": 3.875,
+          "end": 4.17
         },
         {
           "text": "and",
-          "start": 5.073,
-          "end": 5.135
+          "start": 4.179,
+          "end": 4.241
         },
         {
           "text": "ships",
-          "start": 5.135,
-          "end": 5.542
+          "start": 4.25,
+          "end": 4.598
         },
         {
           "text": "still",
-          "start": 5.729,
-          "end": 5.948
+          "start": 4.732,
+          "end": 4.902
         },
         {
           "text": "learn",
-          "start": 5.948,
-          "end": 6.083
+          "start": 4.911,
+          "end": 5.018
         },
         {
           "text": "it",
-          "start": 6.083,
-          "end": 6.146
+          "start": 5.018,
+          "end": 5.062
         },
         {
           "text": "today.",
-          "start": 6.146,
-          "end": 6.5
+          "start": 5.062,
+          "end": 5.339
+        },
+        {
+          "text": "Dots",
+          "start": 5.625,
+          "end": 5.812
+        },
+        {
+          "text": "and",
+          "start": 5.821,
+          "end": 5.884
+        },
+        {
+          "text": "dashes",
+          "start": 5.884,
+          "end": 6.259
+        },
+        {
+          "text": "still",
+          "start": 6.268,
+          "end": 6.455
+        },
+        {
+          "text": "save",
+          "start": 6.455,
+          "end": 6.652
+        },
+        {
+          "text": "lives.",
+          "start": 6.652,
+          "end": 7.089
         }
       ]
     },
     "endcard": {
       "audio": "audio/whatif-morse-internet/endcard.mp3",
-      "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.432,
-      "voiceStart": 0.08,
+      "voice": "Follow Tech in 60. Comment MORSE if you want part 2.",
+      "duration": 2.712,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.135,
-          "end": 0.323
+          "start": 0.125,
+          "end": 0.286
         },
         {
           "text": "Tech",
-          "start": 0.323,
-          "end": 0.542
+          "start": 0.286,
+          "end": 0.455
         },
         {
           "text": "in",
-          "start": 0.542,
-          "end": 0.625
+          "start": 0.455,
+          "end": 0.527
         },
         {
-          "text": "60",
-          "start": 0.625,
-          "end": 1.135
+          "text": "60.",
+          "start": 0.536,
+          "end": 0.955
         },
         {
-          "text": "for",
-          "start": 1.219,
-          "end": 1.344
+          "text": "Comment",
+          "start": 1.241,
+          "end": 1.482
         },
         {
-          "text": "more",
-          "start": 1.344,
-          "end": 1.604
+          "text": "MORSE",
+          "start": 1.482,
+          "end": 1.768
         },
         {
-          "text": "fast",
-          "start": 1.615,
-          "end": 1.896
+          "text": "if",
+          "start": 1.812,
+          "end": 1.866
         },
         {
-          "text": "tech",
-          "start": 1.896,
-          "end": 2.062
+          "text": "you",
+          "start": 1.866,
+          "end": 1.92
         },
         {
-          "text": "facts",
-          "start": 2.062,
-          "end": 2.479
+          "text": "want",
+          "start": 1.92,
+          "end": 2.018
         },
         {
-          "text": "every",
-          "start": 2.646,
-          "end": 2.812
-        },
-        {
-          "text": "day.",
-          "start": 2.812,
-          "end": 3.115
+          "text": "part 2",
+          "start": 2.018,
+          "end": 2.446
         }
       ]
     }

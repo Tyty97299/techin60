@@ -4,7 +4,32 @@ import {CREAM, INK, Mascot, WHITE, withAlpha} from '../cartoon/props';
 import {clamp, easeOut} from '../kit';
 import type {Palette} from '../theme';
 import {theme} from '../theme';
-import type {EndCardScene as EndCardSceneType} from '../types';
+import type {CommentPromptConfig, EndCardScene as EndCardSceneType} from '../types';
+
+/** Render a comment prompt, with the keyword highlighted in the accent colour. */
+const renderCommentPrompt = (prompt: CommentPromptConfig, accent: string) => {
+  const text = prompt.text || '';
+  const keyword = (prompt.keyword || '').trim();
+  if (!keyword || !text.includes(keyword)) return text;
+  return text.split(keyword).map((part, i, arr) => (
+    <React.Fragment key={i}>
+      {part}
+      {i < arr.length - 1 ? (
+        <span
+          style={{
+            background: accent,
+            color: INK,
+            padding: '2px 10px',
+            borderRadius: 10,
+            border: `3px solid ${INK}`,
+          }}
+        >
+          {keyword}
+        </span>
+      ) : null}
+    </React.Fragment>
+  ));
+};
 
 const hash = (n: number) => {
   const s = Math.sin(n * 127.1 + 311.7) * 43758.5453;
@@ -132,22 +157,46 @@ export const CartoonEndCardView: React.FC<{scene: EndCardSceneType; palette: Pal
           </div>
         </div>
 
-        <div
-          data-sanity="1"
-          style={{
-            fontFamily: theme.fonts.body,
-            fontWeight: 900,
-            fontSize: 32,
-            letterSpacing: 4,
-            color: INK,
-            textTransform: 'uppercase',
-            textAlign: 'center',
-            opacity: footIn,
-            transform: `translateY(${(1 - footIn) * 18}px)`,
-          }}
-        >
-          {scene.headline ?? 'NEW TECH IDEA EVERY DAY'}
-        </div>
+        {scene.commentPrompt ? (
+          <div
+            data-sanity="1"
+            style={{
+              maxWidth: 960,
+              padding: '14px 30px',
+              borderRadius: 999,
+              background: WHITE,
+              border: `5px solid ${INK}`,
+              boxShadow: `0 8px 0 ${withAlpha(INK, 0.2)}`,
+              fontFamily: theme.fonts.body,
+              fontWeight: 900,
+              fontSize: 34,
+              lineHeight: 1.15,
+              color: INK,
+              textAlign: 'center',
+              opacity: footIn,
+              transform: `translateY(${(1 - footIn) * 18}px)`,
+            }}
+          >
+            {renderCommentPrompt(scene.commentPrompt, accent)}
+          </div>
+        ) : (
+          <div
+            data-sanity="1"
+            style={{
+              fontFamily: theme.fonts.body,
+              fontWeight: 900,
+              fontSize: 32,
+              letterSpacing: 4,
+              color: INK,
+              textTransform: 'uppercase',
+              textAlign: 'center',
+              opacity: footIn,
+              transform: `translateY(${(1 - footIn) * 18}px)`,
+            }}
+          >
+            {scene.headline ?? 'NEW TECH IDEA EVERY DAY'}
+          </div>
+        )}
       </div>
     </AbsoluteFill>
   );

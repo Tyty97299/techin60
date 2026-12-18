@@ -22,10 +22,12 @@ const hash = (n: number) => {
   return s - Math.floor(s);
 };
 
+const BEAT_SECONDS = 1.7;
+
 const autoBeats = (duration: number): CartoonBeat[] => {
-  const n = Math.max(1, Math.ceil(duration / 2.2));
+  const n = Math.max(1, Math.ceil(duration / BEAT_SECONDS));
   return Array.from({length: n}).map((_, i) => ({
-    at: i * 2.2,
+    at: i * BEAT_SECONDS,
     layout: AUTO_LAYOUTS[i % AUTO_LAYOUTS.length],
     pose: AUTO_POSES[i % AUTO_POSES.length],
   }));

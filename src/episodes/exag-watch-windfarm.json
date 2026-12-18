@@ -4,21 +4,23 @@
   "topic": "Smartwatch batteries and how wind power works",
   "episodeNumber": 15,
   "category": "exaggerated",
-  "hookStyle": "bold claim",
+  "hookStyle": "number shock",
+  "hookType": "number-shock",
+  "hookScore": 6.7,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "10:30",
   "accent": "#2BE06B",
   "accent2": "#FFD34D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.15,
+      "seconds": 8.32,
       "art": "windfarm",
       "variant": "farm",
       "kicker": "BOLD CLAIM",
@@ -27,7 +29,7 @@
         "highlight": "WIND FARM",
         "size": 104
       },
-      "voice": "Your smartwatch is low. So you build a giant wind farm. One turbine can make three megawatts at full power.",
+      "voice": "3 megawatts. 1.2 watt hours. One smartwatch. Your smartwatch is low. So you build a giant wind farm. One turbine makes three megawatts.",
       "sfx": [
         {
           "at": 0.02,
@@ -46,7 +48,7 @@
     {
       "id": "overkill-turbine",
       "type": "cartoon",
-      "seconds": 7.64,
+      "seconds": 7.88,
       "art": "windfarm",
       "variant": "turbine",
       "kicker": "OVERKILL MODE",
@@ -55,7 +57,7 @@
         "highlight": "3 MEGAWATTS",
         "size": 104
       },
-      "voice": "Three megawatts is three million joules every second. That is a lot of electricity for one tiny watch.",
+      "voice": "Three megawatts is three million joules every second. That is a lot of power for one tiny watch. A single turbine can power hundreds of homes.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "overkill-math",
       "type": "cartoon",
-      "seconds": 8.55,
+      "seconds": 7.86,
       "art": "windfarm",
       "variant": "math",
       "kicker": "DO THE MATH",
@@ -83,7 +85,7 @@
         "highlight": "700 WATCHES",
         "size": 104
       },
-      "voice": "A watch battery holds about one point two watt hours. At full power, one turbine could charge about seven hundred watches every second.",
+      "voice": "A watch battery holds about 1.2 watt hours. At full power, one turbine could charge about seven hundred watches a second. Forty-two thousand a minute.",
       "sfx": [
         {
           "at": 0.02,
@@ -105,7 +107,7 @@
     {
       "id": "overkill-grid",
       "type": "cartoon",
-      "seconds": 7.91,
+      "seconds": 8.1,
       "art": "windfarm",
       "variant": "grid",
       "kicker": "NOW BUILD THE GRID",
@@ -114,7 +116,7 @@
         "highlight": "GRID",
         "size": 104
       },
-      "voice": "Now build cables, transformers, and a grid. Wind does not blow all the time. Output rises and falls with the weather.",
+      "voice": "Now build cables, transformers, and a grid. Wind does not blow all the time. Output rises and falls with weather. The grid must balance every second.",
       "sfx": [
         {
           "at": 0.02,
@@ -133,7 +135,7 @@
     {
       "id": "overkill-deadpan",
       "type": "cartoon",
-      "seconds": 7.97,
+      "seconds": 6.96,
       "art": "windfarm",
       "variant": "deadpan",
       "kicker": "YOUR WATCH NEEDS 1.2 WH",
@@ -142,7 +144,7 @@
         "highlight": "TOWNS",
         "size": 104
       },
-      "voice": "Your watch only needs about one point two watt hours. The wind farm is busy powering whole towns. Here is the real number.",
+      "voice": "Your watch only needs about 1.2 watt hours. The wind farm is busy powering whole towns. The battery is tiny. The farm is huge.",
       "sfx": [
         {
           "at": 0.02,
@@ -157,7 +159,7 @@
     {
       "id": "real-watch",
       "type": "cartoon",
-      "seconds": 6.68,
+      "seconds": 7.54,
       "art": "windfarm",
       "variant": "watch",
       "kicker": "REAL SCIENCE",
@@ -166,7 +168,7 @@
         "highlight": "TINY",
         "size": 104
       },
-      "voice": "A smartwatch battery holds about one watt hour. A small charger fills it in about an hour. That is all you need.",
+      "voice": "A smartwatch battery holds about one watt hour. A small charger fills it in about an hour. That is all you need. No turbine, no cables, no grid.",
       "sfx": [
         {
           "at": 0.02,
@@ -185,7 +187,7 @@
     {
       "id": "real-wind",
       "type": "cartoon",
-      "seconds": 7.48,
+      "seconds": 7.66,
       "art": "windfarm",
       "variant": "wind",
       "kicker": "WIND IS VARIABLE",
@@ -194,14 +196,14 @@
         "highlight": "30 TO 40",
         "size": 104
       },
-      "voice": "A modern onshore turbine averages only thirty to forty percent of its full power. Sometimes the wind stops.",
+      "voice": "A modern onshore turbine averages only 30 to 40 percent of full power. Sometimes the wind stops. That is why wind needs backup power.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -213,7 +215,7 @@
     {
       "id": "real-grid",
       "type": "cartoon",
-      "seconds": 6.52,
+      "seconds": 6.38,
       "art": "windfarm",
       "variant": "grid",
       "kicker": "THE GRID BALANCES IT",
@@ -222,7 +224,7 @@
         "highlight": "GRID",
         "size": 104
       },
-      "voice": "Wind farms feed the shared grid. The grid balances supply and demand. Your watch just needs a small charger.",
+      "voice": "Wind farms feed the shared grid. The grid balances supply and demand. Your watch just needs a small charger. No wind farm required.",
       "sfx": [
         {
           "at": 0.02,
@@ -242,7 +244,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

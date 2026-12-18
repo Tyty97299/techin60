@@ -10,7 +10,8 @@
     "sfx": "node scripts/generate-sfx.mjs",
     "stills": "node scripts/stills.mjs",
     "render": "node scripts/render.mjs",
-    "rank": "node scripts/rank-episodes.mjs"
+    "rank": "node scripts/rank-episodes.mjs",
+    "hooks": "node scripts/score-hooks.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.550",

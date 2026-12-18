@@ -1,937 +1,1122 @@
 {
   "slug": "exag-email-print-factory",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
+  "rate": "+40%",
   "scenes": {
     "hook": {
       "audio": "audio/exag-email-print-factory/hook.mp3",
-      "voice": "One email. One giant newspaper press. Seventy thousand copies an hour. All for a few kilobytes of text.",
-      "duration": 6.264,
-      "voiceStart": 0.08,
+      "voice": "70,000 newspapers an hour. All for one tiny email. One giant press, running flat out. Every copy must be perfect. It never asks why. It just prints.",
+      "duration": 8.016,
+      "voiceStart": 0.06,
       "words": [
         {
-          "text": "One",
-          "start": 0.083,
-          "end": 0.219
+          "text": "70,000",
+          "start": 0.071,
+          "end": 0.616
         },
         {
-          "text": "email.",
-          "start": 0.229,
-          "end": 0.573
-        },
-        {
-          "text": "One",
-          "start": 0.906,
-          "end": 1.094
-        },
-        {
-          "text": "giant",
-          "start": 1.104,
-          "end": 1.375
-        },
-        {
-          "text": "newspaper",
-          "start": 1.375,
-          "end": 1.802
-        },
-        {
-          "text": "press.",
-          "start": 1.802,
-          "end": 2.25
-        },
-        {
-          "text": "Seventy",
-          "start": 2.583,
-          "end": 2.875
-        },
-        {
-          "text": "thousand",
-          "start": 2.875,
-          "end": 3.333
-        },
-        {
-          "text": "copies",
-          "start": 3.333,
-          "end": 3.719
+          "text": "newspapers",
+          "start": 0.616,
+          "end": 1.062
         },
         {
           "text": "an",
-          "start": 3.729,
-          "end": 3.792
+          "start": 1.062,
+          "end": 1.107
         },
         {
           "text": "hour.",
-          "start": 3.792,
-          "end": 4.125
+          "start": 1.116,
+          "end": 1.402
         },
         {
           "text": "All",
-          "start": 4.458,
-          "end": 4.562
+          "start": 1.679,
+          "end": 1.777
         },
         {
           "text": "for",
-          "start": 4.573,
-          "end": 4.677
+          "start": 1.777,
+          "end": 1.902
         },
         {
-          "text": "a",
-          "start": 4.677,
-          "end": 4.719
+          "text": "one",
+          "start": 1.911,
+          "end": 2.143
         },
         {
-          "text": "few",
-          "start": 4.729,
-          "end": 5.031
+          "text": "tiny",
+          "start": 2.152,
+          "end": 2.402
         },
         {
-          "text": "kilobytes",
-          "start": 5.031,
-          "end": 5.469
+          "text": "email.",
+          "start": 2.402,
+          "end": 2.705
         },
         {
-          "text": "of",
-          "start": 5.469,
-          "end": 5.521
+          "text": "One",
+          "start": 2.991,
+          "end": 3.134
         },
         {
-          "text": "text.",
-          "start": 5.521,
-          "end": 5.948
+          "text": "giant",
+          "start": 3.134,
+          "end": 3.357
+        },
+        {
+          "text": "press,",
+          "start": 3.357,
+          "end": 3.723
+        },
+        {
+          "text": "running",
+          "start": 3.875,
+          "end": 4.027
+        },
+        {
+          "text": "flat",
+          "start": 4.027,
+          "end": 4.232
+        },
+        {
+          "text": "out.",
+          "start": 4.232,
+          "end": 4.446
+        },
+        {
+          "text": "Every",
+          "start": 4.732,
+          "end": 4.884
+        },
+        {
+          "text": "copy",
+          "start": 4.884,
+          "end": 5.223
+        },
+        {
+          "text": "must",
+          "start": 5.321,
+          "end": 5.464
+        },
+        {
+          "text": "be",
+          "start": 5.464,
+          "end": 5.527
+        },
+        {
+          "text": "perfect.",
+          "start": 5.527,
+          "end": 5.973
+        },
+        {
+          "text": "It",
+          "start": 6.259,
+          "end": 6.312
+        },
+        {
+          "text": "never",
+          "start": 6.312,
+          "end": 6.473
+        },
+        {
+          "text": "asks",
+          "start": 6.473,
+          "end": 6.67
+        },
+        {
+          "text": "why.",
+          "start": 6.67,
+          "end": 6.911
+        },
+        {
+          "text": "It",
+          "start": 7.196,
+          "end": 7.232
+        },
+        {
+          "text": "just",
+          "start": 7.232,
+          "end": 7.348
+        },
+        {
+          "text": "prints.",
+          "start": 7.348,
+          "end": 7.75
         }
       ]
     },
     "overkill-speed": {
       "audio": "audio/exag-email-print-factory/overkill-speed.mp3",
-      "voice": "This press prints seventy thousand newspapers every hour. Your tiny email gets the full print run. Every copy must be perfect.",
+      "voice": "This press prints 70,000 newspapers an hour. Your tiny email gets the full run. Every copy must be perfect. Over a thousand copies a minute.",
       "duration": 7.08,
-      "voiceStart": 0.08,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "This",
-          "start": 0.083,
-          "end": 0.187
+          "start": 0.062,
+          "end": 0.17
         },
         {
           "text": "press",
-          "start": 0.198,
-          "end": 0.437
+          "start": 0.179,
+          "end": 0.429
         },
         {
           "text": "prints",
-          "start": 0.438,
-          "end": 0.865
+          "start": 0.429,
+          "end": 0.795
         },
         {
-          "text": "seventy",
-          "start": 0.958,
-          "end": 1.25
-        },
-        {
-          "text": "thousand",
-          "start": 1.25,
-          "end": 1.583
+          "text": "70,000",
+          "start": 0.866,
+          "end": 1.455
         },
         {
           "text": "newspapers",
-          "start": 1.583,
-          "end": 2.229
+          "start": 1.464,
+          "end": 1.893
         },
         {
-          "text": "every",
-          "start": 2.365,
-          "end": 2.646
+          "text": "an",
+          "start": 1.902,
+          "end": 1.946
         },
         {
           "text": "hour.",
-          "start": 2.656,
-          "end": 3.0
+          "start": 1.946,
+          "end": 2.232
         },
         {
           "text": "Your",
-          "start": 3.323,
-          "end": 3.406
+          "start": 2.518,
+          "end": 2.571
         },
         {
           "text": "tiny",
-          "start": 3.417,
-          "end": 3.792
+          "start": 2.571,
+          "end": 2.875
         },
         {
           "text": "email",
-          "start": 3.792,
-          "end": 4.135
+          "start": 2.884,
+          "end": 3.187
         },
         {
           "text": "gets",
-          "start": 4.146,
-          "end": 4.292
+          "start": 3.196,
+          "end": 3.312
         },
         {
           "text": "the",
-          "start": 4.292,
-          "end": 4.365
+          "start": 3.312,
+          "end": 3.366
         },
         {
           "text": "full",
-          "start": 4.375,
-          "end": 4.677
-        },
-        {
-          "text": "print",
-          "start": 4.677,
-          "end": 4.885
+          "start": 3.375,
+          "end": 3.607
         },
         {
           "text": "run.",
-          "start": 4.885,
-          "end": 5.135
+          "start": 3.607,
+          "end": 3.848
         },
         {
           "text": "Every",
-          "start": 5.458,
-          "end": 5.635
+          "start": 4.125,
+          "end": 4.286
         },
         {
           "text": "copy",
-          "start": 5.635,
-          "end": 5.99
+          "start": 4.295,
+          "end": 4.705
         },
         {
           "text": "must",
-          "start": 6.0,
-          "end": 6.156
+          "start": 4.795,
+          "end": 4.911
         },
         {
           "text": "be",
-          "start": 6.156,
-          "end": 6.229
+          "start": 4.92,
+          "end": 4.973
         },
         {
           "text": "perfect.",
-          "start": 6.229,
-          "end": 6.771
+          "start": 4.982,
+          "end": 5.402
+        },
+        {
+          "text": "Over",
+          "start": 5.696,
+          "end": 5.821
+        },
+        {
+          "text": "a",
+          "start": 5.821,
+          "end": 5.857
+        },
+        {
+          "text": "thousand",
+          "start": 5.866,
+          "end": 6.232
+        },
+        {
+          "text": "copies",
+          "start": 6.232,
+          "end": 6.518
+        },
+        {
+          "text": "a",
+          "start": 6.518,
+          "end": 6.536
+        },
+        {
+          "text": "minute.",
+          "start": 6.536,
+          "end": 6.795
         }
       ]
     },
     "overkill-roll": {
       "audio": "audio/exag-email-print-factory/overkill-roll.mp3",
-      "voice": "Each newsprint roll weighs one point three tonnes and holds over twenty kilometres of paper. Ink, rollers, and drying time come next.",
-      "duration": 7.584,
-      "voiceStart": 0.08,
+      "voice": "Each newsprint roll weighs 1.3 tonnes and holds over 20 kilometres of paper. Ink, rollers, and drying time come next. Every page must dry.",
+      "duration": 8.04,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Each",
-          "start": 0.073,
-          "end": 0.26
+          "start": 0.062,
+          "end": 0.223
         },
         {
           "text": "newsprint",
-          "start": 0.26,
-          "end": 0.698
+          "start": 0.223,
+          "end": 0.625
         },
         {
           "text": "roll",
-          "start": 0.708,
-          "end": 0.958
+          "start": 0.625,
+          "end": 0.911
         },
         {
           "text": "weighs",
-          "start": 0.958,
-          "end": 1.25
+          "start": 1.0,
+          "end": 1.304
         },
         {
-          "text": "one",
-          "start": 1.26,
-          "end": 1.542
-        },
-        {
-          "text": "point",
-          "start": 1.542,
-          "end": 1.823
-        },
-        {
-          "text": "three",
-          "start": 1.833,
-          "end": 2.104
+          "text": "1.3",
+          "start": 1.312,
+          "end": 1.973
         },
         {
           "text": "tonnes",
-          "start": 2.104,
-          "end": 2.583
+          "start": 1.973,
+          "end": 2.366
         },
         {
           "text": "and",
-          "start": 2.792,
-          "end": 2.927
+          "start": 2.545,
+          "end": 2.652
         },
         {
           "text": "holds",
-          "start": 2.927,
-          "end": 3.385
+          "start": 2.652,
+          "end": 3.045
         },
         {
           "text": "over",
-          "start": 3.396,
-          "end": 3.604
+          "start": 3.054,
+          "end": 3.241
         },
         {
-          "text": "twenty",
-          "start": 3.604,
-          "end": 3.854
+          "text": "20",
+          "start": 3.241,
+          "end": 3.482
         },
         {
           "text": "kilometres",
-          "start": 3.854,
-          "end": 4.312
+          "start": 3.491,
+          "end": 3.893
         },
         {
           "text": "of",
-          "start": 4.312,
-          "end": 4.365
+          "start": 3.893,
+          "end": 3.938
         },
         {
           "text": "paper.",
-          "start": 4.365,
-          "end": 4.781
+          "start": 3.946,
+          "end": 4.312
         },
         {
           "text": "Ink,",
-          "start": 5.125,
-          "end": 5.333
+          "start": 4.589,
+          "end": 4.768
         },
         {
           "text": "rollers,",
-          "start": 5.521,
-          "end": 6.083
+          "start": 4.946,
+          "end": 5.455
         },
         {
           "text": "and",
-          "start": 6.208,
-          "end": 6.281
+          "start": 5.598,
+          "end": 5.652
         },
         {
           "text": "drying",
-          "start": 6.281,
-          "end": 6.531
+          "start": 5.661,
+          "end": 5.884
         },
         {
           "text": "time",
-          "start": 6.542,
-          "end": 6.729
+          "start": 5.884,
+          "end": 6.071
         },
         {
           "text": "come",
-          "start": 6.729,
-          "end": 6.865
+          "start": 6.071,
+          "end": 6.187
         },
         {
           "text": "next.",
-          "start": 6.865,
-          "end": 7.26
+          "start": 6.188,
+          "end": 6.518
+        },
+        {
+          "text": "Every",
+          "start": 6.804,
+          "end": 6.955
+        },
+        {
+          "text": "page",
+          "start": 6.964,
+          "end": 7.312
+        },
+        {
+          "text": "must",
+          "start": 7.312,
+          "end": 7.482
+        },
+        {
+          "text": "dry.",
+          "start": 7.491,
+          "end": 7.786
         }
       ]
     },
     "overkill-trucks": {
       "audio": "audio/exag-email-print-factory/overkill-trucks.mp3",
-      "voice": "Then stack the copies, load the trucks, and drive your email across town. All that work for one short message.",
-      "duration": 5.784,
-      "voiceStart": 0.08,
+      "voice": "Then stack the copies, load the trucks, and drive your email across town. All that for one short message. Drivers, diesel, and a delivery route.",
+      "duration": 7.152,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Then",
-          "start": 0.083,
-          "end": 0.208
+          "start": 0.071,
+          "end": 0.259
         },
         {
           "text": "stack",
-          "start": 0.219,
-          "end": 0.479
+          "start": 0.268,
+          "end": 0.527
         },
         {
           "text": "the",
-          "start": 0.479,
-          "end": 0.542
+          "start": 0.536,
+          "end": 0.589
         },
         {
           "text": "copies,",
-          "start": 0.552,
-          "end": 1.073
+          "start": 0.589,
+          "end": 1.036
         },
         {
           "text": "load",
-          "start": 1.24,
-          "end": 1.458
+          "start": 1.179,
+          "end": 1.366
         },
         {
           "text": "the",
-          "start": 1.458,
-          "end": 1.51
+          "start": 1.375,
+          "end": 1.42
         },
         {
           "text": "trucks,",
-          "start": 1.51,
-          "end": 1.958
+          "start": 1.42,
+          "end": 1.812
         },
         {
           "text": "and",
-          "start": 2.146,
-          "end": 2.208
+          "start": 1.973,
+          "end": 2.036
         },
         {
           "text": "drive",
-          "start": 2.208,
-          "end": 2.531
+          "start": 2.045,
+          "end": 2.304
         },
         {
           "text": "your",
-          "start": 2.531,
-          "end": 2.635
+          "start": 2.312,
+          "end": 2.384
         },
         {
           "text": "email",
-          "start": 2.635,
-          "end": 2.969
+          "start": 2.384,
+          "end": 2.634
         },
         {
           "text": "across",
-          "start": 2.979,
-          "end": 3.302
+          "start": 2.634,
+          "end": 2.902
         },
         {
           "text": "town.",
-          "start": 3.312,
-          "end": 3.604
+          "start": 2.902,
+          "end": 3.152
         },
         {
           "text": "All",
-          "start": 3.948,
-          "end": 4.042
+          "start": 3.438,
+          "end": 3.527
         },
         {
           "text": "that",
-          "start": 4.052,
-          "end": 4.177
-        },
-        {
-          "text": "work",
-          "start": 4.188,
-          "end": 4.385
+          "start": 3.527,
+          "end": 3.625
         },
         {
           "text": "for",
-          "start": 4.385,
-          "end": 4.552
+          "start": 3.634,
+          "end": 3.759
         },
         {
           "text": "one",
-          "start": 4.562,
-          "end": 4.802
+          "start": 3.759,
+          "end": 3.955
         },
         {
           "text": "short",
-          "start": 4.802,
-          "end": 5.01
+          "start": 3.964,
+          "end": 4.152
         },
         {
           "text": "message.",
-          "start": 5.021,
-          "end": 5.458
+          "start": 4.152,
+          "end": 4.527
+        },
+        {
+          "text": "Drivers,",
+          "start": 4.821,
+          "end": 5.348
+        },
+        {
+          "text": "diesel,",
+          "start": 5.5,
+          "end": 5.857
+        },
+        {
+          "text": "and",
+          "start": 6.143,
+          "end": 6.188
+        },
+        {
+          "text": "a",
+          "start": 6.188,
+          "end": 6.223
+        },
+        {
+          "text": "delivery",
+          "start": 6.223,
+          "end": 6.571
+        },
+        {
+          "text": "route.",
+          "start": 6.58,
+          "end": 6.875
         }
       ]
     },
     "overkill-deadpan": {
       "audio": "audio/exag-email-print-factory/overkill-deadpan.mp3",
-      "voice": "The press never asks why. It just prints. But here is the truth. A short email is only a few kilobytes of text.",
-      "duration": 6.6,
-      "voiceStart": 0.08,
+      "voice": "The press never asks why. It just prints. But here is the truth. A short email is only a few kilobytes. Smaller than one camera photo.",
+      "duration": 6.768,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "The",
-          "start": 0.094,
-          "end": 0.146
+          "start": 0.08,
+          "end": 0.116
         },
         {
           "text": "press",
-          "start": 0.146,
-          "end": 0.396
+          "start": 0.125,
+          "end": 0.339
         },
         {
           "text": "never",
-          "start": 0.396,
-          "end": 0.615
+          "start": 0.339,
+          "end": 0.527
         },
         {
           "text": "asks",
-          "start": 0.615,
-          "end": 0.854
+          "start": 0.527,
+          "end": 0.759
         },
         {
           "text": "why.",
-          "start": 0.854,
-          "end": 1.146
+          "start": 0.768,
+          "end": 1.036
         },
         {
           "text": "It",
-          "start": 1.479,
-          "end": 1.521
+          "start": 1.321,
+          "end": 1.366
         },
         {
           "text": "just",
-          "start": 1.521,
-          "end": 1.656
+          "start": 1.366,
+          "end": 1.473
         },
         {
           "text": "prints.",
-          "start": 1.656,
-          "end": 2.125
+          "start": 1.473,
+          "end": 1.902
         },
         {
           "text": "But",
-          "start": 2.458,
-          "end": 2.51
+          "start": 2.196,
+          "end": 2.25
         },
         {
           "text": "here",
-          "start": 2.51,
-          "end": 2.677
+          "start": 2.25,
+          "end": 2.42
         },
         {
           "text": "is",
-          "start": 2.677,
-          "end": 2.76
+          "start": 2.42,
+          "end": 2.5
         },
         {
           "text": "the",
-          "start": 2.771,
-          "end": 2.823
+          "start": 2.509,
+          "end": 2.554
         },
         {
           "text": "truth.",
-          "start": 2.823,
-          "end": 3.271
+          "start": 2.554,
+          "end": 2.937
         },
         {
           "text": "A",
-          "start": 3.615,
-          "end": 3.646
+          "start": 3.223,
+          "end": 3.25
         },
         {
           "text": "short",
-          "start": 3.656,
-          "end": 3.917
+          "start": 3.259,
+          "end": 3.473
         },
         {
           "text": "email",
-          "start": 3.927,
-          "end": 4.344
+          "start": 3.473,
+          "end": 3.795
         },
         {
           "text": "is",
-          "start": 4.5,
-          "end": 4.635
+          "start": 3.902,
+          "end": 4.009
         },
         {
           "text": "only",
-          "start": 4.635,
-          "end": 4.885
+          "start": 4.009,
+          "end": 4.205
         },
         {
           "text": "a",
-          "start": 4.885,
-          "end": 4.937
+          "start": 4.205,
+          "end": 4.241
         },
         {
           "text": "few",
-          "start": 4.948,
-          "end": 5.365
+          "start": 4.25,
+          "end": 4.527
         },
         {
-          "text": "kilobytes",
-          "start": 5.375,
-          "end": 5.854
+          "text": "kilobytes.",
+          "start": 4.527,
+          "end": 5.089
         },
         {
-          "text": "of",
-          "start": 5.854,
-          "end": 5.906
+          "text": "Smaller",
+          "start": 5.384,
+          "end": 5.652
         },
         {
-          "text": "text.",
-          "start": 5.906,
-          "end": 6.302
+          "text": "than",
+          "start": 5.652,
+          "end": 5.75
+        },
+        {
+          "text": "one",
+          "start": 5.75,
+          "end": 5.938
+        },
+        {
+          "text": "camera",
+          "start": 5.946,
+          "end": 6.17
+        },
+        {
+          "text": "photo.",
+          "start": 6.17,
+          "end": 6.482
         }
       ]
     },
     "real-tiny": {
       "audio": "audio/exag-email-print-factory/real-tiny.mp3",
-      "voice": "A few kilobytes is smaller than one phone photo. It fits on less than one page. No paper needed.",
-      "duration": 5.592,
-      "voiceStart": 0.08,
+      "voice": "A few kilobytes is smaller than one phone photo. It fits on less than one page. No paper needed. Text is tiny. Paper is heavy.",
+      "duration": 6.336,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.073,
-          "end": 0.115
+          "start": 0.071,
+          "end": 0.116
         },
         {
           "text": "few",
           "start": 0.125,
-          "end": 0.281
+          "end": 0.277
         },
         {
           "text": "kilobytes",
-          "start": 0.292,
-          "end": 0.854
+          "start": 0.277,
+          "end": 0.768
         },
         {
           "text": "is",
-          "start": 0.948,
-          "end": 1.062
+          "start": 0.848,
+          "end": 0.946
         },
         {
           "text": "smaller",
-          "start": 1.073,
-          "end": 1.542
+          "start": 0.955,
+          "end": 1.357
         },
         {
           "text": "than",
-          "start": 1.552,
-          "end": 1.667
+          "start": 1.357,
+          "end": 1.438
         },
         {
           "text": "one",
-          "start": 1.667,
-          "end": 1.833
+          "start": 1.438,
+          "end": 1.571
         },
         {
           "text": "phone",
-          "start": 1.844,
-          "end": 2.104
+          "start": 1.571,
+          "end": 1.777
         },
         {
           "text": "photo.",
-          "start": 2.104,
-          "end": 2.531
+          "start": 1.786,
+          "end": 2.116
         },
         {
           "text": "It",
-          "start": 2.875,
-          "end": 2.938
+          "start": 2.402,
+          "end": 2.455
         },
         {
           "text": "fits",
-          "start": 2.938,
-          "end": 3.135
+          "start": 2.455,
+          "end": 2.625
         },
         {
           "text": "on",
-          "start": 3.146,
-          "end": 3.302
+          "start": 2.625,
+          "end": 2.75
         },
         {
           "text": "less",
-          "start": 3.302,
-          "end": 3.5
+          "start": 2.759,
+          "end": 2.946
         },
         {
           "text": "than",
-          "start": 3.5,
-          "end": 3.604
+          "start": 2.946,
+          "end": 3.045
         },
         {
           "text": "one",
-          "start": 3.604,
-          "end": 3.781
+          "start": 3.045,
+          "end": 3.205
         },
         {
           "text": "page.",
-          "start": 3.792,
-          "end": 4.229
+          "start": 3.205,
+          "end": 3.589
         },
         {
           "text": "No",
-          "start": 4.562,
-          "end": 4.677
+          "start": 3.866,
+          "end": 3.955
         },
         {
           "text": "paper",
-          "start": 4.688,
-          "end": 4.958
+          "start": 3.955,
+          "end": 4.17
         },
         {
           "text": "needed.",
-          "start": 4.958,
-          "end": 5.271
+          "start": 4.179,
+          "end": 4.42
+        },
+        {
+          "text": "Text",
+          "start": 4.705,
+          "end": 4.857
+        },
+        {
+          "text": "is",
+          "start": 4.866,
+          "end": 4.92
+        },
+        {
+          "text": "tiny.",
+          "start": 4.92,
+          "end": 5.241
+        },
+        {
+          "text": "Paper",
+          "start": 5.536,
+          "end": 5.732
+        },
+        {
+          "text": "is",
+          "start": 5.732,
+          "end": 5.804
+        },
+        {
+          "text": "heavy.",
+          "start": 5.812,
+          "end": 6.071
         }
       ]
     },
     "real-fiber": {
       "audio": "audio/exag-email-print-factory/real-fiber.mp3",
-      "voice": "Your real email goes to a data center, then rides fiber cables at about two hundred thousand kilometres per second.",
-      "duration": 6.096,
-      "voiceStart": 0.08,
+      "voice": "Your real email goes to a data center, then rides fiber at about 200,000 kilometres per second. That is two thirds of light speed.",
+      "duration": 6.6,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Your",
-          "start": 0.083,
-          "end": 0.302
+          "start": 0.071,
+          "end": 0.241
         },
         {
           "text": "real",
-          "start": 0.302,
-          "end": 0.552
+          "start": 0.241,
+          "end": 0.455
         },
         {
           "text": "email",
-          "start": 0.625,
-          "end": 1.073
+          "start": 0.527,
+          "end": 0.92
         },
         {
           "text": "goes",
-          "start": 1.177,
-          "end": 1.552
+          "start": 1.0,
+          "end": 1.205
         },
         {
           "text": "to",
-          "start": 1.552,
-          "end": 1.656
+          "start": 1.205,
+          "end": 1.295
         },
         {
           "text": "a",
-          "start": 1.656,
-          "end": 1.729
+          "start": 1.295,
+          "end": 1.357
         },
         {
           "text": "data",
-          "start": 1.74,
-          "end": 1.958
+          "start": 1.357,
+          "end": 1.536
         },
         {
           "text": "center,",
-          "start": 1.958,
-          "end": 2.26
+          "start": 1.545,
+          "end": 1.795
         },
         {
           "text": "then",
-          "start": 2.5,
-          "end": 2.688
+          "start": 2.071,
+          "end": 2.214
         },
         {
           "text": "rides",
-          "start": 2.698,
-          "end": 2.958
+          "start": 2.214,
+          "end": 2.455
         },
         {
           "text": "fiber",
-          "start": 2.969,
-          "end": 3.365
-        },
-        {
-          "text": "cables",
-          "start": 3.365,
-          "end": 3.729
+          "start": 2.455,
+          "end": 2.929
         },
         {
           "text": "at",
-          "start": 3.74,
-          "end": 3.833
+          "start": 3.08,
+          "end": 3.134
         },
         {
           "text": "about",
-          "start": 3.833,
-          "end": 4.073
+          "start": 3.134,
+          "end": 3.348
         },
         {
-          "text": "two",
-          "start": 4.135,
-          "end": 4.323
-        },
-        {
-          "text": "hundred",
-          "start": 4.333,
-          "end": 4.562
-        },
-        {
-          "text": "thousand",
-          "start": 4.573,
-          "end": 4.885
+          "text": "200,000",
+          "start": 3.446,
+          "end": 4.143
         },
         {
           "text": "kilometres",
-          "start": 4.885,
-          "end": 5.271
+          "start": 4.143,
+          "end": 4.482
         },
         {
           "text": "per",
-          "start": 5.271,
-          "end": 5.396
+          "start": 4.482,
+          "end": 4.589
         },
         {
           "text": "second.",
-          "start": 5.406,
-          "end": 5.792
+          "start": 4.589,
+          "end": 4.929
+        },
+        {
+          "text": "That",
+          "start": 5.214,
+          "end": 5.268
+        },
+        {
+          "text": "is",
+          "start": 5.268,
+          "end": 5.348
+        },
+        {
+          "text": "two",
+          "start": 5.357,
+          "end": 5.545
+        },
+        {
+          "text": "thirds",
+          "start": 5.545,
+          "end": 5.821
+        },
+        {
+          "text": "of",
+          "start": 5.83,
+          "end": 5.875
+        },
+        {
+          "text": "light",
+          "start": 5.875,
+          "end": 6.036
+        },
+        {
+          "text": "speed.",
+          "start": 6.036,
+          "end": 6.33
         }
       ]
     },
     "real-fast": {
       "audio": "audio/exag-email-print-factory/real-fast.mp3",
-      "voice": "Fiber carries it across oceans in seconds. No ink. No trucks. No paper. Just light and smart routing.",
-      "duration": 7.248,
-      "voiceStart": 0.08,
+      "voice": "Fiber carries it across oceans in seconds. No ink. No trucks. No paper. Just light and smart routing. The internet is light.",
+      "duration": 7.536,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Fiber",
-          "start": 0.115,
-          "end": 0.531
+          "start": 0.107,
+          "end": 0.5
         },
         {
           "text": "carries",
-          "start": 0.698,
-          "end": 1.031
+          "start": 0.634,
+          "end": 0.929
         },
         {
           "text": "it",
-          "start": 1.031,
-          "end": 1.083
+          "start": 0.929,
+          "end": 0.973
         },
         {
           "text": "across",
-          "start": 1.083,
-          "end": 1.542
+          "start": 0.973,
+          "end": 1.366
         },
         {
           "text": "oceans",
-          "start": 1.667,
-          "end": 2.042
+          "start": 1.464,
+          "end": 1.821
         },
         {
           "text": "in",
-          "start": 2.042,
-          "end": 2.115
+          "start": 1.821,
+          "end": 1.884
         },
         {
           "text": "seconds.",
-          "start": 2.115,
-          "end": 2.708
+          "start": 1.893,
+          "end": 2.402
         },
         {
           "text": "No",
-          "start": 3.031,
-          "end": 3.156
+          "start": 2.67,
+          "end": 2.777
         },
         {
           "text": "ink.",
-          "start": 3.156,
-          "end": 3.427
+          "start": 2.777,
+          "end": 3.0
         },
         {
           "text": "No",
-          "start": 3.76,
-          "end": 3.885
+          "start": 3.286,
+          "end": 3.375
         },
         {
           "text": "trucks.",
-          "start": 3.896,
-          "end": 4.333
+          "start": 3.384,
+          "end": 3.75
         },
         {
           "text": "No",
-          "start": 4.677,
-          "end": 4.833
+          "start": 4.036,
+          "end": 4.161
         },
         {
           "text": "paper.",
-          "start": 4.833,
-          "end": 5.24
+          "start": 4.161,
+          "end": 4.518
         },
         {
           "text": "Just",
-          "start": 5.583,
-          "end": 5.771
+          "start": 4.812,
+          "end": 4.982
         },
         {
           "text": "light",
-          "start": 5.771,
-          "end": 6.042
+          "start": 4.982,
+          "end": 5.232
         },
         {
           "text": "and",
-          "start": 6.188,
-          "end": 6.271
+          "start": 5.375,
+          "end": 5.446
         },
         {
           "text": "smart",
-          "start": 6.271,
-          "end": 6.625
+          "start": 5.446,
+          "end": 5.759
         },
         {
           "text": "routing.",
-          "start": 6.635,
-          "end": 6.937
+          "start": 5.759,
+          "end": 6.036
+        },
+        {
+          "text": "The",
+          "start": 6.33,
+          "end": 6.393
+        },
+        {
+          "text": "internet",
+          "start": 6.402,
+          "end": 6.714
+        },
+        {
+          "text": "is",
+          "start": 6.839,
+          "end": 6.929
+        },
+        {
+          "text": "light.",
+          "start": 6.929,
+          "end": 7.268
         }
       ]
     },
     "endcard": {
       "audio": "audio/exag-email-print-factory/endcard.mp3",
       "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.432,
-      "voiceStart": 0.08,
+      "duration": 3.312,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.135,
-          "end": 0.323
+          "start": 0.116,
+          "end": 0.295
         },
         {
           "text": "Tech",
-          "start": 0.323,
-          "end": 0.542
+          "start": 0.295,
+          "end": 0.491
         },
         {
           "text": "in",
-          "start": 0.542,
-          "end": 0.625
+          "start": 0.5,
+          "end": 0.589
         },
         {
           "text": "60",
-          "start": 0.625,
-          "end": 1.135
+          "start": 0.598,
+          "end": 1.062
         },
         {
           "text": "for",
-          "start": 1.219,
-          "end": 1.344
+          "start": 1.232,
+          "end": 1.33
         },
         {
           "text": "more",
-          "start": 1.344,
-          "end": 1.604
+          "start": 1.33,
+          "end": 1.643
         },
         {
           "text": "fast",
-          "start": 1.615,
-          "end": 1.896
+          "start": 1.741,
+          "end": 2.0
         },
         {
           "text": "tech",
-          "start": 1.896,
-          "end": 2.062
+          "start": 2.0,
+          "end": 2.152
         },
         {
           "text": "facts",
-          "start": 2.062,
-          "end": 2.479
+          "start": 2.161,
+          "end": 2.509
         },
         {
           "text": "every",
-          "start": 2.646,
-          "end": 2.812
+          "start": 2.625,
+          "end": 2.768
         },
         {
           "text": "day.",
-          "start": 2.812,
-          "end": 3.115
+          "start": 2.768,
+          "end": 3.036
         }
       ]
     }

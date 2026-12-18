@@ -185,25 +185,57 @@ export const EndCardScene: React.FC<{scene: EndCardSceneType; palette: Palette; 
           </div>
         </div>
 
-        {/* footer line */}
-        <div
-          style={{
-            position: 'absolute',
-            left: 0,
-            right: 0,
-            top: 1272,
-            textAlign: 'center',
-            opacity: footOpacity,
-            fontFamily: theme.fonts.body,
-            fontWeight: 900,
-            fontSize: 34,
-            letterSpacing: 5,
-            color: theme.muted,
-            textTransform: 'uppercase',
-          }}
-        >
-          {scene.headline ?? 'NEW TECH IDEA EVERY DAY'}
-        </div>
+        {/* footer line, or the comment prompt experiment flag */}
+        {scene.commentPrompt ? (
+          <div
+            style={{
+              position: 'absolute',
+              left: 60,
+              right: 60,
+              top: 1240,
+              display: 'flex',
+              justifyContent: 'center',
+              opacity: footOpacity,
+            }}
+          >
+            <div
+              style={{
+                maxWidth: 940,
+                padding: '16px 34px',
+                borderRadius: 999,
+                background: 'rgba(255,255,255,0.08)',
+                border: `3px solid ${palette.accent}`,
+                fontFamily: theme.fonts.body,
+                fontWeight: 900,
+                fontSize: 36,
+                lineHeight: 1.15,
+                color: theme.ink,
+                textAlign: 'center',
+              }}
+            >
+              {scene.commentPrompt.text}
+            </div>
+          </div>
+        ) : (
+          <div
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              top: 1272,
+              textAlign: 'center',
+              opacity: footOpacity,
+              fontFamily: theme.fonts.body,
+              fontWeight: 900,
+              fontSize: 34,
+              letterSpacing: 5,
+              color: theme.muted,
+              textTransform: 'uppercase',
+            }}
+          >
+            {scene.headline ?? 'NEW TECH IDEA EVERY DAY'}
+          </div>
+        )}
       </AbsoluteFill>
 
       <Sfx at={0} name="whoosh" volume={0.4} />

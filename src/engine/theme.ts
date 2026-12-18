@@ -25,14 +25,10 @@ export const theme = {
   },
 } as const;
 
-/** Shared audio levels. Voice stays clearly on top. */
+/** Shared audio levels. Voice-first: no music bed, SFX only under the voice. */
 export const AUDIO = {
   voice: 1.0,
-  musicSpeaking: 0.15,
-  musicOpen: 0.34,
-  musicFadeIn: 0.5,
-  musicFadeOut: 2.5,
-  sfxDefault: {whoosh: 0.42, click: 0.3, pop: 0.32, ding: 0.42} as Record<string, number>,
+  sfxDefault: {whoosh: 0.34, click: 0.24, pop: 0.28, ding: 0.34} as Record<string, number>,
 } as const;
 
 export type Palette = {accent: string; accent2: string};

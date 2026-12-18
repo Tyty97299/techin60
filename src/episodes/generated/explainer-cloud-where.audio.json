@@ -1,947 +1,1172 @@
 {
   "slug": "explainer-cloud-where",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
+  "rate": "+40%",
   "scenes": {
     "hook": {
       "audio": "audio/explainer-cloud-where/hook.mp3",
-      "voice": "Where is the cloud? It is not in the sky. It is in buildings full of servers. Let us take a quick tour.",
-      "duration": 5.088,
-      "voiceStart": 0.08,
+      "voice": "Where is the cloud? It is not in the sky. It is in buildings full of servers. Let us take a quick tour. Racks, cables, and cooling.",
+      "duration": 6.072,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Where",
-          "start": 0.083,
-          "end": 0.135
+          "start": 0.054,
+          "end": 0.107
         },
         {
           "text": "is",
-          "start": 0.135,
-          "end": 0.208
+          "start": 0.116,
+          "end": 0.17
         },
         {
           "text": "the",
-          "start": 0.219,
-          "end": 0.292
+          "start": 0.17,
+          "end": 0.232
         },
         {
           "text": "cloud?",
-          "start": 0.292,
-          "end": 0.656
+          "start": 0.232,
+          "end": 0.554
         },
         {
           "text": "It",
-          "start": 1.0,
-          "end": 1.042
+          "start": 0.839,
+          "end": 0.866
         },
         {
           "text": "is",
-          "start": 1.042,
-          "end": 1.115
+          "start": 0.866,
+          "end": 0.929
         },
         {
           "text": "not",
-          "start": 1.115,
-          "end": 1.344
+          "start": 0.938,
+          "end": 1.152
         },
         {
           "text": "in",
-          "start": 1.344,
-          "end": 1.385
+          "start": 1.152,
+          "end": 1.196
         },
         {
           "text": "the",
-          "start": 1.385,
-          "end": 1.437
+          "start": 1.196,
+          "end": 1.241
         },
         {
           "text": "sky.",
-          "start": 1.438,
-          "end": 1.885
+          "start": 1.241,
+          "end": 1.616
         },
         {
           "text": "It",
-          "start": 2.229,
-          "end": 2.281
+          "start": 1.902,
+          "end": 1.955
         },
         {
           "text": "is",
-          "start": 2.292,
-          "end": 2.375
+          "start": 1.955,
+          "end": 2.027
         },
         {
           "text": "in",
-          "start": 2.375,
-          "end": 2.458
+          "start": 2.027,
+          "end": 2.098
         },
         {
           "text": "buildings",
-          "start": 2.458,
-          "end": 2.844
+          "start": 2.098,
+          "end": 2.473
         },
         {
           "text": "full",
-          "start": 2.854,
-          "end": 3.021
+          "start": 2.482,
+          "end": 2.67
         },
         {
           "text": "of",
-          "start": 3.021,
-          "end": 3.073
+          "start": 2.67,
+          "end": 2.723
         },
         {
           "text": "servers.",
-          "start": 3.073,
-          "end": 3.656
+          "start": 2.723,
+          "end": 3.232
         },
         {
           "text": "Let",
-          "start": 4.0,
-          "end": 4.062
+          "start": 3.527,
+          "end": 3.571
         },
         {
           "text": "us",
-          "start": 4.062,
-          "end": 4.115
+          "start": 3.571,
+          "end": 3.625
         },
         {
           "text": "take",
-          "start": 4.115,
-          "end": 4.25
+          "start": 3.625,
+          "end": 3.732
         },
         {
           "text": "a",
-          "start": 4.25,
-          "end": 4.281
+          "start": 3.732,
+          "end": 3.768
         },
         {
           "text": "quick",
-          "start": 4.281,
-          "end": 4.479
+          "start": 3.777,
+          "end": 3.964
         },
         {
           "text": "tour.",
-          "start": 4.49,
-          "end": 4.781
+          "start": 3.973,
+          "end": 4.223
+        },
+        {
+          "text": "Racks,",
+          "start": 4.509,
+          "end": 4.902
+        },
+        {
+          "text": "cables,",
+          "start": 4.982,
+          "end": 5.366
+        },
+        {
+          "text": "and",
+          "start": 5.384,
+          "end": 5.491
+        },
+        {
+          "text": "cooling.",
+          "start": 5.5,
+          "end": 5.812
         }
       ]
     },
     "datacenter": {
       "audio": "audio/explainer-cloud-where/datacenter.mp3",
-      "voice": "A data center is a warehouse of servers. Racks stand in rows. Fans and cooling keep them from overheating.",
-      "duration": 6.144,
-      "voiceStart": 0.08,
+      "voice": "A data center is a warehouse of servers. Racks stand in rows. Fans and cooling keep them from overheating. It is a factory for data.",
+      "duration": 6.504,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.083,
-          "end": 0.125
+          "start": 0.062,
+          "end": 0.098
         },
         {
           "text": "data",
-          "start": 0.125,
-          "end": 0.333
+          "start": 0.098,
+          "end": 0.268
         },
         {
           "text": "center",
-          "start": 0.333,
-          "end": 0.646
+          "start": 0.277,
+          "end": 0.554
         },
         {
           "text": "is",
-          "start": 0.938,
-          "end": 1.0
+          "start": 0.786,
+          "end": 0.839
         },
         {
           "text": "a",
-          "start": 1.0,
-          "end": 1.062
+          "start": 0.839,
+          "end": 0.893
         },
         {
           "text": "warehouse",
-          "start": 1.062,
-          "end": 1.615
+          "start": 0.902,
+          "end": 1.321
         },
         {
           "text": "of",
-          "start": 1.625,
-          "end": 1.677
+          "start": 1.321,
+          "end": 1.366
         },
         {
           "text": "servers.",
-          "start": 1.688,
-          "end": 2.219
+          "start": 1.366,
+          "end": 1.821
         },
         {
           "text": "Racks",
-          "start": 2.573,
-          "end": 2.76
+          "start": 2.125,
+          "end": 2.286
         },
         {
           "text": "stand",
-          "start": 2.76,
-          "end": 2.958
+          "start": 2.286,
+          "end": 2.446
         },
         {
           "text": "in",
-          "start": 2.958,
-          "end": 3.031
+          "start": 2.446,
+          "end": 2.5
         },
         {
           "text": "rows.",
-          "start": 3.042,
-          "end": 3.375
+          "start": 2.509,
+          "end": 2.759
         },
         {
           "text": "Fans",
-          "start": 3.74,
-          "end": 4.167
+          "start": 3.08,
+          "end": 3.491
         },
         {
           "text": "and",
-          "start": 4.312,
-          "end": 4.438
+          "start": 3.625,
+          "end": 3.732
         },
         {
           "text": "cooling",
-          "start": 4.438,
-          "end": 4.844
+          "start": 3.732,
+          "end": 4.071
         },
         {
           "text": "keep",
-          "start": 4.844,
-          "end": 5.062
+          "start": 4.107,
+          "end": 4.286
         },
         {
           "text": "them",
-          "start": 5.062,
-          "end": 5.219
+          "start": 4.295,
+          "end": 4.42
         },
         {
           "text": "from",
-          "start": 5.219,
-          "end": 5.344
+          "start": 4.429,
+          "end": 4.536
         },
         {
           "text": "overheating.",
-          "start": 5.344,
-          "end": 5.833
+          "start": 4.536,
+          "end": 4.955
+        },
+        {
+          "text": "It",
+          "start": 5.232,
+          "end": 5.277
+        },
+        {
+          "text": "is",
+          "start": 5.277,
+          "end": 5.33
+        },
+        {
+          "text": "a",
+          "start": 5.33,
+          "end": 5.357
+        },
+        {
+          "text": "factory",
+          "start": 5.366,
+          "end": 5.768
+        },
+        {
+          "text": "for",
+          "start": 5.777,
+          "end": 5.893
+        },
+        {
+          "text": "data.",
+          "start": 5.893,
+          "end": 6.241
         }
       ]
     },
     "racks": {
       "audio": "audio/explainer-cloud-where/racks.mp3",
-      "voice": "Your photo is stored on drives in a rack like this. The cloud is just someone else's computer, in a very big room.",
-      "duration": 5.904,
-      "voiceStart": 0.08,
+      "voice": "Your photo is stored on drives in a rack like this. The cloud is just someone else's computer, in a very big room. If one drive fails, the rest keep going.",
+      "duration": 7.176,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Your",
-          "start": 0.083,
-          "end": 0.156
+          "start": 0.071,
+          "end": 0.134
         },
         {
           "text": "photo",
-          "start": 0.156,
-          "end": 0.521
+          "start": 0.143,
+          "end": 0.536
         },
         {
           "text": "is",
-          "start": 0.531,
-          "end": 0.635
+          "start": 0.589,
+          "end": 0.687
         },
         {
           "text": "stored",
-          "start": 0.646,
-          "end": 1.0
+          "start": 0.696,
+          "end": 0.955
         },
         {
           "text": "on",
-          "start": 1.01,
-          "end": 1.115
+          "start": 0.955,
+          "end": 1.036
         },
         {
           "text": "drives",
-          "start": 1.115,
-          "end": 1.521
+          "start": 1.036,
+          "end": 1.384
         },
         {
           "text": "in",
-          "start": 1.521,
-          "end": 1.573
+          "start": 1.384,
+          "end": 1.42
         },
         {
           "text": "a",
-          "start": 1.573,
-          "end": 1.615
+          "start": 1.42,
+          "end": 1.464
         },
         {
           "text": "rack",
-          "start": 1.615,
-          "end": 1.927
+          "start": 1.473,
+          "end": 1.741
         },
         {
           "text": "like",
-          "start": 1.927,
-          "end": 2.083
+          "start": 1.741,
+          "end": 1.884
         },
         {
           "text": "this.",
-          "start": 2.094,
-          "end": 2.469
+          "start": 1.893,
+          "end": 2.223
         },
         {
           "text": "The",
-          "start": 2.823,
-          "end": 2.865
+          "start": 2.527,
+          "end": 2.562
         },
         {
           "text": "cloud",
-          "start": 2.865,
-          "end": 3.125
+          "start": 2.571,
+          "end": 2.821
         },
         {
           "text": "is",
-          "start": 3.125,
-          "end": 3.219
+          "start": 2.821,
+          "end": 2.902
         },
         {
           "text": "just",
-          "start": 3.229,
-          "end": 3.417
+          "start": 2.902,
+          "end": 3.062
         },
         {
           "text": "someone",
-          "start": 3.427,
-          "end": 3.719
+          "start": 3.071,
+          "end": 3.312
         },
         {
           "text": "else's",
-          "start": 3.719,
-          "end": 4.021
+          "start": 3.312,
+          "end": 3.58
         },
         {
           "text": "computer,",
-          "start": 4.021,
-          "end": 4.479
+          "start": 3.589,
+          "end": 3.982
         },
         {
           "text": "in",
-          "start": 4.812,
-          "end": 4.875
+          "start": 4.277,
+          "end": 4.33
         },
         {
           "text": "a",
-          "start": 4.885,
-          "end": 4.906
+          "start": 4.33,
+          "end": 4.348
         },
         {
           "text": "very",
-          "start": 4.906,
-          "end": 5.167
+          "start": 4.357,
+          "end": 4.58
         },
         {
           "text": "big",
-          "start": 5.167,
-          "end": 5.375
+          "start": 4.58,
+          "end": 4.75
         },
         {
           "text": "room.",
-          "start": 5.375,
-          "end": 5.583
+          "start": 4.759,
+          "end": 4.955
+        },
+        {
+          "text": "If",
+          "start": 5.232,
+          "end": 5.312
+        },
+        {
+          "text": "one",
+          "start": 5.321,
+          "end": 5.464
+        },
+        {
+          "text": "drive",
+          "start": 5.464,
+          "end": 5.67
+        },
+        {
+          "text": "fails,",
+          "start": 5.67,
+          "end": 6.116
+        },
+        {
+          "text": "the",
+          "start": 6.25,
+          "end": 6.312
+        },
+        {
+          "text": "rest",
+          "start": 6.312,
+          "end": 6.5
+        },
+        {
+          "text": "keep",
+          "start": 6.5,
+          "end": 6.652
+        },
+        {
+          "text": "going.",
+          "start": 6.652,
+          "end": 6.893
         }
       ]
     },
     "globe": {
       "audio": "audio/explainer-cloud-where/globe.mp3",
-      "voice": "Big cloud services keep copies in many regions. If one data center fails, another copy takes over.",
-      "duration": 5.976,
-      "voiceStart": 0.08,
+      "voice": "Big cloud services keep copies in many regions. If one data center fails, another copy takes over. The cloud is a network of backups.",
+      "duration": 6.888,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Big",
-          "start": 0.083,
-          "end": 0.24
+          "start": 0.071,
+          "end": 0.223
         },
         {
           "text": "cloud",
-          "start": 0.25,
-          "end": 0.5
+          "start": 0.223,
+          "end": 0.446
         },
         {
           "text": "services",
-          "start": 0.5,
-          "end": 0.917
+          "start": 0.446,
+          "end": 0.857
         },
         {
           "text": "keep",
-          "start": 0.917,
-          "end": 1.156
+          "start": 0.938,
+          "end": 1.143
         },
         {
           "text": "copies",
-          "start": 1.167,
-          "end": 1.667
+          "start": 1.143,
+          "end": 1.589
         },
         {
           "text": "in",
-          "start": 1.667,
-          "end": 1.792
+          "start": 1.598,
+          "end": 1.705
         },
         {
           "text": "many",
-          "start": 1.802,
-          "end": 2.01
+          "start": 1.705,
+          "end": 1.911
         },
         {
           "text": "regions.",
-          "start": 2.01,
-          "end": 2.531
+          "start": 1.92,
+          "end": 2.375
         },
         {
           "text": "If",
-          "start": 2.875,
-          "end": 3.0
+          "start": 2.661,
+          "end": 2.759
         },
         {
           "text": "one",
-          "start": 3.01,
-          "end": 3.281
+          "start": 2.759,
+          "end": 2.955
         },
         {
           "text": "data",
-          "start": 3.292,
-          "end": 3.49
+          "start": 2.964,
+          "end": 3.143
         },
         {
           "text": "center",
-          "start": 3.49,
-          "end": 3.729
+          "start": 3.152,
+          "end": 3.357
         },
         {
           "text": "fails,",
-          "start": 3.729,
-          "end": 4.229
+          "start": 3.357,
+          "end": 3.777
         },
         {
           "text": "another",
-          "start": 4.417,
-          "end": 4.677
+          "start": 3.92,
+          "end": 4.179
         },
         {
           "text": "copy",
-          "start": 4.688,
-          "end": 5.01
+          "start": 4.188,
+          "end": 4.5
         },
         {
           "text": "takes",
-          "start": 5.021,
-          "end": 5.323
+          "start": 4.509,
+          "end": 4.741
         },
         {
           "text": "over.",
-          "start": 5.333,
-          "end": 5.677
+          "start": 4.75,
+          "end": 5.045
+        },
+        {
+          "text": "The",
+          "start": 5.33,
+          "end": 5.375
+        },
+        {
+          "text": "cloud",
+          "start": 5.384,
+          "end": 5.661
+        },
+        {
+          "text": "is",
+          "start": 5.67,
+          "end": 5.741
+        },
+        {
+          "text": "a",
+          "start": 5.741,
+          "end": 5.759
+        },
+        {
+          "text": "network",
+          "start": 5.759,
+          "end": 6.08
+        },
+        {
+          "text": "of",
+          "start": 6.089,
+          "end": 6.134
+        },
+        {
+          "text": "backups.",
+          "start": 6.134,
+          "end": 6.607
         }
       ]
     },
     "cables": {
       "audio": "audio/explainer-cloud-where/cables.mp3",
-      "voice": "About ninety-nine percent of intercontinental internet traffic runs through undersea fiber cables. Not satellites.",
-      "duration": 6.336,
-      "voiceStart": 0.08,
+      "voice": "About 99 percent of intercontinental internet traffic runs through undersea fiber cables. Not satellites. Cables cross the ocean floor. They carry messages between continents.",
+      "duration": 8.808,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "About",
-          "start": 0.073,
-          "end": 0.312
+          "start": 0.062,
+          "end": 0.286
         },
         {
-          "text": "ninety-nine",
-          "start": 0.312,
-          "end": 0.896
-        },
-        {
-          "text": "percent",
-          "start": 0.896,
-          "end": 1.333
+          "text": "99 percent",
+          "start": 0.295,
+          "end": 1.187
         },
         {
           "text": "of",
-          "start": 1.427,
-          "end": 1.521
+          "start": 1.268,
+          "end": 1.366
         },
         {
           "text": "intercontinental",
-          "start": 1.615,
-          "end": 2.094
+          "start": 1.446,
+          "end": 1.848
         },
         {
           "text": "internet",
-          "start": 2.135,
-          "end": 2.396
+          "start": 1.857,
+          "end": 2.08
         },
         {
           "text": "traffic",
-          "start": 2.406,
-          "end": 2.823
+          "start": 2.08,
+          "end": 2.438
         },
         {
           "text": "runs",
-          "start": 2.823,
-          "end": 3.219
+          "start": 2.438,
+          "end": 2.75
         },
         {
           "text": "through",
-          "start": 3.354,
-          "end": 3.542
+          "start": 2.893,
+          "end": 3.062
         },
         {
           "text": "undersea",
-          "start": 3.552,
-          "end": 3.99
+          "start": 3.071,
+          "end": 3.455
         },
         {
           "text": "fiber",
-          "start": 4.0,
-          "end": 4.312
+          "start": 3.464,
+          "end": 3.723
         },
         {
           "text": "cables.",
-          "start": 4.323,
-          "end": 4.833
+          "start": 3.732,
+          "end": 4.17
         },
         {
           "text": "Not",
-          "start": 5.177,
-          "end": 5.302
+          "start": 4.464,
+          "end": 4.571
         },
         {
           "text": "satellites.",
-          "start": 5.302,
-          "end": 6.021
+          "start": 4.58,
+          "end": 5.223
+        },
+        {
+          "text": "Cables",
+          "start": 5.509,
+          "end": 5.732
+        },
+        {
+          "text": "cross",
+          "start": 5.732,
+          "end": 6.036
+        },
+        {
+          "text": "the",
+          "start": 6.045,
+          "end": 6.134
+        },
+        {
+          "text": "ocean",
+          "start": 6.134,
+          "end": 6.384
+        },
+        {
+          "text": "floor.",
+          "start": 6.384,
+          "end": 6.705
+        },
+        {
+          "text": "They",
+          "start": 6.991,
+          "end": 7.071
+        },
+        {
+          "text": "carry",
+          "start": 7.071,
+          "end": 7.277
+        },
+        {
+          "text": "messages",
+          "start": 7.277,
+          "end": 7.732
+        },
+        {
+          "text": "between",
+          "start": 7.741,
+          "end": 8.018
+        },
+        {
+          "text": "continents.",
+          "start": 8.018,
+          "end": 8.545
         }
       ]
     },
     "copies": {
       "audio": "audio/explainer-cloud-where/copies.mp3",
-      "voice": "When you save a file, the service may keep several copies. That is why a broken drive does not lose your photo.",
-      "duration": 6.0,
-      "voiceStart": 0.08,
+      "voice": "When you save a file, the service may keep several copies. That is why a broken drive does not lose your photo. Redundancy keeps your data alive.",
+      "duration": 6.936,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "When",
-          "start": 0.083,
-          "end": 0.167
+          "start": 0.08,
+          "end": 0.143
         },
         {
           "text": "you",
-          "start": 0.167,
-          "end": 0.25
+          "start": 0.143,
+          "end": 0.205
         },
         {
           "text": "save",
-          "start": 0.26,
-          "end": 0.458
+          "start": 0.214,
+          "end": 0.375
         },
         {
           "text": "a",
-          "start": 0.469,
-          "end": 0.51
+          "start": 0.375,
+          "end": 0.411
         },
         {
           "text": "file,",
-          "start": 0.51,
-          "end": 0.885
+          "start": 0.411,
+          "end": 0.741
         },
         {
           "text": "the",
-          "start": 1.229,
-          "end": 1.312
+          "start": 1.018,
+          "end": 1.08
         },
         {
           "text": "service",
-          "start": 1.323,
-          "end": 1.677
+          "start": 1.089,
+          "end": 1.375
         },
         {
           "text": "may",
-          "start": 1.677,
-          "end": 1.833
+          "start": 1.375,
+          "end": 1.491
         },
         {
           "text": "keep",
-          "start": 1.833,
-          "end": 2.073
+          "start": 1.491,
+          "end": 1.696
         },
         {
           "text": "several",
-          "start": 2.073,
-          "end": 2.396
+          "start": 1.705,
+          "end": 2.009
         },
         {
           "text": "copies.",
-          "start": 2.396,
-          "end": 2.927
+          "start": 2.009,
+          "end": 2.446
         },
         {
           "text": "That",
-          "start": 3.24,
-          "end": 3.302
+          "start": 2.741,
+          "end": 2.812
         },
         {
           "text": "is",
-          "start": 3.302,
-          "end": 3.365
+          "start": 2.821,
+          "end": 2.893
         },
         {
           "text": "why",
-          "start": 3.365,
-          "end": 3.51
+          "start": 2.902,
+          "end": 3.045
         },
         {
           "text": "a",
-          "start": 3.51,
-          "end": 3.562
+          "start": 3.045,
+          "end": 3.089
         },
         {
           "text": "broken",
-          "start": 3.562,
-          "end": 3.875
+          "start": 3.089,
+          "end": 3.366
         },
         {
           "text": "drive",
-          "start": 3.875,
-          "end": 4.26
+          "start": 3.366,
+          "end": 3.696
         },
         {
           "text": "does",
-          "start": 4.458,
-          "end": 4.583
+          "start": 3.821,
+          "end": 3.911
         },
         {
           "text": "not",
-          "start": 4.583,
-          "end": 4.948
+          "start": 3.911,
+          "end": 4.205
         },
         {
           "text": "lose",
-          "start": 4.948,
-          "end": 5.167
+          "start": 4.205,
+          "end": 4.393
         },
         {
           "text": "your",
-          "start": 5.167,
-          "end": 5.25
+          "start": 4.393,
+          "end": 4.464
         },
         {
           "text": "photo.",
-          "start": 5.25,
-          "end": 5.688
+          "start": 4.473,
+          "end": 4.821
+        },
+        {
+          "text": "Redundancy",
+          "start": 5.107,
+          "end": 5.625
+        },
+        {
+          "text": "keeps",
+          "start": 5.786,
+          "end": 5.973
+        },
+        {
+          "text": "your",
+          "start": 5.973,
+          "end": 6.045
+        },
+        {
+          "text": "data",
+          "start": 6.045,
+          "end": 6.268
+        },
+        {
+          "text": "alive.",
+          "start": 6.277,
+          "end": 6.661
         }
       ]
     },
     "energy": {
       "audio": "audio/explainer-cloud-where/energy.mp3",
-      "voice": "Data centers used about one point five percent of the world's electricity in twenty twenty-four. That is four hundred and fifteen terawatt hours.",
-      "duration": 7.152,
-      "voiceStart": 0.08,
+      "voice": "Data centers used about 1.5 percent of the world's electricity in 2024. That is 415 terawatt hours. Cooling is a big cost. The cloud has a real footprint.",
+      "duration": 8.928,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Data",
-          "start": 0.062,
-          "end": 0.302
+          "start": 0.071,
+          "end": 0.259
         },
         {
           "text": "centers",
-          "start": 0.302,
-          "end": 0.677
+          "start": 0.259,
+          "end": 0.562
         },
         {
           "text": "used",
-          "start": 0.688,
-          "end": 0.99
+          "start": 0.571,
+          "end": 0.812
         },
         {
           "text": "about",
-          "start": 1.052,
-          "end": 1.281
+          "start": 0.812,
+          "end": 1.027
         },
         {
-          "text": "one",
-          "start": 1.281,
-          "end": 1.521
-        },
-        {
-          "text": "point",
-          "start": 1.531,
-          "end": 1.792
-        },
-        {
-          "text": "five",
-          "start": 1.792,
-          "end": 2.094
-        },
-        {
-          "text": "percent",
-          "start": 2.094,
-          "end": 2.479
+          "text": "1.5 percent",
+          "start": 1.036,
+          "end": 2.089
         },
         {
           "text": "of",
-          "start": 2.479,
-          "end": 2.542
+          "start": 2.125,
+          "end": 2.179
         },
         {
           "text": "the",
-          "start": 2.542,
-          "end": 2.615
+          "start": 2.179,
+          "end": 2.241
         },
         {
           "text": "world's",
-          "start": 2.625,
-          "end": 2.896
+          "start": 2.25,
+          "end": 2.5
         },
         {
           "text": "electricity",
-          "start": 2.896,
-          "end": 3.604
+          "start": 2.5,
+          "end": 3.116
         },
         {
-          "text": "in",
-          "start": 3.823,
-          "end": 3.896
-        },
-        {
-          "text": "twenty",
-          "start": 3.906,
-          "end": 4.125
-        },
-        {
-          "text": "twenty-four.",
-          "start": 4.135,
-          "end": 4.646
+          "text": "in 2024",
+          "start": 3.304,
+          "end": 4.054
         },
         {
           "text": "That",
-          "start": 4.979,
-          "end": 5.042
+          "start": 4.339,
+          "end": 4.402
         },
         {
           "text": "is",
-          "start": 5.042,
-          "end": 5.125
+          "start": 4.402,
+          "end": 4.482
         },
         {
-          "text": "four",
-          "start": 5.125,
-          "end": 5.312
-        },
-        {
-          "text": "hundred",
-          "start": 5.323,
-          "end": 5.469
-        },
-        {
-          "text": "and",
-          "start": 5.469,
-          "end": 5.51
-        },
-        {
-          "text": "fifteen",
-          "start": 5.521,
-          "end": 5.979
+          "text": "415",
+          "start": 4.491,
+          "end": 5.268
         },
         {
           "text": "terawatt",
-          "start": 5.99,
-          "end": 6.417
+          "start": 5.268,
+          "end": 5.643
         },
         {
           "text": "hours.",
-          "start": 6.427,
-          "end": 6.854
+          "start": 5.643,
+          "end": 6.045
+        },
+        {
+          "text": "Cooling",
+          "start": 6.321,
+          "end": 6.571
+        },
+        {
+          "text": "is",
+          "start": 6.58,
+          "end": 6.643
+        },
+        {
+          "text": "a",
+          "start": 6.652,
+          "end": 6.696
+        },
+        {
+          "text": "big",
+          "start": 6.705,
+          "end": 6.893
+        },
+        {
+          "text": "cost.",
+          "start": 6.902,
+          "end": 7.304
+        },
+        {
+          "text": "The",
+          "start": 7.598,
+          "end": 7.643
+        },
+        {
+          "text": "cloud",
+          "start": 7.643,
+          "end": 7.839
+        },
+        {
+          "text": "has",
+          "start": 7.839,
+          "end": 7.937
+        },
+        {
+          "text": "a",
+          "start": 7.938,
+          "end": 7.973
+        },
+        {
+          "text": "real",
+          "start": 7.973,
+          "end": 8.232
+        },
+        {
+          "text": "footprint.",
+          "start": 8.232,
+          "end": 8.67
         }
       ]
     },
     "latency": {
       "audio": "audio/explainer-cloud-where/latency.mp3",
-      "voice": "The farther the data center, the longer the wait. That is latency. Cloud providers build close to users to keep it low.",
-      "duration": 6.624,
-      "voiceStart": 0.08,
+      "voice": "The farther the data center, the longer the wait. That is latency. Cloud providers build close to users to keep it low. Distance is delay.",
+      "duration": 6.912,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "The",
-          "start": 0.083,
-          "end": 0.146
+          "start": 0.08,
+          "end": 0.116
         },
         {
           "text": "farther",
-          "start": 0.146,
-          "end": 0.396
+          "start": 0.116,
+          "end": 0.348
         },
         {
           "text": "the",
-          "start": 0.396,
-          "end": 0.458
+          "start": 0.348,
+          "end": 0.402
         },
         {
           "text": "data",
-          "start": 0.458,
-          "end": 0.646
+          "start": 0.411,
+          "end": 0.571
         },
         {
           "text": "center,",
-          "start": 0.646,
-          "end": 0.969
+          "start": 0.571,
+          "end": 0.857
         },
         {
           "text": "the",
-          "start": 1.271,
-          "end": 1.333
+          "start": 1.0,
+          "end": 1.071
         },
         {
           "text": "longer",
-          "start": 1.333,
-          "end": 1.604
+          "start": 1.071,
+          "end": 1.348
         },
         {
           "text": "the",
-          "start": 1.604,
-          "end": 1.667
+          "start": 1.348,
+          "end": 1.402
         },
         {
           "text": "wait.",
-          "start": 1.677,
-          "end": 2.021
+          "start": 1.402,
+          "end": 1.679
         },
         {
           "text": "That",
-          "start": 2.365,
-          "end": 2.427
+          "start": 1.973,
+          "end": 2.036
         },
         {
           "text": "is",
-          "start": 2.427,
-          "end": 2.531
+          "start": 2.036,
+          "end": 2.125
         },
         {
           "text": "latency.",
-          "start": 2.542,
-          "end": 3.115
+          "start": 2.134,
+          "end": 2.67
         },
         {
           "text": "Cloud",
-          "start": 3.448,
-          "end": 3.687
+          "start": 2.955,
+          "end": 3.161
         },
         {
           "text": "providers",
-          "start": 3.698,
-          "end": 4.156
+          "start": 3.161,
+          "end": 3.554
         },
         {
           "text": "build",
-          "start": 4.167,
-          "end": 4.448
+          "start": 3.562,
+          "end": 3.812
         },
         {
           "text": "close",
-          "start": 4.458,
-          "end": 4.937
+          "start": 3.812,
+          "end": 4.188
         },
         {
           "text": "to",
-          "start": 4.948,
-          "end": 5.052
+          "start": 4.188,
+          "end": 4.286
         },
         {
           "text": "users",
-          "start": 5.062,
-          "end": 5.552
+          "start": 4.295,
+          "end": 4.75
         },
         {
           "text": "to",
-          "start": 5.719,
-          "end": 5.792
+          "start": 4.929,
+          "end": 4.991
         },
         {
           "text": "keep",
-          "start": 5.792,
-          "end": 5.969
+          "start": 5.0,
+          "end": 5.17
         },
         {
           "text": "it",
-          "start": 5.969,
-          "end": 6.042
+          "start": 5.17,
+          "end": 5.232
         },
         {
           "text": "low.",
-          "start": 6.042,
-          "end": 6.323
+          "start": 5.232,
+          "end": 5.482
+        },
+        {
+          "text": "Distance",
+          "start": 5.768,
+          "end": 6.107
+        },
+        {
+          "text": "is",
+          "start": 6.196,
+          "end": 6.286
+        },
+        {
+          "text": "delay.",
+          "start": 6.295,
+          "end": 6.652
         }
       ]
     },
     "endcard": {
       "audio": "audio/explainer-cloud-where/endcard.mp3",
       "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.432,
-      "voiceStart": 0.08,
+      "duration": 3.312,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.135,
-          "end": 0.323
+          "start": 0.116,
+          "end": 0.295
         },
         {
           "text": "Tech",
-          "start": 0.323,
-          "end": 0.542
+          "start": 0.295,
+          "end": 0.491
         },
         {
           "text": "in",
-          "start": 0.542,
-          "end": 0.625
+          "start": 0.5,
+          "end": 0.589
         },
         {
           "text": "60",
-          "start": 0.625,
-          "end": 1.135
+          "start": 0.598,
+          "end": 1.062
         },
         {
           "text": "for",
-          "start": 1.219,
-          "end": 1.344
+          "start": 1.232,
+          "end": 1.33
         },
         {
           "text": "more",
-          "start": 1.344,
-          "end": 1.604
+          "start": 1.33,
+          "end": 1.643
         },
         {
           "text": "fast",
-          "start": 1.615,
-          "end": 1.896
+          "start": 1.741,
+          "end": 2.0
         },
         {
           "text": "tech",
-          "start": 1.896,
-          "end": 2.062
+          "start": 2.0,
+          "end": 2.152
         },
         {
           "text": "facts",
-          "start": 2.062,
-          "end": 2.479
+          "start": 2.161,
+          "end": 2.509
         },
         {
           "text": "every",
-          "start": 2.646,
-          "end": 2.812
+          "start": 2.625,
+          "end": 2.768
         },
         {
           "text": "day.",
-          "start": 2.812,
-          "end": 3.115
+          "start": 2.768,
+          "end": 3.036
         }
       ]
     }

@@ -5,20 +5,22 @@
   "episodeNumber": 21,
   "category": "whatIf",
   "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 7,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "18:00",
   "accent": "#FF5C7A",
   "accent2": "#38E1FF",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.77,
+      "seconds": 8.3,
       "art": "millionx",
       "variant": "chip",
       "kicker": "WHAT IF...",
@@ -27,7 +29,7 @@
         "highlight": "MILLION TIMES",
         "size": 104
       },
-      "voice": "What if a computer was a million times faster? Your laptop does about a trillion calculations per second. Multiply by a million.",
+      "voice": "What would you do with a computer a million times faster? Your laptop does about a trillion calculations per second. Multiply by a million. One quintillion per second.",
       "sfx": [
         {
           "at": 0.02,
@@ -46,7 +48,7 @@
     {
       "id": "overkill-laptop",
       "type": "cartoon",
-      "seconds": 7.44,
+      "seconds": 8.73,
       "art": "millionx",
       "variant": "laptop",
       "kicker": "OVERKILL MODE",
@@ -55,7 +57,7 @@
         "highlight": "QUINTILLION",
         "size": 104
       },
-      "voice": "One quintillion calculations per second. That is one exaflop. El Capitan already does one point eight exaflops.",
+      "voice": "One quintillion calculations per second. That is one exaflop. El Capitan already does 1.8 exaflops. It fills a room. Your laptop gets a millionth.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "overkill-super",
       "type": "cartoon",
-      "seconds": 6.03,
+      "seconds": 6.51,
       "art": "millionx",
       "variant": "super",
       "kicker": "A MILLION TIMES EL CAPITAN",
@@ -83,7 +85,7 @@
         "highlight": "1.8 YOTTAFLOPS",
         "size": 104
       },
-      "voice": "A million times El Capitan would be about one point eight yottaflops. That is a one with twenty-four zeros.",
+      "voice": "A million times El Capitan would be about 1.8 yottaflops. That is a one with twenty-four zeros. The heat is huge.",
       "sfx": [
         {
           "at": 0.02,
@@ -109,7 +111,7 @@
     {
       "id": "overkill-weather",
       "type": "cartoon",
-      "seconds": 8.34,
+      "seconds": 7.06,
       "art": "millionx",
       "variant": "weather",
       "kicker": "WHAT IT COULD DO",
@@ -137,7 +139,7 @@
     {
       "id": "overkill-deadpan",
       "type": "cartoon",
-      "seconds": 7.56,
+      "seconds": 7.49,
       "art": "millionx",
       "variant": "deadpan",
       "kicker": "AFTER ALL THAT",
@@ -146,14 +148,14 @@
         "highlight": "WAITS",
         "size": 104
       },
-      "voice": "After all that, the chip still waits for data. Here is the real bottleneck. Memory and data movement are slower than the math.",
+      "voice": "After all that, the chip still waits for data. Here is the real bottleneck. Memory and data movement are slower than the math. A fast chip can starve.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "pop"
         }
       ]
@@ -161,7 +163,7 @@
     {
       "id": "real-bottleneck",
       "type": "cartoon",
-      "seconds": 7.27,
+      "seconds": 7.93,
       "art": "millionx",
       "variant": "bottleneck",
       "kicker": "REAL SCIENCE",
@@ -170,7 +172,7 @@
         "highlight": "DATA MOVEMENT",
         "size": 104
       },
-      "voice": "A fast chip waiting for memory is like a race car in traffic. Moving data costs time and energy. That is the real limit.",
+      "voice": "A fast chip waiting for memory is like a race car in traffic. Moving data costs time and energy. That is the real limit. Balance beats brute force.",
       "sfx": [
         {
           "at": 0.02,
@@ -189,7 +191,7 @@
     {
       "id": "real-heat",
       "type": "cartoon",
-      "seconds": 7.29,
+      "seconds": 7.66,
       "art": "millionx",
       "variant": "heat",
       "kicker": "HEAT AND POWER",
@@ -198,14 +200,14 @@
         "highlight": "MEGAWATTS",
         "size": 104
       },
-      "voice": "Exascale machines use tens of megawatts. That is enough power for thousands of homes. Cooling is a huge part of the design.",
+      "voice": "Exascale machines use tens of megawatts. That is enough power for thousands of homes. Cooling is a huge cost. Heat is the tax on speed.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -217,7 +219,7 @@
     {
       "id": "real-uses",
       "type": "cartoon",
-      "seconds": 8.2,
+      "seconds": 7.02,
       "art": "millionx",
       "variant": "uses",
       "kicker": "SPEED IS A TOOL",
@@ -251,7 +253,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

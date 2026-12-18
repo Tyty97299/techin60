@@ -290,6 +290,14 @@ export type KineticTextScene = SceneBase & {
   footer?: string;
 };
 
+/** Optional comment prompt shown inside the outro (experiment flag). */
+export type CommentPromptConfig = {
+  /** Text shown on the end card, e.g. "Comment AGENT if you want part 2". */
+  text: string;
+  /** Word highlighted in the accent colour, e.g. "AGENT". */
+  keyword?: string;
+};
+
 /** (e) End card with "TECH IN 60" and @tylian.dev. */
 export type EndCardScene = SceneBase & {
   type: 'endCard';
@@ -300,6 +308,8 @@ export type EndCardScene = SceneBase & {
   handle?: string;
   /** Small preview cards across the top; default: the episode's first four assets. */
   strip?: string[];
+  /** Experiment flag: one comment prompt shown inside the outro. */
+  commentPrompt?: CommentPromptConfig;
 };
 
 export type Scene =
@@ -333,6 +343,10 @@ export type EpisodeScript = {
   captionStyle?: 'lowerThird' | 'pop' | 'none';
   /** Hook style label for the batch list (e.g. "shock claim", "question", "POV"). */
   hookStyle?: string;
+  /** Canonical hook formula id from docs/hooks.md (e.g. "bold-claim", "pov", "question"). */
+  hookType?: string;
+  /** Hook score from the 1-10 rubric in docs/hooks.md (chosen hook, not the first draft). */
+  hookScore?: number;
   /** What this episode tests, if it is an experiment. */
   experiment?: string;
   /** Planned publish slot (e.g. "08:00"). */

@@ -5,20 +5,22 @@
   "episodeNumber": 23,
   "category": "explainer",
   "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 6.8,
   "experiment": "Mascot role: tour guide (mascot points and presents each stop)",
   "captionStyle": "lowerThird",
   "publishAt": "20:30",
   "accent": "#7C9CFF",
   "accent2": "#FFD34D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 6.24,
+      "seconds": 6.35,
       "art": "cloud",
       "variant": "tour",
       "kicker": "CLOUD TOUR",
@@ -27,7 +29,7 @@
         "highlight": "CLOUD",
         "size": 104
       },
-      "voice": "Where is the cloud? It is not in the sky. It is in buildings full of servers. Let us take a quick tour.",
+      "voice": "Where is the cloud? It is not in the sky. It is in buildings full of servers. Let us take a quick tour. Racks, cables, and cooling.",
       "sfx": [
         {
           "at": 0.02,
@@ -38,7 +40,7 @@
           "name": "pop"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "click"
         }
       ]
@@ -46,7 +48,7 @@
     {
       "id": "datacenter",
       "type": "cartoon",
-      "seconds": 7.47,
+      "seconds": 6.79,
       "art": "cloud",
       "variant": "datacenter",
       "kicker": "STOP 1: DATA CENTER",
@@ -55,7 +57,7 @@
         "highlight": "SERVERS",
         "size": 104
       },
-      "voice": "A data center is a warehouse of servers. Racks stand in rows. Fans and cooling keep them from overheating.",
+      "voice": "A data center is a warehouse of servers. Racks stand in rows. Fans and cooling keep them from overheating. It is a factory for data.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "racks",
       "type": "cartoon",
-      "seconds": 7.19,
+      "seconds": 7.49,
       "art": "cloud",
       "variant": "racks",
       "kicker": "STOP 2: THE RACK",
@@ -83,7 +85,7 @@
         "highlight": "YOUR FILE",
         "size": 104
       },
-      "voice": "Your photo is stored on drives in a rack like this. The cloud is just someone else's computer, in a very big room.",
+      "voice": "Your photo is stored on drives in a rack like this. The cloud is just someone else's computer, in a very big room. If one drive fails, the rest keep going.",
       "sfx": [
         {
           "at": 0.02,
@@ -102,7 +104,7 @@
     {
       "id": "globe",
       "type": "cartoon",
-      "seconds": 7.28,
+      "seconds": 7.19,
       "art": "cloud",
       "variant": "globe",
       "kicker": "STOP 3: MANY REGIONS",
@@ -111,7 +113,7 @@
         "highlight": "COPIES",
         "size": 104
       },
-      "voice": "Big cloud services keep copies in many regions. If one data center fails, another copy takes over.",
+      "voice": "Big cloud services keep copies in many regions. If one data center fails, another copy takes over. The cloud is a network of backups.",
       "sfx": [
         {
           "at": 0.02,
@@ -130,7 +132,7 @@
     {
       "id": "cables",
       "type": "cartoon",
-      "seconds": 7.71,
+      "seconds": 9.15,
       "art": "cloud",
       "variant": "cables",
       "kicker": "STOP 4: UNDER THE SEA",
@@ -139,7 +141,7 @@
         "highlight": "99%",
         "size": 104
       },
-      "voice": "About ninety-nine percent of intercontinental internet traffic runs through undersea fiber cables. Not satellites.",
+      "voice": "About 99 percent of intercontinental internet traffic runs through undersea fiber cables. Not satellites. Cables cross the ocean floor. They carry messages between continents.",
       "sfx": [
         {
           "at": 0.02,
@@ -165,7 +167,7 @@
     {
       "id": "copies",
       "type": "cartoon",
-      "seconds": 7.31,
+      "seconds": 7.24,
       "art": "cloud",
       "variant": "copies",
       "kicker": "COPIES KEEP YOU SAFE",
@@ -174,7 +176,7 @@
         "highlight": "COPIES",
         "size": 104
       },
-      "voice": "When you save a file, the service may keep several copies. That is why a broken drive does not lose your photo.",
+      "voice": "When you save a file, the service may keep several copies. That is why a broken drive does not lose your photo. Redundancy keeps your data alive.",
       "sfx": [
         {
           "at": 0.02,
@@ -193,7 +195,7 @@
     {
       "id": "energy",
       "type": "cartoon",
-      "seconds": 8.66,
+      "seconds": 9.27,
       "art": "cloud",
       "variant": "energy",
       "kicker": "THE COST",
@@ -202,14 +204,14 @@
         "highlight": "1.5%",
         "size": 104
       },
-      "voice": "Data centers used about one point five percent of the world's electricity in twenty twenty-four. That is four hundred and fifteen terawatt hours.",
+      "voice": "Data centers used about 1.5 percent of the world's electricity in 2024. That is 415 terawatt hours. Cooling is a big cost. The cloud has a real footprint.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -221,7 +223,7 @@
     {
       "id": "latency",
       "type": "cartoon",
-      "seconds": 8.04,
+      "seconds": 7.22,
       "art": "cloud",
       "variant": "latency",
       "kicker": "THE DISTANCE YOU FEEL",
@@ -230,7 +232,7 @@
         "highlight": "LATENCY",
         "size": 104
       },
-      "voice": "The farther the data center, the longer the wait. That is latency. Cloud providers build close to users to keep it low.",
+      "voice": "The farther the data center, the longer the wait. That is latency. Cloud providers build close to users to keep it low. Distance is delay.",
       "sfx": [
         {
           "at": 0.02,
@@ -255,7 +257,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

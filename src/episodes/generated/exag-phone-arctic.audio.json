@@ -1,967 +1,1192 @@
 {
   "slug": "exag-phone-arctic",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
+  "rate": "+40%",
   "scenes": {
     "hook": {
       "audio": "audio/exag-phone-arctic/hook.mp3",
-      "voice": "Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south, and cross the Southern Ocean.",
-      "duration": 6.984,
-      "voiceStart": 0.08,
+      "voice": "Would an Antarctic ice shelf cool your phone? Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south.",
+      "duration": 6.792,
+      "voiceStart": 0.06,
       "words": [
         {
-          "text": "Your",
-          "start": 0.083,
-          "end": 0.146
-        },
-        {
-          "text": "phone",
-          "start": 0.146,
-          "end": 0.385
-        },
-        {
-          "text": "feels",
-          "start": 0.385,
-          "end": 0.667
-        },
-        {
-          "text": "hot.",
-          "start": 0.677,
-          "end": 0.979
-        },
-        {
-          "text": "The",
-          "start": 1.323,
-          "end": 1.365
-        },
-        {
-          "text": "fix?",
-          "start": 1.375,
-          "end": 1.802
-        },
-        {
-          "text": "Lay",
-          "start": 2.135,
-          "end": 2.281
-        },
-        {
-          "text": "it",
-          "start": 2.281,
-          "end": 2.344
-        },
-        {
-          "text": "on",
-          "start": 2.344,
-          "end": 2.438
+          "text": "Would",
+          "start": 0.054,
+          "end": 0.116
         },
         {
           "text": "an",
-          "start": 2.438,
-          "end": 2.479
+          "start": 0.116,
+          "end": 0.152
         },
         {
           "text": "Antarctic",
-          "start": 2.49,
-          "end": 3.104
+          "start": 0.152,
+          "end": 0.625
         },
         {
           "text": "ice",
-          "start": 3.229,
-          "end": 3.417
+          "start": 0.634,
+          "end": 0.821
+        },
+        {
+          "text": "shelf",
+          "start": 0.83,
+          "end": 1.161
+        },
+        {
+          "text": "cool",
+          "start": 1.304,
+          "end": 1.491
+        },
+        {
+          "text": "your",
+          "start": 1.5,
+          "end": 1.571
+        },
+        {
+          "text": "phone?",
+          "start": 1.571,
+          "end": 1.821
+        },
+        {
+          "text": "Your",
+          "start": 2.116,
+          "end": 2.17
+        },
+        {
+          "text": "phone",
+          "start": 2.179,
+          "end": 2.366
+        },
+        {
+          "text": "feels",
+          "start": 2.366,
+          "end": 2.571
+        },
+        {
+          "text": "hot.",
+          "start": 2.58,
+          "end": 2.821
+        },
+        {
+          "text": "The",
+          "start": 3.125,
+          "end": 3.161
+        },
+        {
+          "text": "fix?",
+          "start": 3.17,
+          "end": 3.536
+        },
+        {
+          "text": "Lay",
+          "start": 3.821,
+          "end": 3.955
+        },
+        {
+          "text": "it",
+          "start": 3.964,
+          "end": 4.009
+        },
+        {
+          "text": "on",
+          "start": 4.018,
+          "end": 4.08
+        },
+        {
+          "text": "an",
+          "start": 4.08,
+          "end": 4.125
+        },
+        {
+          "text": "Antarctic",
+          "start": 4.125,
+          "end": 4.616
+        },
+        {
+          "text": "ice",
+          "start": 4.732,
+          "end": 4.946
         },
         {
           "text": "shelf.",
-          "start": 3.417,
-          "end": 3.896
+          "start": 5.009,
+          "end": 5.437
         },
         {
           "text": "Pack",
-          "start": 4.229,
-          "end": 4.469
+          "start": 5.723,
+          "end": 5.857
         },
         {
           "text": "it,",
-          "start": 4.469,
-          "end": 4.615
+          "start": 5.857,
+          "end": 5.92
         },
         {
           "text": "fly",
-          "start": 4.729,
-          "end": 5.01
+          "start": 5.92,
+          "end": 6.161
         },
         {
-          "text": "south,",
-          "start": 5.01,
-          "end": 5.427
-        },
-        {
-          "text": "and",
-          "start": 5.646,
-          "end": 5.708
-        },
-        {
-          "text": "cross",
-          "start": 5.708,
-          "end": 6.031
-        },
-        {
-          "text": "the",
-          "start": 6.031,
-          "end": 6.104
-        },
-        {
-          "text": "Southern",
-          "start": 6.104,
-          "end": 6.365
-        },
-        {
-          "text": "Ocean.",
-          "start": 6.375,
-          "end": 6.688
+          "text": "south.",
+          "start": 6.161,
+          "end": 6.527
         }
       ]
     },
     "overkill-ship": {
       "audio": "audio/exag-phone-arctic/overkill-ship.mp3",
-      "voice": "The Ross Ice Shelf covers four hundred and eighty-seven thousand square kilometres. That is about the size of France.",
-      "duration": 6.456,
-      "voiceStart": 0.08,
+      "voice": "The Ross Ice Shelf covers 487,000 square kilometres. That is about the size of France. And it is frozen solid. One phone, one very long trip.",
+      "duration": 8.352,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "The",
-          "start": 0.083,
-          "end": 0.135
+          "start": 0.071,
+          "end": 0.125
         },
         {
           "text": "Ross",
-          "start": 0.135,
-          "end": 0.469
+          "start": 0.134,
+          "end": 0.375
         },
         {
           "text": "Ice",
-          "start": 0.479,
-          "end": 0.677
+          "start": 0.384,
+          "end": 0.58
         },
         {
           "text": "Shelf",
-          "start": 0.677,
-          "end": 1.031
+          "start": 0.58,
+          "end": 0.902
         },
         {
           "text": "covers",
-          "start": 1.031,
-          "end": 1.365
+          "start": 0.911,
+          "end": 1.17
         },
         {
-          "text": "four",
-          "start": 1.375,
-          "end": 1.708
-        },
-        {
-          "text": "hundred",
-          "start": 1.719,
-          "end": 1.969
-        },
-        {
-          "text": "and",
-          "start": 1.969,
-          "end": 2.125
-        },
-        {
-          "text": "eighty-seven",
-          "start": 2.229,
-          "end": 2.823
-        },
-        {
-          "text": "thousand",
-          "start": 2.875,
-          "end": 3.323
+          "text": "487,000",
+          "start": 1.179,
+          "end": 2.929
         },
         {
           "text": "square",
-          "start": 3.333,
-          "end": 3.75
+          "start": 2.929,
+          "end": 3.357
         },
         {
           "text": "kilometres.",
-          "start": 3.76,
-          "end": 4.375
+          "start": 3.366,
+          "end": 3.929
         },
         {
           "text": "That",
-          "start": 4.708,
-          "end": 4.76
+          "start": 4.214,
+          "end": 4.277
         },
         {
           "text": "is",
-          "start": 4.76,
-          "end": 4.833
+          "start": 4.277,
+          "end": 4.33
         },
         {
           "text": "about",
-          "start": 4.833,
-          "end": 5.083
+          "start": 4.33,
+          "end": 4.554
         },
         {
           "text": "the",
-          "start": 5.094,
-          "end": 5.167
+          "start": 4.562,
+          "end": 4.625
         },
         {
           "text": "size",
-          "start": 5.177,
-          "end": 5.552
+          "start": 4.625,
+          "end": 4.955
         },
         {
           "text": "of",
-          "start": 5.552,
-          "end": 5.604
+          "start": 4.955,
+          "end": 5.0
         },
         {
           "text": "France.",
-          "start": 5.604,
-          "end": 6.156
+          "start": 5.009,
+          "end": 5.473
+        },
+        {
+          "text": "And",
+          "start": 5.768,
+          "end": 5.812
+        },
+        {
+          "text": "it",
+          "start": 5.812,
+          "end": 5.857
+        },
+        {
+          "text": "is",
+          "start": 5.866,
+          "end": 5.946
+        },
+        {
+          "text": "frozen",
+          "start": 5.955,
+          "end": 6.312
+        },
+        {
+          "text": "solid.",
+          "start": 6.321,
+          "end": 6.661
+        },
+        {
+          "text": "One",
+          "start": 6.955,
+          "end": 7.08
+        },
+        {
+          "text": "phone,",
+          "start": 7.089,
+          "end": 7.339
+        },
+        {
+          "text": "one",
+          "start": 7.375,
+          "end": 7.527
+        },
+        {
+          "text": "very",
+          "start": 7.527,
+          "end": 7.67
+        },
+        {
+          "text": "long",
+          "start": 7.67,
+          "end": 7.821
+        },
+        {
+          "text": "trip.",
+          "start": 7.821,
+          "end": 8.08
         }
       ]
     },
     "overkill-shelf": {
       "audio": "audio/exag-phone-arctic/overkill-shelf.mp3",
-      "voice": "The ice is three hundred to five hundred metres thick in the middle. Near the grounding line it reaches over a kilometre.",
-      "duration": 6.336,
-      "voiceStart": 0.08,
+      "voice": "The ice is 300 to 500 metres thick in the middle. Near the grounding line it reaches over a kilometre. Thicker than the tallest tower.",
+      "duration": 6.48,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "The",
-          "start": 0.083,
-          "end": 0.177
+          "start": 0.071,
+          "end": 0.152
         },
         {
           "text": "ice",
-          "start": 0.188,
-          "end": 0.458
+          "start": 0.161,
+          "end": 0.384
         },
         {
           "text": "is",
-          "start": 0.469,
-          "end": 0.594
+          "start": 0.393,
+          "end": 0.5
         },
         {
-          "text": "three",
-          "start": 0.604,
-          "end": 0.948
-        },
-        {
-          "text": "hundred",
-          "start": 0.948,
-          "end": 1.219
+          "text": "300",
+          "start": 0.509,
+          "end": 1.027
         },
         {
           "text": "to",
-          "start": 1.229,
-          "end": 1.302
+          "start": 1.027,
+          "end": 1.08
         },
         {
-          "text": "five",
-          "start": 1.302,
-          "end": 1.687
-        },
-        {
-          "text": "hundred",
-          "start": 1.698,
-          "end": 1.927
+          "text": "500",
+          "start": 1.089,
+          "end": 1.607
         },
         {
           "text": "metres",
-          "start": 1.938,
-          "end": 2.312
+          "start": 1.607,
+          "end": 1.902
         },
         {
           "text": "thick",
-          "start": 2.406,
-          "end": 2.688
+          "start": 1.911,
+          "end": 2.161
         },
         {
           "text": "in",
-          "start": 2.792,
-          "end": 2.854
+          "start": 2.259,
+          "end": 2.312
         },
         {
           "text": "the",
-          "start": 2.865,
-          "end": 2.906
+          "start": 2.312,
+          "end": 2.339
         },
         {
           "text": "middle.",
-          "start": 2.917,
-          "end": 3.24
+          "start": 2.339,
+          "end": 2.571
         },
         {
           "text": "Near",
-          "start": 3.562,
-          "end": 3.719
+          "start": 2.857,
+          "end": 3.009
         },
         {
           "text": "the",
-          "start": 3.719,
-          "end": 3.771
+          "start": 3.009,
+          "end": 3.062
         },
         {
           "text": "grounding",
-          "start": 3.771,
-          "end": 4.156
+          "start": 3.062,
+          "end": 3.438
         },
         {
           "text": "line",
-          "start": 4.167,
-          "end": 4.406
+          "start": 3.438,
+          "end": 3.625
         },
         {
           "text": "it",
-          "start": 4.406,
-          "end": 4.542
+          "start": 3.625,
+          "end": 3.732
         },
         {
           "text": "reaches",
-          "start": 4.552,
-          "end": 5.167
+          "start": 3.741,
+          "end": 4.205
         },
         {
           "text": "over",
-          "start": 5.281,
-          "end": 5.5
+          "start": 4.214,
+          "end": 4.393
         },
         {
           "text": "a",
-          "start": 5.5,
-          "end": 5.542
+          "start": 4.402,
+          "end": 4.429
         },
         {
           "text": "kilometre.",
-          "start": 5.542,
-          "end": 6.031
+          "start": 4.429,
+          "end": 4.875
+        },
+        {
+          "text": "Thicker",
+          "start": 5.223,
+          "end": 5.429
+        },
+        {
+          "text": "than",
+          "start": 5.429,
+          "end": 5.5
+        },
+        {
+          "text": "the",
+          "start": 5.5,
+          "end": 5.554
+        },
+        {
+          "text": "tallest",
+          "start": 5.554,
+          "end": 5.893
+        },
+        {
+          "text": "tower.",
+          "start": 5.893,
+          "end": 6.214
         }
       ]
     },
     "overkill-risks": {
       "audio": "audio/exag-phone-arctic/overkill-risks.mp3",
-      "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots.",
-      "duration": 6.648,
-      "voiceStart": 0.08,
+      "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots. Penguins and blizzards.",
+      "duration": 7.2,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Now",
-          "start": 0.083,
-          "end": 0.219
+          "start": 0.071,
+          "end": 0.187
         },
         {
           "text": "you",
-          "start": 0.229,
-          "end": 0.302
+          "start": 0.188,
+          "end": 0.25
         },
         {
           "text": "need",
-          "start": 0.302,
-          "end": 0.427
+          "start": 0.25,
+          "end": 0.33
         },
         {
           "text": "a",
-          "start": 0.427,
-          "end": 0.469
+          "start": 0.33,
+          "end": 0.375
         },
         {
           "text": "permit,",
-          "start": 0.469,
-          "end": 0.875
+          "start": 0.375,
+          "end": 0.732
         },
         {
           "text": "a",
-          "start": 1.219,
-          "end": 1.24
+          "start": 1.0,
+          "end": 1.018
         },
         {
           "text": "heated",
-          "start": 1.25,
-          "end": 1.573
+          "start": 1.027,
+          "end": 1.312
         },
         {
           "text": "case,",
-          "start": 1.583,
-          "end": 2.01
+          "start": 1.321,
+          "end": 1.705
         },
         {
           "text": "and",
-          "start": 2.208,
-          "end": 2.323
+          "start": 1.857,
+          "end": 1.946
         },
         {
           "text": "a",
-          "start": 2.333,
-          "end": 2.365
+          "start": 1.946,
+          "end": 1.973
         },
         {
           "text": "rescue",
-          "start": 2.375,
-          "end": 2.719
+          "start": 1.973,
+          "end": 2.268
         },
         {
           "text": "team.",
-          "start": 2.719,
-          "end": 3.0
+          "start": 2.277,
+          "end": 2.518
         },
         {
           "text": "The",
-          "start": 3.344,
-          "end": 3.385
+          "start": 2.812,
+          "end": 2.848
         },
         {
           "text": "phone",
-          "start": 3.385,
-          "end": 3.615
+          "start": 2.857,
+          "end": 3.107
         },
         {
           "text": "cools",
-          "start": 3.615,
-          "end": 3.906
+          "start": 3.107,
+          "end": 3.438
         },
         {
           "text": "fast.",
-          "start": 3.917,
-          "end": 4.406
+          "start": 3.446,
+          "end": 3.857
         },
         {
           "text": "Then",
-          "start": 4.74,
-          "end": 4.802
+          "start": 4.143,
+          "end": 4.205
         },
         {
           "text": "it",
-          "start": 4.802,
-          "end": 4.885
+          "start": 4.205,
+          "end": 4.277
         },
         {
           "text": "warms",
-          "start": 4.885,
-          "end": 5.156
+          "start": 4.277,
+          "end": 4.527
         },
         {
           "text": "up",
-          "start": 5.156,
-          "end": 5.25
+          "start": 4.536,
+          "end": 4.607
         },
         {
           "text": "again",
-          "start": 5.25,
-          "end": 5.583
+          "start": 4.607,
+          "end": 4.866
         },
         {
           "text": "when",
-          "start": 5.708,
-          "end": 5.802
+          "start": 4.866,
+          "end": 4.937
         },
         {
           "text": "it",
-          "start": 5.802,
-          "end": 5.885
+          "start": 4.938,
+          "end": 5.009
         },
         {
           "text": "boots.",
-          "start": 5.885,
-          "end": 6.354
+          "start": 5.018,
+          "end": 5.438
+        },
+        {
+          "text": "Penguins",
+          "start": 5.732,
+          "end": 6.152
+        },
+        {
+          "text": "and",
+          "start": 6.241,
+          "end": 6.348
+        },
+        {
+          "text": "blizzards.",
+          "start": 6.357,
+          "end": 6.92
         }
       ]
     },
     "overkill-deadpan": {
       "audio": "audio/exag-phone-arctic/overkill-deadpan.mp3",
-      "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery.",
-      "duration": 6.0,
-      "voiceStart": 0.08,
+      "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery. Cold can also drain a battery fast. The ice is a bad fix.",
+      "duration": 8.28,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "The",
-          "start": 0.073,
-          "end": 0.146
+          "start": 0.071,
+          "end": 0.143
         },
         {
           "text": "ice",
-          "start": 0.146,
-          "end": 0.323
+          "start": 0.143,
+          "end": 0.304
         },
         {
           "text": "shelf",
-          "start": 0.323,
-          "end": 0.635
+          "start": 0.304,
+          "end": 0.58
         },
         {
           "text": "is",
-          "start": 0.812,
-          "end": 0.896
+          "start": 0.83,
+          "end": 0.893
         },
         {
           "text": "not",
-          "start": 0.896,
-          "end": 1.146
+          "start": 0.893,
+          "end": 1.098
         },
         {
           "text": "helping.",
-          "start": 1.156,
-          "end": 1.49
+          "start": 1.098,
+          "end": 1.375
         },
         {
           "text": "Here",
-          "start": 1.833,
-          "end": 2.0
+          "start": 1.679,
+          "end": 1.821
         },
         {
           "text": "is",
-          "start": 2.354,
-          "end": 2.437
+          "start": 2.161,
+          "end": 2.241
         },
         {
           "text": "what",
-          "start": 2.438,
-          "end": 2.594
+          "start": 2.25,
+          "end": 2.375
         },
         {
           "text": "really",
-          "start": 2.594,
-          "end": 2.771
+          "start": 2.375,
+          "end": 2.509
         },
         {
           "text": "happens.",
-          "start": 2.771,
-          "end": 3.344
+          "start": 2.518,
+          "end": 3.009
         },
         {
           "text": "Heat",
-          "start": 3.708,
-          "end": 3.896
+          "start": 3.321,
+          "end": 3.455
         },
         {
           "text": "slows",
-          "start": 3.906,
-          "end": 4.24
+          "start": 3.464,
+          "end": 3.777
         },
         {
           "text": "the",
-          "start": 4.24,
-          "end": 4.312
+          "start": 3.777,
+          "end": 3.839
         },
         {
           "text": "chip",
-          "start": 4.312,
-          "end": 4.604
+          "start": 3.839,
+          "end": 4.08
         },
         {
           "text": "and",
-          "start": 4.75,
-          "end": 4.896
+          "start": 4.232,
+          "end": 4.375
         },
         {
           "text": "ages",
-          "start": 4.979,
-          "end": 5.219
+          "start": 4.464,
+          "end": 4.67
         },
         {
           "text": "the",
-          "start": 5.219,
-          "end": 5.281
+          "start": 4.67,
+          "end": 4.723
         },
         {
           "text": "battery.",
-          "start": 5.281,
-          "end": 5.688
+          "start": 4.732,
+          "end": 5.08
+        },
+        {
+          "text": "Cold",
+          "start": 5.357,
+          "end": 5.509
+        },
+        {
+          "text": "can",
+          "start": 5.509,
+          "end": 5.598
+        },
+        {
+          "text": "also",
+          "start": 5.607,
+          "end": 5.83
+        },
+        {
+          "text": "drain",
+          "start": 5.83,
+          "end": 6.054
+        },
+        {
+          "text": "a",
+          "start": 6.054,
+          "end": 6.08
+        },
+        {
+          "text": "battery",
+          "start": 6.089,
+          "end": 6.357
+        },
+        {
+          "text": "fast.",
+          "start": 6.366,
+          "end": 6.795
+        },
+        {
+          "text": "The",
+          "start": 7.08,
+          "end": 7.125
+        },
+        {
+          "text": "ice",
+          "start": 7.134,
+          "end": 7.304
+        },
+        {
+          "text": "is",
+          "start": 7.304,
+          "end": 7.357
+        },
+        {
+          "text": "a",
+          "start": 7.357,
+          "end": 7.393
+        },
+        {
+          "text": "bad",
+          "start": 7.393,
+          "end": 7.58
+        },
+        {
+          "text": "fix.",
+          "start": 7.589,
+          "end": 8.0
         }
       ]
     },
     "real-heat": {
       "audio": "audio/exag-phone-arctic/real-heat.mp3",
-      "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it.",
-      "duration": 6.336,
-      "voiceStart": 0.08,
+      "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it. Keep it cool, not frozen.",
+      "duration": 6.912,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Phones",
-          "start": 0.135,
-          "end": 0.385
+          "start": 0.116,
+          "end": 0.339
         },
         {
           "text": "use",
-          "start": 0.385,
-          "end": 0.531
+          "start": 0.348,
+          "end": 0.482
         },
         {
           "text": "graphite",
-          "start": 0.542,
-          "end": 1.094
+          "start": 0.491,
+          "end": 0.982
         },
         {
           "text": "and",
-          "start": 1.167,
-          "end": 1.271
+          "start": 1.027,
+          "end": 1.098
         },
         {
           "text": "vapor",
-          "start": 1.281,
-          "end": 1.625
+          "start": 1.107,
+          "end": 1.402
         },
         {
           "text": "chambers",
-          "start": 1.635,
-          "end": 2.021
+          "start": 1.402,
+          "end": 1.732
         },
         {
           "text": "to",
-          "start": 2.073,
-          "end": 2.125
+          "start": 1.732,
+          "end": 1.795
         },
         {
           "text": "spread",
-          "start": 2.125,
-          "end": 2.427
+          "start": 1.795,
+          "end": 2.027
         },
         {
           "text": "heat.",
-          "start": 2.427,
-          "end": 2.74
+          "start": 2.036,
+          "end": 2.312
         },
         {
           "text": "Charging",
-          "start": 3.083,
-          "end": 3.385
+          "start": 2.598,
+          "end": 2.857
         },
         {
           "text": "a",
-          "start": 3.385,
-          "end": 3.437
+          "start": 2.857,
+          "end": 2.902
         },
         {
           "text": "lithium",
-          "start": 3.448,
-          "end": 3.833
+          "start": 2.902,
+          "end": 3.25
         },
         {
           "text": "battery",
-          "start": 3.844,
-          "end": 4.167
+          "start": 3.25,
+          "end": 3.5
         },
         {
           "text": "below",
-          "start": 4.167,
-          "end": 4.49
+          "start": 3.5,
+          "end": 3.768
         },
         {
           "text": "zero",
-          "start": 4.49,
-          "end": 4.802
+          "start": 3.768,
+          "end": 4.009
         },
         {
           "text": "degrees",
-          "start": 4.802,
-          "end": 5.281
+          "start": 4.018,
+          "end": 4.473
         },
         {
           "text": "can",
-          "start": 5.406,
-          "end": 5.521
+          "start": 4.571,
+          "end": 4.687
         },
         {
           "text": "damage",
-          "start": 5.521,
-          "end": 5.865
+          "start": 4.688,
+          "end": 5.018
         },
         {
           "text": "it.",
-          "start": 5.865,
-          "end": 6.031
+          "start": 5.027,
+          "end": 5.179
+        },
+        {
+          "text": "Keep",
+          "start": 5.473,
+          "end": 5.562
+        },
+        {
+          "text": "it",
+          "start": 5.562,
+          "end": 5.616
+        },
+        {
+          "text": "cool,",
+          "start": 5.616,
+          "end": 5.929
+        },
+        {
+          "text": "not",
+          "start": 6.125,
+          "end": 6.277
+        },
+        {
+          "text": "frozen.",
+          "start": 6.277,
+          "end": 6.643
         }
       ]
     },
     "real-fix": {
       "audio": "audio/exag-phone-arctic/real-fix.mp3",
-      "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone.",
-      "duration": 7.152,
-      "voiceStart": 0.08,
+      "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone. Let it cool slowly.",
+      "duration": 7.296,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Take",
-          "start": 0.083,
-          "end": 0.187
+          "start": 0.071,
+          "end": 0.152
         },
         {
           "text": "off",
-          "start": 0.188,
-          "end": 0.302
+          "start": 0.152,
+          "end": 0.259
         },
         {
           "text": "the",
-          "start": 0.302,
-          "end": 0.354
+          "start": 0.268,
+          "end": 0.312
         },
         {
           "text": "case.",
-          "start": 0.354,
-          "end": 0.76
+          "start": 0.312,
+          "end": 0.688
         },
         {
           "text": "Stop",
-          "start": 1.094,
-          "end": 1.333
+          "start": 0.973,
+          "end": 1.17
         },
         {
           "text": "charging.",
-          "start": 1.333,
-          "end": 1.74
+          "start": 1.17,
+          "end": 1.536
         },
         {
           "text": "Move",
-          "start": 2.062,
-          "end": 2.198
+          "start": 1.821,
+          "end": 1.937
         },
         {
           "text": "to",
-          "start": 2.208,
-          "end": 2.292
+          "start": 1.938,
+          "end": 2.009
         },
         {
           "text": "a",
-          "start": 2.292,
-          "end": 2.344
+          "start": 2.018,
+          "end": 2.062
         },
         {
           "text": "cool",
-          "start": 2.344,
-          "end": 2.594
+          "start": 2.062,
+          "end": 2.259
         },
         {
           "text": "spot.",
-          "start": 2.604,
-          "end": 2.979
+          "start": 2.268,
+          "end": 2.598
         },
         {
           "text": "Do",
-          "start": 3.312,
-          "end": 3.385
+          "start": 2.893,
+          "end": 2.946
         },
         {
           "text": "not",
-          "start": 3.385,
-          "end": 3.552
+          "start": 2.946,
+          "end": 3.08
         },
         {
           "text": "use",
-          "start": 3.562,
-          "end": 3.719
+          "start": 3.08,
+          "end": 3.223
         },
         {
           "text": "a",
-          "start": 3.719,
-          "end": 3.76
+          "start": 3.223,
+          "end": 3.259
         },
         {
           "text": "freezer",
-          "start": 3.76,
-          "end": 4.281
+          "start": 3.259,
+          "end": 3.679
         },
         {
           "text": "or",
-          "start": 4.292,
-          "end": 4.417
+          "start": 3.75,
+          "end": 3.848
         },
         {
           "text": "ice.",
-          "start": 4.417,
-          "end": 4.885
+          "start": 3.857,
+          "end": 4.25
         },
         {
           "text": "Condensation",
-          "start": 5.229,
-          "end": 5.958
+          "start": 4.527,
+          "end": 5.125
         },
         {
           "text": "can",
-          "start": 6.094,
-          "end": 6.198
+          "start": 5.25,
+          "end": 5.339
         },
         {
           "text": "hurt",
-          "start": 6.198,
-          "end": 6.437
+          "start": 5.348,
+          "end": 5.554
         },
         {
           "text": "the",
-          "start": 6.448,
-          "end": 6.51
+          "start": 5.562,
+          "end": 5.616
         },
         {
           "text": "phone.",
-          "start": 6.521,
-          "end": 6.844
+          "start": 5.616,
+          "end": 5.902
+        },
+        {
+          "text": "Let",
+          "start": 6.179,
+          "end": 6.232
+        },
+        {
+          "text": "it",
+          "start": 6.232,
+          "end": 6.295
+        },
+        {
+          "text": "cool",
+          "start": 6.295,
+          "end": 6.527
+        },
+        {
+          "text": "slowly.",
+          "start": 6.536,
+          "end": 7.027
         }
       ]
     },
     "real-battery": {
       "audio": "audio/exag-phone-arctic/real-battery.mp3",
-      "voice": "Most phones charge best between zero and thirty-five degrees Celsius. Keep it near room temperature and it lasts longer.",
-      "duration": 6.432,
-      "voiceStart": 0.08,
+      "voice": "Most phones charge best between zero and 35 degrees Celsius. Keep it near room temperature and it lasts longer. Heat is the real enemy. Room temperature wins.",
+      "duration": 7.968,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Most",
-          "start": 0.083,
-          "end": 0.271
+          "start": 0.062,
+          "end": 0.205
         },
         {
           "text": "phones",
-          "start": 0.271,
-          "end": 0.5
+          "start": 0.205,
+          "end": 0.393
         },
         {
           "text": "charge",
-          "start": 0.51,
-          "end": 0.875
+          "start": 0.393,
+          "end": 0.688
         },
         {
           "text": "best",
-          "start": 0.875,
-          "end": 1.115
+          "start": 0.696,
+          "end": 0.902
         },
         {
           "text": "between",
-          "start": 1.115,
-          "end": 1.417
+          "start": 0.911,
+          "end": 1.161
         },
         {
           "text": "zero",
-          "start": 1.417,
-          "end": 1.854
+          "start": 1.17,
+          "end": 1.5
         },
         {
           "text": "and",
-          "start": 2.021,
-          "end": 2.156
+          "start": 1.598,
+          "end": 1.714
         },
         {
-          "text": "thirty-five",
-          "start": 2.24,
-          "end": 2.781
-        },
-        {
-          "text": "degrees",
-          "start": 2.792,
-          "end": 3.083
+          "text": "35 degrees",
+          "start": 1.759,
+          "end": 2.455
         },
         {
           "text": "Celsius.",
-          "start": 3.083,
-          "end": 3.687
+          "start": 2.455,
+          "end": 2.964
         },
         {
           "text": "Keep",
-          "start": 4.01,
-          "end": 4.135
+          "start": 3.259,
+          "end": 3.384
         },
         {
           "text": "it",
-          "start": 4.135,
-          "end": 4.187
+          "start": 3.384,
+          "end": 3.429
         },
         {
           "text": "near",
-          "start": 4.198,
-          "end": 4.375
+          "start": 3.438,
+          "end": 3.598
         },
         {
           "text": "room",
-          "start": 4.375,
-          "end": 4.552
+          "start": 3.607,
+          "end": 3.777
         },
         {
           "text": "temperature",
-          "start": 4.552,
-          "end": 5.073
+          "start": 3.786,
+          "end": 4.214
         },
         {
           "text": "and",
-          "start": 5.208,
-          "end": 5.26
+          "start": 4.321,
+          "end": 4.366
         },
         {
           "text": "it",
-          "start": 5.26,
-          "end": 5.333
+          "start": 4.375,
+          "end": 4.446
         },
         {
           "text": "lasts",
-          "start": 5.333,
-          "end": 5.635
+          "start": 4.455,
+          "end": 4.688
         },
         {
           "text": "longer.",
-          "start": 5.635,
-          "end": 6.104
+          "start": 4.688,
+          "end": 5.071
+        },
+        {
+          "text": "Heat",
+          "start": 5.384,
+          "end": 5.562
+        },
+        {
+          "text": "is",
+          "start": 5.786,
+          "end": 5.848
+        },
+        {
+          "text": "the",
+          "start": 5.848,
+          "end": 5.92
+        },
+        {
+          "text": "real",
+          "start": 5.92,
+          "end": 6.205
+        },
+        {
+          "text": "enemy.",
+          "start": 6.214,
+          "end": 6.482
+        },
+        {
+          "text": "Room",
+          "start": 6.759,
+          "end": 6.946
+        },
+        {
+          "text": "temperature",
+          "start": 6.955,
+          "end": 7.259
+        },
+        {
+          "text": "wins.",
+          "start": 7.259,
+          "end": 7.679
         }
       ]
     },
     "endcard": {
       "audio": "audio/exag-phone-arctic/endcard.mp3",
       "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.432,
-      "voiceStart": 0.08,
+      "duration": 3.312,
+      "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.135,
-          "end": 0.323
+          "start": 0.116,
+          "end": 0.295
         },
         {
           "text": "Tech",
-          "start": 0.323,
-          "end": 0.542
+          "start": 0.295,
+          "end": 0.491
         },
         {
           "text": "in",
-          "start": 0.542,
-          "end": 0.625
+          "start": 0.5,
+          "end": 0.589
         },
         {
           "text": "60",
-          "start": 0.625,
-          "end": 1.135
+          "start": 0.598,
+          "end": 1.062
         },
         {
           "text": "for",
-          "start": 1.219,
-          "end": 1.344
+          "start": 1.232,
+          "end": 1.33
         },
         {
           "text": "more",
-          "start": 1.344,
-          "end": 1.604
+          "start": 1.33,
+          "end": 1.643
         },
         {
           "text": "fast",
-          "start": 1.615,
-          "end": 1.896
+          "start": 1.741,
+          "end": 2.0
         },
         {
           "text": "tech",
-          "start": 1.896,
-          "end": 2.062
+          "start": 2.0,
+          "end": 2.152
         },
         {
           "text": "facts",
-          "start": 2.062,
-          "end": 2.479
+          "start": 2.161,
+          "end": 2.509
         },
         {
           "text": "every",
-          "start": 2.646,
-          "end": 2.812
+          "start": 2.625,
+          "end": 2.768
         },
         {
           "text": "day.",
-          "start": 2.812,
-          "end": 3.115
+          "start": 2.768,
+          "end": 3.036
         }
       ]
     }

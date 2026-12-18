@@ -3,6 +3,8 @@
   "title": "How pixels make a screen",
   "topic": "Displays / RGB pixels",
   "episodeNumber": 1,
+  "hookType": "myth-bust",
+  "hookScore": 5.9,
   "accent": "#FFC53D",
   "accent2": "#38E1FF",
   "voice": "en-US-AndrewMultilingualNeural",
@@ -34,7 +36,7 @@
       },
       "sfx": [
         {
-          "at": 0.0,
+          "at": 0,
           "name": "whoosh",
           "volume": 0.3
         }
@@ -43,7 +45,7 @@
     {
       "id": "pushin",
       "type": "pushIn",
-      "seconds": 7.0,
+      "seconds": 7,
       "asset": "assets/01_living_room.jpg",
       "focus": {
         "x": 0.3,
@@ -260,8 +262,8 @@
         "note": "256 × 256 × 256",
         "barsStart": 0.4,
         "multiplyAt": 2.9,
-        "totalStart": 4.0,
-        "totalEnd": 6.0,
+        "totalStart": 4,
+        "totalEnd": 6,
         "labelAt": 5.65
       }
     },

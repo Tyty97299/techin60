@@ -4,21 +4,23 @@
   "topic": "How Wi-Fi signal strength really works",
   "episodeNumber": 14,
   "category": "exaggerated",
-  "hookStyle": "bold claim",
+  "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 7,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "09:15",
   "accent": "#38E1FF",
   "accent2": "#8AF7FF",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.6,
+      "seconds": 6.77,
       "art": "satellite",
       "variant": "bars",
       "kicker": "BOLD CLAIM",
@@ -27,7 +29,7 @@
         "highlight": "LAUNCH A SATELLITE",
         "size": 104
       },
-      "voice": "Your Wi-Fi shows two bars. Want three? Launch your own satellite. Build a rocket and put your router in orbit.",
+      "voice": "Why can't a satellite give your router one more bar? Your Wi-Fi shows two bars. Want three? Launch a satellite and put your router in orbit.",
       "sfx": [
         {
           "at": 0.02,
@@ -38,7 +40,7 @@
           "name": "pop"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "click"
         }
       ]
@@ -46,7 +48,7 @@
     {
       "id": "overkill-rocket",
       "type": "cartoon",
-      "seconds": 6.51,
+      "seconds": 8.62,
       "art": "satellite",
       "variant": "rocket",
       "kicker": "OVERKILL MODE",
@@ -55,7 +57,7 @@
         "highlight": "CLEAR",
         "size": 104
       },
-      "voice": "Fill the rocket with fuel. Pack the router. Low Earth orbit is about five hundred and fifty kilometres up.",
+      "voice": "Fill the rocket with fuel. Pack the router. Low Earth orbit is about 550 kilometres up. Rockets burn tonnes of fuel to reach orbit. One bar, one launch.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "overkill-orbit",
       "type": "cartoon",
-      "seconds": 7.35,
+      "seconds": 8.18,
       "art": "satellite",
       "variant": "orbit",
       "kicker": "550 KM UP",
@@ -83,14 +85,14 @@
         "highlight": "90 MINUTE",
         "size": 104
       },
-      "voice": "The satellite circles Earth in about ninety minutes. It needs a dish, a clear sky view, and mission control.",
+      "voice": "The satellite circles Earth in about ninety minutes. It needs a dish, a clear sky view, and mission control. One orbit, ninety minutes, no fixed address.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         }
       ],
@@ -105,7 +107,7 @@
     {
       "id": "overkill-dish",
       "type": "cartoon",
-      "seconds": 7.07,
+      "seconds": 6.6,
       "art": "satellite",
       "variant": "dish",
       "kicker": "GROUND STATION",
@@ -114,7 +116,7 @@
         "highlight": "DISH",
         "size": 104
       },
-      "voice": "You also need a ground dish and a power budget. Satellite internet adds delay. Your phone still shows two bars.",
+      "voice": "You also need a ground dish and a power budget. Satellite internet adds delay. Your phone still shows two bars. The dish points at the sky.",
       "sfx": [
         {
           "at": 0.02,
@@ -125,7 +127,7 @@
           "name": "pop"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "click"
         }
       ]
@@ -133,7 +135,7 @@
     {
       "id": "overkill-deadpan",
       "type": "cartoon",
-      "seconds": 7.07,
+      "seconds": 6.97,
       "art": "satellite",
       "variant": "bars",
       "kicker": "AFTER ALL THAT",
@@ -142,14 +144,14 @@
         "highlight": "STILL",
         "size": 104
       },
-      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them. Here is why.",
+      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them. Here is why. Wi-Fi is a short-range radio link.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "pop"
         }
       ]
@@ -157,7 +159,7 @@
     {
       "id": "real-wifi",
       "type": "cartoon",
-      "seconds": 9.94,
+      "seconds": 10.15,
       "art": "satellite",
       "variant": "radio",
       "kicker": "REAL SCIENCE",
@@ -166,7 +168,7 @@
         "highlight": "SHORT-RANGE",
         "size": 104
       },
-      "voice": "Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres. Two point four gigahertz has a twelve centimetre wave.",
+      "voice": "Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres. 2.4 gigahertz has a 12 centimetre wave. 5 gigahertz is faster but shorter range.",
       "sfx": [
         {
           "at": 0.02,
@@ -186,7 +188,7 @@
     {
       "id": "real-walls",
       "type": "cartoon",
-      "seconds": 7.66,
+      "seconds": 7.48,
       "art": "satellite",
       "variant": "walls",
       "kicker": "WALLS AND DISTANCE",
@@ -195,14 +197,14 @@
         "highlight": "DROPS",
         "size": 104
       },
-      "voice": "Walls absorb and reflect the signal. Distance weakens it. That is why one room is fast and the next is slow.",
+      "voice": "Walls absorb and reflect the signal. Distance weakens it. That is why one room is fast and the next is slow. Every wall costs you signal.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -214,7 +216,7 @@
     {
       "id": "real-fix",
       "type": "cartoon",
-      "seconds": 6.7,
+      "seconds": 5.93,
       "art": "satellite",
       "variant": "fix",
       "kicker": "REAL FIX",
@@ -223,7 +225,7 @@
         "highlight": "PLUG IN",
         "size": 104
       },
-      "voice": "Move closer. Add a mesh node. Or plug in a cable. That adds a real bar. No rocket required.",
+      "voice": "Move closer. Add a mesh node. Or plug in a cable. That adds a real bar. No rocket required. A cable works.",
       "sfx": [
         {
           "at": 0.02,
@@ -243,7 +245,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

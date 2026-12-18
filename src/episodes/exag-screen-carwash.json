@@ -4,21 +4,23 @@
   "topic": "How to clean a phone screen without damaging it",
   "episodeNumber": 17,
   "category": "exaggerated",
-  "hookStyle": "bold claim",
+  "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 7,
   "experiment": "Captions: none (headline, kicker and badges carry the text)",
   "captionStyle": "none",
   "publishAt": "13:00",
   "accent": "#FF6B9A",
   "accent2": "#FFD34D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.77,
+      "seconds": 9.01,
       "art": "carwash",
       "variant": "wash",
       "kicker": "NO CAPTIONS",
@@ -27,7 +29,7 @@
         "highlight": "CAR WASH",
         "size": 104
       },
-      "voice": "Your phone screen is greasy. The fix? Drive it through a car wash. Brushes, soap, and high-pressure water.",
+      "voice": "Car wash your phone screen? Your phone screen is greasy. The fix? Drive it through a car wash. Brushes, soap, and high-pressure water. What could go wrong? A screen is not a car body.",
       "sfx": [
         {
           "at": 0.02,
@@ -38,7 +40,7 @@
           "name": "pop"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "click"
         }
       ]
@@ -46,7 +48,7 @@
     {
       "id": "overkill-brushes",
       "type": "cartoon",
-      "seconds": 6.28,
+      "seconds": 6.48,
       "art": "carwash",
       "variant": "brushes",
       "kicker": "OVERKILL MODE",
@@ -55,7 +57,7 @@
         "highlight": "BRUSHES",
         "size": 104
       },
-      "voice": "Spinning brushes scrub the glass. Grit and sand can scratch it. A screen is not a car body.",
+      "voice": "Spinning brushes scrub the glass. Grit and sand can scratch it. A screen is not a car body. One grain of sand can leave a scratch.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "overkill-jets",
       "type": "cartoon",
-      "seconds": 8.04,
+      "seconds": 7.73,
       "art": "carwash",
       "variant": "jets",
       "kicker": "HIGH-PRESSURE JETS",
@@ -83,7 +85,7 @@
         "highlight": "SEALS",
         "size": 104
       },
-      "voice": "High-pressure jets can push water past the seals. Water resistance is tested in still water, not a jet wash.",
+      "voice": "High-pressure jets can push water past the seals. Water resistance is tested in still water, not a jet wash. Pressure finds every gap.",
       "sfx": [
         {
           "at": 0.02,
@@ -102,7 +104,7 @@
     {
       "id": "overkill-soap",
       "type": "cartoon",
-      "seconds": 6.61,
+      "seconds": 7.29,
       "art": "carwash",
       "variant": "soap",
       "kicker": "SOAP AND WAX",
@@ -111,7 +113,7 @@
         "highlight": "CHEMICALS",
         "size": 104
       },
-      "voice": "Car soap and wax leave a film. Harsh cleaners can wear the coating that repels oil and fingerprints.",
+      "voice": "Car soap and wax leave a film. Harsh cleaners can wear the coating that repels oil and fingerprints. That coating is thin. It needs a soft cloth.",
       "sfx": [
         {
           "at": 0.02,
@@ -130,7 +132,7 @@
     {
       "id": "overkill-deadpan",
       "type": "cartoon",
-      "seconds": 6.83,
+      "seconds": 8.41,
       "art": "carwash",
       "variant": "deadpan",
       "kicker": "AFTER ALL THAT",
@@ -139,14 +141,14 @@
         "highlight": "GREASY",
         "size": 104
       },
-      "voice": "After all that, the screen is still greasy. And now it is wet. Here is the real science.",
+      "voice": "After all that, the screen is still greasy. And now it is wet. Here is the real science. The glass is fine. The coating is not. Seriously, do not do this.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "pop"
         }
       ]
@@ -154,7 +156,7 @@
     {
       "id": "real-coating",
       "type": "cartoon",
-      "seconds": 6.99,
+      "seconds": 6.23,
       "art": "carwash",
       "variant": "coating",
       "kicker": "REAL SCIENCE",
@@ -163,7 +165,7 @@
         "highlight": "OLEOPHOBIC",
         "size": 104
       },
-      "voice": "Most screens have an oleophobic coating. It repels oil. That is why a dry cloth wipes fingerprints away.",
+      "voice": "Most screens have an oleophobic coating. It repels oil. That is why a dry cloth wipes fingerprints away. It wears off over time.",
       "sfx": [
         {
           "at": 0.02,
@@ -182,7 +184,7 @@
     {
       "id": "real-clean",
       "type": "cartoon",
-      "seconds": 7.79,
+      "seconds": 7.46,
       "art": "carwash",
       "variant": "clean",
       "kicker": "THE RIGHT WAY",
@@ -191,14 +193,14 @@
         "highlight": "MICROFIBER",
         "size": 104
       },
-      "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass.",
+      "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass. Never spray water directly.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -210,7 +212,7 @@
     {
       "id": "real-ip",
       "type": "cartoon",
-      "seconds": 9.59,
+      "seconds": 8.09,
       "art": "carwash",
       "variant": "ip",
       "kicker": "IP68 IS NOT A CAR WASH",
@@ -219,7 +221,7 @@
         "highlight": "STILL WATER",
         "size": 104
       },
-      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash.",
+      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash. Clean it dry.",
       "sfx": [
         {
           "at": 0.02,
@@ -244,7 +246,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

@@ -27,7 +27,7 @@ if (!fs.existsSync(manifestPath)) {
   console.error(`No voice-over manifest at ${manifestPath}. Run: python3 scripts/tts.py ${slug}`);
   process.exit(1);
 }
-for (const need of ['public/music/techin60-bed.wav', 'public/sfx/whoosh.wav']) {
+for (const need of ['public/sfx/whoosh.wav']) {
   if (!fs.existsSync(path.join(ROOT, need))) {
     console.error(`Missing ${need}. Run: node scripts/generate-sfx.mjs`);
     process.exit(1);

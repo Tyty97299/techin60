@@ -4,21 +4,23 @@
   "topic": "Why phones overheat and how to cool them safely",
   "episodeNumber": 16,
   "category": "exaggerated",
-  "hookStyle": "bold claim",
+  "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 7,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "11:45",
   "accent": "#7DF3FF",
   "accent2": "#FF8A1F",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+20%",
-  "voiceStart": 0.08,
-  "voiceTail": 0.12,
+  "rate": "+40%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.97,
+      "seconds": 6.97,
       "art": "arctic",
       "variant": "ice",
       "kicker": "BOLD CLAIM",
@@ -27,7 +29,7 @@
         "highlight": "ANTARCTICA",
         "size": 104
       },
-      "voice": "Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south, and cross the Southern Ocean.",
+      "voice": "Would an Antarctic ice shelf cool your phone? Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south.",
       "sfx": [
         {
           "at": 0.02,
@@ -46,7 +48,7 @@
     {
       "id": "overkill-ship",
       "type": "cartoon",
-      "seconds": 7.39,
+      "seconds": 8.53,
       "art": "arctic",
       "variant": "ship",
       "kicker": "OVERKILL MODE",
@@ -55,7 +57,7 @@
         "highlight": "SOUTH",
         "size": 104
       },
-      "voice": "The Ross Ice Shelf covers four hundred and eighty-seven thousand square kilometres. That is about the size of France.",
+      "voice": "The Ross Ice Shelf covers 487,000 square kilometres. That is about the size of France. And it is frozen solid. One phone, one very long trip.",
       "sfx": [
         {
           "at": 0.02,
@@ -74,7 +76,7 @@
     {
       "id": "overkill-shelf",
       "type": "cartoon",
-      "seconds": 7.26,
+      "seconds": 6.66,
       "art": "arctic",
       "variant": "shelf",
       "kicker": "THE ROSS ICE SHELF",
@@ -83,14 +85,14 @@
         "highlight": "300 TO 500 M",
         "size": 104
       },
-      "voice": "The ice is three hundred to five hundred metres thick in the middle. Near the grounding line it reaches over a kilometre.",
+      "voice": "The ice is 300 to 500 metres thick in the middle. Near the grounding line it reaches over a kilometre. Thicker than the tallest tower.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         }
       ],
@@ -105,7 +107,7 @@
     {
       "id": "overkill-risks",
       "type": "cartoon",
-      "seconds": 7.61,
+      "seconds": 7.38,
       "art": "arctic",
       "variant": "risks",
       "kicker": "PENGUINS. BLIZZARDS. ICE.",
@@ -114,7 +116,7 @@
         "highlight": "RESCUE TEAM",
         "size": 104
       },
-      "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots.",
+      "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots. Penguins and blizzards.",
       "sfx": [
         {
           "at": 0.02,
@@ -133,7 +135,7 @@
     {
       "id": "overkill-deadpan",
       "type": "cartoon",
-      "seconds": 6.88,
+      "seconds": 8.46,
       "art": "arctic",
       "variant": "deadpan",
       "kicker": "AFTER ALL THAT",
@@ -142,14 +144,14 @@
         "highlight": "WARM",
         "size": 104
       },
-      "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery.",
+      "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery. Cold can also drain a battery fast. The ice is a bad fix.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 3.0,
+          "at": 3,
           "name": "pop"
         }
       ]
@@ -157,7 +159,7 @@
     {
       "id": "real-heat",
       "type": "cartoon",
-      "seconds": 7.26,
+      "seconds": 7.09,
       "art": "arctic",
       "variant": "heat",
       "kicker": "REAL SCIENCE",
@@ -166,7 +168,7 @@
         "highlight": "HEAT",
         "size": 104
       },
-      "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it.",
+      "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it. Keep it cool, not frozen.",
       "sfx": [
         {
           "at": 0.02,
@@ -185,7 +187,7 @@
     {
       "id": "real-fix",
       "type": "cartoon",
-      "seconds": 8.16,
+      "seconds": 7.48,
       "art": "arctic",
       "variant": "fix",
       "kicker": "COOL IT SAFELY",
@@ -194,7 +196,7 @@
         "highlight": "STOP CHARGING",
         "size": 104
       },
-      "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone.",
+      "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone. Let it cool slowly.",
       "sfx": [
         {
           "at": 0.02,
@@ -213,7 +215,7 @@
     {
       "id": "real-battery",
       "type": "cartoon",
-      "seconds": 7.37,
+      "seconds": 8.13,
       "art": "arctic",
       "variant": "battery",
       "kicker": "BATTERY CARE",
@@ -222,14 +224,14 @@
         "highlight": "ROOM TEMP",
         "size": 104
       },
-      "voice": "Most phones charge best between zero and thirty-five degrees Celsius. Keep it near room temperature and it lasts longer.",
+      "voice": "Most phones charge best between zero and 35 degrees Celsius. Keep it near room temperature and it lasts longer. Heat is the real enemy. Room temperature wins.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.0,
+          "at": 1,
           "name": "click"
         },
         {
@@ -242,7 +244,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 5.1,
+      "seconds": 4.3,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

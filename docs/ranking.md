@@ -24,7 +24,7 @@ Create `analytics/metrics.json` (not committed with private data if you prefer; 
 }
 ```
 
-Only `slug` and `views` are required. `avgWatchPct` is optional; if it is missing, the script uses `watchTimeSec / durationSec`. Hook style and category are read from `src/episodes/<slug>.json` when available, or from the row itself.
+Only `slug` and `views` are required. `avgWatchPct` is optional; if it is missing, the script uses `watchTimeSec / durationSec`. Hook type, hook score, hook style, and category are read from `src/episodes/<slug>.json` when available, or from the row itself.
 
 ## 2. Run the ranking
 
@@ -47,14 +47,14 @@ Each episode gets a 0-100 score:
 - 20% watch-through: average watch percentage
 - 10% comments (normalised)
 
-The script prints the ranked table, average score by hook style, average score by category, and a short guidance block for the next batch.
+The script prints the ranked table tagged with the hook type (`hookType`, from `docs/hooks.md`) and hook score each episode used, plus average score by hook type, by hook style, and by category, and a short guidance block for the next batch. When you rewrite a winning hook for the next batch, score the candidates first with `scripts/score-hooks.mjs` (see `docs/hooks.md`).
 
 ## 4. Use it for the next batch
 
 1. After today's videos have run for a day, export views/likes/comments/watch time into `analytics/metrics.json`.
 2. Run `npm run rank`.
-3. Take the top hook style and top category. Write the next batch's cold opens in that style.
-4. Keep one or two experiments in each batch so the ranking keeps learning. Record the experiment in the episode JSON (`experiment` field) and in `src/episodes/batch.json`.
+3. Take the top hook type and top category. Write the next batch's cold opens with that hook type, and vary the others across the 26 formulas in `docs/hooks.md`.
+4. Keep one or two experiments in each batch so the ranking keeps learning. Record the experiment in the episode JSON (`experiment` field) and in `src/episodes/batch.json`. For the 2026-12-20 batch, the comment prompt flag (`commentPrompt` on the endcard scene) is planned for 2-3 episodes.
 5. Re-run the ranking after the new batch and compare.
 
 For the 2026-12-19 batch, the planned experiments are: bold claim cold open (`exag-email-print-factory`), no captions (`exag-screen-carwash`), question hook (`whatif-morse-internet`), and a different mascot role (`explainer-cloud-where`). Once 2026-12-18 numbers exist, compare these against the baseline hooks before locking the 2026-12-20 hooks.
