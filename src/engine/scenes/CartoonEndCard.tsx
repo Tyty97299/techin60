@@ -38,10 +38,10 @@ export const CartoonEndCardView: React.FC<{scene: EndCardSceneType; palette: Pal
             <circle key={i} cx={x} cy={y} r={r} fill={i % 3 === 1 ? accent : INK} opacity={0.22} />
           );
         })}
-        <Mascot t={t} pose={t > 1.4 ? 'cheer' : 'wave'} accent={accent} x={540} y={430} s={1.35} />
+        <Mascot t={t} pose={t > 1.4 ? 'cheer' : 'wave'} accent={accent} x={540} y={390} s={1.35} />
       </svg>
 
-      <div style={{position: 'absolute', left: 60, right: 60, top: 620, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24}}>
+      <div style={{position: 'absolute', left: 60, right: 60, top: 570, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24}}>
         <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24, opacity: logoIn, transform: `scale(${0.7 + 0.3 * logoIn})`}}>
           <div
             data-sanity="1"
