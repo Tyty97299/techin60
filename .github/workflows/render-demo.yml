@@ -27,7 +27,7 @@ env:
     whatif-million-x-computer
     explainer-fingerprint-sensor
     explainer-cloud-where
-  RELEASE_TAG: batch-2026-12-19
+  RELEASE_TAG: batch-2026-12-19-v2
 
 jobs:
   prepare:
@@ -39,18 +39,18 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/wen5ojc6.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/a960zg1m.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219b-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219v2-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-1219b-done
+            touch .batch-sync-1219v2-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219b-done
-            git commit -m "fix: stack stat card under headline; sync batch 2026-12-19 [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219v2-done
+            git commit -m "feat: v2 rebuild of batch 2026-12-19 (no music, +40% voice, denser scripts, hooks) [skip ci]" || true
             git push
           else
             echo "sync skipped"
@@ -58,8 +58,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Generate music bed and sound effects
+      - name: Generate sound effects
         run: node scripts/generate-sfx.mjs 66
+      - name: Verify no background music in the render engine
+        run: |
+          if grep -rn "techin60-bed.wav" src/; then
+            echo "ERROR: music bed still referenced in src/"
+            exit 1
+          fi
+          echo "OK: no music bed in src/"
       - name: Commit generated assets back to main
         run: |
           git config user.name "techin60-bot"
@@ -176,14 +183,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-19 (11 episodes, fast cartoon)" \
-              --notes "Batch for 2026-12-19 in the flat-vector cartoon style, with fast TikTok pacing.
-          11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+20% narrator) + music + SFX.
-          Compositions change every 2.2 s. Dense true scripts with real numbers.
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-19 v2 (11 episodes, no music, faster)" \
+              --notes "v2 rebuild of the 2026-12-19 batch in the flat-vector cartoon style.
+          11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+40% narrator) + SFX only, NO background music.
+          Denser scripts with more facts and numbers. Composition changes every 1.7 s.
+          Hook work: 5 candidates scored per episode; the best hook opens each episode (hookType + hookScore in JSON).
+          Comment prompt experiments (inside the outro): exag-password-supercomputer and whatif-morse-internet.
           Includes one contact sheet per episode for review.
-          Experiments: bold claim cold open (exag-email-print-factory), no captions (exag-screen-carwash),
-          question hook (whatif-morse-internet), tour-guide mascot (explainer-cloud-where).
-          Ranking tool: scripts/rank-episodes.mjs + docs/ranking.md.
+          The old release batch-2026-12-19 is left untouched.
           See src/episodes/batch.json for publish slots."
           fi
           gh release upload "$RELEASE_TAG" videos/*.mp4 sheets/*.jpg --clobber
