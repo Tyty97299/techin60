@@ -1,19 +1,26 @@
 {
-  "batch": "2026-12-18-v2",
-  "release": "batch-2026-12-18-v2",
-  "counts": {"exaggerated": 5, "whatIf": 3, "explainer": 2},
-  "experiments": 0,
-  "style": "flat-vector cartoon explainer (one cohesive style, recurring mascot)",
+  "batch": "2026-12-19",
+  "release": "batch-2026-12-19",
+  "counts": {"exaggerated": 6, "whatIf": 3, "explainer": 2},
+  "experiments": 4,
+  "style": "flat-vector cartoon explainer, fast TikTok pacing (+20% narrator, new composition every 2.2 s)",
+  "experimentList": [
+    {"slug": "exag-email-print-factory", "experiment": "bold claim cold open"},
+    {"slug": "exag-screen-carwash", "experiment": "no captions"},
+    {"slug": "whatif-morse-internet", "experiment": "question hook"},
+    {"slug": "explainer-cloud-where", "experiment": "different mascot role (tour guide)"}
+  ],
   "episodes": [
-    {"slug": "exag-nuclear-earbuds", "title": "Charging Your Earbuds With a Nuclear Power Plant", "category": "exaggerated", "publishAt": "09:30", "seconds": 65},
-    {"slug": "exag-lightning-phone", "title": "Charging Your Phone With a Lightning Bolt", "category": "exaggerated", "publishAt": "11:00", "seconds": 65},
-    {"slug": "exag-combine-lawn", "title": "Mowing Your Lawn With a Combine Harvester", "category": "exaggerated", "publishAt": "12:30", "seconds": 65},
-    {"slug": "exag-liquid-nitrogen-soda", "title": "Chilling Your Soda With Liquid Nitrogen", "category": "exaggerated", "publishAt": "14:00", "seconds": 65},
-    {"slug": "exag-hurricane-hands", "title": "Drying Your Hands With a Hurricane", "category": "exaggerated", "publishAt": "15:30", "seconds": 65},
-    {"slug": "whatif-internet-day", "title": "What If the Internet Shut Down for a Day?", "category": "whatIf", "publishAt": "17:00", "seconds": 65},
-    {"slug": "whatif-no-battery-phone", "title": "What If Your Phone Had No Battery?", "category": "whatIf", "publishAt": "18:30", "seconds": 65},
-    {"slug": "whatif-computers-never-existed", "title": "What If Computers Never Existed?", "category": "whatIf", "publishAt": "20:00", "seconds": 65},
-    {"slug": "explainer-wifi-radio", "title": "How Wi-Fi Turns Data Into Radio Waves", "category": "explainer", "publishAt": "21:30", "seconds": 65},
-    {"slug": "explainer-touchscreen", "title": "How Your Phone Knows You Touched It", "category": "explainer", "publishAt": "23:00", "seconds": 65}
+    {"slug": "exag-email-print-factory", "title": "Printing One Email on a Giant Newspaper Printing Press", "category": "exaggerated", "publishAt": "08:00", "seconds": 65},
+    {"slug": "exag-wifi-satellite", "title": "Getting One More Wi-Fi Bar by Launching Your Own Satellite", "category": "exaggerated", "publishAt": "09:15", "seconds": 65},
+    {"slug": "exag-watch-windfarm", "title": "Charging Your Smartwatch With a Giant Wind Farm", "category": "exaggerated", "publishAt": "10:30", "seconds": 65},
+    {"slug": "exag-phone-arctic", "title": "Cooling Your Overheating Phone With an Antarctic Ice Shelf", "category": "exaggerated", "publishAt": "11:45", "seconds": 65},
+    {"slug": "exag-screen-carwash", "title": "Washing Your Phone Screen in a Car Wash", "category": "exaggerated", "publishAt": "13:00", "seconds": 65},
+    {"slug": "exag-password-supercomputer", "title": "Cracking Your Password With a Supercomputer", "category": "exaggerated", "publishAt": "14:15", "seconds": 65},
+    {"slug": "whatif-morse-internet", "title": "What If the Internet Ran on Morse Code?", "category": "whatIf", "publishAt": "15:30", "seconds": 65},
+    {"slug": "whatif-data-instant", "title": "What If All Data Moved Instantly?", "category": "whatIf", "publishAt": "16:45", "seconds": 65},
+    {"slug": "whatif-million-x-computer", "title": "What If a Computer Was a Million Times Faster?", "category": "whatIf", "publishAt": "18:00", "seconds": 65},
+    {"slug": "explainer-fingerprint-sensor", "title": "How Your Phone Knows You Touched It", "category": "explainer", "publishAt": "19:15", "seconds": 65},
+    {"slug": "explainer-cloud-where", "title": "Where Is the Cloud, Really?", "category": "explainer", "publishAt": "20:30", "seconds": 65}
   ]
 }
