@@ -10,5 +10,19 @@
     "sfx": "node scripts/generate-sfx.mjs",
     "stills": "node scripts/stills.mjs",
     "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@types/react": "^18.3.33",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.550",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
   }
 }
