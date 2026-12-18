@@ -1,15 +1,32 @@
 # Tech in 60 — video engine (@tylian.dev)
 
 Remotion (React + TypeScript) engine for Tylian's daily TikTok series **Tech in 60**.
-It turns a small JSON episode script into a full 1080×1920, 30 fps, 60 s vertical video with:
+It turns a small JSON episode script into a full 1080×1920, 30 fps, **65 s** vertical video with:
 
-- **Visual storytelling** — full-screen shots with slow Ken Burns moves, push-in zooms toward a focus point (e.g. dive into a monitor screen and come out inside the pixel grid), code-drawn animated diagrams, bold kinetic headlines, callouts and number counters.
+- **Visual storytelling** — full-screen shots with slow Ken Burns moves, 3D camera tilts on AI images, push-in zooms toward a focus point (e.g. dive into a monitor screen and come out inside the pixel grid), code-drawn animated diagrams, **8-bit pixel-art scenes drawn in code**, a **2D cartoon character in a 3D room with a moving 3D camera**, bold kinetic headlines, callouts and number counters.
 - **Voice-over** — one consistent narrator (`en-US-AndrewMultilingualNeural`, rate `+8%`) generated with the free `edge-tts` package, one clip per scene, placed at the scene start.
-- **Captions** — clean lower-third captions synced word by word to the voice (edge-tts word boundaries), spoken word in the topic accent colour.
+- **Captions** — three styles per episode: clean lower-third captions (default), big word-by-word **pop captions**, or none. All synced word by word to the voice (edge-tts word boundaries).
 - **Sound** — a subtle synthesized music bed (ducked under the voice), whooshes on zoom transitions, soft clicks/pops on text and diagram beats.
 - **Branding** — dark modern look, per-topic accent colours, `TECH IN 60` tag, progress line, end card with `TECH IN 60`, `@tylian.dev` and a pulsing follow button.
+- **Three content lanes** — `exaggerated` (absurd claim, deadpan escalation, then the real facts), `whatIf` (real consequences of a tech what-if), `explainer` (how a thing works).
 
-Demo episode: **"How pixels make a screen"** → [`pixels-demo.mp4`](pixels-demo.mp4) (60.0 s, 1080×1920, 30 fps, H.264 + AAC).
+Demo episode: **"How pixels make a screen"** → [`pixels-demo.mp4`](pixels-demo.mp4) (60.0 s, kept as the first demo). All episodes from 2026-12-18 are **65.0 s**.
+
+Daily batch 2026-12-18 (11 episodes, 65 s): see [`src/episodes/batch.json`](src/episodes/batch.json) and the **batch-2026-12-18** GitHub release.
+
+| # | slug | category | experiment |
+| --- | --- | --- | --- |
+| 1 | `exag-cheap-charger` | exaggerated | YES — POV hook |
+| 2 | `exag-nuclear-earbuds` | exaggerated | YES — 8-bit pixel-art visual style |
+| 3 | `exag-lightning-phone` | exaggerated | baseline |
+| 4 | `exag-combine-lawn` | exaggerated | baseline |
+| 5 | `exag-liquid-nitrogen-soda` | exaggerated | baseline |
+| 6 | `exag-hurricane-hands` | exaggerated | baseline |
+| 7 | `whatif-internet-day` | whatIf | baseline |
+| 8 | `whatif-no-battery-phone` | whatIf | YES — big word-by-word pop captions |
+| 9 | `whatif-computers-never-existed` | whatIf | baseline |
+| 10 | `explainer-wifi-radio` | explainer | baseline |
+| 11 | `explainer-touchscreen` | explainer | YES — 2D cartoon character in a 3D room |
 
 ---
 
@@ -20,15 +37,15 @@ Requirements: Node 20+ (tested on Node 24), Python 3 with `edge-tts`, and a Chro
 ```bash
 npm install
 
-# 0. demo images + brand fonts (skips files that already exist)
-node scripts/fetch-demo-assets.mjs
+# 0. all scene images + brand fonts from src/episodes/assets.manifest.json (skips files that already exist)
+node scripts/fetch-assets.mjs
 
 # 1. voice-over (edge-tts) -> public/audio/<slug>/*.mp3 + src/episodes/generated/<slug>.audio.json
 pip install --break-system-packages --user edge-tts
 python3 scripts/tts.py how-pixels-make-a-screen
 
-# 2. music bed + sound effects -> public/music/techin60-bed.wav, public/sfx/*.wav
-node scripts/generate-sfx.mjs 61
+# 2. music bed + sound effects -> public/music/techin60-bed.wav, public/sfx/*.wav (66 s = 65 s + tail)
+node scripts/generate-sfx.mjs 66
 
 # 3. preview in Remotion Studio
 npm run studio
@@ -57,8 +74,10 @@ src/
   Root.tsx                 one <Composition> per episode (id = episode slug)
   TechIn60.tsx             the episode composition: scenes, voice, music ducking, sfx, brand tag
   episodes/
-    how-pixels-make-a-screen.json          <- the episode script (edit this)
-    generated/how-pixels-make-a-screen.audio.json   <- written by scripts/tts.py
+    <slug>.json            <- one episode script per video (edit this)
+    generated/<slug>.audio.json   <- written by scripts/tts.py
+    batch.json             batch list: slug, title, category, experiment, publish slot
+    assets.manifest.json   image + font URLs downloaded by scripts/fetch-assets.mjs
     index.ts               episode registry (add new episodes here)
   engine/
     types.ts               episode script format (TypeScript types)
@@ -68,14 +87,18 @@ src/
     SceneRouter.tsx        maps scene.type -> component, adds captions
     components/            CameraImage, Captions, KineticHeadline, Callouts, Overlays, Sfx
     scenes/
-      KenBurnsScene.tsx        (a) full-screen image, slow zoom/pan
+      KenBurnsScene.tsx        (a) full-screen image, slow zoom/pan, optional 3D tilt
       PushInScene.tsx          (b) push-in zoom to a focus point (+ cross-fade into the next shot)
       RgbMixDiagram.tsx        (c) additive RGB mixing diagram
       ColorCounterDiagram.tsx  (c) animated bar / number counter (256^3 = 16,777,216)
+      WaveBitsDiagram.tsx      (c) carrier wave carrying bits (0 = same phase, 1 = flipped 180°)
       KineticTextScene.tsx     (d) bold kinetic text lines
       EndCardScene.tsx         (e) end card: TECH IN 60, @tylian.dev, follow button
+      PixelArtScene.tsx        (f) 8-bit pixel-art animation drawn in code on a 36x64 grid
+                               variants: reactor, earbuds, explosion, touchGrid, wifi, phoneBattery, typewriter
+      Cartoon3DScene.tsx       (g) 2D SVG cartoon character in a CSS 3D room, moving 3D camera
 scripts/
-  fetch-demo-assets.mjs    downloads the demo images + fonts (skips existing files)
+  fetch-assets.mjs         downloads all images + fonts from the manifest (skips existing files)
   tts.py                   edge-tts voice-over + word timings + fit check
   generate-sfx.mjs         synthesizes the music bed and sfx WAVs (no samples, no deps)
   render.mjs               bundle + render to MP4
@@ -107,6 +130,11 @@ An episode is `src/episodes/<slug>.json`:
   "voice": "en-US-AndrewMultilingualNeural",
   "rate": "+8%",
   "voiceStart": 0.25,           // default: voice starts 0.25 s after each scene starts
+  "category": "exaggerated",    // "exaggerated" | "whatIf" | "explainer" (metadata)
+  "hookStyle": "shock claim",   // free label, e.g. "POV" | "question" | "shock claim"
+  "experiment": "...",          // what this video tests, if it is an experiment
+  "captionStyle": "lowerThird", // "lowerThird" (default) | "pop" (big word-by-word) | "none"
+  "publishAt": "08:00",         // planned slot, metadata only
   "scenes": [ /* ... */ ]
 }
 ```
@@ -119,9 +147,13 @@ Every scene has `id`, `type`, `seconds`, `voice` (the narration line), optional 
 | --- | --- | --- |
 | `kenBurnsImage` | (a) Full-screen image with a slow zoom / pan | `asset`, `fromZoom`, `toZoom`, `fromFocus`, `toFocus`, `headline`, `callouts`, `stat`, `assetSize` |
 | `pushIn` | (b) Push-in zoom toward a focus point; optional cross-fade + zoom-out into `exitTo` for an "infinite zoom" cut | `asset`, `focus {x,y}`, `fromZoom`, `toZoom`, `zoomEndsAt`, `exitTo`, `exitBlend`, `reticleLabel` |
-| `diagram` | (c) Code-drawn diagram: `"rgbMix"` or `"colorCounter"` | `diagram`, `config` (see below) |
+| `diagram` | (c) Code-drawn diagram: `"rgbMix"`, `"colorCounter"` or `"waveBits"` | `diagram`, `config` (see below) |
 | `kineticText` | (d) Bold kinetic text lines over an image or the brand backdrop | `asset` (optional), `lines: [{text, highlight}]`, `footer` |
 | `endCard` | (e) End card: preview strip, `TECH IN 60`, `@tylian.dev`, follow button | `headline`, `cta`, `handle`, `strip` |
+| `pixelArt` | (f) 8-bit pixel art animated in code: `"reactor"`, `"earbuds"`, `"explosion"`, `"touchGrid"`, `"wifi"`, `"phoneBattery"`, `"typewriter"` | `variant`, `headline`, `color` |
+| `cartoon3d` | (g) 2D cartoon character in a 3D room; camera yaw/pitch/dolly move over the scene | `prop` (`"phone"` or `"charger"`), `fromYaw`, `toYaw`, `fromPitch`, `toPitch`, `fromDolly`, `toDolly`, `headline` |
+
+`kenBurnsImage` also accepts `tilt3d: {fromRotateY, toRotateY, fromRotateX, toRotateX, fromZ, toZ}` for a 3D camera move on the photo.
 
 Focus points and callout positions are `0..1` frame/image coordinates (`{x: 0.5, y: 0.5}` = centre).
 
@@ -135,6 +167,7 @@ Focus points and callout positions are `0..1` frame/image coordinates (`{x: 0.5,
 
 - `rgbMix`: `kicker`, `title`, and beats in seconds after the scene starts: `redOn`, `greenOn`, `blueOn`, `yellow`, `cyan`, `magenta`, `white`, `strengthDemo`. Set the beats to the moment the narrator says the word (word timings are in `src/episodes/generated/<slug>.audio.json`). The diagram plays its own clicks/pops/ding.
 - `colorCounter`: `kicker`, `title`, `level` (256), `total` (16777216), `totalShort` ("16.7 MILLION"), `totalLabel` ("COLORS"), `note` ("256 × 256 × 256"), and optional beats `barsStart`, `multiplyAt`, `totalStart`, `totalEnd`, `labelAt`.
+- `waveBits`: `kicker`, `title`, `bits` (e.g. `"101100101"`), `cycles` (carrier cycles across the screen, default 7), `bitSeconds` (default 0.55). The wave flips 180° for every 1 and stays in phase for every 0.
 
 ---
 
@@ -142,7 +175,7 @@ Focus points and callout positions are `0..1` frame/image coordinates (`{x: 0.5,
 
 1. **Copy the demo script** to `src/episodes/<slug>.json` and edit `slug`, `title`, `topic`, `accent`/`accent2`, scenes and voice lines. Keep the same `voice` and `rate` for every episode so the narrator stays consistent.
 2. **Add images** to `public/assets/` (9:16, e.g. 752×1392 or 1080×1920). Reference them as `"assets/<file>"`. If the size is not 752×1392, add `"assetSize": [width, height]` to the scene.
-3. **Write the voice lines** and pick scene lengths. A good rhythm for 60 s: hook (≈5 s) → 5–6 story scenes (6–13 s) → end card (≈6 s). Total `seconds` must be 60 for a 60 s video (the composition length is the sum of scene `seconds`).
+3. **Write the voice lines** and pick scene lengths. A good rhythm for 65 s: hook (≈6 s) → 6–7 story scenes → end card (6.5 s). For an exaggerated episode: claim + escalation (≈25–30 s) → real facts + advice (≈25 s) → end card. The hook must land in the first 3 seconds. Total `seconds` must be 65 for a 65 s video (the composition length is the sum of scene `seconds`).
 4. **Generate the voice-over** and check the fit table:
    ```bash
    python3 scripts/tts.py <slug>
@@ -187,14 +220,13 @@ The music is ducked automatically from the voice clip timings (`src/TechIn60.tsx
 
 ## CI (GitHub Actions)
 
-`.github/workflows/render-demo.yml` builds the demo episode on a clean GitHub runner on every push to `main` that touches code, scripts or the episode JSON (and on manual *Run workflow*):
+`.github/workflows/render-demo.yml` renders the whole current batch on clean GitHub runners on every push to `main` that touches code, scripts, `package.json` or the episode JSON (and on manual *Run workflow*):
 
-1. `node scripts/fetch-demo-assets.mjs` — demo images + fonts
-2. `python3 scripts/tts.py how-pixels-make-a-screen` — voice-over (3 attempts, edge-tts can be flaky)
-3. `node scripts/generate-sfx.mjs 61` — music bed + sfx
-4. commits the generated assets back to `main` (`[skip ci]`, so it does not loop)
-5. `node scripts/render.mjs how-pixels-make-a-screen pixels-demo.mp4`
-6. uploads `pixels-demo.mp4` as a workflow artifact and attaches it to the **pixels-demo** GitHub release
+1. **prepare** — `node scripts/fetch-assets.mjs`, `python3 scripts/tts.py <slug>` for every batch episode (3 attempts each, edge-tts can be flaky), `node scripts/generate-sfx.mjs 66`, commits the generated assets back to `main` (`[skip ci]`), uploads them as the `assets` artifact
+2. **render** — one parallel job per episode (matrix): `node scripts/render.mjs <slug> out/<slug>.mp4`
+3. **publish** — downloads all videos and attaches them to the **batch-2026-12-18** release
+
+Change the episode list in the `BATCH_SLUGS` env, the `render` matrix and `src/episodes/batch.json` when the batch changes.
 
 ## Notes
 

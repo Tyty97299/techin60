@@ -1,0 +1,230 @@
+{
+  "slug": "whatif-computers-never-existed",
+  "title": "What If Computers Never Existed?",
+  "topic": "A world without computers",
+  "episodeNumber": 10,
+  "category": "whatIf",
+  "hookStyle": "question",
+  "captionStyle": "lowerThird",
+  "publishAt": "20:00",
+  "accent": "#FFB347",
+  "accent2": "#8A6BFF",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/03_person_at_screen.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.2,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "headline": {
+        "text": "WHAT IF COMPUTERS NEVER EXISTED?",
+        "highlight": "NEVER",
+        "size": 104
+      },
+      "voice": "What if computers never existed? No smartphones, no internet, no video games.",
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "type": "pixelArt",
+      "seconds": 8,
+      "variant": "typewriter",
+      "headline": {
+        "text": "EVERYTHING ON PAPER",
+        "highlight": "PAPER",
+        "size": 120
+      },
+      "voice": "Every letter would be typed on paper. Bills, accounts and maps would live in filing cabinets.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.8,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "no-forecasts",
+      "type": "kenBurnsImage",
+      "seconds": 9.0,
+      "asset": "assets/whatif_city_phones.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "headline": {
+        "text": "NO FORECASTS. NO GPS. NO MRI.",
+        "highlight": "NO MRI",
+        "size": 102
+      },
+      "voice": "No weather forecasts. No GPS. No card payments. No MRI scans, which need computers to build the pictures.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "type": "kineticText",
+      "seconds": 8.5,
+      "asset": "assets/whatif_city_phones.jpg",
+      "lines": [
+        {
+          "text": "NO MOON LANDING",
+          "highlight": "MOON"
+        },
+        {
+          "text": "AS WE KNOW IT"
+        }
+      ],
+      "footer": "APOLLO FLEW WITH A GUIDANCE COMPUTER",
+      "voice": "Even the Moon landing needed a computer. The Apollo guidance computer was tiny, but it flew the ship.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "human-computers",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/01_living_room.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.46
+      },
+      "headline": {
+        "text": "A COMPUTER WAS ONCE A PERSON",
+        "highlight": "A PERSON",
+        "size": 96
+      },
+      "voice": "The word computer once meant a person. Mostly women did long calculations by hand, with slide rules and paper.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "still-runs",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "typewriter",
+      "headline": {
+        "text": "SLOWER, BUT IT STILL RUNS",
+        "highlight": "SLOWER",
+        "size": 112
+      },
+      "voice": "Trains, farms and factories would still run, but much slower. Plans and stock lists would be kept by hand.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "miss-this",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/03_person_at_screen.jpg",
+      "fromZoom": 1.2,
+      "toZoom": 1.06,
+      "fromFocus": {
+        "x": 0.52,
+        "y": 0.48
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.52
+      },
+      "headline": {
+        "text": "WE WOULD MISS THIS",
+        "highlight": "THIS",
+        "size": 120
+      },
+      "voice": "So we would still have science and art. We would just lose the tool that now helps us learn and build.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60. Tomorrow's tech, sixty five seconds at a time.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

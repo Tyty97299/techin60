@@ -1,0 +1,292 @@
+{
+  "slug": "exag-liquid-nitrogen-soda",
+  "title": "Chilling Your Soda With Liquid Nitrogen",
+  "topic": "Liquid nitrogen and cold drinks",
+  "episodeNumber": 6,
+  "category": "exaggerated",
+  "hookStyle": "shock claim",
+  "captionStyle": "lowerThird",
+  "publishAt": "14:00",
+  "accent": "#6EA8FF",
+  "accent2": "#9FF3FF",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6,
+      "asset": "assets/exag_ln2_lab.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "headline": {
+        "text": "SODA + LIQUID NITROGEN",
+        "highlight": "LIQUID NITROGEN",
+        "size": 104
+      },
+      "voice": "Chilling your soda with liquid nitrogen. Minus one hundred ninety six degrees.",
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.6,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "escalate-cold",
+      "type": "kenBurnsImage",
+      "seconds": 6.0,
+      "asset": "assets/exag_soda_frozen.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.2,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.46
+      },
+      "headline": {
+        "text": "ICE COLD IN 3 SECONDS",
+        "highlight": "3 SECONDS",
+        "size": 112
+      },
+      "voice": "Ice cold in three seconds. Frost on the can. Fog on the floor.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.0,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "escalate-shatter",
+      "type": "kenBurnsImage",
+      "seconds": 7,
+      "asset": "assets/exag_soda_frozen.jpg",
+      "tilt3d": {
+        "fromRotateY": -12,
+        "toRotateY": 12,
+        "fromRotateX": 5,
+        "toRotateX": -2,
+        "fromZ": -50,
+        "toZ": 80
+      },
+      "fromZoom": 1.22,
+      "toZoom": 1.38,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "toFocus": {
+        "x": 0.54,
+        "y": 0.5
+      },
+      "headline": {
+        "text": "IT MAY ALSO SHATTER",
+        "highlight": "SHATTER",
+        "size": 112
+      },
+      "voice": "It may also crack the can, or shatter frozen glass. Cryogenic freshness, guaranteed.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.2,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "guarantee",
+      "type": "kineticText",
+      "seconds": 6.0,
+      "asset": "assets/exag_soda_frozen.jpg",
+      "lines": [
+        {
+          "text": "-196 DEGREES",
+          "highlight": "-196"
+        },
+        {
+          "text": "FROZEN FRESH"
+        }
+      ],
+      "footer": "CRYOGENIC FRESHNESS GUARANTEED",
+      "voice": "Cryogenic freshness guaranteed. No freezer needed. No fingers recommended.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-boil",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/exag_ln2_lab.jpg",
+      "fromZoom": 1.24,
+      "toZoom": 1.06,
+      "fromFocus": {
+        "x": 0.46,
+        "y": 0.42
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "headline": {
+        "text": "THE REAL SCIENCE",
+        "highlight": "REAL",
+        "size": 120
+      },
+      "voice": "Here is the truth. Liquid nitrogen boils at minus 196 degrees Celsius. It freezes things fast.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "real-expand",
+      "type": "kenBurnsImage",
+      "seconds": 9.5,
+      "asset": "assets/exag_ln2_lab.jpg",
+      "fromZoom": 1.1,
+      "toZoom": 1.22,
+      "fromFocus": {
+        "x": 0.42,
+        "y": 0.56
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.62
+      },
+      "stat": {
+        "kicker": "1 LITRE BECOMES",
+        "value": 700,
+        "label": "litres of gas",
+        "note": "in a sealed bottle, that pressure can make it burst",
+        "countSeconds": 1.5
+      },
+      "voice": "One litre becomes about seven hundred litres of gas. In a sealed bottle, that can make it burst.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "real-danger",
+      "type": "kenBurnsImage",
+      "seconds": 8,
+      "asset": "assets/exag_soda_frozen.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.16,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.54
+      },
+      "headline": {
+        "text": "AND IT CAN HURT YOU",
+        "highlight": "HURT",
+        "size": 116
+      },
+      "voice": "It also causes frostbite in seconds, and it can push out the air in a room.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "advice",
+      "type": "kenBurnsImage",
+      "seconds": 7,
+      "asset": "assets/exag_soda_ice.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.46
+      },
+      "headline": {
+        "text": "THE RIGHT WAY",
+        "highlight": "RIGHT",
+        "size": 120
+      },
+      "voice": "So use ice and water, or the fridge. They cool a can safely in minutes.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for more real tech in 65 seconds.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

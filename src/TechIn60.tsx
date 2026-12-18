@@ -61,7 +61,7 @@ export const EpisodeComposition: React.FC<{slug: string}> = ({slug}) => {
     <AbsoluteFill style={{background: theme.bg}}>
       {timings.map((s) => (
         <Sequence key={s.scene.id} from={s.from} durationInFrames={s.durationInFrames} name={`${s.index + 1}. ${s.scene.id}`}>
-          <SceneRouter scene={s.scene} palette={palette} audio={s.audio} stripAssets={stripAssets} />
+          <SceneRouter scene={s.scene} palette={palette} audio={s.audio} stripAssets={stripAssets} captionStyle={script.captionStyle} />
         </Sequence>
       ))}
 

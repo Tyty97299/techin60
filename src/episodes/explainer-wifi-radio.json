@@ -1,0 +1,93 @@
+{
+  "slug": "explainer-wifi-radio",
+  "title": "How Wi-Fi Turns Data Into Radio Waves",
+  "topic": "How Wi-Fi carries data on radio waves",
+  "episodeNumber": 11,
+  "category": "explainer",
+  "hookStyle": "curiosity",
+  "captionStyle": "lowerThird",
+  "publishAt": "21:30",
+  "accent": "#38E1FF",
+  "accent2": "#8A6BFF",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/01_living_room.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.46},
+      "headline": {"text": "YOUR WI-FI IS RADIO", "highlight": "RADIO", "size": 124},
+      "voice": "Your Wi-Fi is invisible radio. Here is how data rides it across the room.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.3, "name": "click"}]
+    },
+    {
+      "id": "router-to-phone",
+      "type": "pixelArt",
+      "seconds": 8,
+      "variant": "wifi",
+      "headline": {"text": "ROUTER TO PHONE", "highlight": "PHONE", "size": 120},
+      "voice": "Your router turns data into radio. Your phone catches it and turns it back into data.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.0, "name": "click"}]
+    },
+    {
+      "id": "wave-bits",
+      "type": "diagram",
+      "seconds": 9,
+      "diagram": "waveBits",
+      "config": {"kicker": "MODULATION", "title": "BITS BECOME WAVES", "bits": "101100101", "cycles": 7, "bitSeconds": 0.55},
+      "voice": "Wi-Fi changes the wave to carry bits. Flip the wave for a one, keep it for a zero.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "click"}]
+    },
+    {
+      "id": "two-bands",
+      "type": "diagram",
+      "seconds": 9.5,
+      "diagram": "waveBits",
+      "config": {"kicker": "2.4 GHZ VS 5 GHZ", "title": "TWO MAIN BANDS", "bits": "010110", "cycles": 14, "bitSeconds": 0.7},
+      "voice": "Most Wi-Fi uses two bands. Two point four gigahertz travels far. Five gigahertz is faster, but has shorter range.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.2, "name": "pop"}]
+    },
+    {
+      "id": "wavelength",
+      "type": "pixelArt",
+      "seconds": 8.5,
+      "variant": "wifi",
+      "headline": {"text": "2.4 GHZ = 12.5 CM", "highlight": "12.5 CM", "size": 124},
+      "voice": "Two point four gigahertz waves are about twelve point five centimetres long. Water in walls absorbs some of that energy.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "click"}]
+    },
+    {
+      "id": "walls",
+      "type": "kineticText",
+      "seconds": 8,
+      "asset": "assets/01_living_room.jpg",
+      "lines": [
+        {"text": "WALLS SLOW IT DOWN", "highlight": "SLOW"},
+        {"text": "DISTANCE TOO"}
+      ],
+      "footer": "KEEP THE ROUTER IN THE OPEN",
+      "voice": "Walls, floors and distance all weaken the signal. So keep your router out in the open.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.2, "name": "pop"}]
+    },
+    {
+      "id": "how-fast",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "wifi",
+      "headline": {"text": "HUNDREDS OF MEGABITS", "highlight": "MEGABITS", "size": 116},
+      "voice": "Modern Wi-Fi can reach several gigabits per second on paper. In real homes, expect hundreds of megabits, which is plenty.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.2, "name": "ding"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for more explainers like this one.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}

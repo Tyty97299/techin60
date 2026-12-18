@@ -1,0 +1,258 @@
+{
+  "slug": "exag-nuclear-earbuds",
+  "title": "Charging Your Earbuds With a Nuclear Power Plant",
+  "topic": "Nuclear power versus tiny batteries",
+  "episodeNumber": 3,
+  "category": "exaggerated",
+  "hookStyle": "shock claim",
+  "experiment": "Visual style: 8-bit pixel-art animation (vs photoreal baseline)",
+  "captionStyle": "lowerThird",
+  "publishAt": "09:30",
+  "accent": "#38E1FF",
+  "accent2": "#2BE06B",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/exag_nuclear_plant.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.52
+      },
+      "headline": {
+        "text": "EARBUDS × NUCLEAR PLANT",
+        "highlight": "NUCLEAR PLANT",
+        "size": 110
+      },
+      "voice": "Charging your earbuds with a nuclear power plant. One reactor. Two tiny earbuds.",
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh"
+        },
+        {
+          "at": 2.8,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "pixel-reactor",
+      "type": "pixelArt",
+      "seconds": 6.5,
+      "variant": "reactor",
+      "headline": {
+        "text": "ONE REACTOR = 1,000 MW",
+        "highlight": "1,000 MW",
+        "size": 112
+      },
+      "voice": "A real reactor makes about one thousand megawatts. That is power for a whole city.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.6,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "pixel-earbuds",
+      "type": "pixelArt",
+      "seconds": 6.5,
+      "variant": "earbuds",
+      "headline": {
+        "text": "YOUR CASE: 2 WATT HOURS",
+        "highlight": "2 WATT HOURS",
+        "size": 104
+      },
+      "voice": "Your earbud case holds about two watt hours. That is a tiny amount of energy.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 3.4,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "one-second-math",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/exag_earbuds_case.jpg",
+      "fromZoom": 1.05,
+      "toZoom": 1.18,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.48
+      },
+      "stat": {
+        "kicker": "IN ONE SECOND",
+        "value": 278,
+        "label": "kWh from a 1 GW plant",
+        "note": "enough for over 100,000 earbud cases",
+        "countSeconds": 1.6
+      },
+      "voice": "In one second, that reactor makes about two hundred seventy eight kilowatt hours.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "guarantee",
+      "type": "pixelArt",
+      "seconds": 5.0,
+      "variant": "earbuds",
+      "headline": {
+        "text": "CLEAN ENERGY. GUARANTEED.",
+        "highlight": "GUARANTEED",
+        "size": 104
+      },
+      "voice": "Clean energy. Zero cables. Full charge guaranteed.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.8,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real-steady",
+      "type": "pixelArt",
+      "seconds": 9,
+      "variant": "reactor",
+      "headline": {
+        "text": "THE REAL CATCH",
+        "highlight": "REAL",
+        "size": 120
+      },
+      "voice": "But here is the catch. Nuclear plants run at steady power. They cannot jump up and down.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.4,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": "real-charger",
+      "type": "kenBurnsImage",
+      "seconds": 10,
+      "asset": "assets/exag_earbuds_case.jpg",
+      "tilt3d": {
+        "fromRotateY": -12,
+        "toRotateY": 10,
+        "fromRotateX": 4,
+        "toRotateX": 0,
+        "fromZ": -40,
+        "toZ": 70
+      },
+      "fromZoom": 1.1,
+      "toZoom": 1.24,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "toFocus": {
+        "x": 0.52,
+        "y": 0.48
+      },
+      "headline": {
+        "text": "THE BOTTLENECK IS THE CHARGER",
+        "highlight": "CHARGER",
+        "size": 96
+      },
+      "voice": "Your charger is the bottleneck. It turns wall power into a safe low voltage for your earbuds.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 1.2,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "real-advice",
+      "type": "kenBurnsImage",
+      "seconds": 8.5,
+      "asset": "assets/exag_phone_charging.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.16,
+      "fromFocus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "toFocus": {
+        "x": 0.5,
+        "y": 0.56
+      },
+      "headline": {
+        "text": "PLUG IN. THAT IS ALL.",
+        "highlight": "ALL",
+        "size": 120
+      },
+      "voice": "A normal wall charger fills your earbuds in about an hour. It uses a tiny amount of energy.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.3,
+          "name": "click"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60. We explain the tech you use every day.",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

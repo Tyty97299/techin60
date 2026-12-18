@@ -1,0 +1,111 @@
+{
+  "slug": "whatif-no-battery-phone",
+  "title": "What If Your Phone Had No Battery?",
+  "topic": "Phone batteries: what they do and why they matter",
+  "episodeNumber": 9,
+  "category": "whatIf",
+  "hookStyle": "question",
+  "experiment": "Caption style: big word-by-word pop captions (vs clean lower-third baseline)",
+  "captionStyle": "pop",
+  "publishAt": "18:30",
+  "accent": "#FF8A1F",
+  "accent2": "#FFD34D",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 6.5,
+      "asset": "assets/exag_phone_charging.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.54},
+      "headline": {"text": "WHAT IF YOUR PHONE HAD NO BATTERY?", "highlight": "NO BATTERY", "size": 104},
+      "voice": "What if your phone had no battery? Not a dead battery. None at all.",
+      "sfx": [{"at": 0.05, "name": "whoosh"}, {"at": 0.3, "name": "click"}]
+    },
+    {
+      "id": "plugged-forever",
+      "type": "pixelArt",
+      "seconds": 8,
+      "variant": "phoneBattery",
+      "headline": {"text": "PLUGGED IN FOREVER", "highlight": "FOREVER", "size": 120},
+      "voice": "Then your phone would only work while plugged into the wall. Pull the cable, and it dies.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.6, "name": "pop"}]
+    },
+    {
+      "id": "no-portable",
+      "type": "kenBurnsImage",
+      "seconds": 8.5,
+      "asset": "assets/exag_phone_charging.jpg",
+      "tilt3d": {"fromRotateY": 12, "toRotateY": -10, "fromRotateX": 4, "toRotateX": -2, "fromZ": -40, "toZ": 80},
+      "fromZoom": 1.14,
+      "toZoom": 1.28,
+      "fromFocus": {"x": 0.5, "y": 0.56},
+      "toFocus": {"x": 0.5, "y": 0.5},
+      "headline": {"text": "NO PORTABLE POWER", "highlight": "PORTABLE", "size": 116},
+      "voice": "No battery means no calls on the bus, no photos in the park, no alarm in the morning.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.6, "name": "click"}]
+    },
+    {
+      "id": "every-room",
+      "type": "kenBurnsImage",
+      "seconds": 8.5,
+      "asset": "assets/whatif_city_phones.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.56},
+      "headline": {"text": "EVERYTHING GETS A CORD", "highlight": "CORD", "size": 112},
+      "voice": "Every room would need a cable. Trains, cars and planes could not offer phone service at all.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 1.4, "name": "pop"}]
+    },
+    {
+      "id": "what-battery-does",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/exag_earbuds_case.jpg",
+      "fromZoom": 1.06,
+      "toZoom": 1.2,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.52, "y": 0.54},
+      "headline": {"text": "WHAT A BATTERY REALLY DOES", "highlight": "BATTERY", "size": 100},
+      "voice": "Here is what a battery does. It stores energy from a chemical reaction, and it keeps the voltage steady.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+    },
+    {
+      "id": "real-numbers",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/exag_phone_charging.jpg",
+      "fromZoom": 1.22,
+      "toZoom": 1.06,
+      "fromFocus": {"x": 0.5, "y": 0.52},
+      "toFocus": {"x": 0.5, "y": 0.48},
+      "stat": {"kicker": "TYPICAL PHONE BATTERY", "value": 5000, "label": "milliampere hours", "note": "about 19 watt hours, enough for a day of use", "countSeconds": 1.5},
+      "voice": "A typical phone battery holds about five thousand milliampere hours. That is about nineteen watt hours of energy.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.4, "name": "ding"}]
+    },
+    {
+      "id": "superpower",
+      "type": "kenBurnsImage",
+      "seconds": 9,
+      "asset": "assets/exag_phone_charging.jpg",
+      "fromZoom": 1.04,
+      "toZoom": 1.16,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.56},
+      "headline": {"text": "BATTERIES ARE THE SUPERPOWER", "highlight": "SUPERPOWER", "size": 100},
+      "voice": "Batteries let phones move from the wall to your pocket. Better batteries and faster chips keep making phones better.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 2.2, "name": "click"}]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.5,
+      "voice": "Follow Tech in 60 for more what ifs like this one.",
+      "sfx": [{"at": 0, "name": "whoosh"}, {"at": 0.5, "name": "ding"}]
+    }
+  ]
+}

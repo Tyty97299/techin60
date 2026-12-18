@@ -101,7 +101,7 @@ function makeBed(seconds) {
       const start = barStart;
       const detunes = [0.9972, 1.0031];
       for (const det of detunes) {
-        const f = f0 * det;
+        const f = f0 * det * (k === 1 ? 1 : 1);
         const i0 = Math.floor(start * SR);
         const i1 = Math.min(n, Math.floor((start + len) * SR));
         const ph = (k * 1.7 + (det > 1 ? 0.4 : 0)) % TAU;
@@ -163,10 +163,12 @@ function makeBed(seconds) {
       const i1 = Math.min(n, i0 + Math.floor(0.3 * SR));
       for (let i = i0; i < i1; i++) {
         const t = (i - i0) / SR;
+        const f = 46 + 55 * Math.exp(-t / 0.035);
         // phase integral of the sweeping frequency
         const ph = TAU * (46 * t + 55 * 0.035 * (1 - Math.exp(-t / 0.035)));
         const env = Math.min(1, t / 0.004) * Math.exp(-t / 0.09);
         add(i, Math.sin(ph) * env * 0.2);
+        void f;
       }
     }
     for (let e = 0; e < 8; e++) {

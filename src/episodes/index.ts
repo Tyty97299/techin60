@@ -1,8 +1,35 @@
 import type {AudioManifest, EpisodeScript} from '../engine/types';
 import pixelsAudio from './generated/how-pixels-make-a-screen.audio.json';
 import pixelsScript from './how-pixels-make-a-screen.json';
+import exagChargerAudio from './generated/exag-cheap-charger.audio.json';
+import exagCharger from './exag-cheap-charger.json';
+import exagNuclearAudio from './generated/exag-nuclear-earbuds.audio.json';
+import exagNuclear from './exag-nuclear-earbuds.json';
+import exagLightningAudio from './generated/exag-lightning-phone.audio.json';
+import exagLightning from './exag-lightning-phone.json';
+import exagCombineAudio from './generated/exag-combine-lawn.audio.json';
+import exagCombine from './exag-combine-lawn.json';
+import exagLn2Audio from './generated/exag-liquid-nitrogen-soda.audio.json';
+import exagLn2 from './exag-liquid-nitrogen-soda.json';
+import exagHurricaneAudio from './generated/exag-hurricane-hands.audio.json';
+import exagHurricane from './exag-hurricane-hands.json';
+import whatifInternetAudio from './generated/whatif-internet-day.audio.json';
+import whatifInternet from './whatif-internet-day.json';
+import whatifBatteryAudio from './generated/whatif-no-battery-phone.audio.json';
+import whatifBattery from './whatif-no-battery-phone.json';
+import whatifComputersAudio from './generated/whatif-computers-never-existed.audio.json';
+import whatifComputers from './whatif-computers-never-existed.json';
+import explWifiAudio from './generated/explainer-wifi-radio.audio.json';
+import explWifi from './explainer-wifi-radio.json';
+import explTouchAudio from './generated/explainer-touchscreen.audio.json';
+import explTouch from './explainer-touchscreen.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
+
+const entry = (script: unknown, audio: unknown): EpisodeEntry => ({
+  script: script as unknown as EpisodeScript,
+  audio: audio as unknown as AudioManifest,
+});
 
 /**
  * Episode registry. To add an episode:
@@ -11,10 +38,18 @@ export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
  *   3. import both files here and add one line to EPISODES
  */
 export const EPISODES: Record<string, EpisodeEntry> = {
-  'how-pixels-make-a-screen': {
-    script: pixelsScript as unknown as EpisodeScript,
-    audio: pixelsAudio as unknown as AudioManifest,
-  },
+  'how-pixels-make-a-screen': entry(pixelsScript, pixelsAudio),
+  'exag-cheap-charger': entry(exagCharger, exagChargerAudio),
+  'exag-nuclear-earbuds': entry(exagNuclear, exagNuclearAudio),
+  'exag-lightning-phone': entry(exagLightning, exagLightningAudio),
+  'exag-combine-lawn': entry(exagCombine, exagCombineAudio),
+  'exag-liquid-nitrogen-soda': entry(exagLn2, exagLn2Audio),
+  'exag-hurricane-hands': entry(exagHurricane, exagHurricaneAudio),
+  'whatif-internet-day': entry(whatifInternet, whatifInternetAudio),
+  'whatif-no-battery-phone': entry(whatifBattery, whatifBatteryAudio),
+  'whatif-computers-never-existed': entry(whatifComputers, whatifComputersAudio),
+  'explainer-wifi-radio': entry(explWifi, explWifiAudio),
+  'explainer-touchscreen': entry(explTouch, explTouchAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

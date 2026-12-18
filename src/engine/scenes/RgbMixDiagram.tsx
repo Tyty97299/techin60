@@ -100,9 +100,9 @@ export const RgbMixDiagram: React.FC<{scene: DiagramScene; config: RgbMixConfig;
         {/* colour names on the light sources */}
         {(
           [
-            {p: R, letter: 'R', name: 'RED', i: red},
-            {p: G, letter: 'G', name: 'GREEN', i: green},
-            {p: B, letter: 'B', name: 'BLUE', i: blue},
+            {p: R, letter: 'R', name: 'RED', color: '#FF4D5C', i: red},
+            {p: G, letter: 'G', name: 'GREEN', color: '#3BF07A', i: green},
+            {p: B, letter: 'B', name: 'BLUE', color: '#5E93FF', i: blue},
           ] as const
         ).map(({p, letter, name, i}) => (
           <g key={letter} opacity={clamp(i * 1.2, 0, 1)}>
@@ -203,7 +203,7 @@ export const RgbMixDiagram: React.FC<{scene: DiagramScene; config: RgbMixConfig;
           opacity: pillsOut,
         }}
       >
-        {pills.map((pill) => {
+        {pills.map((pill, i) => {
           const s = spring({frame: frame - Math.round(pill.at * fps), fps, config: {damping: 12, stiffness: 200, mass: 0.6}});
           const visible = frame >= Math.round(pill.at * fps) - 2;
           if (!visible) {

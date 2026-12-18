@@ -83,6 +83,8 @@ export type KenBurnsImageScene = SceneBase & {
   stat?: StatConfig;
   /** Dark gradient at the top so headlines stay readable. Default true. */
   topShade?: boolean;
+  /** Optional 3D camera move: the image sits on a plane in 3D space. */
+  tilt3d?: {fromRotateY: number; toRotateY: number; fromRotateX?: number; toRotateX?: number; fromZ?: number; toZ?: number};
 };
 
 /** (b) Push-in zoom toward a focus point, with an optional cross-fade + zoom-out into the next image. */
@@ -136,11 +138,47 @@ export type ColorCounterConfig = {
   labelAt?: number;
 };
 
+export type WaveBitsConfig = {
+  kicker: string;
+  title: string;
+  /** Bit string that rides the wave, e.g. "101100101". */
+  bits: string;
+  /** Carrier cycles across the screen. Default 7. */
+  cycles?: number;
+  /** Seconds per bit. Default 0.55. */
+  bitSeconds?: number;
+};
+
 /** (c) Code-drawn animated diagrams in the brand look. */
 export type DiagramScene = SceneBase & {
   type: 'diagram';
-  diagram: 'rgbMix' | 'colorCounter';
-  config: RgbMixConfig | ColorCounterConfig;
+  diagram: 'rgbMix' | 'colorCounter' | 'waveBits';
+  config: RgbMixConfig | ColorCounterConfig | WaveBitsConfig;
+};
+
+/** (f) 8-bit pixel-art animation drawn entirely in code on a canvas. */
+export type PixelArtScene = SceneBase & {
+  type: 'pixelArt';
+  variant: 'reactor' | 'earbuds' | 'explosion' | 'touchGrid' | 'wifi' | 'phoneBattery' | 'typewriter';
+  headline?: HeadlineConfig;
+  /** Accent colour for the pixel scene. */
+  color?: string;
+};
+
+/** (g) 2D cartoon character living in a 3D room, with a moving 3D camera. */
+export type Cartoon3DScene = SceneBase & {
+  type: 'cartoon3d';
+  variant?: 'livingRoom';
+  headline?: HeadlineConfig;
+  /** What the character holds: a glowing phone or a charger. */
+  prop?: 'phone' | 'charger';
+  /** Camera move: start and end yaw (deg), pitch (deg) and dolly (px). */
+  fromYaw?: number;
+  toYaw?: number;
+  fromPitch?: number;
+  toPitch?: number;
+  fromDolly?: number;
+  toDolly?: number;
 };
 
 /** (d) Bold kinetic text over an optional image (or a dark brand backdrop). */
@@ -167,7 +205,9 @@ export type Scene =
   | PushInScene
   | DiagramScene
   | KineticTextScene
-  | EndCardScene;
+  | EndCardScene
+  | PixelArtScene
+  | Cartoon3DScene;
 
 export type EpisodeScript = {
   slug: string;
@@ -183,6 +223,16 @@ export type EpisodeScript = {
   rate?: string;
   /** Default voice start delay for every scene (seconds). */
   voiceStart?: number;
+  /** Content lane: exaggerated myth-busting, tech what-if, or explainer. */
+  category?: 'exaggerated' | 'whatIf' | 'explainer';
+  /** Caption style: clean lower-third (default), big word-by-word pop captions, or none. */
+  captionStyle?: 'lowerThird' | 'pop' | 'none';
+  /** Hook style label for the batch list (e.g. "shock claim", "question", "POV"). */
+  hookStyle?: string;
+  /** What this episode tests, if it is an experiment. */
+  experiment?: string;
+  /** Planned publish slot (e.g. "08:00"). */
+  publishAt?: string;
   scenes: Scene[];
 };
 
