@@ -16,18 +16,22 @@ concurrency:
 
 env:
   BATCH_SLUGS: >-
-    exag-email-print-factory
-    exag-wifi-satellite
-    exag-watch-windfarm
-    exag-phone-arctic
-    exag-screen-carwash
-    exag-password-supercomputer
-    whatif-morse-internet
-    whatif-data-instant
-    whatif-million-x-computer
-    explainer-fingerprint-sensor
-    explainer-cloud-where
-  RELEASE_TAG: batch-2026-12-19-v2
+    exag-phone-sun
+    exag-fridge-datacenter
+    exag-text-train
+    exag-page-3dprinter
+    exag-toast-volcano
+    exag-bike-rocket
+    exag-flashlight-fusion
+    exag-airbag-phone
+    whatif-infinite-battery
+    whatif-see-wifi
+    whatif-hologram-screens
+    whatif-tired-computers
+    explainer-gps
+    explainer-nfc-tap
+    explainer-ssd-fast
+  RELEASE_TAG: batch-2026-12-20
 
 jobs:
   prepare:
@@ -39,18 +43,18 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/a960zg1m.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/x05tlnuc.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1219v2-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1220-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-1219v2-done
+            touch .batch-sync-1220-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1219v2-done
-            git commit -m "feat: v2 rebuild of batch 2026-12-19 (no music, +40% voice, denser scripts, hooks) [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1220-done
+            git commit -m "feat: batch 2026-12-20 (15 episodes, hooks, analytics tools) [skip ci]" || true
             git push
           else
             echo "sync skipped"
@@ -99,7 +103,7 @@ jobs:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - run: npx remotion browser ensure
-      - name: Visual sanity check (all 11 episodes)
+      - name: Visual sanity check (all 15 episodes)
         run: node scripts/sanity.mjs
 
   render:
@@ -110,17 +114,21 @@ jobs:
       fail-fast: false
       matrix:
         slug:
-          - exag-email-print-factory
-          - exag-wifi-satellite
-          - exag-watch-windfarm
-          - exag-phone-arctic
-          - exag-screen-carwash
-          - exag-password-supercomputer
-          - whatif-morse-internet
-          - whatif-data-instant
-          - whatif-million-x-computer
-          - explainer-fingerprint-sensor
-          - explainer-cloud-where
+          - exag-phone-sun
+          - exag-fridge-datacenter
+          - exag-text-train
+          - exag-page-3dprinter
+          - exag-toast-volcano
+          - exag-bike-rocket
+          - exag-flashlight-fusion
+          - exag-airbag-phone
+          - whatif-infinite-battery
+          - whatif-see-wifi
+          - whatif-hologram-screens
+          - whatif-tired-computers
+          - explainer-gps
+          - explainer-nfc-tap
+          - explainer-ssd-fast
     steps:
       - uses: actions/checkout@v4
         with:
@@ -183,14 +191,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-19 v2 (11 episodes, no music, faster)" \
-              --notes "v2 rebuild of the 2026-12-19 batch in the flat-vector cartoon style.
-          11 episodes, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+40% narrator) + SFX only, NO background music.
-          Denser scripts with more facts and numbers. Composition changes every 1.7 s.
-          Hook work: 5 candidates scored per episode; the best hook opens each episode (hookType + hookScore in JSON).
-          Comment prompt experiments (inside the outro): exag-password-supercomputer and whatif-morse-internet.
-          Includes one contact sheet per episode for review.
-          The old release batch-2026-12-19 is left untouched.
-          See src/episodes/batch.json for publish slots."
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-20 (15 episodes)" \
+              --notes "15 episodes in the flat-vector cartoon style: 8 exaggerated, 4 What-if, 3 explainers.
+          65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+40% narrator) + SFX only, NO background music.
+          Denser scripts (~205 words/min), composition change every 1.7 s, solid facts with sources in docs/research-2026-12-20.md.
+          Hook work: 5 candidates scored per episode; best hook opens each episode; 9 hook types across the 15 episodes (hookType + hookScore in JSON).
+          Experiments: caption-style test (no captions on exag-page-3dprinter), visual test (multi-prop compositions on exag-phone-sun).
+          Comment prompts inside the outro: exag-phone-sun, whatif-see-wifi, explainer-gps.
+          New analytics tools: npm run rank (account-average multiples by hook type), npm run plan (weekly content plan), npm run review (profile review).
+          Includes one contact sheet per episode. Old releases are left untouched.
+          See src/episodes/batch.json for ET publish slots."
           fi
           gh release upload "$RELEASE_TAG" videos/*.mp4 sheets/*.jpg --clobber
