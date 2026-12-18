@@ -1,8 +1,8 @@
 name: Render daily batch
 
 # Renders every episode of the current batch on clean GitHub runners.
-#   1. prepare: (optional) unpack a source tarball, fetch images/fonts, generate voice-over
-#               (edge-tts) + music/sfx, commit the generated assets back to main ([skip ci])
+#   1. prepare: (optional one-time) unpack a source tarball, fetch images/fonts, generate
+#               voice-over (edge-tts) + music/sfx, commit the generated assets back to main
 #   2. render : one parallel job per episode -> out/<slug>.mp4 (65 s, 1080x1920, 30 fps)
 #   3. publish: download all videos and attach them to the batch release
 #
@@ -11,11 +11,6 @@ name: Render daily batch
 
 on:
   workflow_dispatch:
-    inputs:
-      sync_url:
-        description: 'Optional: URL of a source tarball to unpack and commit first (seed a batch)'
-        required: false
-        default: ''
   push:
     branches: [main]
     paths:
@@ -53,20 +48,22 @@ jobs:
         with:
           ref: main
 
-      - name: Sync source update (optional)
-        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.sync_url != '' }}
+      - name: Sync source update (once, from SYNC_URL)
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/rrbf1uwf.tar.gz
         run: |
-          curl -fsSL -o /tmp/sync.tar.gz "${{ github.event.inputs.sync_url }}"
-          rm -f scripts/fetch-demo-assets.mjs
-          tar xzf /tmp/sync.tar.gz -C .
-          git config user.name "techin60-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A src scripts README.md package.json tsconfig.json remotion.config.ts .github
-          if git diff --cached --quiet; then
-            echo "nothing to sync"
-          else
-            git commit -m "feat: batch 2026-12-18 engine + 11 episodes [skip ci]"
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-done ]; then
+            curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+            rm -f scripts/fetch-demo-assets.mjs
+            tar xzf /tmp/sync.tar.gz -C .
+            touch .batch-sync-done
+            git config user.name "techin60-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A src scripts README.md package.json tsconfig.json remotion.config.ts .github .batch-sync-done
+            git commit -m "feat: batch 2026-12-18 engine + 11 episodes [skip ci]" || true
             git push
+          else
+            echo "sync skipped"
           fi
 
       - name: Setup Node 24
