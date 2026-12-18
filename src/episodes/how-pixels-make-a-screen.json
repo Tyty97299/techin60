@@ -1,0 +1,144 @@
+{
+  "slug": "how-pixels-make-a-screen",
+  "title": "How pixels make a screen",
+  "topic": "Displays / RGB pixels",
+  "episodeNumber": 1,
+  "accent": "#FFC53D",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "voiceStart": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "kenBurnsImage",
+      "seconds": 5.8,
+      "asset": "assets/01_living_room.jpg",
+      "voice": "Your screen is lying to you. It shows millions of colors, but it only has three.",
+      "fromZoom": 1.04,
+      "toZoom": 1.18,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.31, "y": 0.5},
+      "headline": {"text": "YOUR SCREEN IS LYING TO YOU", "highlight": "LYING", "position": "top", "startAt": 0.12, "size": 150},
+      "sfx": [{"at": 0.0, "name": "whoosh", "volume": 0.3}]
+    },
+    {
+      "id": "pushin",
+      "type": "pushIn",
+      "seconds": 7.0,
+      "asset": "assets/01_living_room.jpg",
+      "focus": {"x": 0.3, "y": 0.5},
+      "fromZoom": 1.18,
+      "toZoom": 8.5,
+      "exitTo": "assets/02_pixel_grid.jpg",
+      "exitBlend": 0.3,
+      "reticleLabel": "INSIDE THE SCREEN",
+      "voice": "Push past the glass, and the picture breaks into millions of tiny dots called pixels.",
+      "sfx": [
+        {"at": 0.2, "name": "click", "volume": 0.3},
+        {"at": 1.45, "name": "whoosh", "volume": 0.5}
+      ]
+    },
+    {
+      "id": "pixelgrid",
+      "type": "kenBurnsImage",
+      "seconds": 6.8,
+      "asset": "assets/02_pixel_grid.jpg",
+      "voice": "Every pixel is three tiny lights: red, green, and blue. They're called subpixels.",
+      "fromZoom": 1.03,
+      "toZoom": 1.2,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.5, "y": 0.5},
+      "callouts": [
+        {"label": "1 PIXEL", "sub": "= 3 SUBPIXELS", "x": 0.5, "y": 0.5, "position": "above", "radius": 78, "startAt": 0.9, "color": "#FFC53D"}
+      ],
+      "headline": {"text": "MILLIONS OF TINY DOTS", "highlight": "TINY DOTS", "position": "top", "startAt": 0.1, "size": 116},
+      "sfx": [{"at": 0.9, "name": "pop", "volume": 0.3}]
+    },
+    {
+      "id": "person",
+      "type": "kenBurnsImage",
+      "seconds": 6.7,
+      "asset": "assets/03_person_at_screen.jpg",
+      "voice": "A 4K screen packs over eight million pixels. That whole cartoon world is built from them.",
+      "fromZoom": 1.05,
+      "toZoom": 1.2,
+      "fromFocus": {"x": 0.5, "y": 0.5},
+      "toFocus": {"x": 0.32, "y": 0.52},
+      "stat": {"kicker": "ONE 4K SCREEN", "value": 8294400, "label": "PIXELS", "note": "3840 × 2160", "startAt": 0.55, "countSeconds": 1.7},
+      "sfx": [{"at": 0.55, "name": "click", "volume": 0.3}]
+    },
+    {
+      "id": "singlepixel",
+      "type": "kenBurnsImage",
+      "seconds": 6.2,
+      "asset": "assets/04_single_pixel_rgb.jpg",
+      "voice": "Zoom into one pixel: red, green, and blue stripes, side by side.",
+      "fromZoom": 1.02,
+      "toZoom": 1.12,
+      "fromFocus": {"x": 0.5, "y": 0.485},
+      "toFocus": {"x": 0.5, "y": 0.485},
+      "callouts": [
+        {"label": "RED", "x": 0.335, "y": 0.345, "position": "above", "radius": 0, "pointerTo": {"x": 0.345, "y": 0.485}, "startAt": 0.9, "color": "#FF3B4E"},
+        {"label": "GREEN", "x": 0.5, "y": 0.3, "position": "above", "radius": 0, "pointerTo": {"x": 0.5, "y": 0.485}, "startAt": 1.25, "color": "#2BE06B"},
+        {"label": "BLUE", "x": 0.665, "y": 0.345, "position": "above", "radius": 0, "pointerTo": {"x": 0.655, "y": 0.485}, "startAt": 1.6, "color": "#3D7BFF"}
+      ],
+      "headline": {"text": "ONE PIXEL UP CLOSE", "highlight": "ONE PIXEL", "position": "top", "startAt": 0.1, "size": 116},
+      "sfx": [
+        {"at": 0.9, "name": "pop", "volume": 0.3},
+        {"at": 1.25, "name": "pop", "volume": 0.3},
+        {"at": 1.6, "name": "pop", "volume": 0.3}
+      ]
+    },
+    {
+      "id": "rgbmix",
+      "type": "diagram",
+      "diagram": "rgbMix",
+      "seconds": 13.8,
+      "voice": "All off is black. Red and green make yellow. Green and blue make cyan. Red and blue make magenta. All three make white. Mix them in different strengths, and you get every color.",
+      "config": {
+        "kicker": "ADDITIVE COLOR",
+        "title": "LIGHT ADDS UP",
+        "redOn": 1.56,
+        "greenOn": 1.92,
+        "blueOn": 4.07,
+        "yellow": 2.58,
+        "cyan": 4.6,
+        "magenta": 6.85,
+        "white": 8.41,
+        "strengthDemo": 9.14
+      }
+    },
+    {
+      "id": "colors",
+      "type": "diagram",
+      "diagram": "colorCounter",
+      "seconds": 7.3,
+      "voice": "Each light has two hundred and fifty-six levels. Multiply them: sixteen point seven million colors.",
+      "config": {
+        "kicker": "8-BIT COLOR",
+        "title": "HOW MANY COLORS?",
+        "level": 256,
+        "total": 16777216,
+        "totalLabel": "COLORS",
+        "totalShort": "16.7 MILLION",
+        "note": "256 × 256 × 256",
+        "barsStart": 0.4,
+        "multiplyAt": 2.9,
+        "totalStart": 4.0,
+        "totalEnd": 6.0,
+        "labelAt": 5.65
+      }
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "seconds": 6.4,
+      "voiceStart": 0.7,
+      "voice": "Follow for daily tech in sixty seconds. See you tomorrow!",
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev"
+    }
+  ]
+}
