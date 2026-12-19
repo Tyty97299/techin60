@@ -43,7 +43,7 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/mrwu4lsj.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/wgqyqxs7.tar.gz
         run: |
           if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1221-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
