@@ -1,3 +1,33 @@
+import exagChargerHydrodam1221Audio from './generated/exag-charger-hydrodam.audio.json';
+import exagChargerHydrodam1221 from './exag-charger-hydrodam.json';
+import exagLaptopJetengine1221Audio from './generated/exag-laptop-jetengine.audio.json';
+import exagLaptopJetengine1221 from './exag-laptop-jetengine.json';
+import exagMovieDialup1221Audio from './generated/exag-movie-dialup.audio.json';
+import exagMovieDialup1221 from './exag-movie-dialup.json';
+import exagLedPowergrid1221Audio from './generated/exag-led-powergrid.audio.json';
+import exagLedPowergrid1221 from './exag-led-powergrid.json';
+import exagPizzaLaser1221Audio from './generated/exag-pizza-laser.audio.json';
+import exagPizzaLaser1221 from './exag-pizza-laser.json';
+import exagEggArcfurnace1221Audio from './generated/exag-egg-arcfurnace.audio.json';
+import exagEggArcfurnace1221 from './exag-egg-arcfurnace.json';
+import exagBackupPunchcards1221Audio from './generated/exag-backup-punchcards.audio.json';
+import exagBackupPunchcards1221 from './exag-backup-punchcards.json';
+import exagSelfieVoyager1221Audio from './generated/exag-selfie-voyager.audio.json';
+import exagSelfieVoyager1221 from './exag-selfie-voyager.json';
+import whatifComputersLight1221Audio from './generated/whatif-computers-light.audio.json';
+import whatifComputersLight1221 from './whatif-computers-light.json';
+import whatifInternetDownYear1221Audio from './generated/whatif-internet-down-year.audio.json';
+import whatifInternetDownYear1221 from './whatif-internet-down-year.json';
+import whatifTasteScreen1221Audio from './generated/whatif-taste-screen.audio.json';
+import whatifTasteScreen1221 from './whatif-taste-screen.json';
+import whatifInternetCurfew1221Audio from './generated/whatif-internet-curfew.audio.json';
+import whatifInternetCurfew1221 from './whatif-internet-curfew.json';
+import explainerNoiseCancel1221Audio from './generated/explainer-noise-cancel.audio.json';
+import explainerNoiseCancel1221 from './explainer-noise-cancel.json';
+import explainerEink1221Audio from './generated/explainer-eink.audio.json';
+import explainerEink1221 from './explainer-eink.json';
+import explainerQrCode1221Audio from './generated/explainer-qr-code.audio.json';
+import explainerQrCode1221 from './explainer-qr-code.json';
 import type {AudioManifest, EpisodeScript} from '../engine/types';
 import pixelsAudio from './generated/how-pixels-make-a-screen.audio.json';
 import pixelsScript from './how-pixels-make-a-screen.json';
@@ -128,6 +158,21 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'explainer-gps': entry(explGps, explGpsAudio),
   'explainer-nfc-tap': entry(explNfc, explNfcAudio),
   'explainer-ssd-fast': entry(explSsd, explSsdAudio),
+  'exag-charger-hydrodam': entry(exagChargerHydrodam1221, exagChargerHydrodam1221Audio),
+  'exag-laptop-jetengine': entry(exagLaptopJetengine1221, exagLaptopJetengine1221Audio),
+  'exag-movie-dialup': entry(exagMovieDialup1221, exagMovieDialup1221Audio),
+  'exag-led-powergrid': entry(exagLedPowergrid1221, exagLedPowergrid1221Audio),
+  'exag-pizza-laser': entry(exagPizzaLaser1221, exagPizzaLaser1221Audio),
+  'exag-egg-arcfurnace': entry(exagEggArcfurnace1221, exagEggArcfurnace1221Audio),
+  'exag-backup-punchcards': entry(exagBackupPunchcards1221, exagBackupPunchcards1221Audio),
+  'exag-selfie-voyager': entry(exagSelfieVoyager1221, exagSelfieVoyager1221Audio),
+  'whatif-computers-light': entry(whatifComputersLight1221, whatifComputersLight1221Audio),
+  'whatif-internet-down-year': entry(whatifInternetDownYear1221, whatifInternetDownYear1221Audio),
+  'whatif-taste-screen': entry(whatifTasteScreen1221, whatifTasteScreen1221Audio),
+  'whatif-internet-curfew': entry(whatifInternetCurfew1221, whatifInternetCurfew1221Audio),
+  'explainer-noise-cancel': entry(explainerNoiseCancel1221, explainerNoiseCancel1221Audio),
+  'explainer-eink': entry(explainerEink1221, explainerEink1221Audio),
+  'explainer-qr-code': entry(explainerQrCode1221, explainerQrCode1221Audio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

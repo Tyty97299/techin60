@@ -1,0 +1,265 @@
+{
+  "slug": "exag-laptop-jetengine",
+  "title": "Cooling One Laptop With a Jet Engine",
+  "topic": "Laptop cooling airflow and heat, compared with a GE90 turbofan",
+  "episodeNumber": 264,
+  "category": "exaggerated",
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "09:04",
+  "accent": "#FF8A3D",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 8.24,
+      "art": "jetlaptop",
+      "variant": "hook",
+      "kicker": "ABSURD PAIRING",
+      "headline": {
+        "text": "A JET ENGINE COOLS A LAPTOP",
+        "highlight": "JET ENGINE",
+        "size": 100
+      },
+      "voice": "A jet engine cools one laptop. The engine moves 1,350 kilograms of air every second. Your laptop fan moves about 10 grams.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "type": "cartoon",
+      "seconds": 10.69,
+      "art": "jetlaptop",
+      "variant": "engine",
+      "kicker": "GE90 FAN",
+      "headline": {
+        "text": "1,350 KG/S",
+        "highlight": "1,350",
+        "size": 100
+      },
+      "voice": "A GE90 jet engine moves 1,350 kilograms of air per second at full power. That is about 1,100 cubic metres every second. Its fan is 3.25 metres wide.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fan",
+      "type": "cartoon",
+      "seconds": 7.92,
+      "art": "jetlaptop",
+      "variant": "fan",
+      "kicker": "LAPTOP FAN",
+      "headline": {
+        "text": "5.5 CFM",
+        "highlight": "5.5 CFM",
+        "size": 100
+      },
+      "voice": "A laptop fan moves about 5.5 cubic feet per minute. That is under 3 litres per second. The jet engine moves over 400,000 times more air.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "type": "cartoon",
+      "seconds": 6.59,
+      "art": "jetlaptop",
+      "variant": "heat",
+      "kicker": "LAPTOP HEAT",
+      "headline": {
+        "text": "60 WATTS",
+        "highlight": "60 WATTS",
+        "size": 100
+      },
+      "voice": "A gaming laptop turns about 60 watts of power into heat. A fan keeps the chip under 100 degrees Celsius. The air leaves warm.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 7.47,
+      "art": "jetlaptop",
+      "variant": "speed",
+      "kicker": "EXHAUST SPEED",
+      "headline": {
+        "text": "270 M/S",
+        "highlight": "270 M/S",
+        "size": 100
+      },
+      "voice": "The engine pushes air out at about 270 metres per second. That is over 970 kilometres per hour. It would blow the laptop off the desk.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "type": "cartoon",
+      "seconds": 7.09,
+      "art": "jetlaptop",
+      "variant": "catch",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "HOT AIR",
+        "highlight": "HOT AIR",
+        "size": 100
+      },
+      "voice": "The engine exhaust is very hot. Blowing hot air onto a chip makes it hotter, not cooler. Cooling needs cool air, not a hurricane.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "type": "cartoon",
+      "seconds": 6.44,
+      "art": "jetlaptop",
+      "variant": "works",
+      "kicker": "WHAT WORKS",
+      "headline": {
+        "text": "3 CFM PER 60 W",
+        "highlight": "3 CFM",
+        "size": 100
+      },
+      "voice": "Laptop makers pair about 3 cubic feet per minute with every 60 watts. That is why fans are small, quiet, and just big enough.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.56,
+      "art": "jetlaptop",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "A BIGGER FAN",
+        "highlight": "BIGGER FAN",
+        "size": 100
+      },
+      "voice": "So a jet engine would cool the laptop, then destroy it. The real fix is a bigger fan or a chip that uses fewer watts. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

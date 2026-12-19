@@ -101,23 +101,24 @@ if (!ranked) {
 const eps = ranked.episodes;
 const avg = ranked.accountAverage;
 const top = eps[0];
-const pct = (v) => `${(v * 100).toFixed(1)}%`;
+const pct = (v) => (typeof v === 'number' && Number.isFinite(v) ? `${(v * 100).toFixed(1)}%` : 'n/a');
 
 const group = (key, label) => {
   const m = new Map();
   for (const r of eps) {
     const k = r[key] || 'unknown';
-    const g = m.get(k) || {key: k, n: 0, views: 0, virality: 0, engagement: 0, comments: 0, watch: 0};
+    const g = m.get(k) || {key: k, n: 0, views: 0, virality: 0, engagement: 0, comments: 0, watch: 0, watchN: 0};
     g.n += 1;
     g.views += r.views;
     g.virality += r.viralityMultiple;
     g.engagement += r.engagement;
     g.comments += r.comments;
-    g.watch += r.watchPct;
+    g.watch += typeof r.watchPct === 'number' ? r.watchPct : 0;
+    g.watchN += typeof r.watchPct === 'number' ? 1 : 0;
     m.set(k, g);
   }
   const rows = [...m.values()]
-    .map((g) => ({...g, avgViews: Math.round(g.views / g.n), avgVirality: Math.round((g.virality / g.n) * 100) / 100, avgEng: g.engagement / g.n, avgComments: g.comments / g.n, avgWatch: g.watch / g.n}))
+    .map((g) => ({...g, avgViews: Math.round(g.views / g.n), avgVirality: Math.round((g.virality / g.n) * 100) / 100, avgEng: g.engagement / g.n, avgComments: g.comments / g.n, avgWatch: g.watchN ? g.watch / g.watchN : null}))
     .sort((a, b) => b.avgVirality - a.avgVirality);
   lines.push(`## ${label}`);
   lines.push('');
@@ -130,12 +131,25 @@ const group = (key, label) => {
 
 lines.push(`## Headline`);
 lines.push('');
-lines.push(`Account average: **${avg.views} views**, **${pct(avg.engagementRate)} engagement**, **${pct(avg.watchPct)} watch-through** across ${eps.length} reels.`);
+lines.push(`Account average: **${avg.views} views**, **${pct(avg.engagementRate)} engagement**, **${avg.watchPct === null ? 'watch-through n/a (not in this metrics pull)' : pct(avg.watchPct) + ' watch-through'}** across ${eps.length} reels.`);
 lines.push('');
 lines.push(`Top reel: **${top.slug}** — ${top.views} views, ${top.viralityMultiple}x account average, hook type **${top.hookType}**.`);
 lines.push('');
 lines.push(`Most reels above account average: ${eps.filter((r) => r.beatsAvg).length}/${eps.length}.`);
 lines.push('');
+const retentionRaw = metricsRaw && !Array.isArray(metricsRaw) ? metricsRaw.retention : null;
+if (retentionRaw) {
+  lines.push(`**Retention:** average watch time is **${retentionRaw.avgWatchSecMin} to ${retentionRaw.avgWatchSecMax} s per view** out of 65 s. That is the main limit right now, not the topic list. Fix the first 3 to 5 seconds first: put the payoff or the absurd image on screen in the first 2 seconds, keep the hook under 12 words, and give every beat something new.`);
+  lines.push('');
+}
+const laneRows = [...new Set(eps.map((r) => r.category || 'unknown'))].map((k) => {
+  const rs = eps.filter((r) => (r.category || 'unknown') === k);
+  return {key: k, n: rs.length, avgViews: Math.round(rs.reduce((s, r) => s + r.views, 0) / rs.length), avgVirality: Math.round((rs.reduce((s, r) => s + r.viralityMultiple, 0) / rs.length) * 100) / 100};
+}).sort((a, b) => b.avgViews - a.avgViews);
+if (laneRows.length > 1 && laneRows[0].avgViews >= 5 * Math.max(1, laneRows[1].avgViews)) {
+  lines.push(`**Lane gap:** ${laneRows[0].key} averages ${laneRows[0].avgViews} views per reel. ${laneRows.slice(1).map((l) => `${l.key} averages ${l.avgViews}`).join('; ')}. Keep the lane mix, but put the strongest ideas and the new retention fixes in the ${laneRows[0].key} lane.`);
+  lines.push('');
+}
 lines.push('## Reel ranking');
 lines.push('');
 lines.push('| Rank | Reel | Hook type | Lane | Virality vs avg | Views | Eng% | Watch% | Comments |');

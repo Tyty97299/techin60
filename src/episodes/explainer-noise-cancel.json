@@ -1,0 +1,270 @@
+{
+  "slug": "explainer-noise-cancel",
+  "title": "Why Can't I Hear My Neighbor's Lawnmower?",
+  "topic": "Active noise cancelling headphones: phase inversion, frequency limits, timing",
+  "episodeNumber": 275,
+  "category": "explainer",
+  "hookStyle": "question",
+  "hookType": "question",
+  "hookScore": 8.5,
+  "experiment": "First-person question hook in the first 2 seconds",
+  "captionStyle": "lowerThird",
+  "publishAt": "20:48",
+  "accent": "#38E1FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.03,
+      "art": "noisecancel",
+      "variant": "hook",
+      "kicker": "MY QUESTION",
+      "headline": {
+        "text": "WHY CAN'T I HEAR IT?",
+        "highlight": "CAN'T HEAR",
+        "size": 100
+      },
+      "voice": "Why can't I hear my neighbor's lawnmower? Because these headphones make a second sound wave. It cancels the first one.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "anti",
+      "type": "cartoon",
+      "seconds": 8.2,
+      "art": "noisecancel",
+      "variant": "anti",
+      "kicker": "ANTI-NOISE",
+      "headline": {
+        "text": "180 DEGREES",
+        "highlight": "180 DEGREES",
+        "size": 100
+      },
+      "voice": "A microphone outside the earcup records the noise. A chip flips the wave upside down. The speaker plays that flipped wave at the same moment.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "type": "cartoon",
+      "seconds": 7.75,
+      "art": "noisecancel",
+      "variant": "cancel",
+      "kicker": "DESTRUCTIVE",
+      "headline": {
+        "text": "PEAK + DIP = 0",
+        "highlight": "ZERO",
+        "size": 100
+      },
+      "voice": "When a peak meets a dip of equal size, they add up to nothing. That is destructive interference. The two waves cancel at your eardrum.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 10.13,
+      "art": "noisecancel",
+      "variant": "speed",
+      "kicker": "WHY IT'S HARD",
+      "headline": {
+        "text": "343 M/S",
+        "highlight": "343 M/S",
+        "size": 100
+      },
+      "voice": "Sound travels at 343 metres per second. A 100 hertz wave is 3.4 metres long. A 10 kilohertz wave is only 3.4 centimetres.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "low",
+      "type": "cartoon",
+      "seconds": 8.32,
+      "art": "noisecancel",
+      "variant": "low",
+      "kicker": "LOW SOUND",
+      "headline": {
+        "text": "UNDER 2 KHZ",
+        "highlight": "UNDER 2 KHZ",
+        "size": 100
+      },
+      "voice": "Noise cancelling works best under about 1 to 2 kilohertz. That covers engine hum, fans, and lawnmowers. It is why planes sound quiet.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "type": "cartoon",
+      "seconds": 6.96,
+      "art": "noisecancel",
+      "variant": "high",
+      "kicker": "HIGH SOUND",
+      "headline": {
+        "text": "PASSIVE SEAL",
+        "highlight": "PASSIVE SEAL",
+        "size": 100
+      },
+      "voice": "High sounds like voices and birds are too fast to cancel. The ear cup blocks them instead. Good noise cancelling headphones use both.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "delay",
+      "type": "cartoon",
+      "seconds": 7.3,
+      "art": "noisecancel",
+      "variant": "delay",
+      "kicker": "THE DELAY",
+      "headline": {
+        "text": "1 MILLISECOND",
+        "highlight": "1 MS",
+        "size": 100
+      },
+      "voice": "The chip has about one millisecond to listen and answer. If the timing is off by a few millimetres, the waves miss each other.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.31,
+      "art": "noisecancel",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "COMMENT NOISE",
+        "highlight": "NOISE",
+        "size": 100
+      },
+      "voice": "So the headphones silence the low hum, not everything. Comment NOISE if you want part 2 on the microphone inside.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60. Comment NOISE if you want part 2.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ],
+      "commentPrompt": {
+        "keyword": "NOISE",
+        "text": "Comment NOISE if you want part 2"
+      }
+    }
+  ],
+  "commentPrompt": true
+}

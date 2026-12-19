@@ -1,0 +1,272 @@
+{
+  "slug": "whatif-internet-down-year",
+  "title": "What If the Internet Stopped for One Year?",
+  "topic": "Internet users, shutdown costs, and what depends on the network",
+  "episodeNumber": 272,
+  "category": "whatIf",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "17:36",
+  "accent": "#38C6FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.94,
+      "art": "downyear",
+      "variant": "hook",
+      "kicker": "WHAT IF",
+      "headline": {
+        "text": "NO INTERNET FOR 1 YEAR",
+        "highlight": "1 YEAR",
+        "size": 100
+      },
+      "voice": "What if the internet stopped for one full year? Six billion people are online. In 2025, shutdowns cost 19.7 billion dollars.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "PEOPLE ONLINE, 2025",
+        "value": 6,
+        "display": "6",
+        "label": "BILLION",
+        "note": "74% of the world"
+      }
+    },
+    {
+      "id": "users",
+      "type": "cartoon",
+      "seconds": 8.07,
+      "art": "downyear",
+      "variant": "users",
+      "kicker": "6 BILLION",
+      "headline": {
+        "text": "74% ONLINE",
+        "highlight": "74%",
+        "size": 100
+      },
+      "voice": "The ITU says about 6 billion people used the internet in 2025. That is 74 percent of the world. Another 2.2 billion people are still offline.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "banner",
+      "type": "cartoon",
+      "seconds": 8.55,
+      "art": "downyear",
+      "variant": "banner",
+      "kicker": "SHUTDOWNS",
+      "headline": {
+        "text": "19.7 BILLION",
+        "highlight": "19.7",
+        "size": 100
+      },
+      "voice": "Internet shutdowns in 2025 cost about 19.7 billion dollars, says Top10VPN. That was 212 outages and 120,000 hours.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "type": "cartoon",
+      "seconds": 7.79,
+      "art": "downyear",
+      "variant": "cost",
+      "kicker": "PER PERSON",
+      "headline": {
+        "text": "86 DOLLARS A DAY",
+        "highlight": "86 DOLLARS",
+        "size": 100
+      },
+      "voice": "A study in the journal ACM JCSS put one extra shutdown day at about 86 dollars per person. Spread over a year, that is a very large number.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "type": "cartoon",
+      "seconds": 6.94,
+      "art": "downyear",
+      "variant": "money",
+      "kicker": "MONEY",
+      "headline": {
+        "text": "4.3 TRILLION A DAY",
+        "highlight": "4.3 TRILLION",
+        "size": 100
+      },
+      "voice": "The US Fedwire system moves about 4.3 trillion dollars a day. Card payments, payroll, and stock trades all need the network.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "type": "cartoon",
+      "seconds": 7.57,
+      "art": "downyear",
+      "variant": "labs",
+      "kicker": "HOSPITALS",
+      "headline": {
+        "text": "150,000 LAB TESTS",
+        "highlight": "150,000",
+        "size": 100
+      },
+      "voice": "A short European outage could delay up to 150,000 lab tests. Emergency calls would fall back to radio. Cash and paper forms would return.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "type": "cartoon",
+      "seconds": 7.34,
+      "art": "downyear",
+      "variant": "cash",
+      "kicker": "WHAT STILL WORKS",
+      "headline": {
+        "text": "CASH + RADIO",
+        "highlight": "CASH",
+        "size": 100
+      },
+      "voice": "Cash still works. Radio and satellite phones still work. Some hospitals have paper backup plans. But most businesses cannot take orders.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 7.8,
+      "art": "downyear",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "WEEKS, NOT A YEAR",
+        "highlight": "WEEKS",
+        "size": 100
+      },
+      "voice": "So one year offline would reset daily life. Most experts plan for days or weeks, not a year. The net is now infrastructure. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

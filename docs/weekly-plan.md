@@ -1,11 +1,33 @@
 # Weekly content plan
 
-Generated: 2026-12-18
+Generated: 2026-12-19
+Source of metrics: TikTok @tylian.dev via Zernio, synced 2026-12-19 10:49 UTC (11 videos).
 Plan week starting: 2026-12-21
 
-Data source: analytics/metrics.json has **no usable rows yet**, so this plan is built from the hook rubric (docs/hooks.md), analytics/hook-scores.jsonl and the 2026-12-20 batch mix. Re-run `npm run plan` after metrics are pulled to bias the hook mix toward the best-performing types.
+Data source: analytics/metrics.json (11 reels) + analytics/hook-scores.jsonl.
 
-Hook formulas available: 12. Best-scoring logged hooks so far: number-shock (8.3), absurd-pairing (8.3), absurd-pairing (8.3), comparison (8.3), warning (8.3).
+## What the ranked data says
+
+| Rank | Reel | Hook type | Virality vs account avg |
+|---|---|---|---|
+| 1 | exag-lightning-phone | absurd-pairing | 2.74x |
+| 2 | exag-nuclear-earbuds | absurd-pairing | 1.78x |
+| 3 | exag-cheap-charger | pov | 1.77x |
+| 4 | exag-liquid-nitrogen-soda | absurd-pairing | 1.75x |
+| 5 | exag-hurricane-hands | absurd-pairing | 1.59x |
+
+Prioritise these hook types: absurd-pairing, pov.
+
+| Lane | Reels | Avg views |
+|---|---|---|
+| exaggerated | 6 | 83 |
+| whatIf | 3 | 0 |
+| explainer | 2 | 0 |
+
+Retention: average watch time is **3.5 to 9 s per view** out of 65 s. The first 3 to 5 seconds and retention are the weak point, not the topic list. Every episode this week must show the payoff or the absurd image in the first 2 seconds, keep the hook under 12 words, and change something on screen every beat. Push this hardest in the exaggerated lane.
+
+Lane gap: exaggerated is the only lane getting views right now. Keep the 8/4/3 mix, but put the strongest topics, the sharpest hooks and the new retention fixes in the exaggerated slots.
+
 
 ## Rules for every video
 
@@ -22,141 +44,141 @@ Hook formulas available: 12. Best-scoring logged hooks so far: number-shock (8.3
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Charging Your Phone With the Entire Sun (`exag-phone-sun`) | bold-claim | Hook formula variation |
-| 09:04 | exaggerated | Keeping One Can Cold With a Data Center (`exag-fridge-datacenter`) | question | Caption-style test (no captions) |
-| 10:08 | exaggerated | Sending One Text Message by Freight Train (`exag-text-train`) | warning | Comment prompt A/B |
-| 11:12 | exaggerated | Printing One Page of Text With a 3D Printer (`exag-page-3dprinter`) | secret | - |
-| 12:16 | exaggerated | Making Toast With a Volcano (`exag-toast-volcano`) | bold-claim | - |
-| 13:20 | exaggerated | Pumping a Bike Tire With a Rocket Engine (`exag-bike-rocket`) | question | - |
-| 14:24 | exaggerated | Running Your Phone Flashlight on a Fusion Reactor (`exag-flashlight-fusion`) | warning | - |
-| 15:28 | exaggerated | Protecting Your Phone With a Car Airbag (`exag-airbag-phone`) | secret | - |
-| 16:32 | whatIf | What If Batteries Never Ran Out? (`whatif-infinite-battery`) | bold-claim | - |
-| 17:36 | whatIf | What If You Could See Wi-Fi Signals? (`whatif-see-wifi`) | question | - |
-| 18:40 | whatIf | What If Screens Floated in the Air? (`whatif-hologram-screens`) | warning | - |
-| 19:44 | whatIf | What If Computers Got Tired Like People? (`whatif-tired-computers`) | secret | - |
-| 20:48 | explainer | How Your Phone Knows Where You Are (`explainer-gps`) | bold-claim | - |
-| 21:52 | explainer | How Tap-to-Pay Works (`explainer-nfc-tap`) | question | - |
-| 22:56 | explainer | Why an SSD Feels Instant (`explainer-ssd-fast`) | warning | - |
+| 08:00 | exaggerated | Charging Your Phone With Hoover Dam (`exag-charger-hydrodam`) | number-shock | End on a comment prompt instead of the facts recap |
+| 09:04 | exaggerated | Cooling One Laptop With a Jet Engine (`exag-laptop-jetengine`) | absurd-pairing | - |
+| 10:08 | exaggerated | Downloading One Movie on a 1998 Dial-Up Modem (`exag-movie-dialup`) | comparison | Comment prompt A/B |
+| 11:12 | exaggerated | Switching Off One LED With the Whole US Power Grid (`exag-led-powergrid`) | absurd-pairing | - |
+| 12:16 | exaggerated | Slicing a Pizza With a 6 kW Laser Cutter (`exag-pizza-laser`) | bold-claim | Zero-word visual cold open: 2 seconds of image and SFX only, then the voice starts |
+| 13:20 | exaggerated | Boiling an Egg in an Electric Arc Furnace (`exag-egg-arcfurnace`) | warning | - |
+| 14:24 | exaggerated | Backing Up Your Phone on Punch Cards (`exag-backup-punchcards`) | number-shock | - |
+| 15:28 | exaggerated | Sending One Selfie to Voyager 1 (`exag-selfie-voyager`) | bold-claim | - |
+| 16:32 | whatIf | What If Computers Ran on Light Instead of Electricity? (`whatif-computers-light`) | what-if | - |
+| 17:36 | whatIf | What If the Internet Stopped for One Year? (`whatif-internet-down-year`) | what-if | - |
+| 18:40 | whatIf | What If You Could Taste Food Through Your Phone? (`whatif-taste-screen`) | direct-address | Comment prompt: Comment TASTE if you would try a virtual dinner |
+| 19:44 | whatIf | What If the Internet Shut Off Every Night? (`whatif-internet-curfew`) | what-if | - |
+| 20:48 | explainer | Why Can't I Hear My Neighbor's Lawnmower? (`explainer-noise-cancel`) | question | First-person question hook in the first 2 seconds |
+| 21:52 | explainer | Why an E-Reader Holds a Page With Zero Power (`explainer-eink`) | secret | - |
+| 22:56 | explainer | Why a QR Code Still Scans When It Is Damaged (`explainer-qr-code`) | myth-bust | - |
 
 ### Tuesday 2026-12-22
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Printing one page with a 3D printer (`exag-page-3dprinter-d2`) | contradiction | Hook formula variation |
-| 09:04 | exaggerated | Making toast with a volcano (`exag-toast-volcano-d2`) | challenge | Caption-style test (no captions) |
-| 10:08 | exaggerated | Pumping a bike tire with a rocket engine (`exag-bike-rocket-d2`) | insider | Comment prompt A/B |
-| 11:12 | exaggerated | Running a flashlight on a fusion reactor (`exag-flashlight-fusion-d2`) | absurd-pairing | - |
-| 12:16 | exaggerated | Protecting a phone with a car airbag (`exag-airbag-phone-d2`) | contradiction | - |
-| 13:20 | exaggerated | Taking an elevator to space on a cable (`exag-elevator-orbit-d2`) | challenge | - |
-| 14:24 | exaggerated | Cooling a laptop with an avalanche (`exag-fan-avalanche-d2`) | insider | - |
-| 15:28 | exaggerated | Sending an email by carrier pigeon (`exag-email-carrier-pigeon-d2`) | absurd-pairing | - |
-| 16:32 | whatIf | What if your phone had unlimited storage? (`whatif-memory-unlimited-d2`) | contradiction | - |
-| 17:36 | whatIf | What if every click was instant? (`whatif-zero-latency-d2`) | challenge | - |
-| 18:40 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d2`) | insider | - |
-| 19:44 | whatIf | What if batteries never ran out? (`whatif-infinite-battery-d2`) | absurd-pairing | - |
-| 20:48 | explainer | How a touchscreen feels your finger (`explainer-screen-touch-d2`) | contradiction | - |
-| 21:52 | explainer | How fast charging works (`explainer-battery-charge-d2`) | challenge | - |
-| 22:56 | explainer | What the padlock in your browser means (`explainer-https-lock-d2`) | insider | - |
+| 08:00 | exaggerated | Switching off one LED with the US grid (`exag-led-powergrid-d2`) | comparison | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Slicing a pizza with a 6 kW laser (`exag-pizza-laser-d2`) | what-if | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Boiling an egg in an arc furnace (`exag-egg-arcfurnace-d2`) | direct-address | Comment prompt A/B |
+| 11:12 | exaggerated | Backing up a phone on punch cards (`exag-backup-punchcards-d2`) | pov | - |
+| 12:16 | exaggerated | Sending one selfie to Voyager 1 (`exag-selfie-voyager-d2`) | question | - |
+| 13:20 | exaggerated | Testing one umbrella in a wind tunnel (`exag-umbrella-windtunnel-d2`) | warning | - |
+| 14:24 | exaggerated | Brewing one coffee with a geothermal plant (`exag-coffee-geothermal-d2`) | secret | - |
+| 15:28 | exaggerated | Locking one door with a castle gate (`exag-smartlock-castle-d2`) | absurd-pairing | - |
+| 16:32 | whatIf | What if you could see your data? (`whatif-data-visible-d2`) | number-shock | - |
+| 17:36 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d2`) | contradiction | - |
+| 18:40 | whatIf | What if every click was instant? (`whatif-zero-latency-d2`) | challenge | - |
+| 19:44 | whatIf | What if computers ran on light? (`whatif-computers-light-d2`) | insider | - |
+| 20:48 | explainer | What the padlock in your browser means (`explainer-https-lock-d2`) | bold-claim | - |
+| 21:52 | explainer | How face unlock maps your face (`explainer-face-id-d2`) | comparison | - |
+| 22:56 | explainer | How fast charging works (`explainer-fast-charge-d2`) | what-if | - |
 
 ### Wednesday 2026-12-23
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Running a flashlight on a fusion reactor (`exag-flashlight-fusion-d3`) | direct-address | Hook formula variation |
-| 09:04 | exaggerated | Protecting a phone with a car airbag (`exag-airbag-phone-d3`) | number-shock | Caption-style test (no captions) |
-| 10:08 | exaggerated | Taking an elevator to space on a cable (`exag-elevator-orbit-d3`) | comparison | Comment prompt A/B |
-| 11:12 | exaggerated | Cooling a laptop with an avalanche (`exag-fan-avalanche-d3`) | what-if | - |
-| 12:16 | exaggerated | Sending an email by carrier pigeon (`exag-email-carrier-pigeon-d3`) | direct-address | - |
-| 13:20 | exaggerated | Printing one document on a paper mill (`exag-printer-forest-d3`) | number-shock | - |
-| 14:24 | exaggerated | Charging a phone with the entire Sun (`exag-phone-sun-d3`) | comparison | - |
-| 15:28 | exaggerated | Keeping one can cold with a data center (`exag-fridge-datacenter-d3`) | what-if | - |
-| 16:32 | whatIf | What if batteries never ran out? (`whatif-infinite-battery-d3`) | direct-address | - |
-| 17:36 | whatIf | What if you could see Wi-Fi? (`whatif-see-wifi-d3`) | number-shock | - |
-| 18:40 | whatIf | What if screens floated in the air? (`whatif-hologram-screens-d3`) | comparison | - |
-| 19:44 | whatIf | What if computers got tired? (`whatif-tired-computers-d3`) | what-if | - |
-| 20:48 | explainer | How face unlock maps your face (`explainer-face-id-d3`) | direct-address | - |
-| 21:52 | explainer | How your phone knows where you are (`explainer-gps-d3`) | number-shock | - |
-| 22:56 | explainer | How tap-to-pay works (`explainer-nfc-tap-d3`) | comparison | - |
+| 08:00 | exaggerated | Backing up a phone on punch cards (`exag-backup-punchcards-d3`) | secret | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Sending one selfie to Voyager 1 (`exag-selfie-voyager-d3`) | absurd-pairing | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Testing one umbrella in a wind tunnel (`exag-umbrella-windtunnel-d3`) | number-shock | Comment prompt A/B |
+| 11:12 | exaggerated | Brewing one coffee with a geothermal plant (`exag-coffee-geothermal-d3`) | contradiction | - |
+| 12:16 | exaggerated | Locking one door with a castle gate (`exag-smartlock-castle-d3`) | challenge | - |
+| 13:20 | exaggerated | Testing headphones in a particle lab (`exag-headphones-particle-d3`) | insider | - |
+| 14:24 | exaggerated | Charging a phone with Hoover Dam (`exag-charger-hydrodam-d3`) | bold-claim | - |
+| 15:28 | exaggerated | Cooling one laptop with a jet engine (`exag-laptop-jetengine-d3`) | comparison | - |
+| 16:32 | whatIf | What if computers ran on light? (`whatif-computers-light-d3`) | what-if | - |
+| 17:36 | whatIf | What if the internet stopped for a year? (`whatif-internet-down-year-d3`) | direct-address | - |
+| 18:40 | whatIf | What if you could taste through your phone? (`whatif-taste-screen-d3`) | pov | - |
+| 19:44 | whatIf | What if the internet shut off at night? (`whatif-internet-curfew-d3`) | question | - |
+| 20:48 | explainer | How your phone knows where you are (`explainer-gps-d3`) | warning | - |
+| 21:52 | explainer | Why noise-cancelling headphones work (`explainer-noise-cancel-d3`) | secret | - |
+| 22:56 | explainer | Why an e-reader holds a page with zero power (`explainer-eink-d3`) | absurd-pairing | - |
 
 ### Thursday 2026-12-24
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Cooling a laptop with an avalanche (`exag-fan-avalanche-d4`) | question | Hook formula variation |
-| 09:04 | exaggerated | Sending an email by carrier pigeon (`exag-email-carrier-pigeon-d4`) | warning | Caption-style test (no captions) |
-| 10:08 | exaggerated | Printing one document on a paper mill (`exag-printer-forest-d4`) | secret | Comment prompt A/B |
-| 11:12 | exaggerated | Charging a phone with the entire Sun (`exag-phone-sun-d4`) | bold-claim | - |
-| 12:16 | exaggerated | Keeping one can cold with a data center (`exag-fridge-datacenter-d4`) | question | - |
-| 13:20 | exaggerated | Sending one text by freight train (`exag-text-train-d4`) | warning | - |
-| 14:24 | exaggerated | Printing one page with a 3D printer (`exag-page-3dprinter-d4`) | secret | - |
-| 15:28 | exaggerated | Making toast with a volcano (`exag-toast-volcano-d4`) | bold-claim | - |
-| 16:32 | whatIf | What if computers got tired? (`whatif-tired-computers-d4`) | question | - |
-| 17:36 | whatIf | What if the internet never slept? (`whatif-no-sleep-d4`) | warning | - |
-| 18:40 | whatIf | What if your phone had unlimited storage? (`whatif-memory-unlimited-d4`) | secret | - |
-| 19:44 | whatIf | What if every click was instant? (`whatif-zero-latency-d4`) | bold-claim | - |
-| 20:48 | explainer | Why an SSD feels instant (`explainer-ssd-fast-d4`) | question | - |
-| 21:52 | explainer | How Bluetooth pairing works (`explainer-bluetooth-pair-d4`) | warning | - |
-| 22:56 | explainer | How a touchscreen feels your finger (`explainer-screen-touch-d4`) | secret | - |
+| 08:00 | exaggerated | Brewing one coffee with a geothermal plant (`exag-coffee-geothermal-d4`) | bold-claim | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Locking one door with a castle gate (`exag-smartlock-castle-d4`) | comparison | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Testing headphones in a particle lab (`exag-headphones-particle-d4`) | what-if | Comment prompt A/B |
+| 11:12 | exaggerated | Charging a phone with Hoover Dam (`exag-charger-hydrodam-d4`) | direct-address | - |
+| 12:16 | exaggerated | Cooling one laptop with a jet engine (`exag-laptop-jetengine-d4`) | pov | - |
+| 13:20 | exaggerated | Downloading one movie on a 1998 modem (`exag-movie-dialup-d4`) | question | - |
+| 14:24 | exaggerated | Switching off one LED with the US grid (`exag-led-powergrid-d4`) | warning | - |
+| 15:28 | exaggerated | Slicing a pizza with a 6 kW laser (`exag-pizza-laser-d4`) | secret | - |
+| 16:32 | whatIf | What if the internet shut off at night? (`whatif-internet-curfew-d4`) | absurd-pairing | - |
+| 17:36 | whatIf | What if every battery shared one grid? (`whatif-batteries-shared-d4`) | number-shock | - |
+| 18:40 | whatIf | What if you could see your data? (`whatif-data-visible-d4`) | contradiction | - |
+| 19:44 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d4`) | challenge | - |
+| 20:48 | explainer | Why a QR code still scans when damaged (`explainer-qr-code-d4`) | insider | - |
+| 21:52 | explainer | How Bluetooth pairing works (`explainer-bluetooth-pair-d4`) | bold-claim | - |
+| 22:56 | explainer | What the padlock in your browser means (`explainer-https-lock-d4`) | comparison | - |
 
 ### Friday 2026-12-25
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Charging a phone with the entire Sun (`exag-phone-sun-d5`) | challenge | Hook formula variation |
-| 09:04 | exaggerated | Keeping one can cold with a data center (`exag-fridge-datacenter-d5`) | insider | Caption-style test (no captions) |
-| 10:08 | exaggerated | Sending one text by freight train (`exag-text-train-d5`) | absurd-pairing | Comment prompt A/B |
-| 11:12 | exaggerated | Printing one page with a 3D printer (`exag-page-3dprinter-d5`) | contradiction | - |
-| 12:16 | exaggerated | Making toast with a volcano (`exag-toast-volcano-d5`) | challenge | - |
-| 13:20 | exaggerated | Pumping a bike tire with a rocket engine (`exag-bike-rocket-d5`) | insider | - |
-| 14:24 | exaggerated | Running a flashlight on a fusion reactor (`exag-flashlight-fusion-d5`) | absurd-pairing | - |
-| 15:28 | exaggerated | Protecting a phone with a car airbag (`exag-airbag-phone-d5`) | contradiction | - |
-| 16:32 | whatIf | What if every click was instant? (`whatif-zero-latency-d5`) | challenge | - |
-| 17:36 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d5`) | insider | - |
-| 18:40 | whatIf | What if batteries never ran out? (`whatif-infinite-battery-d5`) | absurd-pairing | - |
-| 19:44 | whatIf | What if you could see Wi-Fi? (`whatif-see-wifi-d5`) | contradiction | - |
-| 20:48 | explainer | How fast charging works (`explainer-battery-charge-d5`) | challenge | - |
-| 21:52 | explainer | What the padlock in your browser means (`explainer-https-lock-d5`) | insider | - |
-| 22:56 | explainer | How face unlock maps your face (`explainer-face-id-d5`) | absurd-pairing | - |
+| 08:00 | exaggerated | Charging a phone with Hoover Dam (`exag-charger-hydrodam-d5`) | warning | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Cooling one laptop with a jet engine (`exag-laptop-jetengine-d5`) | secret | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Downloading one movie on a 1998 modem (`exag-movie-dialup-d5`) | absurd-pairing | Comment prompt A/B |
+| 11:12 | exaggerated | Switching off one LED with the US grid (`exag-led-powergrid-d5`) | number-shock | - |
+| 12:16 | exaggerated | Slicing a pizza with a 6 kW laser (`exag-pizza-laser-d5`) | contradiction | - |
+| 13:20 | exaggerated | Boiling an egg in an arc furnace (`exag-egg-arcfurnace-d5`) | challenge | - |
+| 14:24 | exaggerated | Backing up a phone on punch cards (`exag-backup-punchcards-d5`) | insider | - |
+| 15:28 | exaggerated | Sending one selfie to Voyager 1 (`exag-selfie-voyager-d5`) | bold-claim | - |
+| 16:32 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d5`) | comparison | - |
+| 17:36 | whatIf | What if every click was instant? (`whatif-zero-latency-d5`) | what-if | - |
+| 18:40 | whatIf | What if computers ran on light? (`whatif-computers-light-d5`) | direct-address | - |
+| 19:44 | whatIf | What if the internet stopped for a year? (`whatif-internet-down-year-d5`) | pov | - |
+| 20:48 | explainer | How face unlock maps your face (`explainer-face-id-d5`) | question | - |
+| 21:52 | explainer | How fast charging works (`explainer-fast-charge-d5`) | warning | - |
+| 22:56 | explainer | How your phone knows where you are (`explainer-gps-d5`) | secret | - |
 
 ### Saturday 2026-12-26
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Printing one page with a 3D printer (`exag-page-3dprinter-d6`) | number-shock | Hook formula variation |
-| 09:04 | exaggerated | Making toast with a volcano (`exag-toast-volcano-d6`) | comparison | Caption-style test (no captions) |
-| 10:08 | exaggerated | Pumping a bike tire with a rocket engine (`exag-bike-rocket-d6`) | what-if | Comment prompt A/B |
-| 11:12 | exaggerated | Running a flashlight on a fusion reactor (`exag-flashlight-fusion-d6`) | direct-address | - |
-| 12:16 | exaggerated | Protecting a phone with a car airbag (`exag-airbag-phone-d6`) | number-shock | - |
-| 13:20 | exaggerated | Taking an elevator to space on a cable (`exag-elevator-orbit-d6`) | comparison | - |
-| 14:24 | exaggerated | Cooling a laptop with an avalanche (`exag-fan-avalanche-d6`) | what-if | - |
-| 15:28 | exaggerated | Sending an email by carrier pigeon (`exag-email-carrier-pigeon-d6`) | direct-address | - |
-| 16:32 | whatIf | What if you could see Wi-Fi? (`whatif-see-wifi-d6`) | number-shock | - |
-| 17:36 | whatIf | What if screens floated in the air? (`whatif-hologram-screens-d6`) | comparison | - |
-| 18:40 | whatIf | What if computers got tired? (`whatif-tired-computers-d6`) | what-if | - |
-| 19:44 | whatIf | What if the internet never slept? (`whatif-no-sleep-d6`) | direct-address | - |
-| 20:48 | explainer | How your phone knows where you are (`explainer-gps-d6`) | number-shock | - |
-| 21:52 | explainer | How tap-to-pay works (`explainer-nfc-tap-d6`) | comparison | - |
-| 22:56 | explainer | Why an SSD feels instant (`explainer-ssd-fast-d6`) | what-if | - |
+| 08:00 | exaggerated | Switching off one LED with the US grid (`exag-led-powergrid-d6`) | insider | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Slicing a pizza with a 6 kW laser (`exag-pizza-laser-d6`) | bold-claim | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Boiling an egg in an arc furnace (`exag-egg-arcfurnace-d6`) | comparison | Comment prompt A/B |
+| 11:12 | exaggerated | Backing up a phone on punch cards (`exag-backup-punchcards-d6`) | what-if | - |
+| 12:16 | exaggerated | Sending one selfie to Voyager 1 (`exag-selfie-voyager-d6`) | direct-address | - |
+| 13:20 | exaggerated | Testing one umbrella in a wind tunnel (`exag-umbrella-windtunnel-d6`) | pov | - |
+| 14:24 | exaggerated | Brewing one coffee with a geothermal plant (`exag-coffee-geothermal-d6`) | question | - |
+| 15:28 | exaggerated | Locking one door with a castle gate (`exag-smartlock-castle-d6`) | warning | - |
+| 16:32 | whatIf | What if the internet stopped for a year? (`whatif-internet-down-year-d6`) | secret | - |
+| 17:36 | whatIf | What if you could taste through your phone? (`whatif-taste-screen-d6`) | absurd-pairing | - |
+| 18:40 | whatIf | What if the internet shut off at night? (`whatif-internet-curfew-d6`) | number-shock | - |
+| 19:44 | whatIf | What if every battery shared one grid? (`whatif-batteries-shared-d6`) | contradiction | - |
+| 20:48 | explainer | Why noise-cancelling headphones work (`explainer-noise-cancel-d6`) | challenge | - |
+| 21:52 | explainer | Why an e-reader holds a page with zero power (`explainer-eink-d6`) | insider | - |
+| 22:56 | explainer | Why a QR code still scans when damaged (`explainer-qr-code-d6`) | bold-claim | - |
 
 ### Sunday 2026-12-27
 
 | ET slot | Lane | Topic | Hook formula | Experiment |
 |---|---|---|---|---|
-| 08:00 | exaggerated | Running a flashlight on a fusion reactor (`exag-flashlight-fusion-d7`) | warning | Hook formula variation |
-| 09:04 | exaggerated | Protecting a phone with a car airbag (`exag-airbag-phone-d7`) | secret | Caption-style test (no captions) |
-| 10:08 | exaggerated | Taking an elevator to space on a cable (`exag-elevator-orbit-d7`) | bold-claim | Comment prompt A/B |
-| 11:12 | exaggerated | Cooling a laptop with an avalanche (`exag-fan-avalanche-d7`) | question | - |
-| 12:16 | exaggerated | Sending an email by carrier pigeon (`exag-email-carrier-pigeon-d7`) | warning | - |
-| 13:20 | exaggerated | Printing one document on a paper mill (`exag-printer-forest-d7`) | secret | - |
-| 14:24 | exaggerated | Charging a phone with the entire Sun (`exag-phone-sun-d7`) | bold-claim | - |
-| 15:28 | exaggerated | Keeping one can cold with a data center (`exag-fridge-datacenter-d7`) | question | - |
-| 16:32 | whatIf | What if the internet never slept? (`whatif-no-sleep-d7`) | warning | - |
-| 17:36 | whatIf | What if your phone had unlimited storage? (`whatif-memory-unlimited-d7`) | secret | - |
-| 18:40 | whatIf | What if every click was instant? (`whatif-zero-latency-d7`) | bold-claim | - |
-| 19:44 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d7`) | question | - |
-| 20:48 | explainer | How Bluetooth pairing works (`explainer-bluetooth-pair-d7`) | warning | - |
-| 21:52 | explainer | How a touchscreen feels your finger (`explainer-screen-touch-d7`) | secret | - |
-| 22:56 | explainer | How fast charging works (`explainer-battery-charge-d7`) | bold-claim | - |
+| 08:00 | exaggerated | Backing up a phone on punch cards (`exag-backup-punchcards-d7`) | question | Zero-word visual cold open (2 s image + SFX only) |
+| 09:04 | exaggerated | Sending one selfie to Voyager 1 (`exag-selfie-voyager-d7`) | warning | End on a comment prompt instead of the facts recap |
+| 10:08 | exaggerated | Testing one umbrella in a wind tunnel (`exag-umbrella-windtunnel-d7`) | secret | Comment prompt A/B |
+| 11:12 | exaggerated | Brewing one coffee with a geothermal plant (`exag-coffee-geothermal-d7`) | absurd-pairing | - |
+| 12:16 | exaggerated | Locking one door with a castle gate (`exag-smartlock-castle-d7`) | number-shock | - |
+| 13:20 | exaggerated | Testing headphones in a particle lab (`exag-headphones-particle-d7`) | contradiction | - |
+| 14:24 | exaggerated | Charging a phone with Hoover Dam (`exag-charger-hydrodam-d7`) | challenge | - |
+| 15:28 | exaggerated | Cooling one laptop with a jet engine (`exag-laptop-jetengine-d7`) | insider | - |
+| 16:32 | whatIf | What if every battery shared one grid? (`whatif-batteries-shared-d7`) | bold-claim | - |
+| 17:36 | whatIf | What if you could see your data? (`whatif-data-visible-d7`) | comparison | - |
+| 18:40 | whatIf | What if passwords disappeared? (`whatif-passwords-gone-d7`) | what-if | - |
+| 19:44 | whatIf | What if every click was instant? (`whatif-zero-latency-d7`) | direct-address | - |
+| 20:48 | explainer | How Bluetooth pairing works (`explainer-bluetooth-pair-d7`) | pov | - |
+| 21:52 | explainer | What the padlock in your browser means (`explainer-https-lock-d7`) | question | - |
+| 22:56 | explainer | How face unlock maps your face (`explainer-face-id-d7`) | warning | - |
 
 ## How to use this plan
 

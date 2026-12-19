@@ -68,9 +68,9 @@ const enriched = rows.map((r) => {
   const engagement = views > 0 ? (likes + comments + shares) / views : 0;
   const watchPct = num(r.avgWatchPct) > 0
     ? num(r.avgWatchPct)
-    : num(r.durationSec) > 0
+    : num(r.durationSec) > 0 && num(r.watchTimeSec) > 0
       ? num(r.watchTimeSec) / num(r.durationSec)
-      : 0;
+      : null;
   const hookType = r.hookType || meta.hookType || r.hookStyle || meta.hookStyle || 'unknown';
   return {
     ...r,
@@ -90,19 +90,20 @@ const enriched = rows.map((r) => {
 const avg = (key) => enriched.reduce((s, r) => s + r[key], 0) / enriched.length;
 const avgViews = avg('views') || 1;
 const avgEng = avg('engagement') || 1;
-const avgWatch = avg('watchPct') || 1;
+const watchRows = enriched.filter((r) => typeof r.watchPct === 'number');
+const avgWatch = watchRows.length ? watchRows.reduce((s, r) => s + r.watchPct, 0) / watchRows.length : null;
 
 const scored = enriched
   .map((r) => {
     const viewsMultiple = r.views / avgViews;
     const engagementMultiple = r.engagement / avgEng;
-    const watchMultiple = r.watchPct / avgWatch;
+    const watchMultiple = avgWatch && typeof r.watchPct === 'number' ? r.watchPct / avgWatch : null;
     const viralityMultiple = 0.7 * viewsMultiple + 0.3 * engagementMultiple;
     return {
       ...r,
       viewsMultiple: Math.round(viewsMultiple * 100) / 100,
       engagementMultiple: Math.round(engagementMultiple * 100) / 100,
-      watchMultiple: Math.round(watchMultiple * 100) / 100,
+      watchMultiple: watchMultiple === null ? null : Math.round(watchMultiple * 100) / 100,
       viralityMultiple: Math.round(viralityMultiple * 100) / 100,
       beatsAvg: viralityMultiple >= 1,
     };
@@ -114,10 +115,10 @@ if (jsonOut) {
   process.exit(0);
 }
 
-const pct = (v) => `${(v * 100).toFixed(1)}%`;
+const pct = (v) => (typeof v === 'number' && Number.isFinite(v) ? `${(v * 100).toFixed(1)}%` : 'n/a');
 const x = (v) => `${v.toFixed(2)}x`;
 console.log(`Ranked ${scored.length} episode(s) from ${path.relative(process.cwd(), metricsPath)}`);
-console.log(`Account average: ${Math.round(avgViews)} views, ${pct(avgEng)} engagement, ${pct(avgWatch)} watch-through\n`);
+console.log(`Account average: ${Math.round(avgViews)} views, ${pct(avgEng)} engagement, ${avgWatch === null ? 'watch-through n/a (not in metrics)' : pct(avgWatch) + ' watch-through'}\n`);
 console.log('rank  virality  views x  eng x   views    eng%   watch%  comments  hookType          category      slug');
 scored.forEach((r, i) => {
   console.log(
@@ -154,6 +155,21 @@ console.log('\nBy posting time (average multiple of account average):');
 for (const g of group('publishAt')) console.log(`  ${g.key.padEnd(18)} n=${g.n}  ${x(g.avgViralityMultiple)}  avg views ${g.avgViews}`);
 console.log('\nBy captions (average multiple of account average):');
 for (const g of group('captionStyle')) console.log(`  ${g.key.padEnd(18)} n=${g.n}  ${x(g.avgViralityMultiple)}  avg views ${g.avgViews}`);
+if (Array.isArray(rows.retention)) {
+  console.log(`\nRetention note: ${rows.retention}`);
+}
+const retentionMeta = (() => {
+  try {
+    const raw = JSON.parse(fs.readFileSync(metricsPath, 'utf8'));
+    return raw && !Array.isArray(raw) ? raw.retention : null;
+  } catch {
+    return null;
+  }
+})();
+if (retentionMeta) {
+  const r = retentionMeta;
+  console.log(`\nRetention: account average watch time is ${r.avgWatchSecMin ?? '?'} to ${r.avgWatchSecMax ?? '?'} s per view. ${r.note || ''}`.trim());
+}
 
 const top = scored[0];
 const topHook = group('hookType')[0];

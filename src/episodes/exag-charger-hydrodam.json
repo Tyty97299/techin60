@@ -1,0 +1,277 @@
+{
+  "slug": "exag-charger-hydrodam",
+  "title": "Charging Your Phone With Hoover Dam",
+  "topic": "Hoover Dam capacity, flow, and phone battery limits",
+  "episodeNumber": 263,
+  "category": "exaggerated",
+  "hookStyle": "number-shock",
+  "hookType": "number-shock",
+  "hookScore": 8.5,
+  "experiment": "End on a comment prompt instead of the facts recap",
+  "captionStyle": "lowerThird",
+  "publishAt": "08:00",
+  "accent": "#38C6FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 5.77,
+      "art": "hydrodam",
+      "variant": "hook",
+      "kicker": "NUMBER SHOCK",
+      "headline": {
+        "text": "104 MILLION CHARGERS",
+        "highlight": "104 MILLION",
+        "size": 100
+      },
+      "voice": "Hoover Dam could run 104 million phone chargers. Your phone needs one. How fast does it charge?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "HOOVER DAM CAPACITY",
+        "value": 2080,
+        "display": "2,080",
+        "label": "MEGAWATTS",
+        "note": "17 main turbines"
+      }
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 8.24,
+      "art": "hydrodam",
+      "variant": "math",
+      "kicker": "DO THE MATH",
+      "headline": {
+        "text": "2,080 MEGAWATTS",
+        "highlight": "2,080",
+        "size": 100
+      },
+      "voice": "Hoover Dam has 2,080 megawatts of capacity. A phone charger draws about 20 watts. Divide it: 104 million chargers at once.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "type": "cartoon",
+      "seconds": 7.88,
+      "art": "hydrodam",
+      "variant": "flow",
+      "kicker": "WATER FLOW",
+      "headline": {
+        "text": "900 M3 PER SECOND",
+        "highlight": "900 M3",
+        "size": 100
+      },
+      "voice": "Water spins 17 turbines inside the dam. About 900 cubic metres of water pass through every second. Gravity does the work.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "type": "cartoon",
+      "seconds": 8.13,
+      "art": "hydrodam",
+      "variant": "battery",
+      "kicker": "PHONE BATTERY",
+      "headline": {
+        "text": "14 WATT HOURS",
+        "highlight": "14 WATT HOURS",
+        "size": 100
+      },
+      "voice": "A phone battery holds about 14 watt hours. At 20 watts, a full charge takes under an hour. One dam could fill 104 million phones.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "limit",
+      "type": "cartoon",
+      "seconds": 8.37,
+      "art": "hydrodam",
+      "variant": "limit",
+      "kicker": "THE LIMIT",
+      "headline": {
+        "text": "HEAT, NOT POWER",
+        "highlight": "HEAT",
+        "size": 100
+      },
+      "voice": "More power does not mean a faster full charge. The battery and the charger set the speed. Extra energy becomes heat, and heat ages the cells.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "homes",
+      "type": "cartoon",
+      "seconds": 9.29,
+      "art": "hydrodam",
+      "variant": "homes",
+      "kicker": "OUTPUT",
+      "headline": {
+        "text": "500,000 HOMES",
+        "highlight": "500,000 HOMES",
+        "size": 100
+      },
+      "voice": "In practice Hoover Dam sends power to over 500,000 homes. Its output changes with the lake level. In 2025 it made about 2.74 terawatt hours.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 7.1,
+      "art": "hydrodam",
+      "variant": "grid",
+      "kicker": "AVERAGE YEAR",
+      "headline": {
+        "text": "4 TERAWATT HOURS",
+        "highlight": "4 TERAWATT",
+        "size": 100
+      },
+      "voice": "On average it makes about 4 terawatt hours a year. That is 285 billion phone charges. Your one phone is a rounding error.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.22,
+      "art": "hydrodam",
+      "variant": "deadpan",
+      "kicker": "COMMENT DAM",
+      "headline": {
+        "text": "CHARGE IT?",
+        "highlight": "CHARGE",
+        "size": 100
+      },
+      "voice": "So yes, Hoover Dam could charge your phone, very fast. Comment DAM if you want the math on one full day of the dam.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60. Comment DAM for more dam math.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ],
+      "commentPrompt": {
+        "keyword": "DAM",
+        "text": "Comment DAM for more dam math"
+      }
+    }
+  ],
+  "commentPrompt": true
+}

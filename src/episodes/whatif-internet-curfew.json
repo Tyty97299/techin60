@@ -1,0 +1,265 @@
+{
+  "slug": "whatif-internet-curfew",
+  "title": "What If the Internet Shut Off Every Night?",
+  "topic": "Nightly internet use, sleep research, and who works at night",
+  "episodeNumber": 274,
+  "category": "whatIf",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "19:44",
+  "accent": "#7C6BFF",
+  "accent2": "#38C6FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.92,
+      "art": "curfew",
+      "variant": "hook",
+      "kicker": "WHAT IF",
+      "headline": {
+        "text": "OFF AT 10 P.M.",
+        "highlight": "10 P.M.",
+        "size": 100
+      },
+      "voice": "What if the internet turned off every night at ten? The peak hour is 9 p.m. Half of US adults use a screen in bed every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "peak",
+      "type": "cartoon",
+      "seconds": 9.25,
+      "art": "curfew",
+      "variant": "peak",
+      "kicker": "PEAK HOUR",
+      "headline": {
+        "text": "21:00",
+        "highlight": "21:00",
+        "size": 100
+      },
+      "voice": "In Japan, the busiest internet hour is 9 to 10 p.m. About 40 percent of people are online then. Teens peak at 10 p.m. with 55 percent.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "type": "cartoon",
+      "seconds": 9.19,
+      "art": "curfew",
+      "variant": "sleep",
+      "kicker": "SLEEP",
+      "headline": {
+        "text": "7.78 FEWER MINUTES",
+        "highlight": "7.78",
+        "size": 100
+      },
+      "voice": "A 2025 JAMA study found daily screen use in the hour before bed meant 7.78 fewer minutes of sleep. Bedtimes moved 19 minutes later.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "beds",
+      "type": "cartoon",
+      "seconds": 7.86,
+      "art": "curfew",
+      "variant": "beds",
+      "kicker": "BEDTIME",
+      "headline": {
+        "text": "50% SCREEN IN BED",
+        "highlight": "50%",
+        "size": 100
+      },
+      "voice": "Half of US adults say they use a screen in bed every day. About 38 percent say bedtime scrolling makes their sleep worse.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "breaks",
+      "type": "cartoon",
+      "seconds": 6.69,
+      "art": "curfew",
+      "variant": "breaks",
+      "kicker": "WHAT BREAKS",
+      "headline": {
+        "text": "NIGHT SHIFTS",
+        "highlight": "NIGHT SHIFTS",
+        "size": 100
+      },
+      "voice": "Hospitals, factories, and delivery vans work at night. Emergency calls need the network. A curfew would hit them first.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "korea",
+      "type": "cartoon",
+      "seconds": 8.43,
+      "art": "curfew",
+      "variant": "korea",
+      "kicker": "KOREA TEST",
+      "headline": {
+        "text": "1.5 EXTRA MINUTES",
+        "highlight": "1.5 MINUTES",
+        "size": 100
+      },
+      "voice": "South Korea tried a late-night game curfew for kids in 2011. A study found 1.5 extra minutes of sleep. Not a big change.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "type": "cartoon",
+      "seconds": 7.04,
+      "art": "curfew",
+      "variant": "fix",
+      "kicker": "BETTER FIX",
+      "headline": {
+        "text": "ONE ROUTER TIMER",
+        "highlight": "ROUTER",
+        "size": 100
+      },
+      "voice": "You do not need a national shutdown. A router timer does the same job for one home. The internet itself does not need a bedtime.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.62,
+      "art": "curfew",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "BEDTIME MODE",
+        "highlight": "BEDTIME MODE",
+        "size": 100
+      },
+      "voice": "So a night curfew would help a little and hurt a lot. Try bedtime mode instead. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

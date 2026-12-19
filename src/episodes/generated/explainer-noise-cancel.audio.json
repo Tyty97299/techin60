@@ -1,0 +1,1039 @@
+{
+  "slug": "explainer-noise-cancel",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/explainer-noise-cancel/hook.mp3",
+      "voice": "Why can't I hear my neighbor's lawnmower? Because these headphones make a second sound wave. It cancels the first one.",
+      "duration": 4.632,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.069,
+          "end": 0.147
+        },
+        {
+          "text": "can't",
+          "start": 0.155,
+          "end": 0.267
+        },
+        {
+          "text": "I",
+          "start": 0.267,
+          "end": 0.31
+        },
+        {
+          "text": "hear",
+          "start": 0.31,
+          "end": 0.44
+        },
+        {
+          "text": "my",
+          "start": 0.448,
+          "end": 0.517
+        },
+        {
+          "text": "neighbor's",
+          "start": 0.517,
+          "end": 0.741
+        },
+        {
+          "text": "lawnmower?",
+          "start": 0.75,
+          "end": 1.19
+        },
+        {
+          "text": "Because",
+          "start": 1.466,
+          "end": 1.681
+        },
+        {
+          "text": "these",
+          "start": 1.681,
+          "end": 1.802
+        },
+        {
+          "text": "headphones",
+          "start": 1.802,
+          "end": 2.147
+        },
+        {
+          "text": "make",
+          "start": 2.155,
+          "end": 2.293
+        },
+        {
+          "text": "a",
+          "start": 2.302,
+          "end": 2.336
+        },
+        {
+          "text": "second",
+          "start": 2.345,
+          "end": 2.664
+        },
+        {
+          "text": "sound",
+          "start": 2.664,
+          "end": 2.871
+        },
+        {
+          "text": "wave.",
+          "start": 2.871,
+          "end": 3.147
+        },
+        {
+          "text": "It",
+          "start": 3.414,
+          "end": 3.474
+        },
+        {
+          "text": "cancels",
+          "start": 3.483,
+          "end": 3.81
+        },
+        {
+          "text": "the",
+          "start": 3.819,
+          "end": 3.879
+        },
+        {
+          "text": "first",
+          "start": 3.879,
+          "end": 4.155
+        },
+        {
+          "text": "one.",
+          "start": 4.164,
+          "end": 4.362
+        }
+      ]
+    },
+    "anti": {
+      "audio": "audio/explainer-noise-cancel/anti.mp3",
+      "voice": "A microphone outside the earcup records the noise. A chip flips the wave upside down. The speaker plays that flipped wave at the same moment.",
+      "duration": 6.36,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.06,
+          "end": 0.095
+        },
+        {
+          "text": "microphone",
+          "start": 0.095,
+          "end": 0.526
+        },
+        {
+          "text": "outside",
+          "start": 0.603,
+          "end": 1.0
+        },
+        {
+          "text": "the",
+          "start": 1.0,
+          "end": 1.034
+        },
+        {
+          "text": "earcup",
+          "start": 1.034,
+          "end": 1.44
+        },
+        {
+          "text": "records",
+          "start": 1.517,
+          "end": 1.75
+        },
+        {
+          "text": "the",
+          "start": 1.759,
+          "end": 1.802
+        },
+        {
+          "text": "noise.",
+          "start": 1.802,
+          "end": 2.198
+        },
+        {
+          "text": "A",
+          "start": 2.483,
+          "end": 2.517
+        },
+        {
+          "text": "chip",
+          "start": 2.526,
+          "end": 2.69
+        },
+        {
+          "text": "flips",
+          "start": 2.69,
+          "end": 3.0
+        },
+        {
+          "text": "the",
+          "start": 3.0,
+          "end": 3.069
+        },
+        {
+          "text": "wave",
+          "start": 3.078,
+          "end": 3.345
+        },
+        {
+          "text": "upside",
+          "start": 3.353,
+          "end": 3.647
+        },
+        {
+          "text": "down.",
+          "start": 3.647,
+          "end": 3.862
+        },
+        {
+          "text": "The",
+          "start": 4.147,
+          "end": 4.19
+        },
+        {
+          "text": "speaker",
+          "start": 4.19,
+          "end": 4.431
+        },
+        {
+          "text": "plays",
+          "start": 4.431,
+          "end": 4.655
+        },
+        {
+          "text": "that",
+          "start": 4.664,
+          "end": 4.75
+        },
+        {
+          "text": "flipped",
+          "start": 4.759,
+          "end": 5.069
+        },
+        {
+          "text": "wave",
+          "start": 5.069,
+          "end": 5.397
+        },
+        {
+          "text": "at",
+          "start": 5.474,
+          "end": 5.534
+        },
+        {
+          "text": "the",
+          "start": 5.535,
+          "end": 5.586
+        },
+        {
+          "text": "same",
+          "start": 5.595,
+          "end": 5.81
+        },
+        {
+          "text": "moment.",
+          "start": 5.81,
+          "end": 6.095
+        }
+      ]
+    },
+    "cancel": {
+      "audio": "audio/explainer-noise-cancel/cancel.mp3",
+      "voice": "When a peak meets a dip of equal size, they add up to nothing. That is destructive interference. The two waves cancel at your eardrum.",
+      "duration": 6.0,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "When",
+          "start": 0.069,
+          "end": 0.121
+        },
+        {
+          "text": "a",
+          "start": 0.121,
+          "end": 0.172
+        },
+        {
+          "text": "peak",
+          "start": 0.172,
+          "end": 0.388
+        },
+        {
+          "text": "meets",
+          "start": 0.388,
+          "end": 0.595
+        },
+        {
+          "text": "a",
+          "start": 0.647,
+          "end": 0.707
+        },
+        {
+          "text": "dip",
+          "start": 0.793,
+          "end": 0.957
+        },
+        {
+          "text": "of",
+          "start": 1.0,
+          "end": 1.112
+        },
+        {
+          "text": "equal",
+          "start": 1.216,
+          "end": 1.422
+        },
+        {
+          "text": "size,",
+          "start": 1.422,
+          "end": 1.888
+        },
+        {
+          "text": "they",
+          "start": 2.06,
+          "end": 2.198
+        },
+        {
+          "text": "add",
+          "start": 2.259,
+          "end": 2.379
+        },
+        {
+          "text": "up",
+          "start": 2.379,
+          "end": 2.483
+        },
+        {
+          "text": "to",
+          "start": 2.491,
+          "end": 2.569
+        },
+        {
+          "text": "nothing.",
+          "start": 2.578,
+          "end": 2.922
+        },
+        {
+          "text": "That",
+          "start": 3.19,
+          "end": 3.267
+        },
+        {
+          "text": "is",
+          "start": 3.267,
+          "end": 3.336
+        },
+        {
+          "text": "destructive",
+          "start": 3.345,
+          "end": 3.776
+        },
+        {
+          "text": "interference.",
+          "start": 3.784,
+          "end": 4.379
+        },
+        {
+          "text": "The",
+          "start": 4.664,
+          "end": 4.707
+        },
+        {
+          "text": "two",
+          "start": 4.715,
+          "end": 4.845
+        },
+        {
+          "text": "waves",
+          "start": 4.845,
+          "end": 5.026
+        },
+        {
+          "text": "cancel",
+          "start": 5.035,
+          "end": 5.31
+        },
+        {
+          "text": "at",
+          "start": 5.31,
+          "end": 5.353
+        },
+        {
+          "text": "your",
+          "start": 5.362,
+          "end": 5.44
+        },
+        {
+          "text": "eardrum.",
+          "start": 5.44,
+          "end": 5.733
+        }
+      ]
+    },
+    "speed": {
+      "audio": "audio/explainer-noise-cancel/speed.mp3",
+      "voice": "Sound travels at 343 metres per second. A 100 hertz wave is 3.4 metres long. A 10 kilohertz wave is only 3.4 centimetres.",
+      "duration": 7.896,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Sound",
+          "start": 0.069,
+          "end": 0.267
+        },
+        {
+          "text": "travels",
+          "start": 0.267,
+          "end": 0.595
+        },
+        {
+          "text": "at",
+          "start": 0.603,
+          "end": 0.655
+        },
+        {
+          "text": "343",
+          "start": 0.664,
+          "end": 1.509
+        },
+        {
+          "text": "metres",
+          "start": 1.509,
+          "end": 1.819
+        },
+        {
+          "text": "per",
+          "start": 1.828,
+          "end": 1.94
+        },
+        {
+          "text": "second.",
+          "start": 1.948,
+          "end": 2.293
+        },
+        {
+          "text": "A",
+          "start": 2.578,
+          "end": 2.621
+        },
+        {
+          "text": "100",
+          "start": 2.621,
+          "end": 2.836
+        },
+        {
+          "text": "hertz",
+          "start": 2.836,
+          "end": 3.0
+        },
+        {
+          "text": "wave",
+          "start": 3.0,
+          "end": 3.31
+        },
+        {
+          "text": "is",
+          "start": 3.474,
+          "end": 3.578
+        },
+        {
+          "text": "3.4",
+          "start": 3.586,
+          "end": 4.259
+        },
+        {
+          "text": "metres",
+          "start": 4.259,
+          "end": 4.466
+        },
+        {
+          "text": "long.",
+          "start": 4.474,
+          "end": 4.707
+        },
+        {
+          "text": "A",
+          "start": 4.974,
+          "end": 5.009
+        },
+        {
+          "text": "10",
+          "start": 5.009,
+          "end": 5.215
+        },
+        {
+          "text": "kilohertz",
+          "start": 5.215,
+          "end": 5.526
+        },
+        {
+          "text": "wave",
+          "start": 5.526,
+          "end": 5.845
+        },
+        {
+          "text": "is",
+          "start": 6.026,
+          "end": 6.181
+        },
+        {
+          "text": "only",
+          "start": 6.19,
+          "end": 6.431
+        },
+        {
+          "text": "3.4",
+          "start": 6.431,
+          "end": 7.155
+        },
+        {
+          "text": "centimetres.",
+          "start": 7.155,
+          "end": 7.638
+        }
+      ]
+    },
+    "low": {
+      "audio": "audio/explainer-noise-cancel/low.mp3",
+      "voice": "Noise cancelling works best under about 1 to 2 kilohertz. That covers engine hum, fans, and lawnmowers. It is why planes sound quiet.",
+      "duration": 6.456,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Noise",
+          "start": 0.069,
+          "end": 0.259
+        },
+        {
+          "text": "cancelling",
+          "start": 0.267,
+          "end": 0.578
+        },
+        {
+          "text": "works",
+          "start": 0.578,
+          "end": 0.784
+        },
+        {
+          "text": "best",
+          "start": 0.793,
+          "end": 1.034
+        },
+        {
+          "text": "under",
+          "start": 1.095,
+          "end": 1.25
+        },
+        {
+          "text": "about",
+          "start": 1.259,
+          "end": 1.44
+        },
+        {
+          "text": "1",
+          "start": 1.44,
+          "end": 1.629
+        },
+        {
+          "text": "to",
+          "start": 1.629,
+          "end": 1.681
+        },
+        {
+          "text": "2",
+          "start": 1.69,
+          "end": 1.862
+        },
+        {
+          "text": "kilohertz.",
+          "start": 1.871,
+          "end": 2.362
+        },
+        {
+          "text": "That",
+          "start": 2.638,
+          "end": 2.741
+        },
+        {
+          "text": "covers",
+          "start": 2.75,
+          "end": 3.034
+        },
+        {
+          "text": "engine",
+          "start": 3.043,
+          "end": 3.224
+        },
+        {
+          "text": "hum,",
+          "start": 3.224,
+          "end": 3.483
+        },
+        {
+          "text": "fans,",
+          "start": 3.784,
+          "end": 4.224
+        },
+        {
+          "text": "and",
+          "start": 4.259,
+          "end": 4.371
+        },
+        {
+          "text": "lawnmowers.",
+          "start": 4.379,
+          "end": 4.897
+        },
+        {
+          "text": "It",
+          "start": 5.172,
+          "end": 5.215
+        },
+        {
+          "text": "is",
+          "start": 5.224,
+          "end": 5.284
+        },
+        {
+          "text": "why",
+          "start": 5.293,
+          "end": 5.414
+        },
+        {
+          "text": "planes",
+          "start": 5.414,
+          "end": 5.681
+        },
+        {
+          "text": "sound",
+          "start": 5.69,
+          "end": 5.871
+        },
+        {
+          "text": "quiet.",
+          "start": 5.871,
+          "end": 6.198
+        }
+      ]
+    },
+    "high": {
+      "audio": "audio/explainer-noise-cancel/high.mp3",
+      "voice": "High sounds like voices and birds are too fast to cancel. The ear cup blocks them instead. Good noise cancelling headphones use both.",
+      "duration": 5.376,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "High",
+          "start": 0.078,
+          "end": 0.147
+        },
+        {
+          "text": "sounds",
+          "start": 0.147,
+          "end": 0.293
+        },
+        {
+          "text": "like",
+          "start": 0.293,
+          "end": 0.362
+        },
+        {
+          "text": "voices",
+          "start": 0.362,
+          "end": 0.707
+        },
+        {
+          "text": "and",
+          "start": 0.707,
+          "end": 0.767
+        },
+        {
+          "text": "birds",
+          "start": 0.767,
+          "end": 1.043
+        },
+        {
+          "text": "are",
+          "start": 1.043,
+          "end": 1.172
+        },
+        {
+          "text": "too",
+          "start": 1.181,
+          "end": 1.405
+        },
+        {
+          "text": "fast",
+          "start": 1.405,
+          "end": 1.681
+        },
+        {
+          "text": "to",
+          "start": 1.681,
+          "end": 1.715
+        },
+        {
+          "text": "cancel.",
+          "start": 1.716,
+          "end": 2.069
+        },
+        {
+          "text": "The",
+          "start": 2.345,
+          "end": 2.371
+        },
+        {
+          "text": "ear",
+          "start": 2.371,
+          "end": 2.483
+        },
+        {
+          "text": "cup",
+          "start": 2.483,
+          "end": 2.638
+        },
+        {
+          "text": "blocks",
+          "start": 2.638,
+          "end": 2.871
+        },
+        {
+          "text": "them",
+          "start": 2.879,
+          "end": 2.957
+        },
+        {
+          "text": "instead.",
+          "start": 2.957,
+          "end": 3.293
+        },
+        {
+          "text": "Good",
+          "start": 3.569,
+          "end": 3.672
+        },
+        {
+          "text": "noise",
+          "start": 3.681,
+          "end": 3.853
+        },
+        {
+          "text": "cancelling",
+          "start": 3.853,
+          "end": 4.181
+        },
+        {
+          "text": "headphones",
+          "start": 4.181,
+          "end": 4.621
+        },
+        {
+          "text": "use",
+          "start": 4.621,
+          "end": 4.759
+        },
+        {
+          "text": "both.",
+          "start": 4.767,
+          "end": 5.121
+        }
+      ]
+    },
+    "delay": {
+      "audio": "audio/explainer-noise-cancel/delay.mp3",
+      "voice": "The chip has about one millisecond to listen and answer. If the timing is off by a few millimetres, the waves miss each other.",
+      "duration": 5.64,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.078,
+          "end": 0.112
+        },
+        {
+          "text": "chip",
+          "start": 0.112,
+          "end": 0.267
+        },
+        {
+          "text": "has",
+          "start": 0.267,
+          "end": 0.397
+        },
+        {
+          "text": "about",
+          "start": 0.397,
+          "end": 0.638
+        },
+        {
+          "text": "one",
+          "start": 0.638,
+          "end": 0.888
+        },
+        {
+          "text": "millisecond",
+          "start": 0.897,
+          "end": 1.31
+        },
+        {
+          "text": "to",
+          "start": 1.319,
+          "end": 1.388
+        },
+        {
+          "text": "listen",
+          "start": 1.397,
+          "end": 1.741
+        },
+        {
+          "text": "and",
+          "start": 1.819,
+          "end": 1.922
+        },
+        {
+          "text": "answer.",
+          "start": 1.931,
+          "end": 2.293
+        },
+        {
+          "text": "If",
+          "start": 2.56,
+          "end": 2.621
+        },
+        {
+          "text": "the",
+          "start": 2.621,
+          "end": 2.672
+        },
+        {
+          "text": "timing",
+          "start": 2.672,
+          "end": 2.948
+        },
+        {
+          "text": "is",
+          "start": 2.948,
+          "end": 3.034
+        },
+        {
+          "text": "off",
+          "start": 3.034,
+          "end": 3.293
+        },
+        {
+          "text": "by",
+          "start": 3.302,
+          "end": 3.414
+        },
+        {
+          "text": "a",
+          "start": 3.414,
+          "end": 3.448
+        },
+        {
+          "text": "few",
+          "start": 3.448,
+          "end": 3.698
+        },
+        {
+          "text": "millimetres,",
+          "start": 3.698,
+          "end": 4.267
+        },
+        {
+          "text": "the",
+          "start": 4.414,
+          "end": 4.5
+        },
+        {
+          "text": "waves",
+          "start": 4.5,
+          "end": 4.81
+        },
+        {
+          "text": "miss",
+          "start": 4.81,
+          "end": 5.0
+        },
+        {
+          "text": "each",
+          "start": 5.009,
+          "end": 5.129
+        },
+        {
+          "text": "other.",
+          "start": 5.129,
+          "end": 5.379
+        }
+      ]
+    },
+    "deadpan": {
+      "audio": "audio/explainer-noise-cancel/deadpan.mp3",
+      "voice": "So the headphones silence the low hum, not everything. Comment NOISE if you want part 2 on the microphone inside.",
+      "duration": 4.848,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.069,
+          "end": 0.138
+        },
+        {
+          "text": "the",
+          "start": 0.138,
+          "end": 0.19
+        },
+        {
+          "text": "headphones",
+          "start": 0.198,
+          "end": 0.578
+        },
+        {
+          "text": "silence",
+          "start": 0.586,
+          "end": 0.957
+        },
+        {
+          "text": "the",
+          "start": 0.957,
+          "end": 1.026
+        },
+        {
+          "text": "low",
+          "start": 1.026,
+          "end": 1.216
+        },
+        {
+          "text": "hum,",
+          "start": 1.224,
+          "end": 1.466
+        },
+        {
+          "text": "not",
+          "start": 1.741,
+          "end": 1.879
+        },
+        {
+          "text": "everything.",
+          "start": 1.888,
+          "end": 2.276
+        },
+        {
+          "text": "Comment",
+          "start": 2.552,
+          "end": 2.828
+        },
+        {
+          "text": "NOISE",
+          "start": 2.828,
+          "end": 3.06
+        },
+        {
+          "text": "if",
+          "start": 3.06,
+          "end": 3.121
+        },
+        {
+          "text": "you",
+          "start": 3.121,
+          "end": 3.164
+        },
+        {
+          "text": "want",
+          "start": 3.164,
+          "end": 3.267
+        },
+        {
+          "text": "part 2",
+          "start": 3.276,
+          "end": 3.664
+        },
+        {
+          "text": "on",
+          "start": 3.707,
+          "end": 3.776
+        },
+        {
+          "text": "the",
+          "start": 3.776,
+          "end": 3.81
+        },
+        {
+          "text": "microphone",
+          "start": 3.81,
+          "end": 4.233
+        },
+        {
+          "text": "inside.",
+          "start": 4.241,
+          "end": 4.586
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/explainer-noise-cancel/endcard.mp3",
+      "voice": "Follow Tech in 60. Comment NOISE if you want part 2.",
+      "duration": 2.544,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.112,
+          "end": 0.276
+        },
+        {
+          "text": "Tech",
+          "start": 0.276,
+          "end": 0.466
+        },
+        {
+          "text": "in",
+          "start": 0.466,
+          "end": 0.526
+        },
+        {
+          "text": "60.",
+          "start": 0.526,
+          "end": 0.931
+        },
+        {
+          "text": "Comment",
+          "start": 1.216,
+          "end": 1.44
+        },
+        {
+          "text": "NOISE",
+          "start": 1.448,
+          "end": 1.681
+        },
+        {
+          "text": "if",
+          "start": 1.681,
+          "end": 1.741
+        },
+        {
+          "text": "you",
+          "start": 1.741,
+          "end": 1.793
+        },
+        {
+          "text": "want",
+          "start": 1.793,
+          "end": 1.897
+        },
+        {
+          "text": "part 2",
+          "start": 1.897,
+          "end": 2.276
+        }
+      ]
+    }
+  }
+}

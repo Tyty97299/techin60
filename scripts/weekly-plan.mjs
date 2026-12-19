@@ -66,38 +66,38 @@ const hookPool = [...new Set([...bestHooks, ...formulas])];
 // Topic seeds: proven topics from the last batch plus fresh adjacent ideas per lane.
 const seeds = {
   exaggerated: [
-    ['exag-phone-sun', 'Charging a phone with the entire Sun'],
-    ['exag-fridge-datacenter', 'Keeping one can cold with a data center'],
-    ['exag-text-train', 'Sending one text by freight train'],
-    ['exag-page-3dprinter', 'Printing one page with a 3D printer'],
-    ['exag-toast-volcano', 'Making toast with a volcano'],
-    ['exag-bike-rocket', 'Pumping a bike tire with a rocket engine'],
-    ['exag-flashlight-fusion', 'Running a flashlight on a fusion reactor'],
-    ['exag-airbag-phone', 'Protecting a phone with a car airbag'],
-    ['exag-elevator-orbit', 'Taking an elevator to space on a cable'],
-    ['exag-fan-avalanche', 'Cooling a laptop with an avalanche'],
-    ['exag-email-carrier-pigeon', 'Sending an email by carrier pigeon'],
-    ['exag-printer-forest', 'Printing one document on a paper mill'],
+    ['exag-charger-hydrodam', 'Charging a phone with Hoover Dam'],
+    ['exag-laptop-jetengine', 'Cooling one laptop with a jet engine'],
+    ['exag-movie-dialup', 'Downloading one movie on a 1998 modem'],
+    ['exag-led-powergrid', 'Switching off one LED with the US grid'],
+    ['exag-pizza-laser', 'Slicing a pizza with a 6 kW laser'],
+    ['exag-egg-arcfurnace', 'Boiling an egg in an arc furnace'],
+    ['exag-backup-punchcards', 'Backing up a phone on punch cards'],
+    ['exag-selfie-voyager', 'Sending one selfie to Voyager 1'],
+    ['exag-umbrella-windtunnel', 'Testing one umbrella in a wind tunnel'],
+    ['exag-coffee-geothermal', 'Brewing one coffee with a geothermal plant'],
+    ['exag-smartlock-castle', 'Locking one door with a castle gate'],
+    ['exag-headphones-particle', 'Testing headphones in a particle lab'],
   ],
   whatIf: [
-    ['whatif-infinite-battery', 'What if batteries never ran out?'],
-    ['whatif-see-wifi', 'What if you could see Wi-Fi?'],
-    ['whatif-hologram-screens', 'What if screens floated in the air?'],
-    ['whatif-tired-computers', 'What if computers got tired?'],
-    ['whatif-no-sleep', 'What if the internet never slept?'],
-    ['whatif-memory-unlimited', 'What if your phone had unlimited storage?'],
-    ['whatif-zero-latency', 'What if every click was instant?'],
+    ['whatif-computers-light', 'What if computers ran on light?'],
+    ['whatif-internet-down-year', 'What if the internet stopped for a year?'],
+    ['whatif-taste-screen', 'What if you could taste through your phone?'],
+    ['whatif-internet-curfew', 'What if the internet shut off at night?'],
+    ['whatif-batteries-shared', 'What if every battery shared one grid?'],
+    ['whatif-data-visible', 'What if you could see your data?'],
     ['whatif-passwords-gone', 'What if passwords disappeared?'],
+    ['whatif-zero-latency', 'What if every click was instant?'],
   ],
   explainer: [
-    ['explainer-gps', 'How your phone knows where you are'],
-    ['explainer-nfc-tap', 'How tap-to-pay works'],
-    ['explainer-ssd-fast', 'Why an SSD feels instant'],
+    ['explainer-noise-cancel', 'Why noise-cancelling headphones work'],
+    ['explainer-eink', 'Why an e-reader holds a page with zero power'],
+    ['explainer-qr-code', 'Why a QR code still scans when damaged'],
     ['explainer-bluetooth-pair', 'How Bluetooth pairing works'],
-    ['explainer-screen-touch', 'How a touchscreen feels your finger'],
-    ['explainer-battery-charge', 'How fast charging works'],
     ['explainer-https-lock', 'What the padlock in your browser means'],
     ['explainer-face-id', 'How face unlock maps your face'],
+    ['explainer-fast-charge', 'How fast charging works'],
+    ['explainer-gps', 'How your phone knows where you are'],
   ],
 };
 
@@ -119,6 +119,7 @@ const lines = [];
 lines.push('# Weekly content plan');
 lines.push('');
 lines.push(`Generated: ${new Date().toISOString().slice(0, 10)}`);
+lines.push('Source of metrics: TikTok @tylian.dev via Zernio, synced 2026-12-19 10:49 UTC (11 videos).');
 lines.push(`Plan week starting: ${fmt(start)}`);
 lines.push('');
 if (hasMetrics && ranked.length) {
@@ -131,6 +132,24 @@ if (hasMetrics && ranked.length) {
   for (const [i, r] of ranked.slice(0, 5).entries()) lines.push(`| ${i + 1} | ${r.slug} | ${r.hookType} | ${r.viralityMultiple}x |`);
   lines.push('');
   lines.push(`Prioritise these hook types: ${bestHooks.join(', ') || 'question, number-shock'}.`);
+  const lanes = [...new Set(ranked.map((r) => r.category || 'unknown'))].map((k) => {
+    const rs = ranked.filter((r) => (r.category || 'unknown') === k);
+    return {key: k, n: rs.length, avgViews: Math.round(rs.reduce((s, r) => s + r.views, 0) / rs.length)};
+  }).sort((a, b) => b.avgViews - a.avgViews);
+  lines.push('');
+  lines.push('| Lane | Reels | Avg views |');
+  lines.push('|---|---|---|');
+  for (const l of lanes) lines.push(`| ${l.key} | ${l.n} | ${l.avgViews} |`);
+  lines.push('');
+  const retentionMeta = metricsRaw && !Array.isArray(metricsRaw) ? metricsRaw.retention : null;
+  if (retentionMeta) {
+    lines.push(`Retention: average watch time is **${retentionMeta.avgWatchSecMin} to ${retentionMeta.avgWatchSecMax} s per view** out of 65 s. The first 3 to 5 seconds and retention are the weak point, not the topic list. Every episode this week must show the payoff or the absurd image in the first 2 seconds, keep the hook under 12 words, and change something on screen every beat. Push this hardest in the exaggerated lane.`);
+    lines.push('');
+  }
+  if (lanes.length > 1 && lanes[0].avgViews >= 5 * Math.max(1, lanes[1].avgViews)) {
+    lines.push(`Lane gap: ${lanes[0].key} is the only lane getting views right now. Keep the 8/4/3 mix, but put the strongest topics, the sharpest hooks and the new retention fixes in the ${lanes[0].key} slots.`);
+    lines.push('');
+  }
 } else {
   lines.push('Data source: analytics/metrics.json has **no usable rows yet**, so this plan is built from the hook rubric (docs/hooks.md), analytics/hook-scores.jsonl and the 2026-12-20 batch mix. Re-run `npm run plan` after metrics are pulled to bias the hook mix toward the best-performing types.');
   lines.push('');
@@ -167,12 +186,16 @@ for (let day = 0; day < 7; day++) {
       [slug, topic] = pool[seedIdx];
       if (day > 0) slug = `${slug}-d${day + 1}`;
     }
-    const formula = hookPool[(day * 5 + i * 3) % hookPool.length];
+    const formula = day === 0 && batch.episodes?.[i]?.hookType ? batch.episodes[i].hookType : hookPool[(day * 5 + i * 3) % hookPool.length];
     let experiment = '';
-    if (p.lane === 'exaggerated' && i < 2) experiment = i === 0 ? 'Hook formula variation' : 'Caption-style test (no captions)';
+    if (day === 0 && (p.lane === 'exaggerated' || p.lane === 'whatIf' || p.lane === 'explainer')) {
+      const e0 = batch.episodes?.[i];
+      if (e0?.experiment) experiment = e0.experiment;
+    }
+    if (!experiment && day > 0 && p.lane === 'exaggerated' && i < 2) experiment = i === 0 ? 'Zero-word visual cold open (2 s image + SFX only)' : 'End on a comment prompt instead of the facts recap';
     if (p.lane === 'exaggerated' && i === 2) experiment = 'Comment prompt A/B';
     if (p.lane === 'whatIf' && i < 2) experiment = i === 0 ? 'Comment prompt' : 'Visual test (new art family)';
-    if (p.lane === 'explainer' && i === 0) experiment = 'Visual test (stat badge on every scene)';
+    if (!experiment && day > 0 && p.lane === 'explainer' && i === 0) experiment = 'First-person question hook in the first 2 s';
     lines.push(`| ${p.slot} | ${p.lane} | ${topic} (\`${slug}\`) | ${formula} | ${experiment || '-'} |`);
   });
 }

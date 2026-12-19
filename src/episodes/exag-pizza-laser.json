@@ -1,0 +1,275 @@
+{
+  "slug": "exag-pizza-laser",
+  "title": "Slicing a Pizza With a 6 kW Laser Cutter",
+  "topic": "Industrial fiber laser cutters compared with slicing a pizza",
+  "episodeNumber": 267,
+  "category": "exaggerated",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.5,
+  "experiment": "Zero-word visual cold open: 2 seconds of image and SFX only, then the voice starts",
+  "captionStyle": "lowerThird",
+  "publishAt": "12:16",
+  "accent": "#FF5A3C",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 5.93,
+      "art": "pizza",
+      "variant": "hook",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "6 KW LASER",
+        "highlight": "6 KW",
+        "size": 100
+      },
+      "voice": "Six kilowatts of laser. One slice of pizza. Watch this.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.7,
+          "name": "click"
+        },
+        {
+          "at": 1.3,
+          "name": "pop"
+        },
+        {
+          "at": 2.6,
+          "name": "click"
+        },
+        {
+          "at": 4.2,
+          "name": "pop"
+        }
+      ],
+      "voiceStart": 2
+    },
+    {
+      "id": "cutter",
+      "type": "cartoon",
+      "seconds": 9.26,
+      "art": "pizza",
+      "variant": "cutter",
+      "kicker": "FIBER LASER",
+      "headline": {
+        "text": "6,000 WATTS",
+        "highlight": "6,000 WATTS",
+        "size": 100
+      },
+      "voice": "A 6 kilowatt fiber laser is a metal cutting tool. It cuts mild steel up to 25 millimetres thick. It moves through 1 millimetre steel at 40 metres a minute.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "type": "cartoon",
+      "seconds": 9.01,
+      "art": "pizza",
+      "variant": "pizza",
+      "kicker": "PIZZA",
+      "headline": {
+        "text": "NO STOPPING",
+        "highlight": "NO STOPPING",
+        "size": 100
+      },
+      "voice": "A pizza is mostly water, starch, and fat. A focused laser beam heats the crust and the cheese in a fraction of a second to many hundreds of degrees.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "type": "cartoon",
+      "seconds": 7.43,
+      "art": "pizza",
+      "variant": "beam",
+      "kicker": "THE BEAM",
+      "headline": {
+        "text": "0.1 MM SPOT",
+        "highlight": "0.1 MM",
+        "size": 100
+      },
+      "voice": "The beam focuses to about a tenth of a millimetre. It cuts cleanly and leaves a narrow gap. The slice is cut, and the cheese seals.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "type": "cartoon",
+      "seconds": 6.72,
+      "art": "pizza",
+      "variant": "catch",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "IT CUTS THE TABLE",
+        "highlight": "TABLE",
+        "size": 100
+      },
+      "voice": "The beam would also cut the plate, the table, and the pan. Laser metal cutters need a steel bed. A pizza shop needs a wooden peel.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 7.2,
+      "art": "pizza",
+      "variant": "speed",
+      "kicker": "SPEED",
+      "headline": {
+        "text": "40 M/MIN",
+        "highlight": "40 M/MIN",
+        "size": 100
+      },
+      "voice": "At 40 metres a minute, the laser crosses a 30 centimetre pizza in half a second. That is faster than the cook can open the box.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "type": "cartoon",
+      "seconds": 8.56,
+      "art": "pizza",
+      "variant": "real",
+      "kicker": "TOO MUCH",
+      "headline": {
+        "text": "6,000 WATTS OVERKILL",
+        "highlight": "OVERKILL",
+        "size": 100
+      },
+      "voice": "The laser does not taste anything. Lasers are being tested for searing food. But for slicing, a steel blade is cheap, safe, and never needs 6 kilowatts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.89,
+      "art": "pizza",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "A KNIFE",
+        "highlight": "KNIFE",
+        "size": 100
+      },
+      "voice": "So yes, a 6 kilowatt laser can slice a pizza. It would also slice everything under it. Use a knife. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ],
+  "zeroWordColdOpen": true
+}

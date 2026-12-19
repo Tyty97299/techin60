@@ -1,0 +1,265 @@
+{
+  "slug": "whatif-computers-light",
+  "title": "What If Computers Ran on Light Instead of Electricity?",
+  "topic": "Photonic computing, optical links, and data-center electricity",
+  "episodeNumber": 271,
+  "category": "whatIf",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "16:32",
+  "accent": "#B388FF",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 5.78,
+      "art": "photonic",
+      "variant": "hook",
+      "kicker": "WHAT IF",
+      "headline": {
+        "text": "COMPUTERS MADE OF LIGHT",
+        "highlight": "LIGHT",
+        "size": 100
+      },
+      "voice": "What if computers ran on light instead of electricity? Chips would use photons. The math would happen at the speed of light.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "type": "cartoon",
+      "seconds": 7.25,
+      "art": "photonic",
+      "variant": "light",
+      "kicker": "LIGHT IN GLASS",
+      "headline": {
+        "text": "204,000 KM/S",
+        "highlight": "204,000",
+        "size": 100
+      },
+      "voice": "Inside an optical fiber, light travels at about 204,000 kilometres per second. That is two thirds of the speed of light in a vacuum.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "chip",
+      "type": "cartoon",
+      "seconds": 9.24,
+      "art": "photonic",
+      "variant": "chip",
+      "kicker": "PHOTONIC CHIP",
+      "headline": {
+        "text": "16,000 PARTS",
+        "highlight": "16,000",
+        "size": 100
+      },
+      "voice": "A photonic chip does math with light instead of electrons. In 2025, a Nature paper showed a chip with over 16,000 photonic parts. It ran at 1 gigahertz.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "type": "cartoon",
+      "seconds": 8.9,
+      "art": "photonic",
+      "variant": "power",
+      "kicker": "WHY IT MATTERS",
+      "headline": {
+        "text": "415 TWH",
+        "highlight": "415",
+        "size": 100
+      },
+      "voice": "Data centers used about 415 terawatt hours in 2024. That is about 1.5 percent of world electricity. The IEA expects it to more than double by 2030.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "type": "cartoon",
+      "seconds": 7.07,
+      "art": "photonic",
+      "variant": "heat",
+      "kicker": "LESS HEAT",
+      "headline": {
+        "text": "NO FREE LUNCH",
+        "highlight": "NO FREE LUNCH",
+        "size": 100
+      },
+      "voice": "Copper wires lose energy as heat when electrons push through them. Light in a chip still needs lasers and converters. It is not free.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "ibm",
+      "type": "cartoon",
+      "seconds": 10.04,
+      "art": "photonic",
+      "variant": "ibm",
+      "kicker": "IBM, 2024",
+      "headline": {
+        "text": "5X LESS POWER",
+        "highlight": "5X",
+        "size": 100
+      },
+      "voice": "In December 2024, IBM showed co-packaged optics with over five times lower power than electrical links. Lightmatter announced a 1.6 terabit per second link in 2026.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "type": "cartoon",
+      "seconds": 6.71,
+      "art": "photonic",
+      "variant": "catch",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "MEMORY + CONVERTERS",
+        "highlight": "MEMORY",
+        "size": 100
+      },
+      "voice": "The hard part is memory and conversions. Every light signal must become electrons and back. Most chips will have both for years.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.01,
+      "art": "photonic",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "BOTH, TOGETHER",
+        "highlight": "BOTH",
+        "size": 100
+      },
+      "voice": "So future computers will use light for links and electrons for logic. Not all light. A mix of both. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

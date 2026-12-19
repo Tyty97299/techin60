@@ -1,0 +1,265 @@
+{
+  "slug": "explainer-eink",
+  "title": "Why an E-Reader Holds a Page With Zero Power",
+  "topic": "E-ink electrophoretic microcapsules, bistability, 300 ppi",
+  "episodeNumber": 276,
+  "category": "explainer",
+  "hookStyle": "secret",
+  "hookType": "secret",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "21:52",
+  "accent": "#7CF2C8",
+  "accent2": "#38C6FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.9,
+      "art": "ereader",
+      "variant": "hook",
+      "kicker": "SECRET",
+      "headline": {
+        "text": "ZERO POWER TO HOLD",
+        "highlight": "ZERO POWER",
+        "size": 100
+      },
+      "voice": "The secret to an e-reader is zero power to hold a page. Tiny capsules trap black and white beads. The screen keeps the image after you turn it off.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "capsule",
+      "type": "cartoon",
+      "seconds": 7.59,
+      "art": "ereader",
+      "variant": "capsule",
+      "kicker": "MICROCAPSULES",
+      "headline": {
+        "text": "HAIR-WIDE",
+        "highlight": "HAIR-WIDE",
+        "size": 100
+      },
+      "voice": "E-ink has millions of tiny capsules, each about the width of a human hair. Inside is clear fluid with white and black particles.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "type": "cartoon",
+      "seconds": 7.78,
+      "art": "ereader",
+      "variant": "charge",
+      "kicker": "CHARGE",
+      "headline": {
+        "text": "PLUS AND MINUS",
+        "highlight": "PLUS AND MINUS",
+        "size": 100
+      },
+      "voice": "White particles carry a negative charge. Black ones carry a positive charge. An electric field pulls one color to the top of each capsule.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "type": "cartoon",
+      "seconds": 6.93,
+      "art": "ereader",
+      "variant": "hold",
+      "kicker": "BISTABLE",
+      "headline": {
+        "text": "0 WATTS",
+        "highlight": "0 WATTS",
+        "size": 100
+      },
+      "voice": "Once the particles move, they stay put. No power is needed to hold the image. Power is only used when the page changes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "ppi",
+      "type": "cartoon",
+      "seconds": 7.5,
+      "art": "ereader",
+      "variant": "ppi",
+      "kicker": "SHARPNESS",
+      "headline": {
+        "text": "300 PPI",
+        "highlight": "300 PPI",
+        "size": 100
+      },
+      "voice": "A Kindle Paperwhite screen has 300 pixels per inch. That is close to print. It reflects room light, so it reads like paper in the sun.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "refresh",
+      "type": "cartoon",
+      "seconds": 7.53,
+      "art": "ereader",
+      "variant": "refresh",
+      "kicker": "REFRESH",
+      "headline": {
+        "text": "120 MILLISECONDS",
+        "highlight": "120 MS",
+        "size": 100
+      },
+      "voice": "An e-ink screen updates in about 120 milliseconds for black and white. That is slow for video. It is fine for turning a page.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "type": "cartoon",
+      "seconds": 8.63,
+      "art": "ereader",
+      "variant": "contrast",
+      "kicker": "CONTRAST",
+      "headline": {
+        "text": "15 TO 1",
+        "highlight": "15 TO 1",
+        "size": 100
+      },
+      "voice": "E-ink contrast is about 15 to 1 on standard panels. Newer panels reach 20 to 1. A phone screen can be far brighter and more colorful.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 7.14,
+      "art": "ereader",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "PAPER PLUS BITS",
+        "highlight": "PAPER",
+        "size": 100
+      },
+      "voice": "So an e-reader is a paper-like screen that only uses power when you turn the page. That is why it lasts weeks. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

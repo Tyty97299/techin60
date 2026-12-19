@@ -1,0 +1,272 @@
+{
+  "slug": "exag-led-powergrid",
+  "title": "Switching Off One LED With the Whole US Power Grid",
+  "topic": "US grid capacity and generation compared with one 9 W LED",
+  "episodeNumber": 266,
+  "category": "exaggerated",
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "11:12",
+  "accent": "#FFD34D",
+  "accent2": "#FF8A3D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.52,
+      "art": "powergrid",
+      "variant": "hook",
+      "kicker": "ABSURD PAIRING",
+      "headline": {
+        "text": "ONE LED, ONE GRID",
+        "highlight": "ONE LED",
+        "size": 100
+      },
+      "voice": "The whole US power grid could switch off one LED bulb. The grid has 1,230 gigawatts. The bulb uses 9 watts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "US UTILITY-SCALE CAPACITY, 2024",
+        "value": 1230,
+        "display": "1,230",
+        "label": "GIGAWATTS",
+        "note": "net summer capacity"
+      }
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 9.53,
+      "art": "powergrid",
+      "variant": "grid",
+      "kicker": "US GRID",
+      "headline": {
+        "text": "1,230 GIGAWATTS",
+        "highlight": "1,230",
+        "size": 100
+      },
+      "voice": "In 2024, US utility-scale power plants had 1,230 gigawatts of capacity. That is 1.23 terawatts. One terawatt is a trillion watts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "led",
+      "type": "cartoon",
+      "seconds": 8.21,
+      "art": "powergrid",
+      "variant": "led",
+      "kicker": "ONE LED",
+      "headline": {
+        "text": "9 WATTS",
+        "highlight": "9 WATTS",
+        "size": 100
+      },
+      "voice": "A 9 watt LED bulb makes about as much light as a 60 watt incandescent. In 2024, 90 percent of US households used LEDs.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 8.93,
+      "art": "powergrid",
+      "variant": "math",
+      "kicker": "DIVIDE IT",
+      "headline": {
+        "text": "137 BILLION BULBS",
+        "highlight": "137 BILLION",
+        "size": 100
+      },
+      "voice": "Divide 1.23 terawatts by 9 watts. You get about 137 billion LED bulbs. That is over 400 bulbs for every person in the United States.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "type": "cartoon",
+      "seconds": 8.31,
+      "art": "powergrid",
+      "variant": "flow",
+      "kicker": "ENERGY FLOW",
+      "headline": {
+        "text": "4,429 TWH",
+        "highlight": "4,429",
+        "size": 100
+      },
+      "voice": "US power plants made about 4,429 terawatt hours of electricity in 2025. A grid has to match supply and demand every second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "type": "cartoon",
+      "seconds": 7.0,
+      "art": "powergrid",
+      "variant": "balance",
+      "kicker": "GRID MATH",
+      "headline": {
+        "text": "60 HERTZ",
+        "highlight": "60 HERTZ",
+        "size": 100
+      },
+      "voice": "The US grid runs at 60 hertz. That means the voltage flips 120 times a second. One bulb is invisible to it.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "means",
+      "type": "cartoon",
+      "seconds": 5.63,
+      "art": "powergrid",
+      "variant": "means",
+      "kicker": "WHAT IT MEANS",
+      "headline": {
+        "text": "A RAINDROP IN A LAKE",
+        "highlight": "RAINDROP",
+        "size": 100
+      },
+      "voice": "An LED is a tiny load on the grid. It is like one raindrop in a lake. The grid still has to balance it.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.87,
+      "art": "powergrid",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A SWITCH",
+        "highlight": "SWITCH",
+        "size": 100
+      },
+      "voice": "So yes, the whole grid can power one LED. You do not need it to. A wall switch is enough. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

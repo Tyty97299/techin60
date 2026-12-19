@@ -20,21 +20,21 @@ const require = createRequire(import.meta.url);
 const esbuild = require('esbuild');
 
 const ALL = [
-  'exag-phone-sun',
-  'exag-fridge-datacenter',
-  'exag-text-train',
-  'exag-page-3dprinter',
-  'exag-toast-volcano',
-  'exag-bike-rocket',
-  'exag-flashlight-fusion',
-  'exag-airbag-phone',
-  'whatif-infinite-battery',
-  'whatif-see-wifi',
-  'whatif-hologram-screens',
-  'whatif-tired-computers',
-  'explainer-gps',
-  'explainer-nfc-tap',
-  'explainer-ssd-fast',
+  'exag-charger-hydrodam',
+  'exag-laptop-jetengine',
+  'exag-movie-dialup',
+  'exag-led-powergrid',
+  'exag-pizza-laser',
+  'exag-egg-arcfurnace',
+  'exag-backup-punchcards',
+  'exag-selfie-voyager',
+  'whatif-computers-light',
+  'whatif-internet-down-year',
+  'whatif-taste-screen',
+  'whatif-internet-curfew',
+  'explainer-noise-cancel',
+  'explainer-eink',
+  'explainer-qr-code',
 ];
 const slugs = process.argv.slice(2).length ? process.argv.slice(2) : ALL;
 

@@ -1,0 +1,272 @@
+{
+  "slug": "exag-selfie-voyager",
+  "title": "Sending One Selfie to Voyager 1",
+  "topic": "Voyager 1 distance and 160 bit/s downlink versus one 3 MB photo",
+  "episodeNumber": 270,
+  "category": "exaggerated",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "15:28",
+  "accent": "#7CF2C8",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.74,
+      "art": "voyager",
+      "variant": "hook",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "ONE SELFIE = 42 HRS",
+        "highlight": "42 HRS",
+        "size": 100
+      },
+      "voice": "Sending one selfie to Voyager 1 takes 42 hours. The probe is one light-day away. Its radio sends 160 bits a second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "VOYAGER 1 DISTANCE, 2026",
+        "value": 25.9,
+        "display": "25.9",
+        "label": "BILLION KM",
+        "note": "one light-day"
+      }
+    },
+    {
+      "id": "distance",
+      "type": "cartoon",
+      "seconds": 9.2,
+      "art": "voyager",
+      "variant": "distance",
+      "kicker": "VOYAGER 1",
+      "headline": {
+        "text": "25.9 BILLION KM",
+        "highlight": "25.9",
+        "size": 100
+      },
+      "voice": "Voyager 1 is now about 25.9 billion kilometres from Earth. It crossed one light-day in November 2026. Its radio signal takes 24 hours one way.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "type": "cartoon",
+      "seconds": 7.72,
+      "art": "voyager",
+      "variant": "rate",
+      "kicker": "DOWNLINK",
+      "headline": {
+        "text": "160 BIT/S",
+        "highlight": "160",
+        "size": 100
+      },
+      "voice": "Voyager 1 talks back at 160 bits per second. That is about 20 bytes a second. A 3 megabyte photo is 24 million bits.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 8.31,
+      "art": "voyager",
+      "variant": "math",
+      "kicker": "DIVIDE IT",
+      "headline": {
+        "text": "42 HOURS",
+        "highlight": "42 HOURS",
+        "size": 100
+      },
+      "voice": "Divide 24 million bits by 160. You get 150,000 seconds. That is over 42 hours for one photo, on a perfect link.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "roundtrip",
+      "type": "cartoon",
+      "seconds": 6.34,
+      "art": "voyager",
+      "variant": "roundtrip",
+      "kicker": "ROUND TRIP",
+      "headline": {
+        "text": "ABOUT 4 DAYS",
+        "highlight": "4 DAYS",
+        "size": 100
+      },
+      "voice": "Then add the travel time. The photo takes 24 hours each way. So one selfie and its reply take about four days.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "type": "cartoon",
+      "seconds": 8.18,
+      "art": "voyager",
+      "variant": "power",
+      "kicker": "TINY POWER",
+      "headline": {
+        "text": "23 WATTS",
+        "highlight": "23 WATTS",
+        "size": 100
+      },
+      "voice": "The transmitter runs on about 23 watts. By the time it reaches Earth, the signal is about 10 to the minus 16 watts. NASA listens with huge dishes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "probe",
+      "type": "cartoon",
+      "seconds": 7.79,
+      "art": "voyager",
+      "variant": "probe",
+      "kicker": "THE PROBE",
+      "headline": {
+        "text": "3.7 M DISH",
+        "highlight": "3.7 M",
+        "size": 100
+      },
+      "voice": "Voyager 1's dish is 3.7 metres across. Its power comes from a decaying nuclear battery. NASA keeps turning off instruments to save watts.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.72,
+      "art": "voyager",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "SEND IT ANYWAY",
+        "highlight": "SEND IT",
+        "size": 100
+      },
+      "voice": "So yes, you could send a selfie to Voyager 1. It would arrive in two days, and no one would see it. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

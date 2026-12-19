@@ -1,0 +1,272 @@
+{
+  "slug": "exag-backup-punchcards",
+  "title": "Backing Up Your Phone on Punch Cards",
+  "topic": "IBM 80-column punch cards compared with 128 GB of phone storage",
+  "episodeNumber": 269,
+  "category": "exaggerated",
+  "hookStyle": "number-shock",
+  "hookType": "number-shock",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "14:24",
+  "accent": "#38E1FF",
+  "accent2": "#B388FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 8.37,
+      "art": "punchcards",
+      "variant": "hook",
+      "kicker": "NUMBER SHOCK",
+      "headline": {
+        "text": "1.6 BILLION CARDS",
+        "highlight": "1.6 BILLION",
+        "size": 100
+      },
+      "voice": "Backing up a 128 gigabyte phone takes 1.6 billion punch cards. Stacked up they reach 284 kilometres. That is 32 Mount Everests.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "PUNCH CARDS FOR ONE PHONE",
+        "value": 1600000000,
+        "display": "1.6B",
+        "label": "CARDS",
+        "note": "80 bytes each"
+      }
+    },
+    {
+      "id": "card",
+      "type": "cartoon",
+      "seconds": 7.72,
+      "art": "punchcards",
+      "variant": "card",
+      "kicker": "PUNCH CARD",
+      "headline": {
+        "text": "80 BYTES",
+        "highlight": "80 BYTES",
+        "size": 100
+      },
+      "voice": "An IBM punch card has 80 columns. Each column holds one character, so one card is about 80 bytes. A box of 2,000 cards holds 20 kilobytes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "type": "cartoon",
+      "seconds": 7.18,
+      "art": "punchcards",
+      "variant": "phone",
+      "kicker": "PHONE STORAGE",
+      "headline": {
+        "text": "128 GIGABYTES",
+        "highlight": "128",
+        "size": 100
+      },
+      "voice": "A 128 gigabyte phone holds about 128 billion bytes. Divide that by 80 bytes a card. You need 1.6 billion cards.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "type": "cartoon",
+      "seconds": 10.27,
+      "art": "punchcards",
+      "variant": "stack",
+      "kicker": "STACK IT",
+      "headline": {
+        "text": "284 KM TALL",
+        "highlight": "284 KM",
+        "size": 100
+      },
+      "voice": "One card is 0.178 millimetres thick. Stack 1.6 billion of them and the tower reaches 284 kilometres. Mount Everest is 8.85 kilometres tall.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "type": "cartoon",
+      "seconds": 7.13,
+      "art": "punchcards",
+      "variant": "boxes",
+      "kicker": "BOXES",
+      "headline": {
+        "text": "800,000 BOXES",
+        "highlight": "800,000",
+        "size": 100
+      },
+      "voice": "Each box holds 2,000 cards and weighs 6.6 kilograms. You would need 800,000 boxes. That is over 5,000 tonnes of card stock.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "type": "cartoon",
+      "seconds": 7.42,
+      "art": "punchcards",
+      "variant": "old",
+      "kicker": "OLD TECH",
+      "headline": {
+        "text": "SINCE 1801",
+        "highlight": "1801",
+        "size": 100
+      },
+      "voice": "Punch cards go back to 1801, to Jacquard's loom. IBM built its business on them. They stored code, data, and bills. They do not store photos well.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "type": "cartoon",
+      "seconds": 7.57,
+      "art": "punchcards",
+      "variant": "today",
+      "kicker": "TODAY",
+      "headline": {
+        "text": "A FEW HOURS",
+        "highlight": "A FEW HOURS",
+        "size": 100
+      },
+      "voice": "A modern phone backs up over Wi-Fi at 100 megabits or more. The same 128 gigabytes takes a few hours. No boxes, no tower.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.34,
+      "art": "punchcards",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "CLOUD, NOT CARDS",
+        "highlight": "CLOUD",
+        "size": 100
+      },
+      "voice": "So yes, punch cards can back up a phone. You would need a tower to the edge of space. Buy a hard drive. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

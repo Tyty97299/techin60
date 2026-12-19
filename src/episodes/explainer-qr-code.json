@@ -1,0 +1,265 @@
+{
+  "slug": "explainer-qr-code",
+  "title": "Why a QR Code Still Scans When It Is Damaged",
+  "topic": "QR code structure, versions, finder patterns, Reed-Solomon error correction",
+  "episodeNumber": 277,
+  "category": "explainer",
+  "hookStyle": "myth-bust",
+  "hookType": "myth-bust",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "22:56",
+  "accent": "#FFD34D",
+  "accent2": "#FF8A3D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.18,
+      "art": "qrcode",
+      "variant": "hook",
+      "kicker": "MYTH BUST",
+      "headline": {
+        "text": "NOT RANDOM NOISE",
+        "highlight": "NOT RANDOM",
+        "size": 100
+      },
+      "voice": "Those black squares on a QR code are not random noise. They are a grid of modules with a backup copy built in. A damaged code still scans.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "birth",
+      "type": "cartoon",
+      "seconds": 7.11,
+      "art": "qrcode",
+      "variant": "birth",
+      "kicker": "1994",
+      "headline": {
+        "text": "DENSO WAVE",
+        "highlight": "DENSO WAVE",
+        "size": 100
+      },
+      "voice": "Denso Wave invented the QR code in 1994. It tracked car parts in a factory. It scans about ten times faster than an old barcode.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "type": "cartoon",
+      "seconds": 9.21,
+      "art": "qrcode",
+      "variant": "grid",
+      "kicker": "40 VERSIONS",
+      "headline": {
+        "text": "21 TO 177",
+        "highlight": "177",
+        "size": 100
+      },
+      "voice": "A QR code is a grid of black and white squares called modules. Version 1 is 21 by 21. Version 40 is 177 by 177.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "type": "cartoon",
+      "seconds": 6.98,
+      "art": "qrcode",
+      "variant": "finder",
+      "kicker": "FINDER PATTERNS",
+      "headline": {
+        "text": "3 CORNERS",
+        "highlight": "3 CORNERS",
+        "size": 100
+      },
+      "voice": "Three big squares sit in the corners. That is how your phone finds the code and reads its angle. One small square marks the alignment.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "type": "cartoon",
+      "seconds": 6.15,
+      "art": "qrcode",
+      "variant": "error",
+      "kicker": "ERROR CORRECTION",
+      "headline": {
+        "text": "UP TO 30%",
+        "highlight": "30%",
+        "size": 100
+      },
+      "voice": "The code stores extra data for mistakes. At the highest level, it can still read with 30 percent of the code covered or damaged.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "type": "cartoon",
+      "seconds": 11.13,
+      "art": "qrcode",
+      "variant": "capacity",
+      "kicker": "MAX DATA",
+      "headline": {
+        "text": "7,089 DIGITS",
+        "highlight": "7,089",
+        "size": 100
+      },
+      "voice": "A version 40 code can hold 7,089 numbers, or 4,296 letters, or 2,953 bytes. Most codes are far smaller. A web link is a few dozen bytes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "cartoon",
+      "seconds": 6.66,
+      "art": "qrcode",
+      "variant": "why",
+      "kicker": "WHY IT WORKS",
+      "headline": {
+        "text": "NO LINE NEEDED",
+        "highlight": "NO LINE",
+        "size": 100
+      },
+      "voice": "A barcode reads one line. A QR code is read across and down, so it can carry much more. Your phone's camera handles the math.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.58,
+      "art": "qrcode",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "ONE LINK",
+        "highlight": "ONE LINK",
+        "size": 100
+      },
+      "voice": "So a QR code is a tiny, tough, square file that holds a link. It is designed to work even when dirty. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

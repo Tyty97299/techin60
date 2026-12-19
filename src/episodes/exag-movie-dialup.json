@@ -1,0 +1,265 @@
+{
+  "slug": "exag-movie-dialup",
+  "title": "Downloading One Movie on a 1998 Dial-Up Modem",
+  "topic": "56k dial-up throughput versus a 2-hour movie file",
+  "episodeNumber": 265,
+  "category": "exaggerated",
+  "hookStyle": "comparison",
+  "hookType": "comparison",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "10:08",
+  "accent": "#B388FF",
+  "accent2": "#38E1FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 5.41,
+      "art": "dialup",
+      "variant": "hook",
+      "kicker": "COMPARISON",
+      "headline": {
+        "text": "3 DAYS TO WATCH",
+        "highlight": "3 DAYS",
+        "size": 100
+      },
+      "voice": "One movie. Three days on a 1998 dial-up modem. Your phone does it in seconds.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "cartoon",
+      "seconds": 9.43,
+      "art": "dialup",
+      "variant": "speed",
+      "kicker": "56K MODEM",
+      "headline": {
+        "text": "56 KBIT/S",
+        "highlight": "56 KBIT",
+        "size": 100
+      },
+      "voice": "A 1998 dial-up modem ran at 56 kilobits per second. Real speed was closer to 53. That is about 6.6 kilobytes every second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "type": "cartoon",
+      "seconds": 6.35,
+      "art": "dialup",
+      "variant": "movie",
+      "kicker": "ONE FILM",
+      "headline": {
+        "text": "1.8 GIGABYTES",
+        "highlight": "1.8 GIGABYTES",
+        "size": 100
+      },
+      "voice": "A two hour movie at 2 megabits per second is about 1.8 gigabytes. That is 1.8 billion bytes.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "type": "cartoon",
+      "seconds": 8.18,
+      "art": "dialup",
+      "variant": "math",
+      "kicker": "DIVIDE IT",
+      "headline": {
+        "text": "75 HOURS",
+        "highlight": "75 HOURS",
+        "size": 100
+      },
+      "voice": "At 6.6 kilobytes per second, 1.8 gigabytes takes about 75 hours. That is over three days, if the phone line never drops.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "dvd",
+      "type": "cartoon",
+      "seconds": 7.89,
+      "art": "dialup",
+      "variant": "dvd",
+      "kicker": "FULL DVD",
+      "headline": {
+        "text": "8 DAYS",
+        "highlight": "8 DAYS",
+        "size": 100
+      },
+      "voice": "A full DVD holds 4.7 gigabytes. On dial-up, that is about 8 days of downloading. Most people waited for a friend to burn a copy.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "type": "cartoon",
+      "seconds": 9.49,
+      "art": "dialup",
+      "variant": "today",
+      "kicker": "FIBER TODAY",
+      "headline": {
+        "text": "1 GBIT/S",
+        "highlight": "1 GBIT/S",
+        "size": 100
+      },
+      "voice": "A modern fiber line runs at 1 gigabit per second. That is about 18,000 times faster than 53 kilobits. The same movie lands in 15 seconds.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "type": "cartoon",
+      "seconds": 7.86,
+      "art": "dialup",
+      "variant": "mobile",
+      "kicker": "PHONE ON 5G",
+      "headline": {
+        "text": "2.5 MINUTES",
+        "highlight": "2.5 MINUTES",
+        "size": 100
+      },
+      "voice": "A phone on 5G sees around 100 megabits per second. The same movie takes about 2.5 minutes. A stream starts in under a second.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.39,
+      "art": "dialup",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "SPEED, NOT SIZE",
+        "highlight": "SPEED",
+        "size": 100
+      },
+      "voice": "So dial-up could download a movie. It just took a long weekend. The file did not shrink. The pipe got wider. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

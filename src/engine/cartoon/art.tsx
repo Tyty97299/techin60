@@ -1002,7 +1002,216 @@ const HoloScreen: React.FC<{t: number; accent: string; x?: number; y?: number; s
   </G>
 );
 
-type DecProp = 'sun' | 'phone' | 'fridge' | 'can' | 'server' | 'fan' | 'house' | 'train' | 'envelope' | 'globe' | 'clock' | 'rocket' | 'reactor' | 'bolt' | 'battery' | 'shield' | 'warning' | 'arrow' | 'cable' | 'sparkle' | 'speedo' | 'cloud' | 'chip' | 'wave' | 'satellite' | 'router' | 'wifi' | 'dish' | 'factory' | 'socket' | 'cord' | 'watch' | 'droplet' | 'printer' | 'page' | 'volcano' | 'toast' | 'bike' | 'airbag' | 'holo' | 'super' | 'brick' | 'hands' | 'finger' | 'check' | 'cross';
+/* ------------------------------------------------------------------ */
+/* 2026-12-21 props                                                    */
+/* ------------------------------------------------------------------ */
+const Dam: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -230 120 L -140 -130 L 140 -130 L 230 120 Z" fill={WHITE} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d="M -140 -130 L 140 -130 L 110 -60 L -110 -60 Z" fill={accent} opacity={0.35} stroke={INK} strokeWidth={6} />
+    {[-150, -75, 0, 75, 150].map((cx, i) => (
+      <circle key={i} cx={cx} cy={20} r={26} fill={WHITE} stroke={INK} strokeWidth={6} />
+    ))}
+    {[0, 1, 2].map((i) => {
+      const p = (t * 0.6 + i / 3) % 1;
+      return <path key={i} d={`M ${-100 + i * 100} ${-150 + p * 70} q -16 22 0 38 q 16 -14 0 -38`} fill="none" stroke="#38C6FF" strokeWidth={7} opacity={1 - p * 0.5} />;
+    })}
+  </G>
+);
+const JetEngine: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <ellipse cx={0} cy={0} rx={190} ry={160} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <circle cx={0} cy={0} r={118} fill={withAlpha(accent, 0.25)} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2, 3, 4, 5].map((i) => {
+      const a = (t * 4 + (i * Math.PI) / 3) % (Math.PI * 2);
+      return <path key={i} d={`M 0 0 L ${Math.cos(a) * 110} ${Math.sin(a) * 110}`} stroke={INK} strokeWidth={14} strokeLinecap="round" />;
+    })}
+    <circle cx={0} cy={0} r={24} fill={accent} stroke={INK} strokeWidth={6} />
+    {[0, 1, 2, 3].map((i) => {
+      const p = (t * 1.4 + i / 4) % 1;
+      return <path key={i} d={`M ${190 + p * 120} ${-50 - i * 20} L ${250 + p * 120} ${-50 - i * 20}`} stroke={accent} strokeWidth={9} strokeLinecap="round" opacity={1 - p} />;
+    })}
+  </G>
+);
+const Modem: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-180} y={-80} width={360} height={160} rx={22} fill="#D8D2C4" stroke={INK} strokeWidth={8} />
+    {[0, 1, 2, 3].map((i) => (
+      <circle key={i} cx={-110 + i * 50} cy={-30} r={13} fill={Math.sin(t * 6 + i) > 0 ? accent : WHITE} stroke={INK} strokeWidth={5} />
+    ))}
+    {[0, 1, 2, 3, 4].map((i) => (
+      <line key={i} x1={-130 + i * 54} y1={30} x2={-104 + i * 54} y2={30} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    ))}
+    <path d={`M 180 0 q 90 ${Math.sin(t * 3) * 30} 130 ${Math.sin(t * 3) * 50}`} fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+  </G>
+);
+const LedBulb: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => {
+  const glow = 0.55 + 0.35 * Math.abs(Math.sin(t * 3));
+  return (
+    <G x={x} y={y} s={s}>
+      <circle cx={0} cy={-30} r={150} fill={withAlpha(accent, glow * 0.35)} />
+      <path d="M -80 -40 Q -80 -140 0 -140 Q 80 -140 80 -40 Q 80 20 50 50 L -50 50 Q -80 20 -80 -40 Z" fill={withAlpha(accent, 0.85)} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+      <path d="M -34 -30 L -34 10 M 0 -40 L 0 10 M 34 -30 L 34 10" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+      <rect x={-48} y={50} width={96} height={34} rx={10} fill={WHITE} stroke={INK} strokeWidth={7} />
+      <rect x={-40} y={84} width={80} height={26} rx={10} fill="#B9B2A6" stroke={INK} strokeWidth={7} />
+    </G>
+  );
+};
+const Pizza: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.4) * 3}>
+    <path d="M -150 90 L 0 -160 L 150 90 Q 0 130 -150 90 Z" fill="#FFD34D" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d="M -110 64 L 0 -110 L 110 64 Q 0 94 -110 64 Z" fill="#FFC93D" stroke={INK} strokeWidth={5} />
+    {[[-40, 20], [36, 10], [0, -50], [62, 50]].map(([cx, cy], i) => (
+      <circle key={i} cx={cx} cy={cy} r={18} fill="#E8503A" stroke={INK} strokeWidth={5} />
+    ))}
+    <path d="M 0 -160 L 0 110" stroke={accent} strokeWidth={10} strokeLinecap="round" />
+  </G>
+);
+const LaserNozzle: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-46} y={-110} width={92} height={120} rx={16} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <path d="M -46 10 L 46 10 L 26 60 L -26 60 Z" fill="#9AA0AA" stroke={INK} strokeWidth={7} />
+    <path d={`M 0 60 L 0 ${330 + Math.sin(t * 8) * 14}`} stroke={accent} strokeWidth={16} strokeLinecap="round" />
+    <circle cx={0} cy={60} r={20 + Math.sin(t * 9) * 6} fill={withAlpha(accent, 0.55)} />
+  </G>
+);
+const ArcFurnace: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -190 130 L -150 -40 L 150 -40 L 190 130 Z" fill="#6B5B7A" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d="M -145 -40 L 145 -40 L 110 40 L -110 40 Z" fill={withAlpha(accent, 0.6)} stroke={INK} strokeWidth={6} />
+    {[-70, 0, 70].map((cx, i) => (
+      <g key={i}>
+        <rect x={cx - 18} y={-230} width={36} height={170} rx={12} fill="#3A3A46" stroke={INK} strokeWidth={7} />
+        <path d={`M ${cx} -60 L ${cx + Math.sin(t * 12 + i) * 18} 40`} stroke={accent} strokeWidth={9} strokeLinecap="round" />
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.3 + i / 3) % 1;
+      return <path key={i} d={`M ${-60 + i * 60} ${40 - p * 110} q -18 24 0 42 q 18 -16 0 -42`} fill="none" stroke={i === 1 ? accent : '#FF7A3D'} strokeWidth={8} opacity={1 - p} />;
+    })}
+  </G>
+);
+const PunchCard: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.2) * 3}>
+    <path d="M -160 -100 L 140 -100 L 160 -80 L 160 100 L -160 100 Z" fill="#F4E6C4" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    {Array.from({length: 10}).map((_, c) =>
+      Array.from({length: 5}).map((_, r) =>
+        (c * 7 + r * 3) % 4 === 0 ? <rect key={`${c}-${r}`} x={-140 + c * 29} y={-66 + r * 30} width={13} height={18} rx={2} fill={INK} /> : null,
+      ),
+    )}
+    <rect x={-160} y={-100} width={300} height={16} fill={accent} opacity={0} />
+  </G>
+);
+const Voyager: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 0.8) * 4}>
+    <path d="M -70 -20 Q -70 -150 40 -150 Q 150 -150 150 -20 Q 120 40 40 40 Q -40 40 -70 -20 Z" fill={WHITE} stroke={INK} strokeWidth={8} />
+    <path d="M 40 -150 L 40 -30" stroke={INK} strokeWidth={8} />
+    <path d="M 40 -30 L -120 120 M 40 -30 L 160 100" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+    <circle cx={-130} cy={130} r={26} fill={accent} stroke={INK} strokeWidth={7} />
+    <rect x={140} y={90} width={44} height={44} rx={6} fill={withAlpha(accent, 0.5)} stroke={INK} strokeWidth={6} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 0.7 + i / 3) % 1;
+      return <circle key={i} cx={110 + p * 120} cy={-80 - p * 40} r={14 + p * 12} fill="none" stroke={accent} strokeWidth={6} opacity={1 - p} />;
+    })}
+  </G>
+);
+const PrismChip: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-170} y={-120} width={340} height={240} rx={26} fill="#2C2F45" stroke={INK} strokeWidth={8} />
+    {[0, 1, 2, 3, 4].map((i) => (
+      <line key={i} x1={-120} y1={-80 + i * 40} x2={120} y2={-80 + i * 40} stroke={i % 2 ? accent : '#7CF2C8'} strokeWidth={10} strokeLinecap="round" strokeDasharray="18 12" strokeDashoffset={-t * 60} opacity={0.9} />
+    ))}
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <rect key={i} x={-170 + i * 58} y={-138} width={30} height={18} rx={4} fill={accent} stroke={INK} strokeWidth={5} />
+    ))}
+    <circle cx={0} cy={0} r={40} fill={withAlpha(accent, 0.4)} stroke={WHITE} strokeWidth={6} />
+  </G>
+);
+const TasteScreen: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-130} y={-220} width={260} height={440} rx={34} fill={INK} />
+    <rect x={-112} y={-196} width={224} height={380} rx={22} fill={WHITE} stroke={INK} strokeWidth={6} />
+    <path d="M -40 40 Q -40 150 40 150 Q 120 150 120 40 Q 80 86 40 60 Q 0 86 -40 40 Z" fill={accent} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.1 + i / 3) % 1;
+      return <circle key={i} cx={90 + p * 70} cy={120 + p * 80} r={12 - p * 5} fill={accent} stroke={INK} strokeWidth={4} opacity={1 - p} />;
+    })}
+    <path d="M -70 -140 L 50 -140 M -70 -100 L 20 -100 M -70 -60 L 70 -60" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+  </G>
+);
+const NightMoon: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 0.7) * 4}>
+    <path d="M 40 -150 A 150 150 0 1 0 150 40 A 110 110 0 1 1 40 -150 Z" fill={accent} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    {[0, 1, 2].map((i) => (
+      <circle key={i} cx={-80 + i * 70} cy={-140 + Math.sin(t * 1.5 + i) * 20} r={8} fill={WHITE} stroke={INK} strokeWidth={4} />
+    ))}
+    <path d="M -170 120 Q 0 60 170 120" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+  </G>
+);
+const Headphones: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -150 20 Q -150 -190 0 -190 Q 150 -190 150 20" fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" />
+    <path d="M -150 20 Q -150 -190 0 -190 Q 150 -190 150 20" fill="none" stroke={accent} strokeWidth={14} strokeLinecap="round" />
+    <rect x={-200} y={-10} width={100} height={170} rx={40} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <rect x={100} y={-10} width={100} height={170} rx={40} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <rect x={-180} y={20} width={50} height={110} rx={22} fill={accent} opacity={0.6} />
+    <rect x={130} y={20} width={50} height={110} rx={22} fill={accent} opacity={0.6} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.2 + i / 3) % 1;
+      return <path key={i} d={`M ${-250 - p * 70} ${60 - p * 60} q -22 30 0 60 q 22 -26 0 -60`} fill="none" stroke={accent} strokeWidth={8} opacity={1 - p} />;
+    })}
+  </G>
+);
+const EReader: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 0.9) * 3}>
+    <rect x={-190} y={-240} width={380} height={480} rx={26} fill="#3D3F4C" stroke={INK} strokeWidth={8} />
+    <rect x={-160} y={-208} width={320} height={396} rx={10} fill="#F0EDE3" stroke={INK} strokeWidth={6} />
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+      <line key={i} x1={-120} y1={-160 + i * 42} x2={i === 7 ? 10 : 120} y2={-160 + i * 42} stroke={INK} strokeWidth={9} strokeLinecap="round" opacity={0.72} />
+    ))}
+    <rect x={-120} y={-160} width={90} height={18} rx={6} fill={accent} opacity={0.55} />
+  </G>
+);
+const QRCode: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-190} y={-190} width={380} height={380} rx={22} fill={WHITE} stroke={INK} strokeWidth={8} />
+    {[[-150, -150], [70, -150], [-150, 70]].map(([fx, fy], i) => (
+      <g key={i}>
+        <rect x={fx} y={fy} width={80} height={80} rx={6} fill="none" stroke={INK} strokeWidth={12} />
+        <rect x={fx + 24} y={fy + 24} width={32} height={32} rx={4} fill={accent} stroke={INK} strokeWidth={6} />
+      </g>
+    ))}
+    {Array.from({length: 10}).map((_, c) =>
+      Array.from({length: 10}).map((_, r) => {
+        const hidden = (c < 3 && r < 3) || (c > 6 && r < 3) || (c < 3 && r > 6);
+        if (hidden || (c * 5 + r * 3 + (c % 3)) % 3 === 0) return null;
+        return <rect key={`${c}-${r}`} x={-130 + c * 27} y={-130 + r * 27} width={22} height={22} rx={3} fill={INK} opacity={0.9} />;
+      }),
+    )}
+    <rect x={-190} y={250 - Math.abs(Math.sin(t * 2.4)) * 190} width={380} height={14} rx={7} fill={withAlpha(accent, 0.9)} />
+  </G>
+);
+const TearCable: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -230 80 Q -100 20 -30 70" fill="none" stroke={INK} strokeWidth={16} strokeLinecap="round" />
+    <path d="M 30 70 Q 100 20 230 80" fill="none" stroke={INK} strokeWidth={16} strokeLinecap="round" />
+    {[0, 1, 2].map((i) => (
+      <path key={i} d={`M ${-30 - i * 20} ${70 - i * 22} l -14 -20 M ${30 + i * 20} ${70 - i * 22} l 14 -20`} stroke={accent} strokeWidth={9} strokeLinecap="round" opacity={Math.sin(t * 5 + i) > -0.2 ? 1 : 0.4} />
+    ))}
+    <path d="M 0 -40 L 0 96" stroke={accent} strokeWidth={14} strokeLinecap="round" opacity={0.7} />
+  </G>
+);
+
+const Egg21: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.6) * 5}>
+    <path d="M 0 -130 Q 105 -130 105 20 Q 105 130 0 130 Q -105 130 -105 20 Q -105 -130 0 -130 Z" fill="#FFF7E0" stroke={INK} strokeWidth={8} />
+    <circle cx={-32} cy={-10} r={10} fill={INK} /><circle cx={32} cy={-10} r={10} fill={INK} />
+    <path d="M -22 34 Q 0 54 22 34" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+    <path d="M -70 -80 Q -50 -108 -20 -112" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={0.7} />
+  </G>
+);
+
+type DecProp = 'sun' | 'phone' | 'fridge' | 'can' | 'server' | 'fan' | 'house' | 'train' | 'envelope' | 'globe' | 'clock' | 'rocket' | 'reactor' | 'bolt' | 'battery' | 'shield' | 'warning' | 'arrow' | 'cable' | 'sparkle' | 'speedo' | 'cloud' | 'chip' | 'wave' | 'satellite' | 'router' | 'wifi' | 'dish' | 'factory' | 'socket' | 'cord' | 'watch' | 'droplet' | 'printer' | 'page' | 'volcano' | 'toast' | 'bike' | 'airbag' | 'holo' | 'super' | 'brick' | 'hands' | 'finger' | 'check' | 'cross' | 'dam' | 'jet' | 'modem' | 'led' | 'pizza' | 'laser' | 'furnace' | 'egg' | 'card' | 'voyager' | 'prism' | 'taste' | 'moon' | 'headphones' | 'ereader' | 'qrcode' | 'tearcable';
 const DEC20: Record<string, Record<string, [DecProp, number, number, number][]>> = {
   sun: {
     sun: [['sun', 540, 880, 1.5], ['phone', 540, 1160, 0.75]],
@@ -1203,7 +1412,185 @@ const renderDecProp = (name: DecProp, t: number, accent: string, x: number, y: n
     case 'finger': return <Finger t={t} accent={accent} x={x} y={y} s={s} />;
     case 'check': return <IconBadge kind="check" t={t} accent={accent} x={x} y={y} s={s} />;
     case 'cross': return <IconBadge kind="x" t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'dam': return <Dam t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'jet': return <JetEngine t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'modem': return <Modem t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'led': return <LedBulb t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'pizza': return <Pizza t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'laser': return <LaserNozzle t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'furnace': return <ArcFurnace t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'egg': return <Egg21 t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'card': return <PunchCard t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'voyager': return <Voyager t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'prism': return <PrismChip t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'taste': return <TasteScreen t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'moon': return <NightMoon t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'headphones': return <Headphones t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'ereader': return <EReader t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'qrcode': return <QRCode t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'tearcable': return <TearCable t={t} accent={accent} x={x} y={y} s={s} />;
   }
+};
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-21 art families (data-driven layouts)                       */
+/* ------------------------------------------------------------------ */
+const DEC21: Record<string, Record<string, [DecProp, number, number, number][]>> = {
+  hydrodam: {
+    hook: [['dam', 400, 1000, 0.92], ['phone', 790, 1080, 0.65], ['bolt', 790, 820, 0.5]],
+    math: [['dam', 360, 1010, 0.75], ['phone', 780, 940, 0.62], ['arrow', 560, 900, 0.5]],
+    flow: [['dam', 460, 1020, 0.9], ['droplet', 800, 860, 0.5], ['fan', 800, 1120, 0.55]],
+    battery: [['battery', 420, 1010, 0.95], ['dam', 800, 1060, 0.55], ['clock', 280, 860, 0.55]],
+    limit: [['phone', 420, 1010, 0.9], ['warning', 780, 900, 0.6], ['bolt', 800, 1120, 0.5]],
+    homes: [['dam', 360, 1030, 0.7], ['house', 700, 1040, 0.6], ['house', 850, 1040, 0.6], ['sparkle', 560, 840, 0.5]],
+    grid: [['globe', 420, 1020, 0.85], ['factory', 780, 1020, 0.62], ['bolt', 280, 900, 0.5]],
+    deadpan: [['phone', 420, 1000, 0.85], ['dam', 780, 1060, 0.55], ['clock', 280, 860, 0.5]],
+  },
+  jetlaptop: {
+    hook: [['jet', 400, 1000, 0.8], ['fan', 800, 1020, 0.7], ['warning', 560, 840, 0.5]],
+    engine: [['jet', 540, 1000, 0.95], ['speedo', 800, 820, 0.55]],
+    fan: [['fan', 420, 1010, 0.85], ['jet', 800, 1060, 0.6], ['arrow', 620, 860, 0.5]],
+    heat: [['chip', 420, 1010, 0.8], ['sparkle', 780, 880, 0.5], ['bolt', 780, 1120, 0.5]],
+    speed: [['jet', 420, 1000, 0.7], ['speedo', 800, 960, 0.7]],
+    catch: [['jet', 380, 1020, 0.72], ['warning', 780, 900, 0.6], ['sun', 800, 1120, 0.55]],
+    works: [['fan', 420, 1000, 0.8], ['chip', 780, 980, 0.62], ['droplet', 780, 1160, 0.45]],
+    deadpan: [['fan', 420, 1010, 0.8], ['jet', 800, 1080, 0.5], ['clock', 280, 860, 0.5]],
+  },
+  dialup: {
+    hook: [['modem', 420, 1020, 0.85], ['clock', 800, 960, 0.7], ['phone', 800, 1160, 0.5]],
+    speed: [['modem', 540, 1000, 1.0], ['speedo', 800, 820, 0.55]],
+    movie: [['holo', 420, 1000, 0.85], ['modem', 780, 1060, 0.55]],
+    math: [['modem', 380, 1020, 0.8], ['clock', 780, 960, 0.75]],
+    dvd: [['page', 420, 1000, 0.85], ['clock', 800, 900, 0.55], ['modem', 800, 1140, 0.45]],
+    today: [['cable', 400, 1020, 0.8], ['globe', 780, 1000, 0.65], ['bolt', 540, 840, 0.5]],
+    mobile: [['satellite', 420, 980, 0.8], ['phone', 800, 1080, 0.62], ['wifi', 800, 860, 0.45]],
+    deadpan: [['modem', 420, 1020, 0.8], ['globe', 800, 1040, 0.55], ['clock', 280, 860, 0.5]],
+  },
+  powergrid: {
+    hook: [['globe', 380, 1020, 0.85], ['led', 780, 1000, 0.75], ['bolt', 560, 840, 0.5]],
+    grid: [['factory', 420, 1020, 0.82], ['bolt', 780, 900, 0.62], ['cable', 600, 1140, 0.55]],
+    led: [['led', 540, 1000, 1.05], ['sparkle', 790, 860, 0.55]],
+    math: [['led', 400, 1000, 0.8], ['factory', 780, 1040, 0.62], ['arrow', 580, 880, 0.5]],
+    flow: [['bolt', 420, 1000, 0.8], ['factory', 780, 1040, 0.62], ['speedo', 280, 860, 0.5]],
+    balance: [['wave', 420, 1000, 0.8], ['clock', 780, 940, 0.65], ['bolt', 780, 1140, 0.45]],
+    means: [['led', 420, 1020, 0.8], ['globe', 780, 1040, 0.58], ['droplet', 280, 880, 0.45]],
+    deadpan: [['led', 420, 1020, 0.8], ['socket', 800, 1040, 0.62], ['check', 280, 880, 0.45]],
+  },
+  pizza: {
+    hook: [['pizza', 400, 1040, 0.95], ['laser', 760, 900, 0.75], ['sparkle', 800, 780, 0.4]],
+    cutter: [['laser', 420, 960, 0.85], ['factory', 800, 1060, 0.62], ['bolt', 620, 820, 0.5]],
+    pizza: [['pizza', 540, 1040, 1.0], ['laser', 800, 800, 0.55]],
+    beam: [['laser', 400, 940, 0.75], ['pizza', 720, 1120, 0.8], ['droplet', 280, 860, 0.45]],
+    catch: [['pizza', 380, 1080, 0.75], ['warning', 780, 900, 0.62], ['cross', 800, 1120, 0.45]],
+    speed: [['laser', 400, 960, 0.8], ['speedo', 780, 980, 0.7]],
+    real: [['pizza', 400, 1040, 0.8], ['check', 800, 900, 0.5], ['clock', 800, 1120, 0.5]],
+    deadpan: [['pizza', 420, 1040, 0.85], ['cross', 800, 1020, 0.62], ['clock', 280, 860, 0.5]],
+  },
+  arcfurnace: {
+    hook: [['furnace', 400, 1010, 0.95], ['egg', 800, 980, 0.7], ['warning', 560, 820, 0.5]],
+    furnace: [['furnace', 540, 1000, 1.0], ['speedo', 800, 820, 0.5]],
+    eggcook: [['egg', 420, 1000, 0.95], ['furnace', 800, 1060, 0.55], ['clock', 280, 860, 0.5]],
+    tooClose: [['furnace', 380, 1010, 0.78], ['egg', 760, 1040, 0.62], ['cross', 800, 820, 0.5]],
+    energy: [['furnace', 400, 1010, 0.82], ['bolt', 780, 900, 0.6], ['socket', 780, 1120, 0.55]],
+    steel: [['furnace', 420, 1000, 0.85], ['factory', 800, 1030, 0.6], ['arrow', 600, 860, 0.5]],
+    works: [['egg', 420, 1000, 0.85], ['socket', 780, 980, 0.6], ['clock', 280, 880, 0.5]],
+    deadpan: [['egg', 540, 1000, 0.95], ['furnace', 800, 1080, 0.5], ['check', 280, 880, 0.5]],
+  },
+  punchcards: {
+    hook: [['card', 400, 1020, 0.9], ['phone', 760, 1020, 0.62], ['arrow', 570, 840, 0.5]],
+    card: [['card', 540, 1000, 1.05], ['sparkle', 800, 820, 0.5]],
+    phone: [['phone', 420, 1000, 0.9], ['card', 800, 1060, 0.55]],
+    stack: [['card', 380, 1120, 0.62], ['card', 540, 1090, 0.62], ['card', 700, 1060, 0.62], ['globe', 540, 820, 0.55]],
+    boxes: [['card', 400, 1000, 0.8], ['factory', 780, 1020, 0.62], ['arrow', 580, 860, 0.5]],
+    old: [['card', 420, 1000, 0.85], ['clock', 780, 980, 0.65], ['chip', 280, 880, 0.45]],
+    today: [['cloud', 420, 1000, 0.85], ['phone', 760, 1060, 0.6], ['bolt', 580, 820, 0.5]],
+    deadpan: [['card', 420, 1020, 0.85], ['cloud', 800, 1020, 0.6], ['clock', 280, 860, 0.45]],
+  },
+  voyager: {
+    hook: [['voyager', 420, 1000, 0.95], ['phone', 800, 1040, 0.62], ['clock', 800, 820, 0.5]],
+    distance: [['voyager', 380, 1000, 0.85], ['globe', 780, 1040, 0.6], ['arrow', 570, 840, 0.55]],
+    rate: [['dish', 420, 1000, 0.85], ['wave', 800, 900, 0.55], ['clock', 800, 1140, 0.45]],
+    math: [['voyager', 380, 1000, 0.8], ['clock', 780, 960, 0.75]],
+    roundtrip: [['globe', 380, 1030, 0.78], ['voyager', 760, 960, 0.62], ['clock', 560, 860, 0.5]],
+    power: [['bolt', 420, 1000, 0.75], ['dish', 780, 1010, 0.62], ['sparkle', 560, 840, 0.45]],
+    probe: [['voyager', 540, 1000, 1.0], ['battery', 800, 860, 0.5]],
+    deadpan: [['phone', 420, 1000, 0.85], ['voyager', 800, 1020, 0.55], ['clock', 280, 860, 0.5]],
+  },
+  photonic: {
+    hook: [['prism', 420, 1000, 0.9], ['bolt', 800, 860, 0.5], ['sparkle', 800, 1140, 0.45]],
+    light: [['wave', 420, 1000, 0.8], ['speedo', 780, 980, 0.7]],
+    chip: [['prism', 540, 1000, 1.0], ['sparkle', 800, 820, 0.45]],
+    power: [['server', 420, 1020, 0.8], ['globe', 800, 1000, 0.55], ['bolt', 280, 860, 0.45]],
+    heat: [['chip', 420, 1010, 0.8], ['sparkle', 800, 900, 0.5], ['fan', 800, 1120, 0.5]],
+    ibm: [['prism', 400, 1000, 0.78], ['factory', 780, 1040, 0.6], ['arrow', 580, 840, 0.5]],
+    catch: [['prism', 380, 1000, 0.75], ['chip', 760, 1040, 0.6], ['warning', 560, 820, 0.5]],
+    deadpan: [['prism', 420, 1000, 0.8], ['chip', 800, 1020, 0.58], ['check', 280, 860, 0.45]],
+  },
+  downyear: {
+    hook: [['tearcable', 420, 1000, 0.9], ['globe', 800, 1020, 0.55], ['warning', 560, 820, 0.5]],
+    users: [['globe', 420, 1020, 0.85], ['phone', 800, 1040, 0.55], ['clock', 280, 860, 0.45]],
+    banner: [['tearcable', 400, 960, 0.8], ['clock', 780, 960, 0.7]],
+    cost: [['tearcable', 380, 980, 0.78], ['bolt', 780, 900, 0.55], ['arrow', 580, 840, 0.5]],
+    money: [['factory', 380, 1020, 0.78], ['globe', 780, 1040, 0.55], ['bolt', 280, 860, 0.45]],
+    labs: [['house', 380, 1020, 0.7], ['globe', 760, 1020, 0.55], ['clock', 560, 820, 0.45]],
+    cash: [['factory', 380, 1020, 0.75], ['satellite', 800, 960, 0.62], ['check', 560, 840, 0.45]],
+    deadpan: [['globe', 420, 1020, 0.8], ['clock', 800, 960, 0.62], ['check', 280, 860, 0.45]],
+  },
+  taste: {
+    hook: [['taste', 420, 1000, 0.95], ['sparkle', 800, 860, 0.5], ['wave', 800, 1140, 0.5]],
+    device: [['taste', 540, 1000, 1.0], ['droplet', 800, 820, 0.42]],
+    work: [['taste', 380, 1000, 0.8], ['chip', 780, 960, 0.62], ['wave', 560, 840, 0.5]],
+    test: [['taste', 380, 1000, 0.8], ['finger', 780, 960, 0.62], ['check', 800, 1160, 0.45]],
+    speed: [['taste', 400, 1000, 0.82], ['clock', 780, 960, 0.7]],
+    limits: [['taste', 380, 1000, 0.8], ['warning', 780, 900, 0.55], ['cross', 780, 1120, 0.45]],
+    uses: [['taste', 380, 1000, 0.8], ['holo', 800, 980, 0.62], ['sparkle', 280, 860, 0.45]],
+    deadpan: [['taste', 520, 1000, 0.92], ['check', 800, 880, 0.5], ['sparkle', 280, 880, 0.45]],
+  },
+  curfew: {
+    hook: [['moon', 420, 1000, 0.95], ['clock', 780, 980, 0.72], ['wifi', 800, 1200, 0.5]],
+    peak: [['moon', 380, 1020, 0.85], ['clock', 780, 960, 0.7]],
+    sleep: [['moon', 400, 1000, 0.85], ['clock', 780, 1000, 0.65], ['wave', 280, 860, 0.45]],
+    beds: [['moon', 380, 1000, 0.82], ['phone', 780, 1060, 0.62], ['clock', 560, 840, 0.45]],
+    breaks: [['moon', 380, 1000, 0.8], ['factory', 780, 1040, 0.62], ['warning', 560, 820, 0.45]],
+    korea: [['moon', 380, 1000, 0.8], ['clock', 780, 980, 0.68], ['sparkle', 280, 860, 0.45]],
+    fix: [['moon', 380, 1000, 0.75], ['router', 780, 1020, 0.7], ['check', 560, 840, 0.45]],
+    deadpan: [['moon', 420, 1000, 0.82], ['phone', 800, 1040, 0.58], ['clock', 280, 860, 0.45]],
+  },
+  noisecancel: {
+    hook: [['headphones', 420, 1000, 0.95], ['wave', 800, 1020, 0.55], ['warning', 560, 820, 0.42]],
+    anti: [['headphones', 380, 1000, 0.8], ['wave', 780, 980, 0.62], ['arrow', 580, 840, 0.5]],
+    cancel: [['headphones', 380, 1000, 0.8], ['wave', 780, 980, 0.62], ['check', 560, 820, 0.45]],
+    speed: [['headphones', 380, 1000, 0.78], ['speedo', 780, 980, 0.68]],
+    low: [['headphones', 380, 1000, 0.8], ['wave', 780, 1000, 0.6], ['check', 560, 820, 0.45]],
+    high: [['headphones', 380, 1000, 0.8], ['wave', 780, 1000, 0.6], ['cross', 560, 820, 0.45]],
+    delay: [['headphones', 380, 1000, 0.8], ['clock', 780, 980, 0.7]],
+    deadpan: [['headphones', 420, 1000, 0.85], ['wave', 800, 1020, 0.5], ['check', 280, 860, 0.45]],
+  },
+  ereader: {
+    hook: [['ereader', 420, 1000, 0.95], ['sparkle', 800, 860, 0.55], ['battery', 800, 1120, 0.5]],
+    capsule: [['ereader', 380, 1000, 0.85], ['droplet', 780, 920, 0.55], ['droplet', 800, 1120, 0.45]],
+    charge: [['ereader', 380, 1000, 0.82], ['bolt', 780, 900, 0.55], ['arrow', 580, 840, 0.45]],
+    hold: [['ereader', 420, 1000, 0.88], ['battery', 800, 880, 0.55], ['clock', 800, 1120, 0.45]],
+    ppi: [['ereader', 380, 1000, 0.85], ['sparkle', 780, 920, 0.5], ['finger', 780, 1140, 0.55]],
+    refresh: [['ereader', 380, 1000, 0.82], ['clock', 780, 980, 0.7]],
+    contrast: [['ereader', 380, 1000, 0.82], ['sun', 780, 950, 0.6]],
+    deadpan: [['ereader', 420, 1000, 0.9], ['page', 800, 1020, 0.55], ['check', 280, 860, 0.45]],
+  },
+  qrcode: {
+    hook: [['qrcode', 420, 1000, 0.95], ['phone', 800, 1020, 0.55], ['sparkle', 560, 820, 0.45]],
+    birth: [['qrcode', 380, 1000, 0.85], ['factory', 780, 1040, 0.6], ['clock', 560, 820, 0.45]],
+    grid: [['qrcode', 380, 1000, 0.82], ['chip', 780, 1000, 0.58], ['arrow', 580, 840, 0.45]],
+    finder: [['qrcode', 420, 1000, 0.9], ['finger', 800, 1020, 0.55], ['check', 560, 820, 0.42]],
+    error: [['qrcode', 380, 1000, 0.85], ['shield', 780, 980, 0.62], ['droplet', 280, 860, 0.45]],
+    capacity: [['qrcode', 380, 1000, 0.82], ['page', 780, 1000, 0.58], ['speedo', 280, 860, 0.45]],
+    why: [['qrcode', 380, 1000, 0.82], ['wave', 780, 980, 0.58], ['phone', 780, 1160, 0.45]],
+    deadpan: [['qrcode', 420, 1000, 0.88], ['check', 800, 900, 0.5], ['sparkle', 280, 880, 0.45]],
+  },
+};
+const Dec21Art: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  const fam = DEC21[art];
+  const items = fam?.[variant] || fam?.[Object.keys(fam || {})[0]] || [];
+  return <G>{items.map(([name, x, y, s], i) => <React.Fragment key={i}>{renderDecProp(name, t, accent, x, y, s)}</React.Fragment>)}</G>;
 };
 const Dec20Art: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
   const fam = DEC20[art];
@@ -1213,6 +1600,7 @@ const Dec20Art: React.FC<{art: string; variant: string; t: number; accent: strin
 
 export const CartoonArt: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
   if (DEC20[art]) return <Dec20Art art={art} variant={variant} t={t} accent={accent} />;
+  if (DEC21[art]) return <Dec21Art art={art} variant={variant} t={t} accent={accent} />;
   switch (art) {
     case 'nuclear':
       return <Nuclear t={t} accent={accent} variant={variant} />;

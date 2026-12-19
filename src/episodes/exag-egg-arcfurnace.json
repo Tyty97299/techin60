@@ -1,0 +1,272 @@
+{
+  "slug": "exag-egg-arcfurnace",
+  "title": "Boiling an Egg in an Electric Arc Furnace",
+  "topic": "Electric arc furnace temperatures compared with cooking an egg",
+  "episodeNumber": 268,
+  "category": "exaggerated",
+  "hookStyle": "warning",
+  "hookType": "warning",
+  "hookScore": 8.5,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "13:20",
+  "accent": "#FF7A3D",
+  "accent2": "#FFD34D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 7.3,
+      "art": "arcfurnace",
+      "variant": "hook",
+      "kicker": "WARNING",
+      "headline": {
+        "text": "3,600 C",
+        "highlight": "3,600 C",
+        "size": 100
+      },
+      "voice": "Never boil an egg in an electric arc furnace. The arc reaches 3,600 degrees Celsius. An egg is done at 70.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ],
+      "stat": {
+        "kicker": "ARC TEMPERATURE",
+        "value": 3600,
+        "display": "3,600",
+        "label": "DEGREES C",
+        "note": "arc root, 3,600 to 4,300 C"
+      }
+    },
+    {
+      "id": "furnace",
+      "type": "cartoon",
+      "seconds": 10.91,
+      "art": "arcfurnace",
+      "variant": "furnace",
+      "kicker": "ARC FURNACE",
+      "headline": {
+        "text": "MELTS STEEL",
+        "highlight": "MELTS STEEL",
+        "size": 100
+      },
+      "voice": "An electric arc furnace melts scrap steel with graphite electrodes. The arc burns at 3,600 to 4,300 degrees Celsius. The steel bath reaches 1,600 degrees.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "eggcook",
+      "type": "cartoon",
+      "seconds": 8.33,
+      "art": "arcfurnace",
+      "variant": "eggcook",
+      "kicker": "THE EGG",
+      "headline": {
+        "text": "SETS AT 70 C",
+        "highlight": "70 C",
+        "size": 100
+      },
+      "voice": "An egg white sets at 62 to 65 degrees Celsius. The yolk sets near 70. That is gentle heat, not a 3,600 degree arc.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "tooClose",
+      "type": "cartoon",
+      "seconds": 7.38,
+      "art": "arcfurnace",
+      "variant": "tooClose",
+      "kicker": "TOO CLOSE",
+      "headline": {
+        "text": "GONE",
+        "highlight": "GONE",
+        "size": 100
+      },
+      "voice": "Put an egg near the arc and the shell cracks in a burst of steam. The rest turns to carbon. The furnace is built for steel, not breakfast.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "type": "cartoon",
+      "seconds": 7.19,
+      "art": "arcfurnace",
+      "variant": "energy",
+      "kicker": "ENERGY",
+      "headline": {
+        "text": "400 KWH PER TONNE",
+        "highlight": "400 KWH",
+        "size": 100
+      },
+      "voice": "An arc furnace uses about 400 kilowatt hours per tonne of steel. An egg weighs 50 grams. Do not do the math for one egg.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "type": "cartoon",
+      "seconds": 7.05,
+      "art": "arcfurnace",
+      "variant": "steel",
+      "kicker": "REAL USE",
+      "headline": {
+        "text": "SCRAP STEEL",
+        "highlight": "SCRAP STEEL",
+        "size": 100
+      },
+      "voice": "Arc furnaces melt recycled scrap steel. One charge takes 30 to 60 minutes. The arc is the hottest tool in the steel mill.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "type": "cartoon",
+      "seconds": 7.52,
+      "art": "arcfurnace",
+      "variant": "works",
+      "kicker": "WHAT WORKS",
+      "headline": {
+        "text": "100 C WATER",
+        "highlight": "100 C",
+        "size": 100
+      },
+      "voice": "To cook an egg, you need 100 degree water or steam. It takes about 3 minutes for a soft boil, 10 for hard. A furnace cannot go that low.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 5.32,
+      "art": "arcfurnace",
+      "variant": "deadpan",
+      "kicker": "REAL ANSWER",
+      "headline": {
+        "text": "USE A POT",
+        "highlight": "POT",
+        "size": 100
+      },
+      "voice": "So an arc furnace would boil an egg, then erase it. A pot of water is the right tool. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}
