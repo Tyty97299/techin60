@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  GH_REPO: Tyty97299/techin60
   BATCH_SLUGS: >-
     exag-wifi-satellite
     exag-watch-windfarm
