@@ -16,22 +16,22 @@ concurrency:
 
 env:
   BATCH_SLUGS: >-
-    exag-phone-sun
-    exag-fridge-datacenter
-    exag-text-train
-    exag-page-3dprinter
-    exag-toast-volcano
-    exag-bike-rocket
-    exag-flashlight-fusion
-    exag-airbag-phone
-    whatif-infinite-battery
-    whatif-see-wifi
-    whatif-hologram-screens
-    whatif-tired-computers
-    explainer-gps
-    explainer-nfc-tap
-    explainer-ssd-fast
-  RELEASE_TAG: batch-2026-12-20
+    exag-charger-hydrodam
+    exag-laptop-jetengine
+    exag-movie-dialup
+    exag-led-powergrid
+    exag-pizza-laser
+    exag-egg-arcfurnace
+    exag-backup-punchcards
+    exag-selfie-voyager
+    whatif-computers-light
+    whatif-internet-down-year
+    whatif-taste-screen
+    whatif-internet-curfew
+    explainer-noise-cancel
+    explainer-eink
+    explainer-qr-code
+  RELEASE_TAG: batch-2026-12-21
 
 jobs:
   prepare:
@@ -43,18 +43,18 @@ jobs:
           ref: main
       - name: Sync source update (once, from SYNC_URL)
         env:
-          SYNC_URL: https://pomf2.lain.la/f/x05tlnuc.tar.gz
+          SYNC_URL: https://pomf2.lain.la/f/mrwu4lsj.tar.gz
         run: |
-          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1220-done ]; then
+          if [ -n "$SYNC_URL" ] && [ ! -f .batch-sync-1221-done ]; then
             curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
             rm -f scripts/fetch-demo-assets.mjs
             tar xzf /tmp/sync.tar.gz -C .
             git checkout -- .github
-            touch .batch-sync-1220-done
+            touch .batch-sync-1221-done
             git config user.name "techin60-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1220-done
-            git commit -m "feat: batch 2026-12-20 (15 episodes, hooks, analytics tools) [skip ci]" || true
+            git add -A src scripts README.md package.json package-lock.json tsconfig.json remotion.config.ts analytics docs .batch-sync-1221-done
+            git commit -m "feat: batch 2026-12-21 (15 episodes, real metrics, experiments doc) [skip ci]" || true
             git push
           else
             echo "sync skipped"
@@ -114,21 +114,21 @@ jobs:
       fail-fast: false
       matrix:
         slug:
-          - exag-phone-sun
-          - exag-fridge-datacenter
-          - exag-text-train
-          - exag-page-3dprinter
-          - exag-toast-volcano
-          - exag-bike-rocket
-          - exag-flashlight-fusion
-          - exag-airbag-phone
-          - whatif-infinite-battery
-          - whatif-see-wifi
-          - whatif-hologram-screens
-          - whatif-tired-computers
-          - explainer-gps
-          - explainer-nfc-tap
-          - explainer-ssd-fast
+          - exag-charger-hydrodam
+          - exag-laptop-jetengine
+          - exag-movie-dialup
+          - exag-led-powergrid
+          - exag-pizza-laser
+          - exag-egg-arcfurnace
+          - exag-backup-punchcards
+          - exag-selfie-voyager
+          - whatif-computers-light
+          - whatif-internet-down-year
+          - whatif-taste-screen
+          - whatif-internet-curfew
+          - explainer-noise-cancel
+          - explainer-eink
+          - explainer-qr-code
     steps:
       - uses: actions/checkout@v4
         with:
@@ -191,14 +191,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-20 (15 episodes)" \
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-21 (15 episodes)" \
               --notes "15 episodes in the flat-vector cartoon style: 8 exaggerated, 4 What-if, 3 explainers.
-          65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+40% narrator) + SFX only, NO background music.
-          Denser scripts (~205 words/min), composition change every 1.7 s, solid facts with sources in docs/research-2026-12-20.md.
-          Hook work: 5 candidates scored per episode; best hook opens each episode; 9 hook types across the 15 episodes (hookType + hookScore in JSON).
-          Experiments: caption-style test (no captions on exag-page-3dprinter), visual test (multi-prop compositions on exag-phone-sun).
-          Comment prompts inside the outro: exag-phone-sun, whatif-see-wifi, explainer-gps.
-          New analytics tools: npm run rank (account-average multiples by hook type), npm run plan (weekly content plan), npm run review (profile review).
+          65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+45% narrator) + SFX only, NO background music.
+          Retention fixes: payoff or absurd image in the first 2 s, hook under 12 words, composition change every 1.7 s, new art prop on every beat.
+          Facts and sources: docs/research-2026-12-21.md. Hook scoring: 5 candidates per episode, best hook opens; 10 hook types across 15 episodes.
+          Experiments (docs/experiments.md): zero-word visual cold open (exag-pizza-laser), comment-prompt ending (exag-charger-hydrodam), first-person question hook (explainer-noise-cancel).
+          Comment prompts: exag-charger-hydrodam (DAM), whatif-taste-screen (TASTE), explainer-noise-cancel (NOISE).
+          Real numbers for ranking and the weekly plan: analytics/metrics.json (11 videos, Zernio sync 2026-12-19 10:49 UTC), docs/ranking.md, docs/weekly-plan.md, docs/profile-review.md.
           Includes one contact sheet per episode. Old releases are left untouched.
           See src/episodes/batch.json for ET publish slots."
           fi
