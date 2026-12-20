@@ -1,11 +1,25 @@
 {
-  "source": "TikTok @tylian.dev, pulled via Zernio, synced 2026-12-19 10:49 UTC",
-  "date": "2026-12-18",
-  "notes": "All 11 videos published so far (6 from 2026-12-18, 5 from 2026-12-19). 2026-12-19 v2 batch starts publishing 2026-12-19 08:00 ET, so it has no numbers yet.",
+  "source": "TikTok @tylian.dev via Zernio, account 6b24597852be72d711755661, synced 2026-12-20",
+  "date": "2026-12-20",
+  "account": "6b24597852be72d711755661",
+  "notes": "Zernio pull on 2026-12-20. 2026-12-18 had 514 views and 8 likes over 8 posts. 2026-12-19 had 11 posts with 2 views total, 0 likes and 0 comments; the two viewed posts had average watch time 32.1 s and 17.2 s. Every post since 2026-12-18 17:00 ET shows 0 views. The account may be under a platform restriction, so hooks and first frames matter more than volume now. The per-episode rows below come from the earlier 2026-12-19 10:49 UTC pull and can lag these daily totals.",
+  "restriction": {
+    "possible": true,
+    "note": "The account may be under a platform restriction. Every post since 2026-12-18 17:00 ET shows 0 views. Hooks and first frames matter more than volume now. Do not increase output to fix it; cap is 5 videos per day."
+  },
+  "daily": [
+    {"date": "2026-12-18", "posts": 8, "views": 514, "likes": 8, "comments": null, "note": "8 posts, 514 views, 8 likes."},
+    {"date": "2026-12-19", "posts": 11, "views": 2, "likes": 0, "comments": 0, "note": "11 posts, 2 views total, 0 likes, 0 comments. Both viewed posts had average watch time 32.1 s and 17.2 s."},
+    {"date": "2026-12-20", "posts": null, "views": 0, "likes": null, "comments": null, "note": "Every post since 2026-12-18 17:00 ET shows 0 views."}
+  ],
   "retention": {
-    "avgWatchSecMin": 3.5,
-    "avgWatchSecMax": 9,
-    "note": "Account-level average watch time is 3.5 to 9 seconds per view. Per-video watch time was not in this pull, so watchPct is left empty (not zero)."
+    "avgWatchSecMin": 17.2,
+    "avgWatchSecMax": 32.1,
+    "viewedPosts": [
+      {"date": "2026-12-19", "avgWatchSec": 32.1},
+      {"date": "2026-12-19", "avgWatchSec": 17.2}
+    ],
+    "note": "Only two posts had watch time in this pull (both from 2026-12-19): 32.1 s and 17.2 s. Per-video watch time for the other posts was not in this pull, so watchPct is left empty (not zero)."
   },
   "followers": 0,
   "followsGained": 1,
