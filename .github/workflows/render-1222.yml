@@ -1,0 +1,189 @@
+name: Render batch 2026-12-22 (5 episodes)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-1222
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  BATCH_SLUGS: >-
+    exag-glass-fire-hydrant
+    exag-paper-plane-railgun
+    exag-pool-laptop-charger
+    whatif-absolute-zero-computer
+    explainer-audio-match
+  RELEASE_TAG: batch-2026-12-22
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sync batch 2026-12-22 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/0mpxlb6f.tar.gz
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src public/audio scripts analytics metrics docs || true
+          if git diff --cached --quiet; then
+            echo "no source changes to commit"
+          else
+            git commit -m "feat: batch 2026-12-22 (5 episodes, new metrics, comment prompts) [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push || echo "WARN: push skipped; render jobs use the tarball"
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Generate sound effects
+        run: node scripts/generate-sfx.mjs 66
+      - name: Verify no background music in the render engine
+        run: |
+          if grep -rn "techin60-bed.wav" src/; then
+            echo "ERROR: music bed still referenced in src/"
+            exit 1
+          fi
+          echo "OK: no music bed in src/"
+      - name: Commit generated assets back to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets public/fonts public/audio public/music public/sfx src/episodes/generated
+          if git diff --cached --quiet; then
+            echo "no asset changes"
+          else
+            git commit -m "chore: regenerate batch 2026-12-22 assets and voice-over [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push || echo "WARN: asset push skipped"
+          fi
+      - name: Create the batch-2026-12-22 release early
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --title "Tech in 60 - batch 2026-12-22 (5 episodes)" \
+              --notes "Batch 2026-12-22: exactly 5 new episodes (3 exaggerated, 1 what-if, 1 explainer), unscheduled and unposted.
+          Flat-vector cartoon style, 65.0 s, 1080x1920, 30 fps, H.264 + AAC, voice (+45% narrator) + SFX only, NO background music.
+          Retention rules: payoff or absurd image from the first frame, hook 8 words or fewer (best scored hook), bot mascot in every beat, composition change every 1.7 s, 10 new art prop families.
+          Zero-word visual cold open (image + SFX only for the first 2 s, then voice): exag-paper-plane-railgun.
+          Comment prompts: exag-paper-plane-railgun (Comment PLANE if you want part 2), whatif-absolute-zero-computer (Comment COLD if you want part 2).
+          Metrics file updated from the Zernio pull (2026-12-18: 514 views / 8 likes over 8 posts; 2026-12-19: 11 posts, 2 views, 0 likes, 0 comments; zero views since 2026-12-18 17:00 ET; possible platform restriction).
+          One MP4 plus one contact sheet per episode. Old releases are not touched."
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assets
+          path: |
+            public
+            src/episodes/generated
+          if-no-files-found: error
+
+  sanity:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - name: Sync batch 2026-12-22 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/0mpxlb6f.tar.gz
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Visual sanity check (all 5 episodes)
+        run: node scripts/sanity.mjs $BATCH_SLUGS
+
+  render:
+    needs: [prepare, sanity]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        slug:
+          - exag-glass-fire-hydrant
+          - exag-paper-plane-railgun
+          - exag-pool-laptop-charger
+          - whatif-absolute-zero-computer
+          - explainer-audio-match
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Sync batch 2026-12-22 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/0mpxlb6f.tar.gz
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
+      - name: Check duration and format
+        run: |
+          f="out/${{ matrix.slug }}.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Build contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ matrix.slug }}.mp4" \
+            -vf "select='eq(n\,60)+eq(n\,360)+eq(n\,660)+eq(n\,960)+eq(n\,1260)+eq(n\,1560)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 "out/${{ matrix.slug }}-contact-sheet.jpg"
+      - name: Publish this episode to the release as soon as it is ready
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "$RELEASE_TAG" "out/${{ matrix.slug }}.mp4" "out/${{ matrix.slug }}-contact-sheet.jpg" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.slug }}
+          path: |
+            out/${{ matrix.slug }}.mp4
+            out/${{ matrix.slug }}-contact-sheet.jpg
+          if-no-files-found: error
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify all 5 episodes and contact sheets are on the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort > /tmp/assets.txt
+          cat /tmp/assets.txt
+          fail=0
+          for s in $BATCH_SLUGS; do
+            grep -qx "${s}.mp4" /tmp/assets.txt || { echo "MISSING ${s}.mp4"; fail=1; }
+            grep -qx "${s}-contact-sheet.jpg" /tmp/assets.txt || { echo "MISSING ${s}-contact-sheet.jpg"; fail=1; }
+          done
+          test "$(wc -l < /tmp/assets.txt)" -eq 10 || { echo "expected 10 assets"; fail=1; }
+          exit $fail
