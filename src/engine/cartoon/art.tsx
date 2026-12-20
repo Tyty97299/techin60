@@ -1211,7 +1211,335 @@ const Egg21: React.FC<{t: number; accent: string; x?: number; y?: number; s?: nu
   </G>
 );
 
-type DecProp = 'sun' | 'phone' | 'fridge' | 'can' | 'server' | 'fan' | 'house' | 'train' | 'envelope' | 'globe' | 'clock' | 'rocket' | 'reactor' | 'bolt' | 'battery' | 'shield' | 'warning' | 'arrow' | 'cable' | 'sparkle' | 'speedo' | 'cloud' | 'chip' | 'wave' | 'satellite' | 'router' | 'wifi' | 'dish' | 'factory' | 'socket' | 'cord' | 'watch' | 'droplet' | 'printer' | 'page' | 'volcano' | 'toast' | 'bike' | 'airbag' | 'holo' | 'super' | 'brick' | 'hands' | 'finger' | 'check' | 'cross' | 'dam' | 'jet' | 'modem' | 'led' | 'pizza' | 'laser' | 'furnace' | 'egg' | 'card' | 'voyager' | 'prism' | 'taste' | 'moon' | 'headphones' | 'ereader' | 'qrcode' | 'tearcable';
+/* ------------------------------------------------------------------ */
+/* 2026-12-19-v3 props                                                 */
+/* ------------------------------------------------------------------ */
+const OrbitRouter: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <ellipse cx={0} cy={10} rx={230} ry={80} fill="none" stroke={accent} strokeWidth={8} strokeDasharray="18 14" strokeDashoffset={-t * 40} />
+    <rect x={-110} y={-60} width={220} height={120} rx={26} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <circle cx={-60} cy={-10} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+    <circle cx={-20} cy={-10} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+    <path d="M 40 -10 L 90 -10 M 40 20 L 90 20" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    <path d="M -60 -60 L -90 -150 M 60 -60 L 90 -150" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+    <circle cx={-90} cy={-150} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+    <circle cx={90} cy={-150} r={12} fill={accent} stroke={INK} strokeWidth={5} />
+  </G>
+);
+const WindTurbineProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -18 220 L -8 -90 L 8 -90 L 18 220 Z" fill={WHITE} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <circle cx={0} cy={-100} r={26} fill={accent} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2].map((i) => {
+      const a = t * 2.4 + (i * Math.PI * 2) / 3;
+      return <path key={i} d={`M 0 -100 L ${Math.cos(a) * 170} ${-100 + Math.sin(a) * 170}`} stroke={INK} strokeWidth={18} strokeLinecap="round" />;
+    })}
+    <circle cx={0} cy={-100} r={10} fill={WHITE} stroke={INK} strokeWidth={5} />
+  </G>
+);
+const SmartWatch: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.4) * 5}>
+    <rect x={-52} y={-190} width={104} height={90} rx={22} fill={accent} stroke={INK} strokeWidth={8} />
+    <rect x={-52} y={100} width={104} height={90} rx={22} fill={accent} stroke={INK} strokeWidth={8} />
+    <rect x={-110} y={-110} width={220} height={220} rx={54} fill={WHITE} stroke={INK} strokeWidth={9} />
+    <rect x={-82} y={-82} width={164} height={164} rx={36} fill={INK} />
+    <path d={`M 0 0 L ${Math.cos(t * 2) * 48} ${Math.sin(t * 2) * 48}`} stroke={accent} strokeWidth={10} strokeLinecap="round" />
+    <circle cx={0} cy={0} r={10} fill={WHITE} />
+    <path d="M -46 62 Q 0 86 46 62" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+  </G>
+);
+const IceShelfProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -240 150 L -200 -60 L -60 -110 L 80 -70 L 240 -100 L 240 150 Z" fill="#DDF6FF" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <path d="M -200 -60 L -60 -110 L 80 -70 L 240 -100 L 240 -30 L 80 0 L -60 -40 L -200 10 Z" fill={accent} opacity={0.55} stroke={INK} strokeWidth={6} />
+    <path d="M -150 40 L -110 40 M -40 70 L 10 70 M 90 30 L 150 30" stroke={INK} strokeWidth={7} strokeLinecap="round" opacity={0.5} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 0.6 + i / 3) % 1;
+      return <circle key={i} cx={-120 + i * 120} cy={-150 - p * 60} r={10} fill={WHITE} stroke={INK} strokeWidth={4} opacity={1 - p} />;
+    })}
+  </G>
+);
+const CarWashArch: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -220 190 L -220 -80 Q 0 -210 220 -80 L 220 190" fill="none" stroke={INK} strokeWidth={26} strokeLinecap="round" />
+    <path d="M -220 190 L -220 -80 Q 0 -210 220 -80 L 220 190" fill="none" stroke={accent} strokeWidth={12} strokeLinecap="round" />
+    {[-120, 0, 120].map((cx, i) => (
+      <g key={i}>
+        <rect x={cx - 34} y={-40} width={68} height={190} rx={30} fill={WHITE} stroke={INK} strokeWidth={7} />
+        {[0, 1, 2, 3].map((j) => (
+          <line key={j} x1={cx - 26} y1={-10 + j * 42} x2={cx + 26} y2={-10 + j * 42} stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+        ))}
+      </g>
+    ))}
+    {[0, 1, 2, 3, 4].map((i) => {
+      const p = (t * 1.4 + i / 5) % 1;
+      return <path key={i} d={`M ${-160 + i * 80} ${-150 + p * 120} q -12 18 0 30 q 12 -12 0 -30`} fill="none" stroke="#38C6FF" strokeWidth={7} opacity={1 - p * 0.6} />;
+    })}
+  </G>
+);
+const SuperRack: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-150} y={-210} width={300} height={420} rx={20} fill="#2C2F45" stroke={INK} strokeWidth={8} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <g key={i}>
+        <rect x={-120} y={-180 + i * 62} width={240} height={44} rx={8} fill="#3D4160" stroke={INK} strokeWidth={5} />
+        {[0, 1, 2, 3, 4].map((j) => (
+          <circle key={j} cx={-90 + j * 40} cy={-158 + i * 62} r={8} fill={Math.sin(t * 5 + i + j) > 0 ? accent : '#7CF2C8'} />
+        ))}
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.2 + i / 3) % 1;
+      return <path key={i} d={`M ${-100 + i * 100} ${-230 - p * 50} q 14 -20 0 -34 q -14 14 0 34`} fill="none" stroke={accent} strokeWidth={7} opacity={1 - p} />;
+    })}
+  </G>
+);
+const KeyLock: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.3) * 4}>
+    <rect x={-110} y={-20} width={220} height={190} rx={30} fill={WHITE} stroke={INK} strokeWidth={9} />
+    <path d="M -60 -20 L -60 -90 Q -60 -170 0 -170 Q 60 -170 60 -90 L 60 -20" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+    <circle cx={0} cy={60} r={26} fill={accent} stroke={INK} strokeWidth={7} />
+    <rect x={-9} y={70} width={18} height={46} rx={6} fill={INK} />
+    <path d="M 120 120 L 220 120 M 180 120 L 180 160 M 210 120 L 210 150" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+  </G>
+);
+const Telegraph: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => {
+  const press = Math.abs(Math.sin(t * 4)) > 0.6 ? 14 : 0;
+  return (
+    <G x={x} y={y} s={s}>
+      <rect x={-190} y={40} width={380} height={50} rx={14} fill="#8A6A4A" stroke={INK} strokeWidth={8} />
+      <rect x={-120} y={-30} width={70} height={80} rx={12} fill={WHITE} stroke={INK} strokeWidth={7} />
+      <path d={`M -85 -30 L 60 ${-90 + press}`} stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      <circle cx={60} cy={-90 + press} r={26} fill={accent} stroke={INK} strokeWidth={7} />
+      <rect x={110} y={-10} width={60} height={60} rx={10} fill={WHITE} stroke={INK} strokeWidth={7} />
+      {[0, 1, 2].map((i) => {
+        const p = (t * 1.5 + i / 3) % 1;
+        return <circle key={i} cx={-150 + p * 300} cy={-150 - p * 40} r={10} fill={accent} opacity={1 - p} />;
+      })}
+    </G>
+  );
+};
+const MorseDots: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
+      const on = Math.sin(t * 4 - i * 0.7) > 0;
+      return i % 3 === 1 ? (
+        <rect key={i} x={-190 + i * 50} y={-14} width={38} height={28} rx={14} fill={on ? accent : WHITE} stroke={INK} strokeWidth={6} />
+      ) : (
+        <circle key={i} cx={-171 + i * 50} cy={0} r={14} fill={on ? accent : WHITE} stroke={INK} strokeWidth={6} />
+      );
+    })}
+  </G>
+);
+const FiberLine: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -240 120 Q -120 -160 0 20 Q 120 200 240 -100" fill="none" stroke={INK} strokeWidth={22} strokeLinecap="round" />
+    <path d="M -240 120 Q -120 -160 0 20 Q 120 200 240 -100" fill="none" stroke={accent} strokeWidth={10} strokeLinecap="round" />
+    {[0, 1, 2, 3].map((i) => {
+      const p = (t * 0.9 + i / 4) % 1;
+      const x0 = -240 + p * 480;
+      const y0 = 120 - Math.sin(p * Math.PI) * 200 + (p > 0.5 ? (p - 0.5) * 260 : 0);
+      return <circle key={i} cx={x0} cy={y0} r={16} fill={WHITE} stroke={INK} strokeWidth={6} />;
+    })}
+  </G>
+);
+const MegaChip: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-170} y={-170} width={340} height={340} rx={30} fill="#2C2F45" stroke={INK} strokeWidth={9} />
+    <rect x={-100} y={-100} width={200} height={200} rx={20} fill={withAlpha(accent, 0.55)} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <g key={i}>
+        <rect x={-150 + i * 54} y={-200} width={28} height={30} rx={5} fill={accent} stroke={INK} strokeWidth={5} />
+        <rect x={-150 + i * 54} y={170} width={28} height={30} rx={5} fill={accent} stroke={INK} strokeWidth={5} />
+      </g>
+    ))}
+    <path d={`M -60 0 L -20 ${Math.sin(t * 5) * 40} L 20 0 L 60 ${Math.cos(t * 5) * 40}`} fill="none" stroke={WHITE} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+  </G>
+);
+const FingerGrid: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-180} y={-220} width={360} height={440} rx={40} fill={WHITE} stroke={INK} strokeWidth={9} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <ellipse key={i} cx={0} cy={-10} rx={130 - i * 20} ry={170 - i * 26} fill="none" stroke={i === 2 ? accent : INK} strokeWidth={i === 2 ? 12 : 7} strokeDasharray={i % 2 ? '26 16' : undefined} strokeDashoffset={-t * 20} opacity={0.85} />
+    ))}
+    {[0, 1, 2, 3].map((i) => (
+      <line key={i} x1={-150} y1={-150 + i * 100} x2={150} y2={-150 + i * 100} stroke={accent} strokeWidth={4} opacity={0.45} />
+    ))}
+  </G>
+);
+const CloudRack: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -170 60 Q -230 60 -230 0 Q -230 -60 -160 -60 Q -140 -140 -50 -140 Q 40 -140 60 -70 Q 150 -80 160 0 Q 230 0 230 60 Z" fill={WHITE} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <rect x={-110} y={80} width={220} height={150} rx={16} fill="#2C2F45" stroke={INK} strokeWidth={8} />
+    {[0, 1, 2].map((i) => (
+      <g key={i}>
+        <rect x={-86} y={98 + i * 40} width={172} height={26} rx={6} fill="#3D4160" stroke={INK} strokeWidth={4} />
+        <circle cx={-60 + Math.abs(Math.sin(t * 4 + i)) * 100} cy={111 + i * 40} r={7} fill={accent} />
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.1 + i / 3) % 1;
+      return <circle key={i} cx={-120 + i * 120} cy={-170 - p * 50} r={12} fill={accent} opacity={1 - p} />;
+    })}
+  </G>
+);
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-22 props                                                    */
+/* ------------------------------------------------------------------ */
+const FireHydrantProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-52} y={-140} width={104} height={70} rx={18} fill={accent} stroke={INK} strokeWidth={9} />
+    <rect x={-70} y={-70} width={140} height={260} rx={26} fill={WHITE} stroke={INK} strokeWidth={9} />
+    <rect x={-96} y={-24} width={50} height={68} rx={16} fill={accent} stroke={INK} strokeWidth={8} />
+    <rect x={46} y={-24} width={50} height={68} rx={16} fill={accent} stroke={INK} strokeWidth={8} />
+    <rect x={-92} y={120} width={184} height={46} rx={14} fill={WHITE} stroke={INK} strokeWidth={8} />
+    <circle cx={0} cy={-105} r={18} fill={WHITE} stroke={INK} strokeWidth={7} />
+    <path d={`M 0 -84 L 0 ${-20 + Math.sin(t * 3) * 6}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.3 + i / 3) % 1;
+      return <path key={i} d={`M ${-104 - p * 36} ${-4 - p * 34} q -10 14 0 24 q 10 -10 0 -24`} fill="none" stroke={accent} strokeWidth={7} opacity={1 - p} />;
+    })}
+  </G>
+);
+const WaterGlass: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <path d="M -86 -120 L 86 -120 L 68 130 L -68 130 Z" fill={WHITE} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <path d={`M -74 20 Q -40 ${10 + Math.sin(t * 3) * 8} 0 20 T 74 20 L 64 122 L -64 122 Z`} fill={withAlpha(accent, 0.75)} stroke={INK} strokeWidth={6} />
+    <path d="M -70 -40 L -62 20 M -70 -40 L 70 -40" stroke={INK} strokeWidth={7} strokeLinecap="round" opacity={0.5} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.1 + i / 3) % 1;
+      return <circle key={i} cx={-40 + i * 40} cy={-150 + p * 70} r={9} fill={accent} stroke={INK} strokeWidth={4} opacity={1 - p * 0.5} />;
+    })}
+  </G>
+);
+const RailgunProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-230} y={-70} width={460} height={54} rx={14} fill={WHITE} stroke={INK} strokeWidth={8} transform="rotate(-12 0 0)" />
+    <rect x={-230} y={16} width={460} height={54} rx={14} fill={WHITE} stroke={INK} strokeWidth={8} transform="rotate(-12 0 0)" />
+    <rect x={-210} y={-40} width={420} height={40} rx={8} fill={accent} opacity={0.55} transform="rotate(-12 0 0)" />
+    <rect x={-150} y={110} width={300} height={90} rx={20} fill="#2C2F45" stroke={INK} strokeWidth={9} />
+    <circle cx={-80} cy={155} r={20} fill={accent} stroke={INK} strokeWidth={6} />
+    <circle cx={0} cy={155} r={20} fill={accent} stroke={INK} strokeWidth={6} />
+    <circle cx={80} cy={155} r={20} fill={accent} stroke={INK} strokeWidth={6} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 2.2 + i / 3) % 1;
+      return <path key={i} d={`M ${150 + p * 90} ${-150 - p * 20} L ${210 + p * 90} ${-168 - p * 20}`} stroke={accent} strokeWidth={10} strokeLinecap="round" opacity={1 - p} />;
+    })}
+    <path d="M -270 -20 q -20 40 0 80 q 20 -40 0 -80 Z" fill="#FFC83D" stroke={INK} strokeWidth={6} opacity={0.7 + 0.3 * Math.sin(t * 8)} />
+  </G>
+);
+const PaperPlaneProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={-8 + Math.sin(t * 1.6) * 4}>
+    <path d="M -210 20 L 210 -90 L -30 40 L -60 130 L 20 44 Z" fill={WHITE} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <path d="M 210 -90 L -60 130" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+    <path d="M -210 20 L 210 -90" stroke={accent} strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.4 + i / 3) % 1;
+      return <circle key={i} cx={-130 + p * 120} cy={120 + p * 70} r={9} fill={accent} opacity={1 - p} />;
+    })}
+  </G>
+);
+const PoolProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-260} y={-40} width={520} height={260} rx={60} fill={WHITE} stroke={INK} strokeWidth={10} />
+    <rect x={-230} y={-10} width={460} height={200} rx={46} fill={withAlpha(accent, 0.9)} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2].map((i) => {
+      const off = Math.sin(t * 2 + i) * 14;
+      return <path key={i} d={`M -190 ${50 + i * 46} q 40 -18 80 0 t 80 0 t 80 0 t 80 0`} fill="none" stroke={WHITE} strokeWidth={9} strokeLinecap="round" opacity={0.85} transform={`translate(${off} 0)`} />;
+    })}
+    <path d="M 190 -40 L 190 -130 M 240 -40 L 240 -130 M 190 -130 L 240 -130" stroke={INK} strokeWidth={10} strokeLinecap="round" fill="none" />
+    {[0, 1].map((i) => {
+      const p = (t * 0.9 + i / 2) % 1;
+      return <path key={i} d={`M ${-120 + i * 100} -70 q 18 -22 0 -40 q -18 18 0 40`} fill="none" stroke={accent} strokeWidth={7} opacity={1 - p} />;
+    })}
+  </G>
+);
+const LaptopChargerProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.2) * 3}>
+    <rect x={-170} y={-110} width={340} height={210} rx={42} fill={WHITE} stroke={INK} strokeWidth={10} />
+    <rect x={-130} y={-70} width={260} height={130} rx={26} fill={withAlpha(accent, 0.7)} stroke={INK} strokeWidth={7} />
+    <text x={0} y={16} textAnchor="middle" fontFamily="Inter, sans-serif" fontWeight={900} fontSize={54} fill={INK}>65W</text>
+    <path d="M -170 0 q -130 0 -140 130 q 0 90 -40 90" fill="none" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+    <rect x={-40} y={-150} width={26} height={44} rx={6} fill={INK} />
+    <rect x={14} y={-150} width={26} height={44} rx={6} fill={INK} />
+    {[0, 1, 2].map((i) => {
+      const p = (t * 1.5 + i / 3) % 1;
+      return <circle key={i} cx={-50 + i * 50} cy={-170 - p * 40} r={9} fill={accent} stroke={INK} strokeWidth={4} opacity={1 - p} />;
+    })}
+  </G>
+);
+const FrozenChipProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-170} y={-170} width={340} height={340} rx={36} fill="#2C2F45" stroke={INK} strokeWidth={10} />
+    <rect x={-112} y={-112} width={224} height={224} rx={24} fill={withAlpha(accent, 0.55)} stroke={INK} strokeWidth={7} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <g key={i}>
+        <rect x={-150 + i * 54} y={-204} width={28} height={34} rx={5} fill={accent} stroke={INK} strokeWidth={5} />
+        <rect x={-150 + i * 54} y={170} width={28} height={34} rx={5} fill={accent} stroke={INK} strokeWidth={5} />
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => {
+      const a = (i * Math.PI) / 3 + t * 0.5;
+      return <line key={i} x1={-86 * Math.cos(a)} y1={-86 * Math.sin(a)} x2={86 * Math.cos(a)} y2={86 * Math.sin(a)} stroke={WHITE} strokeWidth={12} strokeLinecap="round" />;
+    })}
+    <circle cx={0} cy={0} r={20} fill={WHITE} stroke={INK} strokeWidth={6} />
+    <path d={`M -190 -220 L 190 -220`} stroke={accent} strokeWidth={10} strokeLinecap="round" opacity={0.7} />
+  </G>
+);
+const SnowflakeProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={t * 20}>
+    {[0, 1, 2].map((i) => {
+      const a = (i * Math.PI) / 3;
+      return <line key={i} x1={-110 * Math.cos(a)} y1={-110 * Math.sin(a)} x2={110 * Math.cos(a)} y2={110 * Math.sin(a)} stroke={accent} strokeWidth={14} strokeLinecap="round" />;
+    })}
+    <circle cx={0} cy={0} r={16} fill={WHITE} stroke={INK} strokeWidth={6} />
+  </G>
+);
+const ThermometerProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 1.1) * 4}>
+    <rect x={-44} y={-200} width={88} height={330} rx={44} fill={WHITE} stroke={INK} strokeWidth={10} />
+    <rect x={-14} y={-30 + Math.sin(t * 2) * 6} width={28} height={140} rx={14} fill={accent} stroke={INK} strokeWidth={6} />
+    <circle cx={0} cy={150} r={62} fill={accent} stroke={INK} strokeWidth={10} />
+    <circle cx={0} cy={150} r={26} fill={WHITE} stroke={INK} strokeWidth={6} />
+    {[-150, -90, -30].map((yy, i) => (
+      <line key={i} x1={44} y1={yy} x2={78} y2={yy} stroke={INK} strokeWidth={8} strokeLinecap="round" />
+    ))}
+  </G>
+);
+const SpectroProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s}>
+    <rect x={-230} y={-180} width={460} height={360} rx={26} fill="#2C2F45" stroke={INK} strokeWidth={10} />
+    {Array.from({length: 11}).map((_, i) => {
+      const h = 40 + Math.abs(Math.sin(i * 1.7 + t * 1.2)) * 130;
+      return <rect key={i} x={-200 + i * 38} y={150 - h} width={26} height={h} rx={7} fill={i % 3 === 0 ? accent : '#4B5378'} stroke={INK} strokeWidth={4} />;
+    })}
+    {[0, 1, 2, 3].map((i) => {
+      const px = -150 + i * 96;
+      const py = -80 + Math.abs(Math.sin(i * 2.1 + 0.5)) * 150;
+      return (
+        <g key={i}>
+          <circle cx={px} cy={py} r={15} fill={accent} stroke={INK} strokeWidth={5} opacity={0.6 + 0.4 * Math.abs(Math.sin(t * 3 + i))} />
+          <circle cx={px} cy={py} r={28} fill="none" stroke={accent} strokeWidth={5} opacity={0.5} />
+        </g>
+      );
+    })}
+    <rect x={-230} y={-180} width={460} height={360} rx={26} fill="none" stroke={INK} strokeWidth={10} />
+  </G>
+);
+const SoundNoteProp: React.FC<{t: number; accent: string; x?: number; y?: number; s?: number}> = ({t, accent, x = 0, y = 0, s = 1}) => (
+  <G x={x} y={y} s={s} rot={Math.sin(t * 2) * 6}>
+    <ellipse cx={-40} cy={90} rx={62} ry={46} fill={accent} stroke={INK} strokeWidth={9} />
+    <path d="M 18 80 L 18 -170 L 120 -200 L 120 -110 L 48 -92 L 48 80" fill={WHITE} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+    <path d="M 18 -170 L 120 -200" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+    {[0, 1].map((i) => {
+      const p = (t * 1.3 + i / 2) % 1;
+      return <path key={i} d={`M ${100 + p * 40} ${-130 - p * 20} q 44 40 0 90`} fill="none" stroke={accent} strokeWidth={9} strokeLinecap="round" opacity={1 - p} />;
+    })}
+  </G>
+);
+
+type DecProp = 'sun' | 'phone' | 'fridge' | 'can' | 'server' | 'fan' | 'house' | 'train' | 'envelope' | 'globe' | 'clock' | 'rocket' | 'reactor' | 'bolt' | 'battery' | 'shield' | 'warning' | 'arrow' | 'cable' | 'sparkle' | 'speedo' | 'cloud' | 'chip' | 'wave' | 'satellite' | 'router' | 'wifi' | 'dish' | 'factory' | 'socket' | 'cord' | 'watch' | 'droplet' | 'printer' | 'page' | 'volcano' | 'toast' | 'bike' | 'airbag' | 'holo' | 'super' | 'brick' | 'hands' | 'finger' | 'check' | 'cross' | 'dam' | 'jet' | 'modem' | 'led' | 'pizza' | 'laser' | 'furnace' | 'egg' | 'card' | 'voyager' | 'prism' | 'taste' | 'moon' | 'headphones' | 'ereader' | 'qrcode' | 'tearcable' | 'orbitrouter' | 'windturbine' | 'smartwatch' | 'iceshelf' | 'carwash' | 'superrack' | 'keylock' | 'telegraph' | 'morsedots' | 'fiberline' | 'megachip' | 'fingergrid' | 'cloudrack' | 'hydrant' | 'glass' | 'railgun' | 'plane' | 'pool' | 'charger' | 'frochip' | 'flake' | 'thermo' | 'spectro' | 'note';
 const DEC20: Record<string, Record<string, [DecProp, number, number, number][]>> = {
   sun: {
     sun: [['sun', 540, 880, 1.5], ['phone', 540, 1160, 0.75]],
@@ -1429,7 +1757,119 @@ const renderDecProp = (name: DecProp, t: number, accent: string, x: number, y: n
     case 'ereader': return <EReader t={t} accent={accent} x={x} y={y} s={s} />;
     case 'qrcode': return <QRCode t={t} accent={accent} x={x} y={y} s={s} />;
     case 'tearcable': return <TearCable t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'orbitrouter': return <OrbitRouter t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'windturbine': return <WindTurbineProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'smartwatch': return <SmartWatch t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'iceshelf': return <IceShelfProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'carwash': return <CarWashArch t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'superrack': return <SuperRack t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'keylock': return <KeyLock t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'telegraph': return <Telegraph t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'morsedots': return <MorseDots t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'fiberline': return <FiberLine t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'megachip': return <MegaChip t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'fingergrid': return <FingerGrid t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'cloudrack': return <CloudRack t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'hydrant': return <FireHydrantProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'glass': return <WaterGlass t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'railgun': return <RailgunProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'plane': return <PaperPlaneProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'pool': return <PoolProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'charger': return <LaptopChargerProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'frochip': return <FrozenChipProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'flake': return <SnowflakeProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'thermo': return <ThermometerProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'spectro': return <SpectroProp t={t} accent={accent} x={x} y={y} s={s} />;
+    case 'note': return <SoundNoteProp t={t} accent={accent} x={x} y={y} s={s} />;
   }
+};
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-22 art families (10 new families)                           */
+/* ------------------------------------------------------------------ */
+const DEC23: Record<string, Record<string, [DecProp, number, number, number][]>> = (() => {
+  const mk = (hero: DecProp, s: DecProp[]): Record<string, [DecProp, number, number, number][]> => {
+    const L: [DecProp, number, number, number][][] = [
+      [[hero, 400, 1010, 0.95], [s[0], 790, 980, 0.62], [s[1], 560, 810, 0.45]],
+      [[hero, 540, 1000, 1.0], [s[2], 800, 830, 0.5]],
+      [[hero, 380, 1010, 0.85], [s[3], 780, 1000, 0.62], [s[4], 570, 840, 0.45]],
+      [[hero, 420, 1000, 0.9], [s[5], 800, 900, 0.55], [s[6], 800, 1140, 0.45]],
+      [[hero, 380, 1010, 0.82], [s[7], 780, 980, 0.65], [s[0], 280, 860, 0.42]],
+      [[hero, 420, 1000, 0.88], [s[1], 790, 900, 0.55], [s[2], 790, 1130, 0.45]],
+      [[hero, 400, 1000, 0.85], [s[3], 780, 1000, 0.6], [s[4], 280, 860, 0.42]],
+      [[hero, 520, 1000, 0.95], [s[5], 800, 900, 0.5], [s[6], 280, 880, 0.42]],
+    ];
+    const keys = ['hook', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'deadpan'];
+    const out: Record<string, [DecProp, number, number, number][]> = {};
+    keys.forEach((k, i) => {
+      out[k] = L[i];
+    });
+    return out;
+  };
+  return {
+    hydrant: mk('hydrant', ['glass', 'droplet', 'speedo', 'warning', 'arrow', 'clock', 'factory', 'house']),
+    hydrantfix: mk('glass', ['droplet', 'check', 'clock', 'house', 'sparkle', 'cross', 'hydrant', 'arrow']),
+    railgun: mk('railgun', ['plane', 'bolt', 'speedo', 'arrow', 'warning', 'clock', 'factory', 'sparkle']),
+    railgunfix: mk('plane', ['hands', 'speedo', 'check', 'clock', 'sparkle', 'cross', 'railgun', 'house']),
+    poolheat: mk('pool', ['charger', 'thermo', 'clock', 'arrow', 'warning', 'droplet', 'factory', 'house']),
+    poolfix: mk('pool', ['sun', 'check', 'clock', 'sparkle', 'house', 'thermo', 'socket', 'arrow']),
+    zerocomp: mk('frochip', ['flake', 'thermo', 'bolt', 'clock', 'arrow', 'warning', 'server', 'sparkle']),
+    zerofix: mk('server', ['flake', 'fan', 'clock', 'check', 'warning', 'socket', 'arrow', 'sparkle']),
+    audiomatch: mk('spectro', ['note', 'phone', 'wave', 'clock', 'arrow', 'sparkle', 'check', 'warning']),
+    audiofix: mk('phone', ['spectro', 'note', 'check', 'clock', 'sparkle', 'wave', 'cross', 'arrow']),
+  };
+})();
+const Dec23Art: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  const fam = DEC23[art];
+  const items = fam?.[variant] || fam?.[Object.keys(fam || {})[0]] || [];
+  return <G>{items.map(([name, x, y, s], i) => <React.Fragment key={i}>{renderDecProp(name, t, accent, x, y, s)}</React.Fragment>)}</G>;
+};
+
+
+/* ------------------------------------------------------------------ */
+/* 2026-12-19-v3 art families (15 new families)                        */
+/* ------------------------------------------------------------------ */
+const DEC22: Record<string, Record<string, [DecProp, number, number, number][]>> = (() => {
+  const mk = (hero: DecProp, s: DecProp[]): Record<string, [DecProp, number, number, number][]> => {
+    const L: [DecProp, number, number, number][][] = [
+      [[hero, 400, 1010, 0.95], [s[0], 790, 980, 0.62], [s[1], 560, 810, 0.45]],
+      [[hero, 540, 1000, 1.0], [s[2], 800, 830, 0.5]],
+      [[hero, 380, 1010, 0.85], [s[3], 780, 1000, 0.62], [s[4], 570, 840, 0.45]],
+      [[hero, 420, 1000, 0.9], [s[5], 800, 900, 0.55], [s[6], 800, 1140, 0.45]],
+      [[hero, 380, 1010, 0.82], [s[7], 780, 980, 0.65], [s[0], 280, 860, 0.42]],
+      [[hero, 420, 1000, 0.88], [s[1], 790, 900, 0.55], [s[2], 790, 1130, 0.45]],
+      [[hero, 400, 1000, 0.85], [s[3], 780, 1000, 0.6], [s[4], 280, 860, 0.42]],
+      [[hero, 520, 1000, 0.95], [s[5], 800, 900, 0.5], [s[6], 280, 880, 0.42]],
+    ];
+    const keys = ['hook', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'deadpan'];
+    const out: Record<string, [DecProp, number, number, number][]> = {};
+    keys.forEach((k, i) => {
+      out[k] = L[i];
+    });
+    return out;
+  };
+  return {
+    wifisat: mk('orbitrouter', ['satellite', 'wifi', 'dish', 'bolt', 'arrow', 'sparkle', 'clock', 'router']),
+    wififix: mk('router', ['wifi', 'house', 'cable', 'phone', 'check', 'arrow', 'sparkle', 'clock']),
+    windfarm: mk('windturbine', ['smartwatch', 'house', 'bolt', 'arrow', 'sparkle', 'clock', 'factory', 'cable']),
+    windwatch: mk('smartwatch', ['socket', 'cord', 'clock', 'check', 'sparkle', 'bolt', 'sun', 'house']),
+    arctic: mk('iceshelf', ['phone', 'warning', 'droplet', 'arrow', 'sparkle', 'clock', 'sun', 'cross']),
+    arcticfix: mk('phone', ['fan', 'droplet', 'clock', 'check', 'sparkle', 'warning', 'bolt', 'house']),
+    carwash: mk('carwash', ['phone', 'warning', 'droplet', 'bolt', 'cross', 'sparkle', 'clock', 'arrow']),
+    carwashfix: mk('phone', ['droplet', 'sparkle', 'check', 'clock', 'shield', 'cross', 'arrow', 'house']),
+    password: mk('superrack', ['keylock', 'bolt', 'clock', 'shield', 'arrow', 'sparkle', 'warning', 'chip']),
+    passfix: mk('keylock', ['shield', 'check', 'clock', 'chip', 'sparkle', 'arrow', 'warning', 'house']),
+    morse: mk('telegraph', ['morsedots', 'wave', 'clock', 'bolt', 'arrow', 'sparkle', 'cross', 'phone']),
+    instant: mk('fiberline', ['clock', 'globe', 'speedo', 'bolt', 'arrow', 'sparkle', 'warning', 'house']),
+    megacomputer: mk('megachip', ['bolt', 'fan', 'clock', 'speedo', 'arrow', 'sparkle', 'warning', 'server']),
+    fingerprint: mk('fingergrid', ['finger', 'chip', 'check', 'clock', 'shield', 'sparkle', 'warning', 'phone']),
+    cloudwhere: mk('cloudrack', ['server', 'cloud', 'globe', 'cable', 'bolt', 'arrow', 'sparkle', 'clock']),
+  };
+})();
+const Dec22Art: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  const fam = DEC22[art];
+  const items = fam?.[variant] || fam?.[Object.keys(fam || {})[0]] || [];
+  return <G>{items.map(([name, x, y, s], i) => <React.Fragment key={i}>{renderDecProp(name, t, accent, x, y, s)}</React.Fragment>)}</G>;
 };
 
 /* ------------------------------------------------------------------ */
@@ -1601,6 +2041,8 @@ const Dec20Art: React.FC<{art: string; variant: string; t: number; accent: strin
 export const CartoonArt: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
   if (DEC20[art]) return <Dec20Art art={art} variant={variant} t={t} accent={accent} />;
   if (DEC21[art]) return <Dec21Art art={art} variant={variant} t={t} accent={accent} />;
+  if (DEC22[art]) return <Dec22Art art={art} variant={variant} t={t} accent={accent} />;
+  if (DEC23[art]) return <Dec23Art art={art} variant={variant} t={t} accent={accent} />;
   switch (art) {
     case 'nuclear':
       return <Nuclear t={t} accent={accent} variant={variant} />;
@@ -1777,8 +2219,8 @@ const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'farm') {
     return (
       <G>
-        <WindTurbine t={t} accent={accent} x={400} y={980} s={0.85} />
-        <WindTurbine t={t} accent={accent} x={700} y={1020} s={0.7} speed={1.2} />
+        <WindTurbineProp t={t} accent={accent} x={400} y={980} s={0.85} />
+        <WindTurbineProp t={t} accent={accent} x={700} y={1020} s={0.7} />
         <Watch t={t} accent={accent} x={800} y={1200} s={0.45} />
       </G>
     );
@@ -1786,7 +2228,7 @@ const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'turbine') {
     return (
       <G>
-        <WindTurbine t={t} accent={accent} x={520} y={1000} s={1.0} />
+        <WindTurbineProp t={t} accent={accent} x={520} y={1000} s={1.0} />
         <Bolt t={t} accent={accent} x={800} y={840} s={0.6} />
       </G>
     );
@@ -1794,7 +2236,7 @@ const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'math') {
     return (
       <G>
-        <WindTurbine t={t} accent={accent} x={360} y={1000} s={0.8} />
+        <WindTurbineProp t={t} accent={accent} x={360} y={1000} s={0.8} />
         <Watch t={t} accent={accent} x={700} y={1040} s={0.8} />
         <Clock t={t} accent={accent} x={700} y={780} s={0.5} />
       </G>
@@ -1804,7 +2246,7 @@ const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
     return (
       <G>
         <Watch t={t} accent={accent} x={520} y={1000} s={0.95} />
-        <WindTurbine t={t} accent={accent} x={800} y={1060} s={0.5} />
+        <WindTurbineProp t={t} accent={accent} x={800} y={1060} s={0.5} />
         <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
       </G>
     );
@@ -1821,16 +2263,16 @@ const WindfarmArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'wind') {
     return (
       <G>
-        <WindTurbine t={t} accent={accent} x={300} y={1050} s={0.62} />
-        <WindTurbine t={t} accent={accent} x={540} y={980} s={0.85} speed={1.1} />
-        <WindTurbine t={t} accent={accent} x={780} y={1050} s={0.62} speed={0.9} />
+        <WindTurbineProp t={t} accent={accent} x={300} y={1050} s={0.62} />
+        <WindTurbineProp t={t} accent={accent} x={540} y={980} s={0.85} />
+        <WindTurbineProp t={t} accent={accent} x={780} y={1050} s={0.62} />
         <Cloud t={t} accent={accent} x={300} y={780} s={0.55} />
       </G>
     );
   }
   return (
     <G>
-      <WindTurbine t={t} accent={accent} x={360} y={1000} s={0.82} />
+      <WindTurbineProp t={t} accent={accent} x={360} y={1000} s={0.82} />
       <Factory t={t} accent={accent} x={720} y={1040} s={0.72} />
       <Cable t={t} accent={accent} x={540} y={1120} s={0.65} />
     </G>
@@ -1841,7 +2283,7 @@ const ArcticArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'ice') {
     return (
       <G>
-        <IceShelf t={t} accent={accent} x={540} y={1100} s={0.95} />
+        <IceShelfProp t={t} accent={accent} x={540} y={1100} s={0.95} />
         <Phone t={t} accent={accent} x={540} y={800} s={0.65} />
       </G>
     );
@@ -1857,7 +2299,7 @@ const ArcticArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'shelf') {
     return (
       <G>
-        <IceShelf t={t} accent={accent} x={520} y={1080} s={0.95} />
+        <IceShelfProp t={t} accent={accent} x={520} y={1080} s={0.95} />
         <Globe t={t} accent={accent} x={780} y={800} s={0.5} />
       </G>
     );
@@ -1865,7 +2307,7 @@ const ArcticArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'risks') {
     return (
       <G>
-        <IceShelf t={t} accent={accent} x={540} y={1120} s={0.9} />
+        <IceShelfProp t={t} accent={accent} x={540} y={1120} s={0.9} />
         <Penguin t={t} accent={accent} x={300} y={900} s={0.6} />
         <Warning t={t} accent={accent} x={780} y={860} s={0.55} />
       </G>
@@ -1875,7 +2317,7 @@ const ArcticArt: React.FC<ArtProps> = ({t, accent, variant}) => {
     return (
       <G>
         <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
-        <IceShelf t={t} accent={accent} x={800} y={1140} s={0.5} />
+        <IceShelfProp t={t} accent={accent} x={800} y={1140} s={0.5} />
         <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
       </G>
     );
@@ -1911,7 +2353,7 @@ const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'wash') {
     return (
       <G>
-        <CarWash t={t} accent={accent} x={540} y={1000} s={0.95} />
+        <CarWashArch t={t} accent={accent} x={540} y={1000} s={0.95} />
         <Phone t={t} accent={accent} x={540} y={1080} s={0.55} />
       </G>
     );
@@ -1919,7 +2361,7 @@ const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'brushes') {
     return (
       <G>
-        <CarWash t={t} accent={accent} x={520} y={1020} s={0.95} />
+        <CarWashArch t={t} accent={accent} x={520} y={1020} s={0.95} />
         <Warning t={t} accent={accent} x={800} y={820} s={0.55} />
       </G>
     );
@@ -1927,7 +2369,7 @@ const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'jets') {
     return (
       <G>
-        <CarWash t={t} accent={accent} x={520} y={1020} s={0.95} />
+        <CarWashArch t={t} accent={accent} x={520} y={1020} s={0.95} />
         <Droplet t={t} accent={accent} x={800} y={840} s={0.55} />
       </G>
     );
@@ -1935,7 +2377,7 @@ const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
   if (variant === 'soap') {
     return (
       <G>
-        <CarWash t={t} accent={accent} x={540} y={1020} s={0.95} />
+        <CarWashArch t={t} accent={accent} x={540} y={1020} s={0.95} />
         <Droplet t={t} accent={accent} x={300} y={860} s={0.55} />
         <Warning t={t} accent={accent} x={800} y={860} s={0.5} />
       </G>
@@ -1945,7 +2387,7 @@ const CarwashArt: React.FC<ArtProps> = ({t, accent, variant}) => {
     return (
       <G>
         <Phone t={t} accent={accent} x={520} y={1000} s={0.95} />
-        <CarWash t={t} accent={accent} x={800} y={1140} s={0.5} />
+        <CarWashArch t={t} accent={accent} x={800} y={1140} s={0.5} />
         <Clock t={t} accent={accent} x={280} y={900} s={0.55} />
       </G>
     );

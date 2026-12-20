@@ -1,0 +1,269 @@
+{
+  "slug": "whatif-absolute-zero-computer",
+  "title": "What If Computers Ran at Absolute Zero?",
+  "topic": "Absolute zero, superconductors, quantum chips and the cost of cooling",
+  "episodeNumber": 213,
+  "category": "whatIf",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.6,
+  "experiment": "Comment prompt: Comment COLD if you want part 2",
+  "captionStyle": "lowerThird",
+  "publishAt": "",
+  "accent": "#7AA7FF",
+  "accent2": "#7CF2C8",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.73,
+      "art": "zerocomp",
+      "variant": "hook",
+      "kicker": "WHAT IF",
+      "headline": {
+        "text": "WHAT IF YOUR PC RAN AT -273 \u00b0C?",
+        "highlight": "-273 \u00b0C",
+        "size": 100
+      },
+      "voice": "What if your computer ran at minus 273 degrees? Absolute zero. No heat. No fans. Is it the perfect machine?",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "type": "cartoon",
+      "seconds": 7.6,
+      "art": "zerocomp",
+      "variant": "b1",
+      "kicker": "THE LIMIT",
+      "headline": {
+        "text": "ATOMS ALMOST STOP MOVING",
+        "highlight": "STOP MOVING",
+        "size": 100
+      },
+      "voice": "Absolute zero is the coldest anything can be. Zero kelvin. Minus 273.15 degrees Celsius. At that point, atoms almost stop moving.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "cartoon",
+      "seconds": 9.42,
+      "art": "zerocomp",
+      "variant": "b2",
+      "kicker": "THE DREAM",
+      "headline": {
+        "text": "ZERO RESISTANCE",
+        "highlight": "ZERO",
+        "size": 100
+      },
+      "voice": "The dream is zero resistance. Below a critical temperature, some materials become superconductors. Electrical resistance drops to zero. No resistance means no wasted heat.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "cartoon",
+      "seconds": 7.16,
+      "art": "zerocomp",
+      "variant": "b3",
+      "kicker": "REAL CHIPS",
+      "headline": {
+        "text": "FOUR KELVIN CHIPS",
+        "highlight": "FOUR KELVIN",
+        "size": 100
+      },
+      "voice": "Superconducting chips are real. They use Josephson junctions, not normal transistors. They switch billions of times a second at around four kelvin.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "cartoon",
+      "seconds": 8.81,
+      "art": "zerocomp",
+      "variant": "b4",
+      "kicker": "THE CATCH",
+      "headline": {
+        "text": "YOU CANNOT REACH ZERO",
+        "highlight": "CANNOT",
+        "size": 100
+      },
+      "voice": "But there is a catch. You cannot reach absolute zero. Thermodynamics forbids it. The coldest labs reach a few thousandths of a kelvin. That cools a quantum chip, not a laptop.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "cartoon",
+      "seconds": 7.43,
+      "art": "zerofix",
+      "variant": "b5",
+      "kicker": "THE COST",
+      "headline": {
+        "text": "10 TO 20 KILOWATTS TO COOL",
+        "highlight": "10 TO 20 KILOWATTS",
+        "size": 100
+      },
+      "voice": "Cooling is the other problem. A dilution refrigerator uses 10 to 20 kilowatts. That cools a processor the size of a coin. Scaling that up is enormous.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "cartoon",
+      "seconds": 7.6,
+      "art": "zerofix",
+      "variant": "b6",
+      "kicker": "YOUR LAPTOP",
+      "headline": {
+        "text": "SILICON SIMPLY FREEZES",
+        "highlight": "FREEZES",
+        "size": 100
+      },
+      "voice": "And your normal chip would simply freeze. At low temperatures, electrons in silicon stick to their atoms. The transistors stop switching. No boot screen.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.25,
+      "art": "zerofix",
+      "variant": "deadpan",
+      "kicker": "THE TRUTH",
+      "headline": {
+        "text": "COLD IS EXPENSIVE",
+        "highlight": "EXPENSIVE",
+        "size": 100
+      },
+      "voice": "So absolute zero is not a cheat code. The machines that come close need huge cooling. Cold is expensive. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "commentPrompt": {
+        "keyword": "COLD",
+        "text": "Comment COLD if you want part 2"
+      },
+      "voice": "Follow Tech in 60. Comment COLD if you want part 2.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

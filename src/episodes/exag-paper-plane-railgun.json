@@ -1,0 +1,271 @@
+{
+  "slug": "exag-paper-plane-railgun",
+  "title": "Launching a Paper Airplane With a Navy Railgun",
+  "topic": "Navy railgun speed, acceleration and air friction on a paper plane",
+  "episodeNumber": 211,
+  "category": "exaggerated",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.6,
+  "experiment": "Comment prompt: Comment PLANE if you want part 2",
+  "captionStyle": "lowerThird",
+  "publishAt": "",
+  "accent": "#FFC83D",
+  "accent2": "#FF8A5B",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 6.1,
+      "art": "railgun",
+      "variant": "hook",
+      "kicker": "BOLD CLAIM",
+      "headline": {
+        "text": "MACH 6. ONE PAPER PLANE.",
+        "highlight": "MACH 6",
+        "size": 100
+      },
+      "voice": "Mach six. One paper airplane. You put it in a Navy railgun. This will not end well.",
+      "voiceStart": 2,
+      "zeroWordColdOpen": true,
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "type": "cartoon",
+      "seconds": 8.69,
+      "art": "railgun",
+      "variant": "b1",
+      "kicker": "HOW IT WORKS",
+      "headline": {
+        "text": "ELECTRICITY, NOT GUNPOWDER",
+        "highlight": "ELECTRICITY",
+        "size": 100
+      },
+      "voice": "A railgun does not use gunpowder. It uses electricity. Two metal rails carry a huge current. The current makes a magnetic field. That field pushes the projectile forward.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "cartoon",
+      "seconds": 8.47,
+      "art": "railgun",
+      "variant": "b2",
+      "kicker": "THE TEST",
+      "headline": {
+        "text": "TWO KILOMETRES PER SECOND",
+        "highlight": "TWO KILOMETRES",
+        "size": 100
+      },
+      "voice": "In tests, the US Navy fired projectiles at about Mach 6. That is two kilometres per second. Faster than a rifle bullet. It reached about 180 kilometres.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "cartoon",
+      "seconds": 7.02,
+      "art": "railgun",
+      "variant": "b3",
+      "kicker": "SWAP IT",
+      "headline": {
+        "text": "FIVE GRAMS. NO CHANCE.",
+        "highlight": "FIVE GRAMS",
+        "size": 100
+      },
+      "voice": "Now swap the slug for your paper plane. It weighs about five grams. The rails do not care. They push it just as hard. It leaves the barrel in milliseconds.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "cartoon",
+      "seconds": 8.2,
+      "art": "railgun",
+      "variant": "b4",
+      "kicker": "THE AIR",
+      "headline": {
+        "text": "AIR HEATS TO THOUSANDS OF DEGREES",
+        "highlight": "THOUSANDS",
+        "size": 100
+      },
+      "voice": "The air is the problem. At Mach 6, air in front cannot get out of the way. It squashes into a hot shock wave. Paper burns at 233 degrees Celsius.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "cartoon",
+      "seconds": 7.04,
+      "art": "railgunfix",
+      "variant": "b5",
+      "kicker": "THE RESULT",
+      "headline": {
+        "text": "A FLASH OF ASH AND FIRE",
+        "highlight": "ASH AND FIRE",
+        "size": 100
+      },
+      "voice": "So the plane is gone. No long glide. No gentle landing. It becomes a tiny flash of ash and fire. Physics does not care how light it is.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "cartoon",
+      "seconds": 6.55,
+      "art": "railgunfix",
+      "variant": "b6",
+      "kicker": "REAL HISTORY",
+      "headline": {
+        "text": "THE NAVY PAUSED IT IN 2021",
+        "highlight": "PAUSED",
+        "size": 100
+      },
+      "voice": "The Navy also shelved its railgun. In 2021 it paused the program. The barrels wore out fast, and the power supply was huge.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 8.93,
+      "art": "railgunfix",
+      "variant": "deadpan",
+      "kicker": "REAL FIX",
+      "headline": {
+        "text": "YOUR ARM IS BETTER",
+        "highlight": "YOUR ARM",
+        "size": 100
+      },
+      "voice": "Your arm works better. A good throw sends a paper plane at about 20 kilometres per hour. A railgun sends it at 7,000. One lands. The other does not. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "commentPrompt": {
+        "keyword": "PLANE",
+        "text": "Comment PLANE if you want part 2"
+      },
+      "voice": "Follow Tech in 60. Comment PLANE if you want part 2.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

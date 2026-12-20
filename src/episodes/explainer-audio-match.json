@@ -1,0 +1,265 @@
+{
+  "slug": "explainer-audio-match",
+  "title": "How Your Phone Names a Song in 3 Seconds",
+  "topic": "Audio fingerprinting: spectrograms, landmark peaks and hash matching",
+  "episodeNumber": 214,
+  "category": "explainer",
+  "hookStyle": "secret",
+  "hookType": "secret",
+  "hookScore": 8.6,
+  "experiment": "",
+  "captionStyle": "lowerThird",
+  "publishAt": "",
+  "accent": "#FF5C8A",
+  "accent2": "#FFC83D",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "voiceStart": 0.06,
+  "voiceTail": 0.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "cartoon",
+      "seconds": 5.96,
+      "art": "audiomatch",
+      "variant": "hook",
+      "kicker": "SECRET",
+      "headline": {
+        "text": "THREE SECONDS TO NAME A SONG",
+        "highlight": "THREE SECONDS",
+        "size": 100
+      },
+      "voice": "Your phone names a song in three seconds. It is not listening to the words. Here is the real trick.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "type": "cartoon",
+      "seconds": 6.93,
+      "art": "audiomatch",
+      "variant": "b1",
+      "kicker": "STEP 1",
+      "headline": {
+        "text": "IT TURNS SOUND INTO A PICTURE",
+        "highlight": "A PICTURE",
+        "size": 100
+      },
+      "voice": "You tap the button. Your phone records a few seconds of sound. It turns that sound into a picture. The picture is called a spectrogram.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "cartoon",
+      "seconds": 9.39,
+      "art": "audiomatch",
+      "variant": "b2",
+      "kicker": "STEP 2",
+      "headline": {
+        "text": "PEAKS AT EVERY FREQUENCY",
+        "highlight": "PEAKS",
+        "size": 100
+      },
+      "voice": "The picture shows which frequencies are loud at each moment. Low bass notes sit at the bottom. High drums sit at the top. A single song makes a maze of peaks and lines.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "cartoon",
+      "seconds": 7.07,
+      "art": "audiomatch",
+      "variant": "b3",
+      "kicker": "STEP 3",
+      "headline": {
+        "text": "KEEP ONLY THE SHARP PEAKS",
+        "highlight": "SHARP PEAKS",
+        "size": 100
+      },
+      "voice": "The app does not keep the whole picture. It finds the sharpest peaks. Points that stand out from the noise. A loud note, a drum hit, a sharp chord.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "cartoon",
+      "seconds": 7.23,
+      "art": "audiomatch",
+      "variant": "b4",
+      "kicker": "STEP 4",
+      "headline": {
+        "text": "PAIR THEM INTO A CODE",
+        "highlight": "A CODE",
+        "size": 100
+      },
+      "voice": "Then it pairs them up. One peak here, and one a little later. The gap in time and the gap in pitch make a short code. That code is a fingerprint.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "cartoon",
+      "seconds": 7.89,
+      "art": "audiofix",
+      "variant": "b5",
+      "kicker": "STEP 5",
+      "headline": {
+        "text": "A FEW HUNDRED CODES",
+        "highlight": "FEW HUNDRED",
+        "size": 100
+      },
+      "voice": "Your phone sends a few hundred codes to the database. It never sends the song. The server looks up each code. One song matches many at the right spacing.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "cartoon",
+      "seconds": 8.97,
+      "art": "audiofix",
+      "variant": "b6",
+      "kicker": "THE LIMIT",
+      "headline": {
+        "text": "COVERS USUALLY MISS",
+        "highlight": "COVERS MISS",
+        "size": 100
+      },
+      "voice": "That pattern is the match. A cover band usually fails, because the peaks do not line up. Shazam started as a phone number you called in 1999. The app came later.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 7.56,
+      "art": "audiofix",
+      "variant": "deadpan",
+      "kicker": "THE TRUTH",
+      "headline": {
+        "text": "IT READS THE SHAPE",
+        "highlight": "THE SHAPE",
+        "size": 100
+      },
+      "voice": "So the next time you ask, remember: it is not listening to the music. It is reading its shape. And it only needs three seconds. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "type": "endCard",
+      "variant": "cartoon",
+      "seconds": 4.0,
+      "headline": "NEW TECH IDEA EVERY DAY",
+      "cta": "FOLLOW",
+      "handle": "@tylian.dev",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "ding"
+        }
+      ]
+    }
+  ]
+}

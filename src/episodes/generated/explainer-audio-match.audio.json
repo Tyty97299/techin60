@@ -1,0 +1,1259 @@
+{
+  "slug": "explainer-audio-match",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+45%",
+  "scenes": {
+    "hook": {
+      "audio": "audio/explainer-audio-match/hook.mp3",
+      "voice": "Your phone names a song in three seconds. It is not listening to the words. Here is the real trick.",
+      "duration": 5.016,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.069,
+          "end": 0.138
+        },
+        {
+          "text": "phone",
+          "start": 0.138,
+          "end": 0.336
+        },
+        {
+          "text": "names",
+          "start": 0.336,
+          "end": 0.483
+        },
+        {
+          "text": "a",
+          "start": 0.483,
+          "end": 0.509
+        },
+        {
+          "text": "song",
+          "start": 0.509,
+          "end": 0.845
+        },
+        {
+          "text": "in",
+          "start": 0.948,
+          "end": 1.069
+        },
+        {
+          "text": "three",
+          "start": 1.164,
+          "end": 1.422
+        },
+        {
+          "text": "seconds.",
+          "start": 1.422,
+          "end": 1.879
+        },
+        {
+          "text": "It",
+          "start": 2.164,
+          "end": 2.198
+        },
+        {
+          "text": "is",
+          "start": 2.198,
+          "end": 2.259
+        },
+        {
+          "text": "not",
+          "start": 2.259,
+          "end": 2.466
+        },
+        {
+          "text": "listening",
+          "start": 2.466,
+          "end": 2.802
+        },
+        {
+          "text": "to",
+          "start": 2.802,
+          "end": 2.862
+        },
+        {
+          "text": "the",
+          "start": 2.862,
+          "end": 2.914
+        },
+        {
+          "text": "words.",
+          "start": 2.922,
+          "end": 3.31
+        },
+        {
+          "text": "Here",
+          "start": 3.595,
+          "end": 3.69
+        },
+        {
+          "text": "is",
+          "start": 3.888,
+          "end": 3.948
+        },
+        {
+          "text": "the",
+          "start": 3.948,
+          "end": 4.009
+        },
+        {
+          "text": "real",
+          "start": 4.009,
+          "end": 4.405
+        },
+        {
+          "text": "trick.",
+          "start": 4.414,
+          "end": 4.733
+        }
+      ]
+    },
+    "b1": {
+      "audio": "audio/explainer-audio-match/b1.mp3",
+      "voice": "You tap the button. Your phone records a few seconds of sound. It turns that sound into a picture. The picture is called a spectrogram.",
+      "duration": 5.856,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.069,
+          "end": 0.138
+        },
+        {
+          "text": "tap",
+          "start": 0.138,
+          "end": 0.293
+        },
+        {
+          "text": "the",
+          "start": 0.302,
+          "end": 0.353
+        },
+        {
+          "text": "button.",
+          "start": 0.353,
+          "end": 0.612
+        },
+        {
+          "text": "Your",
+          "start": 0.897,
+          "end": 0.957
+        },
+        {
+          "text": "phone",
+          "start": 0.957,
+          "end": 1.259
+        },
+        {
+          "text": "records",
+          "start": 1.336,
+          "end": 1.621
+        },
+        {
+          "text": "a",
+          "start": 1.707,
+          "end": 1.75
+        },
+        {
+          "text": "few",
+          "start": 1.759,
+          "end": 2.086
+        },
+        {
+          "text": "seconds",
+          "start": 2.095,
+          "end": 2.388
+        },
+        {
+          "text": "of",
+          "start": 2.397,
+          "end": 2.431
+        },
+        {
+          "text": "sound.",
+          "start": 2.431,
+          "end": 2.759
+        },
+        {
+          "text": "It",
+          "start": 3.043,
+          "end": 3.095
+        },
+        {
+          "text": "turns",
+          "start": 3.095,
+          "end": 3.284
+        },
+        {
+          "text": "that",
+          "start": 3.284,
+          "end": 3.414
+        },
+        {
+          "text": "sound",
+          "start": 3.414,
+          "end": 3.586
+        },
+        {
+          "text": "into",
+          "start": 3.586,
+          "end": 3.724
+        },
+        {
+          "text": "a",
+          "start": 3.724,
+          "end": 3.759
+        },
+        {
+          "text": "picture.",
+          "start": 3.767,
+          "end": 4.138
+        },
+        {
+          "text": "The",
+          "start": 4.422,
+          "end": 4.483
+        },
+        {
+          "text": "picture",
+          "start": 4.483,
+          "end": 4.767
+        },
+        {
+          "text": "is",
+          "start": 4.776,
+          "end": 4.879
+        },
+        {
+          "text": "called",
+          "start": 4.888,
+          "end": 5.043
+        },
+        {
+          "text": "a",
+          "start": 5.043,
+          "end": 5.069
+        },
+        {
+          "text": "spectrogram.",
+          "start": 5.069,
+          "end": 5.595
+        }
+      ]
+    },
+    "b2": {
+      "audio": "audio/explainer-audio-match/b2.mp3",
+      "voice": "The picture shows which frequencies are loud at each moment. Low bass notes sit at the bottom. High drums sit at the top. A single song makes a maze of peaks and lines.",
+      "duration": 7.992,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.078,
+          "end": 0.121
+        },
+        {
+          "text": "picture",
+          "start": 0.121,
+          "end": 0.328
+        },
+        {
+          "text": "shows",
+          "start": 0.336,
+          "end": 0.569
+        },
+        {
+          "text": "which",
+          "start": 0.569,
+          "end": 0.69
+        },
+        {
+          "text": "frequencies",
+          "start": 0.698,
+          "end": 1.215
+        },
+        {
+          "text": "are",
+          "start": 1.216,
+          "end": 1.276
+        },
+        {
+          "text": "loud",
+          "start": 1.276,
+          "end": 1.595
+        },
+        {
+          "text": "at",
+          "start": 1.698,
+          "end": 1.802
+        },
+        {
+          "text": "each",
+          "start": 1.853,
+          "end": 2.017
+        },
+        {
+          "text": "moment.",
+          "start": 2.026,
+          "end": 2.328
+        },
+        {
+          "text": "Low",
+          "start": 2.603,
+          "end": 2.759
+        },
+        {
+          "text": "bass",
+          "start": 2.759,
+          "end": 2.966
+        },
+        {
+          "text": "notes",
+          "start": 2.966,
+          "end": 3.25
+        },
+        {
+          "text": "sit",
+          "start": 3.362,
+          "end": 3.638
+        },
+        {
+          "text": "at",
+          "start": 3.75,
+          "end": 3.802
+        },
+        {
+          "text": "the",
+          "start": 3.802,
+          "end": 3.845
+        },
+        {
+          "text": "bottom.",
+          "start": 3.853,
+          "end": 4.129
+        },
+        {
+          "text": "High",
+          "start": 4.422,
+          "end": 4.5
+        },
+        {
+          "text": "drums",
+          "start": 4.5,
+          "end": 4.672
+        },
+        {
+          "text": "sit",
+          "start": 4.672,
+          "end": 4.897
+        },
+        {
+          "text": "at",
+          "start": 4.965,
+          "end": 5.026
+        },
+        {
+          "text": "the",
+          "start": 5.035,
+          "end": 5.078
+        },
+        {
+          "text": "top.",
+          "start": 5.078,
+          "end": 5.353
+        },
+        {
+          "text": "A",
+          "start": 5.621,
+          "end": 5.664
+        },
+        {
+          "text": "single",
+          "start": 5.664,
+          "end": 5.905
+        },
+        {
+          "text": "song",
+          "start": 5.905,
+          "end": 6.233
+        },
+        {
+          "text": "makes",
+          "start": 6.397,
+          "end": 6.534
+        },
+        {
+          "text": "a",
+          "start": 6.535,
+          "end": 6.56
+        },
+        {
+          "text": "maze",
+          "start": 6.569,
+          "end": 6.784
+        },
+        {
+          "text": "of",
+          "start": 6.785,
+          "end": 6.862
+        },
+        {
+          "text": "peaks",
+          "start": 6.862,
+          "end": 7.216
+        },
+        {
+          "text": "and",
+          "start": 7.224,
+          "end": 7.302
+        },
+        {
+          "text": "lines.",
+          "start": 7.302,
+          "end": 7.733
+        }
+      ]
+    },
+    "b3": {
+      "audio": "audio/explainer-audio-match/b3.mp3",
+      "voice": "The app does not keep the whole picture. It finds the sharpest peaks. Points that stand out from the noise. A loud note, a drum hit, a sharp chord.",
+      "duration": 5.976,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.069,
+          "end": 0.121
+        },
+        {
+          "text": "app",
+          "start": 0.121,
+          "end": 0.267
+        },
+        {
+          "text": "does",
+          "start": 0.276,
+          "end": 0.379
+        },
+        {
+          "text": "not",
+          "start": 0.379,
+          "end": 0.569
+        },
+        {
+          "text": "keep",
+          "start": 0.569,
+          "end": 0.784
+        },
+        {
+          "text": "the",
+          "start": 0.793,
+          "end": 0.845
+        },
+        {
+          "text": "whole",
+          "start": 0.853,
+          "end": 1.043
+        },
+        {
+          "text": "picture.",
+          "start": 1.043,
+          "end": 1.422
+        },
+        {
+          "text": "It",
+          "start": 1.698,
+          "end": 1.75
+        },
+        {
+          "text": "finds",
+          "start": 1.75,
+          "end": 1.931
+        },
+        {
+          "text": "the",
+          "start": 1.94,
+          "end": 1.974
+        },
+        {
+          "text": "sharpest",
+          "start": 1.983,
+          "end": 2.345
+        },
+        {
+          "text": "peaks.",
+          "start": 2.353,
+          "end": 2.733
+        },
+        {
+          "text": "Points",
+          "start": 3.0,
+          "end": 3.198
+        },
+        {
+          "text": "that",
+          "start": 3.198,
+          "end": 3.259
+        },
+        {
+          "text": "stand",
+          "start": 3.259,
+          "end": 3.491
+        },
+        {
+          "text": "out",
+          "start": 3.491,
+          "end": 3.578
+        },
+        {
+          "text": "from",
+          "start": 3.586,
+          "end": 3.69
+        },
+        {
+          "text": "the",
+          "start": 3.69,
+          "end": 3.724
+        },
+        {
+          "text": "noise.",
+          "start": 3.724,
+          "end": 4.112
+        },
+        {
+          "text": "A",
+          "start": 4.397,
+          "end": 4.422
+        },
+        {
+          "text": "loud",
+          "start": 4.422,
+          "end": 4.629
+        },
+        {
+          "text": "note,",
+          "start": 4.629,
+          "end": 4.802
+        },
+        {
+          "text": "a",
+          "start": 4.81,
+          "end": 4.836
+        },
+        {
+          "text": "drum",
+          "start": 4.836,
+          "end": 5.052
+        },
+        {
+          "text": "hit,",
+          "start": 5.052,
+          "end": 5.224
+        },
+        {
+          "text": "a",
+          "start": 5.233,
+          "end": 5.25
+        },
+        {
+          "text": "sharp",
+          "start": 5.25,
+          "end": 5.483
+        },
+        {
+          "text": "chord.",
+          "start": 5.483,
+          "end": 5.707
+        }
+      ]
+    },
+    "b4": {
+      "audio": "audio/explainer-audio-match/b4.mp3",
+      "voice": "Then it pairs them up. One peak here, and one a little later. The gap in time and the gap in pitch make a short code. That code is a fingerprint.",
+      "duration": 6.12,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.069,
+          "end": 0.103
+        },
+        {
+          "text": "it",
+          "start": 0.112,
+          "end": 0.164
+        },
+        {
+          "text": "pairs",
+          "start": 0.172,
+          "end": 0.371
+        },
+        {
+          "text": "them",
+          "start": 0.371,
+          "end": 0.448
+        },
+        {
+          "text": "up.",
+          "start": 0.448,
+          "end": 0.612
+        },
+        {
+          "text": "One",
+          "start": 0.888,
+          "end": 1.043
+        },
+        {
+          "text": "peak",
+          "start": 1.052,
+          "end": 1.215
+        },
+        {
+          "text": "here,",
+          "start": 1.216,
+          "end": 1.448
+        },
+        {
+          "text": "and",
+          "start": 1.647,
+          "end": 1.698
+        },
+        {
+          "text": "one",
+          "start": 1.698,
+          "end": 1.776
+        },
+        {
+          "text": "a",
+          "start": 1.776,
+          "end": 1.802
+        },
+        {
+          "text": "little",
+          "start": 1.802,
+          "end": 1.922
+        },
+        {
+          "text": "later.",
+          "start": 1.922,
+          "end": 2.19
+        },
+        {
+          "text": "The",
+          "start": 2.466,
+          "end": 2.5
+        },
+        {
+          "text": "gap",
+          "start": 2.5,
+          "end": 2.664
+        },
+        {
+          "text": "in",
+          "start": 2.664,
+          "end": 2.733
+        },
+        {
+          "text": "time",
+          "start": 2.741,
+          "end": 3.034
+        },
+        {
+          "text": "and",
+          "start": 3.198,
+          "end": 3.233
+        },
+        {
+          "text": "the",
+          "start": 3.233,
+          "end": 3.284
+        },
+        {
+          "text": "gap",
+          "start": 3.284,
+          "end": 3.491
+        },
+        {
+          "text": "in",
+          "start": 3.5,
+          "end": 3.578
+        },
+        {
+          "text": "pitch",
+          "start": 3.578,
+          "end": 3.845
+        },
+        {
+          "text": "make",
+          "start": 3.853,
+          "end": 3.965
+        },
+        {
+          "text": "a",
+          "start": 3.966,
+          "end": 3.983
+        },
+        {
+          "text": "short",
+          "start": 3.991,
+          "end": 4.215
+        },
+        {
+          "text": "code.",
+          "start": 4.224,
+          "end": 4.483
+        },
+        {
+          "text": "That",
+          "start": 4.767,
+          "end": 4.888
+        },
+        {
+          "text": "code",
+          "start": 4.888,
+          "end": 5.172
+        },
+        {
+          "text": "is",
+          "start": 5.302,
+          "end": 5.379
+        },
+        {
+          "text": "a",
+          "start": 5.388,
+          "end": 5.422
+        },
+        {
+          "text": "fingerprint.",
+          "start": 5.422,
+          "end": 5.871
+        }
+      ]
+    },
+    "b5": {
+      "audio": "audio/explainer-audio-match/b5.mp3",
+      "voice": "Your phone sends a few hundred codes to the database. It never sends the song. The server looks up each code. One song matches many at the right spacing.",
+      "duration": 6.696,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.069,
+          "end": 0.138
+        },
+        {
+          "text": "phone",
+          "start": 0.138,
+          "end": 0.345
+        },
+        {
+          "text": "sends",
+          "start": 0.345,
+          "end": 0.483
+        },
+        {
+          "text": "a",
+          "start": 0.483,
+          "end": 0.526
+        },
+        {
+          "text": "few",
+          "start": 0.534,
+          "end": 0.793
+        },
+        {
+          "text": "hundred",
+          "start": 0.802,
+          "end": 1.017
+        },
+        {
+          "text": "codes",
+          "start": 1.017,
+          "end": 1.388
+        },
+        {
+          "text": "to",
+          "start": 1.474,
+          "end": 1.534
+        },
+        {
+          "text": "the",
+          "start": 1.534,
+          "end": 1.603
+        },
+        {
+          "text": "database.",
+          "start": 1.612,
+          "end": 2.121
+        },
+        {
+          "text": "It",
+          "start": 2.397,
+          "end": 2.448
+        },
+        {
+          "text": "never",
+          "start": 2.457,
+          "end": 2.621
+        },
+        {
+          "text": "sends",
+          "start": 2.621,
+          "end": 2.828
+        },
+        {
+          "text": "the",
+          "start": 2.828,
+          "end": 2.879
+        },
+        {
+          "text": "song.",
+          "start": 2.879,
+          "end": 3.198
+        },
+        {
+          "text": "The",
+          "start": 3.474,
+          "end": 3.509
+        },
+        {
+          "text": "server",
+          "start": 3.517,
+          "end": 3.716
+        },
+        {
+          "text": "looks",
+          "start": 3.716,
+          "end": 3.862
+        },
+        {
+          "text": "up",
+          "start": 3.871,
+          "end": 4.009
+        },
+        {
+          "text": "each",
+          "start": 4.121,
+          "end": 4.276
+        },
+        {
+          "text": "code.",
+          "start": 4.285,
+          "end": 4.552
+        },
+        {
+          "text": "One",
+          "start": 4.828,
+          "end": 4.94
+        },
+        {
+          "text": "song",
+          "start": 4.94,
+          "end": 5.147
+        },
+        {
+          "text": "matches",
+          "start": 5.147,
+          "end": 5.465
+        },
+        {
+          "text": "many",
+          "start": 5.465,
+          "end": 5.759
+        },
+        {
+          "text": "at",
+          "start": 5.767,
+          "end": 5.819
+        },
+        {
+          "text": "the",
+          "start": 5.828,
+          "end": 5.871
+        },
+        {
+          "text": "right",
+          "start": 5.871,
+          "end": 6.052
+        },
+        {
+          "text": "spacing.",
+          "start": 6.06,
+          "end": 6.44
+        }
+      ]
+    },
+    "b6": {
+      "audio": "audio/explainer-audio-match/b6.mp3",
+      "voice": "That pattern is the match. A cover band usually fails, because the peaks do not line up. Shazam started as a phone number you called in 1999. The app came later.",
+      "duration": 7.632,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "That",
+          "start": 0.069,
+          "end": 0.172
+        },
+        {
+          "text": "pattern",
+          "start": 0.181,
+          "end": 0.44
+        },
+        {
+          "text": "is",
+          "start": 0.44,
+          "end": 0.517
+        },
+        {
+          "text": "the",
+          "start": 0.526,
+          "end": 0.569
+        },
+        {
+          "text": "match.",
+          "start": 0.578,
+          "end": 0.965
+        },
+        {
+          "text": "A",
+          "start": 1.241,
+          "end": 1.276
+        },
+        {
+          "text": "cover",
+          "start": 1.276,
+          "end": 1.483
+        },
+        {
+          "text": "band",
+          "start": 1.483,
+          "end": 1.733
+        },
+        {
+          "text": "usually",
+          "start": 1.784,
+          "end": 2.086
+        },
+        {
+          "text": "fails,",
+          "start": 2.086,
+          "end": 2.5
+        },
+        {
+          "text": "because",
+          "start": 2.517,
+          "end": 2.707
+        },
+        {
+          "text": "the",
+          "start": 2.707,
+          "end": 2.776
+        },
+        {
+          "text": "peaks",
+          "start": 2.784,
+          "end": 3.086
+        },
+        {
+          "text": "do",
+          "start": 3.147,
+          "end": 3.241
+        },
+        {
+          "text": "not",
+          "start": 3.25,
+          "end": 3.466
+        },
+        {
+          "text": "line",
+          "start": 3.466,
+          "end": 3.655
+        },
+        {
+          "text": "up.",
+          "start": 3.655,
+          "end": 3.802
+        },
+        {
+          "text": "Shazam",
+          "start": 4.086,
+          "end": 4.405
+        },
+        {
+          "text": "started",
+          "start": 4.414,
+          "end": 4.724
+        },
+        {
+          "text": "as",
+          "start": 4.733,
+          "end": 4.828
+        },
+        {
+          "text": "a",
+          "start": 4.836,
+          "end": 4.862
+        },
+        {
+          "text": "phone",
+          "start": 4.871,
+          "end": 5.164
+        },
+        {
+          "text": "number",
+          "start": 5.172,
+          "end": 5.353
+        },
+        {
+          "text": "you",
+          "start": 5.353,
+          "end": 5.422
+        },
+        {
+          "text": "called",
+          "start": 5.422,
+          "end": 5.621
+        },
+        {
+          "text": "in 1999",
+          "start": 5.621,
+          "end": 6.397
+        },
+        {
+          "text": "The",
+          "start": 6.664,
+          "end": 6.724
+        },
+        {
+          "text": "app",
+          "start": 6.733,
+          "end": 6.905
+        },
+        {
+          "text": "came",
+          "start": 6.905,
+          "end": 7.086
+        },
+        {
+          "text": "later.",
+          "start": 7.095,
+          "end": 7.353
+        }
+      ]
+    },
+    "deadpan": {
+      "audio": "audio/explainer-audio-match/deadpan.mp3",
+      "voice": "So the next time you ask, remember: it is not listening to the music. It is reading its shape. And it only needs three seconds. Follow for more.",
+      "duration": 6.408,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.078,
+          "end": 0.147
+        },
+        {
+          "text": "the",
+          "start": 0.147,
+          "end": 0.19
+        },
+        {
+          "text": "next",
+          "start": 0.19,
+          "end": 0.302
+        },
+        {
+          "text": "time",
+          "start": 0.302,
+          "end": 0.405
+        },
+        {
+          "text": "you",
+          "start": 0.405,
+          "end": 0.491
+        },
+        {
+          "text": "ask,",
+          "start": 0.491,
+          "end": 0.802
+        },
+        {
+          "text": "remember:",
+          "start": 0.957,
+          "end": 1.328
+        },
+        {
+          "text": "it",
+          "start": 1.655,
+          "end": 1.698
+        },
+        {
+          "text": "is",
+          "start": 1.707,
+          "end": 1.767
+        },
+        {
+          "text": "not",
+          "start": 1.767,
+          "end": 2.052
+        },
+        {
+          "text": "listening",
+          "start": 2.06,
+          "end": 2.422
+        },
+        {
+          "text": "to",
+          "start": 2.422,
+          "end": 2.483
+        },
+        {
+          "text": "the",
+          "start": 2.491,
+          "end": 2.526
+        },
+        {
+          "text": "music.",
+          "start": 2.526,
+          "end": 2.853
+        },
+        {
+          "text": "It",
+          "start": 3.129,
+          "end": 3.164
+        },
+        {
+          "text": "is",
+          "start": 3.164,
+          "end": 3.241
+        },
+        {
+          "text": "reading",
+          "start": 3.241,
+          "end": 3.431
+        },
+        {
+          "text": "its",
+          "start": 3.431,
+          "end": 3.509
+        },
+        {
+          "text": "shape.",
+          "start": 3.509,
+          "end": 3.836
+        },
+        {
+          "text": "And",
+          "start": 4.112,
+          "end": 4.155
+        },
+        {
+          "text": "it",
+          "start": 4.155,
+          "end": 4.198
+        },
+        {
+          "text": "only",
+          "start": 4.198,
+          "end": 4.336
+        },
+        {
+          "text": "needs",
+          "start": 4.336,
+          "end": 4.56
+        },
+        {
+          "text": "three",
+          "start": 4.569,
+          "end": 4.879
+        },
+        {
+          "text": "seconds.",
+          "start": 4.879,
+          "end": 5.336
+        },
+        {
+          "text": "Follow",
+          "start": 5.664,
+          "end": 5.81
+        },
+        {
+          "text": "for",
+          "start": 5.81,
+          "end": 5.897
+        },
+        {
+          "text": "more.",
+          "start": 5.897,
+          "end": 6.138
+        }
+      ]
+    },
+    "endcard": {
+      "audio": "audio/explainer-audio-match/endcard.mp3",
+      "voice": "Follow Tech in 60 for more fast tech facts every day.",
+      "duration": 2.904,
+      "voiceStart": 0.06,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 0.112,
+          "end": 0.276
+        },
+        {
+          "text": "Tech",
+          "start": 0.276,
+          "end": 0.457
+        },
+        {
+          "text": "in",
+          "start": 0.466,
+          "end": 0.543
+        },
+        {
+          "text": "60",
+          "start": 0.543,
+          "end": 0.991
+        },
+        {
+          "text": "for",
+          "start": 1.112,
+          "end": 1.207
+        },
+        {
+          "text": "more",
+          "start": 1.216,
+          "end": 1.431
+        },
+        {
+          "text": "fast",
+          "start": 1.44,
+          "end": 1.681
+        },
+        {
+          "text": "tech",
+          "start": 1.681,
+          "end": 1.81
+        },
+        {
+          "text": "facts",
+          "start": 1.81,
+          "end": 2.147
+        },
+        {
+          "text": "every",
+          "start": 2.267,
+          "end": 2.388
+        },
+        {
+          "text": "day.",
+          "start": 2.388,
+          "end": 2.629
+        }
+      ]
+    }
+  }
+}

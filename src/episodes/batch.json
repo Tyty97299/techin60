@@ -1,183 +1,69 @@
 {
-  "batch": "2026-12-21",
-  "release": "batch-2026-12-21",
+  "batch": "2026-12-22",
+  "release": "batch-2026-12-22",
   "counts": {
-    "exaggerated": 8,
-    "whatIf": 4,
-    "explainer": 3
+    "exaggerated": 3,
+    "whatIf": 1,
+    "explainer": 1
   },
-  "experiments": 4,
-  "style": "flat-vector cartoon explainer, no background music, voice-first with SFX only, +45% narrator, composition change every 1.7 s, payoff or absurd image in the first 2 s, hook under 12 words",
+  "experiments": 2,
+  "style": "flat-vector cartoon explainer, no background music, voice-first with SFX only, +45% narrator, composition change every 1.7 s, payoff or absurd image in the first 2 s, hook 8 words or fewer, bot mascot in every beat",
   "experimentList": [
     {
-      "slug": "exag-charger-hydrodam",
-      "experiment": "End on a comment prompt instead of the facts recap"
+      "slug": "exag-paper-plane-railgun",
+      "experiment": "Comment prompt: Comment PLANE if you want part 2"
     },
     {
-      "slug": "exag-pizza-laser",
-      "experiment": "Zero-word visual cold open: 2 seconds of image and SFX only, then the voice starts"
-    },
-    {
-      "slug": "whatif-taste-screen",
-      "experiment": "Comment prompt: Comment TASTE if you would try a virtual dinner"
-    },
-    {
-      "slug": "explainer-noise-cancel",
-      "experiment": "First-person question hook in the first 2 seconds"
+      "slug": "whatif-absolute-zero-computer",
+      "experiment": "Comment prompt: Comment COLD if you want part 2"
     }
   ],
   "episodes": [
     {
-      "slug": "exag-charger-hydrodam",
-      "title": "Charging Your Phone With Hoover Dam",
+      "slug": "exag-glass-fire-hydrant",
+      "title": "Filling a Glass of Water With a Fire Hydrant",
       "category": "exaggerated",
-      "publishAt": "08:00",
       "seconds": 65,
       "hookType": "number-shock",
-      "hookScore": 8.5,
-      "experiment": "End on a comment prompt instead of the facts recap",
-      "commentPrompt": true
-    },
-    {
-      "slug": "exag-laptop-jetengine",
-      "title": "Cooling One Laptop With a Jet Engine",
-      "category": "exaggerated",
-      "publishAt": "09:04",
-      "seconds": 65,
-      "hookType": "absurd-pairing",
-      "hookScore": 8.5,
+      "hookScore": 8.6,
       "experiment": ""
     },
     {
-      "slug": "exag-movie-dialup",
-      "title": "Downloading One Movie on a 1998 Dial-Up Modem",
+      "slug": "exag-paper-plane-railgun",
+      "title": "Launching a Paper Airplane With a Navy Railgun",
       "category": "exaggerated",
-      "publishAt": "10:08",
-      "seconds": 65,
-      "hookType": "comparison",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "exag-led-powergrid",
-      "title": "Switching Off One LED With the Whole US Power Grid",
-      "category": "exaggerated",
-      "publishAt": "11:12",
-      "seconds": 65,
-      "hookType": "absurd-pairing",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "exag-pizza-laser",
-      "title": "Slicing a Pizza With a 6 kW Laser Cutter",
-      "category": "exaggerated",
-      "publishAt": "12:16",
       "seconds": 65,
       "hookType": "bold-claim",
-      "hookScore": 8.5,
-      "experiment": "Zero-word visual cold open: 2 seconds of image and SFX only, then the voice starts"
-    },
-    {
-      "slug": "exag-egg-arcfurnace",
-      "title": "Boiling an Egg in an Electric Arc Furnace",
-      "category": "exaggerated",
-      "publishAt": "13:20",
-      "seconds": 65,
-      "hookType": "warning",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "exag-backup-punchcards",
-      "title": "Backing Up Your Phone on Punch Cards",
-      "category": "exaggerated",
-      "publishAt": "14:24",
-      "seconds": 65,
-      "hookType": "number-shock",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "exag-selfie-voyager",
-      "title": "Sending One Selfie to Voyager 1",
-      "category": "exaggerated",
-      "publishAt": "15:28",
-      "seconds": 65,
-      "hookType": "bold-claim",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "whatif-computers-light",
-      "title": "What If Computers Ran on Light Instead of Electricity?",
-      "category": "whatIf",
-      "publishAt": "16:32",
-      "seconds": 65,
-      "hookType": "what-if",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "whatif-internet-down-year",
-      "title": "What If the Internet Stopped for One Year?",
-      "category": "whatIf",
-      "publishAt": "17:36",
-      "seconds": 65,
-      "hookType": "what-if",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "whatif-taste-screen",
-      "title": "What If You Could Taste Food Through Your Phone?",
-      "category": "whatIf",
-      "publishAt": "18:40",
-      "seconds": 65,
-      "hookType": "direct-address",
-      "hookScore": 8.5,
-      "experiment": "Comment prompt: Comment TASTE if you would try a virtual dinner",
+      "hookScore": 8.6,
+      "experiment": "Comment prompt: Comment PLANE if you want part 2",
       "commentPrompt": true
     },
     {
-      "slug": "whatif-internet-curfew",
-      "title": "What If the Internet Shut Off Every Night?",
-      "category": "whatIf",
-      "publishAt": "19:44",
+      "slug": "exag-pool-laptop-charger",
+      "title": "Heating a Swimming Pool With a Laptop Charger",
+      "category": "exaggerated",
       "seconds": 65,
-      "hookType": "what-if",
-      "hookScore": 8.5,
+      "hookType": "absurd-pairing",
+      "hookScore": 8.6,
       "experiment": ""
     },
     {
-      "slug": "explainer-noise-cancel",
-      "title": "Why Can't I Hear My Neighbor's Lawnmower?",
-      "category": "explainer",
-      "publishAt": "20:48",
+      "slug": "whatif-absolute-zero-computer",
+      "title": "What If Computers Ran at Absolute Zero?",
+      "category": "whatIf",
       "seconds": 65,
-      "hookType": "question",
-      "hookScore": 8.5,
-      "experiment": "First-person question hook in the first 2 seconds",
+      "hookType": "what-if",
+      "hookScore": 8.6,
+      "experiment": "Comment prompt: Comment COLD if you want part 2",
       "commentPrompt": true
     },
     {
-      "slug": "explainer-eink",
-      "title": "Why an E-Reader Holds a Page With Zero Power",
+      "slug": "explainer-audio-match",
+      "title": "How Your Phone Names a Song in 3 Seconds",
       "category": "explainer",
-      "publishAt": "21:52",
       "seconds": 65,
       "hookType": "secret",
-      "hookScore": 8.5,
-      "experiment": ""
-    },
-    {
-      "slug": "explainer-qr-code",
-      "title": "Why a QR Code Still Scans When It Is Damaged",
-      "category": "explainer",
-      "publishAt": "22:56",
-      "seconds": 65,
-      "hookType": "myth-bust",
-      "hookScore": 8.5,
+      "hookScore": 8.6,
       "experiment": ""
     }
   ]

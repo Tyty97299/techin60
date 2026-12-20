@@ -105,6 +105,16 @@ import explNfcAudio from './generated/explainer-nfc-tap.audio.json';
 import explNfc from './explainer-nfc-tap.json';
 import explSsdAudio from './generated/explainer-ssd-fast.audio.json';
 import explSsd from './explainer-ssd-fast.json';
+import exagHydrantAudio from './generated/exag-glass-fire-hydrant.audio.json';
+import exagHydrant from './exag-glass-fire-hydrant.json';
+import exagRailgunAudio from './generated/exag-paper-plane-railgun.audio.json';
+import exagRailgun from './exag-paper-plane-railgun.json';
+import exagPoolAudio from './generated/exag-pool-laptop-charger.audio.json';
+import exagPool from './exag-pool-laptop-charger.json';
+import whatifZeroAudio from './generated/whatif-absolute-zero-computer.audio.json';
+import whatifZero from './whatif-absolute-zero-computer.json';
+import explAudioAudio from './generated/explainer-audio-match.audio.json';
+import explAudio from './explainer-audio-match.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -173,6 +183,11 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'explainer-noise-cancel': entry(explainerNoiseCancel1221, explainerNoiseCancel1221Audio),
   'explainer-eink': entry(explainerEink1221, explainerEink1221Audio),
   'explainer-qr-code': entry(explainerQrCode1221, explainerQrCode1221Audio),
+  'exag-glass-fire-hydrant': entry(exagHydrant, exagHydrantAudio),
+  'exag-paper-plane-railgun': entry(exagRailgun, exagRailgunAudio),
+  'exag-pool-laptop-charger': entry(exagPool, exagPoolAudio),
+  'whatif-absolute-zero-computer': entry(whatifZero, whatifZeroAudio),
+  'explainer-audio-match': entry(explAudio, explAudioAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);
