@@ -1,122 +1,35 @@
 {
   "slug": "exag-wifi-satellite",
   "title": "Getting One More Wi-Fi Bar by Launching Your Own Satellite",
-  "topic": "How Wi-Fi signal strength really works",
-  "episodeNumber": 14,
+  "topic": "Wi-Fi range, satellite orbit, and why a satellite cannot add a router bar",
+  "episodeNumber": 200,
   "category": "exaggerated",
-  "hookStyle": "question",
-  "hookType": "question",
-  "hookScore": 7,
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.5,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "09:15",
   "accent": "#38E1FF",
-  "accent2": "#8AF7FF",
+  "accent2": "#7CF2C8",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 6.77,
-      "art": "satellite",
-      "variant": "bars",
-      "kicker": "BOLD CLAIM",
+      "seconds": 5.86,
+      "art": "wifisat",
+      "variant": "hook",
+      "kicker": "ABSURD PAIRING",
       "headline": {
-        "text": "ONE MORE BAR? LAUNCH A SATELLITE.",
+        "text": "ONE MORE BAR? LAUNCH A SATELLITE",
         "highlight": "LAUNCH A SATELLITE",
-        "size": 104
+        "size": 100
       },
-      "voice": "Why can't a satellite give your router one more bar? Your Wi-Fi shows two bars. Want three? Launch a satellite and put your router in orbit.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 0.4,
-          "name": "pop"
-        },
-        {
-          "at": 3,
-          "name": "click"
-        }
-      ]
-    },
-    {
-      "id": "overkill-rocket",
-      "type": "cartoon",
-      "seconds": 8.62,
-      "art": "satellite",
-      "variant": "rocket",
-      "kicker": "OVERKILL MODE",
-      "headline": {
-        "text": "CLEAR THE PAD",
-        "highlight": "CLEAR",
-        "size": 104
-      },
-      "voice": "Fill the rocket with fuel. Pack the router. Low Earth orbit is about 550 kilometres up. Rockets burn tonnes of fuel to reach orbit. One bar, one launch.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 0.8,
-          "name": "click"
-        },
-        {
-          "at": 3.8,
-          "name": "pop"
-        }
-      ]
-    },
-    {
-      "id": "overkill-orbit",
-      "type": "cartoon",
-      "seconds": 8.18,
-      "art": "satellite",
-      "variant": "orbit",
-      "kicker": "550 KM UP",
-      "headline": {
-        "text": "90 MINUTE ORBIT",
-        "highlight": "90 MINUTE",
-        "size": 104
-      },
-      "voice": "The satellite circles Earth in about ninety minutes. It needs a dish, a clear sky view, and mission control. One orbit, ninety minutes, no fixed address.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 1,
-          "name": "click"
-        }
-      ],
-      "stat": {
-        "kicker": "LOW EARTH ORBIT",
-        "value": 550,
-        "display": "550 KM",
-        "label": "UP",
-        "note": "one orbit takes about 90 minutes"
-      }
-    },
-    {
-      "id": "overkill-dish",
-      "type": "cartoon",
-      "seconds": 6.6,
-      "art": "satellite",
-      "variant": "dish",
-      "kicker": "GROUND STATION",
-      "headline": {
-        "text": "A DISH ON YOUR ROOF",
-        "highlight": "DISH",
-        "size": 104
-      },
-      "voice": "You also need a ground dish and a power budget. Satellite internet adds delay. Your phone still shows two bars. The dish points at the sky.",
+      "voice": "Launch a satellite for one more Wi-Fi bar. Your router shows two bars. So you put a router in orbit. What could go wrong?",
       "sfx": [
         {
           "at": 0.02,
@@ -124,87 +37,41 @@
         },
         {
           "at": 0.5,
-          "name": "pop"
-        },
-        {
-          "at": 3,
           "name": "click"
-        }
-      ]
-    },
-    {
-      "id": "overkill-deadpan",
-      "type": "cartoon",
-      "seconds": 6.97,
-      "art": "satellite",
-      "variant": "bars",
-      "kicker": "AFTER ALL THAT",
-      "headline": {
-        "text": "TWO BARS. STILL.",
-        "highlight": "STILL",
-        "size": 104
-      },
-      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them. Here is why. Wi-Fi is a short-range radio link.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
         },
         {
-          "at": 3,
+          "at": 3.4,
           "name": "pop"
-        }
-      ]
-    },
-    {
-      "id": "real-wifi",
-      "type": "cartoon",
-      "seconds": 10.15,
-      "art": "satellite",
-      "variant": "radio",
-      "kicker": "REAL SCIENCE",
-      "headline": {
-        "text": "WI-FI IS SHORT-RANGE RADIO",
-        "highlight": "SHORT-RANGE",
-        "size": 104
-      },
-      "voice": "Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres. 2.4 gigahertz has a 12 centimetre wave. 5 gigahertz is faster but shorter range.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 0.4,
-          "name": "ding"
         }
       ],
-      "badges": [
-        "2.4 GHz",
-        "5 GHz",
-        "METRES, NOT KM"
-      ]
+      "stat": {
+        "kicker": "LOW EARTH ORBIT",
+        "value": 550,
+        "display": "550",
+        "label": "KILOMETRES UP",
+        "note": "one orbit: about 90 minutes"
+      }
     },
     {
-      "id": "real-walls",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 7.48,
-      "art": "satellite",
-      "variant": "walls",
-      "kicker": "WALLS AND DISTANCE",
+      "seconds": 8.43,
+      "art": "wifisat",
+      "variant": "b1",
+      "kicker": "OVERKILL MODE",
       "headline": {
-        "text": "SIGNAL DROPS FAST",
-        "highlight": "DROPS",
-        "size": 104
+        "text": "CLEAR THE PAD",
+        "highlight": "CLEAR THE PAD",
+        "size": 100
       },
-      "voice": "Walls absorb and reflect the signal. Distance weakens it. That is why one room is fast and the next is slow. Every wall costs you signal.",
+      "voice": "Fill a rocket with fuel. Pack the router. Low Earth orbit is about 550 kilometres up. Rockets burn tonnes of fuel to get there. One bar, one launch.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -214,30 +81,170 @@
       ]
     },
     {
-      "id": "real-fix",
+      "id": "b2",
       "type": "cartoon",
-      "seconds": 5.93,
-      "art": "satellite",
-      "variant": "fix",
-      "kicker": "REAL FIX",
+      "seconds": 8.38,
+      "art": "wifisat",
+      "variant": "b2",
+      "kicker": "ONE ORBIT",
       "headline": {
-        "text": "MOVE CLOSER OR PLUG IN",
-        "highlight": "PLUG IN",
-        "size": 104
+        "text": "90 MINUTES",
+        "highlight": "90 MINUTES",
+        "size": 100
       },
-      "voice": "Move closer. Add a mesh node. Or plug in a cable. That adds a real bar. No rocket required. A cable works.",
+      "voice": "The satellite circles Earth in about ninety minutes. It needs a dish, a clear view of the sky, and mission control. One orbit, ninety minutes, no fixed address.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "cartoon",
+      "seconds": 6.88,
+      "art": "wifisat",
+      "variant": "b3",
+      "kicker": "GROUND STATION",
+      "headline": {
+        "text": "A DISH ON YOUR ROOF",
+        "highlight": "A DISH",
+        "size": 100
+      },
+      "voice": "You also need a ground dish and a power budget. Satellite internet adds delay. Your phone still shows two bars. The dish points at the sky.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "cartoon",
+      "seconds": 7.08,
+      "art": "wifisat",
+      "variant": "b4",
+      "kicker": "AFTER ALL THAT",
+      "headline": {
+        "text": "TWO BARS. STILL.",
+        "highlight": "STILL",
+        "size": 100
+      },
+      "voice": "After all that, your phone still shows its own Wi-Fi bars. The satellite cannot change them. Here is why. Wi-Fi is a short-range radio link.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "type": "cartoon",
+      "seconds": 10.12,
+      "art": "wififix",
+      "variant": "b5",
+      "kicker": "REAL SCIENCE",
+      "headline": {
+        "text": "WI-FI IS SHORT-RANGE RADIO",
+        "highlight": "SHORT-RANGE",
+        "size": 100
+      },
+      "voice": "Wi-Fi is short-range radio. Your router talks to your phone over metres, not hundreds of kilometres. 2.4 gigahertz has a 12 centimetre wave. 5 gigahertz is faster but shorter range.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "cartoon",
+      "seconds": 7.47,
+      "art": "wififix",
+      "variant": "b6",
+      "kicker": "WALLS AND DISTANCE",
+      "headline": {
+        "text": "SIGNAL DROPS FAST",
+        "highlight": "DROPS FAST",
+        "size": 100
+      },
+      "voice": "Walls absorb and reflect the signal. Distance weakens it. That is why one room is fast and the next is slow. Every wall costs you signal.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 6.78,
+      "art": "wififix",
+      "variant": "deadpan",
+      "kicker": "REAL FIX",
+      "headline": {
+        "text": "MOVE CLOSER OR PLUG IN",
+        "highlight": "PLUG IN",
+        "size": 100
+      },
+      "voice": "Move closer. Add a mesh node. Or plug in a cable. That adds a real bar. No rocket required. A cable works. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
         }
       ]
     },
@@ -245,7 +252,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

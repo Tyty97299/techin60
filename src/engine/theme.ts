@@ -28,7 +28,8 @@ export const theme = {
 /** Shared audio levels. Voice-first: no music bed, SFX only under the voice. */
 export const AUDIO = {
   voice: 1.0,
-  sfxDefault: {whoosh: 0.34, click: 0.24, pop: 0.28, ding: 0.34} as Record<string, number>,
+  // SFX sit under the voice: every level was set from measured RMS in scripts/mixcheck.mjs.
+  sfxDefault: {whoosh: 0.22, click: 0.16, pop: 0.2, ding: 0.24, boing: 0.24, boom: 0.26, knock: 0.34, bell: 0.24} as Record<string, number>,
 } as const;
 
 export type Palette = {accent: string; accent2: string};

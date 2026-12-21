@@ -1,33 +1,33 @@
 {
   "slug": "explainer-fingerprint-sensor",
   "title": "How Your Phone Knows You Touched It",
-  "topic": "Capacitive, optical, and ultrasonic fingerprint sensors",
-  "episodeNumber": 22,
+  "topic": "Capacitive fingerprint sensors, templates, and when they fail",
+  "episodeNumber": 208,
   "category": "explainer",
   "hookStyle": "question",
   "hookType": "question",
-  "hookScore": 6.5,
+  "hookScore": 8.5,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "19:15",
   "accent": "#4DD0E1",
-  "accent2": "#FFD34D",
+  "accent2": "#7CF2C8",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 6.78,
+      "seconds": 6.84,
       "art": "fingerprint",
-      "variant": "finger",
-      "kicker": "HOW IT WORKS",
+      "variant": "hook",
+      "kicker": "MY QUESTION",
       "headline": {
         "text": "YOUR FINGER IS THE KEY",
-        "highlight": "FINGER",
-        "size": 104
+        "highlight": "YOUR FINGER",
+        "size": 100
       },
       "voice": "How does your phone know your finger in a fraction of a second? No password. No PIN. Just a touch. Under the glass is a tiny sensor.",
       "sfx": [
@@ -36,35 +36,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.4,
-          "name": "pop"
-        },
-        {
-          "at": 3,
-          "name": "click"
-        }
-      ]
-    },
-    {
-      "id": "grid",
-      "type": "cartoon",
-      "seconds": 7.87,
-      "art": "fingerprint",
-      "variant": "grid",
-      "kicker": "A TINY GRID",
-      "headline": {
-        "text": "THOUSANDS OF CAPACITORS",
-        "highlight": "CAPACITORS",
-        "size": 104
-      },
-      "voice": "Under the glass is a grid of tiny capacitor plates. Each one measures a small change in electrical charge. Thousands of them map your finger. All in a blink.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -74,16 +46,44 @@
       ]
     },
     {
-      "id": "charge",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 7.9,
+      "seconds": 7.81,
       "art": "fingerprint",
-      "variant": "charge",
+      "variant": "b1",
+      "kicker": "A TINY GRID",
+      "headline": {
+        "text": "THOUSANDS OF CAPACITORS",
+        "highlight": "THOUSANDS",
+        "size": 100
+      },
+      "voice": "Under the glass is a grid of tiny capacitor plates. Each one measures a small change in electrical charge. Thousands of them map your finger. All in a blink.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "cartoon",
+      "seconds": 7.73,
+      "art": "fingerprint",
+      "variant": "b2",
       "kicker": "RIDGES AND VALLEYS",
       "headline": {
         "text": "RIDGE TOUCHES. VALLEY DOES NOT.",
         "highlight": "RIDGE",
-        "size": 104
+        "size": 100
       },
       "voice": "A fingerprint ridge touches the sensor. A valley leaves a tiny air gap. The sensor reads the difference as a pattern. Ridge and valley, point by point.",
       "sfx": [
@@ -102,16 +102,16 @@
       ]
     },
     {
-      "id": "template",
+      "id": "b3",
       "type": "cartoon",
-      "seconds": 6.88,
+      "seconds": 6.71,
       "art": "fingerprint",
-      "variant": "template",
+      "variant": "b3",
       "kicker": "A TEMPLATE, NOT A PHOTO",
       "headline": {
         "text": "IT STORES THE PATTERN",
         "highlight": "TEMPLATE",
-        "size": 104
+        "size": 100
       },
       "voice": "Your phone does not store a photo of your finger. It stores a mathematical template. That template is much harder to reuse. It is a set of numbers.",
       "sfx": [
@@ -120,7 +120,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -130,16 +130,16 @@
       ]
     },
     {
-      "id": "ultrasonic",
+      "id": "b4",
       "type": "cartoon",
-      "seconds": 8.96,
+      "seconds": 8.91,
       "art": "fingerprint",
-      "variant": "ultrasonic",
+      "variant": "b4",
       "kicker": "OTHER SENSORS",
       "headline": {
         "text": "SOUND OR LIGHT",
-        "highlight": "SOUND",
-        "size": 104
+        "highlight": "SOUND OR LIGHT",
+        "size": 100
       },
       "voice": "Some sensors use ultrasonic sound waves. Others use light. All of them map the same ridges and valleys. Sound, light, or charge, same goal. Different tools, one result.",
       "sfx": [
@@ -158,16 +158,16 @@
       ]
     },
     {
-      "id": "wet",
+      "id": "b5",
       "type": "cartoon",
-      "seconds": 7.73,
-      "art": "fingerprint",
-      "variant": "wet",
+      "seconds": 7.63,
+      "art": "carwashfix",
+      "variant": "b5",
       "kicker": "WHEN IT FAILS",
       "headline": {
         "text": "WET OR DRY FINGERS",
         "highlight": "WET OR DRY",
-        "size": 104
+        "size": 100
       },
       "voice": "Wet fingers, dry skin, or a thick screen protector can confuse the sensor. Clean, dry fingers work best. A dirty sensor fails too. Wipe it clean.",
       "sfx": [
@@ -177,25 +177,25 @@
         },
         {
           "at": 0.5,
-          "name": "ding"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "twins",
+      "id": "b6",
       "type": "cartoon",
-      "seconds": 7.58,
-      "art": "fingerprint",
-      "variant": "twins",
+      "seconds": 7.53,
+      "art": "carwashfix",
+      "variant": "b6",
       "kicker": "EVEN IDENTICAL TWINS",
       "headline": {
         "text": "DIFFERENT PRINTS",
-        "highlight": "DIFFERENT",
-        "size": 104
+        "highlight": "DIFFERENT PRINTS",
+        "size": 100
       },
       "voice": "Even identical twins have different fingerprints. The pattern forms before birth. It is not just your DNA. Your prints are unique. Even your ten fingers differ.",
       "sfx": [
@@ -204,53 +204,48 @@
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "fast",
+      "id": "deadpan",
       "type": "cartoon",
-      "seconds": 7.0,
-      "art": "fingerprint",
-      "variant": "fast",
+      "seconds": 7.84,
+      "art": "carwashfix",
+      "variant": "deadpan",
       "kicker": "FAST AND SAFE",
       "headline": {
         "text": "A FRACTION OF A SECOND",
-        "highlight": "FRACTION",
-        "size": 104
+        "highlight": "A FRACTION",
+        "size": 100
       },
-      "voice": "The whole check takes a fraction of a second. It is convenient, not perfect. Use a strong PIN as a backup. Fast is not the same as safe.",
+      "voice": "The whole check takes a fraction of a second. It is convenient, not perfect. Use a strong PIN as a backup. Fast is not the same as safe. Follow for more.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
         }
-      ],
-      "badges": [
-        "CAPACITIVE",
-        "ULTRASONIC",
-        "OPTICAL"
       ]
     },
     {
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

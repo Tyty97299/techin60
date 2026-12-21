@@ -263,6 +263,94 @@ function makePop(seconds = 0.16) {
   return normalize(out, 0.8);
 }
 
+function makeBoing(seconds = 0.5) {
+  // Springy cartoon boing: pitch drops fast, then wobbles.
+  const n = Math.floor(seconds * SR);
+  const out = new Float32Array(n);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const wob = Math.sin(TAU * 13 * t) * 0.5 + 0.5;
+    const f = 420 * Math.exp(-t / 0.16) + 120 + 46 * Math.sin(TAU * 17 * t) * Math.exp(-t / 0.3);
+    ph += (TAU * f) / SR;
+    const env = Math.min(1, t / 0.004) * Math.exp(-t / 0.22);
+    out[i] = (Math.sin(ph) + 0.28 * Math.sin(2 * ph) + 0.1 * Math.sin(3 * ph)) * env * (0.7 + 0.3 * wob);
+  }
+  return normalize(out, 0.78);
+}
+
+function makeBoom(seconds = 0.72) {
+  // Low impact: falling sub thump plus a short noise crack.
+  const n = Math.floor(seconds * SR);
+  const out = new Float32Array(n);
+  let ph = 0;
+  let lp = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const f = 132 * Math.exp(-t / 0.085) + 34;
+    ph += (TAU * f) / SR;
+    const env = Math.min(1, t / 0.004) * Math.exp(-t / 0.24);
+    const crackEnv = Math.min(1, t / 0.002) * Math.exp(-t / 0.035);
+    const x = rand();
+    lp += 0.28 * (x - lp);
+    out[i] = (Math.sin(ph) * 0.95 + Math.sin(2 * ph) * 0.18) * env + lp * 0.5 * crackEnv;
+  }
+  return normalize(out, 0.82);
+}
+
+function makeKnock(seconds = 1.15) {
+  // Three hollow knocks from under the floor: muffled low thumps + short wood knock.
+  const n = Math.floor(seconds * SR);
+  const out = new Float32Array(n);
+  for (const [t0, amp, pitch] of [
+    [0.02, 0.8, 1.0],
+    [0.36, 0.95, 1.05],
+    [0.7, 0.7, 0.96],
+  ]) {
+    const i0 = Math.floor(t0 * SR);
+    let lp = 0;
+    for (let i = 0; i < n - i0; i++) {
+      const t = i / SR;
+      const env = Math.min(1, t / 0.003) * Math.exp(-t / 0.055);
+      const sub = Math.sin(TAU * (72 * pitch - 22 * t) * t) * Math.exp(-t / 0.09);
+      const knock = Math.sin(TAU * 186 * pitch * t) + 0.5 * Math.sin(TAU * 372 * pitch * t);
+      const x = rand();
+      lp += 0.16 * (x - lp);
+      out[i0 + i] += (sub * 0.9 + knock * 0.42 + lp * 0.5) * env * amp;
+    }
+  }
+  return normalize(out, 0.82);
+}
+
+function makeBell(seconds = 2.6) {
+  // Deep tower bell: inharmonic partials, slow decay, tiny strike noise.
+  const n = Math.floor(seconds * SR);
+  const out = new Float32Array(n);
+  const partials = [
+    [146.8, 0.5, 1.4],
+    [293.7, 0.34, 1.0],
+    [370.0, 0.2, 0.8],
+    [440.0, 0.22, 0.75],
+    [587.3, 0.18, 0.55],
+    [880.0, 0.1, 0.34],
+    [1174.7, 0.06, 0.22],
+  ];
+  let lp = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    let v = 0;
+    for (const [f, amp, tau] of partials) {
+      const beat = 1 + 0.0025 * Math.sin(TAU * 2.2 * t + f);
+      v += Math.sin(TAU * f * beat * t) * amp * Math.exp(-t / tau);
+    }
+    const x = rand();
+    lp += 0.3 * (x - lp);
+    v += lp * Math.exp(-t / 0.02) * 0.5;
+    out[i] = v * Math.min(1, t / 0.004);
+  }
+  return normalize(out, 0.78);
+}
+
 function makeDing(seconds = 1.4) {
   const n = Math.floor(seconds * SR);
   const out = new Float32Array(n);
@@ -292,4 +380,8 @@ writeWav(path.join(sfxDir, 'whoosh.wav'), makeWhoosh());
 writeWav(path.join(sfxDir, 'click.wav'), makeClick());
 writeWav(path.join(sfxDir, 'pop.wav'), makePop());
 writeWav(path.join(sfxDir, 'ding.wav'), makeDing());
-console.log('done. levels: music volume in Remotion = 0.15 under voice / 0.34 in gaps; sfx 0.28-0.5; voice = 1.0');
+writeWav(path.join(sfxDir, 'boing.wav'), makeBoing());
+writeWav(path.join(sfxDir, 'boom.wav'), makeBoom());
+writeWav(path.join(sfxDir, 'knock.wav'), makeKnock());
+writeWav(path.join(sfxDir, 'bell.wav'), makeBell());
+console.log('done. SFX only (no music bed). Levels in src/engine/theme.ts; run node scripts/mixcheck.mjs to verify voice stays on top.');

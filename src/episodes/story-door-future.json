@@ -1,0 +1,1465 @@
+{
+  "slug": "story-door-future",
+  "title": "In This Town, Your Front Door Picks Your Future Job",
+  "topic": "door hall / ceiling door / black door",
+  "niche": "in-this-town",
+  "storyNumber": 2,
+  "rule": "Your front door picks your future job on your sixteenth birthday.",
+  "accent": "#2EE6C8",
+  "accent2": "#8B6CFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+32%",
+  "voiceStart": 0.07,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "altHooks": [
+    "In this town, your front door chooses your job. Mine disappeared.",
+    "In this town, you never pick a career. Your door picks it for you.",
+    "In this town, the door you are born behind decides everything."
+  ],
+  "shotSummary": "23 shots in the door hall: glowing door hook, colour meanings (gold/blue), lamp-post neighbour, toothed door, sea door, vanished door (smooth wall), ceiling door + ladder, room of doors with name plates, black door without a handle, a small pale figure inside.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "voice": "In this town, your front door picks your future job.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0,
+          1.68,
+          7.15
+        ],
+        "to": [
+          0,
+          1.45,
+          5.75
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -2.4
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -2.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.82,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.7
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "YOUR DOOR DECIDES"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide hook push-in: the hero stands in a long corridor of doors, facing one huge glowing door."
+    },
+    {
+      "id": "s2-02",
+      "voice": "On your sixteenth birthday, the front door changes.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.34,
+          1.56,
+          3.75
+        ],
+        "to": [
+          0,
+          1.67,
+          2.35
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -4.9
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -4.9
+        ],
+        "fov": 50
+      },
+      "seconds": 2.92,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.15,
+          "z": 0.9,
+          "rot": -8,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.4
+      },
+      "fx": {
+        "flashAt": 0.8
+      },
+      "sfx": [
+        {
+          "at": 0.8,
+          "name": "click",
+          "volume": 0.22
+        },
+        {
+          "at": 0.86,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Push-in on the huge door; it swings open at 0.8 s with a white flash and a ding."
+    },
+    {
+      "id": "s2-03",
+      "voice": "Gold means you will be rich.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.53,
+          0.68,
+          4.52
+        ],
+        "to": [
+          0.28,
+          1.04,
+          3.93
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.7
+        ],
+        "fov": 50
+      },
+      "seconds": 2.16,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 0.8,
+          "pose": "cheer"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.6
+      },
+      "fx": {
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low hero shot: the hero cheers in golden light pouring from the open door."
+    },
+    {
+      "id": "s2-04",
+      "voice": "Blue means you work the water towers.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.81,
+          1.73,
+          4.73
+        ],
+        "to": [
+          -0.45,
+          1.6,
+          4.14
+        ],
+        "lookFrom": [
+          0.1,
+          1.6,
+          0.7
+        ],
+        "lookTo": [
+          0.1,
+          1.6,
+          0.7
+        ],
+        "fov": 48
+      },
+      "seconds": 2.16,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          -1.66,
+          1.96,
+          2.52
+        ],
+        "to": [
+          -2.32,
+          2.07,
+          1.83
+        ],
+        "lookFrom": [
+          -3.6,
+          2.3,
+          -4.8
+        ],
+        "lookTo": [
+          -3.6,
+          2.3,
+          -4.8
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.8,
+          "rot": 20,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.15,
+        "names": true
+      },
+      "shot": "Hero shrugs, then a hard cut to the blue doors on the wall."
+    },
+    {
+      "id": "s2-05",
+      "voice": "My neighbour got a grey door. He became a lamppost.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.27,
+          0.29,
+          4.3
+        ],
+        "to": [
+          0,
+          0.45,
+          3.81
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.8
+        ],
+        "fov": 50
+      },
+      "seconds": 2.82,
+      "cast": [
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.8,
+          "pose": "stand",
+          "face": "blank",
+          "hold": "lamp"
+        }
+      ],
+      "fx": {
+        "fog": 0.45,
+        "dark": 0.12
+      },
+      "shot": "Low angle: the neighbour stands stiff like a lamppost, a glowing lamp in his hand."
+    },
+    {
+      "id": "s2-06",
+      "voice": "He stands on our street every night, holding a lamp.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -1.8,
+          1.11,
+          4.66
+        ],
+        "to": [
+          -1.36,
+          0.96,
+          4.07
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.8
+        ],
+        "fov": 50
+      },
+      "seconds": 2.87,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          1.96,
+          0.56,
+          4.2
+        ],
+        "to": [
+          1.38,
+          0.77,
+          3.84
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.8
+        ],
+        "fov": 50
+      },
+      "cast": [
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.8,
+          "pose": "stand",
+          "face": "blank",
+          "hold": "lamp",
+          "scale": 1.04
+        }
+      ],
+      "props": {
+        "bigOpen": 0.05
+      },
+      "fx": {
+        "dark": 0.24,
+        "fog": 0.5
+      },
+      "shot": "Slow orbit around the frozen neighbour; the lamp glow is the only warm light."
+    },
+    {
+      "id": "s2-07",
+      "voice": "My cousin\u2019s door grew teeth. It ate her homework.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          1.01,
+          1.63,
+          4.14
+        ],
+        "to": [
+          0.46,
+          1.5,
+          2.74
+        ],
+        "lookFrom": [
+          0,
+          2.25,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2.25,
+          -4.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.87,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 1.45,
+          "z": -2,
+          "rot": -18,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.28,
+        "teeth": true
+      },
+      "fx": {
+        "shake": 4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boom",
+          "volume": 0.24
+        }
+      ],
+      "shot": "The glowing door opens just enough to show two rows of teeth; the cousin recoils."
+    },
+    {
+      "id": "s2-08",
+      "voice": "My best friend\u2019s door opened into the sea.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.62,
+          1.41,
+          4.94
+        ],
+        "to": [
+          0.38,
+          1.52,
+          4.34
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0
+        ],
+        "fov": 50
+      },
+      "seconds": 2.31,
+      "cast": [
+        {
+          "look": "friend",
+          "x": -0.45,
+          "z": 0.9,
+          "pose": "wave"
+        },
+        {
+          "look": "hero",
+          "x": 0.7,
+          "z": 1,
+          "rot": -10,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 1,
+        "sea": true
+      },
+      "fx": {
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.22
+        }
+      ],
+      "shot": "The big door stands wide open on shimmering water; the friend waves from the doorway."
+    },
+    {
+      "id": "s2-09",
+      "voice": "She swam to school every morning with her backpack.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -1.34,
+          1.14,
+          4.75
+        ],
+        "to": [
+          0.77,
+          1.27,
+          4.35
+        ],
+        "lookFrom": [
+          -1.6,
+          1.4,
+          0.8
+        ],
+        "lookTo": [
+          0.9,
+          1.4,
+          0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.56,
+      "cast": [
+        {
+          "look": "friend",
+          "from": [
+            -2,
+            1
+          ],
+          "x": 1.2,
+          "z": 0.5,
+          "pose": "run"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 1.15,
+          "rot": 12,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 1,
+        "sea": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Tracking shot: the friend runs across the hall as if swimming through the sea door."
+    },
+    {
+      "id": "s2-10",
+      "voice": "I said I wanted a normal door. Everyone laughed.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.2,
+          1.63,
+          4.95
+        ],
+        "to": [
+          0.2,
+          1.57,
+          4.35
+        ],
+        "lookFrom": [
+          0.2,
+          1.5,
+          0.8
+        ],
+        "lookTo": [
+          0.2,
+          1.5,
+          0.8
+        ],
+        "fov": 48
+      },
+      "seconds": 2.56,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.3,
+          "z": 0.9,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "friend",
+          "x": -0.85,
+          "z": 0.85,
+          "pose": "cheer"
+        },
+        {
+          "look": "girl",
+          "x": 1.15,
+          "z": 0.8,
+          "pose": "cheer"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.1
+      },
+      "shot": "Three-shot: the hero shrugs while his friends laugh around him."
+    },
+    {
+      "id": "s2-11",
+      "voice": "On my birthday, I woke up to a loud click.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.39,
+          1.41,
+          4.57
+        ],
+        "to": [
+          0.46,
+          1.6,
+          4.57
+        ],
+        "lookFrom": [
+          0.2,
+          1.6,
+          0.9
+        ],
+        "lookTo": [
+          0.2,
+          1.6,
+          0.9
+        ],
+        "fov": 44
+      },
+      "seconds": 2.64,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 1,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "fx": {
+        "dark": 0.18,
+        "fog": 0.4,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.26
+        }
+      ],
+      "shot": "Tight close-up: the hero snaps awake at a loud click."
+    },
+    {
+      "id": "s2-12",
+      "voice": "My front door was gone. Just a smooth wall.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.39,
+          1.51,
+          4.34
+        ],
+        "to": [
+          0.14,
+          1.47,
+          3.61
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.3
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.3
+        ],
+        "fov": 48
+      },
+      "seconds": 2.46,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "smooth": true
+      },
+      "fx": {
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Push-in past the hero to a blank, smooth wall where the big front door used to be."
+    },
+    {
+      "id": "s2-13",
+      "voice": "I touched the wall. A tiny door opened in my ceiling.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0,
+          0.34,
+          5.43
+        ],
+        "to": [
+          0,
+          0.85,
+          4.64
+        ],
+        "lookFrom": [
+          0,
+          3.6,
+          -0.5
+        ],
+        "lookTo": [
+          0,
+          3.6,
+          -0.5
+        ],
+        "fov": 58
+      },
+      "seconds": 2.84,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.45,
+          "rot": 170,
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "smooth": true,
+        "ceilingDoor": true
+      },
+      "fx": {
+        "flashAt": 0.9,
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.9,
+          "name": "boing",
+          "volume": 0.2
+        },
+        {
+          "at": 1,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle looking up: a glowing ceiling hatch pops open above a ladder, light pouring down."
+    },
+    {
+      "id": "s2-14",
+      "voice": "Warm light poured down. I climbed the ladder.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          1.38,
+          1.11,
+          4.29
+        ],
+        "to": [
+          0.55,
+          1.58,
+          3.73
+        ],
+        "lookFrom": [
+          -0.1,
+          2.1,
+          -0.4
+        ],
+        "lookTo": [
+          -0.1,
+          2.1,
+          -0.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.59,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -0.15,
+          "rot": 180,
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "smooth": true,
+        "ceilingDoor": true
+      },
+      "fx": {
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Side angle: the hero climbs the ladder into the ceiling hatch, warm light on his back."
+    },
+    {
+      "id": "s2-15",
+      "voice": "It was a room full of doors. All shapes and sizes.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -3.93,
+          2.31,
+          6.09
+        ],
+        "to": [
+          3.72,
+          1.98,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          2.2,
+          -4.6
+        ],
+        "lookTo": [
+          0,
+          2.2,
+          -4.6
+        ],
+        "fov": 58
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          3.12,
+          1.97,
+          4.09
+        ],
+        "to": [
+          0.68,
+          2.07,
+          3.55
+        ],
+        "lookFrom": [
+          0,
+          2.3,
+          -4.6
+        ],
+        "lookTo": [
+          0,
+          2.3,
+          -4.6
+        ],
+        "fov": 54
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.15
+      },
+      "fx": {
+        "flashAt": 0.05,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Wide orbit across a huge hall of doors (big, small, upper and lower rows) with the hero tiny in front."
+    },
+    {
+      "id": "s2-16",
+      "voice": "Every single door had my name on it.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -1.54,
+          1.96,
+          2.51
+        ],
+        "to": [
+          -2.2,
+          2.18,
+          1.73
+        ],
+        "lookFrom": [
+          -3.6,
+          2.3,
+          -4.8
+        ],
+        "lookTo": [
+          -3.6,
+          2.3,
+          -4.8
+        ],
+        "fov": 46
+      },
+      "seconds": 2.18,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          1.54,
+          1.96,
+          2.51
+        ],
+        "to": [
+          2.32,
+          2.18,
+          1.73
+        ],
+        "lookFrom": [
+          3.6,
+          2.3,
+          -4.8
+        ],
+        "lookTo": [
+          3.6,
+          2.3,
+          -4.8
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 1,
+          "rot": -20,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.15,
+        "names": true
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 1.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Hard cut between left and right walls of doors, each with a glowing white name plate."
+    },
+    {
+      "id": "s2-17",
+      "voice": "Gold. Blue. Red. Grey. One for every life.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -3.03,
+          2.18,
+          1.61
+        ],
+        "to": [
+          -3.59,
+          2.41,
+          1.13
+        ],
+        "lookFrom": [
+          -4.95,
+          2.35,
+          -4.8
+        ],
+        "lookTo": [
+          -4.95,
+          2.35,
+          -4.8
+        ],
+        "fov": 46
+      },
+      "seconds": 3.718,
+      "cam2": {
+        "at": 1.2,
+        "from": [
+          3.03,
+          2.18,
+          1.61
+        ],
+        "to": [
+          3.59,
+          2.41,
+          1.13
+        ],
+        "lookFrom": [
+          4.95,
+          2.35,
+          -4.8
+        ],
+        "lookTo": [
+          4.95,
+          2.35,
+          -4.8
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 1,
+          "rot": 10,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.1,
+        "names": true
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 1.22,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two quick snaps: left wall doors (gold, blue, red), then right wall doors (grey, violet, teal)."
+    },
+    {
+      "id": "s2-18",
+      "voice": "Then I saw a small black door. It had no handle.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0.99,
+          1.55,
+          3.86
+        ],
+        "to": [
+          -0.08,
+          1.33,
+          2.69
+        ],
+        "lookFrom": [
+          -2,
+          1.15,
+          -2.7
+        ],
+        "lookTo": [
+          -2,
+          1.15,
+          -2.7
+        ],
+        "fov": 48
+      },
+      "seconds": 3.02,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.85,
+          "rot": -25,
+          "pose": "point",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "blackDoor": true,
+        "names": true
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder dolly: the hero points at a small black door with a glowing cyan edge and no handle."
+    },
+    {
+      "id": "s2-19",
+      "voice": "It opened by itself. Cold air rushed out.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.72,
+          1.36,
+          2.5
+        ],
+        "to": [
+          -1.51,
+          1.26,
+          1.33
+        ],
+        "lookFrom": [
+          -2.35,
+          1,
+          -2.7
+        ],
+        "lookTo": [
+          -2.35,
+          1,
+          -2.7
+        ],
+        "fov": 46
+      },
+      "seconds": 2.79,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.45,
+          "z": 0.9,
+          "rot": -25,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "blackDoor": true,
+        "blackOpen": 0.9
+      },
+      "fx": {
+        "flashAt": 0.2,
+        "shake": 5,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.24
+        }
+      ],
+      "shot": "Fast push-in on the black door swinging open by itself, cold light and mist spilling out."
+    },
+    {
+      "id": "s2-20",
+      "voice": "A voice inside whispered: \u201cThis one was left over.\u201d",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.15,
+          1.6,
+          4.47
+        ],
+        "to": [
+          -0.39,
+          1.6,
+          4.51
+        ],
+        "lookFrom": [
+          -0.8,
+          1.6,
+          0.85
+        ],
+        "lookTo": [
+          -0.8,
+          1.6,
+          0.85
+        ],
+        "fov": 44
+      },
+      "seconds": 3.04,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.85,
+          "rot": -15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "blackDoor": true,
+        "blackOpen": 1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boing",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Close-up on the hero\u2019s terrified face, cold blue light on one side."
+    },
+    {
+      "id": "s2-21",
+      "voice": "I asked, \u201cLeft over from who?\u201d My hands went cold.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.48,
+          1.6,
+          4.58
+        ],
+        "to": [
+          -0.39,
+          1.6,
+          4.57
+        ],
+        "lookFrom": [
+          -0.7,
+          1.6,
+          0.9
+        ],
+        "lookTo": [
+          -0.7,
+          1.6,
+          0.9
+        ],
+        "fov": 44
+      },
+      "seconds": 3.07,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          -2.35,
+          1.62,
+          2.75
+        ],
+        "to": [
+          -2.35,
+          1.44,
+          1.95
+        ],
+        "lookFrom": [
+          -2.35,
+          1.5,
+          -2.7
+        ],
+        "lookTo": [
+          -2.35,
+          1.5,
+          -2.7
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.6,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "blackDoor": true,
+        "blackOpen": 1
+      },
+      "fx": {
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Hero asks, then a snap to the open black doorway with sparks drifting out."
+    },
+    {
+      "id": "s2-22",
+      "voice": "The voice said, \u201cFrom the last boy who lived here.\u201d",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          -0.95,
+          1.39,
+          2.72
+        ],
+        "to": [
+          -1.77,
+          1.28,
+          1.74
+        ],
+        "lookFrom": [
+          -2.35,
+          1.15,
+          -2.5
+        ],
+        "lookTo": [
+          -2.35,
+          1.15,
+          -2.5
+        ],
+        "fov": 46
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          -1.94,
+          1.29,
+          1.56
+        ],
+        "to": [
+          -2.22,
+          1.3,
+          1.58
+        ],
+        "lookFrom": [
+          -2.35,
+          1.05,
+          -2.5
+        ],
+        "lookTo": [
+          -2.35,
+          1.05,
+          -2.5
+        ],
+        "fov": 40
+      },
+      "cast": [
+        {
+          "look": "pale",
+          "x": -2.35,
+          "z": -2.45,
+          "scale": 0.68,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.55,
+          "z": 0.9,
+          "rot": -25,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "blackDoor": true,
+        "blackOpen": 0.95
+      },
+      "fx": {
+        "flashAt": 0.6,
+        "danger": true,
+        "particles": "sparks",
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.6,
+          "name": "boom",
+          "volume": 0.26
+        }
+      ],
+      "shot": "The doorway flashes: a small pale figure stands inside the black door. Cliffhanger."
+    },
+    {
+      "id": "s2-23",
+      "voice": "Comment PART 2 if you want the rest.",
+      "type": "story3d",
+      "set": "doorHall",
+      "cam": {
+        "from": [
+          0,
+          1.9,
+          6.75
+        ],
+        "to": [
+          0,
+          1.67,
+          5.95
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -2.4
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -2.4
+        ],
+        "fov": 54
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "bigOpen": 0.25,
+        "names": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: wide slow push-in across the hall of named doors.",
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ]
+}

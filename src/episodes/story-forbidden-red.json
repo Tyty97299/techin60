@@ -1,0 +1,1519 @@
+{
+  "slug": "story-forbidden-red",
+  "title": "In This Town, One Colour Is Forbidden: Red",
+  "topic": "grey town / red paint / the sister",
+  "niche": "in-this-town",
+  "storyNumber": 3,
+  "rule": "Red is forbidden. The Wardens take your house if you wear it.",
+  "accent": "#FF3448",
+  "accent2": "#C8D2F0",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+32%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.06,
+  "captionStyle": "lowerThird",
+  "altHooks": [
+    "In this town, red is illegal. I found a red paintbrush in my birthday box.",
+    "In this town, one colour gets your whole family arrested.",
+    "In this town, nobody has seen a red flower in thirty years."
+  ],
+  "shotSummary": "25 shots: grey town square hook with one red splash, gold-trimmed Wardens, grey roofs, white-door medal, silent classrooms, red scarf on a chimney, birthday box + glowing brush, brush paints a red circle that opens as a portal, girl in a red coat, Wardens knock, Mum\u2019s \u201cshe is your sister\u201d twist, the front door opens.",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "voice": "In this town, one colour is forbidden: red.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          1.14,
+          1.73,
+          6.32
+        ],
+        "to": [
+          -0.07,
+          1.51,
+          4.94
+        ],
+        "lookFrom": [
+          -1,
+          1.45,
+          -1.8
+        ],
+        "lookTo": [
+          -1,
+          1.45,
+          -1.8
+        ],
+        "fov": 54
+      },
+      "seconds": 2.73,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.15,
+          "z": 0.9,
+          "pose": "stand",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "splash": 1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "RED IS FORBIDDEN"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide hook push-in: grey houses, grey sky, and one bright red paint splash on a garden wall."
+    },
+    {
+      "id": "s3-02",
+      "voice": "If you wear red, the Wardens take your house.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          1.77,
+          0.73,
+          4.52
+        ],
+        "to": [
+          1,
+          1.16,
+          3.95
+        ],
+        "lookFrom": [
+          1,
+          1.5,
+          0.3
+        ],
+        "lookTo": [
+          1,
+          1.5,
+          0.3
+        ],
+        "fov": 48
+      },
+      "seconds": 2.54,
+      "cast": [
+        {
+          "look": "guard",
+          "x": 1,
+          "z": 0.35,
+          "rot": -8,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "kid",
+          "x": -0.2,
+          "z": 0.9,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle on a white-and-gold Warden pointing; the narrator edges back."
+    },
+    {
+      "id": "s3-03",
+      "voice": "We painted every roof grey. Every flower too.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -3.77,
+          2.2,
+          5.28
+        ],
+        "to": [
+          3.61,
+          1.86,
+          4.86
+        ],
+        "lookFrom": [
+          -0.2,
+          2.2,
+          -3.2
+        ],
+        "lookTo": [
+          -0.2,
+          2.2,
+          -3.2
+        ],
+        "fov": 56
+      },
+      "seconds": 2.68,
+      "cast": [
+        {
+          "look": "mover",
+          "x": 2.1,
+          "z": 0.3,
+          "rot": -12,
+          "pose": "press"
+        },
+        {
+          "look": "mum",
+          "x": -2.2,
+          "z": 0.6,
+          "rot": 10,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": -1.3,
+          "z": 0.9,
+          "rot": 10,
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "shot": "Wide orbit across the square: three grey houses, grey roofs, a worker painting, no colour anywhere."
+    },
+    {
+      "id": "s3-04",
+      "voice": "My neighbour painted his door white. He got a medal.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          1.01,
+          1.49,
+          4.93
+        ],
+        "to": [
+          1.63,
+          1.42,
+          4.35
+        ],
+        "lookFrom": [
+          1.9,
+          1.55,
+          0.5
+        ],
+        "lookTo": [
+          1.9,
+          1.55,
+          0.5
+        ],
+        "fov": 50
+      },
+      "seconds": 2.41,
+      "cast": [
+        {
+          "look": "friend",
+          "x": 1.9,
+          "z": 0.6,
+          "rot": -12,
+          "pose": "cheer"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.15,
+          "rot": 20,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "medal": true
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "The neighbour jumps for joy under a glowing gold medal on the house wall; a Warden nods."
+    },
+    {
+      "id": "s3-05",
+      "voice": "My teacher made us say \u201cred\u201d with our mouths closed.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.21,
+          1.91,
+          4.57
+        ],
+        "to": [
+          0.1,
+          1.74,
+          4.57
+        ],
+        "lookFrom": [
+          0.1,
+          1.8,
+          0.7
+        ],
+        "lookTo": [
+          0.1,
+          1.8,
+          0.7
+        ],
+        "fov": 42
+      },
+      "seconds": 2.66,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.1,
+          "z": 0.7,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "flower": 0.8
+      },
+      "fx": {
+        "fog": 0.3
+      },
+      "shot": "Close-up on the narrator\u2019s face, lips pressed shut; a single grey flower by the wall."
+    },
+    {
+      "id": "s3-06",
+      "voice": "One boy whispered it. His tongue turned grey.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.56,
+          1.82,
+          4.57
+        ],
+        "to": [
+          0.35,
+          1.6,
+          4.57
+        ],
+        "lookFrom": [
+          0.35,
+          1.78,
+          0.7
+        ],
+        "lookTo": [
+          0.35,
+          1.78,
+          0.7
+        ],
+        "fov": 42
+      },
+      "seconds": 2.59,
+      "cast": [
+        {
+          "look": "friend",
+          "x": 0.35,
+          "z": 0.7,
+          "rot": -6,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "dark": 0.14,
+        "fog": 0.35,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight close-up: a boy claps a hand over his mouth, eyes wide."
+    },
+    {
+      "id": "s3-07",
+      "voice": "At school, we drew with charcoal and faded blue.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -2.07,
+          1.75,
+          5.11
+        ],
+        "to": [
+          -0.94,
+          1.53,
+          4.54
+        ],
+        "lookFrom": [
+          0,
+          1.35,
+          -1.8
+        ],
+        "lookTo": [
+          0,
+          1.35,
+          -1.8
+        ],
+        "fov": 54
+      },
+      "seconds": 2.85,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.15,
+          "z": 0.9,
+          "rot": -10,
+          "pose": "crouch",
+          "face": "sad"
+        },
+        {
+          "look": "friend",
+          "x": 1.1,
+          "z": 0.8,
+          "rot": -5,
+          "pose": "crouch",
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust"
+      },
+      "shot": "Low wide shot of two kids crouched in the grey square, drawing on the stones."
+    },
+    {
+      "id": "s3-08",
+      "voice": "Mum hid a red scarf inside the chimney.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          1.22,
+          1.44,
+          4.44
+        ],
+        "to": [
+          -0.25,
+          1.62,
+          2.86
+        ],
+        "lookFrom": [
+          -3.2,
+          3.1,
+          -4.4
+        ],
+        "lookTo": [
+          -3.2,
+          3.1,
+          -4.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.1,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -1.3,
+          "z": 0.3,
+          "rot": 20,
+          "pose": "point",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "scarf": true
+      },
+      "fx": {
+        "dark": 0.12,
+        "fog": 0.35
+      },
+      "shot": "Push-in past Mum (pointing up-left) to a red scarf glowing on the chimney of the far house."
+    },
+    {
+      "id": "s3-09",
+      "voice": "Every night she checked it. Every morning she smiled.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -2,
+          1.61,
+          4.7
+        ],
+        "to": [
+          -1,
+          1.55,
+          4.14
+        ],
+        "lookFrom": [
+          -0.6,
+          1.55,
+          0.5
+        ],
+        "lookTo": [
+          -0.6,
+          1.55,
+          0.5
+        ],
+        "fov": 50
+      },
+      "seconds": 2.83,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.85,
+          "z": 0.6,
+          "rot": 10,
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.15,
+          "z": 0.85,
+          "rot": -8,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "scarf": true
+      },
+      "fx": {
+        "fog": 0.3,
+        "particles": "dust"
+      },
+      "shot": "Two-shot push-in: Mum waves and smiles; the scarf still glows on the chimney behind her."
+    },
+    {
+      "id": "s3-10",
+      "voice": "I asked her why red was dangerous. She went quiet.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -1.52,
+          1.61,
+          4.9
+        ],
+        "to": [
+          1.44,
+          1.55,
+          4.39
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.83,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.55,
+          "z": 0.65,
+          "rot": 20,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.5,
+          "rot": -20,
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "fog": 0.4,
+        "dark": 0.12
+      },
+      "shot": "Slow orbit around the two-shot; Mum\u2019s face goes blank and she looks away."
+    },
+    {
+      "id": "s3-11",
+      "voice": "On my fifteenth birthday, I found a red box.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          1.18,
+          1.71,
+          4.45
+        ],
+        "to": [
+          0.46,
+          1.16,
+          4.57
+        ],
+        "lookFrom": [
+          0.15,
+          0.55,
+          1.3
+        ],
+        "lookTo": [
+          0.15,
+          0.55,
+          1.3
+        ],
+        "fov": 48
+      },
+      "seconds": 2.54,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.1,
+          "z": 0.9,
+          "rot": -6,
+          "pose": "crouch",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "redBox": true
+      },
+      "fx": {
+        "dark": 0.2,
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low push-in: the narrator crouches beside a red box glowing on the ground."
+    },
+    {
+      "id": "s3-12",
+      "voice": "Inside was a paintbrush. The bristles were bright red.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.49,
+          1.77,
+          4.49
+        ],
+        "to": [
+          0.39,
+          1.7,
+          4.51
+        ],
+        "lookFrom": [
+          0.15,
+          1.35,
+          0.85
+        ],
+        "lookTo": [
+          0.15,
+          1.35,
+          0.85
+        ],
+        "fov": 44
+      },
+      "seconds": 2.85,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.15,
+          "z": 0.85,
+          "rot": -8,
+          "pose": "shock",
+          "face": "shock",
+          "hold": "brush"
+        }
+      ],
+      "props": {
+        "redBox": true
+      },
+      "fx": {
+        "dark": 0.18,
+        "particles": "embers",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Close-up: the narrator holds up a paintbrush with glowing red bristles, mouth open."
+    },
+    {
+      "id": "s3-13",
+      "voice": "I hid it under my bed.",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.84,
+          1.74,
+          5.14
+        ],
+        "to": [
+          0.48,
+          1.04,
+          4.15
+        ],
+        "lookFrom": [
+          0.6,
+          0.85,
+          -0.8
+        ],
+        "lookTo": [
+          0.6,
+          0.85,
+          -0.8
+        ],
+        "fov": 52
+      },
+      "seconds": 2.02,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.55,
+          "z": 0.25,
+          "rot": -20,
+          "pose": "crouch",
+          "face": "scared",
+          "hold": "brush"
+        }
+      ],
+      "fx": {
+        "dark": 0.2,
+        "fog": 0.42
+      },
+      "shot": "Dark bedroom: the narrator crouches by the bed, trying to shove the glowing brush underneath."
+    },
+    {
+      "id": "s3-14",
+      "voice": "The brush slid out by itself. It drew a red circle.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -0.31,
+          1.55,
+          4.5
+        ],
+        "to": [
+          -1.75,
+          1.39,
+          2.34
+        ],
+        "lookFrom": [
+          -2.5,
+          1.2,
+          -2.3
+        ],
+        "lookTo": [
+          -2.5,
+          1.2,
+          -2.3
+        ],
+        "fov": 48
+      },
+      "seconds": 3.2,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.2,
+          "z": 0.8,
+          "rot": -25,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "circle": 0.55,
+        "splash": 0.7
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Push-in on the garden wall: a red ring is being painted across it, glowing brighter."
+    },
+    {
+      "id": "s3-15",
+      "voice": "The red circle opened like a door.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -1.16,
+          1.39,
+          3.12
+        ],
+        "to": [
+          -2.09,
+          1.22,
+          1.54
+        ],
+        "lookFrom": [
+          -2.55,
+          1.15,
+          -2.3
+        ],
+        "lookTo": [
+          -2.55,
+          1.15,
+          -2.3
+        ],
+        "fov": 48
+      },
+      "seconds": 2.14,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.3,
+          "z": 0.85,
+          "rot": -25,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "circle": 1
+      },
+      "fx": {
+        "flashAt": 0.75,
+        "shake": 5,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.75,
+          "name": "boom",
+          "volume": 0.26
+        }
+      ],
+      "shot": "Fast dolly into the red circle as it snaps open into a dark doorway; flash."
+    },
+    {
+      "id": "s3-16",
+      "voice": "A girl stepped out, wearing a red coat.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.13,
+          0.95,
+          4.69
+        ],
+        "to": [
+          -0.78,
+          1.31,
+          3.82
+        ],
+        "lookFrom": [
+          -1.9,
+          1.25,
+          -0.8
+        ],
+        "lookTo": [
+          -1.9,
+          1.25,
+          -0.8
+        ],
+        "fov": 52
+      },
+      "seconds": 2.14,
+      "cast": [
+        {
+          "look": "redcoat",
+          "from": [
+            -2.4,
+            -1.9
+          ],
+          "x": -1.5,
+          "z": 0.45,
+          "pose": "walk"
+        },
+        {
+          "look": "kid",
+          "x": 0.6,
+          "z": 0.9,
+          "rot": -20,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "circle": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle: a girl in a bright red coat walks out of the red circle toward the shocked narrator."
+    },
+    {
+      "id": "s3-17",
+      "voice": "She looked at our grey street and cried.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -0.31,
+          1.75,
+          4.07
+        ],
+        "to": [
+          -0.63,
+          1.65,
+          4.14
+        ],
+        "lookFrom": [
+          -1.2,
+          1.75,
+          0.5
+        ],
+        "lookTo": [
+          -1.2,
+          1.75,
+          0.5
+        ],
+        "fov": 44
+      },
+      "seconds": 2.22,
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -1.2,
+          "z": 0.5,
+          "rot": 10,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 1,
+          "rot": -15,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "circle": 0.85
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "shot": "Close-up on the red-coat girl, tears in her eyes, the grey houses behind her."
+    },
+    {
+      "id": "s3-18",
+      "voice": "She said, \u201cDon\u2019t you remember colours?\u201d",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          -1.83,
+          1.66,
+          4.69
+        ],
+        "to": [
+          1.29,
+          1.6,
+          4.17
+        ],
+        "lookFrom": [
+          -0.3,
+          1.6,
+          0.6
+        ],
+        "lookTo": [
+          -0.3,
+          1.6,
+          0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.36,
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -0.95,
+          "z": 0.5,
+          "rot": 20,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.45,
+          "z": 0.75,
+          "rot": -20,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "circle": 0.75
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit two-shot: the red-coat girl points at the narrator, who freezes."
+    },
+    {
+      "id": "s3-19",
+      "voice": "Then the Wardens knocked on our front door.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0,
+          1.62,
+          4.55
+        ],
+        "to": [
+          0,
+          1.51,
+          3.35
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          -3.8
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          -3.8
+        ],
+        "fov": 52
+      },
+      "seconds": 2.02,
+      "cast": [
+        {
+          "look": "guard",
+          "x": 0.42,
+          "z": -3.05,
+          "rot": 176,
+          "pose": "press"
+        },
+        {
+          "look": "guard",
+          "x": 1.5,
+          "z": -3.2,
+          "rot": 172,
+          "pose": "stand"
+        },
+        {
+          "look": "kid",
+          "x": -1.25,
+          "z": 0.2,
+          "rot": 170,
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": 0.2,
+          "rot": 170,
+          "pose": "scared"
+        }
+      ],
+      "fx": {
+        "fog": 0.35,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.34
+        },
+        {
+          "at": 0.55,
+          "name": "knock",
+          "volume": 0.3
+        }
+      ],
+      "shot": "Low push-in to the front door: two Wardens hammer on it while Mum and the narrator watch from the sides."
+    },
+    {
+      "id": "s3-20",
+      "voice": "Mum whispered, \u201cHide her. She\u2019s your sister.\u201d",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.2,
+          1.7,
+          4.34
+        ],
+        "to": [
+          -0.12,
+          1.57,
+          4.1
+        ],
+        "lookFrom": [
+          -0.2,
+          1.7,
+          0.6
+        ],
+        "lookTo": [
+          -0.2,
+          1.7,
+          0.6
+        ],
+        "fov": 46
+      },
+      "seconds": 2.49,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.6,
+          "z": 0.7,
+          "rot": 12,
+          "pose": "scared",
+          "face": "scared"
+        },
+        {
+          "look": "kid",
+          "x": 0.45,
+          "z": 0.8,
+          "rot": -12,
+          "pose": "scared",
+          "face": "shock"
+        },
+        {
+          "look": "redcoat",
+          "x": -1.85,
+          "z": 0.25,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "fog": 0.4,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Tight two-shot: Mum grips the narrator\u2019s shoulder, whispering; the red-coat girl hides behind them."
+    },
+    {
+      "id": "s3-21",
+      "voice": "I said, \u201cI don\u2019t have a sister.\u201d Mum shook her head.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.97,
+          1.78,
+          4.42
+        ],
+        "to": [
+          0.61,
+          1.66,
+          4.49
+        ],
+        "lookFrom": [
+          0.05,
+          1.72,
+          0.85
+        ],
+        "lookTo": [
+          0.05,
+          1.72,
+          0.85
+        ],
+        "fov": 44
+      },
+      "seconds": 2.98,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.15,
+          "z": 0.85,
+          "rot": -8,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": -0.75,
+          "z": 0.45,
+          "rot": 15,
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "fog": 0.4
+      },
+      "shot": "Close-up on the narrator; Mum shakes her head slowly behind him."
+    },
+    {
+      "id": "s3-22",
+      "voice": "She said, \u201cYou did. The town took her.\u201d",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.54,
+          1.79,
+          4.6
+        ],
+        "to": [
+          0.25,
+          1.66,
+          4.62
+        ],
+        "lookFrom": [
+          0.1,
+          1.72,
+          0.75
+        ],
+        "lookTo": [
+          0.1,
+          1.72,
+          0.75
+        ],
+        "fov": 42
+      },
+      "seconds": 2.49,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.1,
+          "z": 0.75,
+          "rot": -5,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": -0.85,
+          "z": 0.95,
+          "rot": 20,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "fog": 0.4,
+        "dark": 0.15
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boing",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Close-up snap to Mum pointing at the narrator, eyes wet. Twist lands."
+    },
+    {
+      "id": "s3-23",
+      "voice": "The front door shook. The girl grabbed my hand.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.61,
+          0.92,
+          4.84
+        ],
+        "to": [
+          0.25,
+          1.29,
+          4.25
+        ],
+        "lookFrom": [
+          0,
+          1.35,
+          -0.4
+        ],
+        "lookTo": [
+          0,
+          1.35,
+          -0.4
+        ],
+        "fov": 52
+      },
+      "seconds": 2.41,
+      "cast": [
+        {
+          "look": "redcoat",
+          "from": [
+            -1.6,
+            0.4
+          ],
+          "x": -0.15,
+          "z": 0.72,
+          "pose": "walk",
+          "face": "scared"
+        },
+        {
+          "look": "kid",
+          "x": 0.35,
+          "z": 0.9,
+          "rot": -15,
+          "pose": "scared",
+          "face": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 1,
+          "z": 0.6,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "shake": 7,
+        "fog": 0.35,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.3
+        },
+        {
+          "at": 0.75,
+          "name": "boom",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low wide shot with camera shake: the red-coat girl grabs the narrator\u2019s arm as the house shakes."
+    },
+    {
+      "id": "s3-24",
+      "voice": "The door opened. Everything red went silent.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0,
+          1.95,
+          6.55
+        ],
+        "to": [
+          0,
+          1.73,
+          5.55
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          -2.4
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          -2.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.72,
+      "cam2": {
+        "at": 1.5,
+        "from": [
+          -3.6,
+          2.65,
+          3.65
+        ],
+        "to": [
+          -2.87,
+          2.32,
+          2.87
+        ],
+        "lookFrom": [
+          0,
+          1.35,
+          -3.9
+        ],
+        "lookTo": [
+          0,
+          1.35,
+          -3.9
+        ],
+        "fov": 52
+      },
+      "cast": [
+        {
+          "look": "kid",
+          "x": -1.2,
+          "z": 0.4,
+          "rot": 0,
+          "pose": "scared",
+          "face": "scared"
+        },
+        {
+          "look": "redcoat",
+          "x": -0.15,
+          "z": 0.55,
+          "rot": 0,
+          "pose": "scared",
+          "face": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0.95,
+          "z": 0.5,
+          "rot": 0,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "houseDoor": 1
+      },
+      "fx": {
+        "dark": 0.35,
+        "flashAt": 0.15,
+        "fog": 0.55,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.32,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Push-in on the front door swinging open on blinding white light; everyone freezes, colour drains."
+    },
+    {
+      "id": "s3-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "type": "story3d",
+      "set": "paintTown",
+      "cam": {
+        "from": [
+          0.76,
+          1.73,
+          6.14
+        ],
+        "to": [
+          0.2,
+          1.5,
+          5.14
+        ],
+        "lookFrom": [
+          -0.5,
+          1.5,
+          -1.2
+        ],
+        "lookTo": [
+          -0.5,
+          1.5,
+          -1.2
+        ],
+        "fov": 54
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -1.2,
+          "z": 0.45,
+          "rot": 10,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.1,
+          "z": 0.85,
+          "rot": -10,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1,
+          "z": 0.6,
+          "rot": -12,
+          "pose": "scared"
+        }
+      ],
+      "props": {
+        "circle": 1,
+        "flower": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: slow push-in on the frozen family, the red portal still glowing behind them.",
+      "voiceStart": 0.2,
+      "voiceTail": 0.25
+    }
+  ]
+}

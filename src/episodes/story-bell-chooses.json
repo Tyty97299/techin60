@@ -1,0 +1,1451 @@
+{
+  "slug": "story-bell-chooses",
+  "title": "In This Town, One Bell Decides Who Is Chosen",
+  "topic": "bell tower / winter / June's photograph",
+  "niche": "in-this-town",
+  "storyNumber": 5,
+  "rule": "Every winter the great bell rings once; whoever holds the rope gets everything.",
+  "accent": "#FFB347",
+  "accent2": "#6FA8FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+32%",
+  "voiceStart": 0.07,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "altHooks": [
+    "In this town, one bell picks the chosen one. This year it rang early.",
+    "In this town, you never touch the bell rope. At midnight, it touched me.",
+    "In this town, the winter bell rings once. This year, it rang for me."
+  ],
+  "shotSummary": "24 shots in the bell tower at night: low-angle hook under the giant bell in falling snow, orbit while it rings, the hero before the rope, June in her gold coat, kids practising, the bell ringing early at midnight, the bucket drop, the bell swinging alone, town lights go out, the voice inside the bell, ladder climb, June's photograph dated next winter, scratched warning, rope drops into his hands, every door below opens.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this town, one bell decides who is chosen.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0,
+          0.66,
+          6.29
+        ],
+        "to": [
+          0,
+          1.18,
+          5.29
+        ],
+        "lookFrom": [
+          0,
+          3.4,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3.4,
+          -0.9
+        ],
+        "fov": 56
+      },
+      "seconds": 3.09,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          0.71,
+          0.34,
+          4.87
+        ],
+        "to": [
+          0.37,
+          0.65,
+          4.28
+        ],
+        "lookFrom": [
+          0,
+          2.6,
+          -0.6
+        ],
+        "lookTo": [
+          0,
+          2.6,
+          -0.6
+        ],
+        "fov": 54
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "swing": 0.15
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.32
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "ONE BELL CHOOSES"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low-angle hook: the hero tiny under a giant glowing gold bell in a snowy night skyline."
+    },
+    {
+      "id": "s5-02",
+      "voice": "Every winter, the great bell rings once.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          -3.04,
+          1.5,
+          4.59
+        ],
+        "to": [
+          2.6,
+          1.59,
+          4.41
+        ],
+        "lookFrom": [
+          0,
+          3.6,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3.6,
+          -0.9
+        ],
+        "fov": 54
+      },
+      "seconds": 2.96,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "face": "shock",
+          "pose": "scared"
+        }
+      ],
+      "props": {
+        "swing": 0.5
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.85,
+          "name": "bell",
+          "volume": 0.26
+        }
+      ],
+      "shot": "Wide orbit around the tower as the great bell swings and tolls; snow drifts past."
+    },
+    {
+      "id": "s5-03",
+      "voice": "Whoever holds the rope gets everything.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          1.11,
+          1.16,
+          4.3
+        ],
+        "to": [
+          0.51,
+          1.37,
+          3.71
+        ],
+        "lookFrom": [
+          0,
+          2.4,
+          -0.4
+        ],
+        "lookTo": [
+          0,
+          2.4,
+          -0.4
+        ],
+        "fov": 52
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.15,
+          "z": 0.5,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "swing": 0.12
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3
+      },
+      "shot": "Push-in past the hero to the long rope hanging from the bell."
+    },
+    {
+      "id": "s5-04",
+      "voice": "The big house. The gold coat. The front seat.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.2,
+          0.68,
+          4.52
+        ],
+        "to": [
+          0.2,
+          1.03,
+          3.99
+        ],
+        "lookFrom": [
+          0.2,
+          1.6,
+          0.7
+        ],
+        "lookTo": [
+          0.2,
+          1.6,
+          0.7
+        ],
+        "fov": 48
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          -0.86,
+          0.54,
+          3.87
+        ],
+        "to": [
+          0,
+          0.8,
+          4.11
+        ],
+        "lookFrom": [
+          0.2,
+          1.6,
+          0.7
+        ],
+        "lookTo": [
+          0.2,
+          1.6,
+          0.7
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "june",
+          "x": 0.2,
+          "z": 0.7,
+          "pose": "cheer"
+        },
+        {
+          "look": "hero",
+          "x": -0.95,
+          "z": 1.05,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "swing": 0.1
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low hero shot: June in a gold coat jumps for joy; the hero watches from the side."
+    },
+    {
+      "id": "s5-05",
+      "voice": "Last year, a girl named June held the rope.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          -0.64,
+          1.54,
+          4.74
+        ],
+        "to": [
+          -0.4,
+          1.53,
+          4.14
+        ],
+        "lookFrom": [
+          0,
+          1.8,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.8,
+          0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.85,
+      "cast": [
+        {
+          "look": "june",
+          "x": -0.1,
+          "z": 0.55,
+          "rot": -8,
+          "pose": "wave"
+        },
+        {
+          "look": "hero",
+          "x": -1.05,
+          "z": 1,
+          "rot": 15,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "swing": 0.15
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot push-in: June waves at the hero, who smiles at her."
+    },
+    {
+      "id": "s5-06",
+      "voice": "She moved into the mayor\u2019s mansion that night.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.37,
+          1.5,
+          5.15
+        ],
+        "to": [
+          0.38,
+          1.63,
+          4.55
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0
+        ],
+        "fov": 50
+      },
+      "seconds": 2.25,
+      "cast": [
+        {
+          "look": "june",
+          "from": [
+            -0.8,
+            0.4
+          ],
+          "x": 1.1,
+          "z": -0.2,
+          "pose": "walk"
+        },
+        {
+          "look": "hero",
+          "x": -1.2,
+          "z": 1,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "swing": 0.1
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.35
+      },
+      "shot": "June walks away across the tower floor into the dark; the hero stays behind."
+    },
+    {
+      "id": "s5-07",
+      "voice": "Her old house was locked before morning.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.77,
+          1.73,
+          4.5
+        ],
+        "to": [
+          0.72,
+          1.65,
+          4.51
+        ],
+        "lookFrom": [
+          0.3,
+          1.65,
+          0.85
+        ],
+        "lookTo": [
+          0.3,
+          1.65,
+          0.85
+        ],
+        "fov": 44
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.3,
+          "z": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "swing": 0.08
+      },
+      "fx": {
+        "dark": 0.26,
+        "particles": "snow",
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Tight close-up: the hero alone in the cold, breath fogging, eyes down."
+    },
+    {
+      "id": "s5-08",
+      "voice": "Kids practiced pulling ropes in the schoolyard.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.58,
+          1.5,
+          5.33
+        ],
+        "to": [
+          -0.27,
+          1.63,
+          4.75
+        ],
+        "lookFrom": [
+          -0.4,
+          1.5,
+          0.3
+        ],
+        "lookTo": [
+          -0.4,
+          1.5,
+          0.3
+        ],
+        "fov": 52
+      },
+      "seconds": 2.63,
+      "cast": [
+        {
+          "look": "friend",
+          "x": -1.1,
+          "z": 0.75,
+          "rot": 168,
+          "pose": "press"
+        },
+        {
+          "look": "kid",
+          "x": 0.2,
+          "z": 0.65,
+          "rot": 170,
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "swing": 0.25
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Wide shot: two kids pull hard on the rope, swinging the bell a little."
+    },
+    {
+      "id": "s5-09",
+      "voice": "My best friend practiced until his hands bled.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.02,
+          0.84,
+          4.21
+        ],
+        "to": [
+          -0.3,
+          1.13,
+          4.33
+        ],
+        "lookFrom": [
+          -1.1,
+          1.4,
+          0.75
+        ],
+        "lookTo": [
+          -1.1,
+          1.4,
+          0.75
+        ],
+        "fov": 44
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "friend",
+          "x": -1.1,
+          "z": 0.75,
+          "rot": 162,
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "swing": 0.2
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.35,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low close shot on the friend gripping and yanking the rope with both hands."
+    },
+    {
+      "id": "s5-10",
+      "voice": "I never touched a rope. I was scared of the bell.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          1.86,
+          1.14,
+          4.27
+        ],
+        "to": [
+          1.41,
+          1.34,
+          3.69
+        ],
+        "lookFrom": [
+          0.4,
+          2.6,
+          -0.6
+        ],
+        "lookTo": [
+          0.4,
+          2.6,
+          -0.6
+        ],
+        "fov": 52
+      },
+      "seconds": 2.63,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.85,
+          "z": 1.15,
+          "rot": 10,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "swing": 0.15
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.32
+      },
+      "shot": "Two-shot composition: the hero cowers in the foreground, the huge bell hanging above him."
+    },
+    {
+      "id": "s5-11",
+      "voice": "This winter, the bell rang three weeks early.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0,
+          0.1,
+          3.94
+        ],
+        "to": [
+          0,
+          0.36,
+          3.1
+        ],
+        "lookFrom": [
+          0,
+          4,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          4,
+          -0.9
+        ],
+        "fov": 58
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          0.72,
+          0.05,
+          3.29
+        ],
+        "to": [
+          0.37,
+          0.21,
+          2.65
+        ],
+        "lookFrom": [
+          0,
+          4,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          4,
+          -0.9
+        ],
+        "fov": 54
+      },
+      "props": {
+        "swing": 0.95,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3,
+        "shake": 6,
+        "flashAt": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "bell",
+          "volume": 0.28
+        },
+        {
+          "at": 0.25,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low-angle snap: the bell swings hard on its own and a flash of gold light hits the snow."
+    },
+    {
+      "id": "s5-12",
+      "voice": "At midnight. While I was cleaning the tower.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          1.86,
+          1.33,
+          5.1
+        ],
+        "to": [
+          0.94,
+          1.29,
+          4.32
+        ],
+        "lookFrom": [
+          0.2,
+          2.4,
+          -0.6
+        ],
+        "lookTo": [
+          0.2,
+          2.4,
+          -0.6
+        ],
+        "fov": 54
+      },
+      "seconds": 2.39,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.6,
+          "z": 0.9,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "swing": 0.45,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.6,
+          "name": "bell",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit: the hero stands by the ladder with a mop, the bell still swinging above."
+    },
+    {
+      "id": "s5-13",
+      "voice": "I dropped my bucket. The rope was moving.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.75,
+          1.09,
+          3.71
+        ],
+        "to": [
+          0.65,
+          1.31,
+          3.12
+        ],
+        "lookFrom": [
+          0.1,
+          2,
+          -0.2
+        ],
+        "lookTo": [
+          0.1,
+          2,
+          -0.2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.47,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.55,
+          "z": 1,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "swing": 0.8
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.32,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.5,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Hero throws his hands up as the rope snakes across the frame; the bell swings behind."
+    },
+    {
+      "id": "s5-14",
+      "voice": "Nobody was holding it. The bell swung alone.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          -2.84,
+          0.82,
+          3.95
+        ],
+        "to": [
+          2.63,
+          0.91,
+          3.76
+        ],
+        "lookFrom": [
+          0,
+          3.3,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3.3,
+          -0.9
+        ],
+        "fov": 54
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.9,
+          "z": 1.2,
+          "rot": 20,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "swing": 1
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.35,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Wide orbit: the bell swings by itself under the beam while the hero backs away."
+    },
+    {
+      "id": "s5-15",
+      "voice": "Then it stopped. The whole town went dark.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.23,
+          1.47,
+          5.54
+        ],
+        "to": [
+          0.24,
+          1.57,
+          4.94
+        ],
+        "lookFrom": [
+          0,
+          2.4,
+          -1
+        ],
+        "lookTo": [
+          0,
+          2.4,
+          -1
+        ],
+        "fov": 54
+      },
+      "seconds": 2.52,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.9,
+          "face": "scared",
+          "pose": "scared"
+        }
+      ],
+      "props": {
+        "swing": 0,
+        "dark": true
+      },
+      "fx": {
+        "dark": 0.36,
+        "particles": "snow",
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Wide shot: the bell freezes dead centre, the gold glow dies, the skyline windows go black."
+    },
+    {
+      "id": "s5-16",
+      "voice": "A voice came from inside the bell.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.25,
+          1.52,
+          3.02
+        ],
+        "to": [
+          0.14,
+          1.86,
+          2.01
+        ],
+        "lookFrom": [
+          0,
+          3.8,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3.8,
+          -0.9
+        ],
+        "fov": 46
+      },
+      "seconds": 2.31,
+      "props": {
+        "swing": 0.15
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        },
+        {
+          "at": 0.2,
+          "name": "bell",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Push-in on the bell as its amber glow slowly comes back; the rim hums."
+    },
+    {
+      "id": "s5-17",
+      "voice": "It said my name. Then it said, \u201cCome up.\u201d",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.12,
+          0.25,
+          3.77
+        ],
+        "to": [
+          0.25,
+          0.4,
+          3.04
+        ],
+        "lookFrom": [
+          0,
+          3.6,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3.6,
+          -0.9
+        ],
+        "fov": 56
+      },
+      "seconds": 2.52,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "swing": 0.25
+      },
+      "fx": {
+        "shake": 4,
+        "particles": "snow",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boing",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle past the hero looking straight up into the glowing bell."
+    },
+    {
+      "id": "s5-18",
+      "voice": "I climbed the ladder with shaking hands.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          1.65,
+          0.81,
+          4.41
+        ],
+        "to": [
+          0.49,
+          1.14,
+          3.89
+        ],
+        "lookFrom": [
+          -0.7,
+          1.8,
+          0.2
+        ],
+        "lookTo": [
+          -0.7,
+          1.8,
+          0.2
+        ],
+        "fov": 52
+      },
+      "seconds": 2.44,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.95,
+          "z": 0.35,
+          "rot": 180,
+          "pose": "press",
+          "scale": 1.03
+        }
+      ],
+      "props": {
+        "ladder": true,
+        "swing": 0.1
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3,
+        "shake": 5
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Side angle with a shaky camera: the hero grips the ladder rails and starts to climb."
+    },
+    {
+      "id": "s5-19",
+      "voice": "Inside the bell was a photograph of June.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          1.57,
+          3.15,
+          3.62
+        ],
+        "to": [
+          1.14,
+          3.11,
+          3.72
+        ],
+        "lookFrom": [
+          0.5,
+          3,
+          0.1
+        ],
+        "lookTo": [
+          0.5,
+          3,
+          0.1
+        ],
+        "fov": 44
+      },
+      "seconds": 2.61,
+      "props": {
+        "photo": true,
+        "swing": 0.05
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.26
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Close-up: a white photograph floats inside the open bell \u2014 a small portrait of June."
+    },
+    {
+      "id": "s5-20",
+      "voice": "She was crying. The date said next winter.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.88,
+          3.09,
+          4.22
+        ],
+        "to": [
+          0.65,
+          3.12,
+          4.23
+        ],
+        "lookFrom": [
+          0.52,
+          3.03,
+          0.15
+        ],
+        "lookTo": [
+          0.52,
+          3.03,
+          0.15
+        ],
+        "fov": 40
+      },
+      "seconds": 2.82,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.73,
+          3.89,
+          4.06
+        ],
+        "to": [
+          0.55,
+          4.28,
+          3.93
+        ],
+        "lookFrom": [
+          0.55,
+          2.72,
+          0.15
+        ],
+        "lookTo": [
+          0.55,
+          2.72,
+          0.15
+        ],
+        "fov": 40
+      },
+      "props": {
+        "photo": true,
+        "swing": 0.04
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.26
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "bell",
+          "volume": 0.12
+        }
+      ],
+      "shot": "Snap closer on the photograph, then a quick tilt down to the red date: NEXT WINTER."
+    },
+    {
+      "id": "s5-21",
+      "voice": "Someone had scratched: \u201cDo not hold the rope.\u201d",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.37,
+          0.71,
+          4.3
+        ],
+        "to": [
+          0.26,
+          0.92,
+          3.71
+        ],
+        "lookFrom": [
+          0,
+          2.2,
+          -0.4
+        ],
+        "lookTo": [
+          0,
+          2.2,
+          -0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.63,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.25,
+          "z": 1,
+          "rot": -10,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "warning": true,
+        "swing": 0.12
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Hero looks up, terrified: glowing scratched letters across the bell read DO NOT HOLD THE ROPE."
+    },
+    {
+      "id": "s5-22",
+      "voice": "The rope dropped into my hands.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.61,
+          1.14,
+          4.13
+        ],
+        "to": [
+          0.36,
+          1.37,
+          3.64
+        ],
+        "lookFrom": [
+          0.1,
+          1.9,
+          -0.2
+        ],
+        "lookTo": [
+          0.1,
+          1.9,
+          -0.2
+        ],
+        "fov": 50
+      },
+      "seconds": 1.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.15,
+          "z": 0.9,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "ropeDrop": 1,
+        "swing": 0.25
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3,
+        "shake": 6,
+        "flashAt": 0.12
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.35,
+          "name": "bell",
+          "volume": 0.26
+        }
+      ],
+      "shot": "The glowing rope drops across the frame into the hero\u2019s raised hands; flash + bell."
+    },
+    {
+      "id": "s5-23",
+      "voice": "Down below, every door in town opened.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.11,
+          1.03,
+          5.74
+        ],
+        "to": [
+          0,
+          1.94,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          2.4,
+          -2
+        ],
+        "lookTo": [
+          0,
+          2.4,
+          -2
+        ],
+        "fov": 58
+      },
+      "seconds": 2.7,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "ropeDrop": 1,
+        "swing": 0.3
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.3,
+        "flashAt": 0.08,
+        "shake": 5
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "bell",
+          "volume": 0.24
+        },
+        {
+          "at": 0.32,
+          "name": "whoosh",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Wide low shot flashing white: the bell rings, the town lights blaze back on below."
+    },
+    {
+      "id": "s5-24",
+      "voice": "Comment PART 2 if you want the rest.",
+      "type": "story3d",
+      "set": "bellTower",
+      "cam": {
+        "from": [
+          0.92,
+          1.16,
+          6.11
+        ],
+        "to": [
+          0.23,
+          1.47,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          3,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          3,
+          -0.9
+        ],
+        "fov": 56
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.9,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "swing": 0.15
+      },
+      "fx": {
+        "particles": "snow",
+        "fog": 0.34
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: slow push-in on the hero under the silent bell, snow falling.",
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ]
+}

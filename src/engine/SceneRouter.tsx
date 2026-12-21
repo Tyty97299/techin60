@@ -18,6 +18,7 @@ import type {
   RgbMixConfig,
   Scene,
   SceneAudio,
+  Story3DScene as Story3DSceneType,
   EndCardScene as EndCardSceneType,
   TerminalScene as TerminalSceneType,
   WaveBitsConfig,
@@ -34,6 +35,7 @@ import {PushInScene} from './scenes/PushInScene';
 import {RgbMixDiagram} from './scenes/RgbMixDiagram';
 import {TerminalScene} from './scenes/TerminalScene';
 import {WaveBitsDiagram} from './scenes/WaveBitsDiagram';
+import {Story3DScene} from './story3d/Story3DScene';
 
 /** Assets shown on the end card: the first four image assets of the episode. */
 export const getStripAssets = (episode: EpisodeScript): string[] => {
@@ -89,6 +91,9 @@ export const SceneRouter: React.FC<{
     case 'cartoon':
       visual = <CartoonScene scene={scene as CartoonSceneType} palette={palette} />;
       break;
+    case 'story3d':
+      visual = <Story3DScene scene={scene as Story3DSceneType} palette={palette} />;
+      break;
     case 'kineticText':
       visual = <KineticTextScene scene={scene as KineticTextSceneType} palette={palette} />;
       break;
@@ -110,7 +115,8 @@ export const SceneRouter: React.FC<{
         {scene.punchWords?.length ? <PunchWords words={scene.punchWords} accent={palette.accent} /> : null}
         {captionStyle === 'pop' ? (
           <PopCaptions scene={scene} audio={audio} accent={palette.accent} />
-        ) : captionStyle === 'none' ? null : (
+        ) : captionStyle === 'none' ? null : scene.type === 'story3d' && (scene as Story3DSceneType).end ? null : (
+          // Story PART 1 lockup already shows the comment prompt in big type: no duplicate caption.
           <Captions scene={scene} audio={audio} accent={palette.accent} />
         )}
       </AbsoluteFill>

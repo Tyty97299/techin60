@@ -115,6 +115,16 @@ import whatifZeroAudio from './generated/whatif-absolute-zero-computer.audio.jso
 import whatifZero from './whatif-absolute-zero-computer.json';
 import explAudioAudio from './generated/explainer-audio-match.audio.json';
 import explAudio from './explainer-audio-match.json';
+import storyElevatorAudio from './generated/story-elevator-remembers.audio.json';
+import storyElevator from './story-elevator-remembers.json';
+import storyDoorAudio from './generated/story-door-future.audio.json';
+import storyDoor from './story-door-future.json';
+import storyRedAudio from './generated/story-forbidden-red.audio.json';
+import storyRed from './story-forbidden-red.json';
+import storyShadowAudio from './generated/story-pick-your-shadow.audio.json';
+import storyShadow from './story-pick-your-shadow.json';
+import storyBellAudio from './generated/story-bell-chooses.audio.json';
+import storyBell from './story-bell-chooses.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -188,6 +198,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'exag-pool-laptop-charger': entry(exagPool, exagPoolAudio),
   'whatif-absolute-zero-computer': entry(whatifZero, whatifZeroAudio),
   'explainer-audio-match': entry(explAudio, explAudioAudio),
+  // "In this town..." storytime niche — batch-2026-12-22-v2
+  'story-elevator-remembers': entry(storyElevator, storyElevatorAudio),
+  'story-door-future': entry(storyDoor, storyDoorAudio),
+  'story-forbidden-red': entry(storyRed, storyRedAudio),
+  'story-pick-your-shadow': entry(storyShadow, storyShadowAudio),
+  'story-bell-chooses': entry(storyBell, storyBellAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

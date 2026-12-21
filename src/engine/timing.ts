@@ -55,7 +55,7 @@ const round = (n: number) => Math.round(n * 1000) / 1000;
 
 export type CaptionChunk = {start: number; end: number; words: WordTiming[]};
 
-/** Split a voice line into short, readable caption chunks (max ~32 characters, ~2.3 s). */
+/** Split a voice line into short, readable caption chunks (max 30 characters, max 2.2 s: at most two big lines). */
 export const buildCaptionChunks = (words: WordTiming[]): CaptionChunk[] => {
   const chunks: WordTiming[][] = [];
   let cur: WordTiming[] = [];
@@ -68,7 +68,7 @@ export const buildCaptionChunks = (words: WordTiming[]): CaptionChunk[] => {
       const prevEndsSentence = prev ? /[.!?]$/.test(prev.text) : false;
       const prevEndsClause = prev ? /[,;:]$/.test(prev.text) : false;
       const curLen = cur.reduce((n, x) => n + x.text.length + 1, -1);
-      if (textLen > 32 || dur > 2.3 || prevEndsSentence || (prevEndsClause && curLen >= 14)) {
+      if (textLen > 30 || dur > 2.2 || prevEndsSentence || (prevEndsClause && curLen >= 14)) {
         chunks.push(cur);
         cur = [];
       }

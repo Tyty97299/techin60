@@ -1,5 +1,10 @@
 # Ranking episodes by real numbers
 
+> **Archive note (2026-12-22):** the Tech in 60 tech-fact format is retired. The daily pipeline now makes
+> **"In this town..."** storytime shorts (see `docs/in-this-town-format.md`, `docs/weekly-plan.md` and
+> `docs/stories-2026-12-22-v2.md`). This ranking page is kept as a history of the old format; the numbers
+> below are from the 2026-12-19 pull and do not describe the new niche.
+
 Data: TikTok @tylian.dev via Zernio, synced 2026-12-19 10:49 UTC. All 11 videos published so far (6 from 2026-12-18, 5 from 2026-12-19). The 2026-12-19 v2 batch starts publishing 2026-12-19 08:00 ET, so it has no numbers yet. Raw rows: `analytics/metrics.json`.
 
 ## 1. How the numbers are entered

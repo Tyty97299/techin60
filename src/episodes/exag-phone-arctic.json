@@ -1,61 +1,68 @@
 {
   "slug": "exag-phone-arctic",
   "title": "Cooling Your Overheating Phone With an Antarctic Ice Shelf",
-  "topic": "Why phones overheat and how to cool them safely",
-  "episodeNumber": 16,
+  "topic": "Phone heat, cold battery limits, and the Ross Ice Shelf",
+  "episodeNumber": 202,
   "category": "exaggerated",
-  "hookStyle": "question",
-  "hookType": "question",
-  "hookScore": 7,
+  "hookStyle": "absurd-pairing",
+  "hookType": "absurd-pairing",
+  "hookScore": 8.5,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "11:45",
   "accent": "#7DF3FF",
-  "accent2": "#FF8A1F",
+  "accent2": "#38C6FF",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 6.97,
+      "seconds": 6.84,
       "art": "arctic",
-      "variant": "ice",
-      "kicker": "BOLD CLAIM",
+      "variant": "hook",
+      "kicker": "ABSURD PAIRING",
       "headline": {
-        "text": "HOT PHONE? USE ANTARCTICA.",
+        "text": "HOT PHONE? USE ANTARCTICA",
         "highlight": "ANTARCTICA",
-        "size": 104
+        "size": 100
       },
-      "voice": "Would an Antarctic ice shelf cool your phone? Your phone feels hot. The fix? Lay it on an Antarctic ice shelf. Pack it, fly south.",
+      "voice": "Cool your phone on an Antarctic ice shelf. Your phone feels hot. The fix? Pack it, fly south, and lay it on the ice. What could go wrong?",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 0.4,
-          "name": "pop"
+          "at": 0.5,
+          "name": "click"
         },
         {
-          "at": 3.2,
-          "name": "click"
+          "at": 3.4,
+          "name": "pop"
         }
-      ]
+      ],
+      "stat": {
+        "kicker": "ROSS ICE SHELF",
+        "value": 487000,
+        "display": "487,000",
+        "label": "SQUARE KM",
+        "note": "about the size of France"
+      }
     },
     {
-      "id": "overkill-ship",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 8.53,
+      "seconds": 8.45,
       "art": "arctic",
-      "variant": "ship",
+      "variant": "b1",
       "kicker": "OVERKILL MODE",
       "headline": {
         "text": "SHIP IT SOUTH",
-        "highlight": "SOUTH",
-        "size": 104
+        "highlight": "SHIP IT SOUTH",
+        "size": 100
       },
       "voice": "The Ross Ice Shelf covers 487,000 square kilometres. That is about the size of France. And it is frozen solid. One phone, one very long trip.",
       "sfx": [
@@ -64,26 +71,26 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "overkill-shelf",
+      "id": "b2",
       "type": "cartoon",
-      "seconds": 6.66,
+      "seconds": 7.09,
       "art": "arctic",
-      "variant": "shelf",
-      "kicker": "THE ROSS ICE SHELF",
+      "variant": "b2",
+      "kicker": "THE ICE",
       "headline": {
         "text": "300 TO 500 M THICK",
-        "highlight": "300 TO 500 M",
-        "size": 104
+        "highlight": "500 M",
+        "size": 100
       },
       "voice": "The ice is 300 to 500 metres thick in the middle. Near the grounding line it reaches over a kilometre. Thicker than the tallest tower.",
       "sfx": [
@@ -92,29 +99,26 @@
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
         }
-      ],
-      "stat": {
-        "kicker": "ROSS ICE SHELF",
-        "value": 487000,
-        "display": "487,000 KM\u00b2",
-        "label": "OF ICE",
-        "note": "about the size of France"
-      }
+      ]
     },
     {
-      "id": "overkill-risks",
+      "id": "b3",
       "type": "cartoon",
-      "seconds": 7.38,
+      "seconds": 7.37,
       "art": "arctic",
-      "variant": "risks",
+      "variant": "b3",
       "kicker": "PENGUINS. BLIZZARDS. ICE.",
       "headline": {
         "text": "A PERMIT AND A RESCUE TEAM",
         "highlight": "RESCUE TEAM",
-        "size": 104
+        "size": 100
       },
       "voice": "Now you need a permit, a heated case, and a rescue team. The phone cools fast. Then it warms up again when it boots. Penguins and blizzards.",
       "sfx": [
@@ -124,25 +128,25 @@
         },
         {
           "at": 0.5,
-          "name": "pop"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "overkill-deadpan",
+      "id": "b4",
       "type": "cartoon",
-      "seconds": 8.46,
+      "seconds": 8.65,
       "art": "arctic",
-      "variant": "deadpan",
+      "variant": "b4",
       "kicker": "AFTER ALL THAT",
       "headline": {
         "text": "WARM AGAIN IN MINUTES",
-        "highlight": "WARM",
-        "size": 104
+        "highlight": "WARM AGAIN",
+        "size": 100
       },
       "voice": "The ice shelf is not helping. Here is what really happens. Heat slows the chip and ages the battery. Cold can also drain a battery fast. The ice is a bad fix.",
       "sfx": [
@@ -151,22 +155,26 @@
           "name": "whoosh"
         },
         {
-          "at": 3,
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-heat",
+      "id": "b5",
       "type": "cartoon",
-      "seconds": 7.09,
-      "art": "arctic",
-      "variant": "heat",
+      "seconds": 7.37,
+      "art": "arcticfix",
+      "variant": "b5",
       "kicker": "REAL SCIENCE",
       "headline": {
         "text": "HEAT IS THE ENEMY",
         "highlight": "HEAT",
-        "size": 104
+        "size": 100
       },
       "voice": "Phones use graphite and vapor chambers to spread heat. Charging a lithium battery below zero degrees can damage it. Keep it cool, not frozen.",
       "sfx": [
@@ -176,25 +184,25 @@
         },
         {
           "at": 0.5,
-          "name": "ding"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "real-fix",
+      "id": "b6",
       "type": "cartoon",
-      "seconds": 7.48,
-      "art": "arctic",
-      "variant": "fix",
+      "seconds": 7.45,
+      "art": "arcticfix",
+      "variant": "b6",
       "kicker": "COOL IT SAFELY",
       "headline": {
         "text": "CASE OFF. STOP CHARGING.",
-        "highlight": "STOP CHARGING",
-        "size": 104
+        "highlight": "CASE OFF",
+        "size": 100
       },
       "voice": "Take off the case. Stop charging. Move to a cool spot. Do not use a freezer or ice. Condensation can hurt the phone. Let it cool slowly.",
       "sfx": [
@@ -203,40 +211,40 @@
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-battery",
+      "id": "deadpan",
       "type": "cartoon",
-      "seconds": 8.13,
-      "art": "arctic",
-      "variant": "battery",
+      "seconds": 7.78,
+      "art": "arcticfix",
+      "variant": "deadpan",
       "kicker": "BATTERY CARE",
       "headline": {
-        "text": "KEEP IT NEAR ROOM TEMP",
+        "text": "ROOM TEMPERATURE WINS",
         "highlight": "ROOM TEMP",
-        "size": 104
+        "size": 100
       },
-      "voice": "Most phones charge best between zero and 35 degrees Celsius. Keep it near room temperature and it lasts longer. Heat is the real enemy. Room temperature wins.",
+      "voice": "Most phones charge best between zero and 35 degrees Celsius. Keep it near room temperature and it lasts longer. Room temperature wins. Follow for more.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
         }
       ]
     },
@@ -244,7 +252,7 @@
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

@@ -1,0 +1,1443 @@
+{
+  "slug": "story-elevator-remembers",
+  "title": "In This Town, the Elevator Only Stops for People Someone Remembers",
+  "topic": "elevator hall / birthday / floor 41",
+  "niche": "in-this-town",
+  "storyNumber": 1,
+  "rule": "The elevator only stops for people someone still remembers.",
+  "accent": "#FFC44D",
+  "accent2": "#4A8CFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+32%",
+  "voiceStart": 0.07,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "altHooks": [
+    "In this town, the elevator forgets you before your neighbours do.",
+    "In this town, your name is the only key. Nobody said mine today.",
+    "In this town, the gold elevator only opens if someone still remembers you."
+  ],
+  "shotSummary": "22 shots in the dark elevator lobby + bedroom: wide gold/blue hook, gold doors opening, Mr. Park forgotten (indicator turns to ??), piano carried down, birthday morning alone, red lights, black elevator opening on a girl with his face, key handoff, floor numbers climbing past 40.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, the elevator only stops for people someone remembers.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0,
+          2.03,
+          7.35
+        ],
+        "to": [
+          0,
+          1.35,
+          5.35
+        ],
+        "lookFrom": [
+          0,
+          1.75,
+          -1.8
+        ],
+        "lookTo": [
+          0,
+          1.75,
+          -1.8
+        ],
+        "fov": 54
+      },
+      "seconds": 3.622,
+      "cam2": {
+        "at": 1.8,
+        "from": [
+          0.66,
+          0.67,
+          4.31
+        ],
+        "to": [
+          0.3,
+          1,
+          3.87
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.7
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "THE ELEVATOR REMEMBERS"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide establishing push-in: red-hoodie hero between a glowing gold UP elevator and a cold blue DOWN elevator."
+    },
+    {
+      "id": "s1-02",
+      "voice": "Every morning, my mother shouted my name at the doors.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.12,
+          1.49,
+          5.35
+        ],
+        "to": [
+          0.13,
+          1.49,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.88,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.55,
+          "z": 0.6
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.45,
+          "pose": "point",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "goldOpen": 0.15,
+        "indicator": "14"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot push-in: Mum points at the doors while the hero grins."
+    },
+    {
+      "id": "s1-03",
+      "voice": "The gold elevator opened, and the whole lobby smiled.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          -1.03,
+          1.6,
+          5.55
+        ],
+        "to": [
+          0.43,
+          1.48,
+          4.55
+        ],
+        "lookFrom": [
+          -0.8,
+          1.6,
+          -2.6
+        ],
+        "lookTo": [
+          0.2,
+          1.6,
+          -2.6
+        ],
+        "fov": 54
+      },
+      "seconds": 2.88,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -1.5,
+          "z": -0.2,
+          "pose": "wave"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9
+        },
+        {
+          "look": "clerk",
+          "x": 1.5,
+          "z": -0.3,
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "goldOpen": 1,
+        "indicator": "14"
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Orbit across the lobby: gold doors open, warm light spills out, clerk waves."
+    },
+    {
+      "id": "s1-04",
+      "voice": "If nobody said your name, the doors stayed shut.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          1.02,
+          0.75,
+          4.13
+        ],
+        "to": [
+          0.78,
+          0.98,
+          3.54
+        ],
+        "lookFrom": [
+          0.5,
+          1.4,
+          0.2
+        ],
+        "lookTo": [
+          0.5,
+          1.4,
+          0.2
+        ],
+        "fov": 48
+      },
+      "seconds": 2.4,
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.4,
+          "rot": 170,
+          "pose": "press",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "goldOpen": 0
+      },
+      "fx": {
+        "dark": 0.12
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle behind a small kid pressing the gold button; the doors stay dark."
+    },
+    {
+      "id": "s1-05",
+      "voice": "Last winter, the town forgot old Mr. Park.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          1.14,
+          1.64,
+          4.92
+        ],
+        "to": [
+          0.14,
+          1.52,
+          4.15
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          0.5
+        ],
+        "fov": 50
+      },
+      "seconds": 3.03,
+      "cast": [
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.55,
+          "hold": "suitcase",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -1.1,
+          "z": 0.95,
+          "rot": 20,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "indicator": "??"
+      },
+      "fx": {
+        "fog": 0.45
+      },
+      "shot": "Slow push-in on Mr. Park with his suitcase; the indicator above the gold doors reads ??."
+    },
+    {
+      "id": "s1-06",
+      "voice": "For three days, he pressed the button and waited.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          1.96,
+          1.23,
+          3.71
+        ],
+        "to": [
+          1.82,
+          1.35,
+          3.38
+        ],
+        "lookFrom": [
+          0.9,
+          1.5,
+          0
+        ],
+        "lookTo": [
+          0.9,
+          1.5,
+          0
+        ],
+        "fov": 46
+      },
+      "seconds": 3.0,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          -0.13,
+          1.72,
+          1.27
+        ],
+        "to": [
+          -1.01,
+          1.74,
+          -0.14
+        ],
+        "lookFrom": [
+          -2.05,
+          3.72,
+          -4.9
+        ],
+        "lookTo": [
+          -2.05,
+          3.72,
+          -4.9
+        ],
+        "fov": 40
+      },
+      "cast": [
+        {
+          "look": "elder",
+          "x": 0.9,
+          "z": 0.15,
+          "rot": 172,
+          "pose": "press",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "indicator": "??"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 1,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Cut from Mr. Park pressing the button to a tight snap on the ?? indicator."
+    },
+    {
+      "id": "s1-07",
+      "voice": "On the fourth, the gold doors closed on his suitcase.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          1.8,
+          0.94,
+          3.66
+        ],
+        "to": [
+          0.51,
+          1.1,
+          2.49
+        ],
+        "lookFrom": [
+          -1.7,
+          1.45,
+          -3.8
+        ],
+        "lookTo": [
+          -1.7,
+          1.45,
+          -3.8
+        ],
+        "fov": 54
+      },
+      "seconds": 2.8,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.05,
+          "z": -2.2,
+          "rot": 22,
+          "pose": "scared",
+          "hold": "suitcase",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "goldOpen": 0.02,
+        "indicator": "??"
+      },
+      "fx": {
+        "shake": 4,
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low floor-level angle: the gold doors slide shut on the suitcase as Mr. Park steps back."
+    },
+    {
+      "id": "s1-08",
+      "voice": "They lowered his piano down forty flights of stairs.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          2.06,
+          1.53,
+          5.51
+        ],
+        "to": [
+          0.71,
+          1.18,
+          4.54
+        ],
+        "lookFrom": [
+          0,
+          1.3,
+          -1.6
+        ],
+        "lookTo": [
+          0,
+          1.3,
+          -1.6
+        ],
+        "fov": 54
+      },
+      "seconds": 3.238,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          -1.07,
+          1.49,
+          3.83
+        ],
+        "to": [
+          0.61,
+          1.37,
+          3.14
+        ],
+        "lookFrom": [
+          0,
+          1.25,
+          -2
+        ],
+        "lookTo": [
+          0,
+          1.25,
+          -2
+        ],
+        "fov": 50
+      },
+      "cast": [
+        {
+          "look": "mover",
+          "x": -0.7,
+          "z": -1.5,
+          "rot": 170,
+          "pose": "press"
+        },
+        {
+          "look": "mover",
+          "x": 0.9,
+          "z": -1.6,
+          "rot": 172,
+          "pose": "press"
+        },
+        {
+          "look": "elder",
+          "x": -0.2,
+          "z": 0.7,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "piano": true,
+        "focusLeft": true,
+        "indicator": "??"
+      },
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "knock",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Wide low shot: two movers carry a black piano past the dead gold elevator."
+    },
+    {
+      "id": "s1-09",
+      "voice": "So Mum made up a game. Five names before breakfast.",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.27,
+          1.61,
+          5.35
+        ],
+        "to": [
+          0.16,
+          1.55,
+          4.75
+        ],
+        "lookFrom": [
+          -0.1,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          -0.1,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.5,
+          "z": 0.5,
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0.4,
+          "z": 0.75,
+          "pose": "cheer"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Bedroom two-shot: Mum points at the hero, counting on her fingers; he laughs."
+    },
+    {
+      "id": "s1-10",
+      "voice": "On my eighteenth birthday, Mum left before sunrise.",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.4,
+          1.63,
+          5.54
+        ],
+        "to": [
+          0.05,
+          1.57,
+          4.95
+        ],
+        "lookFrom": [
+          -0.2,
+          1.45,
+          -0.2
+        ],
+        "lookTo": [
+          -0.2,
+          1.45,
+          -0.2
+        ],
+        "fov": 52
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          2.01,
+          1.29,
+          4.13
+        ],
+        "to": [
+          1.34,
+          1.43,
+          4.47
+        ],
+        "lookFrom": [
+          0.1,
+          1.55,
+          1
+        ],
+        "lookTo": [
+          0.1,
+          1.55,
+          1
+        ],
+        "fov": 44
+      },
+      "cast": [
+        {
+          "look": "mum",
+          "from": [
+            0.6,
+            0.8
+          ],
+          "x": -2.7,
+          "z": -2.8,
+          "pose": "walk"
+        },
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 1.05,
+          "rot": -10,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "doorOpen": 1
+      },
+      "fx": {
+        "dark": 0.2,
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 1.2,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Mum walks away into the glowing doorway; the hero stands alone in the dark room."
+    },
+    {
+      "id": "s1-11",
+      "voice": "She was on a night shift. She never called.",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.88,
+          2.07,
+          5.14
+        ],
+        "to": [
+          1,
+          1.42,
+          4.15
+        ],
+        "lookFrom": [
+          1,
+          1.05,
+          -0.6
+        ],
+        "lookTo": [
+          1,
+          1.05,
+          -0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.3,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.35,
+          "z": 1.35,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "phone": true
+      },
+      "fx": {
+        "fog": 0.4
+      },
+      "shot": "Push-in past the hero to his phone on the bed: screen glowing, zero calls."
+    },
+    {
+      "id": "s1-12",
+      "voice": "I shouted my name at the elevator. Nothing happened.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.52,
+          0.7,
+          4.52
+        ],
+        "to": [
+          0.14,
+          1.19,
+          3.94
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.58,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 0.5,
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "dark": 0.16,
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 0.7,
+          "name": "click",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Low-angle push-in: the hero shouts at the dark gold doors. Nothing lights up."
+    },
+    {
+      "id": "s1-13",
+      "voice": "I shouted it again. The lights went red.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.39,
+          0.91,
+          4.33
+        ],
+        "to": [
+          0,
+          1.28,
+          3.74
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.27,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          1.77,
+          1.71,
+          4.52
+        ],
+        "to": [
+          0.78,
+          1.92,
+          3.93
+        ],
+        "lookFrom": [
+          0,
+          3.62,
+          -4.9
+        ],
+        "lookTo": [
+          0,
+          3.62,
+          -4.9
+        ],
+        "fov": 54
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 0.5,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "redAlert": true
+      },
+      "fx": {
+        "danger": true,
+        "flashAt": 0.45,
+        "shake": 7,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.45,
+          "name": "boom",
+          "volume": 0.26
+        }
+      ],
+      "shot": "Snap zoom + red alarm wash; cut to both indicator panels glowing red."
+    },
+    {
+      "id": "s1-14",
+      "voice": "Then the black elevator opened. I had never seen it open.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.4,
+          1.46,
+          5.54
+        ],
+        "to": [
+          1.2,
+          1.46,
+          4.54
+        ],
+        "lookFrom": [
+          1.2,
+          1.8,
+          -2.2
+        ],
+        "lookTo": [
+          2,
+          1.8,
+          -3.2
+        ],
+        "fov": 52
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.4,
+          "z": 0.95,
+          "rot": -20,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "blackOpen": 1,
+        "indicator2": "B1"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.24
+        },
+        {
+          "at": 0.35,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Camera swings right: the black DOWN elevator stands open, leaking cold blue light."
+    },
+    {
+      "id": "s1-15",
+      "voice": "A girl stepped out in a blue school jacket.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          -0.93,
+          0.78,
+          4.68
+        ],
+        "to": [
+          -0.35,
+          1.12,
+          4.11
+        ],
+        "lookFrom": [
+          0.9,
+          1.45,
+          -0.2
+        ],
+        "lookTo": [
+          0.9,
+          1.5,
+          -0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.32,
+      "cast": [
+        {
+          "look": "girl",
+          "from": [
+            2.05,
+            -3
+          ],
+          "x": 1.2,
+          "z": 0.2,
+          "pose": "walk"
+        },
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.85,
+          "rot": 20,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "blackOpen": 1,
+        "indicator2": "B1"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle: the girl walks out of the black elevator toward the shocked hero."
+    },
+    {
+      "id": "s1-16",
+      "voice": "She looked exactly like me, but younger.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.16,
+          1.77,
+          4.53
+        ],
+        "to": [
+          0,
+          1.68,
+          4.53
+        ],
+        "lookFrom": [
+          0,
+          1.72,
+          0.85
+        ],
+        "lookTo": [
+          0,
+          1.72,
+          0.85
+        ],
+        "fov": 44
+      },
+      "seconds": 2.42,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.55,
+          2.1,
+          4.89
+        ],
+        "to": [
+          0.55,
+          2.07,
+          4.89
+        ],
+        "lookFrom": [
+          0.55,
+          2.1,
+          0.8
+        ],
+        "lookTo": [
+          0.55,
+          2.1,
+          0.8
+        ],
+        "fov": 40
+      },
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.55,
+          "z": 0.8,
+          "scale": 0.95,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.65,
+          "z": 0.95,
+          "rot": -12,
+          "pose": "scared",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "blackOpen": 1,
+        "indicator2": "B1"
+      },
+      "shot": "Two-shot, then a sharp cut to a close-up of the girl\u2019s face \u2014 the hero\u2019s face, younger."
+    },
+    {
+      "id": "s1-17",
+      "voice": "She said, \u201cMum is waiting on floor forty-one.\u201d",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          -1.74,
+          1.7,
+          3.86
+        ],
+        "to": [
+          -1.79,
+          1.61,
+          3.83
+        ],
+        "lookFrom": [
+          0.3,
+          1.7,
+          0.8
+        ],
+        "lookTo": [
+          0.3,
+          1.7,
+          0.8
+        ],
+        "fov": 44
+      },
+      "seconds": 3.13,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.3,
+          "z": 0.8,
+          "rot": -10,
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.6,
+          "z": 0.9,
+          "rot": 10,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "blackOpen": 1,
+        "indicator2": "B1"
+      },
+      "shot": "Over-the-shoulder shot past the hero: the girl points, calm and smiling."
+    },
+    {
+      "id": "s1-18",
+      "voice": "I said, \u201cOur building only has forty floors.\u201d",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.03,
+          1.67,
+          4.67
+        ],
+        "to": [
+          -0.2,
+          1.59,
+          4.67
+        ],
+        "lookFrom": [
+          -0.2,
+          1.72,
+          0.8
+        ],
+        "lookTo": [
+          -0.2,
+          1.72,
+          0.8
+        ],
+        "fov": 42
+      },
+      "seconds": 3.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.2,
+          "z": 0.8,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "girl",
+          "x": 0.85,
+          "z": 0.8,
+          "rot": -25,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "indicator": "40"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight close-up on the hero; the girl in the background gives a sly smile. Indicator reads 40."
+    },
+    {
+      "id": "s1-19",
+      "voice": "The girl smiled. \u201cThat is what it wants you to think.\u201d",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.9,
+          1.95,
+          4.59
+        ],
+        "to": [
+          0.4,
+          1.9,
+          4.66
+        ],
+        "lookFrom": [
+          0.1,
+          1.75,
+          0.8
+        ],
+        "lookTo": [
+          0.1,
+          1.75,
+          0.8
+        ],
+        "fov": 42
+      },
+      "seconds": 2.65,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.2,
+          "z": 0.7,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.85,
+          "z": 1,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "fx": {
+        "fog": 0.45,
+        "particles": "embers"
+      },
+      "shot": "Slow push-in on the girl\u2019s sly smile; drifting embers in the cold light."
+    },
+    {
+      "id": "s1-20",
+      "voice": "She handed me a brass key. It was warm.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          -0.14,
+          1.9,
+          4.52
+        ],
+        "to": [
+          -0.06,
+          1.96,
+          4.52
+        ],
+        "lookFrom": [
+          0.1,
+          1.3,
+          0.9
+        ],
+        "lookTo": [
+          0.1,
+          1.3,
+          0.9
+        ],
+        "fov": 44
+      },
+      "seconds": 2.55,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.6,
+          "z": 0.9,
+          "rot": -10,
+          "pose": "press",
+          "hold": "key"
+        },
+        {
+          "look": "hero",
+          "x": -0.55,
+          "z": 1,
+          "rot": 15,
+          "pose": "scared",
+          "face": "shock"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Close two-shot on the hands: a glowing brass key passes between them."
+    },
+    {
+      "id": "s1-21",
+      "voice": "Behind her, the floor numbers started changing. Forty-one. Forty-two.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.23,
+          0.61,
+          5.53
+        ],
+        "to": [
+          -0.11,
+          1.24,
+          4.84
+        ],
+        "lookFrom": [
+          0,
+          2.2,
+          -2.4
+        ],
+        "lookTo": [
+          0,
+          2.6,
+          -3.2
+        ],
+        "fov": 56
+      },
+      "seconds": 4.43,
+      "cam2": {
+        "at": 1.35,
+        "from": [
+          1.55,
+          2.04,
+          4.72
+        ],
+        "to": [
+          0.45,
+          2.8,
+          3.94
+        ],
+        "lookFrom": [
+          0,
+          3.72,
+          -4.9
+        ],
+        "lookTo": [
+          0,
+          3.72,
+          -4.9
+        ],
+        "fov": 52
+      },
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.7,
+          "z": 0.6,
+          "rot": -20,
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.9,
+          "rot": 15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "indicator": "41",
+        "indicator2": "42",
+        "blackOpen": 0.45,
+        "goldOpen": 0.25
+      },
+      "fx": {
+        "shake": 7,
+        "particles": "sparks",
+        "flashAt": 1.35
+      },
+      "sfx": [
+        {
+          "at": 0.45,
+          "name": "boom",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low wide tilt-up, then a flash cut to the indicators climbing: 41, then 42."
+    },
+    {
+      "id": "s1-22",
+      "voice": "Comment PART 2 if you want the rest.",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "cam": {
+        "from": [
+          0.67,
+          1.78,
+          6.55
+        ],
+        "to": [
+          0.23,
+          1.54,
+          5.75
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -2
+        ],
+        "lookTo": [
+          0,
+          2,
+          -2
+        ],
+        "fov": 54
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.5,
+          "rot": -15,
+          "hold": "key",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.9,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "indicator": "42",
+        "indicator2": "43",
+        "blackOpen": 0.7,
+        "goldOpen": 0.5
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.45
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: slow push-in on the hall, both elevators open, indicators climbing past 42.",
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ]
+}

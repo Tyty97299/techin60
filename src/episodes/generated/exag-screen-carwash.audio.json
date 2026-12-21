@@ -1,1197 +1,1157 @@
 {
   "slug": "exag-screen-carwash",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "scenes": {
     "hook": {
       "audio": "audio/exag-screen-carwash/hook.mp3",
-      "voice": "Car wash your phone screen? Your phone screen is greasy. The fix? Drive it through a car wash. Brushes, soap, and high-pressure water. What could go wrong? A screen is not a car body.",
-      "duration": 8.64,
-      "voiceStart": 0.06,
+      "voice": "A car wash for your phone screen. Brushes, soap, and high-pressure water. What could go wrong? A screen is not a car body.",
+      "duration": 5.232,
+      "voiceStart": 2.0,
       "words": [
         {
-          "text": "Car",
-          "start": 0.071,
-          "end": 0.223
+          "text": "A",
+          "start": 0.069,
+          "end": 0.103
+        },
+        {
+          "text": "car",
+          "start": 0.103,
+          "end": 0.293
         },
         {
           "text": "wash",
-          "start": 0.223,
-          "end": 0.375
+          "start": 0.302,
+          "end": 0.5
+        },
+        {
+          "text": "for",
+          "start": 0.509,
+          "end": 0.586
         },
         {
           "text": "your",
-          "start": 0.375,
-          "end": 0.429
+          "start": 0.586,
+          "end": 0.638
         },
         {
           "text": "phone",
-          "start": 0.429,
-          "end": 0.616
+          "start": 0.638,
+          "end": 0.802
         },
         {
-          "text": "screen?",
-          "start": 0.616,
-          "end": 0.857
-        },
-        {
-          "text": "Your",
-          "start": 1.152,
-          "end": 1.205
-        },
-        {
-          "text": "phone",
-          "start": 1.214,
-          "end": 1.429
-        },
-        {
-          "text": "screen",
-          "start": 1.438,
-          "end": 1.732
-        },
-        {
-          "text": "is",
-          "start": 1.786,
-          "end": 1.875
-        },
-        {
-          "text": "greasy.",
-          "start": 1.875,
-          "end": 2.33
-        },
-        {
-          "text": "The",
-          "start": 2.625,
-          "end": 2.67
-        },
-        {
-          "text": "fix?",
-          "start": 2.67,
-          "end": 3.027
-        },
-        {
-          "text": "Drive",
-          "start": 3.312,
-          "end": 3.509
-        },
-        {
-          "text": "it",
-          "start": 3.509,
-          "end": 3.562
-        },
-        {
-          "text": "through",
-          "start": 3.571,
-          "end": 3.679
-        },
-        {
-          "text": "a",
-          "start": 3.679,
-          "end": 3.714
-        },
-        {
-          "text": "car",
-          "start": 3.714,
-          "end": 3.92
-        },
-        {
-          "text": "wash.",
-          "start": 3.929,
-          "end": 4.295
+          "text": "screen.",
+          "start": 0.81,
+          "end": 1.06
         },
         {
           "text": "Brushes,",
-          "start": 4.58,
-          "end": 4.955
+          "start": 1.336,
+          "end": 1.698
         },
         {
           "text": "soap,",
-          "start": 5.116,
-          "end": 5.384
+          "start": 1.836,
+          "end": 2.086
         },
         {
           "text": "and",
-          "start": 5.598,
-          "end": 5.634
+          "start": 2.284,
+          "end": 2.319
         },
         {
           "text": "high-pressure",
-          "start": 5.634,
-          "end": 6.089
+          "start": 2.319,
+          "end": 2.75
         },
         {
           "text": "water.",
-          "start": 6.089,
-          "end": 6.348
+          "start": 2.75,
+          "end": 3.009
         },
         {
           "text": "What",
-          "start": 6.634,
-          "end": 6.67
+          "start": 3.293,
+          "end": 3.328
         },
         {
           "text": "could",
-          "start": 6.679,
-          "end": 6.723
+          "start": 3.328,
+          "end": 3.371
         },
         {
           "text": "go",
-          "start": 6.732,
-          "end": 6.839
+          "start": 3.371,
+          "end": 3.474
         },
         {
           "text": "wrong?",
-          "start": 6.839,
-          "end": 7.089
+          "start": 3.483,
+          "end": 3.724
         },
         {
           "text": "A",
-          "start": 7.375,
-          "end": 7.411
+          "start": 4.0,
+          "end": 4.035
         },
         {
           "text": "screen",
-          "start": 7.411,
-          "end": 7.67
+          "start": 4.035,
+          "end": 4.302
         },
         {
           "text": "is",
-          "start": 7.67,
-          "end": 7.741
+          "start": 4.302,
+          "end": 4.371
         },
         {
           "text": "not",
-          "start": 7.75,
-          "end": 7.875
+          "start": 4.379,
+          "end": 4.483
         },
         {
           "text": "a",
-          "start": 7.875,
-          "end": 7.902
+          "start": 4.491,
+          "end": 4.517
         },
         {
           "text": "car",
-          "start": 7.902,
-          "end": 8.089
+          "start": 4.526,
+          "end": 4.698
         },
         {
           "text": "body.",
-          "start": 8.098,
-          "end": 8.366
+          "start": 4.698,
+          "end": 4.957
         }
       ]
     },
-    "overkill-brushes": {
-      "audio": "audio/exag-screen-carwash/overkill-brushes.mp3",
+    "b1": {
+      "audio": "audio/exag-screen-carwash/b1.mp3",
       "voice": "Spinning brushes scrub the glass. Grit and sand can scratch it. A screen is not a car body. One grain of sand can leave a scratch.",
-      "duration": 6.168,
+      "duration": 6.192,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Spinning",
-          "start": 0.071,
-          "end": 0.321
+          "start": 0.069,
+          "end": 0.293
         },
         {
           "text": "brushes",
-          "start": 0.33,
-          "end": 0.661
+          "start": 0.293,
+          "end": 0.629
         },
         {
           "text": "scrub",
-          "start": 0.661,
-          "end": 0.92
+          "start": 0.698,
+          "end": 0.974
         },
         {
           "text": "the",
-          "start": 0.929,
-          "end": 0.973
+          "start": 0.974,
+          "end": 1.017
         },
         {
           "text": "glass.",
-          "start": 0.973,
-          "end": 1.393
+          "start": 1.026,
+          "end": 1.448
         },
         {
           "text": "Grit",
-          "start": 1.679,
-          "end": 1.911
+          "start": 1.724,
+          "end": 1.957
         },
         {
           "text": "and",
-          "start": 2.134,
-          "end": 2.196
+          "start": 2.19,
+          "end": 2.25
         },
         {
           "text": "sand",
-          "start": 2.196,
-          "end": 2.375
+          "start": 2.25,
+          "end": 2.457
         },
         {
           "text": "can",
-          "start": 2.375,
-          "end": 2.446
+          "start": 2.466,
+          "end": 2.534
         },
         {
           "text": "scratch",
-          "start": 2.455,
-          "end": 2.768
+          "start": 2.534,
+          "end": 2.828
         },
         {
           "text": "it.",
-          "start": 2.768,
-          "end": 2.884
+          "start": 2.828,
+          "end": 2.94
         },
         {
           "text": "A",
-          "start": 3.17,
-          "end": 3.205
+          "start": 3.207,
+          "end": 3.241
         },
         {
           "text": "screen",
-          "start": 3.214,
-          "end": 3.491
+          "start": 3.25,
+          "end": 3.5
         },
         {
           "text": "is",
           "start": 3.5,
-          "end": 3.571
+          "end": 3.569
         },
         {
           "text": "not",
-          "start": 3.58,
-          "end": 3.688
+          "start": 3.569,
+          "end": 3.664
         },
         {
           "text": "a",
-          "start": 3.688,
-          "end": 3.714
+          "start": 3.664,
+          "end": 3.69
         },
         {
           "text": "car",
-          "start": 3.714,
-          "end": 3.902
+          "start": 3.698,
+          "end": 3.888
         },
         {
           "text": "body.",
-          "start": 3.902,
-          "end": 4.17
+          "start": 3.888,
+          "end": 4.129
         },
         {
           "text": "One",
-          "start": 4.455,
-          "end": 4.571
+          "start": 4.405,
+          "end": 4.526
         },
         {
           "text": "grain",
-          "start": 4.571,
-          "end": 4.75
+          "start": 4.526,
+          "end": 4.698
         },
         {
           "text": "of",
-          "start": 4.75,
-          "end": 4.804
+          "start": 4.707,
+          "end": 4.75
         },
         {
           "text": "sand",
-          "start": 4.804,
-          "end": 5.134
+          "start": 4.759,
+          "end": 5.095
         },
         {
           "text": "can",
-          "start": 5.232,
-          "end": 5.321
+          "start": 5.233,
+          "end": 5.345
         },
         {
           "text": "leave",
-          "start": 5.321,
-          "end": 5.402
+          "start": 5.345,
+          "end": 5.431
         },
         {
           "text": "a",
-          "start": 5.402,
-          "end": 5.429
+          "start": 5.431,
+          "end": 5.457
         },
         {
           "text": "scratch.",
-          "start": 5.429,
-          "end": 5.902
+          "start": 5.465,
+          "end": 5.922
         }
       ]
     },
-    "overkill-jets": {
-      "audio": "audio/exag-screen-carwash/overkill-jets.mp3",
+    "b2": {
+      "audio": "audio/exag-screen-carwash/b2.mp3",
       "voice": "High-pressure jets can push water past the seals. Water resistance is tested in still water, not a jet wash. Pressure finds every gap.",
-      "duration": 7.392,
+      "duration": 7.032,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "High-pressure",
-          "start": 0.071,
-          "end": 0.42
+          "start": 0.069,
+          "end": 0.414
         },
         {
           "text": "jets",
-          "start": 0.429,
-          "end": 0.804
+          "start": 0.422,
+          "end": 0.767
         },
         {
           "text": "can",
-          "start": 0.929,
-          "end": 1.062
+          "start": 0.905,
+          "end": 1.009
         },
         {
           "text": "push",
-          "start": 1.062,
-          "end": 1.286
+          "start": 1.017,
+          "end": 1.224
         },
         {
           "text": "water",
-          "start": 1.295,
-          "end": 1.598
+          "start": 1.224,
+          "end": 1.474
         },
         {
           "text": "past",
-          "start": 1.607,
-          "end": 1.884
+          "start": 1.483,
+          "end": 1.733
         },
         {
           "text": "the",
-          "start": 1.884,
-          "end": 1.92
+          "start": 1.733,
+          "end": 1.767
         },
         {
           "text": "seals.",
-          "start": 1.929,
-          "end": 2.375
+          "start": 1.767,
+          "end": 2.207
         },
         {
           "text": "Water",
-          "start": 2.67,
-          "end": 2.866
+          "start": 2.483,
+          "end": 2.664
         },
         {
           "text": "resistance",
-          "start": 2.866,
-          "end": 3.268
+          "start": 2.664,
+          "end": 3.086
         },
         {
           "text": "is",
-          "start": 3.348,
-          "end": 3.429
+          "start": 3.164,
+          "end": 3.241
         },
         {
           "text": "tested",
-          "start": 3.429,
-          "end": 3.759
+          "start": 3.241,
+          "end": 3.586
         },
         {
           "text": "in",
-          "start": 3.759,
-          "end": 3.839
+          "start": 3.586,
+          "end": 3.672
         },
         {
           "text": "still",
-          "start": 3.839,
-          "end": 4.143
+          "start": 3.681,
+          "end": 3.991
         },
         {
           "text": "water,",
-          "start": 4.143,
-          "end": 4.446
+          "start": 4.0,
+          "end": 4.345
         },
         {
           "text": "not",
-          "start": 4.75,
-          "end": 4.848
+          "start": 4.664,
+          "end": 4.784
         },
         {
           "text": "a",
-          "start": 4.848,
-          "end": 4.884
+          "start": 4.785,
+          "end": 4.819
         },
         {
           "text": "jet",
-          "start": 4.884,
-          "end": 5.08
+          "start": 4.819,
+          "end": 5.009
         },
         {
           "text": "wash.",
-          "start": 5.08,
-          "end": 5.5
+          "start": 5.009,
+          "end": 5.405
         },
         {
           "text": "Pressure",
-          "start": 5.777,
-          "end": 6.071
+          "start": 5.681,
+          "end": 5.922
         },
         {
           "text": "finds",
-          "start": 6.143,
-          "end": 6.562
+          "start": 5.922,
+          "end": 6.25
         },
         {
           "text": "every",
-          "start": 6.643,
-          "end": 6.821
+          "start": 6.336,
+          "end": 6.509
         },
         {
           "text": "gap.",
-          "start": 6.821,
-          "end": 7.107
+          "start": 6.509,
+          "end": 6.767
         }
       ]
     },
-    "overkill-soap": {
-      "audio": "audio/exag-screen-carwash/overkill-soap.mp3",
+    "b3": {
+      "audio": "audio/exag-screen-carwash/b3.mp3",
       "voice": "Car soap and wax leave a film. Harsh cleaners can wear the coating that repels oil and fingerprints. That coating is thin. It needs a soft cloth.",
-      "duration": 6.96,
+      "duration": 6.576,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Car",
-          "start": 0.062,
-          "end": 0.214
+          "start": 0.069,
+          "end": 0.215
         },
         {
           "text": "soap",
-          "start": 0.223,
-          "end": 0.455
+          "start": 0.215,
+          "end": 0.44
         },
         {
           "text": "and",
-          "start": 0.562,
-          "end": 0.643
+          "start": 0.552,
+          "end": 0.647
         },
         {
           "text": "wax",
-          "start": 0.652,
-          "end": 0.955
+          "start": 0.655,
+          "end": 0.905
         },
         {
           "text": "leave",
-          "start": 0.964,
-          "end": 1.054
+          "start": 0.905,
+          "end": 1.0
         },
         {
           "text": "a",
-          "start": 1.062,
-          "end": 1.089
+          "start": 1.0,
+          "end": 1.026
         },
         {
           "text": "film.",
-          "start": 1.089,
-          "end": 1.366
+          "start": 1.026,
+          "end": 1.293
         },
         {
           "text": "Harsh",
-          "start": 1.661,
-          "end": 1.804
+          "start": 1.569,
+          "end": 1.69
         },
         {
           "text": "cleaners",
-          "start": 1.804,
-          "end": 2.098
+          "start": 1.698,
+          "end": 1.957
         },
         {
           "text": "can",
-          "start": 2.098,
-          "end": 2.196
+          "start": 1.966,
+          "end": 2.043
         },
         {
           "text": "wear",
-          "start": 2.205,
-          "end": 2.268
+          "start": 2.043,
+          "end": 2.095
         },
         {
           "text": "the",
-          "start": 2.277,
-          "end": 2.339
+          "start": 2.095,
+          "end": 2.155
         },
         {
           "text": "coating",
-          "start": 2.339,
-          "end": 2.616
+          "start": 2.155,
+          "end": 2.422
         },
         {
           "text": "that",
-          "start": 2.616,
-          "end": 2.714
+          "start": 2.422,
+          "end": 2.509
         },
         {
           "text": "repels",
-          "start": 2.723,
-          "end": 3.205
+          "start": 2.517,
+          "end": 2.983
         },
         {
           "text": "oil",
-          "start": 3.339,
-          "end": 3.679
+          "start": 3.112,
+          "end": 3.448
         },
         {
           "text": "and",
-          "start": 3.795,
-          "end": 3.857
+          "start": 3.578,
+          "end": 3.629
         },
         {
           "text": "fingerprints.",
-          "start": 3.866,
-          "end": 4.429
+          "start": 3.629,
+          "end": 4.172
         },
         {
           "text": "That",
-          "start": 4.723,
-          "end": 4.839
+          "start": 4.44,
+          "end": 4.552
         },
         {
           "text": "coating",
-          "start": 4.848,
-          "end": 5.161
+          "start": 4.56,
+          "end": 4.836
         },
         {
           "text": "is",
-          "start": 5.161,
-          "end": 5.268
+          "start": 4.845,
+          "end": 4.94
         },
         {
           "text": "thin.",
-          "start": 5.268,
-          "end": 5.562
+          "start": 4.948,
+          "end": 5.216
         },
         {
           "text": "It",
-          "start": 5.848,
-          "end": 5.893
+          "start": 5.491,
+          "end": 5.543
         },
         {
           "text": "needs",
-          "start": 5.893,
-          "end": 6.009
+          "start": 5.543,
+          "end": 5.655
         },
         {
           "text": "a",
-          "start": 6.009,
-          "end": 6.045
+          "start": 5.655,
+          "end": 5.69
         },
         {
           "text": "soft",
-          "start": 6.045,
-          "end": 6.304
+          "start": 5.69,
+          "end": 5.957
         },
         {
           "text": "cloth.",
-          "start": 6.304,
-          "end": 6.679
+          "start": 5.957,
+          "end": 6.319
         }
       ]
     },
-    "overkill-deadpan": {
-      "audio": "audio/exag-screen-carwash/overkill-deadpan.mp3",
+    "b4": {
+      "audio": "audio/exag-screen-carwash/b4.mp3",
       "voice": "After all that, the screen is still greasy. And now it is wet. Here is the real science. The glass is fine. The coating is not. Seriously, do not do this.",
-      "duration": 8.064,
+      "duration": 7.944,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "After",
-          "start": 0.062,
+          "start": 0.069,
           "end": 0.25
         },
         {
           "text": "all",
-          "start": 0.25,
-          "end": 0.393
+          "start": 0.259,
+          "end": 0.379
         },
         {
           "text": "that,",
-          "start": 0.402,
-          "end": 0.607
+          "start": 0.388,
+          "end": 0.603
         },
         {
           "text": "the",
-          "start": 0.857,
-          "end": 0.92
+          "start": 0.767,
+          "end": 0.836
         },
         {
           "text": "screen",
-          "start": 0.929,
-          "end": 1.286
+          "start": 0.845,
+          "end": 1.207
         },
         {
           "text": "is",
-          "start": 1.295,
-          "end": 1.366
+          "start": 1.284,
+          "end": 1.362
         },
         {
           "text": "still",
-          "start": 1.375,
-          "end": 1.616
+          "start": 1.371,
+          "end": 1.621
         },
         {
           "text": "greasy.",
-          "start": 1.625,
-          "end": 2.071
+          "start": 1.621,
+          "end": 2.009
         },
         {
           "text": "And",
-          "start": 2.357,
-          "end": 2.42
+          "start": 2.276,
+          "end": 2.336
         },
         {
           "text": "now",
-          "start": 2.42,
-          "end": 2.58
+          "start": 2.336,
+          "end": 2.483
         },
         {
           "text": "it",
-          "start": 2.589,
-          "end": 2.625
+          "start": 2.491,
+          "end": 2.526
         },
         {
           "text": "is",
-          "start": 2.634,
-          "end": 2.705
+          "start": 2.526,
+          "end": 2.603
         },
         {
           "text": "wet.",
-          "start": 2.705,
-          "end": 3.009
+          "start": 2.603,
+          "end": 2.897
         },
         {
           "text": "Here",
-          "start": 3.312,
-          "end": 3.438
+          "start": 3.198,
+          "end": 3.336
         },
         {
           "text": "is",
-          "start": 3.679,
-          "end": 3.75
+          "start": 3.56,
+          "end": 3.621
         },
         {
           "text": "the",
-          "start": 3.75,
-          "end": 3.812
+          "start": 3.621,
+          "end": 3.681
         },
         {
           "text": "real",
-          "start": 3.821,
-          "end": 4.089
+          "start": 3.69,
+          "end": 3.948
         },
         {
           "text": "science.",
-          "start": 4.089,
-          "end": 4.562
+          "start": 3.957,
+          "end": 4.414
         },
         {
           "text": "The",
-          "start": 4.848,
-          "end": 4.875
+          "start": 4.698,
+          "end": 4.733
         },
         {
           "text": "glass",
-          "start": 4.875,
-          "end": 5.17
+          "start": 4.733,
+          "end": 5.009
         },
         {
           "text": "is",
-          "start": 5.17,
-          "end": 5.241
+          "start": 5.009,
+          "end": 5.078
         },
         {
           "text": "fine.",
-          "start": 5.241,
-          "end": 5.527
+          "start": 5.086,
+          "end": 5.362
         },
         {
           "text": "The",
-          "start": 5.812,
-          "end": 5.857
+          "start": 5.638,
+          "end": 5.681
         },
         {
           "text": "coating",
-          "start": 5.857,
-          "end": 6.116
+          "start": 5.69,
+          "end": 5.957
         },
         {
           "text": "is",
-          "start": 6.116,
-          "end": 6.196
+          "start": 5.965,
+          "end": 6.052
         },
         {
           "text": "not.",
-          "start": 6.196,
-          "end": 6.491
+          "start": 6.06,
+          "end": 6.345
         },
         {
           "text": "Seriously,",
-          "start": 6.777,
-          "end": 7.152
+          "start": 6.629,
+          "end": 7.009
         },
         {
           "text": "do",
-          "start": 7.152,
-          "end": 7.25
+          "start": 7.017,
+          "end": 7.112
         },
         {
           "text": "not",
-          "start": 7.259,
-          "end": 7.384
+          "start": 7.121,
+          "end": 7.259
         },
         {
           "text": "do",
-          "start": 7.384,
-          "end": 7.491
+          "start": 7.259,
+          "end": 7.379
         },
         {
           "text": "this.",
-          "start": 7.491,
-          "end": 7.777
+          "start": 7.388,
+          "end": 7.672
         }
       ]
     },
-    "real-coating": {
-      "audio": "audio/exag-screen-carwash/real-coating.mp3",
+    "b5": {
+      "audio": "audio/exag-screen-carwash/b5.mp3",
       "voice": "Most screens have an oleophobic coating. It repels oil. That is why a dry cloth wipes fingerprints away. It wears off over time.",
-      "duration": 5.928,
+      "duration": 6.192,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Most",
-          "start": 0.071,
-          "end": 0.205
+          "start": 0.069,
+          "end": 0.233
         },
         {
           "text": "screens",
-          "start": 0.205,
-          "end": 0.598
+          "start": 0.233,
+          "end": 0.681
         },
         {
           "text": "have",
-          "start": 0.607,
-          "end": 0.696
+          "start": 0.759,
+          "end": 0.862
         },
         {
           "text": "an",
-          "start": 0.696,
-          "end": 0.786
+          "start": 0.862,
+          "end": 0.957
         },
         {
           "text": "oleophobic",
-          "start": 0.795,
-          "end": 1.304
+          "start": 0.966,
+          "end": 1.509
         },
         {
           "text": "coating.",
-          "start": 1.304,
-          "end": 1.562
+          "start": 1.517,
+          "end": 1.793
         },
         {
           "text": "It",
-          "start": 1.848,
-          "end": 1.902
+          "start": 2.078,
+          "end": 2.129
         },
         {
           "text": "repels",
-          "start": 1.902,
-          "end": 2.25
+          "start": 2.129,
+          "end": 2.457
         },
         {
           "text": "oil.",
-          "start": 2.25,
-          "end": 2.5
+          "start": 2.457,
+          "end": 2.69
         },
         {
           "text": "That",
-          "start": 2.795,
-          "end": 2.857
+          "start": 2.966,
+          "end": 3.026
         },
         {
           "text": "is",
-          "start": 2.857,
-          "end": 2.911
+          "start": 3.026,
+          "end": 3.078
         },
         {
           "text": "why",
-          "start": 2.911,
-          "end": 3.036
+          "start": 3.078,
+          "end": 3.198
         },
         {
           "text": "a",
-          "start": 3.045,
-          "end": 3.089
+          "start": 3.207,
+          "end": 3.241
         },
         {
           "text": "dry",
-          "start": 3.089,
-          "end": 3.366
+          "start": 3.25,
+          "end": 3.517
         },
         {
           "text": "cloth",
-          "start": 3.366,
-          "end": 3.652
+          "start": 3.517,
+          "end": 3.793
         },
         {
           "text": "wipes",
-          "start": 3.652,
-          "end": 3.929
+          "start": 3.802,
+          "end": 4.121
         },
         {
           "text": "fingerprints",
-          "start": 3.938,
-          "end": 4.33
+          "start": 4.198,
+          "end": 4.595
         },
         {
           "text": "away.",
-          "start": 4.33,
-          "end": 4.625
+          "start": 4.595,
+          "end": 4.888
         },
         {
           "text": "It",
-          "start": 4.92,
-          "end": 4.991
+          "start": 5.164,
+          "end": 5.224
         },
         {
           "text": "wears",
-          "start": 4.991,
-          "end": 5.161
+          "start": 5.224,
+          "end": 5.397
         },
         {
           "text": "off",
-          "start": 5.161,
-          "end": 5.295
+          "start": 5.397,
+          "end": 5.534
         },
         {
           "text": "over",
-          "start": 5.295,
-          "end": 5.402
+          "start": 5.543,
+          "end": 5.655
         },
         {
           "text": "time.",
-          "start": 5.402,
-          "end": 5.661
+          "start": 5.655,
+          "end": 5.914
         }
       ]
     },
-    "real-clean": {
-      "audio": "audio/exag-screen-carwash/real-clean.mp3",
+    "b6": {
+      "audio": "audio/exag-screen-carwash/b6.mp3",
       "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass. Never spray water directly.",
-      "duration": 7.128,
+      "duration": 6.96,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Use",
-          "start": 0.071,
-          "end": 0.179
+          "start": 0.069,
+          "end": 0.172
         },
         {
           "text": "a",
-          "start": 0.179,
-          "end": 0.214
+          "start": 0.172,
+          "end": 0.215
         },
         {
           "text": "soft",
-          "start": 0.214,
-          "end": 0.545
+          "start": 0.215,
+          "end": 0.526
         },
         {
           "text": "microfiber",
-          "start": 0.554,
-          "end": 1.134
+          "start": 0.534,
+          "end": 1.052
         },
         {
           "text": "cloth.",
-          "start": 1.143,
-          "end": 1.545
+          "start": 1.052,
+          "end": 1.44
         },
         {
           "text": "Add",
-          "start": 1.821,
-          "end": 1.893
+          "start": 1.716,
+          "end": 1.784
         },
         {
           "text": "a",
-          "start": 1.893,
-          "end": 1.92
+          "start": 1.784,
+          "end": 1.81
         },
         {
           "text": "little",
-          "start": 1.929,
-          "end": 2.134
+          "start": 1.81,
+          "end": 1.974
         },
         {
           "text": "water.",
-          "start": 2.134,
-          "end": 2.42
+          "start": 1.974,
+          "end": 2.276
         },
         {
           "text": "Wipe",
-          "start": 2.705,
-          "end": 2.848
+          "start": 2.56,
+          "end": 2.69
         },
         {
           "text": "gently.",
-          "start": 2.857,
-          "end": 3.196
+          "start": 2.69,
+          "end": 3.026
         },
         {
           "text": "That",
-          "start": 3.491,
-          "end": 3.562
+          "start": 3.302,
+          "end": 3.379
         },
         {
           "text": "removes",
-          "start": 3.562,
-          "end": 3.902
+          "start": 3.379,
+          "end": 3.75
         },
         {
           "text": "grease",
-          "start": 3.902,
-          "end": 4.268
+          "start": 3.75,
+          "end": 4.138
         },
         {
           "text": "without",
-          "start": 4.277,
-          "end": 4.536
+          "start": 4.147,
+          "end": 4.422
         },
         {
           "text": "scratching",
-          "start": 4.545,
-          "end": 4.902
+          "start": 4.431,
+          "end": 4.767
         },
         {
           "text": "the",
-          "start": 4.902,
-          "end": 4.946
+          "start": 4.767,
+          "end": 4.81
         },
         {
           "text": "glass.",
-          "start": 4.946,
-          "end": 5.357
+          "start": 4.81,
+          "end": 5.224
         },
         {
           "text": "Never",
-          "start": 5.634,
-          "end": 5.795
+          "start": 5.5,
+          "end": 5.647
         },
         {
           "text": "spray",
-          "start": 5.795,
-          "end": 6.125
+          "start": 5.655,
+          "end": 5.983
         },
         {
           "text": "water",
-          "start": 6.134,
-          "end": 6.437
+          "start": 5.991,
+          "end": 6.284
         },
         {
           "text": "directly.",
-          "start": 6.438,
-          "end": 6.857
+          "start": 6.285,
+          "end": 6.681
         }
       ]
     },
-    "real-ip": {
-      "audio": "audio/exag-screen-carwash/real-ip.mp3",
-      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash. Clean it dry.",
-      "duration": 7.752,
+    "deadpan": {
+      "audio": "audio/exag-screen-carwash/deadpan.mp3",
+      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash. Clean it dry. Follow for more.",
+      "duration": 8.208,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "IP68",
-          "start": 0.071,
-          "end": 0.741
+          "start": 0.069,
+          "end": 0.733
         },
         {
           "text": "means",
-          "start": 0.821,
-          "end": 1.054
+          "start": 0.741,
+          "end": 0.94
         },
         {
           "text": "dust-tight",
-          "start": 1.054,
-          "end": 1.545
+          "start": 0.983,
+          "end": 1.457
         },
         {
           "text": "and",
-          "start": 1.759,
-          "end": 1.821
+          "start": 1.595,
+          "end": 1.647
         },
         {
           "text": "tested",
-          "start": 1.83,
-          "end": 2.196
+          "start": 1.655,
+          "end": 2.0
         },
         {
           "text": "in",
-          "start": 2.196,
-          "end": 2.268
+          "start": 2.0,
+          "end": 2.078
         },
         {
           "text": "still",
-          "start": 2.268,
-          "end": 2.509
+          "start": 2.078,
+          "end": 2.353
         },
         {
           "text": "water.",
-          "start": 2.509,
-          "end": 2.839
+          "start": 2.353,
+          "end": 2.664
         },
         {
           "text": "It",
-          "start": 3.134,
-          "end": 3.161
+          "start": 2.948,
+          "end": 2.983
         },
         {
           "text": "does",
-          "start": 3.161,
-          "end": 3.25
+          "start": 2.991,
+          "end": 3.069
         },
         {
           "text": "not",
-          "start": 3.25,
-          "end": 3.411
+          "start": 3.069,
+          "end": 3.224
         },
         {
           "text": "cover",
-          "start": 3.411,
-          "end": 3.616
+          "start": 3.233,
+          "end": 3.414
         },
         {
           "text": "soap,",
-          "start": 3.625,
-          "end": 3.893
+          "start": 3.414,
+          "end": 3.681
         },
         {
           "text": "steam,",
-          "start": 4.179,
-          "end": 4.58
+          "start": 3.862,
+          "end": 4.25
         },
         {
           "text": "or",
-          "start": 4.777,
-          "end": 4.839
+          "start": 4.535,
+          "end": 4.595
         },
         {
           "text": "high-pressure",
-          "start": 4.839,
-          "end": 5.205
+          "start": 4.603,
+          "end": 5.0
         },
         {
           "text": "jets.",
-          "start": 5.205,
-          "end": 5.607
+          "start": 5.0,
+          "end": 5.353
         },
         {
           "text": "Keep",
-          "start": 5.902,
-          "end": 6.009
+          "start": 5.621,
+          "end": 5.698
         },
         {
           "text": "it",
-          "start": 6.009,
-          "end": 6.045
+          "start": 5.698,
+          "end": 5.724
         },
         {
           "text": "out",
-          "start": 6.045,
-          "end": 6.098
+          "start": 5.733,
+          "end": 5.793
         },
         {
           "text": "of",
-          "start": 6.098,
-          "end": 6.116
+          "start": 5.793,
+          "end": 5.819
         },
         {
           "text": "the",
-          "start": 6.116,
-          "end": 6.152
+          "start": 5.819,
+          "end": 5.862
         },
         {
           "text": "car",
-          "start": 6.161,
-          "end": 6.357
+          "start": 5.871,
+          "end": 6.06
         },
         {
           "text": "wash.",
-          "start": 6.357,
-          "end": 6.741
+          "start": 6.069,
+          "end": 6.474
         },
         {
           "text": "Clean",
-          "start": 7.027,
-          "end": 7.143
+          "start": 6.75,
+          "end": 6.871
         },
         {
           "text": "it",
-          "start": 7.143,
-          "end": 7.188
+          "start": 6.871,
+          "end": 6.914
         },
         {
           "text": "dry.",
-          "start": 7.188,
-          "end": 7.464
+          "start": 6.914,
+          "end": 7.172
+        },
+        {
+          "text": "Follow",
+          "start": 7.483,
+          "end": 7.629
+        },
+        {
+          "text": "for",
+          "start": 7.629,
+          "end": 7.707
+        },
+        {
+          "text": "more.",
+          "start": 7.707,
+          "end": 7.948
         }
       ]
     },
     "endcard": {
       "audio": "audio/exag-screen-carwash/endcard.mp3",
       "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.312,
+      "duration": 2.904,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.116,
-          "end": 0.295
+          "start": 0.112,
+          "end": 0.276
         },
         {
           "text": "Tech",
-          "start": 0.295,
-          "end": 0.491
+          "start": 0.276,
+          "end": 0.457
         },
         {
           "text": "in",
-          "start": 0.5,
-          "end": 0.589
+          "start": 0.466,
+          "end": 0.543
         },
         {
           "text": "60",
-          "start": 0.598,
-          "end": 1.062
+          "start": 0.543,
+          "end": 0.991
         },
         {
           "text": "for",
-          "start": 1.232,
-          "end": 1.33
+          "start": 1.112,
+          "end": 1.207
         },
         {
           "text": "more",
-          "start": 1.33,
-          "end": 1.643
+          "start": 1.216,
+          "end": 1.431
         },
         {
           "text": "fast",
-          "start": 1.741,
-          "end": 2.0
+          "start": 1.44,
+          "end": 1.681
         },
         {
           "text": "tech",
-          "start": 2.0,
-          "end": 2.152
+          "start": 1.681,
+          "end": 1.81
         },
         {
           "text": "facts",
-          "start": 2.161,
-          "end": 2.509
+          "start": 1.81,
+          "end": 2.147
         },
         {
           "text": "every",
-          "start": 2.625,
-          "end": 2.768
+          "start": 2.267,
+          "end": 2.388
         },
         {
           "text": "day.",
-          "start": 2.768,
-          "end": 3.036
+          "start": 2.388,
+          "end": 2.629
         }
       ]
     }

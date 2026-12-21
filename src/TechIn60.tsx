@@ -26,6 +26,8 @@ export const EpisodeComposition: React.FC<{slug: string}> = ({slug}) => {
   const stripAssets = getStripAssets(script);
 
   // Hide the corner brand tag on the end card (it has its own big lockup).
+  // Story episodes ("In this town...") keep the frame clean: no corner tag.
+  const isStory = script.niche === 'in-this-town';
   const endCard = timings.find((s) => s.scene.type === 'endCard');
   const onEndCard = endCard ? frame >= endCard.from : false;
 
@@ -62,7 +64,7 @@ export const EpisodeComposition: React.FC<{slug: string}> = ({slug}) => {
 
       {/* No background music bed: voice-first mix with SFX only. */}
 
-      {!onEndCard ? <BrandTag palette={palette} episodeNumber={script.episodeNumber} /> : null}
+      {!onEndCard && !isStory ? <BrandTag palette={palette} episodeNumber={script.episodeNumber} /> : null}
       <ProgressBar palette={palette} />
     </AbsoluteFill>
   );

@@ -1,61 +1,68 @@
 {
   "slug": "whatif-morse-internet",
   "title": "What If the Internet Ran on Morse Code?",
-  "topic": "Morse code speed, bits, and why the internet uses packets",
-  "episodeNumber": 19,
+  "topic": "Morse speed, packets, fiber, and why the web needs packets",
+  "episodeNumber": 205,
   "category": "whatIf",
-  "hookStyle": "number shock",
-  "hookType": "number-shock",
-  "hookScore": 6.3,
-  "experiment": "Comment prompt: Comment MORSE if you want part 2",
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.5,
+  "experiment": "Comment prompt ending instead of the facts recap",
   "captionStyle": "lowerThird",
   "publishAt": "15:30",
   "accent": "#FFD34D",
-  "accent2": "#FF8A1F",
+  "accent2": "#FF8A3D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 7.78,
+      "seconds": 7.37,
       "art": "morse",
-      "variant": "key",
-      "kicker": "WHAT IF...",
+      "variant": "hook",
+      "kicker": "WHAT IF",
       "headline": {
         "text": "THE INTERNET RAN ON MORSE CODE?",
         "highlight": "MORSE CODE",
-        "size": 104
+        "size": 100
       },
-      "voice": "20 to 30 words a minute. That is your new internet speed. What if the internet ran on Morse code? Dots, dashes, and a telegraph key. Just clicks.",
+      "voice": "What if the internet ran on Morse code? Dots, dashes, and a telegraph key. Just clicks. Your new internet speed: 20 to 30 words a minute.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 0.4,
-          "name": "pop"
+          "at": 0.5,
+          "name": "click"
         },
         {
-          "at": 3.2,
-          "name": "click"
+          "at": 3.4,
+          "name": "pop"
         }
-      ]
+      ],
+      "stat": {
+        "kicker": "SKILLED OPERATOR",
+        "value": 25,
+        "display": "20-30",
+        "label": "WORDS A MINUTE",
+        "note": "dots, dashes, and clicks"
+      }
     },
     {
-      "id": "overkill-speed",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 9.13,
+      "seconds": 9.24,
       "art": "morse",
-      "variant": "speed",
-      "kicker": "OVERKILL MODE",
+      "variant": "b1",
+      "kicker": "THE SPEED",
       "headline": {
         "text": "20 TO 30 WORDS A MINUTE",
         "highlight": "20 TO 30",
-        "size": 104
+        "size": 100
       },
       "voice": "A skilled operator sends about 20 to 30 words a minute. Your Wi-Fi sends millions of bits every second. That is a huge gap. Morse is slow. The gap is millions of times.",
       "sfx": [
@@ -64,7 +71,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -74,16 +81,16 @@
       ]
     },
     {
-      "id": "overkill-photo",
+      "id": "b2",
       "type": "cartoon",
-      "seconds": 6.08,
+      "seconds": 6.09,
       "art": "morse",
-      "variant": "photo",
+      "variant": "b2",
       "kicker": "ONE PHOTO",
       "headline": {
         "text": "MILLIONS OF CHARACTERS",
         "highlight": "MILLIONS",
-        "size": 104
+        "size": 100
       },
       "voice": "One phone photo holds millions of characters. At Morse speed, sending it would take days. One photo, one very long click.",
       "sfx": [
@@ -102,16 +109,16 @@
       ]
     },
     {
-      "id": "overkill-stream",
+      "id": "b3",
       "type": "cartoon",
-      "seconds": 8.04,
+      "seconds": 8.11,
       "art": "morse",
-      "variant": "stream",
+      "variant": "b3",
       "kicker": "ONE STREAM",
       "headline": {
         "text": "NO PACKETS, NO ADDRESSES",
         "highlight": "NO PACKETS",
-        "size": 104
+        "size": 100
       },
       "voice": "Morse is one stream. No packets. No addresses. No error correction. One noise burst can erase a whole message. Every click is a single wire.",
       "sfx": [
@@ -120,7 +127,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -130,16 +137,16 @@
       ]
     },
     {
-      "id": "overkill-deadpan",
+      "id": "b4",
       "type": "cartoon",
-      "seconds": 6.74,
+      "seconds": 6.93,
       "art": "morse",
-      "variant": "deadpan",
+      "variant": "b4",
       "kicker": "AFTER ALL THAT",
       "headline": {
         "text": "THE WEB WOULD CRAWL",
         "highlight": "CRAWL",
-        "size": 104
+        "size": 100
       },
       "voice": "After all that, the web would crawl. Here is the real science. The internet breaks data into small packets. Packets find their own way.",
       "sfx": [
@@ -148,22 +155,26 @@
           "name": "whoosh"
         },
         {
-          "at": 3,
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-bits",
+      "id": "b5",
       "type": "cartoon",
-      "seconds": 7.31,
-      "art": "morse",
-      "variant": "bits",
+      "seconds": 7.47,
+      "art": "instant",
+      "variant": "b5",
       "kicker": "REAL SCIENCE",
       "headline": {
         "text": "BITS, NOT LETTERS",
         "highlight": "BITS",
-        "size": 104
+        "size": 100
       },
       "voice": "Every packet carries bits and an address. Routers send each packet by the best path. Lost packets get resent. That is why the web survives.",
       "sfx": [
@@ -173,25 +184,25 @@
         },
         {
           "at": 0.5,
-          "name": "ding"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "real-packets",
+      "id": "b6",
       "type": "cartoon",
-      "seconds": 7.92,
-      "art": "morse",
-      "variant": "packets",
+      "seconds": 8.06,
+      "art": "instant",
+      "variant": "b6",
       "kicker": "PACKETS WIN",
       "headline": {
         "text": "MILLIONS OF PATHS",
-        "highlight": "MILLIONS",
-        "size": 104
+        "highlight": "MILLIONS OF PATHS",
+        "size": 100
       },
       "voice": "One megabyte is eight million bits. Fiber moves them at about 200,000 kilometres per second. That is two thirds of light speed. Morse cannot compete.",
       "sfx": [
@@ -200,53 +211,48 @@
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-sos",
+      "id": "deadpan",
       "type": "cartoon",
-      "seconds": 7.7,
-      "art": "morse",
-      "variant": "sos",
+      "seconds": 7.73,
+      "art": "instant",
+      "variant": "deadpan",
       "kicker": "STILL ALIVE",
       "headline": {
         "text": "SOS: ... --- ...",
         "highlight": "SOS",
-        "size": 104
+        "size": 100
       },
-      "voice": "Morse is not dead. SOS is three dots, three dashes, three dots. Pilots and ships still learn it today. Dots and dashes still save lives.",
+      "voice": "Morse is not dead. SOS is three dots, three dashes, three dots. Pilots and ships still learn it today. Comment MORSE if you want part 2.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
         }
-      ],
-      "badges": [
-        "SOS",
-        "... --- ...",
-        "STILL USED"
       ]
     },
     {
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",
@@ -266,5 +272,6 @@
         "text": "Comment MORSE if you want part 2"
       }
     }
-  ]
+  ],
+  "commentPrompt": true
 }

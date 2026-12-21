@@ -1,0 +1,1343 @@
+{
+  "slug": "story-pick-your-shadow",
+  "title": "In This Town, You Pick Your Shadow at Thirteen",
+  "topic": "shadow hall / silver hooks / attic girl",
+  "niche": "in-this-town",
+  "storyNumber": 4,
+  "rule": "At thirteen you pick your shadow from the Shadow Hall behind the school.",
+  "accent": "#A98BFF",
+  "accent2": "#4FD8FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+32%",
+  "voiceStart": 0.07,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "altHooks": [
+    "In this town, your shadow is chosen for you at thirteen. I picked the wrong one.",
+    "In this town, shadows hang on hooks until your thirteenth birthday.",
+    "In this town, everyone gets a shadow at thirteen. Mine was hiding."
+  ],
+  "shotSummary": "23 shots: Shadow Hall hook (a wall of living silhouettes on silver hooks), tall / small / crooked shadow meanings, hook pan, brother with a tall shadow, cousin with a rich one, the walk in, all shadows waving, picking the small hiding shadow, cold touch, shadow alive on the bedroom wall, it waves then points, \u201cnobody was there\u201d, it slides off, follow to the stairs, attic girl with a candle and no shadow, the shadow climbs onto her feet, \u201cYou picked mine\u201d, the attic door locks.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this town, you pick your shadow at thirteen.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          0,
+          1.65,
+          6.15
+        ],
+        "to": [
+          0,
+          1.53,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          2.2,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2.2,
+          -4.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.97,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "YOU PICK YOUR SHADOW"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide hook push-in: the hero in a dark hall, seven living shadow silhouettes hanging on silver hooks behind him."
+    },
+    {
+      "id": "s4-02",
+      "voice": "A tall shadow means you will be brave.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          0.51,
+          1.73,
+          4.94
+        ],
+        "to": [
+          1.18,
+          1.84,
+          4.35
+        ],
+        "lookFrom": [
+          1.4,
+          2.4,
+          -4.4
+        ],
+        "lookTo": [
+          1.4,
+          2.4,
+          -4.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.68,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.55,
+          "z": 0.8,
+          "rot": -18,
+          "pose": "point",
+          "face": "happy"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "shot": "Hero points at the tall shadows on the right side of the wall."
+    },
+    {
+      "id": "s4-03",
+      "voice": "A small shadow means you will be rich.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -0.73,
+          1.62,
+          4.94
+        ],
+        "to": [
+          -1.4,
+          1.73,
+          4.35
+        ],
+        "lookFrom": [
+          -1.4,
+          2.4,
+          -4.4
+        ],
+        "lookTo": [
+          -1.4,
+          2.4,
+          -4.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.85,
+          "rot": 18,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "shot": "Hero shrugs at the smaller shadows hanging on the left."
+    },
+    {
+      "id": "s4-04",
+      "voice": "A crooked shadow means you will be lucky.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          1,
+          1.72,
+          4.54
+        ],
+        "to": [
+          0.33,
+          1.83,
+          3.95
+        ],
+        "lookFrom": [
+          0.05,
+          2.45,
+          -4.4
+        ],
+        "lookTo": [
+          0.05,
+          2.45,
+          -4.4
+        ],
+        "fov": 46
+      },
+      "seconds": 2.68,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.35,
+          "z": 0.85,
+          "rot": -12,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Snap to the crooked middle shadow (the one with a pointing arm) as the hero points too."
+    },
+    {
+      "id": "s4-05",
+      "voice": "You choose from the Shadow Hall, behind the school.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -3.56,
+          1.89,
+          5.48
+        ],
+        "to": [
+          3.13,
+          1.78,
+          5.29
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -3.2
+        ],
+        "lookTo": [
+          0,
+          2,
+          -3.2
+        ],
+        "fov": 56
+      },
+      "seconds": 2.65,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -2.2,
+            1.2
+          ],
+          "x": 0.2,
+          "z": 0.9,
+          "pose": "walk"
+        },
+        {
+          "look": "friend",
+          "from": [
+            -3,
+            1.4
+          ],
+          "x": -1.6,
+          "z": 1.2,
+          "pose": "walk"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbiting dolly: the hero and a friend walk into the hall of hanging shadows."
+    },
+    {
+      "id": "s4-06",
+      "voice": "The shadows hang on silver hooks. Each one moves.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -3.1,
+          2.37,
+          2.24
+        ],
+        "to": [
+          2.64,
+          2.25,
+          1.85
+        ],
+        "lookFrom": [
+          -2.4,
+          2.6,
+          -4.5
+        ],
+        "lookTo": [
+          2.4,
+          2.6,
+          -4.5
+        ],
+        "fov": 52
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          2.02,
+          2.26,
+          1.53
+        ],
+        "to": [
+          3.2,
+          2.38,
+          1.35
+        ],
+        "lookFrom": [
+          3.2,
+          2.5,
+          -4.5
+        ],
+        "lookTo": [
+          3.2,
+          2.5,
+          -4.5
+        ],
+        "fov": 46
+      },
+      "props": {
+        "waveAll": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Pan along the row of silver hooks: every shadow sways, waves or points."
+    },
+    {
+      "id": "s4-07",
+      "voice": "My brother picked a tall shadow. He jumps off everything now.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          1.4,
+          0.37,
+          4.27
+        ],
+        "to": [
+          1.4,
+          0.76,
+          3.79
+        ],
+        "lookFrom": [
+          1.4,
+          1.9,
+          0.8
+        ],
+        "lookTo": [
+          1.4,
+          1.9,
+          0.8
+        ],
+        "fov": 50
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.6,
+        "from": [
+          0.53,
+          0.64,
+          3.99
+        ],
+        "to": [
+          1.21,
+          0.86,
+          4.17
+        ],
+        "lookFrom": [
+          1.4,
+          1.8,
+          0.8
+        ],
+        "lookTo": [
+          1.4,
+          1.8,
+          0.8
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "friend",
+          "x": 1.4,
+          "z": 0.8,
+          "rot": -8,
+          "pose": "cheer",
+          "scale": 1.16
+        }
+      ],
+      "fx": {
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "boing",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle: the brother (a little taller) jumps for joy in the middle of the hall."
+    },
+    {
+      "id": "s4-08",
+      "voice": "My cousin picked a rich one. It counts coins all night.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -0.27,
+          1.67,
+          4.34
+        ],
+        "to": [
+          -0.8,
+          1.63,
+          4.1
+        ],
+        "lookFrom": [
+          -0.8,
+          1.6,
+          0.6
+        ],
+        "lookTo": [
+          -0.8,
+          1.6,
+          0.6
+        ],
+        "fov": 46
+      },
+      "seconds": 3.11,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.65,
+          "rot": 12,
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 1.1,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Close two-shot feel: the cousin smirks, counting coins under her breath (three clicks)."
+    },
+    {
+      "id": "s4-09",
+      "voice": "On my thirteenth birthday, I walked into the hall.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -1.4,
+          0.9,
+          4.46
+        ],
+        "to": [
+          0.23,
+          1.27,
+          4.35
+        ],
+        "lookFrom": [
+          -3,
+          1.3,
+          1
+        ],
+        "lookTo": [
+          0.1,
+          1.4,
+          0.6
+        ],
+        "fov": 52
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -3,
+            1.4
+          ],
+          "x": 0.1,
+          "z": 0.8,
+          "pose": "walk"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low tracking shot behind the hero as he walks alone toward the wall of shadows."
+    },
+    {
+      "id": "s4-10",
+      "voice": "A hundred shadows waved at me from the hooks.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          0,
+          0.96,
+          5.54
+        ],
+        "to": [
+          0,
+          1.4,
+          4.74
+        ],
+        "lookFrom": [
+          0,
+          2.4,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2.4,
+          -4.4
+        ],
+        "fov": 56
+      },
+      "seconds": 3.05,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": 1,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "waveAll": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low hero shot: all seven shadows wave at once behind him, the hero frozen."
+    },
+    {
+      "id": "s4-11",
+      "voice": "I picked the smallest one. It was hiding.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -0.68,
+          1.71,
+          4.15
+        ],
+        "to": [
+          -0.41,
+          1.88,
+          3.15
+        ],
+        "lookFrom": [
+          0.05,
+          2.05,
+          -4.4
+        ],
+        "lookTo": [
+          0.05,
+          2.05,
+          -4.4
+        ],
+        "fov": 46
+      },
+      "seconds": 2.77,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.95,
+          "z": -0.9,
+          "rot": -25,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "smallShadow": true,
+        "highlight": 0.4,
+        "dimOthers": 0.6
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Push-in on the smallest shadow (highlighted on its pedestal); the others dim behind it."
+    },
+    {
+      "id": "s4-12",
+      "voice": "It felt cold, like a wet towel.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          0.3,
+          2.13,
+          4.95
+        ],
+        "to": [
+          0.3,
+          2,
+          4.96
+        ],
+        "lookFrom": [
+          0.3,
+          1.7,
+          1.1
+        ],
+        "lookTo": [
+          0.3,
+          1.7,
+          1.1
+        ],
+        "fov": 42
+      },
+      "seconds": 2.11,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.3,
+          "z": 1.1,
+          "rot": 5,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "smallShadow": true,
+        "highlight": 1,
+        "dimOthers": 0.7
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "boing",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Close-up: the hero shivers and pulls his arms in, eyes wide."
+    },
+    {
+      "id": "s4-13",
+      "voice": "At home, my shadow climbed the wall.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          1.44,
+          1.32,
+          4.32
+        ],
+        "to": [
+          0.9,
+          1.42,
+          3.63
+        ],
+        "lookFrom": [
+          -0.6,
+          2,
+          -3.4
+        ],
+        "lookTo": [
+          -0.6,
+          2,
+          -3.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.8,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.45,
+          "z": 1,
+          "rot": 150,
+          "pose": "stand"
+        }
+      ],
+      "props": {
+        "wallShadow": 1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4,
+        "dark": 0.1
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Attic at night: the hero (back to camera) stares at his small shadow waving from the wall."
+    },
+    {
+      "id": "s4-14",
+      "voice": "It waved at me. Then it waved at the door.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          -0.22,
+          1.54,
+          2.23
+        ],
+        "to": [
+          0.16,
+          1.71,
+          1.64
+        ],
+        "lookFrom": [
+          -1,
+          2.2,
+          -3.4
+        ],
+        "lookTo": [
+          -1,
+          2.2,
+          -3.4
+        ],
+        "fov": 48
+      },
+      "seconds": 2.65,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.88,
+          "z": 1.6,
+          "rot": 150
+        }
+      ],
+      "props": {
+        "wallShadow": 1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Push-in on the shadow on the wall, waving, with the hero\u2019s shoulder in the foreground."
+    },
+    {
+      "id": "s4-15",
+      "voice": "I turned around. Nobody was there.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          0.3,
+          1.73,
+          4.68
+        ],
+        "to": [
+          0.3,
+          1.65,
+          4.68
+        ],
+        "lookFrom": [
+          0.3,
+          1.65,
+          1
+        ],
+        "lookTo": [
+          0.3,
+          1.65,
+          1
+        ],
+        "fov": 44
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.3,
+          "z": 1,
+          "rot": 0,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "wallShadow": 1
+      },
+      "fx": {
+        "dark": 0.16,
+        "fog": 0.42
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap around to the hero facing camera, scared; the attic behind him is empty."
+    },
+    {
+      "id": "s4-16",
+      "voice": "That night, it slid off the wall.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          1.4,
+          0.98,
+          4.2
+        ],
+        "to": [
+          0.67,
+          0.92,
+          3.63
+        ],
+        "lookFrom": [
+          0.05,
+          0.85,
+          0.2
+        ],
+        "lookTo": [
+          0.05,
+          0.85,
+          0.2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.43,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 1.05,
+          "rot": -15,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "shadowTo": 0.55
+      },
+      "fx": {
+        "dark": 0.2,
+        "fog": 0.45,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low floor-level shot: a dark shadow creeps across the floorboards beside the hero\u2019s feet."
+    },
+    {
+      "id": "s4-17",
+      "voice": "It walked to the stairs. I followed it.",
+      "type": "story3d",
+      "set": "shadowHall",
+      "cam": {
+        "from": [
+          -1.36,
+          0.89,
+          4.53
+        ],
+        "to": [
+          0.96,
+          1.15,
+          3.92
+        ],
+        "lookFrom": [
+          -0.6,
+          1.4,
+          0.2
+        ],
+        "lookTo": [
+          2.6,
+          1.5,
+          -2.4
+        ],
+        "fov": 52
+      },
+      "seconds": 2.6,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -1.6,
+            1
+          ],
+          "x": 1,
+          "z": 0.45,
+          "pose": "walk"
+        }
+      ],
+      "props": {
+        "smallShadow": true,
+        "highlight": 0.6,
+        "dimOthers": 0.8
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Tracking shot: the hero hurries across the hall toward the staircase on the right."
+    },
+    {
+      "id": "s4-18",
+      "voice": "In the attic, a girl sat by the window.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          3.01,
+          1.96,
+          3.6
+        ],
+        "to": [
+          1.12,
+          1.72,
+          3.93
+        ],
+        "lookFrom": [
+          -0.1,
+          1.6,
+          -1.3
+        ],
+        "lookTo": [
+          -0.1,
+          1.6,
+          -1.3
+        ],
+        "fov": 50
+      },
+      "seconds": 2.82,
+      "cast": [
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 8,
+          "hold": "candle",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0.95,
+          "z": 1.15,
+          "rot": -12,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit into the attic: a pale girl in white stands by the round window holding a candle; the hero freezes in the doorway."
+    },
+    {
+      "id": "s4-19",
+      "voice": "She had no shadow. Just a candle.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          0.81,
+          1.56,
+          3.44
+        ],
+        "to": [
+          0.38,
+          1.38,
+          2.45
+        ],
+        "lookFrom": [
+          0.25,
+          1.25,
+          -1.5
+        ],
+        "lookTo": [
+          0.25,
+          1.25,
+          -1.5
+        ],
+        "fov": 46
+      },
+      "seconds": 2.65,
+      "cast": [
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 5,
+          "hold": "candle",
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.42
+      },
+      "shot": "Push-in past the candle to the floor around the girl: no shadow under her feet."
+    },
+    {
+      "id": "s4-20",
+      "voice": "My shadow climbed onto her feet.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          0.72,
+          0.89,
+          3.64
+        ],
+        "to": [
+          0.23,
+          1.01,
+          3.05
+        ],
+        "lookFrom": [
+          0.1,
+          0.95,
+          -1.2
+        ],
+        "lookTo": [
+          0.1,
+          0.95,
+          -1.2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.45,
+      "cast": [
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 5,
+          "hold": "candle",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0.95,
+          "z": 1.15,
+          "rot": -12,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "shadowTo": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.38
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle: the creeping shadow reaches the girl\u2019s shoes and spreads under them."
+    },
+    {
+      "id": "s4-21",
+      "voice": "She said, \u201cThank you. You picked mine.\u201d",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          0.47,
+          1.85,
+          2.17
+        ],
+        "to": [
+          0.34,
+          1.91,
+          2.18
+        ],
+        "lookFrom": [
+          0.25,
+          2,
+          -1.5
+        ],
+        "lookTo": [
+          0.25,
+          2,
+          -1.5
+        ],
+        "fov": 44
+      },
+      "seconds": 2.88,
+      "cast": [
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 5,
+          "hold": "candle",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "shadowTo": 0.9
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Close-up on the pale girl smiling in the candlelight. Twist lands."
+    },
+    {
+      "id": "s4-22",
+      "voice": "Behind me, the attic door locked.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          0.45,
+          1.7,
+          4.77
+        ],
+        "to": [
+          0.92,
+          1.58,
+          4.78
+        ],
+        "lookFrom": [
+          0.8,
+          1.7,
+          1.1
+        ],
+        "lookTo": [
+          0.8,
+          1.7,
+          1.1
+        ],
+        "fov": 44
+      },
+      "seconds": 3.05,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.95,
+          "z": 1.15,
+          "rot": -10,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 5,
+          "hold": "candle",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "shadowTo": 0.9
+      },
+      "fx": {
+        "shake": 4,
+        "fog": 0.42,
+        "flashAt": 0.1
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.3
+        },
+        {
+          "at": 0.65,
+          "name": "boom",
+          "volume": 0.24
+        }
+      ],
+      "shot": "Snap to the hero spinning around in shock; the pale girl smiles behind him. Knock + boom."
+    },
+    {
+      "id": "s4-23",
+      "voice": "Comment PART 2 if you want the rest.",
+      "type": "story3d",
+      "set": "attic",
+      "cam": {
+        "from": [
+          1.9,
+          1.85,
+          4.8
+        ],
+        "to": [
+          1.11,
+          1.62,
+          4.13
+        ],
+        "lookFrom": [
+          -0.1,
+          1.5,
+          -1.2
+        ],
+        "lookTo": [
+          -0.1,
+          1.5,
+          -1.2
+        ],
+        "fov": 52
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "pale",
+          "x": 0.25,
+          "z": -1.5,
+          "rot": 5,
+          "hold": "candle",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0.95,
+          "z": 1.15,
+          "rot": -10,
+          "pose": "scared",
+          "face": "scared"
+        }
+      ],
+      "props": {
+        "shadowTo": 1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: slow push-in on the attic \u2014 candle, pale girl, trapped hero, shadow on the floor.",
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ]
+}

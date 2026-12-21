@@ -1,70 +1,69 @@
 {
-  "batch": "2026-12-22",
-  "release": "batch-2026-12-22",
-  "counts": {
-    "exaggerated": 3,
-    "whatIf": 1,
-    "explainer": 1
-  },
-  "experiments": 2,
-  "style": "flat-vector cartoon explainer, no background music, voice-first with SFX only, +45% narrator, composition change every 1.7 s, payoff or absurd image in the first 2 s, hook 8 words or fewer, bot mascot in every beat",
-  "experimentList": [
-    {
-      "slug": "exag-paper-plane-railgun",
-      "experiment": "Comment prompt: Comment PLANE if you want part 2"
-    },
-    {
-      "slug": "whatif-absolute-zero-computer",
-      "experiment": "Comment prompt: Comment COLD if you want part 2"
-    }
-  ],
+  "batch": "2026-12-22-v2",
+  "release": "batch-2026-12-22-v2",
+  "niche": "in-this-town",
+  "style": "3D Roblox-style blocky characters + cinematic lighting, \"In this town...\" viral storytime: rule in the first 2 s, 3-5 escalating beats, twist, PART 1 cliffhanger, word-timed captions, voice + SFX only (no music), 65 s, 1080x1920, 30 fps",
+  "count": 5,
   "episodes": [
     {
-      "slug": "exag-glass-fire-hydrant",
-      "title": "Filling a Glass of Water With a Fire Hydrant",
-      "category": "exaggerated",
+      "slug": "story-elevator-remembers",
+      "title": "In This Town, the Elevator Only Stops for People Someone Remembers",
+      "storyNumber": 1,
+      "rule": "The elevator only stops for people someone still remembers.",
       "seconds": 65,
-      "hookType": "number-shock",
-      "hookScore": 8.6,
-      "experiment": ""
+      "altHooks": [
+        "In this town, the elevator forgets you before your neighbours do.",
+        "In this town, your name is the only key. Nobody said mine today.",
+        "In this town, the gold elevator only opens if someone still remembers you."
+      ]
     },
     {
-      "slug": "exag-paper-plane-railgun",
-      "title": "Launching a Paper Airplane With a Navy Railgun",
-      "category": "exaggerated",
+      "slug": "story-door-future",
+      "title": "In This Town, Your Front Door Picks Your Future Job",
+      "storyNumber": 2,
+      "rule": "Your front door picks your future job on your sixteenth birthday.",
       "seconds": 65,
-      "hookType": "bold-claim",
-      "hookScore": 8.6,
-      "experiment": "Comment prompt: Comment PLANE if you want part 2",
-      "commentPrompt": true
+      "altHooks": [
+        "In this town, your front door chooses your job. Mine disappeared.",
+        "In this town, you never pick a career. Your door picks it for you.",
+        "In this town, the door you are born behind decides everything."
+      ]
     },
     {
-      "slug": "exag-pool-laptop-charger",
-      "title": "Heating a Swimming Pool With a Laptop Charger",
-      "category": "exaggerated",
+      "slug": "story-forbidden-red",
+      "title": "In This Town, One Colour Is Forbidden: Red",
+      "storyNumber": 3,
+      "rule": "Red is forbidden. The Wardens take your house if you wear it.",
       "seconds": 65,
-      "hookType": "absurd-pairing",
-      "hookScore": 8.6,
-      "experiment": ""
+      "altHooks": [
+        "In this town, red is illegal. I found a red paintbrush in my birthday box.",
+        "In this town, one colour gets your whole family arrested.",
+        "In this town, nobody has seen a red flower in thirty years."
+      ]
     },
     {
-      "slug": "whatif-absolute-zero-computer",
-      "title": "What If Computers Ran at Absolute Zero?",
-      "category": "whatIf",
+      "slug": "story-pick-your-shadow",
+      "title": "In This Town, You Pick Your Shadow at Thirteen",
+      "storyNumber": 4,
+      "rule": "At thirteen you pick your shadow from the Shadow Hall behind the school.",
       "seconds": 65,
-      "hookType": "what-if",
-      "hookScore": 8.6,
-      "experiment": "Comment prompt: Comment COLD if you want part 2",
-      "commentPrompt": true
+      "altHooks": [
+        "In this town, your shadow is chosen for you at thirteen. I picked the wrong one.",
+        "In this town, shadows hang on hooks until your thirteenth birthday.",
+        "In this town, everyone gets a shadow at thirteen. Mine was hiding."
+      ]
     },
     {
-      "slug": "explainer-audio-match",
-      "title": "How Your Phone Names a Song in 3 Seconds",
-      "category": "explainer",
+      "slug": "story-bell-chooses",
+      "title": "In This Town, One Bell Decides Who Is Chosen",
+      "storyNumber": 5,
+      "rule": "Every winter the great bell rings once; whoever holds the rope gets everything.",
       "seconds": 65,
-      "hookType": "secret",
-      "hookScore": 8.6,
-      "experiment": ""
+      "altHooks": [
+        "In this town, one bell picks the chosen one. This year it rang early.",
+        "In this town, you never touch the bell rope. At midnight, it touched me.",
+        "In this town, the winter bell rings once. This year, it rang for me."
+      ]
     }
   ]
 }

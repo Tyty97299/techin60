@@ -1,4 +1,5 @@
 import React from 'react';
+import {DEC24, Dec24Art} from './props24';
 import {
   Arrow,
   BatteryIcon,
@@ -2039,6 +2040,7 @@ const Dec20Art: React.FC<{art: string; variant: string; t: number; accent: strin
 };
 
 export const CartoonArt: React.FC<{art: string; variant: string; t: number; accent: string}> = ({art, variant, t, accent}) => {
+  if (DEC24[art]) return <Dec24Art art={art} variant={variant} t={t} accent={accent} />;
   if (DEC20[art]) return <Dec20Art art={art} variant={variant} t={t} accent={accent} />;
   if (DEC21[art]) return <Dec21Art art={art} variant={variant} t={t} accent={accent} />;
   if (DEC22[art]) return <Dec22Art art={art} variant={variant} t={t} accent={accent} />;

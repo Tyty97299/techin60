@@ -8,7 +8,7 @@
 
 export type Focus = {x: number; y: number};
 
-export type SfxName = 'whoosh' | 'click' | 'pop' | 'ding';
+export type SfxName = 'whoosh' | 'click' | 'pop' | 'ding' | 'boing' | 'boom' | 'knock' | 'bell';
 
 export type SfxCue = {
   /** Seconds after the scene starts. */
@@ -81,6 +81,8 @@ type SceneBase = {
   seconds: number;
   /** The voice-over line for this scene. */
   voice: string;
+  /** One-line shot description for the story shot list / release notes. */
+  shot?: string;
   /** Seconds after the scene starts when the voice begins. Default 0.25. */
   voiceStart?: number;
   /** Seconds kept free after the voice ends. Default 0.30. */
@@ -279,6 +281,8 @@ export type CartoonScene = SceneBase & {
   stat?: StatConfig;
   badges?: string[];
   beats?: CartoonBeat[];
+  /** Background tone: warm cream paper (default) or deep night blue. */
+  bg?: 'cream' | 'night';
 };
 
 /** (d) Bold kinetic text over an optional image (or a dark brand backdrop). */
@@ -312,6 +316,62 @@ export type EndCardScene = SceneBase & {
   commentPrompt?: CommentPromptConfig;
 };
 
+/** (i) "In this town..." 3D story scene: blocky 3D characters in a lit set, moving 3D camera. */
+export type StoryVec3 = [number, number, number];
+export type StoryCamSpec = {from: StoryVec3; to: StoryVec3; lookFrom: StoryVec3; lookTo: StoryVec3; fov?: number};
+export type StoryLook =
+  | 'hero'
+  | 'friend'
+  | 'girl'
+  | 'mum'
+  | 'elder'
+  | 'kid'
+  | 'guard'
+  | 'clerk'
+  | 'mover'
+  | 'redcoat'
+  | 'pale'
+  | 'june';
+export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer';
+export type StoryFace = 'happy' | 'shock' | 'scared' | 'sly' | 'blank' | 'sad' | 'angry';
+export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'none';
+export type StoryCastDef = {
+  look: StoryLook;
+  x: number;
+  z: number;
+  /** Optional walk start [x,z]; the character walks to (x,z) over the scene. */
+  from?: [number, number];
+  /** Degrees around Y. 0 = facing the camera. */
+  rot?: number;
+  pose?: StoryPose;
+  face?: StoryFace;
+  scale?: number;
+  hold?: StoryHold;
+};
+export type StorySetName = 'elevatorHall' | 'bedroom' | 'doorHall' | 'paintTown' | 'shadowHall' | 'attic' | 'bellTower';
+export type StoryFx = {
+  fog?: number;
+  particles?: 'dust' | 'embers' | 'snow' | 'sparks';
+  shake?: number;
+  flashAt?: number;
+  danger?: boolean;
+  dark?: number;
+};
+export type Story3DScene = SceneBase & {
+  type: 'story3d';
+  set: StorySetName;
+  cam: StoryCamSpec;
+  /** Optional hard cut to a second camera move at `at` seconds. */
+  cam2?: StoryCamSpec & {at: number};
+  cast?: StoryCastDef[];
+  props?: Record<string, number | string | boolean>;
+  fx?: StoryFx;
+  /** Big top-of-frame hook lockup shown for the whole scene (first 2 s hook). */
+  hook?: {big: string; small?: string};
+  /** End-of-part lockup: PART 1, made-up story, comment prompt. */
+  end?: {label?: string; note?: string; prompt?: string};
+};
+
 export type Scene =
   | KenBurnsImageScene
   | PushInScene
@@ -321,7 +381,8 @@ export type Scene =
   | PixelArtScene
   | Cartoon3DScene
   | TerminalScene
-  | CartoonScene;
+  | CartoonScene
+  | Story3DScene;
 
 export type EpisodeScript = {
   slug: string;
@@ -347,6 +408,16 @@ export type EpisodeScript = {
   hookType?: string;
   /** Hook score from the 1-10 rubric in docs/hooks.md (chosen hook, not the first draft). */
   hookScore?: number;
+  /** Content format. "in-this-town" = 3D storytime short with PART 1 end lockup. */
+  niche?: 'in-this-town';
+  /** The absurd town rule this story is built on. */
+  rule?: string;
+  /** Story number inside the daily story batch. */
+  storyNumber?: number;
+  /** Alternate hooks for the A/B idea list (shown in docs, not on screen). */
+  altHooks?: string[];
+  /** Shot list notes for docs / release notes. */
+  shotSummary?: string;
   /** What this episode tests, if it is an experiment. */
   experiment?: string;
   /** Planned publish slot (e.g. "08:00"). */

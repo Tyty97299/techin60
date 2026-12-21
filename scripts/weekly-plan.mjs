@@ -1,211 +1,120 @@
 #!/usr/bin/env node
 /**
- * Weekly content plan generator.
- *
- * Reads analytics/metrics.json (if present), analytics/hook-scores.jsonl and
- * src/episodes/batch.json, then writes docs/weekly-plan.md with the next
- * week's 15-video/day plan: topics, lanes, hook formulas and experiments.
- *
- * Usage: npm run plan [-- --week 2026-12-21]
- *
- * If metrics.json has no usable rows, the plan is built from the hook rubric
- * and the hook-score log only, and the markdown says so.
+ * Generates docs/weekly-plan.md for the "In this town..." storytime niche.
+ * Run: node scripts/weekly-plan.mjs
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {execFileSync} from 'node:child_process';
 
-const args = process.argv.slice(2);
-const weekIdx = args.indexOf('--week');
-const weekArg = weekIdx >= 0 ? args[weekIdx + 1] : null;
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const batch = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'episodes', 'batch.json'), 'utf8'));
 
-const readJson = (p, fallback = null) => {
-  try {
-    return JSON.parse(fs.readFileSync(p, 'utf8'));
-  } catch {
-    return fallback;
-  }
-};
-
-const metricsRaw = readJson('analytics/metrics.json', null);
-const metricRows = Array.isArray(metricsRaw) ? metricsRaw : Array.isArray(metricsRaw?.episodes) ? metricsRaw.episodes : [];
-const hasMetrics = metricRows.filter((r) => r && r.slug && typeof r.views === 'number').length > 0;
-
-let ranked = [];
-if (hasMetrics) {
-  try {
-    ranked = JSON.parse(execFileSync('node', ['scripts/rank-episodes.mjs', '--json'], {encoding: 'utf8'})).episodes || [];
-  } catch {
-    ranked = [];
-  }
-}
-
-const hookLog = fs.existsSync('analytics/hook-scores.jsonl')
-  ? fs.readFileSync('analytics/hook-scores.jsonl', 'utf8').trim().split('\n').filter(Boolean).map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean)
-  : [];
-const lastBySlug = new Map();
-for (const r of hookLog) if (r.slug) lastBySlug.set(r.slug, r);
-
-const batch = readJson('src/episodes/batch.json', {episodes: []});
-const known = new Map();
-for (const e of batch.episodes || []) known.set(e.slug, {...e, ...(lastBySlug.get(e.slug) || {})});
-
-const formulas = (() => {
-  const p = 'docs/hooks.md';
-  if (!fs.existsSync(p)) return ['bold-claim', 'number-shock', 'absurd-pairing', 'question', 'comparison', 'contradiction', 'warning', 'what-if', 'challenge', 'secret', 'direct-address', 'insider'];
-  const text = fs.readFileSync(p, 'utf8');
-  const found = [...text.matchAll(/^\s*[-*]\s*\*\*([a-z0-9-]+)\*\*/gim)].map((m) => m[1].toLowerCase());
-  return found.length ? [...new Set(found)] : ['bold-claim', 'number-shock', 'absurd-pairing', 'question', 'comparison', 'contradiction', 'warning', 'what-if', 'challenge', 'secret', 'direct-address', 'insider'];
-})();
-
-const bestHooks = hasMetrics
-  ? [...new Set(ranked.slice(0, 5).map((r) => r.hookType).filter(Boolean))]
-  : [];
-const hookPool = [...new Set([...bestHooks, ...formulas])];
-
-// Topic seeds: proven topics from the last batch plus fresh adjacent ideas per lane.
-const seeds = {
-  exaggerated: [
-    ['exag-charger-hydrodam', 'Charging a phone with Hoover Dam'],
-    ['exag-laptop-jetengine', 'Cooling one laptop with a jet engine'],
-    ['exag-movie-dialup', 'Downloading one movie on a 1998 modem'],
-    ['exag-led-powergrid', 'Switching off one LED with the US grid'],
-    ['exag-pizza-laser', 'Slicing a pizza with a 6 kW laser'],
-    ['exag-egg-arcfurnace', 'Boiling an egg in an arc furnace'],
-    ['exag-backup-punchcards', 'Backing up a phone on punch cards'],
-    ['exag-selfie-voyager', 'Sending one selfie to Voyager 1'],
-    ['exag-umbrella-windtunnel', 'Testing one umbrella in a wind tunnel'],
-    ['exag-coffee-geothermal', 'Brewing one coffee with a geothermal plant'],
-    ['exag-smartlock-castle', 'Locking one door with a castle gate'],
-    ['exag-headphones-particle', 'Testing headphones in a particle lab'],
-  ],
-  whatIf: [
-    ['whatif-computers-light', 'What if computers ran on light?'],
-    ['whatif-internet-down-year', 'What if the internet stopped for a year?'],
-    ['whatif-taste-screen', 'What if you could taste through your phone?'],
-    ['whatif-internet-curfew', 'What if the internet shut off at night?'],
-    ['whatif-batteries-shared', 'What if every battery shared one grid?'],
-    ['whatif-data-visible', 'What if you could see your data?'],
-    ['whatif-passwords-gone', 'What if passwords disappeared?'],
-    ['whatif-zero-latency', 'What if every click was instant?'],
-  ],
-  explainer: [
-    ['explainer-noise-cancel', 'Why noise-cancelling headphones work'],
-    ['explainer-eink', 'Why an e-reader holds a page with zero power'],
-    ['explainer-qr-code', 'Why a QR code still scans when damaged'],
-    ['explainer-bluetooth-pair', 'How Bluetooth pairing works'],
-    ['explainer-https-lock', 'What the padlock in your browser means'],
-    ['explainer-face-id', 'How face unlock maps your face'],
-    ['explainer-fast-charge', 'How fast charging works'],
-    ['explainer-gps', 'How your phone knows where you are'],
-  ],
-};
-
-const lanePlan = [
-  ...Array.from({length: 8}, (_, i) => ({lane: 'exaggerated', slot: ['08:00', '09:04', '10:08', '11:12', '12:16', '13:20', '14:24', '15:28'][i]})),
-  ...Array.from({length: 4}, (_, i) => ({lane: 'whatIf', slot: ['16:32', '17:36', '18:40', '19:44'][i]})),
-  ...Array.from({length: 3}, (_, i) => ({lane: 'explainer', slot: ['20:48', '21:52', '22:56'][i]})),
+const seeds = [
+  ['Elevator that only stops for people someone remembers', 'story-elevator-remembers', 'USED 2026-12-22-v2'],
+  ['Your front door picks your future job', 'story-door-future', 'USED 2026-12-22-v2'],
+  ['One colour is forbidden (red)', 'story-forbidden-red', 'USED 2026-12-22-v2'],
+  ['You pick your shadow at thirteen', 'story-pick-your-shadow', 'USED 2026-12-22-v2'],
+  ['One bell decides who is chosen', 'story-bell-chooses', 'USED 2026-12-22-v2'],
+  ['Your reflection leaves one minute before you do', '', 'next'],
+  ['You are paid in memories, not money', '', 'next'],
+  ['Every house has a room you must never open', '', 'next'],
+  ['Your name is chosen from a hat every morning; today nobody picked you', '', 'next'],
+  ['The bus only stops if the whole street is asleep', '', 'next'],
+  ['Kids get a second heartbeat at thirteen; mine is a countdown', '', 'next'],
+  ['One mirror in town shows tomorrow', '', 'next'],
+  ['You must tell one lie every night or you forget how', '', 'next'],
+  ['The clock tower pays you one minute for every secret you tell it', '', 'next'],
+  ['At midnight, one shop in town opens for the dead; I got a job there', '', 'next'],
+  ['Your birthday cake decides how long you live', '', 'next'],
+  ['The town cat picks your best friend', '', 'next'],
+  ['Every letter you post comes back with one thing changed', '', 'next'],
+  ['You can borrow anything in town except a name', '', 'next'],
+  ['One piano in town plays what you are thinking', '', 'next'],
+  ['The sea comes up the main street once a year to collect a debt', '', 'next'],
+  ['You choose your funeral at sixteen', '', 'next'],
+  ['Only liars can see the second sun', '', 'next'],
+  ['New kids get a key to one door; mine opens a hallway of fans', '', 'next'],
+  ['Your phone gets one message from tomorrow on your birthday', '', 'next'],
+  ['The barber shaves a year off your age, or adds one', '', 'next'],
+  ['When the lighthouse blinks, everyone holds their breath', '', 'next'],
+  ['You are given a replacement voice at twelve; mine sounded like my missing brother', '', 'next'],
+  ['Nobody is allowed to say goodbye in this town', '', 'next'],
 ];
 
-const start = weekArg ? new Date(`${weekArg}T12:00:00Z`) : (() => {
-  const d = new Date();
-  d.setUTCDate(d.getUTCDate() + ((8 - d.getUTCDay()) % 7 || 7));
-  return d;
-})();
-const dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-const fmt = (d) => d.toISOString().slice(0, 10);
-
 const lines = [];
-lines.push('# Weekly content plan');
+lines.push('# Weekly plan — "In this town..." storytime (from 2026-12-22)');
 lines.push('');
-lines.push(`Generated: ${new Date().toISOString().slice(0, 10)}`);
-lines.push('Source of metrics: TikTok @tylian.dev via Zernio, synced 2026-12-19 10:49 UTC (11 videos).');
-lines.push(`Plan week starting: ${fmt(start)}`);
+lines.push('> Generated by `scripts/weekly-plan.mjs`. The daily pipeline for **@tylian.dev** is now');
+lines.push('> **"In this town..."** viral storytime shorts. The old Tech in 60 tech-fact format is retired');
+lines.push('> (old releases and `docs/ranking.md` history stay as an archive).');
 lines.push('');
-if (hasMetrics && ranked.length) {
-  lines.push(`Data source: analytics/metrics.json (${ranked.length} reels) + analytics/hook-scores.jsonl.`);
-  lines.push('');
-  lines.push('## What the ranked data says');
-  lines.push('');
-  lines.push('| Rank | Reel | Hook type | Virality vs account avg |');
-  lines.push('|---|---|---|---|');
-  for (const [i, r] of ranked.slice(0, 5).entries()) lines.push(`| ${i + 1} | ${r.slug} | ${r.hookType} | ${r.viralityMultiple}x |`);
-  lines.push('');
-  lines.push(`Prioritise these hook types: ${bestHooks.join(', ') || 'question, number-shock'}.`);
-  const lanes = [...new Set(ranked.map((r) => r.category || 'unknown'))].map((k) => {
-    const rs = ranked.filter((r) => (r.category || 'unknown') === k);
-    return {key: k, n: rs.length, avgViews: Math.round(rs.reduce((s, r) => s + r.views, 0) / rs.length)};
-  }).sort((a, b) => b.avgViews - a.avgViews);
-  lines.push('');
-  lines.push('| Lane | Reels | Avg views |');
-  lines.push('|---|---|---|');
-  for (const l of lanes) lines.push(`| ${l.key} | ${l.n} | ${l.avgViews} |`);
-  lines.push('');
-  const retentionMeta = metricsRaw && !Array.isArray(metricsRaw) ? metricsRaw.retention : null;
-  if (retentionMeta) {
-    lines.push(`Retention: average watch time is **${retentionMeta.avgWatchSecMin} to ${retentionMeta.avgWatchSecMax} s per view** out of 65 s. The first 3 to 5 seconds and retention are the weak point, not the topic list. Every episode this week must show the payoff or the absurd image in the first 2 seconds, keep the hook under 12 words, and change something on screen every beat. Push this hardest in the exaggerated lane.`);
-    lines.push('');
-  }
-  if (lanes.length > 1 && lanes[0].avgViews >= 5 * Math.max(1, lanes[1].avgViews)) {
-    lines.push(`Lane gap: ${lanes[0].key} is the only lane getting views right now. Keep the 8/4/3 mix, but put the strongest topics, the sharpest hooks and the new retention fixes in the ${lanes[0].key} slots.`);
-    lines.push('');
-  }
-} else {
-  lines.push('Data source: analytics/metrics.json has **no usable rows yet**, so this plan is built from the hook rubric (docs/hooks.md), analytics/hook-scores.jsonl and the 2026-12-20 batch mix. Re-run `npm run plan` after metrics are pulled to bias the hook mix toward the best-performing types.');
-  lines.push('');
-  lines.push(`Hook formulas available: ${formulas.length}. Best-scoring logged hooks so far: ${[...lastBySlug.values()].sort((a, b) => b.hookScore - a.hookScore).slice(0, 5).map((r) => `${r.hookType} (${r.hookScore})`).join(', ')}.`);
+lines.push('## Goal');
+lines.push('');
+lines.push('- Post **5 original "In this town..." Part 1 stories per day** (65 s, 1080×1920, 30 fps).');
+lines.push('- Win the first 2 s with one absurd rule + a high-contrast 3D image.');
+lines.push('- End every Part 1 on a cliffhanger + **"Comment PART 2 if you want the rest"**.');
+lines.push('- Publish each day as GitHub release `batch-YYYY-MM-DD` (first story batch: `batch-2026-12-22-v2`).');
+lines.push('- Tylian posts and schedules on TikTok @tylian.dev; the pipeline never schedules or posts.');
+lines.push('');
+lines.push('## Current batch — batch-2026-12-22-v2');
+lines.push('');
+lines.push('| # | Slug | Rule | Release file |');
+lines.push('| --- | --- | --- | --- |');
+for (const e of batch.episodes) {
+  lines.push(`| ${e.storyNumber} | \`${e.slug}\` | ${e.rule} | \`${e.slug}.mp4\` + \`-contact-sheet.jpg\` |`);
 }
 lines.push('');
-lines.push('## Rules for every video');
+lines.push('Docs: [`in-this-town-format.md`](in-this-town-format.md) (format + style reference + renderer) and');
+lines.push('[`stories-2026-12-22-v2.md`](stories-2026-12-22-v2.md) (scripts, shot lists, 3 alternate hooks per story).');
 lines.push('');
-lines.push('- 65.0 s, 1080x1920, 30 fps, H.264 + AAC, no background music, voice + SFX only, narrator +40%, ~205 words/min.');
-lines.push('- Flat-vector cartoon, thick outlines, one accent, recurring bot mascot in 3+ beats, new composition every ~1.7 s.');
-lines.push('- Score 5 hook candidates with `npm run hooks` before recording; open on the highest-scoring hook. Span at least 5 hook types across the 15 episodes.');
-lines.push('- 15 videos/day = 8 exaggerated, 4 What-if, 3 explainers. Experiments: 2-3 exaggerated, 1-2 What-if, 1 explainer.');
-lines.push('- Comment prompts on at least 3 episodes across different lanes (easy keyword, e.g. "Comment A or B").');
-lines.push('- Every fact sourced; no invented numbers. Automated overlap + safe-zone sanity check must pass 15/15.');
+lines.push('## Daily production loop');
 lines.push('');
-lines.push('## Daily slot plan');
-for (let day = 0; day < 7; day++) {
-  const date = new Date(start);
-  date.setUTCDate(start.getUTCDate() + day);
-  lines.push('');
-  lines.push(`### ${dayNames[date.getUTCDay()]} ${fmt(date)}`);
-  lines.push('');
-  lines.push('| ET slot | Lane | Topic | Hook formula | Experiment |');
-  lines.push('|---|---|---|---|---|');
-  lanePlan.forEach((p, i) => {
-    const pool = seeds[p.lane];
-    const seedIdx = (day * 3 + i + (p.lane === 'exaggerated' ? 0 : p.lane === 'whatIf' ? 2 : 5)) % pool.length;
-    let slug, topic;
-    if (day === 0) {
-      const e = batch.episodes?.[i];
-      slug = e?.slug || pool[seedIdx][0];
-      topic = e?.title || pool[seedIdx][1];
-    } else {
-      [slug, topic] = pool[seedIdx];
-      if (day > 0) slug = `${slug}-d${day + 1}`;
-    }
-    const formula = day === 0 && batch.episodes?.[i]?.hookType ? batch.episodes[i].hookType : hookPool[(day * 5 + i * 3) % hookPool.length];
-    let experiment = '';
-    if (day === 0 && (p.lane === 'exaggerated' || p.lane === 'whatIf' || p.lane === 'explainer')) {
-      const e0 = batch.episodes?.[i];
-      if (e0?.experiment) experiment = e0.experiment;
-    }
-    if (!experiment && day > 0 && p.lane === 'exaggerated' && i < 2) experiment = i === 0 ? 'Zero-word visual cold open (2 s image + SFX only)' : 'End on a comment prompt instead of the facts recap';
-    if (p.lane === 'exaggerated' && i === 2) experiment = 'Comment prompt A/B';
-    if (p.lane === 'whatIf' && i < 2) experiment = i === 0 ? 'Comment prompt' : 'Visual test (new art family)';
-    if (!experiment && day > 0 && p.lane === 'explainer' && i === 0) experiment = 'First-person question hook in the first 2 s';
-    lines.push(`| ${p.slot} | ${p.lane} | ${topic} (\`${slug}\`) | ${formula} | ${experiment || '-'} |`);
-  });
-}
+lines.push('1. **Pick 5 rules** from the seed bank below (one sentence each, uneasy + visual).');
+lines.push('2. **Write the Part 1 script**: rule hook ≤ 11 words starting `In this town, ...`; 3–5 escalating beats; twist; cliffhanger; last voiced line = `Comment PART 2 if you want the rest.` Every line < 12 words.');
+lines.push('3. **Build the episode JSON** (`type: "story3d"`, `niche: "in-this-town"`): 22–25 shots, two camera set-ups per shot (hard cut every 1.2–2.5 s), cast looks, set props, SFX cues, 3 alternate hooks + shot list.');
+lines.push('4. **Voice**: `python3 scripts/tts.py <slug>` (Andrew, `+32%`, one clip per shot). Check every line fits.');
+lines.push('5. **Timing**: `python3 scripts/alloc_story.py` (exactly 65.0 s; end lockup ≥ 4.2 s).');
+lines.push('6. **SFX**: `node scripts/generate-sfx.mjs 66` (no music bed).');
+lines.push('7. **Checks**: `npx tsc --noEmit` + `node scripts/sanity.mjs <slugs>` (every 0.25 s; no overlaps, safe zone, captions ≥ 48 px).');
+lines.push('8. **Render**: CI workflow `render-1222-v2.yml` pattern → 5 MP4s + 5 contact sheets → release.');
+lines.push('9. **Metrics**: pull views, avg watch %, likes, comments; count comments asking for **PART 2**.');
+lines.push('10. **Part 2 decision**: the story with the most PART 2 comments / best avg watch % gets a Part 2 the next day (same cast, answers the cliffhanger, ends on a new one).');
 lines.push('');
-lines.push('## How to use this plan');
+lines.push('## Story engine checklist (every episode)');
 lines.push('');
-lines.push('1. Pick the 15 topics for the day from the table and write 8 content beats + endcard for each.');
-lines.push('2. Write 5 hook candidates per episode; score with `npm run hooks`; keep the winner.');
-lines.push('3. Build, TTS, allocate to 65.0 s, run `node scripts/sanity.mjs`, render, publish.');
-lines.push('4. After metrics arrive, run `npm run rank` and `npm run review`; re-run `npm run plan` so the next week reflects what worked.');
+lines.push('- [ ] First spoken words: `In this town, ...` and it lands inside the first 2 s with a big `IN THIS TOWN...` lockup.');
+lines.push('- [ ] One absurd rule or rank system, stated in ≤ 11 words.');
+lines.push('- [ ] 3–5 escalating beats where characters obey the rule in wilder ways.');
+lines.push('- [ ] Every voice line < 12 words (target 7–10).');
+lines.push('- [ ] A twist that changes what the rule means.');
+lines.push('- [ ] Cliffhanger shot + **PART 1** / **MADE-UP STORY** / **Comment PART 2 if you want the rest** lockup.');
+lines.push('- [ ] 22–26 shots, hard camera cut every 1.5–2.5 s; at least one low angle, one orbit, one snap and (when it fits) a knock-under-floor POV.');
+lines.push('- [ ] 3D Roblox-style cast + cinematic set lighting (coloured glow, rim light, fog, soft shadows, depth); no 2D flat-vector art.');
+lines.push('- [ ] Word-timed captions, 48–54 px, inside safe zones.');
+lines.push('- [ ] Original story, never copied from another creator; labeled made-up.');
+lines.push('- [ ] 3 alternate hooks written down in the episode JSON + docs + release notes.');
 lines.push('');
-fs.writeFileSync('docs/weekly-plan.md', lines.join('\n'));
-console.log(`Wrote docs/weekly-plan.md (${hasMetrics ? 'with metrics' : 'no metrics yet — plan based on hooks and batch mix'})`);
+lines.push('## Rule seed bank (30 one-line rules)');
+lines.push('');
+lines.push('| # | Rule | Status |');
+lines.push('| --- | --- | --- |');
+seeds.forEach(([rule, slug, status], i) => {
+  lines.push(`| ${i + 1} | ${rule}${slug ? ` (\`${slug}\`)` : ''} | ${status} |`);
+});
+lines.push('');
+lines.push('## What to watch (new niche metrics)');
+lines.push('');
+lines.push('- **3-second hold** (did the rule + image stop the scroll).');
+lines.push('- **Average watch %** across 65 s (target: > 55%).');
+lines.push('- **Comments containing "PART 2"** per 1,000 views (the format’s real success signal).');
+lines.push('- **Shares** and saves.');
+lines.push('- Retire rules that get < 30% average watch twice; reuse rules that trigger PART 2 comments (Part 2, Part 3 finale).');
+lines.push('');
+lines.push('## Notes for Tylian');
+lines.push('');
+lines.push('- The 5 stories of `batch-2026-12-22-v2` are rendered, checked and on the release; they are **not scheduled and not posted**.');
+lines.push('- Old releases (`batch-2026-12-22`, `batch-2026-12-21`, `batch-2026-12-19*`) are untouched.');
+lines.push('- Add the reference thumbnail to `refs/laultimaluzz_thumb.jpg` (it was missing during the build).');
+lines.push('');
+fs.writeFileSync(path.join(ROOT, 'docs', 'weekly-plan.md'), lines.join('\n'));
+console.log('wrote docs/weekly-plan.md');

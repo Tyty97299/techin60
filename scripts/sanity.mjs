@@ -132,8 +132,17 @@ for (const slug of slugs) {
   const ep = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'episodes', `${slug}.json`), 'utf8'));
   const samples = [];
   let cursor = 0;
+  const isStory = ep.niche === 'in-this-town';
   ep.scenes.forEach((scene, i) => {
-    const times = scene.type === 'endCard' ? [0.2, 0.8, 1.5, 2.4, 3.5, 5.0, 6.2] : [0.15, 0.8, 1.6, 2.4, 3.2, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0];
+    let times;
+    if (isStory) {
+      // "In this town..." stories: sample every 0.25 s across the whole scene (all overlays + word-timed captions).
+      times = [];
+      for (let t = 0.06; t < scene.seconds; t += 0.25) times.push(Math.round(t * 100) / 100);
+      times.push(Math.max(0.05, Math.round((scene.seconds - 0.06) * 100) / 100));
+    } else {
+      times = scene.type === 'endCard' ? [0.2, 0.8, 1.5, 2.4, 3.5, 5.0, 6.2] : [0.15, 0.8, 1.6, 2.4, 3.2, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0];
+    }
     for (const t of times) {
       if (t < scene.seconds) samples.push({sceneIndex: i, localT: t, label: `${scene.id}@${t.toFixed(2)}s (global ${(cursor + t).toFixed(2)}s)`});
     }
@@ -157,7 +166,7 @@ for (const slug of slugs) {
     continue;
   }
   const results = JSON.parse(raw);
-  const bad = results.filter((r) => r.overlaps.length || r.outside.length);
+  const bad = results.filter((r) => r.overlaps.length || r.outside.length || (r.smallCaps && r.smallCaps.length));
   totalFrames += results.length;
   if (bad.length) {
     failed++;
@@ -165,10 +174,11 @@ for (const slug of slugs) {
     for (const r of bad.slice(0, 12)) {
       if (r.overlaps.length) console.error(`  ${r.frame}: overlap ${JSON.stringify(r.overlaps)}`);
       if (r.outside.length) console.error(`  ${r.frame}: outside safe zone ${JSON.stringify(r.outside)}`);
+      if (r.smallCaps && r.smallCaps.length) console.error(`  ${r.frame}: caption font below 48 px ${JSON.stringify(r.smallCaps)}`);
     }
     if (bad.length > 12) console.error(`  ... and ${bad.length - 12} more frames`);
   } else {
-    console.log(`PASS ${slug}: ${results.length} sample frames, ${results.reduce((n, r) => n + r.boxes, 0)} text/badge boxes, 0 overlaps, 0 safe-zone exits`);
+    console.log(`PASS ${slug}: ${results.length} sample frames, ${results.reduce((n, r) => n + r.boxes, 0)} boxes (captions, hook, PART 1 lockup), 0 overlaps, 0 safe-zone exits, captions >= 48 px`);
   }
 }
 ws.close();

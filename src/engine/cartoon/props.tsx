@@ -84,89 +84,192 @@ export const Mascot: React.FC<{t: number; pose: MascotPose; accent: string; x: n
   s = 1,
   flip,
 }) => {
-  const bob = Math.sin(t * 3.2) * 8;
+  const bob = Math.sin(t * 3.4) * 7;
+  const jump = pose === 'cheer' ? -Math.abs(Math.sin(t * 6)) * 18 : pose === 'shocked' ? -Math.abs(Math.sin(t * 15)) * 7 : 0;
   const blink = Math.sin(t * 2.1 + 0.4) > 0.94 ? 0.12 : 1;
   const glow = 0.65 + 0.35 * Math.abs(Math.sin(t * 4));
-  const armWave = Math.sin(t * 6) * 10;
-  const bodyRot = pose === 'shocked' ? Math.sin(t * 18) * 2.5 : Math.sin(t * 2.2) * 2;
-  const eyeY = 0;
+  const armWave = Math.sin(t * 7) * 12;
+  const bodyRot = pose === 'shocked' ? Math.sin(t * 20) * 3 : pose === 'cheer' ? Math.sin(t * 10) * 3 : Math.sin(t * 2.2) * 2;
   const mouth =
-    pose === 'shocked' || pose === 'cheer'
-      ? `M -20 22 Q 0 ${pose === 'cheer' ? 46 : 42} 20 22 Q 0 30 -20 22 Z`
-      : pose === 'shrug'
-        ? 'M -16 28 Q 0 24 16 28'
-        : pose === 'think'
-          ? 'M -10 28 Q 0 34 12 26'
-          : 'M -18 24 Q 0 38 18 24';
-  const armL =
-    pose === 'shocked' || pose === 'cheer'
-      ? `M -62 10 Q -104 ${pose === 'cheer' ? -40 : -18} -96 ${pose === 'cheer' ? -64 : -44}`
-      : pose === 'shrug'
-        ? 'M -62 14 Q -104 10 -112 -8'
-        : pose === 'think'
-          ? 'M -62 14 Q -92 26 -66 44'
-          : pose === 'point'
-            ? 'M -62 14 Q -92 30 -86 58'
-            : 'M -62 14 Q -92 30 -88 56';
-  const armR =
-    pose === 'point'
-      ? `M 62 10 Q 112 -6 ${124 + armWave * 0.4} -26`
-      : pose === 'shocked' || pose === 'cheer'
-        ? `M 62 10 Q 104 ${pose === 'cheer' ? -40 : -18} 96 ${pose === 'cheer' ? -64 : -44}`
+    pose === 'shocked'
+      ? 'M -22 22 Q 0 52 22 22 Z'
+      : pose === 'cheer'
+        ? 'M -22 20 Q 0 50 22 20 Q 0 32 -22 20 Z'
         : pose === 'shrug'
-          ? 'M 62 14 Q 104 10 112 -8'
-          : pose === 'wave'
-            ? `M 62 8 Q 104 -22 ${112 + armWave} -62`
-            : pose === 'hold'
-              ? 'M 62 14 Q 96 30 78 58'
-              : pose === 'cool'
-                ? 'M 62 14 Q 96 4 100 -18'
-                : 'M 62 14 Q 92 30 88 56';
+          ? 'M -18 30 Q -6 24 0 30 Q 8 36 18 28'
+          : pose === 'think'
+            ? 'M -8 30 Q 4 34 12 28'
+            : pose === 'cool'
+              ? 'M -16 28 Q 2 38 20 24'
+              : pose === 'point'
+                ? 'M -18 24 Q 0 42 18 24 Z'
+                : 'M -18 24 Q 0 40 18 24';
+  const eyesClosed = pose === 'cheer';
+  const mouthFill = pose === 'shocked' || pose === 'cheer' || pose === 'point' ? '#FF8B8B' : 'none';
+  const lookX = pose === 'point' ? 4 : pose === 'think' ? 3 : 0;
+  const lookY = pose === 'think' ? -4 : pose === 'shrug' ? 2 : 0;
   return (
-    <g transform={`translate(${x} ${y + bob}) scale(${flip ? -s : s} ${s})`}>
+    <g transform={`translate(${x} ${y + bob + jump}) scale(${flip ? -s : s} ${s})`}>
       {/* shadow */}
-      <ellipse cx={0} cy={112} rx={74} ry={16} fill="rgba(18,32,58,0.18)" />
+      <ellipse cx={0} cy={116 - jump * 0.3} rx={78} ry={16} fill="rgba(18,32,58,0.18)" />
+      {/* motion lines for fast poses */}
+      {pose === 'shocked' ? (
+        <g stroke={accent} strokeWidth={7} strokeLinecap="round" opacity={0.9}>
+          <path d={`M -92 -88 l -18 -18`} />
+          <path d={`M 92 -88 l 18 -18`} />
+          <path d={`M -104 24 l -22 6`} />
+          <path d={`M 104 24 l 22 6`} />
+        </g>
+      ) : null}
+      {pose === 'cheer' ? (
+        <g stroke={accent} strokeWidth={7} strokeLinecap="round" opacity={0.85}>
+          <path d={`M -112 -40 l -16 -10`} />
+          <path d={`M 112 -40 l 16 -10`} />
+          <path d={`M 0 -152 l 0 -18`} />
+        </g>
+      ) : null}
       {/* legs */}
       <path d="M -30 76 L -34 104" stroke={INK} strokeWidth={16} strokeLinecap="round" />
       <path d="M 30 76 L 34 104" stroke={INK} strokeWidth={16} strokeLinecap="round" />
       <ellipse cx={-38} cy={108} rx={22} ry={11} fill={accent} stroke={INK} strokeWidth={SW} />
       <ellipse cx={38} cy={108} rx={22} ry={11} fill={accent} stroke={INK} strokeWidth={SW} />
-      {/* arms */}
-      <path d={armL} fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
-      <path d={armL} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
-      <path d={armR} fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
-      <path d={armR} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
-      <circle cx={pose === 'point' ? 126 : pose === 'shrug' ? 114 : pose === 'shocked' || pose === 'cheer' ? 96 : pose === 'wave' ? 112 : 90} cy={pose === 'point' ? -28 : pose === 'shrug' ? -10 : pose === 'shocked' || pose === 'cheer' ? -66 : pose === 'wave' ? -64 : 58} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+      {/* arms: drawn per pose so the gesture reads at a glance */}
+      {pose === 'shocked' ? (
+        <g>
+          <path d="M -62 8 Q -102 -16 -100 -50" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 8 Q -102 -16 -100 -50" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 8 Q 102 -16 100 -50" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 8 Q 102 -16 100 -50" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-100} cy={-54} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={100} cy={-54} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      ) : pose === 'point' ? (
+        <g>
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d={`M 62 8 Q 108 -10 ${126 + armWave * 0.35} -22`} fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d={`M 62 8 Q 108 -10 ${126 + armWave * 0.35} -22`} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <rect x={126} y={-36} width={44} height={18} rx={9} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={-86} cy={60} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      ) : pose === 'shrug' ? (
+        <g>
+          <path d="M -62 12 Q -100 2 -108 -26" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 12 Q -100 2 -108 -26" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 12 Q 100 2 108 -26" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 12 Q 100 2 108 -26" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-108} cy={-32} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={108} cy={-32} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <text x={-120} y={-86} fontFamily="Inter, sans-serif" fontWeight={900} fontSize={40} fill={INK} opacity={0.75}>?</text>
+          <text x={100} y={-96} fontFamily="Inter, sans-serif" fontWeight={900} fontSize={30} fill={INK} opacity={0.55}>?</text>
+        </g>
+      ) : pose === 'hold' ? (
+        <g>
+          <path d="M -62 14 Q -96 34 -66 52" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 14 Q -96 34 -66 52" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 14 Q 96 34 66 52" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 14 Q 96 34 66 52" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-64} cy={56} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={64} cy={56} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      ) : pose === 'think' ? (
+        <g>
+          <path d="M -62 12 Q -94 26 -56 42" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 12 Q -94 26 -56 42" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 14 Q 92 30 86 58" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 14 Q 92 30 86 58" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-54} cy={42} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={86} cy={60} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={92} cy={-92} r={6} fill={INK} opacity={0.6} />
+          <circle cx={108} cy={-108} r={8} fill={INK} opacity={0.45} />
+        </g>
+      ) : pose === 'cheer' ? (
+        <g>
+          <path d="M -62 6 Q -104 -30 -96 -70" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 6 Q -104 -30 -96 -70" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 6 Q 104 -30 96 -70" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 6 Q 104 -30 96 -70" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-96} cy={-74} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={96} cy={-74} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      ) : pose === 'wave' ? (
+        <g>
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d={`M 62 8 Q 106 -22 ${116 + armWave} -66`} fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d={`M 62 8 Q 106 -22 ${116 + armWave} -66`} fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-86} cy={60} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={116 + armWave} cy={-70} r={14} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      ) : (
+        <g>
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M -62 14 Q -92 30 -86 58" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <path d="M 62 14 Q 96 4 104 -16" fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <path d="M 62 14 Q 96 4 104 -16" fill="none" stroke={accent} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={-86} cy={60} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <circle cx={104} cy={-20} r={13} fill={WHITE} stroke={INK} strokeWidth={SW} />
+        </g>
+      )}
       {/* body */}
       <g transform={`rotate(${bodyRot})`}>
         {/* antenna */}
         <path d="M 0 -62 L 0 -92" stroke={INK} strokeWidth={SW} strokeLinecap="round" />
         <circle cx={0} cy={-104} r={17} fill={accent} stroke={INK} strokeWidth={SW} />
-        <circle cx={0} cy={-104} r={26} fill={accent} opacity={0.25 * glow} />
+        <circle cx={0} cy={-104} r={28} fill={accent} opacity={0.25 * glow} />
+        {pose === 'shocked' ? <path d="M -30 -120 L -14 -112 L -26 -100 M 30 -120 L 14 -112 L 26 -100" fill="none" stroke={accent} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /> : null}
         <R x={-64} y={-64} w={128} h={132} r={38} fill={accent} />
+        {/* shine on body */}
+        <path d="M -48 -52 Q -30 -58 -14 -58" fill="none" stroke={WHITE} strokeWidth={7} strokeLinecap="round" opacity={0.5} />
         {/* face screen */}
-        <R x={-44} y={-42} w={88} h={66} r={24} fill={INK} stroke={INK} sw={4} />
+        <R x={-46} y={-44} w={92} h={70} r={26} fill={INK} stroke={INK} sw={4} />
         {/* eyes */}
         {pose === 'cool' ? (
           <g>
-            <rect x={-36} y={-24} width={30} height={18} rx={8} fill="#101828" stroke={WHITE} strokeWidth={4} />
-            <rect x={6} y={-24} width={30} height={18} rx={8} fill="#101828" stroke={WHITE} strokeWidth={4} />
+            <rect x={-38} y={-26} width={32} height={20} rx={9} fill="#101828" stroke={WHITE} strokeWidth={4} />
+            <rect x={6} y={-26} width={32} height={20} rx={9} fill="#101828" stroke={WHITE} strokeWidth={4} />
             <path d="M -6 -16 L 6 -16" stroke={WHITE} strokeWidth={4} />
+            <path d="M -38 -26 L -20 -28 M 38 -26 L 20 -28" stroke={WHITE} strokeWidth={4} strokeLinecap="round" />
+          </g>
+        ) : eyesClosed ? (
+          <g fill="none" stroke={WHITE} strokeWidth={6} strokeLinecap="round">
+            <path d="M -32 -12 Q -20 -26 -8 -12" />
+            <path d="M 8 -12 Q 20 -26 32 -12" />
           </g>
         ) : (
-          <g transform={`translate(0 ${eyeY}) scale(1 ${blink})`}>
-            <circle cx={-20} cy={-14} r={pose === 'shocked' ? 13 : 10} fill={WHITE} />
-            <circle cx={20} cy={-14} r={pose === 'shocked' ? 13 : 10} fill={WHITE} />
-            <circle cx={-18} cy={-12} r={pose === 'shocked' ? 5 : 4.5} fill={INK} />
-            <circle cx={22} cy={-12} r={pose === 'shocked' ? 5 : 4.5} fill={INK} />
+          <g transform={`translate(${lookX} ${lookY}) scale(1 ${blink})`}>
+            {pose === 'shocked' ? (
+              <g fill="none" stroke={WHITE} strokeWidth={5} strokeLinecap="round">
+                <path d="M -34 -30 Q -22 -38 -10 -30" />
+                <path d="M 10 -30 Q 22 -38 34 -30" />
+              </g>
+            ) : null}
+            <circle cx={-20} cy={-12} r={pose === 'shocked' ? 14 : 11} fill={WHITE} />
+            <circle cx={20} cy={-12} r={pose === 'shocked' ? 14 : 11} fill={WHITE} />
+            <circle cx={-18} cy={-11} r={pose === 'shocked' ? 5 : 5} fill={INK} />
+            <circle cx={22} cy={-11} r={pose === 'shocked' ? 5 : 5} fill={INK} />
           </g>
         )}
         {/* mouth */}
-        <path d={mouth} fill={pose === 'shocked' || pose === 'cheer' ? '#FF7A7A' : 'none'} stroke={WHITE} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+        <path d={mouth} fill={mouthFill} stroke={WHITE} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
         {/* cheeks */}
-        <circle cx={-34} cy={6} r={6} fill="#FF9AA2" opacity={0.7} />
-        <circle cx={34} cy={6} r={6} fill="#FF9AA2" opacity={0.7} />
+        <circle cx={-34} cy={8} r={6} fill="#FF9AA2" opacity={0.75} />
+        <circle cx={34} cy={8} r={6} fill="#FF9AA2" opacity={0.75} />
       </g>
+      {/* sweat drops for shock */}
+      {pose === 'shocked' ? (
+        <g fill="#8FD6FF" stroke={INK} strokeWidth={4}>
+          <path d={`M -78 -24 q -10 12 0 20 q 10 -8 0 -20`} />
+          <path d={`M 80 -12 q -10 12 0 20 q 10 -8 0 -20`} />
+        </g>
+      ) : null}
+      {/* item held in front */}
+      {pose === 'hold' ? (
+        <g>
+          <rect x={-30} y={36} width={60} height={46} rx={12} fill={WHITE} stroke={INK} strokeWidth={SW} />
+          <path d="M 6 44 L -10 62 L 0 62 L -6 76 L 12 56 L 2 56 Z" fill={accent} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        </g>
+      ) : null}
     </g>
   );
 };

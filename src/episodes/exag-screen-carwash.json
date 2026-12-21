@@ -1,61 +1,70 @@
 {
   "slug": "exag-screen-carwash",
   "title": "Washing Your Phone Screen in a Car Wash",
-  "topic": "How to clean a phone screen without damaging it",
-  "episodeNumber": 17,
+  "topic": "Screen coatings, water pressure, and IP68 limits",
+  "episodeNumber": 203,
   "category": "exaggerated",
-  "hookStyle": "question",
-  "hookType": "question",
-  "hookScore": 7,
-  "experiment": "Captions: none (headline, kicker and badges carry the text)",
-  "captionStyle": "none",
+  "hookStyle": "bold-claim",
+  "hookType": "bold-claim",
+  "hookScore": 8.5,
+  "experiment": "Zero-word visual cold open: 2 seconds of image and SFX only, then the voice starts",
+  "captionStyle": "lowerThird",
   "publishAt": "13:00",
   "accent": "#FF6B9A",
   "accent2": "#FFD34D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 9.01,
+      "seconds": 7.77,
       "art": "carwash",
-      "variant": "wash",
-      "kicker": "NO CAPTIONS",
+      "variant": "hook",
+      "kicker": "BOLD CLAIM",
       "headline": {
-        "text": "CAR WASH YOUR PHONE?",
+        "text": "CAR WASH YOUR PHONE",
         "highlight": "CAR WASH",
-        "size": 104
+        "size": 100
       },
-      "voice": "Car wash your phone screen? Your phone screen is greasy. The fix? Drive it through a car wash. Brushes, soap, and high-pressure water. What could go wrong? A screen is not a car body.",
+      "voice": "A car wash for your phone screen. Brushes, soap, and high-pressure water. What could go wrong? A screen is not a car body.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 0.4,
+          "at": 0.7,
+          "name": "click"
+        },
+        {
+          "at": 1.3,
           "name": "pop"
         },
         {
-          "at": 3,
+          "at": 2.6,
           "name": "click"
+        },
+        {
+          "at": 4.2,
+          "name": "pop"
         }
-      ]
+      ],
+      "voiceStart": 2
     },
     {
-      "id": "overkill-brushes",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 6.48,
+      "seconds": 6.73,
       "art": "carwash",
-      "variant": "brushes",
+      "variant": "b1",
       "kicker": "OVERKILL MODE",
       "headline": {
         "text": "SPINNING BRUSHES",
-        "highlight": "BRUSHES",
-        "size": 104
+        "highlight": "SPINNING BRUSHES",
+        "size": 100
       },
       "voice": "Spinning brushes scrub the glass. Grit and sand can scratch it. A screen is not a car body. One grain of sand can leave a scratch.",
       "sfx": [
@@ -64,26 +73,26 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.2,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "overkill-jets",
+      "id": "b2",
       "type": "cartoon",
-      "seconds": 7.73,
+      "seconds": 7.62,
       "art": "carwash",
-      "variant": "jets",
+      "variant": "b2",
       "kicker": "HIGH-PRESSURE JETS",
       "headline": {
         "text": "WATER FINDS THE SEALS",
         "highlight": "SEALS",
-        "size": 104
+        "size": 100
       },
       "voice": "High-pressure jets can push water past the seals. Water resistance is tested in still water, not a jet wash. Pressure finds every gap.",
       "sfx": [
@@ -93,25 +102,25 @@
         },
         {
           "at": 0.5,
-          "name": "pop"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "overkill-soap",
+      "id": "b3",
       "type": "cartoon",
-      "seconds": 7.29,
+      "seconds": 7.14,
       "art": "carwash",
-      "variant": "soap",
+      "variant": "b3",
       "kicker": "SOAP AND WAX",
       "headline": {
         "text": "HARSH CHEMICALS",
-        "highlight": "CHEMICALS",
-        "size": 104
+        "highlight": "HARSH CHEMICALS",
+        "size": 100
       },
       "voice": "Car soap and wax leave a film. Harsh cleaners can wear the coating that repels oil and fingerprints. That coating is thin. It needs a soft cloth.",
       "sfx": [
@@ -120,7 +129,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -130,16 +139,16 @@
       ]
     },
     {
-      "id": "overkill-deadpan",
+      "id": "b4",
       "type": "cartoon",
-      "seconds": 8.41,
+      "seconds": 8.59,
       "art": "carwash",
-      "variant": "deadpan",
+      "variant": "b4",
       "kicker": "AFTER ALL THAT",
       "headline": {
         "text": "STILL GREASY",
-        "highlight": "GREASY",
-        "size": 104
+        "highlight": "STILL GREASY",
+        "size": 100
       },
       "voice": "After all that, the screen is still greasy. And now it is wet. Here is the real science. The glass is fine. The coating is not. Seriously, do not do this.",
       "sfx": [
@@ -148,22 +157,26 @@
           "name": "whoosh"
         },
         {
-          "at": 3,
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-coating",
+      "id": "b5",
       "type": "cartoon",
-      "seconds": 6.23,
-      "art": "carwash",
-      "variant": "coating",
+      "seconds": 6.73,
+      "art": "carwashfix",
+      "variant": "b5",
       "kicker": "REAL SCIENCE",
       "headline": {
         "text": "OLEOPHOBIC COATING",
-        "highlight": "OLEOPHOBIC",
-        "size": 104
+        "highlight": "COATING",
+        "size": 100
       },
       "voice": "Most screens have an oleophobic coating. It repels oil. That is why a dry cloth wipes fingerprints away. It wears off over time.",
       "sfx": [
@@ -173,34 +186,6 @@
         },
         {
           "at": 0.5,
-          "name": "ding"
-        },
-        {
-          "at": 3.2,
-          "name": "click"
-        }
-      ]
-    },
-    {
-      "id": "real-clean",
-      "type": "cartoon",
-      "seconds": 7.46,
-      "art": "carwash",
-      "variant": "clean",
-      "kicker": "THE RIGHT WAY",
-      "headline": {
-        "text": "MICROFIBER AND WATER",
-        "highlight": "MICROFIBER",
-        "size": 104
-      },
-      "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass. Never spray water directly.",
-      "sfx": [
-        {
-          "at": 0.02,
-          "name": "whoosh"
-        },
-        {
-          "at": 1,
           "name": "click"
         },
         {
@@ -210,43 +195,66 @@
       ]
     },
     {
-      "id": "real-ip",
+      "id": "b6",
       "type": "cartoon",
-      "seconds": 8.09,
-      "art": "carwash",
-      "variant": "ip",
-      "kicker": "IP68 IS NOT A CAR WASH",
+      "seconds": 7.55,
+      "art": "carwashfix",
+      "variant": "b6",
+      "kicker": "THE RIGHT WAY",
       "headline": {
-        "text": "STILL WATER ONLY",
-        "highlight": "STILL WATER",
-        "size": 104
+        "text": "MICROFIBER AND WATER",
+        "highlight": "MICROFIBER",
+        "size": 100
       },
-      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash. Clean it dry.",
+      "voice": "Use a soft microfiber cloth. Add a little water. Wipe gently. That removes grease without scratching the glass. Never spray water directly.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
         }
-      ],
-      "badges": [
-        "MICROFIBER",
-        "LITTLE WATER",
-        "NO JETS"
+      ]
+    },
+    {
+      "id": "deadpan",
+      "type": "cartoon",
+      "seconds": 8.87,
+      "art": "carwashfix",
+      "variant": "deadpan",
+      "kicker": "IP68 IS NOT A CAR WASH",
+      "headline": {
+        "text": "STILL WATER ONLY",
+        "highlight": "STILL WATER",
+        "size": 100
+      },
+      "voice": "IP68 means dust-tight and tested in still water. It does not cover soap, steam, or high-pressure jets. Keep it out of the car wash. Clean it dry. Follow for more.",
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "whoosh"
+        },
+        {
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
+          "name": "pop"
+        }
       ]
     },
     {
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",
@@ -262,5 +270,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zeroWordColdOpen": true
 }

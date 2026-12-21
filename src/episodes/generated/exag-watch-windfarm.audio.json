@@ -1,1122 +1,1132 @@
 {
   "slug": "exag-watch-windfarm",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "scenes": {
     "hook": {
       "audio": "audio/exag-watch-windfarm/hook.mp3",
-      "voice": "3 megawatts. 1.2 watt hours. One smartwatch. Your smartwatch is low. So you build a giant wind farm. One turbine makes three megawatts.",
-      "duration": 7.944,
+      "voice": "3 megawatts to charge one smartwatch. Your watch is low. So you build a giant wind farm. One turbine makes three megawatts.",
+      "duration": 6.168,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "3",
-          "start": 0.125,
-          "end": 0.295
+          "start": 0.121,
+          "end": 0.276
         },
         {
-          "text": "megawatts.",
-          "start": 0.295,
-          "end": 0.875
+          "text": "megawatts",
+          "start": 0.276,
+          "end": 0.776
         },
         {
-          "text": "1.2",
-          "start": 1.152,
-          "end": 1.705
+          "text": "to",
+          "start": 0.879,
+          "end": 0.948
         },
         {
-          "text": "watt",
-          "start": 1.759,
-          "end": 1.893
+          "text": "charge",
+          "start": 0.957,
+          "end": 1.233
         },
         {
-          "text": "hours.",
-          "start": 1.893,
-          "end": 2.304
-        },
-        {
-          "text": "One",
-          "start": 2.589,
-          "end": 2.696
+          "text": "one",
+          "start": 1.233,
+          "end": 1.397
         },
         {
           "text": "smartwatch.",
-          "start": 2.696,
-          "end": 3.161
+          "start": 1.397,
+          "end": 1.905
         },
         {
           "text": "Your",
-          "start": 3.455,
-          "end": 3.527
+          "start": 2.181,
+          "end": 2.241
         },
         {
-          "text": "smartwatch",
-          "start": 3.527,
-          "end": 3.893
+          "text": "watch",
+          "start": 2.25,
+          "end": 2.414
         },
         {
           "text": "is",
-          "start": 3.902,
-          "end": 3.982
+          "start": 2.414,
+          "end": 2.5
         },
         {
           "text": "low.",
-          "start": 3.982,
-          "end": 4.232
+          "start": 2.5,
+          "end": 2.716
         },
         {
           "text": "So",
-          "start": 4.527,
-          "end": 4.598
+          "start": 2.991,
+          "end": 3.078
         },
         {
           "text": "you",
-          "start": 4.598,
-          "end": 4.67
+          "start": 3.078,
+          "end": 3.155
         },
         {
           "text": "build",
-          "start": 4.679,
-          "end": 4.857
+          "start": 3.155,
+          "end": 3.31
         },
         {
           "text": "a",
-          "start": 4.866,
-          "end": 4.902
+          "start": 3.319,
+          "end": 3.353
         },
         {
           "text": "giant",
-          "start": 4.911,
-          "end": 5.161
+          "start": 3.353,
+          "end": 3.595
         },
         {
           "text": "wind",
-          "start": 5.161,
-          "end": 5.304
+          "start": 3.595,
+          "end": 3.741
         },
         {
           "text": "farm.",
-          "start": 5.304,
-          "end": 5.58
+          "start": 3.741,
+          "end": 3.991
         },
         {
           "text": "One",
-          "start": 5.866,
-          "end": 6.0
+          "start": 4.276,
+          "end": 4.397
         },
         {
           "text": "turbine",
-          "start": 6.0,
-          "end": 6.375
+          "start": 4.405,
+          "end": 4.776
         },
         {
           "text": "makes",
-          "start": 6.571,
-          "end": 6.786
+          "start": 4.922,
+          "end": 5.112
         },
         {
           "text": "three",
-          "start": 6.795,
-          "end": 7.045
+          "start": 5.121,
+          "end": 5.328
         },
         {
           "text": "megawatts.",
-          "start": 7.045,
-          "end": 7.67
+          "start": 5.328,
+          "end": 5.905
         }
       ]
     },
-    "overkill-turbine": {
-      "audio": "audio/exag-watch-windfarm/overkill-turbine.mp3",
+    "b1": {
+      "audio": "audio/exag-watch-windfarm/b1.mp3",
       "voice": "Three megawatts is three million joules every second. That is a lot of power for one tiny watch. A single turbine can power hundreds of homes.",
-      "duration": 7.512,
+      "duration": 7.056,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Three",
-          "start": 0.098,
-          "end": 0.277
+          "start": 0.095,
+          "end": 0.276
         },
         {
           "text": "megawatts",
-          "start": 0.277,
-          "end": 0.804
+          "start": 0.276,
+          "end": 0.759
         },
         {
           "text": "is",
-          "start": 0.911,
-          "end": 1.036
+          "start": 0.845,
+          "end": 0.974
         },
         {
           "text": "three",
-          "start": 1.045,
-          "end": 1.33
+          "start": 0.983,
+          "end": 1.259
         },
         {
           "text": "million",
-          "start": 1.33,
-          "end": 1.696
+          "start": 1.267,
+          "end": 1.621
         },
         {
           "text": "joules",
-          "start": 1.705,
-          "end": 2.214
+          "start": 1.621,
+          "end": 2.078
         },
         {
           "text": "every",
-          "start": 2.33,
-          "end": 2.509
+          "start": 2.198,
+          "end": 2.371
         },
         {
           "text": "second.",
-          "start": 2.509,
-          "end": 2.866
+          "start": 2.371,
+          "end": 2.716
         },
         {
           "text": "That",
-          "start": 3.152,
-          "end": 3.205
+          "start": 2.991,
+          "end": 3.043
         },
         {
           "text": "is",
-          "start": 3.205,
-          "end": 3.259
+          "start": 3.043,
+          "end": 3.078
         },
         {
           "text": "a",
-          "start": 3.259,
-          "end": 3.286
+          "start": 3.086,
+          "end": 3.112
         },
         {
           "text": "lot",
-          "start": 3.286,
-          "end": 3.482
+          "start": 3.112,
+          "end": 3.284
         },
         {
           "text": "of",
-          "start": 3.482,
-          "end": 3.536
+          "start": 3.293,
+          "end": 3.345
         },
         {
           "text": "power",
-          "start": 3.545,
-          "end": 3.866
+          "start": 3.345,
+          "end": 3.638
         },
         {
           "text": "for",
-          "start": 3.866,
-          "end": 4.036
+          "start": 3.647,
+          "end": 3.784
         },
         {
           "text": "one",
-          "start": 4.036,
-          "end": 4.295
+          "start": 3.784,
+          "end": 3.991
         },
         {
           "text": "tiny",
-          "start": 4.304,
-          "end": 4.518
+          "start": 4.0,
+          "end": 4.215
         },
         {
           "text": "watch.",
-          "start": 4.518,
-          "end": 4.911
+          "start": 4.224,
+          "end": 4.595
         },
         {
           "text": "A",
-          "start": 5.205,
-          "end": 5.25
+          "start": 4.879,
+          "end": 4.922
         },
         {
           "text": "single",
-          "start": 5.259,
-          "end": 5.482
+          "start": 4.931,
+          "end": 5.121
         },
         {
           "text": "turbine",
-          "start": 5.482,
-          "end": 5.938
+          "start": 5.121,
+          "end": 5.543
         },
         {
           "text": "can",
-          "start": 5.946,
-          "end": 6.071
+          "start": 5.552,
+          "end": 5.664
         },
         {
           "text": "power",
-          "start": 6.071,
-          "end": 6.482
+          "start": 5.664,
+          "end": 6.017
         },
         {
           "text": "hundreds",
-          "start": 6.491,
-          "end": 6.812
+          "start": 6.026,
+          "end": 6.362
         },
         {
           "text": "of",
-          "start": 6.812,
-          "end": 6.857
+          "start": 6.362,
+          "end": 6.405
         },
         {
           "text": "homes.",
-          "start": 6.857,
-          "end": 7.25
+          "start": 6.405,
+          "end": 6.802
         }
       ]
     },
-    "overkill-math": {
-      "audio": "audio/exag-watch-windfarm/overkill-math.mp3",
+    "b2": {
+      "audio": "audio/exag-watch-windfarm/b2.mp3",
       "voice": "A watch battery holds about 1.2 watt hours. At full power, one turbine could charge about seven hundred watches a second. Forty-two thousand a minute.",
-      "duration": 7.488,
+      "duration": 6.888,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.071,
-          "end": 0.107
+          "start": 0.052,
+          "end": 0.086
         },
         {
           "text": "watch",
-          "start": 0.116,
-          "end": 0.304
+          "start": 0.086,
+          "end": 0.259
         },
         {
           "text": "battery",
-          "start": 0.304,
-          "end": 0.625
+          "start": 0.267,
+          "end": 0.578
         },
         {
           "text": "holds",
-          "start": 0.705,
-          "end": 0.902
+          "start": 0.638,
+          "end": 0.802
         },
         {
           "text": "about",
-          "start": 0.911,
-          "end": 1.116
+          "start": 0.802,
+          "end": 0.983
         },
         {
           "text": "1.2",
-          "start": 1.116,
-          "end": 1.759
+          "start": 0.983,
+          "end": 1.569
         },
         {
           "text": "watt",
-          "start": 1.768,
-          "end": 1.902
+          "start": 1.569,
+          "end": 1.69
         },
         {
           "text": "hours.",
-          "start": 1.911,
-          "end": 2.295
+          "start": 1.698,
+          "end": 2.086
         },
         {
           "text": "At",
-          "start": 2.589,
-          "end": 2.679
+          "start": 2.362,
+          "end": 2.44
         },
         {
           "text": "full",
-          "start": 2.679,
-          "end": 2.929
+          "start": 2.44,
+          "end": 2.629
         },
         {
           "text": "power,",
-          "start": 2.938,
-          "end": 3.312
+          "start": 2.629,
+          "end": 2.965
         },
         {
           "text": "one",
-          "start": 3.589,
-          "end": 3.75
+          "start": 3.164,
+          "end": 3.328
         },
         {
           "text": "turbine",
-          "start": 3.759,
-          "end": 4.187
+          "start": 3.328,
+          "end": 3.715
         },
         {
           "text": "could",
-          "start": 4.259,
-          "end": 4.384
+          "start": 3.724,
+          "end": 3.853
         },
         {
           "text": "charge",
-          "start": 4.384,
-          "end": 4.679
+          "start": 3.862,
+          "end": 4.172
         },
         {
           "text": "about",
-          "start": 4.679,
-          "end": 4.839
+          "start": 4.181,
+          "end": 4.345
         },
         {
           "text": "seven",
-          "start": 4.848,
-          "end": 5.08
+          "start": 4.353,
+          "end": 4.578
         },
         {
           "text": "hundred",
-          "start": 5.08,
-          "end": 5.259
+          "start": 4.586,
+          "end": 4.75
         },
         {
           "text": "watches",
-          "start": 5.259,
-          "end": 5.527
+          "start": 4.75,
+          "end": 5.009
         },
         {
           "text": "a",
-          "start": 5.527,
-          "end": 5.554
+          "start": 5.009,
+          "end": 5.035
         },
         {
           "text": "second.",
-          "start": 5.562,
-          "end": 5.902
+          "start": 5.035,
+          "end": 5.362
         },
         {
           "text": "Forty-two",
-          "start": 6.259,
-          "end": 6.634
+          "start": 5.698,
+          "end": 6.043
         },
         {
           "text": "thousand",
-          "start": 6.643,
-          "end": 6.955
+          "start": 6.052,
+          "end": 6.345
         },
         {
           "text": "a",
-          "start": 6.955,
-          "end": 6.973
+          "start": 6.345,
+          "end": 6.362
         },
         {
           "text": "minute.",
-          "start": 6.973,
-          "end": 7.205
+          "start": 6.371,
+          "end": 6.621
         }
       ]
     },
-    "overkill-grid": {
-      "audio": "audio/exag-watch-windfarm/overkill-grid.mp3",
+    "b3": {
+      "audio": "audio/exag-watch-windfarm/b3.mp3",
       "voice": "Now build cables, transformers, and a grid. Wind does not blow all the time. Output rises and falls with weather. The grid must balance every second.",
-      "duration": 7.728,
+      "duration": 7.632,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Now",
-          "start": 0.062,
-          "end": 0.196
+          "start": 0.06,
+          "end": 0.19
         },
         {
           "text": "build",
-          "start": 0.196,
-          "end": 0.411
+          "start": 0.19,
+          "end": 0.388
         },
         {
           "text": "cables,",
-          "start": 0.42,
-          "end": 0.875
+          "start": 0.388,
+          "end": 0.793
         },
         {
           "text": "transformers,",
-          "start": 1.036,
-          "end": 1.67
+          "start": 0.931,
+          "end": 1.56
         },
         {
           "text": "and",
-          "start": 1.821,
-          "end": 1.92
+          "start": 1.69,
+          "end": 1.776
         },
         {
           "text": "a",
-          "start": 1.92,
-          "end": 1.946
+          "start": 1.776,
+          "end": 1.802
         },
         {
           "text": "grid.",
-          "start": 1.955,
-          "end": 2.232
+          "start": 1.802,
+          "end": 2.069
         },
         {
           "text": "Wind",
-          "start": 2.527,
-          "end": 2.67
+          "start": 2.345,
+          "end": 2.526
         },
         {
           "text": "does",
-          "start": 2.67,
-          "end": 2.759
+          "start": 2.526,
+          "end": 2.612
         },
         {
           "text": "not",
-          "start": 2.759,
-          "end": 2.946
+          "start": 2.612,
+          "end": 2.793
         },
         {
           "text": "blow",
-          "start": 2.946,
-          "end": 3.161
+          "start": 2.802,
+          "end": 3.017
         },
         {
           "text": "all",
-          "start": 3.17,
-          "end": 3.268
+          "start": 3.017,
+          "end": 3.103
         },
         {
           "text": "the",
-          "start": 3.268,
-          "end": 3.321
+          "start": 3.103,
+          "end": 3.147
         },
         {
           "text": "time.",
-          "start": 3.33,
-          "end": 3.598
+          "start": 3.155,
+          "end": 3.422
         },
         {
           "text": "Output",
-          "start": 3.884,
-          "end": 4.187
+          "start": 3.707,
+          "end": 3.991
         },
         {
           "text": "rises",
-          "start": 4.259,
-          "end": 4.714
+          "start": 4.043,
+          "end": 4.483
         },
         {
           "text": "and",
-          "start": 4.714,
-          "end": 4.821
+          "start": 4.56,
+          "end": 4.707
         },
         {
           "text": "falls",
-          "start": 4.83,
-          "end": 5.134
+          "start": 4.707,
+          "end": 5.017
         },
         {
           "text": "with",
-          "start": 5.134,
-          "end": 5.232
+          "start": 5.017,
+          "end": 5.103
         },
         {
           "text": "weather.",
-          "start": 5.232,
-          "end": 5.545
+          "start": 5.112,
+          "end": 5.414
         },
         {
           "text": "The",
-          "start": 5.839,
-          "end": 5.884
+          "start": 5.69,
+          "end": 5.741
         },
         {
           "text": "grid",
-          "start": 5.884,
-          "end": 6.134
+          "start": 5.75,
+          "end": 6.017
         },
         {
           "text": "must",
-          "start": 6.143,
-          "end": 6.348
+          "start": 6.086,
+          "end": 6.293
         },
         {
           "text": "balance",
-          "start": 6.357,
-          "end": 6.768
+          "start": 6.302,
+          "end": 6.69
         },
         {
           "text": "every",
-          "start": 6.902,
-          "end": 7.08
+          "start": 6.836,
+          "end": 7.009
         },
         {
           "text": "second.",
-          "start": 7.089,
-          "end": 7.446
+          "start": 7.017,
+          "end": 7.362
         }
       ]
     },
-    "overkill-deadpan": {
-      "audio": "audio/exag-watch-windfarm/overkill-deadpan.mp3",
+    "b4": {
+      "audio": "audio/exag-watch-windfarm/b4.mp3",
       "voice": "Your watch only needs about 1.2 watt hours. The wind farm is busy powering whole towns. The battery is tiny. The farm is huge.",
-      "duration": 6.624,
+      "duration": 6.504,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Your",
-          "start": 0.071,
-          "end": 0.125
+          "start": 0.069,
+          "end": 0.129
         },
         {
           "text": "watch",
-          "start": 0.125,
-          "end": 0.304
+          "start": 0.129,
+          "end": 0.31
         },
         {
           "text": "only",
-          "start": 0.312,
-          "end": 0.455
+          "start": 0.379,
+          "end": 0.526
         },
         {
           "text": "needs",
-          "start": 0.464,
-          "end": 0.625
+          "start": 0.526,
+          "end": 0.69
         },
         {
           "text": "about",
-          "start": 0.625,
-          "end": 0.848
+          "start": 0.69,
+          "end": 0.914
         },
         {
           "text": "1.2",
-          "start": 0.857,
-          "end": 1.455
+          "start": 0.914,
+          "end": 1.422
         },
         {
           "text": "watt",
-          "start": 1.455,
-          "end": 1.571
+          "start": 1.422,
+          "end": 1.534
         },
         {
           "text": "hours.",
-          "start": 1.58,
-          "end": 1.964
+          "start": 1.543,
+          "end": 1.931
         },
         {
           "text": "The",
-          "start": 2.259,
-          "end": 2.312
+          "start": 2.216,
+          "end": 2.259
         },
         {
           "text": "wind",
-          "start": 2.312,
-          "end": 2.482
+          "start": 2.259,
+          "end": 2.422
         },
         {
           "text": "farm",
-          "start": 2.491,
-          "end": 2.777
+          "start": 2.431,
+          "end": 2.69
         },
         {
           "text": "is",
-          "start": 2.875,
-          "end": 2.964
+          "start": 2.819,
+          "end": 2.897
         },
         {
           "text": "busy",
-          "start": 3.0,
-          "end": 3.277
+          "start": 2.905,
+          "end": 3.172
         },
         {
           "text": "powering",
-          "start": 3.286,
-          "end": 3.58
+          "start": 3.181,
+          "end": 3.474
         },
         {
           "text": "whole",
-          "start": 3.58,
-          "end": 3.768
+          "start": 3.474,
+          "end": 3.655
         },
         {
           "text": "towns.",
-          "start": 3.768,
-          "end": 4.223
+          "start": 3.664,
+          "end": 4.095
         },
         {
           "text": "The",
-          "start": 4.509,
-          "end": 4.554
+          "start": 4.371,
+          "end": 4.414
         },
         {
           "text": "battery",
-          "start": 4.562,
-          "end": 4.929
+          "start": 4.422,
+          "end": 4.793
         },
         {
           "text": "is",
-          "start": 4.929,
-          "end": 5.027
+          "start": 4.802,
+          "end": 4.888
         },
         {
           "text": "tiny.",
-          "start": 5.036,
-          "end": 5.384
+          "start": 4.897,
+          "end": 5.259
         },
         {
           "text": "The",
-          "start": 5.67,
-          "end": 5.705
+          "start": 5.543,
+          "end": 5.578
         },
         {
           "text": "farm",
-          "start": 5.705,
-          "end": 5.929
+          "start": 5.578,
+          "end": 5.784
         },
         {
           "text": "is",
-          "start": 5.929,
-          "end": 6.0
+          "start": 5.785,
+          "end": 5.862
         },
         {
           "text": "huge.",
-          "start": 6.009,
-          "end": 6.357
+          "start": 5.871,
+          "end": 6.224
         }
       ]
     },
-    "real-watch": {
-      "audio": "audio/exag-watch-windfarm/real-watch.mp3",
+    "b5": {
+      "audio": "audio/exag-watch-windfarm/b5.mp3",
       "voice": "A smartwatch battery holds about one watt hour. A small charger fills it in about an hour. That is all you need. No turbine, no cables, no grid.",
-      "duration": 7.176,
+      "duration": 6.888,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.062,
-          "end": 0.089
+          "start": 0.069,
+          "end": 0.095
         },
         {
           "text": "smartwatch",
-          "start": 0.089,
-          "end": 0.455
+          "start": 0.095,
+          "end": 0.465
         },
         {
           "text": "battery",
-          "start": 0.455,
-          "end": 0.696
+          "start": 0.466,
+          "end": 0.707
         },
         {
           "text": "holds",
-          "start": 0.696,
-          "end": 0.937
+          "start": 0.716,
+          "end": 0.94
         },
         {
           "text": "about",
-          "start": 0.938,
-          "end": 1.188
+          "start": 0.94,
+          "end": 1.172
         },
         {
           "text": "one",
-          "start": 1.196,
-          "end": 1.446
+          "start": 1.172,
+          "end": 1.397
         },
         {
           "text": "watt",
-          "start": 1.455,
-          "end": 1.589
+          "start": 1.405,
+          "end": 1.526
         },
         {
           "text": "hour.",
-          "start": 1.598,
-          "end": 1.902
+          "start": 1.526,
+          "end": 1.819
         },
         {
           "text": "A",
-          "start": 2.179,
-          "end": 2.223
+          "start": 2.095,
+          "end": 2.138
         },
         {
           "text": "small",
-          "start": 2.223,
-          "end": 2.464
+          "start": 2.138,
+          "end": 2.379
         },
         {
           "text": "charger",
-          "start": 2.473,
-          "end": 2.866
+          "start": 2.379,
+          "end": 2.759
         },
         {
           "text": "fills",
-          "start": 3.027,
-          "end": 3.25
+          "start": 2.931,
+          "end": 3.155
         },
         {
           "text": "it",
-          "start": 3.25,
-          "end": 3.295
+          "start": 3.155,
+          "end": 3.198
         },
         {
           "text": "in",
-          "start": 3.304,
-          "end": 3.384
+          "start": 3.198,
+          "end": 3.267
         },
         {
           "text": "about",
-          "start": 3.384,
-          "end": 3.545
+          "start": 3.267,
+          "end": 3.414
         },
         {
           "text": "an",
-          "start": 3.545,
-          "end": 3.589
+          "start": 3.414,
+          "end": 3.457
         },
         {
           "text": "hour.",
-          "start": 3.598,
-          "end": 3.884
+          "start": 3.457,
+          "end": 3.716
         },
         {
           "text": "That",
-          "start": 4.179,
-          "end": 4.223
+          "start": 4.0,
+          "end": 4.052
         },
         {
           "text": "is",
-          "start": 4.223,
-          "end": 4.312
+          "start": 4.052,
+          "end": 4.129
         },
         {
           "text": "all",
-          "start": 4.321,
-          "end": 4.491
+          "start": 4.129,
+          "end": 4.276
         },
         {
           "text": "you",
-          "start": 4.491,
-          "end": 4.58
+          "start": 4.276,
+          "end": 4.362
         },
         {
           "text": "need.",
-          "start": 4.589,
-          "end": 4.848
+          "start": 4.362,
+          "end": 4.629
         },
         {
           "text": "No",
-          "start": 5.125,
-          "end": 5.196
+          "start": 4.897,
+          "end": 4.974
         },
         {
           "text": "turbine,",
-          "start": 5.196,
-          "end": 5.625
+          "start": 4.974,
+          "end": 5.405
         },
         {
           "text": "no",
-          "start": 5.83,
-          "end": 5.893
+          "start": 5.612,
+          "end": 5.681
         },
         {
           "text": "cables,",
-          "start": 5.893,
-          "end": 6.295
+          "start": 5.681,
+          "end": 6.078
         },
         {
           "text": "no",
-          "start": 6.473,
-          "end": 6.554
+          "start": 6.259,
+          "end": 6.328
         },
         {
           "text": "grid.",
-          "start": 6.554,
-          "end": 6.884
+          "start": 6.328,
+          "end": 6.629
         }
       ]
     },
-    "real-wind": {
-      "audio": "audio/exag-watch-windfarm/real-wind.mp3",
+    "b6": {
+      "audio": "audio/exag-watch-windfarm/b6.mp3",
       "voice": "A modern onshore turbine averages only 30 to 40 percent of full power. Sometimes the wind stops. That is why wind needs backup power.",
-      "duration": 7.296,
+      "duration": 6.96,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.054,
-          "end": 0.089
+          "start": 0.052,
+          "end": 0.086
         },
         {
           "text": "modern",
-          "start": 0.098,
-          "end": 0.393
+          "start": 0.086,
+          "end": 0.371
         },
         {
           "text": "onshore",
-          "start": 0.393,
-          "end": 0.911
+          "start": 0.371,
+          "end": 0.828
         },
         {
           "text": "turbine",
-          "start": 1.009,
-          "end": 1.402
+          "start": 0.922,
+          "end": 1.336
         },
         {
           "text": "averages",
-          "start": 1.411,
-          "end": 1.857
+          "start": 1.345,
+          "end": 1.784
         },
         {
           "text": "only",
-          "start": 1.866,
-          "end": 2.098
+          "start": 1.862,
+          "end": 2.103
         },
         {
           "text": "30",
-          "start": 2.098,
-          "end": 2.357
+          "start": 2.112,
+          "end": 2.388
         },
         {
           "text": "to",
-          "start": 2.366,
-          "end": 2.446
+          "start": 2.397,
+          "end": 2.465
         },
         {
           "text": "40 percent",
-          "start": 2.446,
-          "end": 3.205
+          "start": 2.474,
+          "end": 3.233
         },
         {
           "text": "of",
-          "start": 3.33,
-          "end": 3.366
+          "start": 3.328,
+          "end": 3.379
         },
         {
           "text": "full",
-          "start": 3.366,
-          "end": 3.589
+          "start": 3.388,
+          "end": 3.647
         },
         {
           "text": "power.",
-          "start": 3.589,
-          "end": 3.929
+          "start": 3.647,
+          "end": 3.991
         },
         {
           "text": "Sometimes",
-          "start": 4.223,
-          "end": 4.509
+          "start": 4.276,
+          "end": 4.543
         },
         {
           "text": "the",
-          "start": 4.518,
-          "end": 4.571
+          "start": 4.543,
+          "end": 4.595
         },
         {
           "text": "wind",
-          "start": 4.571,
-          "end": 4.714
+          "start": 4.595,
+          "end": 4.715
         },
         {
           "text": "stops.",
-          "start": 4.714,
-          "end": 5.134
+          "start": 4.715,
+          "end": 5.112
         },
         {
           "text": "That",
-          "start": 5.42,
-          "end": 5.482
+          "start": 5.379,
+          "end": 5.431
         },
         {
           "text": "is",
-          "start": 5.482,
-          "end": 5.545
+          "start": 5.431,
+          "end": 5.491
         },
         {
           "text": "why",
-          "start": 5.545,
-          "end": 5.705
+          "start": 5.491,
+          "end": 5.629
         },
         {
           "text": "wind",
-          "start": 5.705,
-          "end": 6.089
+          "start": 5.629,
+          "end": 5.879
         },
         {
           "text": "needs",
-          "start": 6.17,
-          "end": 6.366
+          "start": 5.888,
+          "end": 6.052
         },
         {
           "text": "backup",
-          "start": 6.375,
-          "end": 6.714
+          "start": 6.06,
+          "end": 6.388
         },
         {
           "text": "power.",
-          "start": 6.714,
-          "end": 7.027
+          "start": 6.397,
+          "end": 6.698
         }
       ]
     },
-    "real-grid": {
-      "audio": "audio/exag-watch-windfarm/real-grid.mp3",
-      "voice": "Wind farms feed the shared grid. The grid balances supply and demand. Your watch just needs a small charger. No wind farm required.",
-      "duration": 6.048,
+    "deadpan": {
+      "audio": "audio/exag-watch-windfarm/deadpan.mp3",
+      "voice": "So a wind farm can charge your watch, and power a town too. Comment WIND or SOLAR: which is better for a watch?",
+      "duration": 5.472,
       "voiceStart": 0.06,
       "words": [
         {
-          "text": "Wind",
-          "start": 0.071,
-          "end": 0.295
-        },
-        {
-          "text": "farms",
-          "start": 0.295,
-          "end": 0.598
-        },
-        {
-          "text": "feed",
-          "start": 0.607,
-          "end": 0.893
-        },
-        {
-          "text": "the",
-          "start": 0.893,
-          "end": 0.938
-        },
-        {
-          "text": "shared",
-          "start": 0.938,
-          "end": 1.179
-        },
-        {
-          "text": "grid.",
-          "start": 1.188,
-          "end": 1.429
-        },
-        {
-          "text": "The",
-          "start": 1.723,
-          "end": 1.786
-        },
-        {
-          "text": "grid",
-          "start": 1.786,
-          "end": 1.973
-        },
-        {
-          "text": "balances",
-          "start": 1.973,
-          "end": 2.312
-        },
-        {
-          "text": "supply",
-          "start": 2.312,
-          "end": 2.652
-        },
-        {
-          "text": "and",
-          "start": 2.661,
-          "end": 2.705
-        },
-        {
-          "text": "demand.",
-          "start": 2.714,
-          "end": 3.054
-        },
-        {
-          "text": "Your",
-          "start": 3.339,
-          "end": 3.42
-        },
-        {
-          "text": "watch",
-          "start": 3.429,
-          "end": 3.661
-        },
-        {
-          "text": "just",
-          "start": 3.67,
-          "end": 3.804
-        },
-        {
-          "text": "needs",
-          "start": 3.804,
-          "end": 3.929
+          "text": "So",
+          "start": 0.06,
+          "end": 0.172
         },
         {
           "text": "a",
-          "start": 3.929,
-          "end": 3.955
-        },
-        {
-          "text": "small",
-          "start": 3.964,
-          "end": 4.179
-        },
-        {
-          "text": "charger.",
-          "start": 4.179,
-          "end": 4.562
-        },
-        {
-          "text": "No",
-          "start": 4.857,
-          "end": 4.973
+          "start": 0.181,
+          "end": 0.224
         },
         {
           "text": "wind",
-          "start": 4.973,
-          "end": 5.161
+          "start": 0.224,
+          "end": 0.405
         },
         {
           "text": "farm",
-          "start": 5.161,
-          "end": 5.375
+          "start": 0.405,
+          "end": 0.638
         },
         {
-          "text": "required.",
-          "start": 5.375,
-          "end": 5.759
+          "text": "can",
+          "start": 0.638,
+          "end": 0.715
+        },
+        {
+          "text": "charge",
+          "start": 0.724,
+          "end": 0.948
+        },
+        {
+          "text": "your",
+          "start": 0.948,
+          "end": 1.017
+        },
+        {
+          "text": "watch,",
+          "start": 1.017,
+          "end": 1.345
+        },
+        {
+          "text": "and",
+          "start": 1.526,
+          "end": 1.603
+        },
+        {
+          "text": "power",
+          "start": 1.612,
+          "end": 1.871
+        },
+        {
+          "text": "a",
+          "start": 1.871,
+          "end": 1.897
+        },
+        {
+          "text": "town",
+          "start": 1.905,
+          "end": 2.095
+        },
+        {
+          "text": "too.",
+          "start": 2.095,
+          "end": 2.371
+        },
+        {
+          "text": "Comment",
+          "start": 2.655,
+          "end": 2.948
+        },
+        {
+          "text": "WIND",
+          "start": 2.948,
+          "end": 3.328
+        },
+        {
+          "text": "or",
+          "start": 3.474,
+          "end": 3.578
+        },
+        {
+          "text": "SOLAR:",
+          "start": 3.578,
+          "end": 3.948
+        },
+        {
+          "text": "which",
+          "start": 4.328,
+          "end": 4.422
+        },
+        {
+          "text": "is",
+          "start": 4.422,
+          "end": 4.5
+        },
+        {
+          "text": "better",
+          "start": 4.509,
+          "end": 4.698
+        },
+        {
+          "text": "for",
+          "start": 4.707,
+          "end": 4.793
+        },
+        {
+          "text": "a",
+          "start": 4.793,
+          "end": 4.828
+        },
+        {
+          "text": "watch?",
+          "start": 4.836,
+          "end": 5.198
         }
       ]
     },
     "endcard": {
       "audio": "audio/exag-watch-windfarm/endcard.mp3",
-      "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.312,
+      "voice": "Follow Tech in 60. Comment WIND or SOLAR: which is better for a watch?",
+      "duration": 3.984,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.116,
-          "end": 0.295
+          "start": 0.129,
+          "end": 0.284
         },
         {
           "text": "Tech",
-          "start": 0.295,
-          "end": 0.491
+          "start": 0.284,
+          "end": 0.457
         },
         {
           "text": "in",
-          "start": 0.5,
-          "end": 0.589
+          "start": 0.466,
+          "end": 0.534
         },
         {
-          "text": "60",
-          "start": 0.598,
-          "end": 1.062
+          "text": "60.",
+          "start": 0.543,
+          "end": 0.94
+        },
+        {
+          "text": "Comment",
+          "start": 1.224,
+          "end": 1.483
+        },
+        {
+          "text": "WIND",
+          "start": 1.483,
+          "end": 1.836
+        },
+        {
+          "text": "or",
+          "start": 2.0,
+          "end": 2.112
+        },
+        {
+          "text": "SOLAR:",
+          "start": 2.112,
+          "end": 2.448
+        },
+        {
+          "text": "which",
+          "start": 2.836,
+          "end": 2.931
+        },
+        {
+          "text": "is",
+          "start": 2.931,
+          "end": 3.009
+        },
+        {
+          "text": "better",
+          "start": 3.017,
+          "end": 3.216
         },
         {
           "text": "for",
-          "start": 1.232,
-          "end": 1.33
+          "start": 3.216,
+          "end": 3.31
         },
         {
-          "text": "more",
-          "start": 1.33,
-          "end": 1.643
+          "text": "a",
+          "start": 3.31,
+          "end": 3.345
         },
         {
-          "text": "fast",
-          "start": 1.741,
-          "end": 2.0
-        },
-        {
-          "text": "tech",
-          "start": 2.0,
-          "end": 2.152
-        },
-        {
-          "text": "facts",
-          "start": 2.161,
-          "end": 2.509
-        },
-        {
-          "text": "every",
-          "start": 2.625,
-          "end": 2.768
-        },
-        {
-          "text": "day.",
-          "start": 2.768,
-          "end": 3.036
+          "text": "watch?",
+          "start": 3.345,
+          "end": 3.707
         }
       ]
     }

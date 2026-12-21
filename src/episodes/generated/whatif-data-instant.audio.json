@@ -1,907 +1,962 @@
 {
   "slug": "whatif-data-instant",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "scenes": {
     "hook": {
       "audio": "audio/whatif-data-instant/hook.mp3",
-      "voice": "Light in vacuum: 299,792 kilometres per second. In fiber: 200,000. What if all data moved instantly? Zero lag.",
-      "duration": 8.712,
+      "voice": "What if all data moved instantly? Zero lag. No waiting. Light in vacuum moves at 299,792 kilometres per second. In fiber, about 200,000. That gap matters.",
+      "duration": 10.32,
       "voiceStart": 0.06,
       "words": [
         {
-          "text": "Light",
-          "start": 0.062,
-          "end": 0.348
-        },
-        {
-          "text": "in",
-          "start": 0.357,
-          "end": 0.446
-        },
-        {
-          "text": "vacuum:",
-          "start": 0.446,
-          "end": 0.866
-        },
-        {
-          "text": "299,792",
-          "start": 1.071,
-          "end": 3.527
-        },
-        {
-          "text": "kilometres",
-          "start": 3.527,
-          "end": 3.92
-        },
-        {
-          "text": "per",
-          "start": 3.929,
-          "end": 4.036
-        },
-        {
-          "text": "second.",
-          "start": 4.036,
-          "end": 4.384
-        },
-        {
-          "text": "In",
-          "start": 4.679,
-          "end": 4.759
-        },
-        {
-          "text": "fiber:",
-          "start": 4.759,
-          "end": 5.098
-        },
-        {
-          "text": "200,000.",
-          "start": 5.268,
-          "end": 5.893
-        },
-        {
           "text": "What",
-          "start": 6.188,
-          "end": 6.232
+          "start": 0.069,
+          "end": 0.121
         },
         {
           "text": "if",
-          "start": 6.232,
-          "end": 6.286
+          "start": 0.121,
+          "end": 0.172
         },
         {
           "text": "all",
-          "start": 6.286,
-          "end": 6.429
+          "start": 0.172,
+          "end": 0.302
         },
         {
           "text": "data",
-          "start": 6.438,
-          "end": 6.741
+          "start": 0.302,
+          "end": 0.56
         },
         {
           "text": "moved",
-          "start": 6.884,
-          "end": 7.134
+          "start": 0.569,
+          "end": 0.819
         },
         {
           "text": "instantly?",
-          "start": 7.188,
-          "end": 7.607
+          "start": 0.905,
+          "end": 1.302
         },
         {
           "text": "Zero",
-          "start": 7.893,
-          "end": 8.143
+          "start": 1.586,
+          "end": 1.828
         },
         {
           "text": "lag.",
-          "start": 8.152,
-          "end": 8.446
+          "start": 1.836,
+          "end": 2.129
+        },
+        {
+          "text": "No",
+          "start": 2.405,
+          "end": 2.543
+        },
+        {
+          "text": "waiting.",
+          "start": 2.543,
+          "end": 2.81
+        },
+        {
+          "text": "Light",
+          "start": 3.095,
+          "end": 3.353
+        },
+        {
+          "text": "in",
+          "start": 3.397,
+          "end": 3.474
+        },
+        {
+          "text": "vacuum",
+          "start": 3.474,
+          "end": 3.905
+        },
+        {
+          "text": "moves",
+          "start": 3.914,
+          "end": 4.19
+        },
+        {
+          "text": "at",
+          "start": 4.19,
+          "end": 4.302
+        },
+        {
+          "text": "299,792",
+          "start": 4.31,
+          "end": 6.621
+        },
+        {
+          "text": "kilometres",
+          "start": 6.621,
+          "end": 6.991
+        },
+        {
+          "text": "per",
+          "start": 6.991,
+          "end": 7.095
+        },
+        {
+          "text": "second.",
+          "start": 7.095,
+          "end": 7.405
+        },
+        {
+          "text": "In",
+          "start": 7.681,
+          "end": 7.776
+        },
+        {
+          "text": "fiber,",
+          "start": 7.785,
+          "end": 8.147
+        },
+        {
+          "text": "about",
+          "start": 8.319,
+          "end": 8.491
+        },
+        {
+          "text": "200,000.",
+          "start": 8.5,
+          "end": 9.112
+        },
+        {
+          "text": "That",
+          "start": 9.397,
+          "end": 9.491
+        },
+        {
+          "text": "gap",
+          "start": 9.491,
+          "end": 9.664
+        },
+        {
+          "text": "matters.",
+          "start": 9.664,
+          "end": 10.052
         }
       ]
     },
-    "overkill-fiber": {
-      "audio": "audio/whatif-data-instant/overkill-fiber.mp3",
+    "b1": {
+      "audio": "audio/whatif-data-instant/b1.mp3",
       "voice": "Today, data rides light in glass fiber. Light moves at 200,000 kilometres per second. That is slower than vacuum.",
-      "duration": 5.688,
+      "duration": 5.544,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Today,",
-          "start": 0.071,
-          "end": 0.348
+          "start": 0.069,
+          "end": 0.31
         },
         {
           "text": "data",
-          "start": 0.518,
-          "end": 0.705
+          "start": 0.44,
+          "end": 0.629
         },
         {
           "text": "rides",
-          "start": 0.705,
-          "end": 0.964
+          "start": 0.629,
+          "end": 0.888
         },
         {
           "text": "light",
-          "start": 0.964,
-          "end": 1.241
+          "start": 0.888,
+          "end": 1.138
         },
         {
           "text": "in",
-          "start": 1.384,
-          "end": 1.437
+          "start": 1.284,
+          "end": 1.336
         },
         {
           "text": "glass",
-          "start": 1.438,
-          "end": 1.777
+          "start": 1.336,
+          "end": 1.664
         },
         {
           "text": "fiber.",
-          "start": 1.777,
-          "end": 2.134
+          "start": 1.664,
+          "end": 2.0
         },
         {
           "text": "Light",
-          "start": 2.42,
-          "end": 2.58
+          "start": 2.284,
+          "end": 2.466
         },
         {
           "text": "moves",
-          "start": 2.58,
-          "end": 2.777
+          "start": 2.466,
+          "end": 2.681
         },
         {
           "text": "at",
-          "start": 2.777,
-          "end": 2.866
+          "start": 2.681,
+          "end": 2.759
         },
         {
           "text": "200,000",
-          "start": 2.875,
-          "end": 3.5
+          "start": 2.836,
+          "end": 3.431
         },
         {
           "text": "kilometres",
-          "start": 3.509,
-          "end": 3.848
+          "start": 3.44,
+          "end": 3.759
         },
         {
           "text": "per",
-          "start": 3.857,
-          "end": 3.964
+          "start": 3.759,
+          "end": 3.862
         },
         {
           "text": "second.",
-          "start": 3.964,
-          "end": 4.286
+          "start": 3.862,
+          "end": 4.172
         },
         {
           "text": "That",
-          "start": 4.58,
-          "end": 4.634
+          "start": 4.457,
+          "end": 4.517
         },
         {
           "text": "is",
-          "start": 4.634,
-          "end": 4.696
+          "start": 4.517,
+          "end": 4.578
         },
         {
           "text": "slower",
-          "start": 4.696,
-          "end": 4.973
+          "start": 4.578,
+          "end": 4.862
         },
         {
           "text": "than",
-          "start": 4.973,
-          "end": 5.062
+          "start": 4.862,
+          "end": 4.931
         },
         {
           "text": "vacuum.",
-          "start": 5.062,
-          "end": 5.429
+          "start": 4.931,
+          "end": 5.276
         }
       ]
     },
-    "overkill-sat": {
-      "audio": "audio/whatif-data-instant/overkill-sat.mp3",
+    "b2": {
+      "audio": "audio/whatif-data-instant/b2.mp3",
       "voice": "A geostationary satellite sits 35,786 kilometres up. The round trip takes about a quarter of a second.",
-      "duration": 6.888,
+      "duration": 6.288,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.062,
-          "end": 0.116
+          "start": 0.06,
+          "end": 0.103
         },
         {
           "text": "geostationary",
-          "start": 0.116,
-          "end": 0.812
+          "start": 0.103,
+          "end": 0.75
         },
         {
           "text": "satellite",
-          "start": 0.821,
-          "end": 1.277
+          "start": 0.75,
+          "end": 1.19
         },
         {
           "text": "sits",
-          "start": 1.384,
-          "end": 1.634
+          "start": 1.198,
+          "end": 1.457
         },
         {
           "text": "35,786",
-          "start": 1.652,
-          "end": 3.902
+          "start": 1.491,
+          "end": 3.517
         },
         {
           "text": "kilometres",
-          "start": 3.911,
-          "end": 4.321
+          "start": 3.517,
+          "end": 3.905
         },
         {
           "text": "up.",
-          "start": 4.33,
-          "end": 4.509
+          "start": 3.914,
+          "end": 4.086
         },
         {
           "text": "The",
-          "start": 4.804,
-          "end": 4.848
+          "start": 4.362,
+          "end": 4.397
         },
         {
           "text": "round",
-          "start": 4.848,
-          "end": 5.027
+          "start": 4.405,
+          "end": 4.56
         },
         {
           "text": "trip",
-          "start": 5.027,
-          "end": 5.205
+          "start": 4.56,
+          "end": 4.715
         },
         {
           "text": "takes",
-          "start": 5.214,
-          "end": 5.402
+          "start": 4.724,
+          "end": 4.914
         },
         {
           "text": "about",
-          "start": 5.402,
-          "end": 5.562
+          "start": 4.914,
+          "end": 5.086
         },
         {
           "text": "a",
-          "start": 5.571,
-          "end": 5.607
+          "start": 5.086,
+          "end": 5.129
         },
         {
           "text": "quarter",
-          "start": 5.607,
-          "end": 6.089
+          "start": 5.138,
+          "end": 5.578
         },
         {
           "text": "of",
-          "start": 6.161,
-          "end": 6.214
+          "start": 5.586,
+          "end": 5.621
         },
         {
           "text": "a",
-          "start": 6.214,
-          "end": 6.241
+          "start": 5.621,
+          "end": 5.647
         },
         {
           "text": "second.",
-          "start": 6.25,
-          "end": 6.616
+          "start": 5.655,
+          "end": 6.009
         }
       ]
     },
-    "overkill-lag": {
-      "audio": "audio/whatif-data-instant/overkill-lag.mp3",
+    "b3": {
+      "audio": "audio/whatif-data-instant/b3.mp3",
       "voice": "A video call across the world has about 100 to 250 milliseconds of delay. That is light speed, not bad Wi-Fi.",
-      "duration": 6.072,
+      "duration": 5.856,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "A",
-          "start": 0.062,
-          "end": 0.098
+          "start": 0.06,
+          "end": 0.095
         },
         {
           "text": "video",
-          "start": 0.107,
-          "end": 0.411
+          "start": 0.103,
+          "end": 0.379
         },
         {
           "text": "call",
-          "start": 0.411,
-          "end": 0.652
+          "start": 0.379,
+          "end": 0.569
         },
         {
           "text": "across",
-          "start": 0.661,
-          "end": 0.955
+          "start": 0.569,
+          "end": 0.819
         },
         {
           "text": "the",
-          "start": 0.964,
-          "end": 1.027
+          "start": 0.819,
+          "end": 0.879
         },
         {
           "text": "world",
-          "start": 1.027,
-          "end": 1.259
+          "start": 0.879,
+          "end": 1.112
         },
         {
           "text": "has",
-          "start": 1.268,
-          "end": 1.446
+          "start": 1.121,
+          "end": 1.284
         },
         {
           "text": "about",
-          "start": 1.446,
-          "end": 1.696
+          "start": 1.284,
+          "end": 1.526
         },
         {
           "text": "100",
-          "start": 1.768,
-          "end": 2.286
+          "start": 1.534,
+          "end": 2.052
         },
         {
           "text": "to",
-          "start": 2.339,
-          "end": 2.411
+          "start": 2.31,
+          "end": 2.371
         },
         {
           "text": "250",
-          "start": 2.42,
-          "end": 3.036
+          "start": 2.379,
+          "end": 2.94
         },
         {
           "text": "milliseconds",
-          "start": 3.036,
-          "end": 3.482
+          "start": 2.948,
+          "end": 3.405
         },
         {
           "text": "of",
-          "start": 3.482,
-          "end": 3.518
+          "start": 3.414,
+          "end": 3.448
         },
         {
           "text": "delay.",
-          "start": 3.527,
-          "end": 3.83
+          "start": 3.448,
+          "end": 3.733
         },
         {
           "text": "That",
-          "start": 4.116,
-          "end": 4.17
+          "start": 4.0,
+          "end": 4.06
         },
         {
           "text": "is",
-          "start": 4.17,
-          "end": 4.241
+          "start": 4.06,
+          "end": 4.129
         },
         {
           "text": "light",
-          "start": 4.241,
-          "end": 4.455
+          "start": 4.138,
+          "end": 4.302
         },
         {
           "text": "speed,",
-          "start": 4.455,
-          "end": 4.777
+          "start": 4.31,
+          "end": 4.603
         },
         {
           "text": "not",
-          "start": 4.955,
-          "end": 5.152
+          "start": 4.776,
+          "end": 4.931
         },
         {
           "text": "bad",
-          "start": 5.152,
-          "end": 5.312
+          "start": 4.931,
+          "end": 5.095
         },
         {
           "text": "Wi-Fi.",
-          "start": 5.312,
-          "end": 5.795
+          "start": 5.095,
+          "end": 5.595
         }
       ]
     },
-    "overkill-deadpan": {
-      "audio": "audio/whatif-data-instant/overkill-deadpan.mp3",
+    "b4": {
+      "audio": "audio/whatif-data-instant/b4.mp3",
       "voice": "Earth's equator is 40,000 kilometres around. Light circles it in about 0.13 seconds. The speed limit is firm.",
-      "duration": 6.912,
+      "duration": 6.456,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Earth's",
-          "start": 0.062,
-          "end": 0.223
+          "start": 0.06,
+          "end": 0.198
         },
         {
           "text": "equator",
-          "start": 0.232,
-          "end": 0.643
+          "start": 0.198,
+          "end": 0.603
         },
         {
           "text": "is",
-          "start": 0.866,
-          "end": 0.955
+          "start": 0.81,
+          "end": 0.914
         },
         {
           "text": "40,000",
-          "start": 0.964,
-          "end": 1.661
+          "start": 0.922,
+          "end": 1.603
         },
         {
           "text": "kilometres",
-          "start": 1.661,
-          "end": 2.054
+          "start": 1.612,
+          "end": 2.009
         },
         {
           "text": "around.",
-          "start": 2.054,
-          "end": 2.411
+          "start": 2.009,
+          "end": 2.362
         },
         {
           "text": "Light",
-          "start": 2.696,
-          "end": 2.83
+          "start": 2.629,
+          "end": 2.759
         },
         {
           "text": "circles",
-          "start": 2.839,
-          "end": 3.134
+          "start": 2.767,
+          "end": 3.034
         },
         {
           "text": "it",
-          "start": 3.143,
-          "end": 3.188
+          "start": 3.034,
+          "end": 3.078
         },
         {
           "text": "in",
-          "start": 3.188,
-          "end": 3.295
+          "start": 3.086,
+          "end": 3.147
         },
         {
           "text": "about",
-          "start": 3.304,
-          "end": 3.607
+          "start": 3.147,
+          "end": 3.397
         },
         {
           "text": "0.13 seconds",
-          "start": 3.616,
-          "end": 5.375
+          "start": 3.405,
+          "end": 5.026
         },
         {
           "text": "The",
-          "start": 5.67,
-          "end": 5.705
+          "start": 5.319,
+          "end": 5.353
         },
         {
           "text": "speed",
-          "start": 5.705,
-          "end": 5.929
+          "start": 5.353,
+          "end": 5.569
         },
         {
           "text": "limit",
-          "start": 5.929,
-          "end": 6.134
+          "start": 5.569,
+          "end": 5.75
         },
         {
           "text": "is",
-          "start": 6.232,
-          "end": 6.321
+          "start": 5.819,
+          "end": 5.905
         },
         {
           "text": "firm.",
-          "start": 6.321,
-          "end": 6.643
+          "start": 5.905,
+          "end": 6.198
         }
       ]
     },
-    "real-light": {
-      "audio": "audio/whatif-data-instant/real-light.mp3",
+    "b5": {
+      "audio": "audio/whatif-data-instant/b5.mp3",
       "voice": "Light in vacuum moves at 299,792 kilometres per second. That is the cosmic speed limit. Nothing beats it.",
-      "duration": 6.912,
+      "duration": 6.84,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Light",
-          "start": 0.071,
-          "end": 0.286
+          "start": 0.069,
+          "end": 0.31
         },
         {
           "text": "in",
-          "start": 0.295,
-          "end": 0.375
+          "start": 0.345,
+          "end": 0.431
         },
         {
           "text": "vacuum",
-          "start": 0.375,
-          "end": 0.795
+          "start": 0.44,
+          "end": 0.871
         },
         {
           "text": "moves",
-          "start": 0.795,
-          "end": 1.036
+          "start": 0.871,
+          "end": 1.172
         },
         {
           "text": "at",
-          "start": 1.036,
-          "end": 1.116
+          "start": 1.181,
+          "end": 1.267
         },
         {
           "text": "299,792",
-          "start": 1.17,
-          "end": 3.607
+          "start": 1.276,
+          "end": 3.655
         },
         {
           "text": "kilometres",
-          "start": 3.616,
-          "end": 4.009
+          "start": 3.664,
+          "end": 4.034
         },
         {
           "text": "per",
-          "start": 4.009,
-          "end": 4.107
+          "start": 4.035,
+          "end": 4.138
         },
         {
           "text": "second.",
-          "start": 4.107,
-          "end": 4.446
+          "start": 4.147,
+          "end": 4.5
         },
         {
           "text": "That",
-          "start": 4.732,
-          "end": 4.795
+          "start": 4.785,
+          "end": 4.836
         },
         {
           "text": "is",
-          "start": 4.804,
-          "end": 4.866
+          "start": 4.836,
+          "end": 4.897
         },
         {
           "text": "the",
-          "start": 4.866,
-          "end": 4.937
+          "start": 4.897,
+          "end": 4.948
         },
         {
           "text": "cosmic",
-          "start": 4.938,
-          "end": 5.286
+          "start": 4.948,
+          "end": 5.241
         },
         {
           "text": "speed",
-          "start": 5.286,
-          "end": 5.536
+          "start": 5.25,
+          "end": 5.483
         },
         {
           "text": "limit.",
-          "start": 5.545,
-          "end": 5.812
+          "start": 5.483,
+          "end": 5.741
         },
         {
           "text": "Nothing",
-          "start": 6.107,
-          "end": 6.286
+          "start": 6.0,
+          "end": 6.172
         },
         {
           "text": "beats",
-          "start": 6.295,
-          "end": 6.509
+          "start": 6.172,
+          "end": 6.431
         },
         {
           "text": "it.",
-          "start": 6.518,
-          "end": 6.643
+          "start": 6.431,
+          "end": 6.56
         }
       ]
     },
-    "real-fiber": {
-      "audio": "audio/whatif-data-instant/real-fiber.mp3",
+    "b6": {
+      "audio": "audio/whatif-data-instant/b6.mp3",
       "voice": "In fiber, light moves at about 200,000 kilometres per second. Sydney to New York is 16,000 kilometres. That is at least 80 milliseconds one way.",
-      "duration": 8.088,
+      "duration": 7.992,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "In",
-          "start": 0.062,
-          "end": 0.143
+          "start": 0.069,
+          "end": 0.129
         },
         {
           "text": "fiber,",
-          "start": 0.143,
-          "end": 0.509
+          "start": 0.129,
+          "end": 0.465
         },
         {
           "text": "light",
-          "start": 0.705,
-          "end": 0.946
+          "start": 0.767,
+          "end": 1.017
         },
         {
           "text": "moves",
-          "start": 1.214,
-          "end": 1.411
+          "start": 1.233,
+          "end": 1.457
         },
         {
           "text": "at",
-          "start": 1.42,
-          "end": 1.482
+          "start": 1.466,
+          "end": 1.534
         },
         {
           "text": "about",
-          "start": 1.482,
-          "end": 1.688
+          "start": 1.534,
+          "end": 1.75
         },
         {
           "text": "200,000",
-          "start": 1.696,
-          "end": 2.375
+          "start": 1.759,
+          "end": 2.448
         },
         {
           "text": "kilometres",
-          "start": 2.375,
-          "end": 2.741
+          "start": 2.457,
+          "end": 2.784
         },
         {
           "text": "per",
-          "start": 2.75,
-          "end": 2.857
+          "start": 2.784,
+          "end": 2.888
         },
         {
           "text": "second.",
-          "start": 2.857,
-          "end": 3.205
+          "start": 2.888,
+          "end": 3.224
         },
         {
           "text": "Sydney",
-          "start": 3.5,
-          "end": 3.67
+          "start": 3.509,
+          "end": 3.698
         },
         {
           "text": "to",
-          "start": 3.67,
-          "end": 3.723
+          "start": 3.707,
+          "end": 3.767
         },
         {
           "text": "New",
-          "start": 3.723,
-          "end": 3.83
+          "start": 3.767,
+          "end": 3.914
         },
         {
           "text": "York",
-          "start": 3.83,
-          "end": 4.08
+          "start": 3.922,
+          "end": 4.181
         },
         {
           "text": "is",
-          "start": 4.304,
-          "end": 4.42
+          "start": 4.371,
+          "end": 4.466
         },
         {
           "text": "16,000",
-          "start": 4.429,
-          "end": 5.277
+          "start": 4.474,
+          "end": 5.267
         },
         {
           "text": "kilometres.",
-          "start": 5.277,
-          "end": 5.804
+          "start": 5.267,
+          "end": 5.793
         },
         {
           "text": "That",
-          "start": 6.089,
-          "end": 6.143
+          "start": 6.078,
+          "end": 6.147
         },
         {
           "text": "is",
-          "start": 6.143,
-          "end": 6.214
+          "start": 6.147,
+          "end": 6.224
         },
         {
           "text": "at",
-          "start": 6.214,
-          "end": 6.304
+          "start": 6.224,
+          "end": 6.302
         },
         {
           "text": "least",
-          "start": 6.304,
-          "end": 6.545
+          "start": 6.302,
+          "end": 6.543
         },
         {
           "text": "80 milliseconds one way",
-          "start": 6.643,
-          "end": 7.821
+          "start": 6.638,
+          "end": 7.724
         }
       ]
     },
-    "real-physics": {
-      "audio": "audio/whatif-data-instant/real-physics.mp3",
-      "voice": "Physics says information cannot travel faster than light. Instant data would break cause and effect. Faster servers and closer data centers cut delay.",
-      "duration": 8.256,
+    "deadpan": {
+      "audio": "audio/whatif-data-instant/deadpan.mp3",
+      "voice": "Physics says information cannot travel faster than light. Instant data would break cause and effect. Faster servers and closer data centers cut delay. Follow for more.",
+      "duration": 8.328,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Physics",
-          "start": 0.107,
-          "end": 0.429
+          "start": 0.112,
+          "end": 0.431
         },
         {
           "text": "says",
-          "start": 0.598,
-          "end": 0.875
+          "start": 0.586,
+          "end": 0.784
         },
         {
           "text": "information",
-          "start": 0.946,
-          "end": 1.5
+          "start": 0.793,
+          "end": 1.328
         },
         {
           "text": "cannot",
-          "start": 1.607,
-          "end": 2.027
+          "start": 1.431,
+          "end": 1.819
         },
         {
           "text": "travel",
-          "start": 2.027,
-          "end": 2.33
+          "start": 1.828,
+          "end": 2.129
         },
         {
           "text": "faster",
-          "start": 2.33,
-          "end": 2.652
+          "start": 2.138,
+          "end": 2.465
         },
         {
           "text": "than",
-          "start": 2.652,
-          "end": 2.759
+          "start": 2.466,
+          "end": 2.569
         },
         {
           "text": "light.",
-          "start": 2.768,
-          "end": 3.009
+          "start": 2.578,
+          "end": 2.828
         },
         {
           "text": "Instant",
-          "start": 3.286,
-          "end": 3.491
+          "start": 3.103,
+          "end": 3.31
         },
         {
           "text": "data",
-          "start": 3.491,
-          "end": 3.768
+          "start": 3.31,
+          "end": 3.552
         },
         {
           "text": "would",
-          "start": 3.866,
-          "end": 4.0
+          "start": 3.595,
+          "end": 3.716
         },
         {
           "text": "break",
-          "start": 4.0,
-          "end": 4.277
+          "start": 3.724,
+          "end": 3.974
         },
         {
           "text": "cause",
-          "start": 4.277,
-          "end": 4.759
+          "start": 3.974,
+          "end": 4.414
         },
         {
           "text": "and",
-          "start": 4.857,
-          "end": 4.973
+          "start": 4.509,
+          "end": 4.612
         },
         {
           "text": "effect.",
-          "start": 4.973,
-          "end": 5.348
+          "start": 4.612,
+          "end": 4.966
         },
         {
           "text": "Faster",
-          "start": 5.688,
-          "end": 5.946
+          "start": 5.285,
+          "end": 5.526
         },
         {
           "text": "servers",
-          "start": 5.946,
-          "end": 6.348
+          "start": 5.535,
+          "end": 5.879
         },
         {
           "text": "and",
-          "start": 6.438,
-          "end": 6.554
+          "start": 5.888,
+          "end": 5.983
         },
         {
           "text": "closer",
-          "start": 6.554,
-          "end": 6.911
+          "start": 5.991,
+          "end": 6.319
         },
         {
           "text": "data",
-          "start": 6.911,
-          "end": 7.089
+          "start": 6.328,
+          "end": 6.509
         },
         {
           "text": "centers",
-          "start": 7.089,
-          "end": 7.393
+          "start": 6.517,
+          "end": 6.793
         },
         {
           "text": "cut",
-          "start": 7.464,
-          "end": 7.643
+          "start": 6.793,
+          "end": 6.948
         },
         {
           "text": "delay.",
-          "start": 7.643,
-          "end": 7.964
+          "start": 6.948,
+          "end": 7.25
+        },
+        {
+          "text": "Follow",
+          "start": 7.578,
+          "end": 7.733
+        },
+        {
+          "text": "for",
+          "start": 7.733,
+          "end": 7.81
+        },
+        {
+          "text": "more.",
+          "start": 7.81,
+          "end": 8.052
         }
       ]
     },
     "endcard": {
       "audio": "audio/whatif-data-instant/endcard.mp3",
       "voice": "Follow Tech in 60 for more fast tech facts every day.",
-      "duration": 3.312,
+      "duration": 2.904,
       "voiceStart": 0.06,
       "words": [
         {
           "text": "Follow",
-          "start": 0.116,
-          "end": 0.295
+          "start": 0.112,
+          "end": 0.276
         },
         {
           "text": "Tech",
-          "start": 0.295,
-          "end": 0.491
+          "start": 0.276,
+          "end": 0.457
         },
         {
           "text": "in",
-          "start": 0.5,
-          "end": 0.589
+          "start": 0.466,
+          "end": 0.543
         },
         {
           "text": "60",
-          "start": 0.598,
-          "end": 1.062
+          "start": 0.543,
+          "end": 0.991
         },
         {
           "text": "for",
-          "start": 1.232,
-          "end": 1.33
+          "start": 1.112,
+          "end": 1.207
         },
         {
           "text": "more",
-          "start": 1.33,
-          "end": 1.643
+          "start": 1.216,
+          "end": 1.431
         },
         {
           "text": "fast",
-          "start": 1.741,
-          "end": 2.0
+          "start": 1.44,
+          "end": 1.681
         },
         {
           "text": "tech",
-          "start": 2.0,
-          "end": 2.152
+          "start": 1.681,
+          "end": 1.81
         },
         {
           "text": "facts",
-          "start": 2.161,
-          "end": 2.509
+          "start": 1.81,
+          "end": 2.147
         },
         {
           "text": "every",
-          "start": 2.625,
-          "end": 2.768
+          "start": 2.267,
+          "end": 2.388
         },
         {
           "text": "day.",
-          "start": 2.768,
-          "end": 3.036
+          "start": 2.388,
+          "end": 2.629
         }
       ]
     }

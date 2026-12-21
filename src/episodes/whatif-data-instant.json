@@ -1,61 +1,68 @@
 {
   "slug": "whatif-data-instant",
   "title": "What If All Data Moved Instantly?",
-  "topic": "The speed of light, fiber cables, and internet latency",
-  "episodeNumber": 20,
+  "topic": "Speed of light in fiber, satellite delay, and why instant data is impossible",
+  "episodeNumber": 206,
   "category": "whatIf",
-  "hookStyle": "comparison",
-  "hookType": "comparison",
-  "hookScore": 6.6,
+  "hookStyle": "what-if",
+  "hookType": "what-if",
+  "hookScore": 8.5,
   "experiment": "",
   "captionStyle": "lowerThird",
   "publishAt": "16:45",
   "accent": "#FF8A5B",
   "accent2": "#FFD34D",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+40%",
+  "rate": "+45%",
   "voiceStart": 0.06,
   "voiceTail": 0.1,
   "scenes": [
     {
       "id": "hook",
       "type": "cartoon",
-      "seconds": 9.16,
+      "seconds": 10.85,
       "art": "instant",
-      "variant": "globe",
-      "kicker": "WHAT IF...",
+      "variant": "hook",
+      "kicker": "WHAT IF",
       "headline": {
         "text": "ALL DATA MOVED INSTANTLY?",
         "highlight": "INSTANTLY",
-        "size": 104
+        "size": 100
       },
-      "voice": "Light in vacuum: 299,792 kilometres per second. In fiber: 200,000. What if all data moved instantly? Zero lag.",
+      "voice": "What if all data moved instantly? Zero lag. No waiting. Light in vacuum moves at 299,792 kilometres per second. In fiber, about 200,000. That gap matters.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 0.4,
-          "name": "pop"
+          "at": 0.5,
+          "name": "click"
         },
         {
-          "at": 3,
-          "name": "click"
+          "at": 3.4,
+          "name": "pop"
         }
-      ]
+      ],
+      "stat": {
+        "kicker": "LIGHT IN VACUUM",
+        "value": 299792,
+        "display": "299,792",
+        "label": "KM PER SECOND",
+        "note": "in fiber: about 200,000 km/s"
+      }
     },
     {
-      "id": "overkill-fiber",
+      "id": "b1",
       "type": "cartoon",
-      "seconds": 6.04,
+      "seconds": 5.91,
       "art": "instant",
-      "variant": "fiber",
-      "kicker": "OVERKILL MODE",
+      "variant": "b1",
+      "kicker": "LIGHT IN GLASS",
       "headline": {
-        "text": "LIGHT IN GLASS",
-        "highlight": "LIGHT",
-        "size": 104
+        "text": "200,000 KM/S",
+        "highlight": "200,000",
+        "size": 100
       },
       "voice": "Today, data rides light in glass fiber. Light moves at 200,000 kilometres per second. That is slower than vacuum.",
       "sfx": [
@@ -64,7 +71,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -74,16 +81,16 @@
       ]
     },
     {
-      "id": "overkill-sat",
+      "id": "b2",
       "type": "cartoon",
-      "seconds": 7.28,
+      "seconds": 6.68,
       "art": "instant",
-      "variant": "sat",
+      "variant": "b2",
       "kicker": "SATELLITE DELAY",
       "headline": {
         "text": "35,786 KM UP",
-        "highlight": "35,786 KM",
-        "size": 104
+        "highlight": "35,786",
+        "size": 100
       },
       "voice": "A geostationary satellite sits 35,786 kilometres up. The round trip takes about a quarter of a second.",
       "sfx": [
@@ -96,29 +103,22 @@
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
-      ],
-      "stat": {
-        "kicker": "GEOSTATIONARY ORBIT",
-        "value": 35786,
-        "display": "35,786 KM",
-        "label": "UP",
-        "note": "round trip: about 0.24 seconds"
-      }
+      ]
     },
     {
-      "id": "overkill-lag",
+      "id": "b3",
       "type": "cartoon",
-      "seconds": 6.43,
+      "seconds": 6.23,
       "art": "instant",
-      "variant": "lag",
+      "variant": "b3",
       "kicker": "LAG IS PHYSICS",
       "headline": {
         "text": "100 TO 250 MS",
         "highlight": "100 TO 250 MS",
-        "size": 104
+        "size": 100
       },
       "voice": "A video call across the world has about 100 to 250 milliseconds of delay. That is light speed, not bad Wi-Fi.",
       "sfx": [
@@ -127,7 +127,7 @@
           "name": "whoosh"
         },
         {
-          "at": 0.6,
+          "at": 0.5,
           "name": "click"
         },
         {
@@ -137,16 +137,16 @@
       ]
     },
     {
-      "id": "overkill-deadpan",
+      "id": "b4",
       "type": "cartoon",
-      "seconds": 7.3,
+      "seconds": 6.85,
       "art": "instant",
-      "variant": "deadpan",
+      "variant": "b4",
       "kicker": "AFTER ALL THAT",
       "headline": {
         "text": "EARTH IS SMALL",
-        "highlight": "SMALL",
-        "size": 104
+        "highlight": "EARTH IS SMALL",
+        "size": 100
       },
       "voice": "Earth's equator is 40,000 kilometres around. Light circles it in about 0.13 seconds. The speed limit is firm.",
       "sfx": [
@@ -155,22 +155,26 @@
           "name": "whoosh"
         },
         {
-          "at": 3,
+          "at": 0.5,
+          "name": "click"
+        },
+        {
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-light",
+      "id": "b5",
       "type": "cartoon",
-      "seconds": 7.3,
-      "art": "instant",
-      "variant": "light",
+      "seconds": 7.25,
+      "art": "megacomputer",
+      "variant": "b5",
       "kicker": "REAL SCIENCE",
       "headline": {
         "text": "299,792 KM PER SECOND",
         "highlight": "299,792",
-        "size": 104
+        "size": 100
       },
       "voice": "Light in vacuum moves at 299,792 kilometres per second. That is the cosmic speed limit. Nothing beats it.",
       "sfx": [
@@ -180,25 +184,25 @@
         },
         {
           "at": 0.5,
-          "name": "ding"
+          "name": "click"
         },
         {
           "at": 3.4,
-          "name": "click"
+          "name": "pop"
         }
       ]
     },
     {
-      "id": "real-fiber",
+      "id": "b6",
       "type": "cartoon",
-      "seconds": 8.52,
-      "art": "instant",
-      "variant": "fiber",
+      "seconds": 8.44,
+      "art": "megacomputer",
+      "variant": "b6",
       "kicker": "FIBER IS SLOWER",
       "headline": {
         "text": "ABOUT 200,000 KM/S",
         "highlight": "200,000",
-        "size": 104
+        "size": 100
       },
       "voice": "In fiber, light moves at about 200,000 kilometres per second. Sydney to New York is 16,000 kilometres. That is at least 80 milliseconds one way.",
       "sfx": [
@@ -207,53 +211,48 @@
           "name": "whoosh"
         },
         {
-          "at": 1,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
+          "at": 3.4,
           "name": "pop"
         }
       ]
     },
     {
-      "id": "real-physics",
+      "id": "deadpan",
       "type": "cartoon",
-      "seconds": 8.67,
-      "art": "instant",
-      "variant": "physics",
+      "seconds": 8.79,
+      "art": "megacomputer",
+      "variant": "deadpan",
       "kicker": "PHYSICS SAYS NO",
       "headline": {
         "text": "INSTANT IS IMPOSSIBLE",
         "highlight": "IMPOSSIBLE",
-        "size": 104
+        "size": 100
       },
-      "voice": "Physics says information cannot travel faster than light. Instant data would break cause and effect. Faster servers and closer data centers cut delay.",
+      "voice": "Physics says information cannot travel faster than light. Instant data would break cause and effect. Faster servers and closer data centers cut delay. Follow for more.",
       "sfx": [
         {
           "at": 0.02,
           "name": "whoosh"
         },
         {
-          "at": 1.2,
+          "at": 0.5,
           "name": "click"
         },
         {
-          "at": 3.6,
-          "name": "ding"
+          "at": 3.4,
+          "name": "pop"
         }
-      ],
-      "badges": [
-        "SPEED OF LIGHT",
-        "NO INSTANT",
-        "CUT LATENCY"
       ]
     },
     {
       "id": "endcard",
       "type": "endCard",
       "variant": "cartoon",
-      "seconds": 4.3,
+      "seconds": 4.0,
       "headline": "NEW TECH IDEA EVERY DAY",
       "cta": "FOLLOW",
       "handle": "@tylian.dev",

@@ -1,32 +1,56 @@
-# Tech in 60 — video engine (@tylian.dev)
+# In This Town — storytime video engine (@tylian.dev)
 
-Remotion (React + TypeScript) engine for Tylian's daily TikTok series **Tech in 60**.
-It turns a small JSON episode script into a full 1080×1920, 30 fps, **65 s** vertical video with:
+Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this town..."**:
+65 s viral storytime shorts with Roblox-style blocky 3D characters.
 
-- **Visual storytelling** — full-screen shots with slow Ken Burns moves, 3D camera tilts on AI images, push-in zooms toward a focus point (e.g. dive into a monitor screen and come out inside the pixel grid), code-drawn animated diagrams, **8-bit pixel-art scenes drawn in code**, a **2D cartoon character in a 3D room with a moving 3D camera**, bold kinetic headlines, callouts and number counters.
-- **Voice-over** — one consistent narrator (`en-US-AndrewMultilingualNeural`, rate `+8%`) generated with the free `edge-tts` package, one clip per scene, placed at the scene start.
-- **Captions** — three styles per episode: clean lower-third captions (default), big word-by-word **pop captions**, or none. All synced word by word to the voice (edge-tts word boundaries).
-- **Sound** — a subtle synthesized music bed (ducked under the voice), whooshes on zoom transitions, soft clicks/pops on text and diagram beats.
-- **Branding** — dark modern look, per-topic accent colours, `TECH IN 60` tag, progress line, end card with `TECH IN 60`, `@tylian.dev` and a pulsing follow button.
-- **Three content lanes** — `exaggerated` (absurd claim, deadpan escalation, then the real facts), `whatIf` (real consequences of a tech what-if), `explainer` (how a thing works).
+> **Niche change (2026-12-22):** the old **Tech in 60** tech-fact format is retired.
+> Old episodes, docs and releases (for example `batch-2026-12-22`) stay untouched as an archive.
+> The sections below "Quick start" describe the legacy engine pieces that still compile in this repo.
 
-Demo episode: **"How pixels make a screen"** → [`pixels-demo.mp4`](pixels-demo.mp4) (60.0 s, kept as the first demo). All episodes from 2026-12-18 are **65.0 s**.
+## What the new format is
 
-Daily batch 2026-12-18 (11 episodes, 65 s): see [`src/episodes/batch.json`](src/episodes/batch.json) and the **batch-2026-12-18** GitHub release.
+- **Story engine** (the viral format): the first line in the first 2 s is *"In this town, [one absurd rule]..."*
+  over one high-contrast 3D image. Then 3–5 escalating beats, each voice line under 12 words, a twist,
+  and a cliffhanger labelled **PART 1** (made-up story) with **"Comment PART 2 if you want the rest"**.
+- **3D look:** code-drawn 3D-projected scenes (`src/engine/story3d/`) with blocky Roblox-style avatars
+  (red hoodie + blue jeans hero), bobble heads, simple cartoon faces and hair, readable poses and walks,
+  cinematic lighting (coloured glow, rim light, fog, soft shadows, particles) and no 2D flat-vector look.
+- **Camera:** smooth push-ins, orbits, snaps, low angles and the knock-under-the-floor POV; hard cuts every
+  1.5–2.5 s (each shot can carry a second hard cut `cam2`).
+- **Output:** 1080x1920, 30 fps, H.264 + AAC, 65.00 s, voice (`en-US-AndrewMultilingualNeural`, rate `+32%`)
+  plus synthesized SFX; **no music**.
+- **Captions:** big word-timed captions in the lower safe zone (Inter Black, 54 px, key word filled).
+- **Original stories:** every story is made up for @tylian.dev and is not copied from another creator.
 
-| # | slug | category | experiment |
+## Current batch — `batch-2026-12-22-v2` (5 standalone Part 1 stories)
+
+| # | Slug | Absurd rule | Release assets |
 | --- | --- | --- | --- |
-| 1 | `exag-cheap-charger` | exaggerated | YES — POV hook |
-| 2 | `exag-nuclear-earbuds` | exaggerated | YES — 8-bit pixel-art visual style |
-| 3 | `exag-lightning-phone` | exaggerated | baseline |
-| 4 | `exag-combine-lawn` | exaggerated | baseline |
-| 5 | `exag-liquid-nitrogen-soda` | exaggerated | baseline |
-| 6 | `exag-hurricane-hands` | exaggerated | baseline |
-| 7 | `whatif-internet-day` | whatIf | baseline |
-| 8 | `whatif-no-battery-phone` | whatIf | YES — big word-by-word pop captions |
-| 9 | `whatif-computers-never-existed` | whatIf | baseline |
-| 10 | `explainer-wifi-radio` | explainer | baseline |
-| 11 | `explainer-touchscreen` | explainer | YES — 2D cartoon character in a 3D room |
+| 1 | `story-elevator-remembers` | The elevator only stops for people someone still remembers. | `story-elevator-remembers.mp4`, `story-elevator-remembers-contact-sheet.jpg` |
+| 2 | `story-door-future` | Your front door picks your future job on your sixteenth birthday. | `story-door-future.mp4`, `story-door-future-contact-sheet.jpg` |
+| 3 | `story-forbidden-red` | Red is forbidden. The Wardens take your house if you wear it. | `story-forbidden-red.mp4`, `story-forbidden-red-contact-sheet.jpg` |
+| 4 | `story-pick-your-shadow` | At thirteen you pick your shadow from the Shadow Hall behind the school. | `story-pick-your-shadow.mp4`, `story-pick-your-shadow-contact-sheet.jpg` |
+| 5 | `story-bell-chooses` | Every winter the great bell rings once; whoever holds the rope gets everything. | `story-bell-chooses.mp4`, `story-bell-chooses-contact-sheet.jpg` |
+
+- **Format bible + style reference:** [`docs/in-this-town-format.md`](docs/in-this-town-format.md)
+- **All 5 scripts, shot lists, shot summaries and 3 alternate hooks per episode:** [`docs/stories-2026-12-22-v2.md`](docs/stories-2026-12-22-v2.md)
+- **Daily plan for the new niche:** [`docs/weekly-plan.md`](docs/weekly-plan.md) (generated by `node scripts/weekly-plan.mjs`)
+- **Style reference:** Instagram reel `DhDT_0HMyEp` by `@laultimaluzz` (La Ultima Luz) — recorded in
+  `docs/in-this-town-format.md`. The thumbnail Tylian saved as `techin60/refs/laultimaluzz_thumb.jpg` was not
+  present in this workspace, so the look was built from Tylian's written description.
+
+### Story pipeline
+
+```bash
+node out/build_stories.mjs          # local generator: writes the 5 story JSONs + src/episodes/batch.json
+python3 scripts/tts.py <slug>       # voice-over + word timings (edge-tts)
+python3 scripts/alloc_story.py      # fits each story to 65.00 s, 4.2 s end lockup
+node scripts/sanity.mjs <slugs>     # caption + safe-zone visual sanity check
+node scripts/render.mjs <slug> out/<slug>.mp4
+```
+
+Story episodes live in `src/episodes/story-*.json` with `"niche": "in-this-town"`. Their scenes use the
+`"story3d"` scene type (`src/engine/story3d/Story3DScene.tsx`), which draws the whole frame in code.
 
 ---
 
