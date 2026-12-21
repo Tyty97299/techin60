@@ -198,7 +198,7 @@ Second pass for @tylian.dev: **4 new standalone Part 1 stories**, one new absurd
 17. "I crawled under the bed and held my breath." — *Low floor-level angle: the hero drops and crawls under her bed; cut to her scared face near the floor.*
 18. "The door opened. Wet footsteps crossed my room." — *Flash: the door swings wide and boots step into the room, crossing the floor toward the bed; whip cut to the doorway.*
 19. "A pair of shoes stopped before my face." — *Floor-level POV from under the bed: two shoes stop in front of the hero's wide eyes; cut up to the standing figure.*
-20. "They were mine. Muddy, from tomorrow's rain." — *TWIST: flash and shake as the shoes tilt into the light; cut to a tight snap on the shoes and the sly figure above.*
+20. "They were mine. Muddy, from tomorrow's rain." — *TWIST: flash and shake as the shoes tilt into the light; cut to a tight snap on the hero's shocked face with Sam's sly grin behind her.*
 21. "The girl on the phone whispered, 'That's you.'" — *Low shot under the bed: the hero clutches the glowing phone while the figure stands over her; cut to the phone.*
 22. "'Ten hours from now. Run before you become it.'" — *The figure above points down at the hero; she presses the phone to her ear; cut to her terrified face.*
 23. "Then my phone rang again. Screen: 'Calling from today.'" — *Flash: the phone lights up again in her hand as the figure waves; cut to a tight snap on the glowing phone.*
