@@ -93,13 +93,20 @@ for slug in slugs:
     room = [i for i in range(len(secs)) if secs[i] + diff <= CAP_HARD + 0.02]
     target_i = room[-1] if room else len(secs) - 1
     secs[target_i] = round(secs[target_i] + diff, 2)
+    # The engine converts every scene with round(seconds * 30). Nudge the last body
+    # shot by a few frames so the composition is exactly 1950 frames = 65.00 s.
+    fr = [round(v * 30) for v in secs] + [round(end_sec * 30)]
+    diff_frames = 1950 - sum(fr)
+    if diff_frames:
+        secs[-1] = round(secs[-1] + diff_frames / 30.0, 4)
     end["seconds"] = end_sec
     for s, sec in zip(body, secs):
         s["seconds"] = sec
     total = sum(s["seconds"] for s in ep["scenes"])
+    frames = sum(round(s["seconds"] * 30) for s in ep["scenes"])
     ep_p.write_text(json.dumps(ep, indent=2) + "\n")
     mins = min(s["seconds"] - need[s["id"]] for s in body)
     lens = [s["seconds"] for s in ep["scenes"]]
-    print(f"{slug}: sum={total:.2f}s end={end_sec}s slack_min={mins:+.2f}s shots={len(body)} speech={s_need:.2f}s max={max(secs)}s")
+    print(f"{slug}: sum={total:.3f}s frames={frames} ({frames/30:.2f}s) end={end_sec}s slack_min={mins:+.2f}s shots={len(body)} speech={s_need:.2f}s max={max(secs)}s")
     print(f"  lengths={lens}")
 sys.exit(1 if bad else 0)

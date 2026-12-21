@@ -27,7 +27,7 @@ Second pass for @tylian.dev: **4 new standalone Part 1 stories**, one new absurd
 - **Chosen hook (scene 1):** "In this town, your reflection walks at midnight." — score **9.0/10**, 8 words
 - **Caption line:** If your mirror waved at midnight, would you wave back?
 - **Hashtags (8):** #inthistown #mirrorstory #midnighttale #storytime #part1 #scarystories #glitchstory #creepy
-- **Runtime:** 65.00 s · 24 shots · 186 words · accent `#4FE3FF` / `#B18CFF`
+- **Runtime:** 64.97 s · 24 shots · 186 words · accent `#4FE3FF` / `#B18CFF`
 - **Shot summary:** 24 shots in the cyan mirror hall + bedroom: covered mirror, handprints on the glass, the midnight swap, the copy living her life, a crawl space behind the frame, three plates, glass hands and a waved "My turn."
 
 **Hook scoring:**
@@ -166,7 +166,7 @@ Second pass for @tylian.dev: **4 new standalone Part 1 stories**, one new absurd
 - **Chosen hook (scene 1):** "In this town, last calls come from tomorrow." — score **9.1/10**, 8 words
 - **Caption line:** Your phone rings at midnight. Do you pick up?
 - **Hashtags (8):** #inthistown #midnightcall #phonestory #storytime #part1 #scarystories #timeloop #twistending
-- **Runtime:** 65.00 s · 24 shots · 186 words · accent `#7BE0FF` / `#FFB347`
+- **Runtime:** 64.97 s · 24 shots · 186 words · accent `#7BE0FF` / `#FFB347`
 - **Shot summary:** 24 shots in the bedroom: the phone glowing "Calling from tomorrow", Sam's warning, three knocks, crawling under the bed, muddy shoes that are mine, and the phone ringing again: "Calling from today."
 
 **Hook scoring:**
