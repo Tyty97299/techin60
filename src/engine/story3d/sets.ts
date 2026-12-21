@@ -46,6 +46,9 @@ export const LOOKS: Record<string, LookDef> = {
   redcoat: {skin: '#F4D0B4', hair: '#1B1418', top: '#E3263C', trim: '#FF7A88', pants: '#2A1B22', shoe: '#E3263C', longHair: true, coat: true},
   pale: {skin: '#E8DCE8', hair: '#15121C', top: '#EEF0F8', trim: '#FFFFFF', pants: '#DDE2EF', shoe: '#DDE2EF', longHair: true, coat: true},
   june: {skin: '#F1C6A4', hair: '#6A3B24', top: '#D9A441', trim: '#FFD36A', pants: '#3A2F2A', shoe: '#241B18', longHair: true, coat: true},
+  leo: {skin: '#C98E62', hair: '#3A2A1D', top: '#F28C28', trim: '#FFC15E', pants: '#2B2E3F', shoe: '#F2F2F7', hood: true},
+  mia: {skin: '#F1C3A0', hair: '#5A3424', top: '#4FC3A1', trim: '#8BE0C8', pants: '#2B3046', shoe: '#F1F2F8', longHair: true},
+  conductor: {skin: '#D8AF8B', hair: '#2A2420', top: '#1F2A4A', trim: '#E8C36A', pants: '#161C2E', shoe: '#0E1220', cap: true, coat: true},
 };
 
 const defaultFace = (pose: StoryPose): StoryFace => {
@@ -54,7 +57,7 @@ const defaultFace = (pose: StoryPose): StoryFace => {
       return 'shock';
     case 'scared':
     case 'crouch':
-      return 'scared';
+      return 'fear';
     case 'point':
       return 'sly';
     case 'press':
@@ -66,7 +69,14 @@ const defaultFace = (pose: StoryPose): StoryFace => {
   }
 };
 
-type ArmAngles = {rx: number; rz: number};
+type ArmAngles = {rx: number; rz: number; bend: number};
+
+/** Local arm-chain vector: rotate [0,-len,0] by rotZ (side raise) then rotX (forward swing). */
+const armVec = (len: number, rx: number, rz: number): V3 => [
+  len * Math.sin(rz),
+  -len * Math.cos(rz) * Math.cos(rx),
+  -len * Math.cos(rz) * Math.sin(rx),
+];
 
 export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: number, palette: Palette) => {
   const look = LOOKS[def.look] ?? LOOKS.hero;
@@ -77,83 +87,98 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
   const moveK = pose === 'run' ? easeOut(prog) : prog;
   let x = hasFrom ? mixN(from![0], def.x, moveK) : def.x;
   const z = hasFrom ? mixN(from![1], def.z, moveK) : def.z;
-  const yaw = ((def.rot ?? 0) * Math.PI) / 180;
+  const baseY = def.y ?? 0;
+  const expr: StoryFace = def.face ?? defaultFace(pose);
+  const seed = def.x * 3.1 + def.z * 1.7 + (def.rot ?? 0) * 0.013;
+  const idle = Math.sin(t * 2.15 + seed);
+  const yaw = ((def.rot ?? 0) * Math.PI) / 180 + Math.sin(t * 0.8 + seed) * 0.03;
   const s = def.scale ?? 1;
   const cy = Math.cos(yaw);
   const sy = Math.sin(yaw);
-  const ph = t * (pose === 'run' ? 12.5 : 8.5) + def.x * 1.7 + def.z;
+  const ph = t * (pose === 'run' ? 12.5 : 8.8) + def.x * 1.7 + def.z;
 
-  let armL: ArmAngles = {rx: 0.06, rz: -0.15};
-  let armR: ArmAngles = {rx: 0.06, rz: 0.15};
+  // Idle life: breathing chest, soft arm sway. Every pose adds to these defaults.
+  let armL: ArmAngles = {rx: 0.05 + idle * 0.035, rz: -0.12, bend: -0.28 + idle * 0.06};
+  let armR: ArmAngles = {rx: 0.05 + idle * 0.035, rz: 0.12, bend: -0.28 + idle * 0.06};
   let legL = 0;
   let legR = 0;
   let lift = 0;
-  let bob = Math.sin(t * 2.1 + def.x * 2.3) * 0.012;
+  let bob = Math.sin(t * 2.15 + seed) * 0.014;
   let squash = 1;
+  let shiver = 0;
 
   switch (pose) {
     case 'walk':
-      legL = Math.sin(ph) * 0.5;
+      legL = Math.sin(ph) * 0.56;
       legR = -legL;
-      armL = {rx: Math.sin(ph) * 0.42 + 0.05, rz: -0.14};
-      armR = {rx: -Math.sin(ph) * 0.42 + 0.05, rz: 0.14};
-      bob = Math.abs(Math.sin(ph)) * 0.045;
+      // Opposite arm swings forward with the leading leg, elbow bends on the forward swing.
+      armL = {rx: Math.sin(ph) * 0.66 + 0.04, rz: -0.12, bend: -0.5 - Math.max(0, Math.sin(ph)) * 0.3};
+      armR = {rx: -Math.sin(ph) * 0.66 + 0.04, rz: 0.12, bend: -0.5 - Math.max(0, -Math.sin(ph)) * 0.3};
+      bob = Math.abs(Math.sin(ph)) * 0.052;
+      squash = 1 + Math.sin(ph * 2) * 0.014;
       break;
     case 'run':
-      legL = Math.sin(ph) * 0.85;
+      legL = Math.sin(ph) * 0.88;
       legR = -legL;
-      armL = {rx: -0.55 + Math.sin(ph) * 0.5, rz: -0.2};
-      armR = {rx: -0.55 - Math.sin(ph) * 0.5, rz: 0.2};
-      bob = Math.abs(Math.sin(ph)) * 0.085;
+      armL = {rx: -0.5 + Math.sin(ph) * 0.55, rz: -0.18, bend: -1.15};
+      armR = {rx: -0.5 - Math.sin(ph) * 0.55, rz: 0.18, bend: -1.15};
+      bob = Math.abs(Math.sin(ph)) * 0.09;
       break;
     case 'point':
-      armR = {rx: -1.38, rz: 0.2};
-      armL = {rx: 0.08, rz: -0.18};
+      armR = {rx: -1.34 + Math.sin(t * 4.2) * 0.03, rz: 0.1, bend: -0.06};
+      armL = {rx: 0.07 + idle * 0.03, rz: -0.16, bend: -0.4};
       break;
     case 'shock':
-      armL = {rx: -0.25, rz: -2.32 - Math.sin(t * 10) * 0.08};
-      armR = {rx: -0.25, rz: 2.32 + Math.sin(t * 10) * 0.08};
+      armL = {rx: -0.32, rz: -2.12 - Math.sin(t * 10) * 0.09, bend: -0.62 + Math.sin(t * 10) * 0.1};
+      armR = {rx: -0.32, rz: 2.12 + Math.sin(t * 10) * 0.09, bend: -0.62 + Math.sin(t * 10) * 0.1};
       lift = Math.abs(Math.sin(t * 9)) * 0.1;
       break;
     case 'cheer':
-      armL = {rx: -0.2, rz: -2.5};
-      armR = {rx: -0.2, rz: 2.5};
-      lift = Math.abs(Math.sin(t * 7)) * 0.12;
+      armL = {rx: -0.22, rz: -2.42, bend: -0.5 + Math.sin(t * 9 + seed) * 0.18};
+      armR = {rx: -0.22, rz: 2.42, bend: -0.5 + Math.sin(t * 9 + seed) * 0.18};
+      lift = Math.abs(Math.sin(t * 7 + seed)) * 0.12;
       break;
     case 'scared':
-      armL = {rx: -0.95, rz: -0.36};
-      armR = {rx: -0.95, rz: 0.36};
-      bob += Math.sin(t * 38) * 0.007;
-      x += Math.sin(t * 43) * 0.014;
+      armL = {rx: -0.5, rz: -0.2, bend: -2.0 + Math.sin(t * 26) * 0.05};
+      armR = {rx: -0.5, rz: 0.2, bend: -2.0 + Math.sin(t * 26) * 0.05};
+      bob += Math.sin(t * 36) * 0.007;
+      shiver = Math.sin(t * 42 + seed) * 0.016;
       squash = 0.95;
       break;
     case 'press':
-      armR = {rx: -1.46, rz: 0.04 + Math.max(0, Math.sin(t * 11)) * 0.06};
-      armL = {rx: 0.08, rz: -0.16};
+      armR = {rx: -1.38, rz: 0.05, bend: -0.42 + Math.max(0, Math.sin(t * 9.5)) * 0.26};
+      armL = {rx: 0.08 + idle * 0.03, rz: -0.16, bend: -0.3};
       break;
     case 'wave':
-      armR = {rx: -0.12, rz: 2.42 + Math.sin(t * 8.5) * 0.3};
-      armL = {rx: 0.08, rz: -0.16};
+      armR = {rx: -0.1, rz: 2.28 + Math.sin(t * 8.5 + seed) * 0.26, bend: -0.5 + Math.sin(t * 8.5 + seed) * 0.22};
+      armL = {rx: 0.08 + idle * 0.03, rz: -0.16, bend: -0.3};
       break;
     case 'shrug':
-      armL = {rx: -0.3, rz: -1.18};
-      armR = {rx: -0.3, rz: 1.18};
+      armL = {rx: -0.32, rz: -1.02, bend: -1.38};
+      armR = {rx: -0.32, rz: 1.02, bend: -1.38};
+      break;
+    case 'sit':
+      squash = 0.72;
+      armL = {rx: -0.42 + idle * 0.04, rz: -0.18, bend: -0.95};
+      armR = {rx: -0.42 + idle * 0.04, rz: 0.18, bend: -0.95};
+      legL = -0.95;
+      legR = -0.95;
       break;
     case 'crouch':
       squash = 0.7;
-      armL = {rx: -0.55, rz: -0.3};
-      armR = {rx: -0.55, rz: 0.3};
+      armL = {rx: -0.62, rz: -0.34, bend: -1.0};
+      armR = {rx: -0.62, rz: 0.34, bend: -1.0};
       break;
     default:
       break;
   }
 
   // Floor shadow blob (soft radial gradient). The shadowless girl gets none.
-  if (def.look !== 'pale') ctx.shadow(x, z, 0.86 * s, 0.3 * s, 0.5);
+  if (def.look !== 'pale') ctx.shadow(x + shiver, z, 0.86 * s, 0.3 * s, 0.5);
 
   const L2W = (lx: number, ly: number, lz: number): V3 => {
-    const yy = (ly * squash + bob + lift) * s;
-    return [x + (lx * cy + lz * sy) * s, yy, z + (-lx * sy + lz * cy) * s];
+    const yy = (ly * squash + bob + lift) * s + baseY;
+    return [x + shiver + (lx * cy + lz * sy) * s, yy, z + (-lx * sy + lz * cy) * s];
   };
   const cbox = (
     lx: number,
@@ -163,7 +188,7 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
     h: number,
     d: number,
     color: string,
-    opts: {rotX?: number; rotZ?: number; emissive?: boolean; pivot?: V3; stroke?: string | null; sw?: number} = {},
+    opts: {rotX?: number; rotZ?: number; emissive?: boolean; pivot?: V3; stroke?: string | null; sw?: number; level?: number} = {},
   ) => {
     const c = L2W(lx, ly, lz);
     ctx.box({
@@ -171,7 +196,7 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
       y: c[1],
       z: c[2],
       w: w * s,
-      h: h * s * (opts.pivot ? 1 : squash),
+      h: h * s * (opts.pivot || opts.level !== undefined ? 1 : squash),
       d: d * s,
       color,
       rotX: opts.rotX ?? 0,
@@ -200,7 +225,8 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
   leg(1, legR);
 
   // ---- torso ----
-  cbox(0, 1.31, 0, 0.84, 0.9, 0.46, look.top);
+  const chestY = 1.31 + Math.sin(t * 2.15 + seed) * 0.008;
+  cbox(0, chestY, 0, 0.84, 0.9, 0.46, look.top);
   if (look.coat) {
     cbox(0, 0.74, 0, 0.94, 0.56, 0.52, look.top, {stroke: 'rgba(6,10,22,0.45)'});
     cbox(0, 0.74, 0.27, 0.08, 0.54, 0.04, look.trim ?? look.top);
@@ -213,40 +239,76 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
   }
   cbox(0, 1.32, 0.245, 0.07, 0.74, 0.04, look.trim ?? look.top);
 
-  // ---- neck + bobble head ----
-  cbox(0, 1.8, 0, 0.26, 0.12, 0.26, look.skin);
-  cbox(0, 2.12, 0, 0.66, 0.62, 0.62, look.skin);
-  // hair cap + fringe + sideburns + back of the head (so back views read as hair)
-  cbox(0, 2.42, -0.02, 0.71, 0.2, 0.69, look.hair);
-  cbox(0, 2.35, 0.28, 0.71, 0.15, 0.13, look.hair);
-  cbox(-0.34, 2.2, -0.04, 0.07, 0.3, 0.52, look.hair);
-  cbox(0.34, 2.2, -0.04, 0.07, 0.3, 0.52, look.hair);
-  cbox(0, 2.18, -0.3, 0.68, 0.46, 0.1, look.hair);
+  // ---- neck + bobble head (turns a little and tilts with the expression) ----
+  const neckW = L2W(0, 1.86, 0);
+  const exprTilt = expr === 'sad' ? 0.13 : expr === 'sly' ? -0.1 : expr === 'angry' ? -0.05 : expr === 'shock' || expr === 'fear' || expr === 'scared' ? 0.05 : 0;
+  const headYaw = Math.sin(t * 1.05 + seed * 0.7) * 0.17 + (expr === 'sly' ? -0.1 : expr === 'sad' ? 0.08 : 0);
+  const headTilt = exprTilt + Math.sin(t * 1.6 + seed) * 0.035;
+  const hbox = (lx: number, ly: number, lz: number, w: number, h: number, d: number, color: string, opts: {rotX?: number; rotZ?: number; emissive?: boolean} = {}) => {
+    const c = L2W(lx, ly, lz);
+    ctx.box({
+      x: c[0],
+      y: c[1],
+      z: c[2],
+      w: w * s,
+      h: h * s,
+      d: d * s,
+      color,
+      rotX: opts.rotX ?? 0,
+      rotY: yaw + headYaw,
+      rotZ: headTilt + (opts.rotZ ?? 0),
+      pivot: neckW,
+      emissive: opts.emissive,
+      level: 0,
+    });
+  };
+  hbox(0, 1.8, 0, 0.26, 0.12, 0.26, look.skin);
+  hbox(0, 2.12, 0, 0.66, 0.62, 0.62, look.skin);
+  // hair cap + fringe + sideburns + back of the head
+  hbox(0, 2.42, -0.02, 0.71, 0.2, 0.69, look.hair);
+  hbox(0, 2.35, 0.28, 0.71, 0.15, 0.13, look.hair);
+  hbox(-0.34, 2.2, -0.04, 0.07, 0.3, 0.52, look.hair);
+  hbox(0.34, 2.2, -0.04, 0.07, 0.3, 0.52, look.hair);
+  hbox(0, 2.18, -0.3, 0.68, 0.46, 0.1, look.hair);
   if (look.longHair) {
-    cbox(0, 1.92, -0.37, 0.72, 0.92, 0.18, look.hair);
-    cbox(-0.37, 1.95, 0.0, 0.1, 0.64, 0.36, look.hair);
-    cbox(0.37, 1.95, 0.0, 0.1, 0.64, 0.36, look.hair);
+    hbox(0, 1.92, -0.37, 0.72, 0.92, 0.18, look.hair);
+    hbox(-0.37, 1.95, 0.0, 0.1, 0.64, 0.36, look.hair);
+    hbox(0.37, 1.95, 0.0, 0.1, 0.64, 0.36, look.hair);
   }
   if (look.bun) {
-    cbox(0, 2.6, -0.14, 0.3, 0.25, 0.3, look.hair);
+    hbox(0, 2.6, -0.14, 0.3, 0.25, 0.3, look.hair);
   }
   if (look.cap) {
-    cbox(0, 2.5, -0.01, 0.73, 0.17, 0.71, look.trim ?? look.top);
-    cbox(0, 2.4, 0.4, 0.62, 0.07, 0.28, look.trim ?? look.top);
+    hbox(0, 2.5, -0.01, 0.73, 0.17, 0.71, look.trim ?? look.top);
+    hbox(0, 2.4, 0.4, 0.62, 0.07, 0.28, look.trim ?? look.top);
   }
 
-  // ---- arms ----
-  const armDir = (a: ArmAngles): V3 => [Math.sin(a.rz), -Math.cos(a.rz) * Math.cos(a.rx), -Math.cos(a.rz) * Math.sin(a.rx)];
-  const shoulderY = 1.66;
+  // ---- arms: shoulder joint + upper arm + elbow joint + forearm + blocky hand with thumb ----
+  const shoulderY = 1.64;
+  const UP = 0.43;
+  const FORE = 0.4;
   const arm = (side: -1 | 1, a: ArmAngles): V3 => {
-    const sh: V3 = [side * 0.55, shoulderY, 0];
-    const dir = armDir(a);
-    cbox(sh[0] + dir[0] * 0.42, sh[1] + dir[1] * 0.42, sh[2] + dir[2] * 0.42, 0.27, 0.84, 0.29, look.top, {rotX: a.rx, rotZ: a.rz});
-    const hx = sh[0] + dir[0] * 0.9;
-    const hy = sh[1] + dir[1] * 0.9;
-    const hz = sh[2] + dir[2] * 0.9;
-    cbox(hx, hy, hz, 0.25, 0.25, 0.25, look.skin, {rotX: a.rx, rotZ: a.rz});
-    return L2W(hx, hy + 0.02, hz);
+    const sh: V3 = [side * 0.53, shoulderY, 0];
+    const u = armVec(UP, a.rx, a.rz);
+    const f = armVec(FORE, a.rx + a.bend, a.rz);
+    const hv = armVec(0.2, a.rx + a.bend, a.rz);
+    const elbow: V3 = [sh[0] + u[0], sh[1] + u[1], sh[2] + u[2]];
+    const wrist: V3 = [elbow[0] + f[0], elbow[1] + f[1], elbow[2] + f[2]];
+    const handP: V3 = [wrist[0] + hv[0] * 0.55, wrist[1] + hv[1] * 0.55, wrist[2] + hv[2] * 0.55];
+    // shoulder ball
+    cbox(sh[0], sh[1], sh[2], 0.3, 0.3, 0.32, look.trim ?? look.top, {rotX: a.rx, rotZ: a.rz});
+    // upper arm sleeve
+    cbox(sh[0] + u[0] / 2, sh[1] + u[1] / 2, sh[2] + u[2] / 2, 0.27, UP + 0.08, 0.29, look.top, {rotX: a.rx, rotZ: a.rz});
+    // elbow joint
+    cbox(elbow[0], elbow[1], elbow[2], 0.265, 0.2, 0.285, look.trim ?? look.top, {rotX: a.rx + a.bend * 0.5, rotZ: a.rz});
+    // forearm sleeve
+    cbox(elbow[0] + f[0] / 2, elbow[1] + f[1] / 2, elbow[2] + f[2] / 2, 0.25, FORE + 0.04, 0.27, look.top, {rotX: a.rx + a.bend, rotZ: a.rz});
+    // wrist cuff
+    cbox(wrist[0] - f[0] * 0.08, wrist[1] - f[1] * 0.08, wrist[2] - f[2] * 0.08, 0.265, 0.1, 0.285, look.trim ?? look.top, {rotX: a.rx + a.bend, rotZ: a.rz});
+    // blocky hand + thumb
+    cbox(handP[0], handP[1], handP[2], 0.27, 0.27, 0.28, look.skin, {rotX: a.rx + a.bend, rotZ: a.rz});
+    cbox(handP[0] - side * 0.12, handP[1] + 0.03, handP[2] + 0.1, 0.11, 0.15, 0.13, look.skin, {rotX: a.rx + a.bend, rotZ: a.rz});
+    return L2W(handP[0], handP[1] + 0.03, handP[2]);
   };
   const handL = arm(-1, armL);
   const handR = arm(1, armR);
@@ -254,40 +316,59 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
   // ---- held prop in the right hand ----
   const hold = def.hold ?? 'none';
   if (hold === 'key') {
-    ctx.box({x: handR[0], y: handR[1] - 0.16, z: handR[2] + 0.1, w: 0.1, h: 0.38, d: 0.1, color: palette.accent, emissive: true});
-    ctx.box({x: handR[0] - 0.08, y: handR[1] - 0.34, z: handR[2] + 0.1, w: 0.2, h: 0.08, d: 0.1, color: palette.accent, emissive: true});
-    ctx.glowAt([handR[0], handR[1] - 0.2, handR[2] + 0.15], palette.accent, 0.75, 0.55);
+    ctx.box({x: handR[0], y: handR[1] - 0.2, z: handR[2] + 0.1, w: 0.1, h: 0.4, d: 0.1, color: palette.accent, emissive: true});
+    ctx.box({x: handR[0] - 0.09, y: handR[1] - 0.38, z: handR[2] + 0.1, w: 0.22, h: 0.08, d: 0.1, color: palette.accent, emissive: true});
+    ctx.box({x: handR[0] + 0.09, y: handR[1] - 0.33, z: handR[2] + 0.1, w: 0.1, h: 0.07, d: 0.1, color: palette.accent, emissive: true});
+    ctx.box({x: handR[0], y: handR[1] + 0.04, z: handR[2] + 0.1, w: 0.17, h: 0.17, d: 0.07, color: palette.accent, emissive: true});
+    ctx.glowAt([handR[0], handR[1] - 0.2, handR[2] + 0.15], palette.accent, 0.8, 0.55);
   } else if (hold === 'suitcase') {
-    ctx.box({x: x + 0.82 * s, y: 0.34 * s, z: z + 0.08, w: 0.68 * s, h: 0.5 * s, d: 0.32 * s, color: '#7A4E2E'});
-    ctx.box({x: x + 0.82 * s, y: 0.62 * s, z: z + 0.08, w: 0.26 * s, h: 0.1 * s, d: 0.1 * s, color: '#C7A46A'});
-    ctx.box({x: x + 0.82 * s, y: 0.34 * s, z: z + 0.25, w: 0.72 * s, h: 0.08 * s, d: 0.04, color: '#C7A46A'});
+    const sx = handR[0];
+    const szz = handR[2] + 0.06;
+    const by = Math.max(0.3, handR[1] - 0.46);
+    ctx.box({x: sx, y: by, z: szz, w: 0.66 * s, h: 0.5 * s, d: 0.3 * s, color: '#7A4E2E'});
+    ctx.box({x: sx, y: by, z: szz + 0.16 * s, w: 0.68 * s, h: 0.09 * s, d: 0.04, color: '#C7A46A'});
+    ctx.box({x: sx - 0.16, y: by + 0.31 * s, z: szz, w: 0.06, h: 0.16 * s, d: 0.06, color: '#C7A46A'});
+    ctx.box({x: sx + 0.16, y: by + 0.31 * s, z: szz, w: 0.06, h: 0.16 * s, d: 0.06, color: '#C7A46A'});
   } else if (hold === 'brush') {
-    ctx.box({x: handR[0], y: handR[1] + 0.1, z: handR[2] + 0.06, w: 0.08, h: 0.62, d: 0.08, color: '#E8E2D4', rotZ: 0.4});
-    ctx.box({x: handR[0] - 0.2, y: handR[1] + 0.4, z: handR[2] + 0.06, w: 0.24, h: 0.24, d: 0.12, color: palette.accent, emissive: true});
-    ctx.glowAt([handR[0] - 0.2, handR[1] + 0.4, handR[2] + 0.1], palette.accent, 0.5, 0.5);
+    ctx.box({x: handR[0], y: handR[1] + 0.12, z: handR[2] + 0.06, w: 0.08, h: 0.62, d: 0.08, color: '#E8E2D4', rotZ: 0.4});
+    ctx.box({x: handR[0] - 0.2, y: handR[1] + 0.42, z: handR[2] + 0.06, w: 0.24, h: 0.24, d: 0.12, color: palette.accent, emissive: true});
+    ctx.glowAt([handR[0] - 0.2, handR[1] + 0.42, handR[2] + 0.1], palette.accent, 0.5, 0.5);
   } else if (hold === 'candle') {
-    ctx.box({x: handR[0], y: handR[1] + 0.16, z: handR[2] + 0.05, w: 0.14, h: 0.34, d: 0.14, color: '#F2ECDD'});
-    ctx.box({x: handR[0], y: handR[1] + 0.42, z: handR[2] + 0.05, w: 0.1, h: 0.2, d: 0.1, color: '#FFD37A', emissive: true});
-    ctx.glowAt([handR[0], handR[1] + 0.44, handR[2] + 0.1], '#FFC65C', 0.9, 0.75);
+    ctx.box({x: handR[0], y: handR[1] + 0.18, z: handR[2] + 0.05, w: 0.14, h: 0.34, d: 0.14, color: '#F2ECDD'});
+    const fl = 0.85 + 0.15 * Math.sin(t * 19 + seed);
+    ctx.box({x: handR[0], y: handR[1] + 0.44, z: handR[2] + 0.05, w: 0.1 * fl, h: 0.2 * fl, d: 0.1, color: '#FFD37A', emissive: true});
+    ctx.glowAt([handR[0], handR[1] + 0.46, handR[2] + 0.1], '#FFC65C', 0.9 * fl, 0.75);
   } else if (hold === 'photo') {
-    ctx.box({x: handR[0], y: handR[1] + 0.14, z: handR[2] + 0.06, w: 0.42, h: 0.52, d: 0.05, color: '#F4F1E8', emissive: true});
+    ctx.box({x: handR[0], y: handR[1] + 0.16, z: handR[2] + 0.06, w: 0.42, h: 0.52, d: 0.05, color: '#F4F1E8', emissive: true});
+    ctx.box({x: handR[0], y: handR[1] + 0.2, z: handR[2] + 0.09, w: 0.28, h: 0.28, d: 0.03, color: '#8C7A6A'});
   } else if (hold === 'phone') {
-    ctx.box({x: handR[0], y: handR[1] + 0.1, z: handR[2] + 0.08, w: 0.22, h: 0.42, d: 0.07, color: '#0E1424', emissive: false});
-    ctx.box({x: handR[0], y: handR[1] + 0.1, z: handR[2] + 0.12, w: 0.17, h: 0.35, d: 0.03, color: palette.accent2, emissive: true});
-    ctx.glowAt([handR[0], handR[1] + 0.1, handR[2] + 0.16], palette.accent2, 0.6, 0.55);
+    ctx.box({x: handR[0], y: handR[1] + 0.12, z: handR[2] + 0.08, w: 0.24, h: 0.44, d: 0.07, color: '#0E1424'});
+    const scr = 0.82 + 0.18 * Math.sin(t * 16 + seed);
+    ctx.box({x: handR[0], y: handR[1] + 0.12, z: handR[2] + 0.12, w: 0.19, h: 0.37, d: 0.03, color: palette.accent2, emissive: true});
+    ctx.glowAt([handR[0], handR[1] + 0.12, handR[2] + 0.16], palette.accent2, 0.7 * scr, 0.55);
   } else if (hold === 'scarf') {
     ctx.box({x: handR[0], y: handR[1] - 0.1, z: handR[2] + 0.05, w: 0.16, h: 0.62, d: 0.12, color: palette.accent, emissive: true});
     ctx.glowAt([handR[0], handR[1] - 0.1, handR[2] + 0.1], palette.accent, 0.6, 0.5);
   } else if (hold === 'lamp') {
-    ctx.box({x: handR[0], y: handR[1] + 0.24, z: handR[2] + 0.05, w: 0.24, h: 0.3, d: 0.24, color: '#FFE7A8', emissive: true});
-    ctx.glowAt([handR[0], handR[1] + 0.26, handR[2] + 0.1], '#FFD37A', 1.1, 0.7);
+    ctx.box({x: handR[0], y: handR[1] + 0.26, z: handR[2] + 0.05, w: 0.24, h: 0.3, d: 0.24, color: '#FFE7A8', emissive: true});
+    ctx.glowAt([handR[0], handR[1] + 0.28, handR[2] + 0.1], '#FFD37A', 1.1, 0.7);
+  } else if (hold === 'rope') {
+    ctx.box({x: handR[0], y: handR[1] - 0.1, z: handR[2] + 0.06, w: 0.12, h: 0.5, d: 0.12, color: '#C9B28A', rotX: 0.12});
+    ctx.box({x: handR[0], y: handR[1] - 0.34, z: handR[2] + 0.1, w: 0.18, h: 0.18, d: 0.18, color: '#B89F78'});
+  } else if (hold === 'ticket') {
+    ctx.box({x: handR[0], y: handR[1] + 0.14, z: handR[2] + 0.07, w: 0.36, h: 0.24, d: 0.04, color: '#FFF3D0', emissive: true, rotZ: -0.12});
+    ctx.box({x: handR[0] - 0.1, y: handR[1] + 0.14, z: handR[2] + 0.1, w: 0.1, h: 0.05, d: 0.02, color: '#B32636'});
+  } else if (hold === 'coin') {
+    ctx.box({x: handR[0], y: handR[1] + 0.08, z: handR[2] + 0.08, w: 0.2, h: 0.06, d: 0.2, color: '#FFD36A', emissive: true});
+    ctx.glowAt([handR[0], handR[1] + 0.1, handR[2] + 0.12], '#FFD36A', 0.55, 0.5);
   }
   void handL;
 
-  // ---- face (2D decals on the front of the head) ----
-  const headWorld = L2W(0, 2.1, 0.32);
+  // ---- face (2D decals on the front of the head; turns with the head and blinks) ----
+  const faceLocal: V3 = [0.32 * Math.sin(headYaw), 2.1 - Math.abs(headTilt) * 0.05, 0.32 * Math.cos(headYaw) + 0.05];
+  const headWorld = L2W(faceLocal[0], faceLocal[1], faceLocal[2]);
   const hp = ctx.proj(headWorld);
-  const fx = cy;
+  const fx = Math.cos(yaw + headYaw);
   if (hp.z > 0.15 && fx > 0.2) {
     const ppu = (ctx.pr.f / hp.z) * s;
     ctx.face({
@@ -296,8 +377,10 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
       y: hp.y,
       ppu,
       fx,
-      expr: def.face ?? defaultFace(pose),
+      expr,
       look: def.look,
+      t,
+      seed,
     });
   }
 };
@@ -306,7 +389,7 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
 /* Set 1: elevator hall                                                */
 /* ------------------------------------------------------------------ */
 
-const buildElevatorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
+const buildElevatorHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
   const gold = pal.accent;
   const cold = pal.accent2;
   const goldOpen = clamp01(num(props, 'goldOpen', 0));
@@ -318,10 +401,12 @@ const buildElevatorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
   const focusLeft = bool(props, 'focusLeft', false);
   const focusRight = bool(props, 'focusRight', false);
 
-  // lights
-  ctx.light([0, 6.2, 3.5], '#9FB6E8', 15, 0.34);
-  ctx.light([-2.05, 2.6, -2.6], redAlert ? '#FF3348' : gold, 7.8, redAlert ? 1.0 : 0.85);
-  ctx.light([2.05, 2.6, -2.6], cold, 7.8, 0.85);
+  // lights (steady hum + light flicker)
+  const fl1 = 0.93 + 0.07 * Math.sin(t * 7.1) + 0.03 * Math.sin(t * 19.3);
+  const fl2 = 0.94 + 0.06 * Math.sin(t * 5.6 + 1.4);
+  ctx.light([0, 6.2, 3.5], '#9FB6E8', 15, 0.34 * fl2);
+  ctx.light([-2.05, 2.6, -2.6], redAlert ? '#FF3348' : gold, 7.8, (redAlert ? 1.0 : 0.85) * fl1);
+  ctx.light([2.05, 2.6, -2.6], cold, 7.8, 0.85 * fl2);
   if (focusLeft) ctx.light([-2.05, 2.2, -3.0], gold, 4.0, 0.7);
   if (focusRight) ctx.light([2.05, 2.2, -3.0], cold, 4.0, 0.7);
 
@@ -422,21 +507,27 @@ const buildElevatorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
 
   // subtle back-wall trim lines
   ctx.box({x: 0, y: 0.1, z: ZW + 0.08, w: 16, h: 0.2, d: 0.16, color: '#222D4C'});
+
+  // shiny floor reflections under both elevators (visible depth cue)
+  ctx.reflect(-2.05, ZW + 0.4, 2.0 + goldOpen * 0.9, 3.6, redAlert ? '#FF4458' : gold, 0.16 + goldOpen * 0.2, t);
+  ctx.reflect(2.05, ZW + 0.4, 2.0 + blackOpen * 0.9, 3.6, cold, 0.16 + blackOpen * 0.2, t);
 };
 
 /* ------------------------------------------------------------------ */
 /* Set 2: bedroom                                                      */
 /* ------------------------------------------------------------------ */
 
-const buildBedroom = (ctx: SceneCtx, props: Props, pal: Palette) => {
+const buildBedroom = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
   const doorOpen = clamp01(num(props, 'doorOpen', 0));
   const knock = clamp01(num(props, 'knock', 0));
   const phone = bool(props, 'phone', false);
   const card = bool(props, 'card', false);
+  const wallTrain = bool(props, 'wallTrain', false);
   const ZW = -4.0;
+  const flick = 0.9 + 0.1 * Math.sin(t * 9.2) + 0.04 * Math.sin(t * 23.1);
 
-  ctx.light([-1.2, 3.0, -2.6], '#7FA8FF', 7, 0.62);
-  ctx.light([0.4, 1.4, -1.8], '#FFC77A', 5, 0.6);
+  ctx.light([-1.2, 3.0, -2.6], '#7FA8FF', 7, 0.62 * (0.95 + 0.05 * Math.sin(t * 3.1)));
+  ctx.light([0.4, 1.4, -1.8], '#FFC77A', 5, 0.6 * flick);
   ctx.light([1.5, 5.5, 3.5], '#8E9AD0', 12, 0.3);
 
   ctx.quad([-7, 0, 5], [7, 0, 5], [7, 0, ZW], [-7, 0, ZW], '#241E34', {layer: 'bg'});
@@ -459,7 +550,7 @@ const buildBedroom = (ctx: SceneCtx, props: Props, pal: Palette) => {
   ctx.box({x: wx, y: 2.72, z: ZW + 0.16, w: 0.08, h: 1.4, d: 0.08, color: '#8C96BC', stroke: null});
   ctx.box({x: wx, y: 2.72, z: ZW + 0.16, w: 1.64, h: 0.08, d: 0.08, color: '#8C96BC', stroke: null});
   ctx.box({x: wx, y: 1.82, z: ZW + 0.16, w: 2.1, h: 0.12, d: 0.3, color: '#A3ACCB'});
-  ctx.glowAt([wx + 0.3, 3.0, ZW + 0.3], '#BFD4FF', 1.3, 0.42);
+  ctx.glowAt([wx + 0.3, 3.0, ZW + 0.3], '#BFD4FF', 1.3, 0.42 + 0.05 * Math.sin(t * 2.2));
 
   // door (back wall, left)
   const dx = -3.35;
@@ -483,7 +574,30 @@ const buildBedroom = (ctx: SceneCtx, props: Props, pal: Palette) => {
   ctx.box({x: 0.32, y: 0.36, z: -2.3, w: 0.66, h: 0.72, d: 0.56, color: '#3B2F5A'});
   ctx.box({x: 0.32, y: 0.86, z: -2.3, w: 0.14, h: 0.3, d: 0.14, color: '#C9A23F'});
   ctx.box({x: 0.32, y: 1.14, z: -2.3, w: 0.44, h: 0.32, d: 0.44, color: '#FFE0A0', emissive: true});
-  ctx.glowAt([0.32, 1.14, -2.2], '#FFC77A', 1.4, 0.55);
+  ctx.glowAt([0.32, 1.14, -2.2], '#FFC77A', 1.4, 0.55 * flick);
+  ctx.reflect(0.32, -2.0, 1.3, 2.6, '#FFC77A', 0.14 * flick, t);
+  ctx.reflect(wx + 0.3, ZW + 0.4, 1.6, 2.8, '#BFD4FF', 0.13, t);
+
+  if (wallTrain) {
+    // a train door has appeared in the bedroom wall: glowing window, cold light, steam and a rail line
+    const tx = 1.7;
+    ctx.box({x: tx, y: 1.28, z: ZW + 0.2, w: 1.42, h: 2.56, d: 0.16, color: '#101A30'});
+    ctx.box({x: tx, y: 1.28, z: ZW + 0.3, w: 1.2, h: 2.34, d: 0.1, color: '#1B2C4E'});
+    ctx.box({x: tx, y: 1.95, z: ZW + 0.37, w: 0.86, h: 0.74, d: 0.04, color: '#FFE2A0', emissive: true});
+    ctx.box({x: tx, y: 1.2, z: ZW + 0.37, w: 0.08, h: 1.5, d: 0.05, color: '#0A1020'});
+    ctx.box({x: tx - 0.3, y: 1.5, z: ZW + 0.39, w: 0.1, h: 0.32, d: 0.05, color: '#FF7A4A', emissive: true});
+    ctx.box({x: tx + 0.3, y: 1.5, z: ZW + 0.39, w: 0.1, h: 0.32, d: 0.05, color: '#FF7A4A', emissive: true});
+    ctx.glowAt([tx, 1.7, ZW + 0.5], '#FFD37A', 2.4, 0.6);
+    ctx.glowAt([tx, 1.1, ZW + 0.55], '#6FC3FF', 1.6, 0.4);
+    ctx.reflect(tx, ZW + 0.5, 1.9, 3.0, '#FFD37A', 0.22, t);
+    // rails running out of the wall across the floor
+    for (const rx of [tx - 0.42, tx + 0.42]) {
+      ctx.box({x: rx, y: 0.05, z: ZW + 1.6, w: 0.09, h: 0.06, d: 3.0, color: '#8E9AB8', stroke: null});
+    }
+    for (let i = 0; i < 5; i++) {
+      ctx.box({x: tx, y: 0.04, z: ZW + 0.6 + i * 0.55, w: 1.1, h: 0.05, d: 0.14, color: '#3A4260', stroke: null});
+    }
+  }
 
   if (phone) {
     ctx.box({x: 1.35, y: 0.94, z: -0.95, w: 0.3, h: 0.05, d: 0.56, color: '#0E1424'});
@@ -525,7 +639,7 @@ const buildBedroom = (ctx: SceneCtx, props: Props, pal: Palette) => {
 /* Set 3: door hall                                                    */
 /* ------------------------------------------------------------------ */
 
-const buildDoorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
+const buildDoorHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
   const bigOpen = clamp01(num(props, 'bigOpen', 0));
   const blackDoor = bool(props, 'blackDoor', false);
   const blackOpen = clamp01(num(props, 'blackOpen', 0));
@@ -536,8 +650,9 @@ const buildDoorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
   const sea = bool(props, 'sea', false);
   const ZW = -5.2;
 
-  ctx.light([0, 3.2, -3.0], pal.accent, 9, 0.85);
-  ctx.light([-3.4, 2.4, -3.0], pal.accent2, 6, 0.5);
+  const dflick = 0.93 + 0.07 * Math.sin(t * 6.4) + 0.03 * Math.sin(t * 17.7);
+  ctx.light([0, 3.2, -3.0], pal.accent, 9, 0.85 * dflick);
+  ctx.light([-3.4, 2.4, -3.0], pal.accent2, 6, 0.5 * dflick);
   ctx.light([3.4, 2.4, -3.0], '#8B6CFF', 6, 0.5);
   ctx.light([0, 6, 4], '#8FA8D8', 14, 0.3);
 
@@ -639,7 +754,9 @@ const buildDoorHall = (ctx: SceneCtx, props: Props, pal: Palette) => {
     }
   }
 
+  if (!smooth) ctx.reflect(0, ZW + 0.5, 2.7 + bigOpen * 1.2, 4.0, pal.accent, 0.14 + bigOpen * 0.2, t, 1);
   if (blackDoor) {
+    ctx.reflect(-2.35, -2.4, 1.5, 2.6, pal.accent2, 0.15 + blackOpen * 0.2, t, 1);
     ctx.box({x: -2.35, y: 0.98, z: -2.9, w: 1.06, h: 1.72, d: 0.2, color: '#05070D'});
     ctx.box({x: -2.35, y: 1.86, z: -2.8, w: 1.22, h: 0.1, d: 0.26, color: pal.accent2, emissive: true});
     ctx.box({x: -2.35, y: 0.1, z: -2.8, w: 1.22, h: 0.1, d: 0.26, color: pal.accent2, emissive: true});
@@ -768,7 +885,9 @@ const buildPaintTown = (ctx: SceneCtx, props: Props, pal: Palette, t: number) =>
   ctx.box({x: lx, y: 1.9, z: lz, w: 0.14, h: 3.8, d: 0.14, color: '#2B3144'});
   ctx.box({x: lx, y: 3.86, z: lz, w: 0.46, h: 0.42, d: 0.46, color: '#FFE2A4', emissive: true});
   ctx.box({x: lx, y: 4.14, z: lz, w: 0.62, h: 0.12, d: 0.62, color: '#2B3144'});
-  ctx.glowAt([lx, 3.86, lz + 0.2], '#FFD28A', 1.7, 0.55);
+  ctx.glowAt([lx, 3.86, lz + 0.2], '#FFD28A', 1.7 * (0.92 + 0.08 * Math.sin(t * 8.1)), 0.55);
+  ctx.reflect(lx, lz + 0.2, 1.5, 2.4, '#FFD28A', 0.16, t);
+  if (splash > 0.01) ctx.reflect(wx, wz + 0.2, 1.8, 2.2, pal.accent, 0.2 * splash, t);
 
   if (scarf) {
     // red scarf hidden on the chimney
@@ -945,6 +1064,7 @@ const buildShadowHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) =
     ctx.box({x: 0.05, y: 0.5, z: -3.9, w: 0.94, h: 0.08, d: 0.7, color: '#C9B2FF', emissive: true});
   }
 
+  ctx.reflect(0.05, -3.6, 1.5 + highlight * 0.5, 2.6, pal.accent, 0.2 + highlight * 0.12, t);
   // floating candles
   for (const [cx, cy, cz] of [
     [-2.9, 2.5, -3.3],
@@ -1003,6 +1123,7 @@ const buildAttic = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
   ctx.box({x: wx, y: wy, z: ZW + 0.12, w: 1.2, h: 0.07, d: 0.06, color: '#8E9AC2', stroke: null});
   ctx.glowAt([wx, wy, ZW + 0.3], '#B9CCFF', 1.8, 0.4);
 
+  ctx.reflect(wx, ZW + 0.4, 1.6, 2.8, '#B9CCFF', 0.14, t);
   // slanted roof beams
   ctx.box({x: -2.3, y: 4.2, z: -1.2, w: 5.2, h: 0.26, d: 0.34, color: '#3B2E52', rotZ: -0.42});
   ctx.box({x: 2.3, y: 4.2, z: -1.2, w: 5.2, h: 0.26, d: 0.34, color: '#3B2E52', rotZ: 0.42});
@@ -1186,6 +1307,9 @@ const buildBellTower = (ctx: SceneCtx, props: Props, pal: Palette, t: number) =>
   if (ropeDrop > 0.01) {
     ctx.glowAt([0, 1.2, 0.0], amber, 1.6, 0.5 * ropeDrop);
   }
+  if (!dark) {
+    ctx.reflect(0, -0.4, 2.2, 3.4, amber, 0.18 * (0.9 + 0.1 * Math.sin(t * 5.2)) + ropeDrop * 0.14, t);
+  }
 
   if (warning) {
     ctx.box({x: 0, y: 3.3, z: 0.2, w: 1.55, h: 0.32, d: 0.05, color: '#2A1E1A'});
@@ -1214,8 +1338,440 @@ const buildBellTower = (ctx: SceneCtx, props: Props, pal: Palette, t: number) =>
 };
 
 /* ------------------------------------------------------------------ */
+/* Set 8: mirror hall (your reflection leaves at midnight)             */
+/* ------------------------------------------------------------------ */
+
+const buildMirrorHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const glassGlow = clamp01(num(props, 'glassGlow', 0.35));
+  const handprints = bool(props, 'handprints', false);
+  const crack = bool(props, 'crack', false);
+  const mirrorOpen = clamp01(num(props, 'mirrorOpen', 0));
+  const ZW = -5.0;
+  const ZG = -4.42; // glass plane (the "reflection" cast stands behind it at z ~ -4.7)
+  const fl = 0.9 + 0.1 * Math.sin(t * 6.8) + 0.04 * Math.sin(t * 17.2);
+  const flB = 0.88 + 0.12 * Math.sin(t * 9.4 + 1.1);
+
+  ctx.light([0, 2.3, -3.6], pal.accent2, 10, 0.62 * fl);
+  ctx.light([-3.4, 2.6, -1.6], pal.accent, 6, 0.45 * flB);
+  ctx.light([2.8, 1.6, 0.4], '#FFC77A', 4.5, 0.5 * flB);
+  ctx.light([0, 6.2, 3.6], '#7E96D8', 14, 0.28);
+
+  // room shell
+  ctx.quad([-8, 0, 5], [8, 0, 5], [8, 0, ZW], [-8, 0, ZW], '#0B1626', {layer: 'bg'});
+  for (let ix = -4; ix < 4; ix++) {
+    for (let iz = -4; iz < 4; iz++) {
+      if ((ix + iz) % 2 === 0) {
+        const x0 = ix * 1.3 + 0.3;
+        const z0 = iz * 1.25 - 0.2;
+        ctx.quad([x0, 0.01, z0], [x0 + 1.25, 0.01, z0], [x0 + 1.25, 0.01, z0 - 1.2], [x0, 0.01, z0 - 1.2], '#13263C', {layer: 'bg', opacity: 0.7});
+      }
+    }
+  }
+  ctx.quad([-7, 0, ZW], [7, 0, ZW], [7, 6.4, ZW], [-7, 6.4, ZW], '#142338', {layer: 'bg'});
+  ctx.quad([-6.5, 0, 4.5], [-6.5, 0, ZW], [-6.5, 6.4, ZW], [-6.5, 6.4, 4.5], '#0C1828', {layer: 'bg'});
+  ctx.quad([6.5, 0, ZW], [6.5, 0, 4.5], [6.5, 6.4, 4.5], [6.5, 6.4, ZW], '#0C1828', {layer: 'bg'});
+
+  // ceiling bulbs (flicker)
+  for (const [bx, bz, ph] of [
+    [-1.7, -1.4, 0.0],
+    [0, -2.0, 1.3],
+    [1.7, -1.4, 2.1],
+  ] as [number, number, number][]) {
+    const flick = 0.72 + 0.28 * Math.abs(Math.sin(t * 7.3 + ph));
+    ctx.box({x: bx, y: 5.35, z: bz, w: 0.06, h: 0.7, d: 0.06, color: '#20293E', stroke: null});
+    ctx.box({x: bx, y: 4.92, z: bz, w: 0.24, h: 0.24, d: 0.24, color: '#FFF0C8', emissive: true});
+    ctx.glowAt([bx, 4.9, bz + 0.1], '#FFE2A8', 1.5 * flick, 0.42 * flick);
+  }
+
+  // big ornate mirror on the back wall
+  const frameCol = '#9FB4D6';
+  ctx.box({x: -1.06, y: 2.05, z: ZG - 0.02, w: 0.2, h: 3.5, d: 0.3, color: frameCol});
+  ctx.box({x: 1.06, y: 2.05, z: ZG - 0.02, w: 0.2, h: 3.5, d: 0.3, color: frameCol});
+  ctx.box({x: 0, y: 3.74, z: ZG - 0.02, w: 2.32, h: 0.24, d: 0.34, color: frameCol});
+  ctx.box({x: 0, y: 0.36, z: ZG - 0.02, w: 2.16, h: 0.22, d: 0.34, color: frameCol});
+  ctx.box({x: 0, y: 4.02, z: ZG, w: 1.1, h: 0.3, d: 0.2, color: pal.accent2, emissive: true});
+  ctx.box({x: 0, y: 2.05, z: ZG - 0.22, w: 1.92, h: 3.16, d: 0.04, color: '#0A1424'});
+  if (mirrorOpen > 0.01) {
+    ctx.box({x: 0, y: 2.05, z: ZG - 0.28, w: 1.92, h: 3.16, d: 0.04, color: pal.accent2, emissive: true});
+    ctx.glowAt([0, 2.0, ZG + 0.3], pal.accent2, 3.2, 0.72 * mirrorOpen);
+  }
+  // glass pane (translucent, tinted, in front of the reflection cast)
+  ctx.box({x: 0, y: 2.05, z: ZG, w: 1.94, h: 3.18, d: 0.04, color: '#BFEAFF', emissive: true, alpha: 0.17});
+  // diagonal glass shine
+  ctx.box({x: -0.42, y: 2.6, z: ZG + 0.04, w: 0.1, h: 1.5, d: 0.02, color: '#E8FBFF', emissive: true, alpha: 0.36, rotZ: -0.5, stroke: null});
+  ctx.box({x: -0.14, y: 2.6, z: ZG + 0.04, w: 0.04, h: 1.1, d: 0.02, color: '#E8FBFF', emissive: true, alpha: 0.24, rotZ: -0.5, stroke: null});
+  ctx.glowAt([0, 2.2, ZG + 0.2], pal.accent2, 2.4, 0.3 + glassGlow * 0.3);
+  ctx.glowAt([0, 3.2, ZG + 0.2], '#FFFFFF', 1.1, 0.25 + 0.06 * Math.sin(t * 3.4));
+  ctx.reflect(0, ZG + 0.3, 2.3, 4.2, pal.accent2, 0.18 + glassGlow * 0.16 + mirrorOpen * 0.2, t);
+
+  if (handprints) {
+    // two glowing hand prints on the glass (one from him, one from her)
+    for (const [hx, hy, col] of [
+      [-0.38, 1.72, '#FFE6B0'],
+      [0.38, 1.72, pal.accent2],
+    ] as [number, number, string][]) {
+      ctx.box({x: hx, y: hy, z: ZG + 0.06, w: 0.24, h: 0.26, d: 0.02, color: col, emissive: true, alpha: 0.85, stroke: null});
+      for (const fx of [-0.09, -0.03, 0.03, 0.09]) {
+        ctx.box({x: hx + fx, y: hy + 0.2, z: ZG + 0.06, w: 0.045, h: 0.16, d: 0.02, color: col, emissive: true, alpha: 0.85, stroke: null});
+      }
+      ctx.glowAt([hx, hy + 0.1, ZG + 0.12], col, 0.55, 0.5);
+    }
+  }
+  if (crack) {
+    const cx = 0.12;
+    const cy = 2.12;
+    const lines: [number, number, number][] = [
+      [0.55, 0.9, 0.12],
+      [-0.45, 0.72, -0.1],
+      [0.25, 0.68, 0.5],
+      [-0.25, 0.6, -0.55],
+      [0.35, 0.42, 1.0],
+    ];
+    for (const [dx, len, rot] of lines) {
+      ctx.box({x: cx + dx * 0.5, y: cy + dx * 0.35, z: ZG + 0.07, w: 0.055, h: len, d: 0.02, color: '#E8FBFF', emissive: true, rotZ: rot, stroke: null});
+    }
+    ctx.glowAt([cx, cy, ZG + 0.15], '#E8FBFF', 1.1, 0.5);
+  }
+
+  const cloth = clamp01(num(props, 'cloth', 0));
+  if (cloth > 0.01) {
+    const ch = 3.26 * cloth;
+    ctx.box({x: 0, y: 3.66 - ch / 2, z: ZG + 0.12, w: 2.06, h: ch, d: 0.08, color: '#CFC4AC'});
+    ctx.box({x: 0, y: 3.66 - ch + 0.07, z: ZG + 0.17, w: 2.1, h: 0.15, d: 0.06, color: '#B8AD94'});
+    ctx.box({x: -0.55, y: 3.66 - ch / 2, z: ZG + 0.17, w: 0.08, h: ch * 0.94, d: 0.04, color: '#B8AD94', stroke: null});
+    ctx.box({x: 0.5, y: 3.66 - ch / 2, z: ZG + 0.17, w: 0.08, h: ch * 0.94, d: 0.04, color: '#B8AD94', stroke: null});
+  }
+  if (bool(props, 'backDoor', false)) {
+    ctx.box({x: 1.2, y: 1.25, z: ZG + 0.0, w: 0.44, h: 2.06, d: 0.24, color: '#0A1424'});
+    ctx.box({x: 1.24, y: 1.25, z: ZG + 0.04, w: 0.24, h: 1.84, d: 0.1, color: pal.accent2, emissive: true});
+    ctx.glowAt([1.24, 1.3, ZG + 0.3], pal.accent2, 1.7, 0.55);
+    ctx.reflect(1.24, ZG + 0.4, 1.1, 2.4, pal.accent2, 0.18, t);
+  }
+
+  // side mirrors on the walls (angled)
+  for (const side of [-1, 1] as const) {
+    ctx.box({x: side * 4.9, y: 2.0, z: -2.2, w: 0.22, h: 3.0, d: 1.5, color: '#2C4264', rotY: side * 0.5});
+    ctx.box({x: side * 4.82, y: 2.0, z: -2.16, w: 0.1, h: 2.6, d: 1.16, color: '#9FD8F0', emissive: true, alpha: 0.55, rotY: side * 0.5});
+    ctx.glowAt([side * 4.4, 2.1, -2.1], pal.accent2, 1.7, 0.22);
+  }
+
+  // vanity + sink (left) and candles (right)
+  ctx.box({x: -2.7, y: 0.72, z: 0.35, w: 1.5, h: 0.14, d: 0.7, color: '#D9DEEA'});
+  ctx.box({x: -2.7, y: 0.36, z: 0.35, w: 1.3, h: 0.72, d: 0.56, color: '#2E4664'});
+  ctx.box({x: -2.7, y: 0.84, z: 0.35, w: 0.72, h: 0.12, d: 0.42, color: '#9FD8F0', emissive: true});
+  ctx.box({x: -2.7, y: 1.06, z: 0.08, w: 0.12, h: 0.3, d: 0.12, color: '#C7D6EE'});
+  ctx.box({x: -2.7, y: 1.2, z: 0.2, w: 0.1, h: 0.1, d: 0.26, color: '#C7D6EE'});
+  ctx.box({x: -3.42, y: 1.12, z: 0.3, w: 0.16, h: 0.5, d: 0.16, color: '#F2ECDD'});
+  ctx.box({x: -3.42, y: 1.46, z: 0.3, w: 0.1, h: 0.2, d: 0.1, color: '#FFD37A', emissive: true});
+  ctx.glowAt([-3.42, 1.44, 0.4], '#FFC65C', 1.0 * flB, 0.6 * flB);
+  ctx.reflect(-2.7, 0.7, 1.2, 1.6, '#9FD8F0', 0.12, t);
+
+  for (const [cx, cz] of [
+    [2.75, 0.2],
+    [3.15, -0.5],
+    [2.45, -0.9],
+  ] as [number, number][]) {
+    const cy = 0.32 + (Math.abs(cx - 2.75) < 0.05 ? 0 : 0.18);
+    ctx.box({x: cx, y: cy, z: cz, w: 0.3, h: 0.6, d: 0.3, color: '#3A4E72'});
+    ctx.box({x: cx, y: cy + 0.44, z: cz, w: 0.12, h: 0.3, d: 0.12, color: '#F2ECDD'});
+    const f2 = 0.78 + 0.22 * Math.abs(Math.sin(t * 10.2 + cx * 3));
+    ctx.box({x: cx, y: cy + 0.68, z: cz, w: 0.11 * f2, h: 0.2 * f2, d: 0.11, color: '#FFD37A', emissive: true});
+    ctx.glowAt([cx, cy + 0.7, cz + 0.1], '#FFC65C', 0.95 * f2, 0.6 * f2);
+  }
+  ctx.reflect(2.75, 0.5, 1.3, 1.6, '#FFC77A', 0.13 * flB, t);
+};
+
+/* ------------------------------------------------------------------ */
+/* Set 9: last train platform                                          */
+/* ------------------------------------------------------------------ */
+
+const buildTrainPlatform = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const trainOpen = clamp01(num(props, 'trainOpen', 0));
+  const whistle = clamp01(num(props, 'whistle', 0));
+  const ticket = bool(props, 'ticket', false);
+  const ZT = -5.4; // train side plane
+  const ZE = -2.9; // platform edge
+  const flL = 0.86 + 0.14 * Math.abs(Math.sin(t * 6.2 + 0.4));
+  const flC = 0.82 + 0.18 * Math.abs(Math.sin(t * 8.1 + 1.7));
+
+  ctx.light([0, 3.4, -3.4], pal.accent, 9, 0.55 * flL);
+  ctx.light([-2.4, 4.2, 0.6], '#FFD89A', 7, 0.5 * flC);
+  ctx.light([2.6, 4.0, 0.6], '#FFD89A', 7, 0.42 * flL);
+  ctx.light([0, 6.5, 3.6], '#7E96D8', 13, 0.3);
+
+  // night sky + far town silhouette (bg)
+  ctx.disc([-3.6, 5.6, -11], 0.7, '#E8EEFF', {emissive: true, layer: 'bg'});
+  ctx.glowAt([-3.6, 5.6, -10.6], '#BFD0FF', 2.2, 0.3);
+  ctx.addPoly(
+    [
+      [-10, -0.5, -9.5],
+      [-10, 1.4, -9.5],
+      [-6.2, 1.4, -9.5],
+      [-6.2, 2.4, -9.5],
+      [-4.6, 2.4, -9.5],
+      [-4.6, 1.2, -9.5],
+      [-1.4, 1.2, -9.5],
+      [-1.4, 2.0, -9.5],
+      [0.6, 2.0, -9.5],
+      [0.6, 1.2, -9.5],
+      [3.8, 1.2, -9.5],
+      [3.8, 2.2, -9.5],
+      [5.4, 2.2, -9.5],
+      [5.4, 1.3, -9.5],
+      [10, 1.3, -9.5],
+      [10, -0.5, -9.5],
+    ],
+    '#0B1226',
+    {layer: 'bg'},
+  );
+  for (const [wx, wy] of [
+    [-5.6, 1.5],
+    [-4.2, 0.7],
+    [-1.0, 0.5],
+    [1.4, 0.6],
+    [4.4, 1.5],
+  ] as [number, number][]) {
+    ctx.quad([wx, wy, -9.45], [wx + 0.22, wy, -9.45], [wx + 0.22, wy + 0.3, -9.45], [wx, wy + 0.3, -9.45], '#FFC66E', {layer: 'bg', opacity: 0.85});
+  }
+
+  // gravel + rails + sleepers
+  ctx.quad([-10, -0.4, ZT - 3.2], [10, -0.4, ZT - 3.2], [10, 0, ZE - 0.15], [-10, 0, ZE - 0.15], '#1A1F2E', {layer: 'bg'});
+  for (const rz of [-3.3, -3.75, -4.2]) {
+    ctx.box({x: 0, y: -0.02, z: rz, w: 14, h: 0.12, d: 0.24, color: '#2A3044', layer: 'bg', stroke: null});
+  }
+  ctx.box({x: 0, y: 0.07, z: -3.05, w: 14, h: 0.12, d: 0.1, color: '#8E9AB8', layer: 'bg', stroke: null});
+  ctx.box({x: 0, y: 0.07, z: -4.45, w: 14, h: 0.12, d: 0.1, color: '#8E9AB8', layer: 'bg', stroke: null});
+
+  // platform deck + yellow safety line + edge
+  ctx.quad([-9, 0, 5], [9, 0, 5], [9, 0, ZE], [-9, 0, ZE], '#252C42', {layer: 'bg'});
+  for (let i = -4; i <= 4; i++) {
+    ctx.quad([i * 1.6 - 0.03, 0.01, 4.6], [i * 1.6 + 0.03, 0.01, 4.6], [i * 1.6 + 0.03, 0.01, ZE], [i * 1.6 - 0.03, 0.01, ZE], '#1C2336', {layer: 'bg', opacity: 0.7});
+  }
+  ctx.quad([-9, 0.02, ZE + 0.42], [9, 0.02, ZE + 0.42], [9, 0.02, ZE + 0.14], [-9, 0.02, ZE + 0.14], '#E8B53A', {layer: 'bg', opacity: 0.85});
+  ctx.box({x: 0, y: 0.05, z: ZE - 0.02, w: 14, h: 0.12, d: 0.12, color: '#39425C', layer: 'bg', stroke: null});
+
+  // the train (long dark-blue body along the platform edge)
+  const bodyY = 1.72;
+  const bodyH = 3.15;
+  ctx.box({x: 0, y: bodyY, z: ZT, w: 18, h: bodyH, d: 2.2, color: '#16243F'});
+  ctx.box({x: 0, y: 0.42, z: ZT, w: 18, h: 0.5, d: 2.0, color: '#0E182C'});
+  ctx.box({x: 0, y: 2.42, z: ZT + 1.12, w: 18, h: 0.16, d: 0.06, color: pal.accent, emissive: true});
+  ctx.box({x: 0, y: 3.34, z: ZT, w: 18, h: 0.22, d: 2.3, color: '#22314F'});
+  ctx.box({x: 0, y: 3.58, z: ZT, w: 8.6, h: 0.2, d: 1.7, color: '#263758'});
+  // windows (warm) + passengers silhouettes
+  for (let i = 0; i < 7; i++) {
+    const wx = -5.4 + i * 1.8;
+    if (Math.abs(wx - 0.9) < 0.6) continue; // door slot
+    ctx.box({x: wx, y: 1.92, z: ZT + 1.1, w: 1.1, h: 0.86, d: 0.05, color: '#FFD98C', emissive: true});
+    ctx.box({x: wx, y: 1.92, z: ZT + 1.14, w: 0.08, h: 0.86, d: 0.04, color: '#22314F', stroke: null});
+    if (i % 2 === 0) {
+      ctx.box({x: wx - 0.24, y: 1.76, z: ZT + 1.16, w: 0.34, h: 0.42, d: 0.04, color: '#4A3A2E', stroke: null});
+      ctx.box({x: wx - 0.24, y: 2.0, z: ZT + 1.16, w: 0.22, h: 0.2, d: 0.04, color: '#2A2F44', stroke: null});
+    }
+  }
+  // door (right of centre, x = 0.9)
+  const dx = 0.9;
+  ctx.box({x: dx, y: 1.5, z: ZT + 1.12, w: 1.24, h: 2.5, d: 0.08, color: trainOpen > 0.05 ? '#FFD98C' : '#1E3158', emissive: trainOpen > 0.05});
+  if (trainOpen > 0.05) {
+    ctx.box({x: dx, y: 0.22, z: ZT + 0.4, w: 1.1, h: 0.28, d: 0.5, color: '#2A3854'});
+    ctx.box({x: dx - 0.9, y: 1.5, z: ZT + 1.2, w: 0.5, h: 2.44, d: 0.07, color: '#1E3158', rotY: -trainOpen * 0.9});
+    ctx.glowAt([dx, 1.6, ZT + 1.5], '#FFD98C', 2.4 + trainOpen, 0.45 + trainOpen * 0.3);
+    ctx.reflect(dx, ZE - 0.1, 1.7, 3.6, '#FFD98C', 0.16 + trainOpen * 0.24, t, 1);
+  }
+  // headlight + taillight + whistle steam
+  ctx.box({x: -4.6, y: 2.25, z: ZT + 1.12, w: 0.5, h: 0.5, d: 0.12, color: '#FFF6D8', emissive: true});
+  ctx.glowAt([-4.6, 2.25, ZT + 1.3], '#FFF0C0', 2.2, 0.75);
+  ctx.box({x: 5.1, y: 1.6, z: ZT + 1.12, w: 0.4, h: 0.66, d: 0.1, color: '#FF4458', emissive: true});
+  ctx.glowAt([5.1, 1.6, ZT + 1.3], '#FF4458', 1.4, 0.5);
+  if (whistle > 0.01) {
+    ctx.box({x: -4.2, y: 3.74, z: ZT + 0.6, w: 0.24, h: 0.2, d: 0.24, color: '#D9A43C', emissive: true});
+    for (let i = 0; i < 4; i++) {
+      const ph = (t * 1.8 + i * 0.25) % 1;
+      ctx.disc([-4.2 + i * 0.18, 4.0 + ph * 1.8, ZT + 0.8], 0.3 + ph * 0.7, '#DCE6FF', {layer: 'bg', opacity: whistle * 0.3 * (1 - ph)});
+    }
+    ctx.glowAt([-4.2, 4.1, ZT + 0.8], '#FFE9A8', 1.8, 0.4 * whistle);
+  }
+
+  // canopy roof + pillars + hanging lamps
+  ctx.box({x: 0, y: 5.2, z: 0.8, w: 13, h: 0.26, d: 5.2, color: '#1A2136'});
+  ctx.box({x: 0, y: 4.94, z: 0.8, w: 13, h: 0.16, d: 0.3, color: '#2A3450'});
+  for (const [px, pz] of [
+    [-3.7, 2.6],
+    [3.7, 2.6],
+    [-3.7, -0.8],
+    [3.7, -0.8],
+  ] as [number, number][]) {
+    ctx.box({x: px, y: 2.55, z: pz, w: 0.34, h: 5.1, d: 0.34, color: '#2A3450'});
+    ctx.box({x: px, y: 0.22, z: pz, w: 0.5, h: 0.44, d: 0.5, color: '#3A4666'});
+  }
+  for (const [lx, ph] of [
+    [-2.5, 0.3],
+    [0, 1.5],
+    [2.5, 2.4],
+  ] as [number, number][]) {
+    const fl = 0.7 + 0.3 * Math.abs(Math.sin(t * 7.6 + ph));
+    ctx.box({x: lx, y: 4.55, z: -0.4, w: 0.06, h: 0.6, d: 0.06, color: '#20293E', stroke: null});
+    ctx.box({x: lx, y: 4.1, z: -0.4, w: 0.52, h: 0.2, d: 0.32, color: '#FFF0C8', emissive: true});
+    ctx.glowAt([lx, 4.05, -0.3], '#FFE2A8', 2.0 * fl, 0.42 * fl);
+    ctx.reflect(lx, -0.2, 1.8, 3.0, '#FFE2A8', 0.13 * fl, t);
+  }
+
+  // bench (left) + sign + clock
+  ctx.box({x: -3.0, y: 0.52, z: 1.7, w: 2.2, h: 0.14, d: 0.6, color: '#6A4E36'});
+  ctx.box({x: -3.0, y: 1.0, z: 1.98, w: 2.2, h: 0.62, d: 0.12, color: '#5E452F'});
+  ctx.box({x: -3.95, y: 0.26, z: 1.7, w: 0.12, h: 0.52, d: 0.56, color: '#20293E'});
+  ctx.box({x: -2.05, y: 0.26, z: 1.7, w: 0.12, h: 0.52, d: 0.56, color: '#20293E'});
+  // station sign hanging on the right
+  ctx.box({x: 2.5, y: 3.35, z: 0.9, w: 2.3, h: 0.74, d: 0.1, color: '#0E1A2E'});
+  ctx.box({x: 2.5, y: 3.75, z: 0.9, w: 2.4, h: 0.08, d: 0.14, color: '#E8B53A', emissive: true});
+  ctx.text([2.5, 3.33, 0.98], 'LAST TRAIN 00:01', {size: 0.13, fill: '#FFE9B0', weight: 900, family: 'body', anchor: 'middle', depth: 1.2});
+  ctx.box({x: 1.9, y: 4.0, z: 0.9, w: 0.05, h: 0.6, d: 0.05, color: '#39425C', stroke: null});
+  ctx.box({x: 3.1, y: 4.0, z: 0.9, w: 0.05, h: 0.6, d: 0.05, color: '#39425C', stroke: null});
+  // station clock on the platform edge pole
+  ctx.box({x: -1.6, y: 1.55, z: 0.2, w: 0.14, h: 3.1, d: 0.14, color: '#2A3450'});
+  ctx.disc([-1.6, 3.2, 0.28], 0.44, '#E8ECF5', {emissive: true});
+  ctx.disc([-1.6, 3.2, 0.31], 0.36, '#F8FAFF', {emissive: true});
+  ctx.box({x: -1.6, y: 3.33, z: 0.34, w: 0.05, h: 0.28, d: 0.02, color: '#16243F', stroke: null, layer: 'bg'});
+  ctx.box({x: -1.52, y: 3.2, z: 0.35, w: 0.2, h: 0.045, d: 0.02, color: '#16243F', stroke: null, layer: 'bg'});
+  ctx.glowAt([-1.6, 3.2, 0.4], '#FFF0C8', 0.9, 0.4);
+
+  if (ticket) {
+    ctx.box({x: 0, y: 2.2, z: 1.6, w: 0.9, h: 0.56, d: 0.05, color: '#FFF3D0', emissive: true, rotZ: -0.08});
+    ctx.box({x: -0.22, y: 2.2, z: 1.64, w: 0.34, h: 0.1, d: 0.03, color: '#B32636', rotZ: -0.08});
+    ctx.box({x: 0.2, y: 2.28, z: 1.64, w: 0.34, h: 0.07, d: 0.03, color: '#2A3450', rotZ: -0.08, stroke: null});
+    ctx.box({x: 0.16, y: 2.12, z: 1.64, w: 0.24, h: 0.06, d: 0.03, color: '#2A3450', rotZ: -0.08, stroke: null});
+    ctx.glowAt([0, 2.2, 1.7], '#FFF0C8', 1.4, 0.5);
+  }
+};
+
+/* ------------------------------------------------------------------ */
+/* Set 10: wishing well square (every wish costs one memory)           */
+/* ------------------------------------------------------------------ */
+
+const buildWellSquare = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const wellGlow = clamp01(num(props, 'wellGlow', 0.4));
+  const coins = clamp01(num(props, 'coins', 0));
+  const splash = clamp01(num(props, 'splash', 0));
+  const ZW = -4.6;
+  const WX = 0;
+  const WZ = -1.65;
+  const fl = 0.86 + 0.14 * Math.abs(Math.sin(t * 6.6 + 0.8));
+  const wflick = 0.9 + 0.1 * Math.sin(t * 5.2);
+
+  ctx.light([WX, 1.5, WZ + 0.4], pal.accent2, 8, (0.35 + wellGlow * 0.65) * wflick);
+  ctx.light([-3.2, 3.4, 1.0], '#FFD28A', 6, 0.5 * fl);
+  ctx.light([3.2, 3.4, 1.0], '#FFD28A', 6, 0.44 * fl);
+  ctx.light([0, 7, 3.5], '#8E9ED4', 15, 0.32);
+
+  // sky + moon + distant houses
+  ctx.disc([-3.3, 5.6, -9.6], 0.74, '#E8EEFF', {emissive: true, layer: 'bg'});
+  ctx.disc([-3.0, 5.74, -9.55], 0.6, '#141C30', {emissive: true, layer: 'bg'});
+  ctx.glowAt([-3.3, 5.6, -9.2], '#C7D6FF', 2.2, 0.32);
+  const house = (cx: number, w: number, h: number, col: string) => {
+    ctx.box({x: cx, y: h / 2, z: -7.2, w, h, d: 1.4, color: col, layer: 'bg'});
+    ctx.box({x: cx, y: h + 0.26, z: -7.2, w: w + 0.2, h: 0.5, d: 1.6, color: '#232C44', layer: 'bg'});
+    ctx.box({x: cx, y: h + 1.0, z: -7.2, w: 0.36, h: 0.9, d: 0.36, color: '#232C44', layer: 'bg'});
+    for (const wx of [-0.6, 0.55]) {
+      ctx.box({x: cx + wx, y: h * 0.62, z: -6.48, w: 0.42, h: 0.56, d: 0.06, color: '#FFC66E', emissive: true, layer: 'bg'});
+    }
+  };
+  house(-4.4, 2.4, 3.0, '#2A3552');
+  house(-1.7, 2.0, 2.5, '#24304A');
+  house(1.9, 2.2, 2.8, '#283350');
+  house(4.6, 2.4, 3.1, '#24304A');
+
+  // cobblestone square
+  ctx.quad([-10, 0, 5], [10, 0, 5], [10, 0, ZW], [-10, 0, ZW], '#2A3146', {layer: 'bg'});
+  for (let ix = -4; ix < 4; ix++) {
+    for (let iz = -3; iz < 3; iz++) {
+      if ((ix + iz) % 2 === 0) {
+        const x0 = ix * 2.1 + 0.4;
+        const z0 = iz * 1.5 + 0.5;
+        ctx.quad([x0, 0.01, z0], [x0 + 1.95, 0.01, z0], [x0 + 1.95, 0.01, z0 - 1.38], [x0, 0.01, z0 - 1.38], '#343C54', {layer: 'bg', opacity: 0.65});
+      }
+    }
+  }
+
+  // two lantern posts
+  for (const [lx, lz, ph] of [
+    [-3.3, 0.2, 0.2],
+    [3.3, 0.2, 1.4],
+  ] as [number, number, number][]) {
+    const f2 = 0.72 + 0.28 * Math.abs(Math.sin(t * 8.3 + ph));
+    ctx.box({x: lx, y: 1.7, z: lz, w: 0.16, h: 3.4, d: 0.16, color: '#242C44'});
+    ctx.box({x: lx, y: 0.16, z: lz, w: 0.36, h: 0.32, d: 0.36, color: '#303A56'});
+    ctx.box({x: lx, y: 3.5, z: lz, w: 0.44, h: 0.44, d: 0.44, color: '#FFE2A4', emissive: true});
+    ctx.box({x: lx, y: 3.78, z: lz, w: 0.58, h: 0.12, d: 0.58, color: '#242C44'});
+    ctx.glowAt([lx, 3.5, lz + 0.2], '#FFD28A', 1.8 * f2, 0.55 * f2);
+    ctx.reflect(lx, lz + 0.2, 1.5, 2.4, '#FFD28A', 0.14 * f2, t);
+  }
+
+  // the stone wishing well (centre)
+  ctx.box({x: WX, y: 0.48, z: WZ, w: 1.9, h: 0.96, d: 1.9, color: '#57617C'});
+  ctx.box({x: WX, y: 0.94, z: WZ, w: 2.06, h: 0.16, d: 2.06, color: '#7A86A4'});
+  ctx.box({x: WX, y: 0.2, z: WZ, w: 2.14, h: 0.2, d: 2.14, color: '#48516A'});
+  // stone block seams
+  for (const [sx, sz] of [
+    [-0.5, 0.97],
+    [0.1, 0.97],
+    [0.62, 0.97],
+  ] as [number, number][]) {
+    ctx.box({x: WX + sx, y: 0.48, z: WZ + sz, w: 0.05, h: 0.8, d: 0.03, color: '#3A4258', stroke: null});
+  }
+  // water surface (glowing when the well wakes up)
+  const wcol = wellGlow > 0.02 ? pal.accent2 : '#1A3A5A';
+  ctx.box({x: WX, y: 1.0, z: WZ, w: 1.42, h: 0.05, d: 1.42, color: wcol, emissive: wellGlow > 0.02});
+  ctx.glowAt([WX, 1.1, WZ + 0.2], pal.accent2, 1.6 + wellGlow * 2.0, 0.25 + wellGlow * 0.55 * wflick);
+  ctx.reflect(WX, WZ + 0.9, 2.2, 3.2, pal.accent2, 0.14 + wellGlow * 0.26, t);
+  if (splash > 0.01) {
+    for (let i = 0; i < 3; i++) {
+      const ph = (t * 1.4 + i * 0.33) % 1;
+      const rr = 0.18 + ph * 0.55;
+      for (let k = 0; k < 12; k++) {
+        const a0 = (k / 12) * Math.PI * 2;
+        const a1 = ((k + 0.55) / 12) * Math.PI * 2;
+        const p0: V3 = [WX + Math.cos(a0) * rr, 1.04, WZ + Math.sin(a0) * rr];
+        const p1: V3 = [WX + Math.cos(a1) * rr, 1.04, WZ + Math.sin(a1) * rr];
+        ctx.quad(p0, p1, [p1[0] + (p1[0] - WX) * 0.06, 1.04, p1[2] + (p1[2] - WZ) * 0.06], [p0[0] + (p0[0] - WX) * 0.06, 1.04, p0[2] + (p0[2] - WZ) * 0.06], '#E8FBFF', {opacity: splash * 0.7 * (1 - ph), layer: 'bg'});
+      }
+    }
+  }
+
+  // wooden roof frame + crossbar + rope
+  for (const px of [-0.86, 0.86]) {
+    ctx.box({x: WX + px, y: 1.72, z: WZ, w: 0.16, h: 1.6, d: 0.16, color: '#5A4030'});
+  }
+  ctx.box({x: WX, y: 2.48, z: WZ, w: 2.1, h: 0.14, d: 0.16, color: '#6A4C38'});
+  ctx.box({x: WX - 0.56, y: 2.86, z: WZ, w: 1.5, h: 0.12, d: 0.94, color: '#7A4A3A', rotZ: 0.5});
+  ctx.box({x: WX + 0.56, y: 2.86, z: WZ, w: 1.5, h: 0.12, d: 0.94, color: '#7A4A3A', rotZ: -0.5});
+  ctx.box({x: WX, y: 3.22, z: WZ, w: 1.0, h: 0.14, d: 0.2, color: '#5A4030'});
+  // rope + bucket hanging down into the well
+  const sway = Math.sin(t * 1.9) * 0.05;
+  ctx.box({x: WX + 0.3 + sway, y: 1.95, z: WZ, w: 0.07, h: 1.0, d: 0.07, color: '#C9B28A', rotZ: sway * 0.6});
+  ctx.box({x: WX + 0.3 + sway * 1.6, y: 1.32, z: WZ, w: 0.3, h: 0.32, d: 0.3, color: '#6A4C38', rotZ: sway * 0.6});
+  ctx.box({x: WX + 0.3 + sway * 1.6, y: 1.46, z: WZ, w: 0.34, h: 0.07, d: 0.34, color: '#8A6A4E', rotZ: sway * 0.6});
+
+  if (coins > 0.01) {
+    // gold coins spilled out of the well onto the cobbles
+    ctx.glowAt([WX + 0.1, 0.5, WZ + 1.2], '#FFD36A', 1.4 + coins * 1.6, 0.45 * coins);
+    const pile = (px: number, pz: number, n: number) => {
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * Math.PI * 2 + px;
+        const rr = 0.16 + (i % 3) * 0.22;
+        const cy = 0.13 + ((i * 7) % 5) * 0.055 * coins;
+        ctx.box({x: WX + px + Math.cos(a) * rr, y: cy, z: WZ + pz + Math.sin(a) * rr * 0.8, w: 0.26, h: 0.06, d: 0.26, color: '#FFD36A', emissive: true, rotY: a});
+      }
+    };
+    pile(0.15, 1.35, 9);
+    pile(-0.55, 1.05, 4);
+    ctx.reflect(WX + 0.1, WZ + 0.95, 2.0, 2.6, '#FFD36A', 0.2 * coins, t);
+  }
+};
+
+/* ------------------------------------------------------------------ */
 /* Public entry                                                        */
 /* ------------------------------------------------------------------ */
+
 
 export const BG_STYLES: Record<string, {top: string; mid: string; bottom: string; tint?: string}> = {
   elevatorHall: {top: '#0B1226', mid: '#121B36', bottom: '#04060E', tint: '#FFC44D'},
@@ -1225,19 +1781,22 @@ export const BG_STYLES: Record<string, {top: string; mid: string; bottom: string
   shadowHall: {top: '#100D24', mid: '#1E1838', bottom: '#07060F', tint: '#9B7BFF'},
   attic: {top: '#14132C', mid: '#242047', bottom: '#090814', tint: '#8FB0FF'},
   bellTower: {top: '#0A1028', mid: '#16224A', bottom: '#070A16', tint: '#FFB347'},
+  mirrorHall: {top: '#081A2A', mid: '#0F2A40', bottom: '#040A12', tint: '#4FE3FF'},
+  trainPlatform: {top: '#0A1028', mid: '#18203C', bottom: '#070A14', tint: '#FFB347'},
+  wellSquare: {top: '#0B1226', mid: '#1A2440', bottom: '#070A14', tint: '#4FD8FF'},
 };
 
 export const buildWorld = (ctx: SceneCtx, scene: Story3DScene, t: number, duration: number, pal: Palette) => {
   const props = scene.props ?? {};
   switch (scene.set) {
     case 'elevatorHall':
-      buildElevatorHall(ctx, props, pal);
+      buildElevatorHall(ctx, props, pal, t);
       break;
     case 'bedroom':
-      buildBedroom(ctx, props, pal);
+      buildBedroom(ctx, props, pal, t);
       break;
     case 'doorHall':
-      buildDoorHall(ctx, props, pal);
+      buildDoorHall(ctx, props, pal, t);
       break;
     case 'paintTown':
       buildPaintTown(ctx, props, pal, t);
@@ -1250,6 +1809,15 @@ export const buildWorld = (ctx: SceneCtx, scene: Story3DScene, t: number, durati
       break;
     case 'bellTower':
       buildBellTower(ctx, props, pal, t);
+      break;
+    case 'mirrorHall':
+      buildMirrorHall(ctx, props, pal, t);
+      break;
+    case 'trainPlatform':
+      buildTrainPlatform(ctx, props, pal, t);
+      break;
+    case 'wellSquare':
+      buildWellSquare(ctx, props, pal, t);
       break;
     default:
       break;

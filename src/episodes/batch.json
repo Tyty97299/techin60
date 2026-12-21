@@ -1,69 +1,105 @@
 {
-  "batch": "2026-12-22-v2",
-  "release": "batch-2026-12-22-v2",
+  "batch": "2026-12-22-v3",
+  "release": "batch-2026-12-22-v3",
   "niche": "in-this-town",
-  "style": "3D Roblox-style blocky characters + cinematic lighting, \"In this town...\" viral storytime: rule in the first 2 s, 3-5 escalating beats, twist, PART 1 cliffhanger, word-timed captions, voice + SFX only (no music), 65 s, 1080x1920, 30 fps",
-  "count": 5,
+  "style": "3D Roblox-style blocky characters + cinematic lighting, \"In this town...\" viral storytime: rule in the first 1.5 s, escalating beats that end on a question, twist in the last 10 s, PART 1 cliffhanger, clause-safe captions, voice + SFX only (no music), 65 s, 1080x1920, 30 fps",
+  "count": 4,
   "episodes": [
     {
-      "slug": "story-elevator-remembers",
-      "title": "In This Town, the Elevator Only Stops for People Someone Remembers",
+      "slug": "story-mirror-midnight",
+      "title": "In This Town, Your Reflection Leaves at Midnight",
       "storyNumber": 1,
-      "rule": "The elevator only stops for people someone still remembers.",
+      "rule": "Your reflection walks out of the glass at midnight.",
       "seconds": 65,
+      "publishAt": "2026-12-22T11:00:00-05:00",
       "altHooks": [
-        "In this town, the elevator forgets you before your neighbours do.",
-        "In this town, your name is the only key. Nobody said mine today.",
-        "In this town, the gold elevator only opens if someone still remembers you."
-      ]
+        "In this town, your reflection walks at midnight.",
+        "In this town, your mirror leaves at midnight.",
+        "In this town, never turn your back on the glass."
+      ],
+      "hashtags": [
+        "#inthistown",
+        "#mirrorstory",
+        "#midnighttale",
+        "#storytime",
+        "#part1",
+        "#scarystories",
+        "#glitchstory",
+        "#creepy"
+      ],
+      "captionLine": "If your mirror waved at midnight, would you wave back?"
     },
     {
-      "slug": "story-door-future",
-      "title": "In This Town, Your Front Door Picks Your Future Job",
+      "slug": "story-last-train",
+      "title": "In This Town, the Last Train Keeps One Soul",
       "storyNumber": 2,
-      "rule": "Your front door picks your future job on your sixteenth birthday.",
+      "rule": "The last train keeps one passenger every night.",
       "seconds": 65,
+      "publishAt": "2026-12-22T14:00:00-05:00",
       "altHooks": [
-        "In this town, your front door chooses your job. Mine disappeared.",
-        "In this town, you never pick a career. Your door picks it for you.",
-        "In this town, the door you are born behind decides everything."
-      ]
+        "In this town, last trains keep your soul.",
+        "In this town, never walk a friend to the last train.",
+        "In this town, the midnight train always leaves with one passenger."
+      ],
+      "hashtags": [
+        "#inthistown",
+        "#nighttrain",
+        "#trainstory",
+        "#storytime",
+        "#part1",
+        "#ghoststory",
+        "#midnighttale",
+        "#twistending"
+      ],
+      "captionLine": "The last train leaves at 12:01. Would you get on?"
     },
     {
-      "slug": "story-forbidden-red",
-      "title": "In This Town, One Colour Is Forbidden: Red",
+      "slug": "story-wish-costs",
+      "title": "In This Town, Every Wish Costs One Memory",
       "storyNumber": 3,
-      "rule": "Red is forbidden. The Wardens take your house if you wear it.",
+      "rule": "Every wish costs one memory.",
       "seconds": 65,
+      "publishAt": "2026-12-22T17:00:00-05:00",
       "altHooks": [
-        "In this town, red is illegal. I found a red paintbrush in my birthday box.",
-        "In this town, one colour gets your whole family arrested.",
-        "In this town, nobody has seen a red flower in thirty years."
-      ]
+        "In this town, every wish costs one memory.",
+        "In this town, the wishing well takes more than coins.",
+        "In this town, never wish for money at the well."
+      ],
+      "hashtags": [
+        "#inthistown",
+        "#wishingwell",
+        "#wishstory",
+        "#storytime",
+        "#part1",
+        "#familytwist",
+        "#magicalrealism",
+        "#twistending"
+      ],
+      "captionLine": "What would you trade to save your family? Comment below."
     },
     {
-      "slug": "story-pick-your-shadow",
-      "title": "In This Town, You Pick Your Shadow at Thirteen",
+      "slug": "story-last-call",
+      "title": "In This Town, Last Calls Come From Tomorrow",
       "storyNumber": 4,
-      "rule": "At thirteen you pick your shadow from the Shadow Hall behind the school.",
+      "rule": "The last phone call of the night comes from tomorrow.",
       "seconds": 65,
+      "publishAt": "2026-12-22T20:00:00-05:00",
       "altHooks": [
-        "In this town, your shadow is chosen for you at thirteen. I picked the wrong one.",
-        "In this town, shadows hang on hooks until your thirteenth birthday.",
-        "In this town, everyone gets a shadow at thirteen. Mine was hiding."
-      ]
-    },
-    {
-      "slug": "story-bell-chooses",
-      "title": "In This Town, One Bell Decides Who Is Chosen",
-      "storyNumber": 5,
-      "rule": "Every winter the great bell rings once; whoever holds the rope gets everything.",
-      "seconds": 65,
-      "altHooks": [
-        "In this town, one bell picks the chosen one. This year it rang early.",
-        "In this town, you never touch the bell rope. At midnight, it touched me.",
-        "In this town, the winter bell rings once. This year, it rang for me."
-      ]
+        "In this town, last calls come from tomorrow.",
+        "In this town, never answer the phone at midnight.",
+        "In this town, someone calls you from ten hours ahead."
+      ],
+      "hashtags": [
+        "#inthistown",
+        "#midnightcall",
+        "#phonestory",
+        "#storytime",
+        "#part1",
+        "#scarystories",
+        "#timeloop",
+        "#twistending"
+      ],
+      "captionLine": "Your phone rings at midnight. Do you pick up?"
     }
   ]
 }

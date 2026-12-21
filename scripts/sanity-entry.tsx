@@ -41,7 +41,7 @@ export const renderEpisodeHtml = (slug: string, samples: Sample[]): string => {
           >
             <Story3DView scene={story} palette={palette} t={s.localT} textOnly />
             {script.captionStyle !== 'none' && !story.end ? (
-              <CaptionsView scene={story} audio={sa} accent={palette.accent} t={s.localT} />
+              <CaptionsView scene={story} audio={sa} accent={palette.accent} t={s.localT} keyWord={story.keyWord} />
             ) : null}
           </div>,
         );

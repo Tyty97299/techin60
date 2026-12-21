@@ -7,17 +7,22 @@ import type {Scene, SceneAudio} from '../types';
 
 const INK = '#12203A';
 
+const normWord = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+
 /**
  * Big, high-contrast lower-third captions (min 48 px, thick 6 px dark outline
- * on every word). Pure view in time `t` so the sanity checker can measure the
- * real caption box on every frame.
+ * on every word). Chunks follow whole clauses so no word is ever cut from its
+ * clause, the key word stays in the accent colour, and the last clause holds
+ * until the scene ends. Pure view in time `t` so the sanity checker measures
+ * the real caption box.
  */
 export const CaptionsView: React.FC<{
   scene: Scene;
   audio: SceneAudio | undefined;
   accent: string;
   t: number;
-}> = ({scene, audio, accent, t}) => {
+  keyWord?: string;
+}> = ({scene, audio, accent, t, keyWord}) => {
   const voiceStart = audio?.voiceStart ?? scene.voiceStart ?? 0.25;
   const chunks = React.useMemo(() => buildCaptionChunks(getWords(scene, audio)), [scene, audio]);
 
@@ -25,17 +30,21 @@ export const CaptionsView: React.FC<{
     return null;
   }
   const hardEnd = scene.seconds - 0.04;
-  const active = chunks.find(
+  const activeIdx = chunks.findIndex(
     (c) => t >= voiceStart + c.start - 0.14 && t <= Math.min(hardEnd, voiceStart + c.end + 0.42),
   );
+  const active = activeIdx >= 0 ? chunks[activeIdx] : undefined;
   if (!active) {
     return null;
   }
+  const isLast = activeIdx === chunks.length - 1;
   const appear = voiceStart + active.start - 0.14;
-  const disappear = Math.min(hardEnd, voiceStart + active.end + 0.42);
-  const opacity = ramp(t, appear, appear + 0.1) * (1 - ramp(t, disappear - 0.1, disappear));
+  const disappear = isLast ? hardEnd : Math.min(hardEnd, voiceStart + active.end + 0.42);
+  const opacity = ramp(t, appear, appear + 0.1) * (isLast ? 1 : 1 - ramp(t, disappear - 0.1, disappear));
   const chunkText = active.words.map((w) => w.text).join(' ');
-  const fontSize = chunkText.length > 34 ? 48 : chunkText.length > 26 ? 50 : 54;
+  // Whole clause stays on one card: fewer lines get 54 px, longer clauses step down to 48 px.
+  const fontSize = chunkText.length > 66 ? 48 : chunkText.length > 52 ? 50 : chunkText.length > 36 ? 52 : 54;
+  const key = keyWord ? normWord(keyWord) : '';
 
   // Index of the word being spoken right now (-1 before the first word).
   let current = -1;
@@ -79,19 +88,21 @@ export const CaptionsView: React.FC<{
       >
         {active.words.map((w, i) => {
           const isCurrent = i === current;
-          const isSpoken = i < current;
+          const isKey = key.length > 0 && normWord(w.text) === key;
           return (
             <span
               key={`${w.text}-${i}`}
               style={{
                 display: 'inline-block',
                 margin: '0 0.17em',
-                color: isCurrent ? '#FFFFFF' : isSpoken ? accent : '#FFFFFF',
-                WebkitTextStroke: isCurrent ? '5px #12203A' : '6px #12203A',
+                color: isKey ? accent : '#FFFFFF',
+                WebkitTextStroke: isKey ? '6px #081020' : isCurrent ? '5px #12203A' : '6px #12203A',
                 paintOrder: 'stroke fill',
-                ...(isCurrent
-                  ? {background: INK, borderRadius: 14, padding: '0 10px 2px'}
-                  : {}),
+                ...(isKey
+                  ? {padding: '0 8px 2px', transform: 'scale(1.08)', textShadow: '0 3px 0 rgba(8,16,32,0.4)'}
+                  : isCurrent
+                    ? {background: INK, borderRadius: 14, padding: '0 10px 2px'}
+                    : {}),
               }}
             >
               {w.text}
@@ -111,5 +122,5 @@ export const Captions: React.FC<{
 }> = ({scene, audio, accent}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  return <CaptionsView scene={scene} audio={audio} accent={accent} t={frame / fps} />;
+  return <CaptionsView scene={scene} audio={audio} accent={accent} t={frame / fps} keyWord={scene.keyWord} />;
 };

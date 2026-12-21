@@ -2,10 +2,11 @@
 """
 Allocate the 65.0 s runtime of the "In this town..." story batch.
 
-Reads batch.json (release batch-2026-12-22-v2) plus each episode's voice
-manifest, keeps the END scene at >= 4.2 s so the PART 1 / comment prompt can
-breathe, then gives every other scene its needed voice time + a proportional
-share of the remaining slack (so cuts stay fast, about 2.4-3.1 s per shot).
+Reads batch.json plus each episode's voice manifest, keeps the END scene at
+>= 4.2 s so the PART 1 / comment prompt can breathe, then gives every other
+scene at least its needed voice time + a small hold, and spreads the remaining
+slack over the body scenes in proportion to their voice time (water-filling,
+capped at 3.2 s per shot; if every shot is capped the cap rises to 3.6 s).
 
 Usage: python3 scripts/alloc_story.py
 """
@@ -17,6 +18,9 @@ ROOT = Path(__file__).resolve().parent.parent
 EP = ROOT / "src" / "episodes"
 TARGET = 65.0
 END_MIN = 4.2
+MIN_SHOT = 1.75
+CAP = 3.2
+CAP_HARD = 3.6
 
 batch = json.loads((EP / "batch.json").read_text())
 slugs = [e["slug"] for e in batch["episodes"]]
@@ -43,20 +47,52 @@ for slug in slugs:
     end_sec = max(END_MIN, round(need[end["id"]] + 0.05, 2))
     rem = TARGET - end_sec
     s_need = sum(need[s["id"]] for s in body)
-    extra = rem - s_need
-    if extra < -0.01:
-        print(f"{slug}: VOICE TOO LONG by {-extra:.2f}s (speech {s_need:.2f}s + end {end_sec:.2f}s) -> raise rate or trim lines")
+    if rem - s_need < -0.01:
+        print(f"{slug}: VOICE TOO LONG by {s_need - rem:.2f}s (speech {s_need:.2f}s + end {end_sec:.2f}s) -> raise rate or trim lines")
         bad += 1
         continue
-    secs = []
+    floors = []
     for s in body:
-        sec = need[s["id"]] + extra * (need[s["id"]] / s_need)
-        # keep every story shot between 1.9 s and 3.2 s; anything longer gets a hard cut in the script
-        sec = max(need[s["id"]] + 0.02, min(3.2, round(sec, 2)))
-        secs.append(sec)
+        n = need[s["id"]]
+        f = max(n + 0.02, MIN_SHOT)
+        if s is body[-1] or s is body[-2]:
+            f = max(f, min(CAP, n + 0.25))
+        floors.append(f)
+    if sum(floors) > rem:
+        floors = [need[s["id"]] + 0.02 for s in body]
+    fixed = [None] * len(body)
+    for cap in (CAP, CAP_HARD):
+        fixed = [None] * len(body)
+        budget = rem - sum(floors)
+        active = list(range(len(body)))
+        while active and budget > 1e-6:
+            wsum = sum(need[body[i]["id"]] for i in active)
+            if wsum <= 0:
+                break
+            hit = []
+            for i in active:
+                share = budget * (need[body[i]["id"]] / wsum)
+                if floors[i] + share >= cap:
+                    fixed[i] = cap
+                    hit.append(i)
+            if not hit:
+                for i in active:
+                    fixed[i] = floors[i] + budget * (need[body[i]["id"]] / wsum)
+                budget = 0.0
+                active = []
+                break
+            for i in hit:
+                budget -= cap - floors[i]
+                active.remove(i)
+        if all(v is not None for v in fixed):
+            break
+    secs = [round(v, 2) if v is not None else round(floors[i], 2) for i, v in enumerate(fixed)]
     total = sum(secs) + end_sec
-    # push the rounding remainder onto the longest / last body scene
-    secs[-1] = round(secs[-1] + (TARGET - total), 2)
+    # push the rounding remainder onto the last body scene that still has room below the cap
+    diff = round(TARGET - total, 2)
+    room = [i for i in range(len(secs)) if secs[i] + diff <= CAP_HARD + 0.02]
+    target_i = room[-1] if room else len(secs) - 1
+    secs[target_i] = round(secs[target_i] + diff, 2)
     end["seconds"] = end_sec
     for s, sec in zip(body, secs):
         s["seconds"] = sec
@@ -64,5 +100,6 @@ for slug in slugs:
     ep_p.write_text(json.dumps(ep, indent=2) + "\n")
     mins = min(s["seconds"] - need[s["id"]] for s in body)
     lens = [s["seconds"] for s in ep["scenes"]]
-    print(f"{slug}: sum={total:.2f}s end={end_sec}s slack_min={mins:+.2f}s shots={len(body)} speech={s_need:.2f}s lengths={lens}")
+    print(f"{slug}: sum={total:.2f}s end={end_sec}s slack_min={mins:+.2f}s shots={len(body)} speech={s_need:.2f}s max={max(secs)}s")
+    print(f"  lengths={lens}")
 sys.exit(1 if bad else 0)

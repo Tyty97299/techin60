@@ -1,0 +1,2169 @@
+{
+  "slug": "story-mirror-midnight",
+  "title": "In This Town, Your Reflection Leaves at Midnight",
+  "topic": "mirror hall / midnight swap / three plates",
+  "niche": "in-this-town",
+  "storyNumber": 1,
+  "rule": "Your reflection walks out of the glass at midnight.",
+  "accent": "#4FE3FF",
+  "accent2": "#B18CFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-22T11:00:00-05:00",
+  "captionLine": "If your mirror waved at midnight, would you wave back?",
+  "hashtags": [
+    "#inthistown",
+    "#mirrorstory",
+    "#midnighttale",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#glitchstory",
+    "#creepy"
+  ],
+  "altHooks": [
+    "In this town, your reflection walks at midnight.",
+    "In this town, your mirror leaves at midnight.",
+    "In this town, never turn your back on the glass."
+  ],
+  "shotSummary": "24 shots in the cyan mirror hall + bedroom: covered mirror, handprints on the glass, the midnight swap, the copy living her life, a crawl space behind the frame, three plates, glass hands and a waved \"My turn.\"",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, your reflection walks at midnight.",
+      "keyWord": "midnight",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.55,
+          1.61,
+          4.85
+        ],
+        "to": [
+          0.5,
+          1.66,
+          4.25
+        ],
+        "lookFrom": [
+          0.15,
+          1.95,
+          -2.6
+        ],
+        "lookTo": [
+          0.15,
+          1.95,
+          -2.6
+        ],
+        "fov": 58
+      },
+      "seconds": 3.2,
+      "cam2": {
+        "at": 1.8,
+        "from": [
+          0.04,
+          1.31,
+          4.73
+        ],
+        "to": [
+          -0.11,
+          1.38,
+          4.31
+        ],
+        "lookFrom": [
+          -0.55,
+          1.9,
+          0.87
+        ],
+        "lookTo": [
+          -0.55,
+          1.9,
+          0.87
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.55,
+          "z": 0.85,
+          "rot": 18,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.45
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "MIRRORS LEAVE AT MIDNIGHT"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide hook push-in on the tall glowing mirror with the hero in front; cut to a tight snap on the hero face."
+    },
+    {
+      "id": "s1-02",
+      "voice": "Every night, mine waved and walked away.",
+      "keyWord": "waved",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.46,
+          1.64,
+          6.15
+        ],
+        "to": [
+          0.24,
+          1.58,
+          5.35
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          -0.8
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          -0.8
+        ],
+        "fov": 52
+      },
+      "seconds": 2.84,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          -0.67,
+          1.79,
+          4.55
+        ],
+        "to": [
+          -0.34,
+          1.85,
+          3.95
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          -4.3
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          -4.3
+        ],
+        "fov": 44
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.85,
+          "rot": 10,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "from": [
+            0,
+            -4.72
+          ],
+          "x": 1.7,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "walk",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.55,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.9,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "The reflection inside the mirror waves, turns and walks out of the frame while the hero watches."
+    },
+    {
+      "id": "s1-03",
+      "voice": "Mum warned me: never look back at the glass.",
+      "keyWord": "never",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0,
+          1.66,
+          5.55
+        ],
+        "to": [
+          0,
+          1.6,
+          4.85
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.65,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          1.68,
+          1.65,
+          4.52
+        ],
+        "to": [
+          1.4,
+          1.59,
+          4.58
+        ],
+        "lookFrom": [
+          0.6,
+          1.85,
+          0.8
+        ],
+        "lookTo": [
+          0.6,
+          1.85,
+          0.8
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.65,
+          "z": 0.85,
+          "rot": 10,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.6,
+          "z": 0.8,
+          "rot": -14,
+          "pose": "point",
+          "face": "angry"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.3
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot: Mum points a warning finger at the hero; cut to Mum's angry face."
+    },
+    {
+      "id": "s1-04",
+      "voice": "Why did she cover every mirror in our house?",
+      "keyWord": "cover",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.24,
+          1.65,
+          5.55
+        ],
+        "to": [
+          0.12,
+          1.59,
+          4.85
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          -0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          -0.4
+        ],
+        "fov": 50
+      },
+      "seconds": 2.81,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.81,
+          1.5,
+          4.13
+        ],
+        "to": [
+          0.52,
+          1.59,
+          4.06
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.6
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.7,
+          "z": 0.85,
+          "rot": 10,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.8,
+          "rot": -18,
+          "pose": "press",
+          "face": "angry"
+        }
+      ],
+      "props": {
+        "cloth": 1,
+        "glassGlow": 0
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Mum pulls a beige cloth over the whole mirror; the glass and everything behind it go dark."
+    },
+    {
+      "id": "s1-05",
+      "voice": "Last midnight, my reflection didn't leave.",
+      "keyWord": "reflection",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.34,
+          1.69,
+          6.35
+        ],
+        "to": [
+          0.12,
+          1.63,
+          5.55
+        ],
+        "lookFrom": [
+          0,
+          1.75,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.75,
+          -1.2
+        ],
+        "fov": 52
+      },
+      "seconds": 2.78,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.56,
+          2,
+          3.95
+        ],
+        "to": [
+          0.23,
+          2,
+          3.35
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -4.5
+        ],
+        "lookTo": [
+          0,
+          2,
+          -4.5
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.1,
+          "z": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.6
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.45,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 1,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Cloth gone: the reflection stays standing inside the mirror, facing the hero; push-in on it."
+    },
+    {
+      "id": "s1-06",
+      "voice": "Why was she smiling? Reflections never smile back.",
+      "keyWord": "smiling",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.81,
+          1.75,
+          5.94
+        ],
+        "to": [
+          0.36,
+          1.7,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.72,
+          -0.8
+        ],
+        "lookTo": [
+          0,
+          1.72,
+          -0.8
+        ],
+        "fov": 50
+      },
+      "seconds": 3.11,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          0.57,
+          2.05,
+          3.55
+        ],
+        "to": [
+          0.46,
+          2.05,
+          2.95
+        ],
+        "lookFrom": [
+          0,
+          2.05,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2.05,
+          -4.4
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.7,
+          "rot": 25,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.65
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Hero backs off to the left; cut to the reflection in the glass giving a slow sly smile."
+    },
+    {
+      "id": "s1-07",
+      "voice": "She pressed her hand against the glass.",
+      "keyWord": "hand",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.56,
+          1.9,
+          4.55
+        ],
+        "to": [
+          0.34,
+          1.96,
+          3.75
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -4.2
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -4.2
+        ],
+        "fov": 46
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.2,
+        "from": [
+          0.23,
+          2,
+          2.55
+        ],
+        "to": [
+          0.12,
+          2,
+          1.85
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2,
+          -4.4
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.7,
+          "rot": 22,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "press",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.65,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 0.8,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "The reflection leans in and presses a glowing palm on the inside of the glass; push-in on the handprint."
+    },
+    {
+      "id": "s1-08",
+      "voice": "I pressed mine back. It felt warm.",
+      "keyWord": "warm",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.34,
+          1.65,
+          5.95
+        ],
+        "to": [
+          0.17,
+          1.59,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          -2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          -2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.55,
+          1.57,
+          4.34
+        ],
+        "to": [
+          0.36,
+          1.59,
+          4.33
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.85
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.85
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.85,
+          "pose": "press",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "press",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.8,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Front-on two shot: the hero presses her palm to the glass, handprint to handprint, and smiles."
+    },
+    {
+      "id": "s1-09",
+      "voice": "Then she stepped out. I stepped in.",
+      "keyWord": "stepped",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.68,
+          1.69,
+          6.55
+        ],
+        "to": [
+          0.23,
+          1.58,
+          5.55
+        ],
+        "lookFrom": [
+          0,
+          1.75,
+          -1.4
+        ],
+        "lookTo": [
+          0,
+          1.75,
+          -1.4
+        ],
+        "fov": 54
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          0.52,
+          1.41,
+          4.54
+        ],
+        "to": [
+          0.28,
+          1.52,
+          3.94
+        ],
+        "lookFrom": [
+          0,
+          1.8,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.8,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            0,
+            -4.72
+          ],
+          "x": 0.75,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "walk",
+          "face": "shock"
+        },
+        {
+          "look": "hero",
+          "x": -0.1,
+          "z": 0.85,
+          "rot": -8,
+          "pose": "walk",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.9,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3,
+        "flashAt": 0.08,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.08,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Flash: the reflection walks out of the glass while the real girl is pulled backwards into the mirror; cut to the copy outside, smiling."
+    },
+    {
+      "id": "s1-10",
+      "voice": "The glass sealed shut. I was trapped inside.",
+      "keyWord": "trapped",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.55,
+          1.79,
+          5.55
+        ],
+        "to": [
+          0.22,
+          1.85,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          -4.3
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          -4.3
+        ],
+        "fov": 48
+      },
+      "seconds": 3.08,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          0.35,
+          2,
+          2.35
+        ],
+        "to": [
+          0.24,
+          2,
+          1.75
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -4.6
+        ],
+        "lookTo": [
+          0,
+          2,
+          -4.6
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "press",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.7,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "boom",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Push-in on the trapped hero behind the glass, palms flat on the inside; cut to a tight snap on her scared face."
+    },
+    {
+      "id": "s1-11",
+      "voice": "She wore my hoodie. She sat with Mum.",
+      "keyWord": "Mum",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0,
+          1.61,
+          5.55
+        ],
+        "to": [
+          0,
+          1.55,
+          4.85
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.5
+        ],
+        "fov": 50
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          1.51,
+          1.61,
+          4.24
+        ],
+        "to": [
+          1.3,
+          1.58,
+          4.3
+        ],
+        "lookFrom": [
+          0.35,
+          1.75,
+          0.75
+        ],
+        "lookTo": [
+          0.35,
+          1.75,
+          0.75
+        ],
+        "fov": 44
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -2.8,
+            0.9
+          ],
+          "x": -0.55,
+          "z": 0.75,
+          "face": "sly",
+          "pose": "walk"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.65,
+          "rot": -12,
+          "face": "happy"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Bedroom: the copy strolls in wearing the hero's hoodie and sits down beside Mum; cut to the copy's sly face."
+    },
+    {
+      "id": "s1-12",
+      "voice": "Mum smiled at her. 'You look tired, sweetheart.'",
+      "keyWord": "tired",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.51,
+          1.6,
+          5.14
+        ],
+        "to": [
+          0.27,
+          1.53,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          0.7
+        ],
+        "fov": 48
+      },
+      "seconds": 2.81,
+      "cam2": {
+        "at": 1.2,
+        "from": [
+          1.56,
+          1.68,
+          4.4
+        ],
+        "to": [
+          1.25,
+          1.57,
+          4.49
+        ],
+        "lookFrom": [
+          0.25,
+          1.75,
+          0.75
+        ],
+        "lookTo": [
+          0.25,
+          1.75,
+          0.75
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.75,
+          "rot": 8,
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.65,
+          "rot": -12,
+          "pose": "point",
+          "face": "happy"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Mum cups a hand toward the copy who smiles back; cut to a close-up of the smug copy."
+    },
+    {
+      "id": "s1-13",
+      "voice": "She was living my life. I was nobody.",
+      "keyWord": "nobody",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.55,
+          1.8,
+          5.75
+        ],
+        "to": [
+          0.22,
+          1.86,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.8,
+          -4.2
+        ],
+        "lookTo": [
+          0,
+          1.8,
+          -4.2
+        ],
+        "fov": 48
+      },
+      "seconds": 2.35,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          -0.8,
+          2,
+          3.14
+        ],
+        "to": [
+          -0.58,
+          2,
+          2.45
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -4.5
+        ],
+        "lookTo": [
+          0,
+          2,
+          -4.5
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "scared",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.45,
+        "handprints": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.45,
+        "dark": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Cold blue push-in on the hero trapped alone in the mirror, sliding down with her hands on the glass."
+    },
+    {
+      "id": "s1-14",
+      "voice": "So I searched the mirror for a way out.",
+      "keyWord": "way",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.45,
+          1.85,
+          4.35
+        ],
+        "to": [
+          0.11,
+          1.85,
+          3.65
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          -4.4
+        ],
+        "fov": 44
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          -0.49,
+          1.9,
+          3.55
+        ],
+        "to": [
+          -0.73,
+          1.96,
+          2.94
+        ],
+        "lookFrom": [
+          0.3,
+          1.9,
+          -4.4
+        ],
+        "lookTo": [
+          0.3,
+          1.9,
+          -4.4
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            0,
+            -4.72
+          ],
+          "x": 0.8,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "walk",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.55
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Inside the mirror, the hero walks along the glass, hands feeling the frame for a gap."
+    },
+    {
+      "id": "s1-15",
+      "voice": "Behind the frame, I found a small door.",
+      "keyWord": "door",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.9,
+          1.61,
+          4.15
+        ],
+        "to": [
+          0.56,
+          1.56,
+          3.55
+        ],
+        "lookFrom": [
+          0.9,
+          1.5,
+          -4.4
+        ],
+        "lookTo": [
+          0.9,
+          1.5,
+          -4.4
+        ],
+        "fov": 44
+      },
+      "seconds": 2.43,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          0.08,
+          1.51,
+          3.14
+        ],
+        "to": [
+          -0.05,
+          1.51,
+          2.54
+        ],
+        "lookFrom": [
+          1.05,
+          1.45,
+          -4.4
+        ],
+        "lookTo": [
+          1.05,
+          1.45,
+          -4.4
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.72,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "point",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.5,
+        "backDoor": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 0.8,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "The hero finds a glowing violet door behind the mirror frame and points at it."
+    },
+    {
+      "id": "s1-16",
+      "voice": "I crawled through into my own bedroom.",
+      "keyWord": "bedroom",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.25,
+          1.5,
+          5.55
+        ],
+        "to": [
+          0.13,
+          1.44,
+          4.85
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.6
+        ],
+        "fov": 50
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          1.28,
+          1.37,
+          4.21
+        ],
+        "to": [
+          1.14,
+          1.47,
+          4.23
+        ],
+        "lookFrom": [
+          0,
+          0.8,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          0.8,
+          0.8
+        ],
+        "fov": 44
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -2.7,
+            0.65
+          ],
+          "x": 0,
+          "z": 0.8,
+          "pose": "crouch",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.1
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.38
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "The hero crawls out of the dark doorway across the bedroom floor; cut to a low angle on her scared face."
+    },
+    {
+      "id": "s1-17",
+      "voice": "Mum was there. She was setting three plates.",
+      "keyWord": "three",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0,
+          1.56,
+          5.45
+        ],
+        "to": [
+          0,
+          1.5,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.55
+        ],
+        "fov": 50
+      },
+      "seconds": 2.84,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          1.12,
+          1.44,
+          4.02
+        ],
+        "to": [
+          0.63,
+          1.6,
+          4.06
+        ],
+        "lookFrom": [
+          0.35,
+          0.95,
+          0.45
+        ],
+        "lookTo": [
+          0.35,
+          0.95,
+          0.45
+        ],
+        "fov": 44
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.8,
+          "rot": 12,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.7,
+          "z": 0.6,
+          "rot": -15,
+          "pose": "press",
+          "face": "happy"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Mum sets the table with a warm smile while the hero freezes in the doorway; cut down to the table."
+    },
+    {
+      "id": "s1-18",
+      "voice": "I asked, 'Who is the third plate for?'",
+      "keyWord": "third",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.25,
+          1.56,
+          5.35
+        ],
+        "to": [
+          0.13,
+          1.5,
+          4.65
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.6
+        ],
+        "fov": 48
+      },
+      "seconds": 2.32,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          -1.57,
+          1.46,
+          4.57
+        ],
+        "to": [
+          -1.25,
+          1.39,
+          4.62
+        ],
+        "lookFrom": [
+          -0.7,
+          1.75,
+          0.8
+        ],
+        "lookTo": [
+          -0.7,
+          1.75,
+          0.8
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.7,
+          "z": 0.8,
+          "rot": 10,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.65,
+          "z": 0.6,
+          "rot": -12,
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "The hero asks, hands open; Mum's smile drops; cut to the hero's worried close-up."
+    },
+    {
+      "id": "s1-19",
+      "voice": "Mum hugged me. She whispered, 'For the copy.'",
+      "keyWord": "copy",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.27,
+          1.68,
+          4.55
+        ],
+        "to": [
+          0.16,
+          1.59,
+          4.25
+        ],
+        "lookFrom": [
+          0,
+          1.75,
+          0.75
+        ],
+        "lookTo": [
+          0,
+          1.75,
+          0.75
+        ],
+        "fov": 46
+      },
+      "seconds": 2.81,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          1.55,
+          1.76,
+          4.35
+        ],
+        "to": [
+          1.45,
+          1.72,
+          4.39
+        ],
+        "lookFrom": [
+          0.05,
+          1.85,
+          0.78
+        ],
+        "lookTo": [
+          0.05,
+          1.85,
+          0.78
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.12,
+          "z": 0.68,
+          "rot": -22,
+          "pose": "press",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.18,
+          "z": 0.88,
+          "rot": 12,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Close two shot: Mum pulls the hero into a hug, her face over the hero's shoulder turning sly."
+    },
+    {
+      "id": "s1-20",
+      "voice": "'You have been the reflection all along, sweetheart.'",
+      "keyWord": "reflection",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.13,
+          1.65,
+          4.95
+        ],
+        "to": [
+          0,
+          1.58,
+          4.35
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.7
+        ],
+        "fov": 46
+      },
+      "seconds": 3.03,
+      "cam2": {
+        "at": 1.3,
+        "from": [
+          -1.56,
+          1.69,
+          4.6
+        ],
+        "to": [
+          -1.22,
+          1.64,
+          4.67
+        ],
+        "lookFrom": [
+          -0.6,
+          1.85,
+          0.85
+        ],
+        "lookTo": [
+          -0.6,
+          1.85,
+          0.85
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.6,
+          "z": 0.85,
+          "rot": 10,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.65,
+          "rot": -12,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.35,
+        "flashAt": 0.35,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "boom",
+          "volume": 0.22
+        }
+      ],
+      "shot": "TWIST: Mum points at the hero and smiles slyly; flash and shake; cut to the hero's shocked face."
+    },
+    {
+      "id": "s1-21",
+      "voice": "I looked down. My hands were clear glass.",
+      "keyWord": "glass",
+      "type": "story3d",
+      "set": "bedroom",
+      "cam": {
+        "from": [
+          0.4,
+          1.52,
+          4.74
+        ],
+        "to": [
+          0.31,
+          1.45,
+          4.34
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          0.85
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          0.85
+        ],
+        "fov": 46
+      },
+      "seconds": 2.62,
+      "cam2": {
+        "at": 1.2,
+        "from": [
+          1.41,
+          1.24,
+          4.56
+        ],
+        "to": [
+          1.26,
+          1.15,
+          4.61
+        ],
+        "lookFrom": [
+          0,
+          1.15,
+          0.95
+        ],
+        "lookTo": [
+          0,
+          1.15,
+          0.95
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.9,
+          "pose": "press",
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.32,
+        "flashAt": 0.1
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ding",
+          "volume": 0.22
+        },
+        {
+          "at": 0.5,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "The hero lifts both hands to her chest and stares at them; cut to a low angle on the trembling hero."
+    },
+    {
+      "id": "s1-22",
+      "voice": "Then the mirror behind me knocked.",
+      "keyWord": "knocked",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          1.03,
+          1.69,
+          5.34
+        ],
+        "to": [
+          0.47,
+          1.74,
+          4.55
+        ],
+        "lookFrom": [
+          0,
+          1.8,
+          -2.2
+        ],
+        "lookTo": [
+          0,
+          1.8,
+          -2.2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.55,
+      "cam2": {
+        "at": 1.25,
+        "from": [
+          1.12,
+          1.67,
+          4.54
+        ],
+        "to": [
+          0.9,
+          1.72,
+          3.94
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -4.4
+        ],
+        "fov": 46
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.25,
+          "z": 0.75,
+          "rot": 25,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0.1,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "press",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.6,
+        "handprints": true,
+        "crack": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.38,
+        "shake": 5
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.26
+        },
+        {
+          "at": 0.5,
+          "name": "knock",
+          "volume": 0.26
+        },
+        {
+          "at": 0.85,
+          "name": "knock",
+          "volume": 0.3
+        }
+      ],
+      "shot": "Over the hero's shoulder: the mirror cracks and the copy inside hammers on the glass; cut to the cracked glass."
+    },
+    {
+      "id": "s1-23",
+      "voice": "A girl with my face waved. 'My turn.'",
+      "keyWord": "waved",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.69,
+          1.74,
+          5.75
+        ],
+        "to": [
+          0.35,
+          1.68,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.8,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.8,
+          -1.2
+        ],
+        "fov": 50
+      },
+      "seconds": 2.65,
+      "cam2": {
+        "at": 1.4,
+        "from": [
+          0.46,
+          2,
+          3.35
+        ],
+        "to": [
+          0.23,
+          2,
+          2.65
+        ],
+        "lookFrom": [
+          0,
+          2,
+          -4.4
+        ],
+        "lookTo": [
+          0,
+          2,
+          -4.4
+        ],
+        "fov": 42
+      },
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.7,
+          "rot": 25,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "wave",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.7,
+        "handprints": true,
+        "crack": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.38
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "knock",
+          "volume": 0.24
+        }
+      ],
+      "shot": "Wide: the copy inside the mirror waves a slow hand at the hero; cut to the copy's sly wave in the glass."
+    },
+    {
+      "id": "s1-24",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "cam": {
+        "from": [
+          0.34,
+          1.79,
+          6.55
+        ],
+        "to": [
+          0,
+          1.62,
+          5.75
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          -1.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          -1.4
+        ],
+        "fov": 52
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.75,
+          "rot": 20,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -4.72,
+          "scale": 0.92,
+          "pose": "wave",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "glassGlow": 0.65,
+        "handprints": true,
+        "crack": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.38
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: slow push-in on the cracked mirror, the copy waving, hero small at the side.",
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, your reflection walks at midnight.",
+      "total": 9,
+      "curiosity": 8.6,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, your mirror leaves at midnight.",
+      "total": 8.6,
+      "curiosity": 6.8,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never turn your back on the glass.",
+      "total": 8,
+      "curiosity": 6.4,
+      "stake": 5.9,
+      "clarity": 9.2,
+      "contrast": 10,
+      "tension": 8.6,
+      "words": 10,
+      "ruleForm": 1
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 9
+}

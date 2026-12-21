@@ -103,6 +103,9 @@ export type FaceItem = {
   fx: number; // horizontal squeeze for head yaw
   expr: string;
   look: string;
+  /** Scene time (s) + stable seed: drives blinking, gaze and mouth talk. */
+  t: number;
+  seed: number;
   layer: 'main';
 };
 export type TextItem = {
@@ -137,6 +140,8 @@ export type BoxSpec = {
   rotZ?: number;
   /** Rotate around this world pivot instead of the box centre (doors, bells, limbs). */
   pivot?: V3;
+  /** Internal: keep the box's own height when a character is squashing (crouch). */
+  level?: number;
   layer?: 'bg' | 'main';
   stroke?: string | null;
   sw?: number;
@@ -281,6 +286,23 @@ export class SceneCtx {
       if (!b.double && vdot(rn, vsub(this.camPos, fc)) <= 0) continue;
       const fill = this.shade(b.color, rn, fc, b.emissive);
       this.addPoly(pts3, fill, {layer, stroke: stroke ?? undefined, sw, opacity: b.alpha});
+    }
+  }
+
+  /** Shiny floor reflection: soft colour pools on the floor in front of a light source. */
+  reflect(x: number, zWall: number, w: number, len: number, color: string, opacity: number, t: number, toward = 1) {
+    if (opacity <= 0.01) return;
+    const shim = 0.82 + 0.18 * Math.sin(t * 2.6 + x * 1.3);
+    for (let i = 0; i < 3; i++) {
+      const k0 = i / 3;
+      const k1 = (i + 1) / 3;
+      const z0 = zWall + toward * len * k0;
+      const z1 = zWall + toward * len * k1;
+      const ww = w * (1 - k0 * 0.34);
+      this.quad([x - ww / 2, 0.018 + i * 0.002, z0], [x + ww / 2, 0.018 + i * 0.002, z0], [x + ww * 0.42, 0.018 + i * 0.002, z1], [x - ww * 0.42, 0.018 + i * 0.002, z1], color, {
+        layer: 'bg',
+        opacity: opacity * shim * (1 - i * 0.28),
+      });
     }
   }
 

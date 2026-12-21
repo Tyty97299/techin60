@@ -17,107 +17,253 @@ const hash = (n: number) => {
 /* ------------------------------------------------------------------ */
 
 const FaceDecal: React.FC<{item: FaceItem}> = ({item}) => {
-  const {x, y, ppu, fx, expr, look} = item;
+  const {x, y, ppu, fx, expr, look, t, seed} = item;
   const D = '#1B1A2A';
   const W = '#FFFFFF';
   const sx = Math.max(0.22, fx);
-  const round = expr === 'shock' || expr === 'cheer';
-  const wide = expr === 'scared' || round;
-  const blush = look === 'girl' || look === 'mum' || look === 'hero' || look === 'redcoat' || look === 'pale' || look === 'june' || look === 'kid';
+  const e = expr === 'scared' ? 'fear' : expr;
+  const bigEyes = e === 'shock' || e === 'cheer';
+  const wide = e === 'fear' || bigEyes;
+  const blush = look === 'girl' || look === 'mum' || look === 'hero' || look === 'redcoat' || look === 'pale' || look === 'june' || look === 'kid' || look === 'mia' || look === 'leo';
+
+  // ---- life rig: blink every ~3 s, eyes glance around, jaw moves while talking ----
+  const cycle = ((t + seed * 0.37 + 3.1) % 3.1);
+  const blink = cycle < 0.13 ? Math.sin((cycle / 0.13) * Math.PI) : 0;
+  const gazeX = Math.sin(t * 0.85 + seed * 2.3) * (e === 'sly' ? 0.035 : 0.018) + (e === 'sly' ? 0.022 : 0);
+  const gazeY = Math.sin(t * 1.25 + seed * 1.7) * 0.012;
+  const talk = 0.5 + 0.5 * Math.sin(t * 16.5 + seed * 1.9);
+  const talkAmt = e === 'happy' || e === 'blank' || e === 'sad' || e === 'angry' || e === 'sly' ? talk : 0;
+  const browUp = Math.sin(t * 2.4 + seed) * 0.008;
+  const eyeShut = blink > 0.72;
+
+  // eye scale for blink (squash vertically)
+  const eyeScaleY = 1 - blink * 0.92;
+
+  const brow = (side: -1 | 1, y0: number, y1: number, w = 0.036) => (
+    <line x1={side * 0.09} y1={y0 + browUp} x2={side * 0.23} y2={y1 + browUp} stroke={D} strokeWidth={w} strokeLinecap="round" />
+  );
+
   return (
     <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(ppu * sx).toFixed(2)} ${(-ppu).toFixed(2)})`}>
-      {/* eyebrows */}
-      {expr === 'shock' || expr === 'cheer' ? (
+      {/* ================= eyebrows ================= */}
+      {e === 'shock' || e === 'cheer' ? (
         <>
-          <line x1={-0.22} y1={0.2} x2={-0.09} y2={0.2} stroke={D} strokeWidth={0.035} strokeLinecap="round" />
-          <line x1={0.09} y1={0.2} x2={0.22} y2={0.2} stroke={D} strokeWidth={0.035} strokeLinecap="round" />
+          <line x1={-0.22} y1={0.24} x2={-0.09} y2={0.25} stroke={D} strokeWidth={0.036} strokeLinecap="round" />
+          <line x1={0.09} y1={0.25} x2={0.22} y2={0.24} stroke={D} strokeWidth={0.036} strokeLinecap="round" />
         </>
       ) : null}
-      {expr === 'scared' ? (
+      {e === 'fear' ? (
         <>
-          <line x1={-0.23} y1={0.2} x2={-0.09} y2={0.23} stroke={D} strokeWidth={0.035} strokeLinecap="round" />
-          <line x1={0.09} y1={0.23} x2={0.23} y2={0.2} stroke={D} strokeWidth={0.035} strokeLinecap="round" />
+          {brow(-1, 0.235, 0.2, 0.034)}
+          {brow(1, 0.235, 0.2, 0.034)}
         </>
       ) : null}
-      {expr === 'angry' ? (
+      {e === 'sad' ? (
         <>
-          <line x1={-0.23} y1={0.23} x2={-0.09} y2={0.17} stroke={D} strokeWidth={0.04} strokeLinecap="round" />
-          <line x1={0.09} y1={0.17} x2={0.23} y2={0.23} stroke={D} strokeWidth={0.04} strokeLinecap="round" />
+          {/* inner ends up: sad / worried */}
+          {brow(-1, 0.24, 0.185, 0.036)}
+          {brow(1, 0.24, 0.185, 0.036)}
         </>
       ) : null}
-      {expr === 'sly' ? (
+      {e === 'angry' ? (
         <>
-          <line x1={-0.23} y1={0.16} x2={-0.08} y2={0.13} stroke={D} strokeWidth={0.038} strokeLinecap="round" />
-          <line x1={0.08} y1={0.13} x2={0.23} y2={0.16} stroke={D} strokeWidth={0.038} strokeLinecap="round" />
+          {/* inner ends down: angry */}
+          {brow(-1, 0.175, 0.25, 0.045)}
+          {brow(1, 0.25, 0.175, 0.045)}
+        </>
+      ) : null}
+      {e === 'sly' ? (
+        <>
+          <line x1={-0.23} y1={0.175} x2={-0.08} y2={0.14} stroke={D} strokeWidth={0.04} strokeLinecap="round" />
+          <line x1={0.08} y1={0.125} x2={0.23} y2={0.185} stroke={D} strokeWidth={0.04} strokeLinecap="round" />
+        </>
+      ) : null}
+      {e === 'happy' ? (
+        <>
+          <line x1={-0.22} y1={0.16 + browUp} x2={-0.09} y2={0.17 + browUp} stroke={D} strokeWidth={0.03} strokeLinecap="round" />
+          <line x1={0.09} y1={0.17 + browUp} x2={0.22} y2={0.16 + browUp} stroke={D} strokeWidth={0.03} strokeLinecap="round" />
         </>
       ) : null}
 
-      {/* eyes */}
+      {/* ================= eyes ================= */}
       {[-1, 1].map((side) => {
         const ex = side * 0.145;
-        const ey = 0.035;
+        const ey = 0.04;
+        if (eyeShut) {
+          return <line key={side} x1={ex - 0.065} y1={ey} x2={ex + 0.065} y2={ey} stroke={D} strokeWidth={0.034} strokeLinecap="round" />;
+        }
         if (wide) {
+          const r = bigEyes ? 0.115 : 0.1;
+          const pr = bigEyes ? 0.05 : 0.03;
           return (
             <g key={side}>
-              <ellipse cx={ex} cy={ey} rx={round ? 0.092 : 0.085} ry={round ? 0.112 : 0.098} fill={W} stroke={D} strokeWidth={0.022} />
-              <circle cx={ex + 0.008} cy={ey + 0.012} r={round ? 0.05 : 0.032} fill={D} />
-              {round ? <circle cx={ex + 0.026} cy={ey + 0.03} r={0.016} fill={W} /> : null}
+              <ellipse cx={ex} cy={ey} rx={bigEyes ? 0.098 : 0.088} ry={r * eyeScaleY} fill={W} stroke={D} strokeWidth={0.024} />
+              <circle cx={ex + gazeX * 1.6} cy={ey + 0.012 + gazeY} r={pr} fill={D} />
+              {bigEyes ? <circle cx={ex + 0.026 + gazeX * 1.6} cy={ey + 0.032 + gazeY} r={0.017} fill={W} /> : <circle cx={ex - 0.012} cy={ey - 0.006} r={0.008} fill={W} />}
             </g>
           );
         }
-        if (expr === 'sly') {
-          return <rect key={side} x={ex - 0.062} y={ey - 0.03} width={0.124} height={0.062} rx={0.03} fill={D} />;
+        if (e === 'sly') {
+          return (
+            <g key={side}>
+              <rect x={ex - 0.066} y={ey - 0.034} width={0.132} height={0.066 * eyeScaleY} rx={0.03} fill={W} stroke={D} strokeWidth={0.016} />
+              <rect x={ex - 0.058 + gazeX * 1.4} y={ey - 0.022} width={0.07} height={0.05} rx={0.024} fill={D} />
+              <circle cx={ex - 0.032 + gazeX * 1.4} cy={ey - 0.004} r={0.012} fill={W} />
+            </g>
+          );
         }
-        if (expr === 'blank') {
-          return <rect key={side} x={ex - 0.05} y={ey - 0.032} width={0.1} height={0.064} rx={0.03} fill={D} />;
+        if (e === 'blank') {
+          return (
+            <g key={side}>
+              <rect x={ex - 0.05} y={ey - 0.032} width={0.1} height={0.064 * eyeScaleY} rx={0.03} fill={D} />
+              {blink < 0.2 ? <circle cx={ex + 0.018} cy={ey + 0.012} r={0.013} fill={W} /> : null}
+            </g>
+          );
         }
-        const h = expr === 'angry' ? 0.1 : expr === 'sad' ? 0.11 : 0.13;
+        if (e === 'sad') {
+          return (
+            <g key={side}>
+              <ellipse cx={ex} cy={ey - 0.005} rx={0.06} ry={0.068 * eyeScaleY} fill={W} stroke={D} strokeWidth={0.02} />
+              <circle cx={ex + gazeX} cy={ey + 0.012 + gazeY} r={0.034} fill={D} />
+              <circle cx={ex + 0.02 + gazeX} cy={ey + 0.026 + gazeY} r={0.013} fill={W} />
+              {/* droopy upper lid */}
+              <path d={`M ${ex - 0.066} ${ey + 0.035} Q ${ex} ${ey + 0.085} ${ex + 0.066} ${ey + 0.045}`} fill={D} />
+            </g>
+          );
+        }
+        // happy / angry: rounded eyes with glint
+        const h = e === 'angry' ? 0.092 : 0.128;
         return (
           <g key={side}>
-            <rect x={ex - 0.047} y={ey - h / 2} width={0.094} height={h} rx={0.047} fill={D} />
-            <circle cx={ex + 0.02} cy={ey + 0.022} r={0.021} fill={W} />
+            <rect x={ex - 0.048} y={ey - (h / 2) * eyeScaleY} width={0.096} height={h * eyeScaleY} rx={0.047} fill={D} />
+            {blink < 0.25 ? <circle cx={ex + 0.02 + gazeX} cy={ey + 0.024 + gazeY} r={0.022} fill={W} /> : null}
           </g>
         );
       })}
 
-      {/* mouth */}
-      {expr === 'happy' ? <path d="M -0.115 -0.12 Q 0 -0.225 0.115 -0.12" fill="none" stroke={D} strokeWidth={0.034} strokeLinecap="round" /> : null}
-      {expr === 'sly' ? <path d="M -0.1 -0.13 Q 0.03 -0.225 0.13 -0.115" fill="none" stroke={D} strokeWidth={0.034} strokeLinecap="round" /> : null}
-      {expr === 'blank' ? <line x1={-0.07} y1={-0.15} x2={0.07} y2={-0.15} stroke={D} strokeWidth={0.036} strokeLinecap="round" /> : null}
-      {expr === 'sad' ? <path d="M -0.105 -0.185 Q 0 -0.1 0.105 -0.185" fill="none" stroke={D} strokeWidth={0.034} strokeLinecap="round" /> : null}
-      {expr === 'angry' ? (
+      {/* ================= mouths ================= */}
+      {e === 'happy' ? (
         <>
-          <path d="M -0.11 -0.19 Q 0 -0.12 0.11 -0.19" fill="none" stroke={D} strokeWidth={0.036} strokeLinecap="round" />
-          <rect x={-0.05} y={-0.185} width={0.1} height={0.03} rx={0.012} fill={W} stroke={D} strokeWidth={0.014} />
+          <path d={`M -0.115 -0.115 Q 0 ${-0.2 - talkAmt * 0.03} 0.115 -0.115`} fill="none" stroke={D} strokeWidth={0.036} strokeLinecap="round" />
+          {talkAmt > 0.55 ? <ellipse cx={0} cy={-0.15} rx={0.045} ry={0.018 + talkAmt * 0.02} fill="#3A1820" /> : null}
         </>
       ) : null}
-      {expr === 'shock' || expr === 'cheer' ? (
+      {e === 'sly' ? (
+        <path d="M -0.105 -0.125 Q 0.035 -0.23 0.135 -0.1" fill="none" stroke={D} strokeWidth={0.038} strokeLinecap="round" />
+      ) : null}
+      {e === 'blank' ? (
         <>
-          <ellipse cx={0} cy={-0.14} rx={0.064} ry={0.086} fill="#2A1418" />
-          <ellipse cx={0} cy={-0.175} rx={0.034} ry={0.03} fill="#D86A78" />
+          <rect x={-0.07} y={-0.16} width={0.14} height={0.03 + talkAmt * 0.035} rx={0.015} fill={D} />
         </>
       ) : null}
-      {expr === 'scared' ? (
+      {e === 'sad' ? (
         <>
-          <ellipse cx={0} cy={-0.14} rx={0.07} ry={0.058} fill="#2A1418" />
-          <line x1={-0.055} y1={-0.14} x2={0.055} y2={-0.14} stroke={W} strokeWidth={0.022} />
+          <path d={`M -0.105 -0.185 Q 0 ${-0.115 + talkAmt * 0.02} 0.105 -0.185`} fill="none" stroke={D} strokeWidth={0.036} strokeLinecap="round" />
+        </>
+      ) : null}
+      {e === 'angry' ? (
+        <>
+          <path d={`M -0.115 -0.175 Q 0 ${-0.1 + talkAmt * 0.025} 0.115 -0.175`} fill="none" stroke={D} strokeWidth={0.04} strokeLinecap="round" />
+          <rect x={-0.052} y={-0.19} width={0.104} height={0.034 + talkAmt * 0.012} rx={0.012} fill={W} stroke={D} strokeWidth={0.016} />
+        </>
+      ) : null}
+      {bigEyes ? (
+        <>
+          <ellipse cx={0} cy={-0.145} rx={0.068} ry={0.088 + talkAmt * 0.012} fill="#2A1418" />
+          <ellipse cx={0} cy={-0.182} rx={0.036} ry={0.03} fill="#D86A78" />
+          <path d="M -0.06 -0.09 Q 0 -0.065 0.06 -0.09" fill="none" stroke="#2A1418" strokeWidth={0.02} strokeLinecap="round" />
+        </>
+      ) : null}
+      {e === 'fear' ? (
+        <>
+          <ellipse cx={0} cy={-0.145} rx={0.074} ry={0.062 + talkAmt * 0.008} fill="#2A1418" />
+          <rect x={-0.058} y={-0.158} width={0.116} height={0.028} rx={0.01} fill={W} stroke="#2A1418" strokeWidth={0.008} />
+          <path d="M -0.082 -0.145 Q -0.1 -0.12 -0.078 -0.1 M 0.082 -0.145 Q 0.1 -0.12 0.078 -0.1" fill="none" stroke={D} strokeWidth={0.02} strokeLinecap="round" />
         </>
       ) : null}
 
       {blush ? (
         <>
-          <ellipse cx={-0.235} cy={-0.075} rx={0.06} ry={0.034} fill="#F0808C" opacity={0.34} />
-          <ellipse cx={0.235} cy={-0.075} rx={0.06} ry={0.034} fill="#F0808C" opacity={0.34} />
+          <ellipse cx={-0.235} cy={-0.075} rx={0.06} ry={0.034} fill="#F0808C" opacity={e === 'angry' ? 0.5 : 0.32} />
+          <ellipse cx={0.235} cy={-0.075} rx={0.06} ry={0.034} fill="#F0808C" opacity={e === 'angry' ? 0.5 : 0.32} />
         </>
       ) : null}
-      {expr === 'scared' ? <path d="M 0.275 0.135 Q 0.305 0.2 0.275 0.225 Q 0.245 0.2 0.275 0.135 Z" fill="#9FD8FF" opacity={0.9} /> : null}
+      {e === 'fear' || e === 'sad' ? (
+        <path d={`M ${e === 'sad' ? -0.27 : 0.275} 0.13 Q ${e === 'sad' ? -0.3 : 0.305} ${0.195 + talkAmt * 0.02} ${e === 'sad' ? -0.27 : 0.275} ${0.22 + talkAmt * 0.03} Q ${e === 'sad' ? -0.24 : 0.245} 0.195 ${e === 'sad' ? -0.27 : 0.275} 0.13 Z`} fill="#9FD8FF" opacity={0.9} />
+      ) : null}
+      {e === 'angry' ? (
+        <>
+          <path d="M -0.055 0.135 Q -0.035 0.115 -0.018 0.13" fill="none" stroke={D} strokeWidth={0.022} strokeLinecap="round" />
+          <path d="M 0.018 0.13 Q 0.035 0.115 0.055 0.135" fill="none" stroke={D} strokeWidth={0.022} strokeLinecap="round" />
+        </>
+      ) : null}
       {look === 'elder' ? (
         <>
-          <rect x={-0.245} y={-0.06} width={0.2} height={0.19} rx={0.045} fill="none" stroke="#E8C36A" strokeWidth={0.028} />
-          <rect x={0.045} y={-0.06} width={0.2} height={0.19} rx={0.045} fill="none" stroke="#E8C36A" strokeWidth={0.028} />
-          <line x1={-0.045} y1={0.02} x2={0.045} y2={0.02} stroke="#E8C36A" strokeWidth={0.028} />
+          <rect x={-0.245} y={-0.06} width={0.2} height={0.2} rx={0.045} fill="none" stroke="#E8C36A" strokeWidth={0.028} />
+          <rect x={0.045} y={-0.06} width={0.2} height={0.2} rx={0.045} fill="none" stroke="#E8C36A" strokeWidth={0.028} />
+          <line x1={-0.045} y1={0.04} x2={0.045} y2={0.04} stroke="#E8C36A" strokeWidth={0.028} />
         </>
       ) : null}
+    </g>
+  );
+};
+
+/** Screen-space foreground silhouettes: adds a near layer in front of the action. */
+const Foreground: React.FC<{setName: string; t: number; duration: number}> = ({setName, t, duration}) => {
+  const p = t / Math.max(0.1, duration);
+  const dx = p * 14;
+  const fill = '#04070E';
+  return (
+    <g opacity={0.94}>
+      {setName === 'mirrorHall' ? (
+        <>
+          <rect x={-dx} y={0} width={58} height={1920} fill={fill} />
+          <rect x={-dx - 8} y={0} width={74} height={150} fill={fill} rx={10} />
+          <rect x={1080 - 52 + dx} y={560} width={72} height={1360} fill={fill} />
+          <rect x={1080 - 86 + dx} y={540} width={140} height={40} fill={fill} rx={12} />
+          <circle cx={1080 - 22 + dx} cy={640} r={26} fill="#FFB45C" opacity={0.5 + 0.3 * Math.abs(Math.sin(t * 8.2))} />
+        </>
+      ) : setName === 'trainPlatform' ? (
+        <>
+          <rect x={-dx} y={0} width={86} height={1920} fill={fill} />
+          <rect x={1080 - 70 + dx} y={0} width={90} height={1920} fill={fill} />
+          <rect x={0} y={0} width={1080} height={54 + p * 6} fill={fill} />
+          <rect x={-dx} y={0} width={210} height={30} fill={fill} />
+        </>
+      ) : setName === 'wellSquare' ? (
+        <>
+          <rect x={-dx} y={0} width={74} height={1920} fill={fill} />
+          <circle cx={-dx - 10} cy={1780} r={170} fill={fill} />
+          <circle cx={1050 - dx} cy={1810} r={190} fill={fill} />
+          <circle cx={990 - dx} cy={1560} r={96} fill={fill} />
+          <rect x={1080 - 54 + dx} y={500} width={64} height={1420} fill={fill} />
+          <rect x={1000 - dx} y={0} width={120} height={210} fill={fill} />
+        </>
+      ) : setName === 'elevatorHall' ? (
+        <>
+          <rect x={-dx} y={0} width={54} height={1920} fill={fill} />
+          <rect x={1080 - 54 + dx} y={0} width={54} height={1920} fill={fill} />
+          <rect x={0} y={0} width={1080} height={64} fill={fill} />
+        </>
+      ) : setName === 'doorHall' ? (
+        <>
+          <rect x={-dx} y={0} width={64} height={1920} fill={fill} />
+          <rect x={1080 - 64 + dx} y={0} width={64} height={1920} fill={fill} />
+          <rect x={0} y={0} width={1080} height={72} fill={fill} />
+        </>
+      ) : setName === 'bellTower' ? (
+        <>
+          <rect x={-dx} y={0} width={70} height={1920} fill={fill} />
+          <rect x={1080 - 70 + dx} y={0} width={70} height={1920} fill={fill} />
+          <rect x={-dx} y={0} width={1080 + dx * 2} height={58} fill={fill} />
+        </>
+      ) : (
+        <>
+          <rect x={-dx} y={0} width={60} height={1920} fill={fill} />
+          <rect x={1080 - 60 + dx} y={0} width={60} height={1920} fill={fill} />
+          <rect x={0} y={0} width={1080} height={58} fill={fill} />
+        </>
+      )}
     </g>
   );
 };
@@ -313,6 +459,7 @@ export const Story3DView: React.FC<{
         {particles.map((p, i) => (
           <circle key={`pt${i}`} cx={p.px} cy={p.py} r={p.r} fill={particleKind === 'embers' ? palette.accent : '#DCE6FF'} opacity={p.op} />
         ))}
+        <Foreground setName={scene.set} t={t} duration={duration} />
         <rect width={VIEW_W} height={VIEW_H} fill="url(#sgVignette)" />
         {danger ? <rect width={VIEW_W} height={VIEW_H} fill="#FF263C" opacity={0.1 + 0.05 * Math.sin(t * 9)} /> : null}
         {dark > 0 ? <rect width={VIEW_W} height={VIEW_H} fill="#02040A" opacity={dark * 0.55} /> : null}

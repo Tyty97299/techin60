@@ -125,6 +125,14 @@ import storyShadowAudio from './generated/story-pick-your-shadow.audio.json';
 import storyShadow from './story-pick-your-shadow.json';
 import storyBellAudio from './generated/story-bell-chooses.audio.json';
 import storyBell from './story-bell-chooses.json';
+import storyMirrorAudio from './generated/story-mirror-midnight.audio.json';
+import storyMirror from './story-mirror-midnight.json';
+import storyTrainAudio from './generated/story-last-train.audio.json';
+import storyTrain from './story-last-train.json';
+import storyWishAudio from './generated/story-wish-costs.audio.json';
+import storyWish from './story-wish-costs.json';
+import storyCallAudio from './generated/story-last-call.audio.json';
+import storyCall from './story-last-call.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -204,6 +212,10 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-forbidden-red': entry(storyRed, storyRedAudio),
   'story-pick-your-shadow': entry(storyShadow, storyShadowAudio),
   'story-bell-chooses': entry(storyBell, storyBellAudio),
+  'story-mirror-midnight': entry(storyMirror, storyMirrorAudio),
+  'story-last-train': entry(storyTrain, storyTrainAudio),
+  'story-wish-costs': entry(storyWish, storyWishAudio),
+  'story-last-call': entry(storyCall, storyCallAudio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

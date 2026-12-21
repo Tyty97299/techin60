@@ -40,21 +40,25 @@ another creator's plot, lines, characters or art.
 
 Every episode is a **standalone Part 1** built from these beats:
 
-1. **Rule hook in the first 2 s** — the very first words are
-   `"In this town, [one absurd rule or rank system]..."` (≤ 11 words), over one
+1. **Rule hook in the first 1.5 s** — `voiceStart` is 0.05 s and the very first
+   words are `"In this town, [one absurd rule]..."` with **8 words or fewer**, a clear
+   unfair rule and a personal stake ("In this town, your reflection walks at
+   midnight.", "In this town, last trains keep your soul."), over one
    high-contrast visual. A big `IN THIS TOWN...` lockup + a short rule tag sit at the
    top of the frame for the whole first shot.
-2. **3–5 escalating beats** — people obey the rule in wilder and wilder ways
-   (Mr. Park forgotten → his piano carried down 40 floors; cousin's door grows teeth;
-   red paintbrush draws a portal; a picked shadow walks to the attic).
-3. **Every voice line is short** — under 12 words (max 11). One line = one shot.
-   Plain, concrete, first-person narration (deadpan, present tense, no fluff).
-4. **Twist** — one line flips the rule or the narrator's past ("The girl smiled.
-   'That is what it wants you to think.'", "You did. The town took her.").
+2. **Escalating beats that end on a question** — every beat raises the stakes and
+   closes on a small question ("Why was she smiling?", "She didn't remember her
+   own sister.", "So who was standing outside my door?"). People obey the rule in
+   wilder and wilder ways.
+3. **Every voice line is short** — 12 words maximum; fast delivery (rate **+38%**),
+   one line = one shot, cuts on the voice, no dead air. Plain, concrete, first-person
+   narration (deadpan, present tense, no fluff).
+4. **Twist in the last 10 s** — one line (or a 2–3 line beat) in the final ~10 s
+   flips the rule or the narrator's past ("You have been the reflection all along,
+   sweetheart.", "Mum wished for a second daughter. That was you.",
+   "They were mine. Muddy, from tomorrow's rain.").
 5. **Cliffhanger + PART 1 lockup** — the last story shot ends on a question or an
-   open door (floor numbers climbing past 42, a pale figure inside the black door,
-   the front door opening, "Behind me, the attic door locked", the rope falling into
-   his hands). The final shot shows:
+   open door. The final shot shows:
    - **PART 1** (huge),
    - **MADE-UP STORY** pill,
    - **Comment PART 2 if you want the rest** (accent bar),
@@ -67,10 +71,13 @@ Every episode is a **standalone Part 1** built from these beats:
 - SFX: `whoosh`, `click`, `pop`, `ding`, `boing`, `boom`, **`knock`** (hollow
   under-floor triple knock) and **`bell`** (deep tower bell), all synthesized in
   `scripts/generate-sfx.mjs`.
-- Captions: word-timed from edge-tts word boundaries, lower-third white panel with
-  6 px dark outline per word and an ink "current word" pill, **48–54 px** (never
-  below 48), inside the TikTok safe zone (`x 40..1040`, `y 150..1580`; captions sit
-  above the bottom 380 px UI zone).
+- Captions: word-timed from edge-tts word boundaries. **Whole clauses stay on
+  screen** — `buildCaptionChunks` splits only on `, ; : . ? !` (or when a clause
+  would run over 3.1 s / 84 characters), so a word is never cut mid-clause. Each
+  scene names one `keyWord`, shown in the episode **accent colour**; the current
+  spoken word gets an ink pill. Lower-third white panel, 6 px dark outline,
+  **48–54 px** by clause length (never below 48), inside the TikTok safe zone
+  (`x 40..1040`, `y 150..1580`; captions sit above the bottom 380 px UI zone).
 - Camera cuts every **1.5–2.5 s**: most shots carry a `cam2` hard cut at ~1.2–1.4 s,
   so each scene has two set-ups.
 
@@ -96,15 +103,17 @@ checker run frame-by-frame in headless Chrome.
 - `model.ts` — vectors, camera projection (`fov`, push/orbit interpolation), lit box
   builder (back-face culling, per-face shading, coloured point lights, emissive
   faces), discs, 3D labels, screen glows, floor shadows, depth sort.
-- `sets.ts` — the blocky cast builder (`addCharacter`: bobble head, hoodie/coat
-  variants, hair, arms + legs with walk/run swing, 11 poses, candle/key/brush/etc.
-  held props, 2D cartoon face decals with 7 expressions) and 7 sets:
-  `elevatorHall`, `bedroom`, `doorHall`, `paintTown`, `shadowHall`, `attic`,
-  `bellTower`.
+- `sets.ts` — the blocky cast builder (`addCharacter`) and 10 sets:
+  `elevatorHall`, `bedroom` (with `wallTrain` door-in-the-wall prop), `doorHall`,
+  `paintTown`, `shadowHall`, `attic`, `bellTower`, and the v3 sets `mirrorHall`,
+  `trainPlatform`, `wellSquare`. `ctx.reflect()` draws soft floor reflections under
+  emissive props in every set.
 - `Story3DScene.tsx` — pure `Story3DView` (backdrop gradient, background layer,
   soft shadows, depth-sorted geometry + faces + labels, coloured light blooms,
-  fog, dust/ember/snow particles, vignette, flash, red-alert wash) plus the hook
-  lockup and PART 1 / comment-prompt lockup. `Story3DScene` is the Remotion wrapper.
+  fog, dust/ember/snow/spark particles, **foreground silhouette layer**
+  (`Foreground`: near-camera pillars, canopy, lantern, bushes with slow parallax),
+  vignette, flash, red-alert wash) plus the hook lockup and PART 1 /
+  comment-prompt lockup. `Story3DScene` is the Remotion wrapper.
 - `SceneRouter.tsx` routes `type: "story3d"`; story episodes set
   `"niche": "in-this-town"`, which also hides the old corner brand tag.
 
@@ -152,3 +161,89 @@ sheets, each story a different rule:
 
 Full scripts, shot lists and 3 alternate hooks per episode:
 [`docs/stories-2026-12-22-v2.md`](stories-2026-12-22-v2.md).
+
+
+---
+
+## 6. Animation fixes (v3 pass, 2026-12-21)
+
+These fixes answer Tylian's review of the v2 contact sheets.
+
+### 6.1 Arms, hands, elbows, walk
+
+- Each arm is now a chain built from a **shoulder joint** pivot: upper arm block →
+  **elbow joint** → forearm block → cuff → **blocky hand with a thumb**. Poses use
+  `{rx, rz, bend}` so the elbow bends (point, press, wave, scared, carry, sit).
+- **Walk and run cycles** swing arms opposite to legs (rx + bend), with body bob.
+- New holds: `rope`, `ticket`, `coin` (plus the existing `phone`, `key`, `suitcase`,
+  `candle`, `brush`, `book`, `lantern`, `hammer`). Suitcase and key follow the hand.
+- New looks: `leo`, `mia`, `conductor`; new pose `sit`; cast supports `y` so a
+  character can sit on the bed.
+
+### 6.2 Expression rig (eyes, brows, mouth)
+
+`FaceDecal` now draws per-expression eyes/brows/mouth:
+
+| Expression | Eyes | Brows | Mouth |
+| --- | --- | --- | --- |
+| `happy` | tall rounded dark eyes with glint | soft arcs | big smile, opens with speech |
+| `shock` | huge white discs + small pupils | raised flat | wide open oval + tongue |
+| `fear` (`scared`) | wide white discs, trembling pupils | inner ends up | open wavy mouth, teeth, sweat drop |
+| `sly` | half-lidded slits looking sideways | one raised | crooked smirk |
+| `sad` | droopy lids, low pupils | inner ends up | frown + tear |
+| `angry` | narrowed eyes | slanted down hard | frown with teeth, nostril lines |
+| `blank` | flat dark bars with tiny glint | none | flat line |
+
+Every face is alive on every frame: **blink** every ~3 s (seed-offset per
+character), **eye glance** drift, **brow micro-motion**, and a **talking jaw** on
+camera-facing lines. The scripts call for a close-up (`cam2`) on the line that
+matters — the twist lines in particular — so the expression reads.
+
+### 6.3 Life in every shot
+
+- Blinking, glancing, breathing (idle bob + arm sway), head turn / tilt from the
+  character's speaking state, walk-ins (`from` → `x/z`) and walk-outs.
+- Every set has **light flicker** (candle / lamp / neon glow pulsing on `t`),
+  **dust / ember / snow / spark particles**, fog and at least one **reflection**
+  on the floor.
+- Depth layers in every set: background glow/skyline, mid-ground props + cast,
+  **foreground silhouette** in front of the action.
+
+### 6.4 Hook scoring (all 3 hooks per story)
+
+Every story lists **3 candidate hooks** (all ≤ 8 words, all starting
+"In this town, ..."). `scripts/score-story-hooks.mjs` scores each 1–10 on five
+axes and writes `altHookScores`, `chosenHookIndex` and `hookScore` into the
+episode JSON; **scene 1 always speaks the best-scored hook** (the script fails if
+it does not).
+
+| Axis | What it measures |
+| --- | --- |
+| **curiosity** | open gap: an odd rule/verb that makes you need the answer, short length, rule form |
+| **stake** | personal cost: "your", "you", "soul", "memory", "family", "reflection", "phone", "friend" |
+| **clarity** | one short rule (5–8 words), one comma, stated as a fact of the town (not a command) |
+| **contrast** | everyday object + impossible behaviour (mirror, train, wish, phone + leave/keep/cost/come/erase) |
+| **tension** | threat words: midnight, never, last, tomorrow, next, turn, erase, soul |
+
+`node scripts/score-story-hooks.mjs` prints the table and exits non-zero if a
+rendered hook is not the best-scored one. Scores for batch v3 are in
+`docs/stories-2026-12-22-v3.md` and in the release notes.
+
+---
+
+## 7. Batch 2026-12-22-v3 (second story batch, 4 new rules)
+
+Release: **`batch-2026-12-22-v3`** on `Tyty97299/techin60` — 4 MP4s + 4 contact
+sheets, each at its own slot on 2026-12-22 ET, each with a new rule (none of the
+five v2 rules):
+
+| Slot (ET) | # | slug | Rule |
+| --- | --- | --- | --- |
+| 11:00 | 1 | `story-mirror-midnight` | Your reflection walks out of the glass at midnight. |
+| 14:00 | 2 | `story-last-train` | The last train keeps one passenger every night. |
+| 17:00 | 3 | `story-wish-costs` | Every wish costs one memory. |
+| 20:00 | 4 | `story-last-call` | The last phone call of the night comes from tomorrow. |
+
+Full scripts, shot lists, 3 scored hooks, hashtags and caption lines:
+[`docs/stories-2026-12-22-v3.md`](stories-2026-12-22-v3.md) and
+[`docs/release-notes-batch-2026-12-22-v3.md`](release-notes-batch-2026-12-22-v3.md).

@@ -3,38 +3,48 @@
 Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this town..."**:
 65 s viral storytime shorts with Roblox-style blocky 3D characters.
 
-> **Niche change (2026-12-22):** the old **Tech in 60** tech-fact format is retired.
-> Old episodes, docs and releases (for example `batch-2026-12-22`) stay untouched as an archive.
-> The sections below "Quick start" describe the legacy engine pieces that still compile in this repo.
+> **Channel focus (from 2026-12-22):** this channel is now **"In this town..." Part 1 stories only**.
+> The old **Tech in 60** tech-fact format is retired; old episodes, docs and releases
+> (for example `batch-2026-12-22`) stay untouched as an archive. Every new video is one
+> standalone, made-up **Part 1** story built on a new absurd town rule.
 
-## What the new format is
+## What the format is
 
-- **Story engine** (the viral format): the first line in the first 2 s is *"In this town, [one absurd rule]..."*
-  over one high-contrast 3D image. Then 3–5 escalating beats, each voice line under 12 words, a twist,
+- **Story engine:** the first spoken line is inside the first **1.5 s** (`voiceStart` 0.05), **8 words or fewer**,
+  starts with *"In this town, ..."* and gives a clear unfair rule plus a personal stake. Then escalating beats that
+  raise the stakes and end on a small question (every voice line 12 words or fewer), a twist in the **last 10 s**,
   and a cliffhanger labelled **PART 1** (made-up story) with **"Comment PART 2 if you want the rest"**.
+- **Hooks:** 3 alternate hooks per story are scored 1–10 (curiosity, stake, clarity, contrast, tension) by
+  `scripts/score-story-hooks.mjs`; the render always uses the best-scored hook. All 3 and their scores go in the docs.
 - **3D look:** code-drawn 3D-projected scenes (`src/engine/story3d/`) with blocky Roblox-style avatars
-  (red hoodie + blue jeans hero), bobble heads, simple cartoon faces and hair, readable poses and walks,
-  cinematic lighting (coloured glow, rim light, fog, soft shadows, particles) and no 2D flat-vector look.
-- **Camera:** smooth push-ins, orbits, snaps, low angles and the knock-under-the-floor POV; hard cuts every
-  1.5–2.5 s (each shot can carry a second hard cut `cam2`).
-- **Output:** 1080x1920, 30 fps, H.264 + AAC, 65.00 s, voice (`en-US-AndrewMultilingualNeural`, rate `+32%`)
+  (red hoodie + blue jeans hero), bobble heads, cartoon expression rig (happy, shock, fear, sly, sad, angry, blank),
+  blinking, eye glance and talking mouths, arms with shoulder + elbow joints, blocky hands with thumbs and an
+  arm-swing walk cycle, cinematic lighting (coloured glow, rim light, flicker, fog, soft shadows, particles),
+  foreground silhouettes, floor reflections and story props (phone, suitcase, brass key, rope, ticket, coin).
+- **Sets:** `mirrorHall`, `trainPlatform`, `wellSquare` (new in v3), `elevatorHall`, `bedroom` (with a train door in
+  the wall), `doorHall`, `paintTown`, `shadowHall`, `attic`, `bellTower`.
+- **Camera:** smooth push-ins, orbits, snaps, low angles; hard cuts every 1.5–3.2 s (each shot can carry a second cut `cam2`).
+  The camera cuts to the face on the line that matters.
+- **Output:** 1080x1920, 30 fps, H.264 + AAC, 65.00 s, voice (`en-US-AndrewMultilingualNeural`, rate `+38%`)
   plus synthesized SFX; **no music**.
-- **Captions:** big word-timed captions in the lower safe zone (Inter Black, 54 px, key word filled).
+- **Captions:** whole clauses stay on screen (split only on comma / sentence punctuation), key word in the episode
+  accent colour, current word in the ink pill, font 48–54 px, always inside the safe zone.
 - **Original stories:** every story is made up for @tylian.dev and is not copied from another creator.
 
-## Current batch — `batch-2026-12-22-v2` (5 standalone Part 1 stories)
+## Current batch — `batch-2026-12-22-v3` (4 standalone Part 1 stories, 2026-12-22)
 
-| # | Slug | Absurd rule | Release assets |
-| --- | --- | --- | --- |
-| 1 | `story-elevator-remembers` | The elevator only stops for people someone still remembers. | `story-elevator-remembers.mp4`, `story-elevator-remembers-contact-sheet.jpg` |
-| 2 | `story-door-future` | Your front door picks your future job on your sixteenth birthday. | `story-door-future.mp4`, `story-door-future-contact-sheet.jpg` |
-| 3 | `story-forbidden-red` | Red is forbidden. The Wardens take your house if you wear it. | `story-forbidden-red.mp4`, `story-forbidden-red-contact-sheet.jpg` |
-| 4 | `story-pick-your-shadow` | At thirteen you pick your shadow from the Shadow Hall behind the school. | `story-pick-your-shadow.mp4`, `story-pick-your-shadow-contact-sheet.jpg` |
-| 5 | `story-bell-chooses` | Every winter the great bell rings once; whoever holds the rope gets everything. | `story-bell-chooses.mp4`, `story-bell-chooses-contact-sheet.jpg` |
+| Slot (ET) | # | Slug | Absurd rule | Release assets |
+| --- | --- | --- | --- | --- |
+| 11:00 | 1 | `story-mirror-midnight` | Your reflection walks out of the glass at midnight. | `story-mirror-midnight.mp4`, `story-mirror-midnight-contact-sheet.jpg` |
+| 14:00 | 2 | `story-last-train` | The last train keeps one passenger every night. | `story-last-train.mp4`, `story-last-train-contact-sheet.jpg` |
+| 17:00 | 3 | `story-wish-costs` | Every wish costs one memory. | `story-wish-costs.mp4`, `story-wish-costs-contact-sheet.jpg` |
+| 20:00 | 4 | `story-last-call` | The last phone call of the night comes from tomorrow. | `story-last-call.mp4`, `story-last-call-contact-sheet.jpg` |
 
-- **Format bible + style reference:** [`docs/in-this-town-format.md`](docs/in-this-town-format.md)
-- **All 5 scripts, shot lists, shot summaries and 3 alternate hooks per episode:** [`docs/stories-2026-12-22-v2.md`](docs/stories-2026-12-22-v2.md)
-- **Daily plan for the new niche:** [`docs/weekly-plan.md`](docs/weekly-plan.md) (generated by `node scripts/weekly-plan.mjs`)
+- **Format bible + style reference + animation fixes + hook scoring:** [`docs/in-this-town-format.md`](docs/in-this-town-format.md)
+- **All 4 scripts, shot lists, 3 scored hooks, hashtags and caption lines:** [`docs/stories-2026-12-22-v3.md`](docs/stories-2026-12-22-v3.md)
+- **Release notes (hashtags + chosen caption line per story):** [`docs/release-notes-batch-2026-12-22-v3.md`](docs/release-notes-batch-2026-12-22-v3.md)
+- **Previous batch:** `batch-2026-12-22-v2` (5 stories, `docs/stories-2026-12-22-v2.md`), release untouched.
+- **Daily plan for the niche:** [`docs/weekly-plan.md`](docs/weekly-plan.md) (generated by `node scripts/weekly-plan.mjs`)
 - **Style reference:** Instagram reel `DhDT_0HMyEp` by `@laultimaluzz` (La Ultima Luz) — recorded in
   `docs/in-this-town-format.md`. The thumbnail Tylian saved as `techin60/refs/laultimaluzz_thumb.jpg` was not
   present in this workspace, so the look was built from Tylian's written description.
@@ -42,7 +52,8 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
 ### Story pipeline
 
 ```bash
-node out/build_stories.mjs          # local generator: writes the 5 story JSONs + src/episodes/batch.json
+node out/build_stories_v3.mjs       # local generator: writes the 4 story JSONs + src/episodes/batch.json
+node scripts/score-story-hooks.mjs  # scores all 3 hooks per story, checks scene 1 = best hook
 python3 scripts/tts.py <slug>       # voice-over + word timings (edge-tts)
 python3 scripts/alloc_story.py      # fits each story to 65.00 s, 4.2 s end lockup
 node scripts/sanity.mjs <slugs>     # caption + safe-zone visual sanity check

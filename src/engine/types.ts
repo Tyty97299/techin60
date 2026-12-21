@@ -89,6 +89,8 @@ type SceneBase = {
   voiceTail?: number;
   /** One-shot sound effects, timed in seconds after the scene starts. */
   sfx?: SfxCue[];
+  /** Key word highlighted in the accent colour in the captions (never cut from its clause). */
+  keyWord?: string;
   /** Full-scene colour look (newsreel black-and-white, green CRT). No look = full colour. */
   look?: LookType;
   /** Big punch words shown over the scene (works with captionStyle "none"). */
@@ -321,6 +323,9 @@ export type StoryVec3 = [number, number, number];
 export type StoryCamSpec = {from: StoryVec3; to: StoryVec3; lookFrom: StoryVec3; lookTo: StoryVec3; fov?: number};
 export type StoryLook =
   | 'hero'
+  | 'leo'
+  | 'mia'
+  | 'conductor'
   | 'friend'
   | 'girl'
   | 'mum'
@@ -332,13 +337,15 @@ export type StoryLook =
   | 'redcoat'
   | 'pale'
   | 'june';
-export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer';
-export type StoryFace = 'happy' | 'shock' | 'scared' | 'sly' | 'blank' | 'sad' | 'angry';
-export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'none';
+export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer' | 'sit';
+export type StoryFace = 'happy' | 'shock' | 'fear' | 'scared' | 'sly' | 'blank' | 'sad' | 'angry';
+export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'rope' | 'ticket' | 'coin' | 'none';
 export type StoryCastDef = {
   look: StoryLook;
   x: number;
   z: number;
+  /** Optional height offset (sitting on a bed, lying low). */
+  y?: number;
   /** Optional walk start [x,z]; the character walks to (x,z) over the scene. */
   from?: [number, number];
   /** Degrees around Y. 0 = facing the camera. */
@@ -348,7 +355,17 @@ export type StoryCastDef = {
   scale?: number;
   hold?: StoryHold;
 };
-export type StorySetName = 'elevatorHall' | 'bedroom' | 'doorHall' | 'paintTown' | 'shadowHall' | 'attic' | 'bellTower';
+export type StorySetName =
+  | 'elevatorHall'
+  | 'bedroom'
+  | 'doorHall'
+  | 'paintTown'
+  | 'shadowHall'
+  | 'attic'
+  | 'bellTower'
+  | 'mirrorHall'
+  | 'trainPlatform'
+  | 'wellSquare';
 export type StoryFx = {
   fog?: number;
   particles?: 'dust' | 'embers' | 'snow' | 'sparks';
@@ -416,6 +433,12 @@ export type EpisodeScript = {
   storyNumber?: number;
   /** Alternate hooks for the A/B idea list (shown in docs, not on screen). */
   altHooks?: string[];
+  /** Curiosity / stake scores (1-10) for [rendered hook, ...altHooks]. */
+  altHookScores?: number[];
+  /** 6-8 niche hashtags for the post caption. */
+  hashtags?: string[];
+  /** The chosen post caption line (hook + comment prompt). */
+  captionLine?: string;
   /** Shot list notes for docs / release notes. */
   shotSummary?: string;
   /** What this episode tests, if it is an experiment. */

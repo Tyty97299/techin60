@@ -55,28 +55,26 @@ const round = (n: number) => Math.round(n * 1000) / 1000;
 
 export type CaptionChunk = {start: number; end: number; words: WordTiming[]};
 
-/** Split a voice line into short, readable caption chunks (max 30 characters, max 2.2 s: at most two big lines). */
+/**
+ * Split a voice line into caption chunks on clause boundaries only (., !, ?, ,, ;, :, —).
+ * The whole clause stays on screen together, so a word is never cut in half or orphaned.
+ * Only very long clauses with no punctuation are split, and then only between words.
+ */
 export const buildCaptionChunks = (words: WordTiming[]): CaptionChunk[] => {
   const chunks: WordTiming[][] = [];
   let cur: WordTiming[] = [];
   for (let i = 0; i < words.length; i++) {
     const w = words[i];
-    const prev = cur[cur.length - 1];
-    if (cur.length > 0) {
-      const textLen = cur.reduce((n, x) => n + x.text.length + 1, -1) + 1 + w.text.length;
-      const dur = w.end - cur[0].start;
-      const prevEndsSentence = prev ? /[.!?]$/.test(prev.text) : false;
-      const prevEndsClause = prev ? /[,;:]$/.test(prev.text) : false;
-      const curLen = cur.reduce((n, x) => n + x.text.length + 1, -1);
-      if (textLen > 30 || dur > 2.2 || prevEndsSentence || (prevEndsClause && curLen >= 14)) {
-        chunks.push(cur);
-        cur = [];
-      }
-    }
     cur.push(w);
+    const text = cur.map((x) => x.text).join(' ');
+    const endsSentence = /[.!?][”"')]*$/.test(w.text);
+    const endsClause = /[,;:—][”"')]*$/.test(w.text);
+    const dur = w.end - cur[0].start;
+    if (endsSentence || endsClause || dur > 3.1 || text.length > 84) {
+      chunks.push(cur);
+      cur = [];
+    }
   }
-  if (cur.length) {
-    chunks.push(cur);
-  }
+  if (cur.length) chunks.push(cur);
   return chunks.map((c) => ({start: c[0].start, end: c[c.length - 1].end, words: c}));
 };
