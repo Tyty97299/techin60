@@ -18,7 +18,7 @@ The old Tech in 60 releases stay untouched. Everything new lives in the
 | Platform / reel | Instagram reel **`DhDT_0HMyEp`** |
 | Likes at reference time | **73.2K** |
 | Caption | "In this town, when you turn eighteen, you pick an elevator. Gold goes up. Black goes down. My best friend pressed black. That same night, I heard a knock under my floor. Part 1. Made-up story." |
-| Thumbnail file | `refs/laultimaluzz_thumb.jpg` (see note below) |
+| Thumbnail file | `refs/laultimaluzz_thumb.jpg` — **PLACEHOLDER ONLY: this file does not exist in the repo or workspace** (see note below; do not look for it) |
 
 **What the reference look is:** a Roblox-style blocky 3D character (red hoodie, blue
 jeans) standing in a polished cinematic 3D hall, between a glowing dark-blue **DOWN**
@@ -247,3 +247,146 @@ five v2 rules):
 Full scripts, shot lists, 3 scored hooks, hashtags and caption lines:
 [`docs/stories-2026-12-22-v3.md`](stories-2026-12-22-v3.md) and
 [`docs/release-notes-batch-2026-12-22-v3.md`](release-notes-batch-2026-12-22-v3.md).
+
+
+---
+
+## 8. Batch 2026-12-23 (v4 shots, 5 new rules, 5 new sets)
+
+Release: **`batch-2026-12-23`** on `Tyty97299/techin60` — 5 MP4s + 5 contact sheets,
+one per slot on 2026-12-23 ET, each with a new rule (none of the 9 rules from v2 +
+v3), its own new set and its own colour accent.
+
+| Slot (ET) | # | slug | Rule | New set | Accent |
+| --- | --- | --- | --- | --- | --- |
+| 08:00 | 1 | `story-photo-face` | Cameras keep the last face they see. | `photoStudio` | `#FF5A5F` / `#FFD166` |
+| 11:00 | 2 | `story-night-bus` | The night bus only stops at your happiest day. | `nightBus` | `#B8F03A` / `#A26BFF` |
+| 14:00 | 3 | `story-candle-diner` | Blowing out a candle steals one year from your family. | `candleDiner` | `#FF5FA2` / `#2EE6C9` |
+| 17:00 | 4 | `story-clock-library` | Library books show your future on the last page. | `clockLibrary` | `#F4C95D` / `#3FD08A` |
+| 20:00 | 5 | `story-letter-next` | Letters arrive one week before you write them. | `postOffice` | `#FF4D4D` / `#FFD23F` |
+
+### 8.1 Shot plan rules (enforced by `scripts/check-story-shots.mjs`)
+
+Every shot carries a `framing` tag: `wide` (whole set), `two` (medium two-shot),
+`ots` (over-the-shoulder), `low` (low angle), `high` (high angle), `insert`
+(object / hand touch) or `tight` (tight face snap).
+
+- **No two neighbouring shots** use the same framing.
+- **At most one `tight` face snap in any 4 consecutive shots**, and no more than
+  about one tight shot per 4 shots over the whole story.
+- Every story has at least one **walking shot** (`walk: true`, character moves
+  from `from` to `x/z`), one **hand-touches-object shot** (`touch: true`, pose
+  `touch` / `write` / `press` with a hold prop) and one **wide shot of the whole
+  set** (`wideSet: true` or framing `wide`).
+- **Every shot has a real camera move**: `push`, `pull`, `orbit`, `snap` (quick
+  ease-out zoom with a small FOV change) or `whip` (fast sideways swing with a
+  streak overlay).
+- **A new angle every 2.0 s or faster**: `cam2.at` is 1.4-1.5 s in every shot, the
+  remaining part of the shot is <= 2.0 s, and the end lockup adds `cam3`.
+- **Twist in the last 10 s**: `scripts/finalize_story_batch.mjs` (run after
+  `alloc_story.py`) marks every non-END shot that starts at 55.0 s or later with
+  `twist: true`; the gate fails if no twist shot lands in the last 10 s.
+- **Runtime 65.00 s**: `scripts/alloc_story.py` caps each body shot at 2.95 s
+  (hard cap 3.04 s), keeps the end lockup at >= 4.2 s and hits exactly 1950 frames.
+
+### 8.2 v4 engine additions
+
+- `CamMove = 'push' | 'pull' | 'orbit' | 'snap' | 'whip'` in `model.ts` / `types.ts`;
+  `camAt()` interpolates push/pull, orbit arc, snap (ease-out over the first 38 %
+  plus FOV) and whip (ease-out over the first 28 %).
+- `Story3DScene.tsx` plays a camera chain (`cam` -> `cam2` -> `cam3`) and draws a
+  whip streak overlay for the first frames after a whip cut.
+- New cast looks: `photographer`, `driver`, `waitress`, `librarian`; new poses:
+  `touch`, `write`; new holds: `letter`, `book`, `camera`.
+- Five new set builders in `sets.ts`: `buildPhotoStudio`, `buildNightBus`,
+  `buildCandleDiner`, `buildClockLibrary`, `buildPostOffice` — each with its own
+  walls, floor, props, lamps, glow, fog, particles and `Foreground` silhouette.
+- Hook scorer vocabulary extended for the new rules (`steal`, `visit`, `know`,
+  `arrive`, `write`, `camera`, `candle`, `bus`, `book`, `library`, `letter`,
+  `years`, `future`, `memories`, ...).
+- New gate `scripts/check-story-shots.mjs` runs in the `sanity` job before
+  `scripts/sanity.mjs` on every CI run.
+
+Full scripts, shot tables, 3 scored hooks, hashtags and caption lines:
+[`docs/stories-2026-12-23.md`](stories-2026-12-23.md) and
+[`docs/release-notes-batch-2026-12-23.md`](release-notes-batch-2026-12-23.md).
+
+---
+
+## 9. URGENT remake — `batch-2026-12-21-v4` (7 beats, 72-88 s, viral patterns)
+
+Release: **`batch-2026-12-21-v4`** on `Tyty97299/techin60`. This pass remakes only
+the two 2026-12-21 stories that had not posted yet. `story-door-future` (14:24 ET,
+already live) and all older releases are not touched.
+
+| Order | Post (ET) | slug | Rule | Set | Runtime |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 17:36 (17:00 slot) | `story-forbidden-red` | Red gets your house taken. | `paintTown` | 86.00 s |
+| 2 | 20:48 (20:15 slot) | `story-bell-chooses` | One bell chooses your family. | `bellTower` | 86.00 s |
+
+### 9.1 What the 50K+ posts do (research notes)
+
+Sources: github `laSenu/roblox-in-this-town` `references/viral_patterns.md`,
+fableclip.com 7-beats guide, townrule.com guide. Measured hits: @laultimaluzz
+elevator Part 1 = 73.2K IG likes, 98K FB likes, 6.4M views; Part 2 = 55K likes,
+2.2M views; @neyroblox23 huss story = 132.2K TikTok likes, 2.9M views;
+@larpniverse = 36M views.
+
+- **Seven beats:** (1) rule = first words "In this town," + absurd visual rule,
+  nothing before it; (2) roll call = 3-5 stock townspeople, each shows the rule in
+  one gag, own shot, escalating; (3) "but me" = the hero is the exception /
+  underdog; (4) trigger = routine breaks; (5) plan = one, two, three: no plan;
+  (6) whole town watches = public crowd moment; (7) flip = last line turns the
+  rule around and begs for Part 2.
+- **Named people, exact numbers, real dialogue, a planted detail** that comes back
+  in the flip, and a **running chant** viewers can quote in comments.
+- **Comment bait** that fits the rule + the exact caption ending
+  "PART 1. Made-up story. Comment PART 2 if you want the rest."
+- **Hook:** hero big and sharp by 1.5 s, best at frame 0; medium, head ~10-15 %
+  of frame height; the rule is visible on the character with sound off (red hoodie
+  and red splash; giant gold bell above the hero). No title card before the rule.
+- **Places and camera:** one place per story, revisited from new angles; camera
+  travels on every shot (push, pull, orbit, snap, whip); shots 1.4-2.6 s.
+- **World:** warm practical windows and lanterns, world text on signs, doors,
+  banners, clocks and calendars; one mood/colour per place.
+- **Characters:** one recurring hero in the same red hoodie + gold star emblem +
+  yellow cap in every episode; side roles read from one piece (chef hat, mail
+  cap + satchel, glasses + bun, top hat + gold sash, Warden cap + gold trim).
+- **Graphics:** comic stickers (speed lines, ZZZ, ???, clock, 1 HOUR LATER,
+  SPLAT!, GASP!, WINNER!, PULL!), plus word-by-word captions (1-3 words, heavy
+  ink outline, stressed word yellow).
+- **Sound:** voice + SFX on every visible event, no music.
+
+### 9.2 Engine additions for this pass
+
+- `StoryCastDef` looks `baker`, `mailman`, `grandma`, `mayor`, `teacher`; the
+  `hero` look now carries his signature yellow cap and gold chest emblem (used by
+  every new story). Extra one-piece role markers: chef hat, apron, top hat, sash,
+  satchel.
+- Holds `trophy`, `bell`, `bucket`, `cake`, `strawberry`, `coat`.
+- `story3d` scenes accept `stickers` (screen-space comic tags with `kind`
+  `tag` / `burst` / `zzz` / `question` / `clock` / `lines` / `hour`) and a
+  `beat` label (`rule`, `rollcall`, `me`, `trigger`, `plan`, `town`, `flip`).
+- `paintTown` now has shop signs (BAKERY / TOWN HALL / POST OFFICE), a big NO RED
+  sign, lit windows with a neighbour in each house, paper lanterns and a contest
+  stage (banner, bunting, podium, golden key) under prop `contest`.
+- `bellTower` now has the WINTER BELL sign, RING ONCE • WIN EVERYTHING line,
+  ONE KID ONLY plaque, a DEC calendar and a lit skyline under prop `townWake`.
+- `captionsStyle: "viral"` selects `ViralCaptions.tsx`: 1-3 word chunks, heavy
+  ink outline, no card, key word in yellow, current word pops in sync.
+- `scripts/score-story-hooks.mjs` accepts a batch file argument; vocabulary now
+  covers the red / bell rules.
+- Pipeline: `out/build_stories_v5.mjs` -> `score-story-hooks.mjs <batch>` ->
+  `out/tts_fill.py` -> `scripts/alloc_v5.py` (86.0 s, shots 1.4-2.5 s, 2580
+  frames) -> `scripts/finalize_v5.mjs` (twist from 70.0 s) ->
+  `scripts/check-v5.mjs` -> `scripts/sanity.mjs`.
+- Gate `scripts/check-v5.mjs` enforces: 7 beats present, runtime 72-88 s, every
+  shot 1.4-2.6 s, real move on cam/cam2/cam3, second angle inside 1.6 s, no
+  repeated neighbouring framing, max 1 tight close-up in any 6 shots and never
+  in a row, two-or-more-people shots 25-60 %, hook <= 8 words and best-scored,
+  lines <= 12 words, twist in the last 10 s, PART 1 lockup, exact caption ending
+  and exact 2026-12-21 slots.
+
+Full scripts, 7-beat map, shot tables, 3 scored hooks, hashtags and caption lines:
+[`docs/stories-2026-12-21-v4.md`](stories-2026-12-21-v4.md) and
+[`docs/release-notes-batch-2026-12-21-v4.md`](release-notes-batch-2026-12-21-v4.md).

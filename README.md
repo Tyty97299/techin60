@@ -8,6 +8,15 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
 > (for example `batch-2026-12-22`) stay untouched as an archive. Every new video is one
 > standalone, made-up **Part 1** story built on a new absurd town rule.
 
+## Latest urgent pass — `batch-2026-12-21-v4` (two remade stories, 86 s, 7 beats)
+
+URGENT remake of the two 2026-12-21 stories that had not posted yet: `story-forbidden-red` (17:00 ET slot, posts 17:36 ET) and `story-bell-chooses` (20:15 ET slot, posts 20:48 ET). `story-door-future` was live and is not touched. Release: **`batch-2026-12-21-v4`** on `Tyty97299/techin60`.
+
+- **7 beats** (rule, roll call gags, but me, trigger, plan, whole town watches, flip), 86.00 s each, 34 shots, shots 1.4-2.6 s with a real camera move and a second angle every ~1.4 s.
+- **Hero:** red hoodie + gold star emblem + yellow cap in both stories. **World text** on signs, banners and calendars; **comic stickers**; **viral word-by-word captions** with the stressed word in yellow.
+- **Docs:** [`docs/stories-2026-12-21-v4.md`](docs/stories-2026-12-21-v4.md), [`docs/release-notes-batch-2026-12-21-v4.md`](docs/release-notes-batch-2026-12-21-v4.md), format notes in section 9 of [`docs/in-this-town-format.md`](docs/in-this-town-format.md).
+- **Gate:** `node scripts/check-v5.mjs` (7 beats, 72-88 s, shot length, cut cadence, framing variety, tight-shot limit, 25-60 % multi-person shots, twist in the last 10 s).
+
 ## What the format is
 
 - **Story engine:** the first spoken line is inside the first **1.5 s** (`voiceStart` 0.05), **8 words or fewer**,
@@ -21,42 +30,50 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
   blinking, eye glance and talking mouths, arms with shoulder + elbow joints, blocky hands with thumbs and an
   arm-swing walk cycle, cinematic lighting (coloured glow, rim light, flicker, fog, soft shadows, particles),
   foreground silhouettes, floor reflections and story props (phone, suitcase, brass key, rope, ticket, coin).
-- **Sets:** `mirrorHall`, `trainPlatform`, `wellSquare` (new in v3), `elevatorHall`, `bedroom` (with a train door in
-  the wall), `doorHall`, `paintTown`, `shadowHall`, `attic`, `bellTower`.
-- **Camera:** smooth push-ins, orbits, snaps, low angles; hard cuts every 1.5–3.2 s (each shot can carry a second cut `cam2`).
-  The camera cuts to the face on the line that matters.
+- **Sets (v4):** `photoStudio`, `nightBus`, `candleDiner`, `clockLibrary`, `postOffice` (new in batch 2026-12-23, one per
+  story, each with its own colour accent), plus v3 `mirrorHall`, `trainPlatform`, `wellSquare` and v2 `elevatorHall`,
+  `bedroom`, `doorHall`, `paintTown`, `shadowHall`, `attic`, `bellTower`.
+- **Camera (v4):** a real move on every shot — `push`, `pull`, `orbit`, `snap` zoom or `whip` cut — and a second camera
+  cut (`cam2`) at ~1.4–1.5 s so a new angle arrives every 2.0 s or faster; the end lockup adds `cam3`.
+- **Shot variety (v4):** every shot has a framing tag (`wide`, `two`, `ots`, `low`, `high`, `insert`, `tight`); no two
+  neighbouring shots share a framing, at most one tight face snap per 4 shots, and every story has a walking shot, a
+  hand-touches-object shot and a wide shot of the whole set. Enforced by `scripts/check-story-shots.mjs`.
 - **Output:** 1080x1920, 30 fps, H.264 + AAC, 65.00 s, voice (`en-US-AndrewMultilingualNeural`, rate `+38%`)
   plus synthesized SFX; **no music**.
 - **Captions:** whole clauses stay on screen (split only on comma / sentence punctuation), key word in the episode
   accent colour, current word in the ink pill, font 48–54 px, always inside the safe zone.
 - **Original stories:** every story is made up for @tylian.dev and is not copied from another creator.
 
-## Current batch — `batch-2026-12-22-v3` (4 standalone Part 1 stories, 2026-12-22)
+## Current batch — `batch-2026-12-23` (5 standalone Part 1 stories, v4 shots, 2026-12-23)
 
-| Slot (ET) | # | Slug | Absurd rule | Release assets |
-| --- | --- | --- | --- | --- |
-| 11:00 | 1 | `story-mirror-midnight` | Your reflection walks out of the glass at midnight. | `story-mirror-midnight.mp4`, `story-mirror-midnight-contact-sheet.jpg` |
-| 14:00 | 2 | `story-last-train` | The last train keeps one passenger every night. | `story-last-train.mp4`, `story-last-train-contact-sheet.jpg` |
-| 17:00 | 3 | `story-wish-costs` | Every wish costs one memory. | `story-wish-costs.mp4`, `story-wish-costs-contact-sheet.jpg` |
-| 20:00 | 4 | `story-last-call` | The last phone call of the night comes from tomorrow. | `story-last-call.mp4`, `story-last-call-contact-sheet.jpg` |
+| Slot (ET) | # | Slug | Absurd rule | New set | Accent | Release assets |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08:00 | 1 | `story-photo-face` | Cameras keep the last face they see. | `photoStudio` | `#FF5A5F` / `#FFD166` | `story-photo-face.mp4`, `story-photo-face-contact-sheet.jpg` |
+| 11:00 | 2 | `story-night-bus` | The night bus only stops at your happiest day. | `nightBus` | `#B8F03A` / `#A26BFF` | `story-night-bus.mp4`, `story-night-bus-contact-sheet.jpg` |
+| 14:00 | 3 | `story-candle-diner` | Blowing out a candle steals one year from your family. | `candleDiner` | `#FF5FA2` / `#2EE6C9` | `story-candle-diner.mp4`, `story-candle-diner-contact-sheet.jpg` |
+| 17:00 | 4 | `story-clock-library` | Library books show your future on the last page. | `clockLibrary` | `#F4C95D` / `#3FD08A` | `story-clock-library.mp4`, `story-clock-library-contact-sheet.jpg` |
+| 20:00 | 5 | `story-letter-next` | Letters arrive one week before you write them. | `postOffice` | `#FF4D4D` / `#FFD23F` | `story-letter-next.mp4`, `story-letter-next-contact-sheet.jpg` |
 
-- **Format bible + style reference + animation fixes + hook scoring:** [`docs/in-this-town-format.md`](docs/in-this-town-format.md)
-- **All 4 scripts, shot lists, 3 scored hooks, hashtags and caption lines:** [`docs/stories-2026-12-22-v3.md`](docs/stories-2026-12-22-v3.md)
-- **Release notes (hashtags + chosen caption line per story):** [`docs/release-notes-batch-2026-12-22-v3.md`](docs/release-notes-batch-2026-12-22-v3.md)
-- **Previous batch:** `batch-2026-12-22-v2` (5 stories, `docs/stories-2026-12-22-v2.md`), release untouched.
+- **Format bible + style reference + shot plan + set list:** [`docs/in-this-town-format.md`](docs/in-this-town-format.md)
+- **All 5 scripts, shot tables, 3 scored hooks, hashtags and caption lines:** [`docs/stories-2026-12-23.md`](docs/stories-2026-12-23.md)
+- **Release notes (hashtags + chosen caption line per story):** [`docs/release-notes-batch-2026-12-23.md`](docs/release-notes-batch-2026-12-23.md)
+- **Previous batch:** `batch-2026-12-22-v3` (4 stories, `docs/stories-2026-12-22-v3.md`), release untouched.
+- **Earlier batch:** `batch-2026-12-22-v2` (5 stories, `docs/stories-2026-12-22-v2.md`), release untouched.
 - **Daily plan for the niche:** [`docs/weekly-plan.md`](docs/weekly-plan.md) (generated by `node scripts/weekly-plan.mjs`)
 - **Style reference:** Instagram reel `DhDT_0HMyEp` by `@laultimaluzz` (La Ultima Luz) — recorded in
-  `docs/in-this-town-format.md`. The thumbnail Tylian saved as `techin60/refs/laultimaluzz_thumb.jpg` was not
-  present in this workspace, so the look was built from Tylian's written description.
+  `docs/in-this-town-format.md`. `refs/laultimaluzz_thumb.jpg` is a **placeholder only** and is not in this workspace,
+  so the look was built from Tylian's written description.
 
 ### Story pipeline
 
 ```bash
-node out/build_stories_v3.mjs       # local generator: writes the 4 story JSONs + src/episodes/batch.json
-node scripts/score-story-hooks.mjs  # scores all 3 hooks per story, checks scene 1 = best hook
-python3 scripts/tts.py <slug>       # voice-over + word timings (edge-tts)
-python3 scripts/alloc_story.py      # fits each story to 65.00 s, 4.2 s end lockup
-node scripts/sanity.mjs <slugs>     # caption + safe-zone visual sanity check
+node out/build_stories_v4.mjs            # local generator: writes the 5 story JSONs + src/episodes/batch.json
+node scripts/score-story-hooks.mjs      # scores all 3 hooks per story, checks scene 1 = best hook
+python3 scripts/tts.py <slug>           # voice-over + word timings (edge-tts)
+python3 scripts/alloc_story.py          # fits each story to 65.00 s, 2.95 s shot cap, 4.2 s end lockup
+node scripts/finalize_story_batch.mjs   # marks the twist shots (start >= 55.0 s)
+node scripts/check-story-shots.mjs      # v4 shot gate: framing, moves, cut cadence, walk/touch/wide, twist, new sets/rules
+node scripts/sanity.mjs <slugs>         # caption + safe-zone visual sanity check
 node scripts/render.mjs <slug> out/<slug>.mp4
 ```
 
