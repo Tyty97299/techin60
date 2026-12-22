@@ -136,18 +136,25 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
       - name: Sync tarball
         run: |
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
       - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
-        run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
+        run: |
+          node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4 2>&1 | tee /tmp/render.log
+          exit ${PIPESTATUS[0]}
       - name: Check duration and format (gate 64.9-65.1 s)
         run: |
           f="out/${{ matrix.slug }}.mp4"
@@ -173,6 +180,17 @@ jobs:
             out/${{ matrix.slug }}.mp4
             out/${{ matrix.slug }}-contact-sheet.jpg
           if-no-files-found: error
+      - name: Publish render log on failure
+        if: failure()
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp /tmp/render.log "docs/_render-debug-${{ matrix.slug }}.txt" 2>/dev/null || echo "no render log" > "docs/_render-debug-${{ matrix.slug }}.txt"
+          git fetch origin main
+          git checkout -B main origin/main
+          git add "docs/_render-debug-${{ matrix.slug }}.txt"
+          git commit -m "debug: render log ${{ matrix.slug }} [skip ci]" || true
+          git push origin main || echo "WARN: debug push skipped"
 
   publish:
     needs: render
