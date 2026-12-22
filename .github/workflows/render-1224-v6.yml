@@ -12,13 +12,9 @@ concurrency:
 
 env:
   GH_REPO: Tyty97299/techin60
-  BATCH_SLUGS: >-
-    story-train-voice
-    story-well-name
-    story-mirror-spare
-    story-toy-secret
-    story-shadow-lie
+  BATCH_SLUGS: story-train-voice story-well-name story-mirror-spare story-toy-secret story-shadow-lie
   RELEASE_TAG: batch-2026-12-24
+  SYNC_URL: https://pomf2.lain.la/f/v6q57dou.tar.gz
 
 jobs:
   prepare:
@@ -29,16 +25,14 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Sync batch 2026-12-24 source tarball
-        env:
-          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+      - name: Sync batch 2026-12-24 source tarball and push source to main
         run: |
           git config user.name "techin60-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B main origin/main
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
-          git add -A src public/audio public/fonts scripts docs README.md analytics metrics .github || true
+          git add -A src public/audio public/fonts scripts docs README.md analytics metrics || true
           if git diff --cached --quiet; then
             echo "no source changes to commit"
           else
@@ -56,7 +50,7 @@ jobs:
           node-version: 24
       - name: Generate sound effects
         run: node scripts/generate-sfx.mjs 66
-      - name: Verify no background music in the render engine (story niche)
+      - name: Verify no background music in the story niche
         run: |
           if grep -rn "techin60-bed.wav" src/engine/story3d src/engine/SceneRouter.tsx src/TechIn60.tsx src/episodes/story-train-voice.json src/episodes/story-well-name.json src/episodes/story-mirror-spare.json src/episodes/story-toy-secret.json src/episodes/story-shadow-lie.json; then
             echo "ERROR: music bed referenced by the story niche"
@@ -81,8 +75,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --title "In This Town - batch 2026-12-24 (5 stories, plain rule + personal choice, 65 s)" \
-              --notes-file docs/release-notes-batch-2026-12-24.md
+            gh release create "$RELEASE_TAG" --title "In This Town - batch 2026-12-24 (5 stories, plain rule + personal choice, 65 s)" --notes-file docs/release-notes-batch-2026-12-24.md
           fi
       - uses: actions/upload-artifact@v4
         with:
@@ -102,15 +95,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - run: npx remotion browser ensure
-      - name: Sync batch 2026-12-24 source tarball
-        env:
-          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+      - name: Sync tarball
         run: |
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
@@ -119,27 +109,10 @@ jobs:
       - name: Visual sanity check (captions + safe zones, all 5 stories)
         run: |
           {
-            echo "--- env ---"; node -v; uname -a;
-            CH=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1);
-            echo "chrome=$CH";
-            if [ -n "$CH" ]; then ldd "$CH" 2>&1 | grep "not found" || echo "no missing chrome libs"; fi
-            echo "--- sanity ---";
-            node scripts/sanity.mjs $BATCH_SLUGS 2>&1;
-            echo "SANITY_EXIT=$?";
+            node scripts/sanity.mjs $BATCH_SLUGS 2>&1
+            echo "SANITY_EXIT=$?"
           } | tee /tmp/sanity.txt
           grep -q "SANITY_EXIT=0" /tmp/sanity.txt
-      - name: Publish sanity log on failure
-        if: failure()
-        run: |
-          git config user.name "techin60-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          git checkout -B main origin/main
-          cp /tmp/sanity.txt docs/_sanity-debug.txt 2>/dev/null || echo "no sanity output captured" > docs/_sanity-debug.txt
-          git add docs/_sanity-debug.txt
-          git commit -m "debug: batch 2026-12-24 sanity log [skip ci]" || true
-          git pull --rebase --autostash origin main || true
-          git push origin main || echo "WARN: debug push skipped"
 
   render:
     needs: [prepare, sanity]
@@ -166,15 +139,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Sync batch 2026-12-24 source tarball
-        env:
-          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+      - name: Sync tarball
         run: |
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
       - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
         run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
-      - name: Check duration and format
+      - name: Check duration and format (gate 64.9-65.1 s)
         run: |
           f="out/${{ matrix.slug }}.mp4"
           ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
@@ -205,9 +176,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
       - name: Verify all 5 stories and contact sheets are on the release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
