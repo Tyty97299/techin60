@@ -1,0 +1,91 @@
+name: Re-render 12-23 voice fix (story-night-bus, story-candle-diner -> batch-2026-12-23-voice)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-voice-fix
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  RELEASE_TAG: batch-2026-12-23-voice
+  SYNC_URL: https://pomf2.lain.la/f/crurvwq1.tar.gz
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        slug:
+          - story-night-bus
+          - story-candle-diner
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync fixed source (first matrix job pushes to main)
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git add -A src scripts docs README.md public/audio public/fonts || true
+          if git diff --cached --quiet; then
+            echo "no source changes to commit"
+          else
+            git commit -m "fix: 12-23 stories back to exactly 1950 frames (65.00 s) + voice docs [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || echo "WARN: push skipped (other job may have pushed)"
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
+      - name: Sync tarball
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: |
+          node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4 2>&1 | tee /tmp/render.log
+          exit ${PIPESTATUS[0]}
+      - name: Check duration and format (gate 64.9-65.1 s)
+        run: |
+          f="out/${{ matrix.slug }}.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ matrix.slug }}.mp4" \
+            -vf "select='eq(n\\,45)+eq(n\\,360)+eq(n\\,720)+eq(n\\,1080)+eq(n\\,1500)+eq(n\\,1830)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 "out/${{ matrix.slug }}-contact-sheet.jpg"
+      - name: Publish story to the 12-23 voice release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "$RELEASE_TAG" "out/${{ matrix.slug }}.mp4" "out/${{ matrix.slug }}-contact-sheet.jpg" --clobber
+      - name: Verify release has 10 assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 15
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort
+          test "$(gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | wc -l)" -eq 10
