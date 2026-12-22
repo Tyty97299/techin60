@@ -1,0 +1,200 @@
+name: Render batch 2026-12-24 (In This Town v6, 5 stories, 65 s)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-1224-v6
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  BATCH_SLUGS: >-
+    story-train-voice
+    story-well-name
+    story-mirror-spare
+    story-toy-secret
+    story-shadow-lie
+  RELEASE_TAG: batch-2026-12-24
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync batch 2026-12-24 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git add -A src public/audio public/fonts scripts docs README.md analytics metrics .github || true
+          if git diff --cached --quiet; then
+            echo "no source changes to commit"
+          else
+            git commit -m "feat: batch 2026-12-24 (5 In This Town stories, plain rule + personal choice, 65 s) [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || { echo "ERROR: push to main failed"; exit 1; }
+          fi
+      - name: Verify docs are present
+        run: |
+          ls -la docs/stories-2026-12-24.md docs/release-notes-batch-2026-12-24.md
+          test -f docs/stories-2026-12-24.md
+          test -f docs/release-notes-batch-2026-12-24.md
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Generate sound effects
+        run: node scripts/generate-sfx.mjs 66
+      - name: Verify no background music in the render engine (story niche)
+        run: |
+          if grep -rn "techin60-bed.wav" src/engine/story3d src/engine/SceneRouter.tsx src/TechIn60.tsx src/episodes/story-train-voice.json src/episodes/story-well-name.json src/episodes/story-mirror-spare.json src/episodes/story-toy-secret.json src/episodes/story-shadow-lie.json; then
+            echo "ERROR: music bed referenced by the story niche"
+            exit 1
+          fi
+          echo "OK: no music bed for In This Town stories"
+      - name: Commit generated assets back to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          git add public/fonts public/audio public/music public/sfx src/episodes/generated || true
+          if git diff --cached --quiet; then
+            echo "no asset changes"
+          else
+            git commit -m "chore: regenerate batch 2026-12-24 assets and SFX [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || echo "WARN: asset push skipped"
+          fi
+      - name: Create the batch-2026-12-24 release early
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --title "In This Town - batch 2026-12-24 (5 stories, plain rule + personal choice, 65 s)" \
+              --notes-file docs/release-notes-batch-2026-12-24.md
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assets
+          path: |
+            public/audio
+            public/fonts
+            public/sfx
+            src/episodes/generated
+          if-no-files-found: error
+
+  sanity:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - name: Sync batch 2026-12-24 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Batch 2026-12-24 shot and story gate
+        run: node scripts/check-v6.mjs
+      - name: Visual sanity check (captions + safe zones, all 5 stories)
+        run: node scripts/sanity.mjs $BATCH_SLUGS
+
+  render:
+    needs: [prepare, sanity]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        slug:
+          # order = slot order: 08:00, 11:00, 14:00, 17:00, 20:00 ET
+          - story-train-voice
+          - story-well-name
+          - story-mirror-spare
+          - story-toy-secret
+          - story-shadow-lie
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Sync batch 2026-12-24 source tarball
+        env:
+          SYNC_URL: https://pomf2.lain.la/f/6939witb.tar.gz
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4
+      - name: Check duration and format
+        run: |
+          f="out/${{ matrix.slug }}.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Build contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ matrix.slug }}.mp4" \
+            -vf "select='eq(n\\,45)+eq(n\\,360)+eq(n\\,720)+eq(n\\,1080)+eq(n\\,1500)+eq(n\\,1830)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 "out/${{ matrix.slug }}-contact-sheet.jpg"
+      - name: Publish this story to the release as soon as it is ready
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "$RELEASE_TAG" "out/${{ matrix.slug }}.mp4" "out/${{ matrix.slug }}-contact-sheet.jpg" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.slug }}
+          path: |
+            out/${{ matrix.slug }}.mp4
+            out/${{ matrix.slug }}-contact-sheet.jpg
+          if-no-files-found: error
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify all 5 stories and contact sheets are on the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort > /tmp/assets.txt
+          cat /tmp/assets.txt
+          fail=0
+          for s in $BATCH_SLUGS; do
+            grep -qx "${s}.mp4" /tmp/assets.txt || { echo "MISSING ${s}.mp4"; fail=1; }
+            grep -qx "${s}-contact-sheet.jpg" /tmp/assets.txt || { echo "MISSING ${s}-contact-sheet.jpg"; fail=1; }
+          done
+          test "$(wc -l < /tmp/assets.txt)" -eq 10 || { echo "expected 10 assets"; fail=1; }
+          exit $fail
