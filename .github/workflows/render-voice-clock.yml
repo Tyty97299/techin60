@@ -1,0 +1,71 @@
+name: Re-render story-clock-library (batch-2026-12-23-voice)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-voice-clock
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  RELEASE_TAG: batch-2026-12-23-voice
+  SLUG: story-clock-library
+  SYNC_URL: https://pomf2.lain.la/f/crurvwq1.tar.gz
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Ensure ffmpeg (runners usually ship it)
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            timeout 150 sudo apt-get update -qq || true
+            timeout 150 sudo apt-get install -y -qq ffmpeg || true
+          fi
+          ffmpeg -version | head -1
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
+      - name: Sync tarball
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Render $SLUG (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: |
+          node scripts/render.mjs "$SLUG" "out/$SLUG.mp4" 2>&1 | tee /tmp/render.log
+          exit ${PIPESTATUS[0]}
+      - name: Check duration and format (gate 64.9-65.1 s)
+        run: |
+          f="out/$SLUG.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i "out/$SLUG.mp4" \
+            -vf "select='eq(n\\,45)+eq(n\\,360)+eq(n\\,720)+eq(n\\,1080)+eq(n\\,1500)+eq(n\\,1830)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 "out/$SLUG-contact-sheet.jpg"
+      - name: Publish to the 12-23 voice release and verify 10 assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "$RELEASE_TAG" "out/$SLUG.mp4" "out/$SLUG-contact-sheet.jpg" --clobber
+          sleep 10
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort
+          test "$(gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | wc -l)" -eq 10
