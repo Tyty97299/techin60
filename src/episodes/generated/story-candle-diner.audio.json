@@ -1,8 +1,214 @@
 {
   "slug": "story-candle-diner",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
+  "voiceStyle": "storytime",
   "scenes": {
+    "s3-05": {
+      "audio": "audio/story-candle-diner/s3-05.mp3",
+      "voice": "Why was she hiding her hands?",
+      "duration": 1.272,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.055,
+          "end": 0.146
+        },
+        {
+          "text": "was",
+          "start": 0.146,
+          "end": 0.228
+        },
+        {
+          "text": "she",
+          "start": 0.237,
+          "end": 0.356
+        },
+        {
+          "text": "hiding",
+          "start": 0.365,
+          "end": 0.639
+        },
+        {
+          "text": "her",
+          "start": 0.648,
+          "end": 0.73
+        },
+        {
+          "text": "hands?",
+          "start": 0.739,
+          "end": 1.14
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.272,
+        "summary": [
+          "speak:'Why was she hiding her hands?' rate=+37% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-03": {
+      "audio": "audio/story-candle-diner/s3-03.mp3",
+      "voice": "Tonight was my sixteenth birthday at the diner.",
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.047,
+          "end": 0.326
+        },
+        {
+          "text": "was",
+          "start": 0.336,
+          "end": 0.485
+        },
+        {
+          "text": "my",
+          "start": 0.494,
+          "end": 0.653
+        },
+        {
+          "text": "sixteenth",
+          "start": 0.662,
+          "end": 1.11
+        },
+        {
+          "text": "birthday",
+          "start": 1.11,
+          "end": 1.437
+        },
+        {
+          "text": "at",
+          "start": 1.446,
+          "end": 1.52
+        },
+        {
+          "text": "the",
+          "start": 1.521,
+          "end": 1.567
+        },
+        {
+          "text": "diner.",
+          "start": 1.577,
+          "end": 1.912
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.04,
+        "summary": [
+          "speak:'Tonight was my sixteenth birthday at the diner.' rate=+34% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-04": {
+      "audio": "audio/story-candle-diner/s3-04.mp3",
+      "voice": "Mum lit sixteen candles and smiled.",
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.056,
+          "end": 0.306
+        },
+        {
+          "text": "lit",
+          "start": 0.315,
+          "end": 0.427
+        },
+        {
+          "text": "sixteen",
+          "start": 0.435,
+          "end": 0.766
+        },
+        {
+          "text": "candles",
+          "start": 0.774,
+          "end": 1.169
+        },
+        {
+          "text": "and",
+          "start": 1.331,
+          "end": 1.468
+        },
+        {
+          "text": "smiled.",
+          "start": 1.476,
+          "end": 1.895
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.016,
+        "summary": [
+          "speak:'Mum lit sixteen candles and smiled.' rate=+55% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-07": {
+      "audio": "audio/story-candle-diner/s3-07.mp3",
+      "voice": "I laughed. 'Nice wig, Mum.' She didn't laugh.",
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.064,
+          "end": 0.143
+        },
+        {
+          "text": "laughed.",
+          "start": 0.143,
+          "end": 0.525
+        },
+        {
+          "text": "Nice",
+          "start": 0.832,
+          "end": 1.0
+        },
+        {
+          "text": "wig,",
+          "start": 1.04,
+          "end": 1.273
+        },
+        {
+          "text": "Mum",
+          "start": 1.281,
+          "end": 1.473
+        },
+        {
+          "text": "She",
+          "start": 1.946,
+          "end": 2.074
+        },
+        {
+          "text": "didn't",
+          "start": 2.082,
+          "end": 2.218
+        },
+        {
+          "text": "laugh.",
+          "start": 2.218,
+          "end": 2.523
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.664,
+        "summary": [
+          "speak:'I laughed.' rate=+57% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Nice wig, Mum.' She didn't laugh.\" rate=+56% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
     "s3-01": {
       "audio": "audio/story-candle-diner/s3-01.mp3",
       "voice": "In this town, candles steal your family's years.",
@@ -11,475 +217,432 @@
       "words": [
         {
           "text": "In",
-          "start": 0.063,
+          "start": 0.054,
           "end": 0.136
         },
         {
           "text": "this",
           "start": 0.136,
-          "end": 0.263
+          "end": 0.272
         },
         {
           "text": "town,",
-          "start": 0.263,
-          "end": 0.58
+          "start": 0.281,
+          "end": 0.625
         },
         {
           "text": "candles",
-          "start": 0.761,
-          "end": 1.051
+          "start": 0.894,
+          "end": 1.218
         },
         {
           "text": "steal",
-          "start": 1.06,
-          "end": 1.341
+          "start": 1.227,
+          "end": 1.514
         },
         {
           "text": "your",
-          "start": 1.341,
-          "end": 1.413
+          "start": 1.523,
+          "end": 1.613
         },
         {
           "text": "family's",
-          "start": 1.413,
-          "end": 1.757
+          "start": 1.622,
+          "end": 1.973
         },
         {
           "text": "years.",
-          "start": 1.757,
-          "end": 2.21
+          "start": 1.982,
+          "end": 2.36
         }
-      ]
-    },
-    "s3-02": {
-      "audio": "audio/story-candle-diner/s3-02.mp3",
-      "voice": "One candle. One year gone from someone.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.072,
-          "end": 0.208
-        },
-        {
-          "text": "candle.",
-          "start": 0.208,
-          "end": 0.525
-        },
-        {
-          "text": "One",
-          "start": 0.833,
-          "end": 0.942
-        },
-        {
-          "text": "year",
-          "start": 0.951,
-          "end": 1.033
-        },
-        {
-          "text": "gone",
-          "start": 1.033,
-          "end": 1.196
-        },
-        {
-          "text": "from",
-          "start": 1.196,
-          "end": 1.295
-        },
-        {
-          "text": "someone.",
-          "start": 1.295,
-          "end": 1.585
-        }
-      ]
-    },
-    "s3-03": {
-      "audio": "audio/story-candle-diner/s3-03.mp3",
-      "voice": "Tonight was my sixteenth birthday at the diner.",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Tonight",
-          "start": 0.072,
-          "end": 0.317
-        },
-        {
-          "text": "was",
-          "start": 0.317,
-          "end": 0.435
-        },
-        {
-          "text": "my",
-          "start": 0.435,
-          "end": 0.553
-        },
-        {
-          "text": "sixteenth",
-          "start": 0.562,
-          "end": 0.969
-        },
-        {
-          "text": "birthday",
-          "start": 0.969,
-          "end": 1.332
-        },
-        {
-          "text": "at",
-          "start": 1.431,
-          "end": 1.504
-        },
-        {
-          "text": "the",
-          "start": 1.504,
-          "end": 1.549
-        },
-        {
-          "text": "diner.",
-          "start": 1.558,
-          "end": 1.884
-        }
-      ]
-    },
-    "s3-04": {
-      "audio": "audio/story-candle-diner/s3-04.mp3",
-      "voice": "Mum lit sixteen candles and smiled.",
-      "duration": 1.8,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.226
-        },
-        {
-          "text": "lit",
-          "start": 0.226,
-          "end": 0.344
-        },
-        {
-          "text": "sixteen",
-          "start": 0.344,
-          "end": 0.761
-        },
-        {
-          "text": "candles",
-          "start": 0.761,
-          "end": 1.069
-        },
-        {
-          "text": "and",
-          "start": 1.078,
-          "end": 1.123
-        },
-        {
-          "text": "smiled.",
-          "start": 1.123,
-          "end": 1.513
-        }
-      ]
-    },
-    "s3-05": {
-      "audio": "audio/story-candle-diner/s3-05.mp3",
-      "voice": "Why was she hiding her hands?",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Why",
-          "start": 0.063,
-          "end": 0.136
-        },
-        {
-          "text": "was",
-          "start": 0.136,
-          "end": 0.199
-        },
-        {
-          "text": "she",
-          "start": 0.208,
-          "end": 0.326
-        },
-        {
-          "text": "hiding",
-          "start": 0.326,
-          "end": 0.553
-        },
-        {
-          "text": "her",
-          "start": 0.553,
-          "end": 0.634
-        },
-        {
-          "text": "hands?",
-          "start": 0.634,
-          "end": 1.078
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.496,
+        "summary": [
+          "speak:'In this town,' rate=+38% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:\"candles steal your family's years.\" rate=+39% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-06": {
       "audio": "audio/story-candle-diner/s3-06.mp3",
       "voice": "I blew out one candle. Mum's hair turned grey.",
-      "duration": 2.4,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "blew",
-          "start": 0.118,
-          "end": 0.335
-        },
-        {
-          "text": "out",
-          "start": 0.344,
-          "end": 0.435
-        },
-        {
-          "text": "one",
-          "start": 0.435,
-          "end": 0.553
-        },
-        {
-          "text": "candle.",
-          "start": 0.553,
-          "end": 0.906
-        },
-        {
-          "text": "Mum's",
-          "start": 1.196,
-          "end": 1.341
-        },
-        {
-          "text": "hair",
-          "start": 1.341,
-          "end": 1.594
-        },
-        {
-          "text": "turned",
-          "start": 1.667,
-          "end": 1.83
-        },
-        {
-          "text": "grey.",
-          "start": 1.83,
-          "end": 2.12
-        }
-      ]
-    },
-    "s3-07": {
-      "audio": "audio/story-candle-diner/s3-07.mp3",
-      "voice": "I laughed. 'Nice wig, Mum.' She didn't laugh.",
-      "duration": 2.592,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "laughed.",
-          "start": 0.118,
-          "end": 0.471
-        },
-        {
-          "text": "Nice",
-          "start": 0.815,
-          "end": 0.906
-        },
-        {
-          "text": "wig,",
-          "start": 0.951,
-          "end": 1.15
-        },
-        {
-          "text": "Mum",
-          "start": 1.159,
-          "end": 1.368
-        },
-        {
-          "text": "She",
-          "start": 1.739,
-          "end": 1.83
-        },
-        {
-          "text": "didn't",
-          "start": 1.83,
-          "end": 1.966
-        },
-        {
-          "text": "laugh.",
-          "start": 1.966,
-          "end": 2.31
-        }
-      ]
-    },
-    "s3-08": {
-      "audio": "audio/story-candle-diner/s3-08.mp3",
-      "voice": "Second candle. Her hands shook. The knife fell.",
       "duration": 2.688,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Second",
-          "start": 0.063,
-          "end": 0.317
+          "text": "I",
+          "start": 0.074,
+          "end": 0.156
+        },
+        {
+          "text": "blew",
+          "start": 0.165,
+          "end": 0.423
+        },
+        {
+          "text": "out",
+          "start": 0.423,
+          "end": 0.542
+        },
+        {
+          "text": "one",
+          "start": 0.551,
+          "end": 0.726
         },
         {
           "text": "candle.",
-          "start": 0.326,
-          "end": 0.661
+          "start": 0.735,
+          "end": 1.149
         },
         {
-          "text": "Her",
-          "start": 0.96,
-          "end": 1.014
+          "text": "Mum's",
+          "start": 1.444,
+          "end": 1.702
         },
         {
-          "text": "hands",
-          "start": 1.014,
-          "end": 1.214
+          "text": "hair",
+          "start": 1.712,
+          "end": 2.026
         },
         {
-          "text": "shook.",
-          "start": 1.214,
-          "end": 1.495
+          "text": "turned",
+          "start": 2.026,
+          "end": 2.246
         },
         {
-          "text": "The",
-          "start": 1.793,
-          "end": 1.83
-        },
-        {
-          "text": "knife",
-          "start": 1.83,
-          "end": 2.065
-        },
-        {
-          "text": "fell.",
-          "start": 2.065,
-          "end": 2.4
+          "text": "grey.",
+          "start": 2.246,
+          "end": 2.551
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.688,
+        "summary": [
+          "speak:'I blew out one candle.' rate=+36% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"Mum's hair turned grey.\" rate=+31% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s3-09": {
-      "audio": "audio/story-candle-diner/s3-09.mp3",
-      "voice": "I stopped. 'Mum, what's happening?'",
-      "duration": 1.68,
+    "s3-02": {
+      "audio": "audio/story-candle-diner/s3-02.mp3",
+      "voice": "One candle. One year gone from someone.",
+      "duration": 2.016,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
+          "text": "One",
+          "start": 0.046,
+          "end": 0.278
         },
         {
-          "text": "stopped.",
-          "start": 0.127,
-          "end": 0.498
+          "text": "candle.",
+          "start": 0.287,
+          "end": 0.676
         },
         {
-          "text": "Mum",
-          "start": 0.824,
-          "end": 0.888
+          "text": "One",
+          "start": 0.991,
+          "end": 1.164
         },
         {
-          "text": "what's",
-          "start": 0.933,
-          "end": 1.06
+          "text": "year",
+          "start": 1.173,
+          "end": 1.283
         },
         {
-          "text": "happening",
-          "start": 1.06,
-          "end": 1.377
+          "text": "gone",
+          "start": 1.283,
+          "end": 1.456
+        },
+        {
+          "text": "from",
+          "start": 1.456,
+          "end": 1.566
+        },
+        {
+          "text": "someone.",
+          "start": 1.566,
+          "end": 1.885
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.016,
+        "summary": [
+          "speak:'One candle.' rate=+35% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'One year gone from someone.' rate=+37% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-10": {
       "audio": "audio/story-candle-diner/s3-10.mp3",
       "voice": "She said, 'Keep blowing, sweetheart. It's my turn.'",
-      "duration": 2.592,
+      "duration": 2.736,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "She",
-          "start": 0.082,
-          "end": 0.19
+          "start": 0.051,
+          "end": 0.152
         },
         {
           "text": "said,",
-          "start": 0.19,
-          "end": 0.426
+          "start": 0.16,
+          "end": 0.422
         },
         {
           "text": "Keep",
-          "start": 0.607,
-          "end": 0.77
+          "start": 0.693,
+          "end": 0.853
         },
         {
           "text": "blowing,",
-          "start": 0.77,
-          "end": 1.078
+          "start": 0.853,
+          "end": 1.149
         },
         {
           "text": "sweetheart.",
-          "start": 1.087,
-          "end": 1.585
+          "start": 1.166,
+          "end": 1.613
         },
         {
           "text": "It's",
-          "start": 1.857,
-          "end": 1.92
+          "start": 1.933,
+          "end": 2.037
         },
         {
           "text": "my",
-          "start": 1.92,
-          "end": 2.02
+          "start": 2.046,
+          "end": 2.167
         },
         {
           "text": "turn",
-          "start": 2.029,
-          "end": 2.319
+          "start": 2.176,
+          "end": 2.61
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.736,
+        "summary": [
+          "speak:\"She said, 'Keep blowing, sweetheart.\" rate=+48% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"It's my turn.'\" rate=+44% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-11": {
       "audio": "audio/story-candle-diner/s3-11.mp3",
       "voice": "Wait. Whose birthday was it?",
-      "duration": 1.584,
+      "duration": 1.704,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Wait.",
-          "start": 0.072,
-          "end": 0.308
+          "start": 0.056,
+          "end": 0.451
         },
         {
           "text": "Whose",
-          "start": 0.625,
-          "end": 0.743
+          "start": 0.766,
+          "end": 0.954
         },
         {
           "text": "birthday",
-          "start": 0.743,
-          "end": 1.024
+          "start": 0.963,
+          "end": 1.283
         },
         {
           "text": "was",
-          "start": 1.033,
-          "end": 1.15
+          "start": 1.283,
+          "end": 1.396
         },
         {
           "text": "it?",
-          "start": 1.159,
-          "end": 1.295
+          "start": 1.405,
+          "end": 1.565
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.704,
+        "summary": [
+          "speak:'Wait.' rate=+33% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'Whose birthday was it?' rate=+33% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-08": {
+      "audio": "audio/story-candle-diner/s3-08.mp3",
+      "voice": "Second candle. Her hands shook. The knife fell.",
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Second",
+          "start": 0.048,
+          "end": 0.355
+        },
+        {
+          "text": "candle.",
+          "start": 0.355,
+          "end": 0.685
+        },
+        {
+          "text": "Her",
+          "start": 0.992,
+          "end": 1.057
+        },
+        {
+          "text": "hands",
+          "start": 1.065,
+          "end": 1.291
+        },
+        {
+          "text": "shook.",
+          "start": 1.299,
+          "end": 1.549
+        },
+        {
+          "text": "The",
+          "start": 1.907,
+          "end": 1.94
+        },
+        {
+          "text": "knife",
+          "start": 1.949,
+          "end": 2.192
+        },
+        {
+          "text": "fell.",
+          "start": 2.192,
+          "end": 2.519
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.64,
+        "summary": [
+          "speak:'Second candle.' rate=+55% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'Her hands shook.' rate=+55% pitch=+1Hz vol=+0% gap=0.16",
+          "speak:'The knife fell.' rate=+49% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-14": {
+      "audio": "audio/story-candle-diner/s3-14.mp3",
+      "voice": "One by one, the candles went dark.",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.065,
+          "end": 0.27
+        },
+        {
+          "text": "by",
+          "start": 0.271,
+          "end": 0.382
+        },
+        {
+          "text": "one,",
+          "start": 0.392,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 1.017,
+          "end": 1.073
+        },
+        {
+          "text": "candles",
+          "start": 1.082,
+          "end": 1.511
+        },
+        {
+          "text": "went",
+          "start": 1.521,
+          "end": 1.66
+        },
+        {
+          "text": "dark.",
+          "start": 1.67,
+          "end": 1.996
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.136,
+        "summary": [
+          "speak:'One by one, the candles went dark.' rate=+34% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-17": {
+      "audio": "audio/story-candle-diner/s3-17.mp3",
+      "voice": "She was a little girl in Mum's booth.",
+      "duration": 1.608,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.073,
+          "end": 0.21
+        },
+        {
+          "text": "was",
+          "start": 0.219,
+          "end": 0.301
+        },
+        {
+          "text": "a",
+          "start": 0.301,
+          "end": 0.338
+        },
+        {
+          "text": "little",
+          "start": 0.338,
+          "end": 0.538
+        },
+        {
+          "text": "girl",
+          "start": 0.547,
+          "end": 0.812
+        },
+        {
+          "text": "in",
+          "start": 0.849,
+          "end": 0.94
+        },
+        {
+          "text": "Mum's",
+          "start": 0.94,
+          "end": 1.15
+        },
+        {
+          "text": "booth.",
+          "start": 1.159,
+          "end": 1.478
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.608,
+        "summary": [
+          "speak:\"She was a little girl in Mum's booth.\" rate=+37% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-12": {
       "audio": "audio/story-candle-diner/s3-12.mp3",
@@ -489,644 +652,707 @@
       "words": [
         {
           "text": "Mum",
-          "start": 0.072,
-          "end": 0.235
+          "start": 0.056,
+          "end": 0.213
         },
         {
           "text": "pushed",
-          "start": 0.235,
-          "end": 0.417
-        },
-        {
-          "text": "the",
-          "start": 0.417,
-          "end": 0.471
-        },
-        {
-          "text": "cake",
-          "start": 0.471,
-          "end": 0.634
-        },
-        {
-          "text": "closer.",
-          "start": 0.643,
-          "end": 1.033
-        },
-        {
-          "text": "Make",
-          "start": 1.359,
-          "end": 1.395
-        },
-        {
-          "text": "a",
-          "start": 1.44,
-          "end": 1.495
-        },
-        {
-          "text": "wish",
-          "start": 1.495,
-          "end": 1.884
-        }
-      ]
-    },
-    "s3-13": {
-      "audio": "audio/story-candle-diner/s3-13.mp3",
-      "voice": "I refused. She blew out the rest herself.",
-      "duration": 2.712,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "refused.",
-          "start": 0.145,
-          "end": 0.643
-        },
-        {
-          "text": "She",
-          "start": 0.933,
-          "end": 1.051
-        },
-        {
-          "text": "blew",
-          "start": 1.06,
-          "end": 1.413
-        },
-        {
-          "text": "out",
-          "start": 1.413,
-          "end": 1.649
-        },
-        {
-          "text": "the",
-          "start": 1.685,
-          "end": 1.748
-        },
-        {
-          "text": "rest",
-          "start": 1.748,
-          "end": 2.002
-        },
-        {
-          "text": "herself.",
-          "start": 2.002,
-          "end": 2.427
-        }
-      ]
-    },
-    "s3-14": {
-      "audio": "audio/story-candle-diner/s3-14.mp3",
-      "voice": "One by one, the candles went dark.",
-      "duration": 1.968,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.072,
-          "end": 0.199
-        },
-        {
-          "text": "by",
-          "start": 0.199,
-          "end": 0.308
-        },
-        {
-          "text": "one,",
-          "start": 0.308,
-          "end": 0.589
-        },
-        {
-          "text": "the",
-          "start": 0.797,
-          "end": 0.87
-        },
-        {
-          "text": "candles",
-          "start": 0.879,
-          "end": 1.232
-        },
-        {
-          "text": "went",
-          "start": 1.241,
-          "end": 1.395
-        },
-        {
-          "text": "dark.",
-          "start": 1.395,
-          "end": 1.685
-        }
-      ]
-    },
-    "s3-15": {
-      "audio": "audio/story-candle-diner/s3-15.mp3",
-      "voice": "The diner went quiet. The lights flickered.",
-      "duration": 2.016,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "diner",
-          "start": 0.109,
-          "end": 0.371
-        },
-        {
-          "text": "went",
-          "start": 0.371,
-          "end": 0.471
-        },
-        {
-          "text": "quiet.",
-          "start": 0.471,
-          "end": 0.851
-        },
-        {
-          "text": "The",
-          "start": 1.141,
-          "end": 1.196
-        },
-        {
-          "text": "lights",
-          "start": 1.196,
-          "end": 1.395
-        },
-        {
-          "text": "flickered.",
-          "start": 1.395,
-          "end": 1.73
-        }
-      ]
-    },
-    "s3-16": {
-      "audio": "audio/story-candle-diner/s3-16.mp3",
-      "voice": "Mum shrank. Her apron swallowed her.",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.063,
-          "end": 0.172
-        },
-        {
-          "text": "shrank.",
-          "start": 0.172,
-          "end": 0.543
-        },
-        {
-          "text": "Her",
-          "start": 0.842,
-          "end": 0.96
-        },
-        {
-          "text": "apron",
-          "start": 1.051,
-          "end": 1.341
-        },
-        {
-          "text": "swallowed",
-          "start": 1.35,
-          "end": 1.694
-        },
-        {
-          "text": "her.",
-          "start": 1.694,
-          "end": 1.884
-        }
-      ]
-    },
-    "s3-17": {
-      "audio": "audio/story-candle-diner/s3-17.mp3",
-      "voice": "She was a little girl in Mum's booth.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.082,
-          "end": 0.163
-        },
-        {
-          "text": "was",
-          "start": 0.163,
-          "end": 0.245
-        },
-        {
-          "text": "a",
-          "start": 0.254,
-          "end": 0.281
-        },
-        {
-          "text": "little",
-          "start": 0.29,
-          "end": 0.453
-        },
-        {
-          "text": "girl",
-          "start": 0.453,
-          "end": 0.634
-        },
-        {
-          "text": "in",
-          "start": 0.634,
-          "end": 0.679
-        },
-        {
-          "text": "Mum's",
-          "start": 0.679,
-          "end": 0.86
-        },
-        {
-          "text": "booth.",
-          "start": 0.861,
-          "end": 1.159
-        }
-      ]
-    },
-    "s3-18": {
-      "audio": "audio/story-candle-diner/s3-18.mp3",
-      "voice": "She looked up. 'Are you my mummy now?'",
-      "duration": 1.68,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.082,
-          "end": 0.172
-        },
-        {
-          "text": "looked",
-          "start": 0.172,
-          "end": 0.299
-        },
-        {
-          "text": "up.",
-          "start": 0.299,
+          "start": 0.222,
           "end": 0.444
         },
         {
-          "text": "Are",
-          "start": 0.761,
-          "end": 0.761
+          "text": "the",
+          "start": 0.444,
+          "end": 0.491
         },
         {
-          "text": "you",
-          "start": 0.788,
-          "end": 0.833
+          "text": "cake",
+          "start": 0.5,
+          "end": 0.694
         },
         {
-          "text": "my",
-          "start": 0.833,
-          "end": 0.915
+          "text": "closer.",
+          "start": 0.704,
+          "end": 1.111
         },
         {
-          "text": "mummy",
-          "start": 0.915,
-          "end": 1.096
+          "text": "Make",
+          "start": 1.422,
+          "end": 1.47
         },
         {
-          "text": "now",
-          "start": 1.096,
-          "end": 1.404
+          "text": "a",
+          "start": 1.529,
+          "end": 1.587
+        },
+        {
+          "text": "wish",
+          "start": 1.596,
+          "end": 1.955
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.088,
+        "summary": [
+          "speak:'Mum pushed the cake closer.' rate=+35% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Make a wish.'\" rate=+29% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-19": {
       "audio": "audio/story-candle-diner/s3-19.mp3",
       "voice": "The waitress brought a second cake with one candle.",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "waitress",
-          "start": 0.118,
-          "end": 0.408
-        },
-        {
-          "text": "brought",
-          "start": 0.417,
-          "end": 0.562
-        },
-        {
-          "text": "a",
-          "start": 0.562,
-          "end": 0.589
-        },
-        {
-          "text": "second",
-          "start": 0.598,
-          "end": 0.915
-        },
-        {
-          "text": "cake",
-          "start": 0.915,
-          "end": 1.141
-        },
-        {
-          "text": "with",
-          "start": 1.232,
-          "end": 1.322
-        },
-        {
-          "text": "one",
-          "start": 1.322,
-          "end": 1.513
-        },
-        {
-          "text": "candle.",
-          "start": 1.522,
-          "end": 1.875
-        }
-      ]
-    },
-    "s3-20": {
-      "audio": "audio/story-candle-diner/s3-20.mp3",
-      "voice": "The candle flickered. It showed my face.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.082,
-          "end": 0.118
-        },
-        {
-          "text": "candle",
-          "start": 0.118,
-          "end": 0.371
-        },
-        {
-          "text": "flickered.",
-          "start": 0.371,
-          "end": 0.716
-        },
-        {
-          "text": "It",
-          "start": 1.005,
-          "end": 1.051
-        },
-        {
-          "text": "showed",
-          "start": 1.06,
-          "end": 1.232
-        },
-        {
-          "text": "my",
-          "start": 1.232,
-          "end": 1.331
-        },
-        {
-          "text": "face.",
-          "start": 1.332,
-          "end": 1.793
-        }
-      ]
-    },
-    "s3-21": {
-      "audio": "audio/story-candle-diner/s3-21.mp3",
-      "voice": "I looked down. My hands were wrinkled and old.",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "looked",
-          "start": 0.118,
-          "end": 0.245
-        },
-        {
-          "text": "down.",
-          "start": 0.254,
-          "end": 0.489
-        },
-        {
-          "text": "My",
-          "start": 0.779,
-          "end": 0.861
-        },
-        {
-          "text": "hands",
-          "start": 0.861,
-          "end": 1.051
-        },
-        {
-          "text": "were",
-          "start": 1.051,
-          "end": 1.196
-        },
-        {
-          "text": "wrinkled",
-          "start": 1.196,
-          "end": 1.531
-        },
-        {
-          "text": "and",
-          "start": 1.54,
-          "end": 1.603
-        },
-        {
-          "text": "old.",
-          "start": 1.612,
-          "end": 1.875
-        }
-      ]
-    },
-    "s3-22": {
-      "audio": "audio/story-candle-diner/s3-22.mp3",
-      "voice": "Mum giggled and reached up. 'Carry me, Mummy.'",
       "duration": 2.136,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Mum",
+          "text": "The",
           "start": 0.072,
-          "end": 0.217
+          "end": 0.136
         },
         {
-          "text": "giggled",
-          "start": 0.217,
-          "end": 0.552
+          "text": "waitress",
+          "start": 0.145,
+          "end": 0.498
         },
         {
-          "text": "and",
-          "start": 0.643,
-          "end": 0.734
+          "text": "brought",
+          "start": 0.507,
+          "end": 0.652
         },
         {
-          "text": "reached",
-          "start": 0.734,
-          "end": 0.951
+          "text": "a",
+          "start": 0.661,
+          "end": 0.688
         },
         {
-          "text": "up.",
-          "start": 0.96,
-          "end": 1.123
+          "text": "second",
+          "start": 0.697,
+          "end": 0.987
         },
         {
-          "text": "Carry",
-          "start": 1.467,
-          "end": 1.522
+          "text": "cake",
+          "start": 0.987,
+          "end": 1.232
         },
         {
-          "text": "me,",
-          "start": 1.567,
-          "end": 1.685
+          "text": "with",
+          "start": 1.295,
+          "end": 1.413
         },
         {
-          "text": "Mummy",
-          "start": 1.685,
-          "end": 1.938
+          "text": "one",
+          "start": 1.422,
+          "end": 1.639
+        },
+        {
+          "text": "candle.",
+          "start": 1.649,
+          "end": 2.011
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.136,
+        "summary": [
+          "speak:'The waitress brought a second cake with one candle.' rate=+38% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s3-23": {
-      "audio": "audio/story-candle-diner/s3-23.mp3",
-      "voice": "A card read, 'Happy forty-sixth, Lily.'",
-      "duration": 2.208,
+    "s3-15": {
+      "audio": "audio/story-candle-diner/s3-15.mp3",
+      "voice": "The diner went quiet. The lights flickered.",
+      "duration": 2.064,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "A",
-          "start": 0.063,
-          "end": 0.1
+          "text": "The",
+          "start": 0.074,
+          "end": 0.119
         },
         {
-          "text": "card",
-          "start": 0.1,
-          "end": 0.29
+          "text": "diner",
+          "start": 0.129,
+          "end": 0.441
         },
         {
-          "text": "read,",
-          "start": 0.29,
-          "end": 0.525
+          "text": "went",
+          "start": 0.45,
+          "end": 0.561
         },
         {
-          "text": "Happy",
-          "start": 0.716,
-          "end": 0.915
+          "text": "quiet.",
+          "start": 0.57,
+          "end": 0.974
         },
         {
-          "text": "forty-sixth,",
-          "start": 0.915,
-          "end": 1.603
+          "text": "The",
+          "start": 1.277,
+          "end": 1.325
         },
         {
-          "text": "Lily",
-          "start": 1.612,
-          "end": 1.839
+          "text": "lights",
+          "start": 1.335,
+          "end": 1.604
+        },
+        {
+          "text": "flickered.",
+          "start": 1.604,
+          "end": 1.931
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.064,
+        "summary": [
+          "speak:'The diner went quiet.' rate=+36% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'The lights flickered.' rate=+30% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s3-24": {
-      "audio": "audio/story-candle-diner/s3-24.mp3",
-      "voice": "I picked up the knife. 'Who blows out mine?'",
-      "duration": 2.016,
+    "s3-13": {
+      "audio": "audio/story-candle-diner/s3-13.mp3",
+      "voice": "I refused. She blew out the rest herself.",
+      "duration": 2.4,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
-          "start": 0.072,
-          "end": 0.118
+          "start": 0.056,
+          "end": 0.16
         },
         {
-          "text": "picked",
-          "start": 0.127,
-          "end": 0.29
+          "text": "refused.",
+          "start": 0.169,
+          "end": 0.742
         },
         {
-          "text": "up",
-          "start": 0.299,
-          "end": 0.371
+          "text": "She",
+          "start": 1.047,
+          "end": 1.201
         },
         {
-          "text": "the",
-          "start": 0.371,
-          "end": 0.408
-        },
-        {
-          "text": "knife.",
-          "start": 0.408,
-          "end": 0.752
-        },
-        {
-          "text": "Who",
-          "start": 1.096,
-          "end": 1.114
-        },
-        {
-          "text": "blows",
-          "start": 1.114,
-          "end": 1.313
+          "text": "blew",
+          "start": 1.21,
+          "end": 1.437
         },
         {
           "text": "out",
-          "start": 1.313,
-          "end": 1.413
+          "start": 1.437,
+          "end": 1.564
+        },
+        {
+          "text": "the",
+          "start": 1.564,
+          "end": 1.618
+        },
+        {
+          "text": "rest",
+          "start": 1.627,
+          "end": 1.845
+        },
+        {
+          "text": "herself.",
+          "start": 1.845,
+          "end": 2.279
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'I refused.' rate=+33% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'She blew out the rest herself.' rate=+38% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-18": {
+      "audio": "audio/story-candle-diner/s3-18.mp3",
+      "voice": "She looked up. 'Are you my mummy now?'",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.058,
+          "end": 0.213
+        },
+        {
+          "text": "looked",
+          "start": 0.222,
+          "end": 0.377
+        },
+        {
+          "text": "up.",
+          "start": 0.377,
+          "end": 0.615
+        },
+        {
+          "text": "Are",
+          "start": 0.933,
+          "end": 0.961
+        },
+        {
+          "text": "you",
+          "start": 0.999,
+          "end": 1.101
+        },
+        {
+          "text": "my",
+          "start": 1.111,
+          "end": 1.213
+        },
+        {
+          "text": "mummy",
+          "start": 1.222,
+          "end": 1.456
+        },
+        {
+          "text": "now",
+          "start": 1.456,
+          "end": 1.763
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.896,
+        "summary": [
+          "speak:'She looked up.' rate=+37% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:\"'Are you my mummy now?'\" rate=+34% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-16": {
+      "audio": "audio/story-candle-diner/s3-16.mp3",
+      "voice": "Mum shrank. Her apron swallowed her.",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.046,
+          "end": 0.241
+        },
+        {
+          "text": "shrank.",
+          "start": 0.25,
+          "end": 0.667
+        },
+        {
+          "text": "Her",
+          "start": 0.973,
+          "end": 1.087
+        },
+        {
+          "text": "apron",
+          "start": 1.182,
+          "end": 1.475
+        },
+        {
+          "text": "swallowed",
+          "start": 1.485,
+          "end": 1.835
+        },
+        {
+          "text": "her.",
+          "start": 1.844,
+          "end": 2.072
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:'Mum shrank.' rate=+35% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Her apron swallowed her.' rate=+32% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-23": {
+      "audio": "audio/story-candle-diner/s3-23.mp3",
+      "voice": "A card read, 'Happy forty-sixth, Lily.'",
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.067,
+          "end": 0.125
+        },
+        {
+          "text": "card",
+          "start": 0.135,
+          "end": 0.433
+        },
+        {
+          "text": "read,",
+          "start": 0.442,
+          "end": 0.692
+        },
+        {
+          "text": "Happy",
+          "start": 1.106,
+          "end": 1.346
+        },
+        {
+          "text": "forty-sixth,",
+          "start": 1.346,
+          "end": 1.885
+        },
+        {
+          "text": "Lily",
+          "start": 1.885,
+          "end": 2.154
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.28,
+        "summary": [
+          "speak:\"A card read, 'Happy forty-sixth, Lily.'\" rate=+30% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-20": {
+      "audio": "audio/story-candle-diner/s3-20.mp3",
+      "voice": "The candle flickered. It showed my face.",
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.047,
+          "end": 0.103
+        },
+        {
+          "text": "candle",
+          "start": 0.112,
+          "end": 0.392
+        },
+        {
+          "text": "flickered.",
+          "start": 0.392,
+          "end": 0.765
+        },
+        {
+          "text": "It",
+          "start": 1.065,
+          "end": 1.15
+        },
+        {
+          "text": "showed",
+          "start": 1.15,
+          "end": 1.434
+        },
+        {
+          "text": "my",
+          "start": 1.434,
+          "end": 1.576
+        },
+        {
+          "text": "face.",
+          "start": 1.586,
+          "end": 2.021
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.16,
+        "summary": [
+          "speak:'The candle flickered.' rate=+34% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'It showed my face.' rate=+32% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-21": {
+      "audio": "audio/story-candle-diner/s3-21.mp3",
+      "voice": "I looked down. My hands were wrinkled and old.",
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.063,
+          "end": 0.141
+        },
+        {
+          "text": "looked",
+          "start": 0.149,
+          "end": 0.314
+        },
+        {
+          "text": "down.",
+          "start": 0.322,
+          "end": 0.613
+        },
+        {
+          "text": "My",
+          "start": 0.92,
+          "end": 1.031
+        },
+        {
+          "text": "hands",
+          "start": 1.039,
+          "end": 1.326
+        },
+        {
+          "text": "were",
+          "start": 1.334,
+          "end": 1.485
+        },
+        {
+          "text": "wrinkled",
+          "start": 1.493,
+          "end": 1.811
+        },
+        {
+          "text": "and",
+          "start": 1.907,
+          "end": 1.995
+        },
+        {
+          "text": "old.",
+          "start": 2.003,
+          "end": 2.265
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'I looked down.' rate=+59% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'My hands were wrinkled and old.' rate=+57% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-22": {
+      "audio": "audio/story-candle-diner/s3-22.mp3",
+      "voice": "Mum giggled and reached up. 'Carry me, Mummy.'",
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.052,
+          "end": 0.208
+        },
+        {
+          "text": "giggled",
+          "start": 0.217,
+          "end": 0.556
+        },
+        {
+          "text": "and",
+          "start": 0.825,
+          "end": 0.946
+        },
+        {
+          "text": "reached",
+          "start": 0.955,
+          "end": 1.163
+        },
+        {
+          "text": "up.",
+          "start": 1.172,
+          "end": 1.38
+        },
+        {
+          "text": "Carry",
+          "start": 1.687,
+          "end": 1.808
+        },
+        {
+          "text": "me,",
+          "start": 1.851,
+          "end": 1.972
+        },
+        {
+          "text": "Mummy",
+          "start": 1.981,
+          "end": 2.239
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.376,
+        "summary": [
+          "speak:'Mum giggled and reached up.' rate=+44% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Carry me, Mummy.'\" rate=+45% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-24": {
+      "audio": "audio/story-candle-diner/s3-24.mp3",
+      "voice": "I picked up the knife. 'Who blows out mine?'",
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.053,
+          "end": 0.149
+        },
+        {
+          "text": "picked",
+          "start": 0.159,
+          "end": 0.409
+        },
+        {
+          "text": "up",
+          "start": 0.409,
+          "end": 0.476
+        },
+        {
+          "text": "the",
+          "start": 0.486,
+          "end": 0.534
+        },
+        {
+          "text": "knife.",
+          "start": 0.543,
+          "end": 0.928
+        },
+        {
+          "text": "Who",
+          "start": 1.236,
+          "end": 1.236
+        },
+        {
+          "text": "blows",
+          "start": 1.285,
+          "end": 1.51
+        },
+        {
+          "text": "out",
+          "start": 1.519,
+          "end": 1.637
         },
         {
           "text": "mine",
-          "start": 1.413,
-          "end": 1.649
+          "start": 1.646,
+          "end": 1.91
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.04,
+        "summary": [
+          "speak:'I picked up the knife.' rate=+30% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Who blows out mine?'\" rate=+28% pitch=-2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-25": {
       "audio": "audio/story-candle-diner/s3-25.mp3",
       "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
+      "duration": 2.256,
       "voiceStart": 0.22,
       "words": [
         {
           "text": "Comment",
-          "start": 0.072,
-          "end": 0.281
+          "start": 0.048,
+          "end": 0.375
         },
         {
-          "text": "PART 2",
-          "start": 0.281,
-          "end": 0.697
+          "text": "PART",
+          "start": 0.691,
+          "end": 0.987
+        },
+        {
+          "text": "2",
+          "start": 1.218,
+          "end": 1.36
         },
         {
           "text": "if",
-          "start": 0.788,
-          "end": 0.86
+          "start": 1.408,
+          "end": 1.474
         },
         {
           "text": "you",
-          "start": 0.861,
-          "end": 0.915
+          "start": 1.483,
+          "end": 1.55
         },
         {
           "text": "want",
-          "start": 0.915,
-          "end": 1.005
+          "start": 1.559,
+          "end": 1.663
         },
         {
           "text": "the",
-          "start": 1.005,
-          "end": 1.042
+          "start": 1.663,
+          "end": 1.701
         },
         {
           "text": "rest.",
-          "start": 1.042,
-          "end": 1.395
+          "start": 1.711,
+          "end": 2.127
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.256,
+        "summary": [
+          "speak:'Comment' rate=+30% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+31% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+32% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-09": {
+      "audio": "audio/story-candle-diner/s3-09.mp3",
+      "voice": "I stopped. 'Mum, what's happening?'",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.059,
+          "end": 0.169
+        },
+        {
+          "text": "stopped.",
+          "start": 0.176,
+          "end": 0.493
+        },
+        {
+          "text": "Mum",
+          "start": 0.803,
+          "end": 1.056
+        },
+        {
+          "text": "what's",
+          "start": 1.325,
+          "end": 1.432
+        },
+        {
+          "text": "happening",
+          "start": 1.432,
+          "end": 1.762
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.896,
+        "summary": [
+          "speak:'I stopped.' rate=+70% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Mum, what's happening?'\" rate=+63% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

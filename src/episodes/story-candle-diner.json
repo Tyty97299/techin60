@@ -7,8 +7,8 @@
   "rule": "Blowing out a candle steals one year from your family.",
   "accent": "#FF5FA2",
   "accent2": "#2EE6C9",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
   "voiceStart": 0.05,
   "voiceTail": 0.1,
   "captionStyle": "lowerThird",
@@ -438,7 +438,8 @@
         }
       ],
       "touch": true,
-      "shot": "Low angle up at Mum holding a burning candle, smiling at her daughter; snap zoom on the cake candles behind her."
+      "shot": "Low angle up at Mum holding a burning candle, smiling at her daughter; snap zoom on the cake candles behind her.",
+      "voiceRate": "+52%"
     },
     {
       "id": "s3-05",
@@ -718,7 +719,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Orbit around laughing girl and silent Mum; push in on Mum's sad face."
+      "shot": "Orbit around laughing girl and silent Mum; push in on Mum's sad face.",
+      "voiceRate": "+56%"
     },
     {
       "id": "s3-08",
@@ -817,7 +819,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Over the hero's shoulder at Mum shaking, hands raised; snap zoom on the cake with two candles out."
+      "shot": "Over the hero's shoulder at Mum shaking, hands raised; snap zoom on the cake with two candles out.",
+      "voiceRate": "+56%"
     },
     {
       "id": "s3-09",
@@ -907,7 +910,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "High push-in looking down at the hero as she stops; whip cut to a low push-in on Mum from below."
+      "shot": "High push-in looking down at the hero as she stops; whip cut to a low push-in on Mum from below.",
+      "voiceRate": "+70%"
     },
     {
       "id": "s3-10",
@@ -998,7 +1002,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Orbit around Mum leaning toward her daughter; push in on Mum's sad, steady face."
+      "shot": "Orbit around Mum leaning toward her daughter; push in on Mum's sad, steady face.",
+      "voiceRate": "+40%"
     },
     {
       "id": "s3-11",
@@ -2065,7 +2070,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Tight pull-out on the hero staring at her own hands; low push-in on her trembling hands."
+      "shot": "Tight pull-out on the hero staring at her own hands; low push-in on her trembling hands.",
+      "voiceRate": "+58%"
     },
     {
       "id": "s3-22",
@@ -2158,7 +2164,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Orbit around the hero and the giggling little girl reaching up with both arms; push in on the child."
+      "shot": "Orbit around the hero and the giggling little girl reaching up with both arms; push in on the child.",
+      "voiceRate": "+46%"
     },
     {
       "id": "s3-23",
@@ -2421,7 +2428,7 @@
         "fov": 56,
         "at": 1.45
       },
-      "seconds": 4.2,
+      "seconds": 4.4,
       "cast": [
         {
           "look": "girl",
@@ -2533,5 +2540,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 8.6
+  "hookScore": 8.6,
+  "voiceStyle": "storytime"
 }

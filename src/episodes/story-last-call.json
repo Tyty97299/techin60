@@ -17,8 +17,8 @@
   ],
   "accent": "#B18CFF",
   "accent2": "#4FE3FF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
   "voiceStart": 0.05,
   "voiceTail": 0.08,
   "captionStyle": "viral",
@@ -370,7 +370,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Over-the-shoulder shot: Sam sits on the bed with empty eyes while the hero and Mum watch him."
+      "shot": "Over-the-shoulder shot: Sam sits on the bed with empty eyes while the hero and Mum watch him.",
+      "voiceRate": "+30%"
     },
     {
       "id": "s4-04",
@@ -695,11 +696,12 @@
           "volume": 0.2
         }
       ],
-      "shot": "Two-shot: the hero holds the glowing phone to her ear; a ghost girl appears beside her whispering, Mum behind them."
+      "shot": "Two-shot: the hero holds the glowing phone to her ear; a ghost girl appears beside her whispering, Mum behind them.",
+      "voiceRate": "+30%"
     },
     {
       "id": "s4-07",
-      "voice": "'Who is this?' She said, 'You. Tomorrow.'",
+      "voice": "'Who's this?' She said, 'You. Tomorrow.'",
       "keyWord": "You",
       "type": "story3d",
       "set": "bedroom",
@@ -904,7 +906,8 @@
           "volume": 0.2
         }
       ],
-      "shot": "High orbit down as the girl points at the bedroom door while the hero and Mum hold still."
+      "shot": "High orbit down as the girl points at the bedroom door while the hero and Mum hold still.",
+      "voiceRate": "+38%"
     },
     {
       "id": "s4-09",
@@ -1233,7 +1236,7 @@
     },
     {
       "id": "s4-12",
-      "voice": "'She is rehearsing you,' the girl whispered.",
+      "voice": "'She's rehearsing you,' the girl whispered.",
       "keyWord": "rehearsing",
       "type": "story3d",
       "set": "bedroom",
@@ -1562,11 +1565,12 @@
           "volume": 0.2
         }
       ],
-      "shot": "Low angle as a smiling Mrs. Cole stands inside the room speaking toward the hero and Mum."
+      "shot": "Low angle as a smiling Mrs. Cole stands inside the room speaking toward the hero and Mum.",
+      "voiceRate": "+32%"
     },
     {
       "id": "s4-15",
-      "voice": "I did not move. The knocking got louder.",
+      "voice": "I didn't move. The knocking got louder.",
       "keyWord": "louder",
       "type": "story3d",
       "set": "bedroom",
@@ -1680,7 +1684,7 @@
     },
     {
       "id": "s4-16",
-      "voice": "My phone buzzed. Mrs. Cole's name on screen.",
+      "voice": "My phone buzzed. Mrs. Cole on screen.",
       "keyWord": "buzzed",
       "type": "story3d",
       "set": "bedroom",
@@ -1781,11 +1785,12 @@
           "volume": 0.22
         }
       ],
-      "shot": "Snap zoom on the buzzing phone with MRS. COLE on screen; the hero, the smiling copy and Mum stand behind it."
+      "shot": "Snap zoom on the buzzing phone with MRS. COLE on screen; the hero, the smiling copy and Mum stand behind it.",
+      "voiceRate": "+48%"
     },
     {
       "id": "s4-17",
-      "voice": "'Don't open,' she texted. 'That is not me.'",
+      "voice": "'Don't open,' she texted. 'That isn't me.'",
       "keyWord": "not",
       "type": "story3d",
       "set": "bedroom",
@@ -2419,5 +2424,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 9.1
+  "hookScore": 9.1,
+  "voiceStyle": "storytime"
 }

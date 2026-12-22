@@ -17,8 +17,8 @@
   ],
   "accent": "#FFD166",
   "accent2": "#4FE3FF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
   "voiceStart": 0.05,
   "voiceTail": 0.08,
   "captionStyle": "viral",
@@ -1360,7 +1360,7 @@
     },
     {
       "id": "s3-13",
-      "voice": "Mr. Pick asked Mia, 'Who is this girl?'",
+      "voice": "Mr. Pick asked Mia, 'Who's this girl?'",
       "keyWord": "girl",
       "type": "story3d",
       "set": "wellSquare",
@@ -2428,5 +2428,6 @@
     }
   ],
   "chosenHookIndex": 1,
-  "hookScore": 8.3
+  "hookScore": 8.3,
+  "voiceStyle": "storytime"
 }

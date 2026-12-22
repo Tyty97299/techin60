@@ -1,7 +1,8 @@
 {
   "slug": "story-clock-library",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
+  "voiceStyle": "storytime",
   "scenes": {
     "s4-01": {
       "audio": "audio/story-clock-library/s4-01.mp3",
@@ -11,1152 +12,1374 @@
       "words": [
         {
           "text": "In",
-          "start": 0.063,
-          "end": 0.145
+          "start": 0.054,
+          "end": 0.136
         },
         {
           "text": "this",
-          "start": 0.145,
-          "end": 0.263
+          "start": 0.136,
+          "end": 0.272
         },
         {
           "text": "town,",
-          "start": 0.263,
-          "end": 0.571
+          "start": 0.281,
+          "end": 0.625
         },
         {
           "text": "library",
-          "start": 0.77,
-          "end": 1.087
+          "start": 0.891,
+          "end": 1.277
         },
         {
           "text": "books",
-          "start": 1.096,
-          "end": 1.44
+          "start": 1.286,
+          "end": 1.624
         },
         {
           "text": "know",
-          "start": 1.522,
-          "end": 1.621
+          "start": 1.634,
+          "end": 1.812
         },
         {
           "text": "your",
-          "start": 1.63,
-          "end": 1.712
+          "start": 1.822,
+          "end": 1.916
         },
         {
           "text": "future.",
-          "start": 1.721,
-          "end": 2.174
+          "start": 1.925,
+          "end": 2.31
         }
-      ]
-    },
-    "s4-02": {
-      "audio": "audio/story-clock-library/s4-02.mp3",
-      "voice": "Open one. The last page shows your ending.",
-      "duration": 2.28,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Open",
-          "start": 0.063,
-          "end": 0.235
-        },
-        {
-          "text": "one.",
-          "start": 0.245,
-          "end": 0.444
-        },
-        {
-          "text": "The",
-          "start": 0.743,
-          "end": 0.779
-        },
-        {
-          "text": "last",
-          "start": 0.779,
-          "end": 1.005
-        },
-        {
-          "text": "page",
-          "start": 1.005,
-          "end": 1.404
-        },
-        {
-          "text": "shows",
-          "start": 1.495,
-          "end": 1.694
-        },
-        {
-          "text": "your",
-          "start": 1.694,
-          "end": 1.775
-        },
-        {
-          "text": "ending.",
-          "start": 1.775,
-          "end": 1.993
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.448,
+        "summary": [
+          "speak:'In this town,' rate=+38% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'library books know your future.' rate=+33% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s4-03": {
       "audio": "audio/story-clock-library/s4-03.mp3",
       "voice": "I shelved books in the town library.",
-      "duration": 1.872,
+      "duration": 1.776,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.051,
+          "end": 0.164
+        },
+        {
+          "text": "shelved",
+          "start": 0.173,
+          "end": 0.502
+        },
+        {
+          "text": "books",
+          "start": 0.512,
+          "end": 0.756
+        },
+        {
+          "text": "in",
+          "start": 0.765,
+          "end": 0.831
+        },
+        {
+          "text": "the",
+          "start": 0.841,
+          "end": 0.897
+        },
+        {
+          "text": "town",
+          "start": 0.906,
+          "end": 1.226
+        },
+        {
+          "text": "library.",
+          "start": 1.226,
+          "end": 1.649
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.776,
+        "summary": [
+          "speak:'I shelved books in the town library.' rate=+33% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-02": {
+      "audio": "audio/story-clock-library/s4-02.mp3",
+      "voice": "Open one. The last page shows your ending.",
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Open",
+          "start": 0.065,
+          "end": 0.296
+        },
+        {
+          "text": "one.",
+          "start": 0.306,
+          "end": 0.574
+        },
+        {
+          "text": "The",
+          "start": 0.879,
+          "end": 0.933
+        },
+        {
+          "text": "last",
+          "start": 0.942,
+          "end": 1.266
+        },
+        {
+          "text": "page",
+          "start": 1.266,
+          "end": 1.553
+        },
+        {
+          "text": "shows",
+          "start": 1.562,
+          "end": 1.769
+        },
+        {
+          "text": "your",
+          "start": 1.769,
+          "end": 1.868
+        },
+        {
+          "text": "ending.",
+          "start": 1.877,
+          "end": 2.174
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.304,
+        "summary": [
+          "speak:'Open one.' rate=+35% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'The last page shows your ending.' rate=+39% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-04": {
+      "audio": "audio/story-clock-library/s4-04.mp3",
+      "voice": "One night, a book had my name.",
+      "duration": 1.632,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.041,
+          "end": 0.227
+        },
+        {
+          "text": "night,",
+          "start": 0.236,
+          "end": 0.516
+        },
+        {
+          "text": "a",
+          "start": 0.712,
+          "end": 0.815
+        },
+        {
+          "text": "book",
+          "start": 0.824,
+          "end": 0.973
+        },
+        {
+          "text": "had",
+          "start": 0.973,
+          "end": 1.095
+        },
+        {
+          "text": "my",
+          "start": 1.104,
+          "end": 1.197
+        },
+        {
+          "text": "name.",
+          "start": 1.197,
+          "end": 1.496
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.632,
+        "summary": [
+          "speak:'One night, a book had my name.' rate=+34% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-05": {
+      "audio": "audio/story-clock-library/s4-05.mp3",
+      "voice": "Why was my name printed in gold?",
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.064,
+          "end": 0.228
+        },
+        {
+          "text": "was",
+          "start": 0.228,
+          "end": 0.356
+        },
+        {
+          "text": "my",
+          "start": 0.365,
+          "end": 0.465
+        },
+        {
+          "text": "name",
+          "start": 0.474,
+          "end": 0.703
+        },
+        {
+          "text": "printed",
+          "start": 0.712,
+          "end": 0.976
+        },
+        {
+          "text": "in",
+          "start": 0.976,
+          "end": 1.049
+        },
+        {
+          "text": "gold?",
+          "start": 1.058,
+          "end": 1.359
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.488,
+        "summary": [
+          "speak:'Why was my name printed in gold?' rate=+37% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-08": {
+      "audio": "audio/story-clock-library/s4-08.mp3",
+      "voice": "Page two showed a girl in my red hoodie.",
+      "duration": 1.728,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Page",
+          "start": 0.072,
+          "end": 0.389
+        },
+        {
+          "text": "two",
+          "start": 0.39,
+          "end": 0.525
+        },
+        {
+          "text": "showed",
+          "start": 0.525,
+          "end": 0.716
+        },
+        {
+          "text": "a",
+          "start": 0.725,
+          "end": 0.761
+        },
+        {
+          "text": "girl",
+          "start": 0.77,
+          "end": 0.987
+        },
+        {
+          "text": "in",
+          "start": 0.996,
+          "end": 1.06
+        },
+        {
+          "text": "my",
+          "start": 1.069,
+          "end": 1.168
+        },
+        {
+          "text": "red",
+          "start": 1.168,
+          "end": 1.313
+        },
+        {
+          "text": "hoodie.",
+          "start": 1.322,
+          "end": 1.585
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.728,
+        "summary": [
+          "speak:'Page two showed a girl in my red hoodie.' rate=+38% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-06": {
+      "audio": "audio/story-clock-library/s4-06.mp3",
+      "voice": "I opened it. Page one was dated tomorrow.",
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.051,
+          "end": 0.192
+        },
+        {
+          "text": "opened",
+          "start": 0.202,
+          "end": 0.427
+        },
+        {
+          "text": "it.",
+          "start": 0.437,
+          "end": 0.577
+        },
+        {
+          "text": "Page",
+          "start": 0.914,
+          "end": 1.235
+        },
+        {
+          "text": "one",
+          "start": 1.244,
+          "end": 1.382
+        },
+        {
+          "text": "was",
+          "start": 1.391,
+          "end": 1.502
+        },
+        {
+          "text": "dated",
+          "start": 1.511,
+          "end": 1.704
+        },
+        {
+          "text": "tomorrow.",
+          "start": 1.713,
+          "end": 2.108
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.232,
+        "summary": [
+          "speak:'I opened it.' rate=+33% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Page one was dated tomorrow.' rate=+36% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-09": {
+      "audio": "audio/story-clock-library/s4-09.mp3",
+      "voice": "She was smiling. She had my face.",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.07,
+          "end": 0.218
+        },
+        {
+          "text": "was",
+          "start": 0.227,
+          "end": 0.35
+        },
+        {
+          "text": "smiling.",
+          "start": 0.35,
+          "end": 0.83
+        },
+        {
+          "text": "She",
+          "start": 1.153,
+          "end": 1.299
+        },
+        {
+          "text": "had",
+          "start": 1.308,
+          "end": 1.436
+        },
+        {
+          "text": "my",
+          "start": 1.436,
+          "end": 1.564
+        },
+        {
+          "text": "face.",
+          "start": 1.573,
+          "end": 1.992
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.136,
+        "summary": [
+          "speak:'She was smiling.' rate=+43% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'She had my face.' rate=+37% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-13": {
+      "audio": "audio/story-clock-library/s4-13.mp3",
+      "voice": "She said, 'Every book ends with a new owner.'",
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.064,
+          "end": 0.192
+        },
+        {
+          "text": "said,",
+          "start": 0.201,
+          "end": 0.484
+        },
+        {
+          "text": "Every",
+          "start": 0.759,
+          "end": 0.88
+        },
+        {
+          "text": "book",
+          "start": 0.917,
+          "end": 1.092
+        },
+        {
+          "text": "ends",
+          "start": 1.157,
+          "end": 1.324
+        },
+        {
+          "text": "with",
+          "start": 1.333,
+          "end": 1.426
+        },
+        {
+          "text": "a",
+          "start": 1.426,
+          "end": 1.454
+        },
+        {
+          "text": "new",
+          "start": 1.454,
+          "end": 1.666
+        },
+        {
+          "text": "owner",
+          "start": 1.676,
+          "end": 1.954
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.088,
+        "summary": [
+          "speak:'She said,' rate=+37% pitch=+3Hz vol=+0% gap=0.07",
+          "speak:\"'Every book ends with a new owner.'\" rate=+35% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-12": {
+      "audio": "audio/story-clock-library/s4-12.mp3",
+      "voice": "The librarian stood behind me. 'Too far.'",
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.063,
+          "end": 0.127
+        },
+        {
+          "text": "librarian",
+          "start": 0.127,
+          "end": 0.634
+        },
+        {
+          "text": "stood",
+          "start": 0.643,
+          "end": 0.851
+        },
+        {
+          "text": "behind",
+          "start": 0.861,
+          "end": 1.141
+        },
+        {
+          "text": "me.",
+          "start": 1.141,
+          "end": 1.35
+        },
+        {
+          "text": "Too",
+          "start": 1.664,
+          "end": 1.73
+        },
+        {
+          "text": "far",
+          "start": 1.768,
+          "end": 2.128
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.256,
+        "summary": [
+          "speak:'The librarian stood behind me.' rate=+38% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'Too far.'\" rate=+32% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-16": {
+      "audio": "audio/story-clock-library/s4-16.mp3",
+      "voice": "The pages turned on their own.",
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.063,
+          "end": 0.118
+        },
+        {
+          "text": "pages",
+          "start": 0.127,
+          "end": 0.562
+        },
+        {
+          "text": "turned",
+          "start": 0.571,
+          "end": 0.734
+        },
+        {
+          "text": "on",
+          "start": 0.743,
+          "end": 0.797
+        },
+        {
+          "text": "their",
+          "start": 0.797,
+          "end": 0.915
+        },
+        {
+          "text": "own.",
+          "start": 0.924,
+          "end": 1.223
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.344,
+        "summary": [
+          "speak:'The pages turned on their own.' rate=+38% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-17": {
+      "audio": "audio/story-clock-library/s4-17.mp3",
+      "voice": "There I was on page forty, running.",
+      "duration": 1.68,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "There",
+          "start": 0.056,
+          "end": 0.148
+        },
+        {
+          "text": "I",
+          "start": 0.157,
+          "end": 0.231
+        },
+        {
+          "text": "was",
+          "start": 0.241,
+          "end": 0.37
+        },
+        {
+          "text": "on",
+          "start": 0.38,
+          "end": 0.509
+        },
+        {
+          "text": "page",
+          "start": 0.518,
+          "end": 0.759
+        },
+        {
+          "text": "forty,",
+          "start": 0.768,
+          "end": 1.102
+        },
+        {
+          "text": "running.",
+          "start": 1.268,
+          "end": 1.546
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.68,
+        "summary": [
+          "speak:'There I was on page forty, running.' rate=+35% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-15": {
+      "audio": "audio/story-clock-library/s4-15.mp3",
+      "voice": "I dropped it. It stuck to my hands.",
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.073,
+          "end": 0.146
+        },
+        {
+          "text": "dropped",
+          "start": 0.155,
+          "end": 0.465
+        },
+        {
+          "text": "it.",
+          "start": 0.465,
+          "end": 0.602
+        },
+        {
+          "text": "It",
+          "start": 0.919,
+          "end": 0.983
+        },
+        {
+          "text": "stuck",
+          "start": 0.983,
+          "end": 1.165
+        },
+        {
+          "text": "to",
+          "start": 1.165,
+          "end": 1.22
+        },
+        {
+          "text": "my",
+          "start": 1.229,
+          "end": 1.329
+        },
+        {
+          "text": "hands.",
+          "start": 1.329,
+          "end": 1.795
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.92,
+        "summary": [
+          "speak:'I dropped it.' rate=+37% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'It stuck to my hands.' rate=+37% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-19": {
+      "audio": "audio/story-clock-library/s4-19.mp3",
+      "voice": "A new chapter started under my eyes.",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.056,
+          "end": 0.093
+        },
+        {
+          "text": "new",
+          "start": 0.103,
+          "end": 0.317
+        },
+        {
+          "text": "chapter",
+          "start": 0.327,
+          "end": 0.765
+        },
+        {
+          "text": "started",
+          "start": 0.765,
+          "end": 1.035
+        },
+        {
+          "text": "under",
+          "start": 1.045,
+          "end": 1.194
+        },
+        {
+          "text": "my",
+          "start": 1.194,
+          "end": 1.353
+        },
+        {
+          "text": "eyes.",
+          "start": 1.362,
+          "end": 1.772
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.896,
+        "summary": [
+          "speak:'A new chapter started under my eyes.' rate=+34% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-20": {
+      "audio": "audio/story-clock-library/s4-20.mp3",
+      "voice": "I climbed the ladder to the top shelf.",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.051,
+          "end": 0.239
+        },
+        {
+          "text": "climbed",
+          "start": 0.239,
+          "end": 0.596
+        },
+        {
+          "text": "the",
+          "start": 0.606,
+          "end": 0.662
+        },
+        {
+          "text": "ladder",
+          "start": 0.672,
+          "end": 0.972
+        },
+        {
+          "text": "to",
+          "start": 0.982,
+          "end": 1.047
+        },
+        {
+          "text": "the",
+          "start": 1.057,
+          "end": 1.132
+        },
+        {
+          "text": "top",
+          "start": 1.141,
+          "end": 1.348
+        },
+        {
+          "text": "shelf.",
+          "start": 1.358,
+          "end": 1.752
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.896,
+        "summary": [
+          "speak:'I climbed the ladder to the top shelf.' rate=+33% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-18": {
+      "audio": "audio/story-clock-library/s4-18.mp3",
+      "voice": "I ran. Shelves blocked every door.",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.051,
+          "end": 0.181
+        },
+        {
+          "text": "ran.",
+          "start": 0.181,
+          "end": 0.526
+        },
+        {
+          "text": "Shelves",
+          "start": 0.834,
+          "end": 1.166
+        },
+        {
+          "text": "blocked",
+          "start": 1.166,
+          "end": 1.497
+        },
+        {
+          "text": "every",
+          "start": 1.573,
+          "end": 1.772
+        },
+        {
+          "text": "door.",
+          "start": 1.772,
+          "end": 2.084
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:'I ran.' rate=+34% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Shelves blocked every door.' rate=+32% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-07": {
+      "audio": "audio/story-clock-library/s4-07.mp3",
+      "voice": "It showed my house. Mum was crying outside.",
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.053,
+          "end": 0.123
+        },
+        {
+          "text": "showed",
+          "start": 0.132,
+          "end": 0.352
+        },
+        {
+          "text": "my",
+          "start": 0.361,
+          "end": 0.44
+        },
+        {
+          "text": "house.",
+          "start": 0.44,
+          "end": 0.819
+        },
+        {
+          "text": "Mum",
+          "start": 1.12,
+          "end": 1.246
+        },
+        {
+          "text": "was",
+          "start": 1.247,
+          "end": 1.364
+        },
+        {
+          "text": "crying",
+          "start": 1.373,
+          "end": 1.645
+        },
+        {
+          "text": "outside.",
+          "start": 1.654,
+          "end": 2.152
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.28,
+        "summary": [
+          "speak:'It showed my house.' rate=+42% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Mum was crying outside.' rate=+38% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-23": {
+      "audio": "audio/story-clock-library/s4-23.mp3",
+      "voice": "It said, 'A new librarian starts tonight.'",
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.074,
+          "end": 0.138
+        },
+        {
+          "text": "said,",
+          "start": 0.147,
+          "end": 0.46
+        },
+        {
+          "text": "A",
+          "start": 0.818,
+          "end": 0.855
+        },
+        {
+          "text": "new",
+          "start": 0.864,
+          "end": 1.112
+        },
+        {
+          "text": "librarian",
+          "start": 1.121,
+          "end": 1.664
+        },
+        {
+          "text": "starts",
+          "start": 1.774,
+          "end": 2.004
+        },
+        {
+          "text": "tonight",
+          "start": 2.013,
+          "end": 2.316
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.448,
+        "summary": [
+          "speak:\"It said, 'A new librarian starts tonight.'\" rate=+36% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-21": {
+      "audio": "audio/story-clock-library/s4-21.mp3",
+      "voice": "The book followed. It floated in the air.",
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.066,
+          "end": 0.113
+        },
+        {
+          "text": "book",
+          "start": 0.113,
+          "end": 0.273
+        },
+        {
+          "text": "followed.",
+          "start": 0.273,
+          "end": 0.695
+        },
+        {
+          "text": "It",
+          "start": 1.0,
+          "end": 1.082
+        },
+        {
+          "text": "floated",
+          "start": 1.082,
+          "end": 1.429
+        },
+        {
+          "text": "in",
+          "start": 1.438,
+          "end": 1.493
+        },
+        {
+          "text": "the",
+          "start": 1.502,
+          "end": 1.538
+        },
+        {
+          "text": "air.",
+          "start": 1.547,
+          "end": 1.848
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.992,
+        "summary": [
+          "speak:'The book followed.' rate=+33% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'It floated in the air.' rate=+37% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-22": {
+      "audio": "audio/story-clock-library/s4-22.mp3",
+      "voice": "It opened. The last page was still wet.",
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.066,
+          "end": 0.141
+        },
+        {
+          "text": "opened.",
+          "start": 0.188,
+          "end": 0.564
+        },
+        {
+          "text": "The",
+          "start": 0.89,
+          "end": 0.946
+        },
+        {
+          "text": "last",
+          "start": 0.946,
+          "end": 1.26
+        },
+        {
+          "text": "page",
+          "start": 1.27,
+          "end": 1.585
+        },
+        {
+          "text": "was",
+          "start": 1.594,
+          "end": 1.686
+        },
+        {
+          "text": "still",
+          "start": 1.686,
+          "end": 1.909
+        },
+        {
+          "text": "wet.",
+          "start": 1.918,
+          "end": 2.177
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.304,
+        "summary": [
+          "speak:'It opened.' rate=+33% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'The last page was still wet.' rate=+35% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-24": {
+      "audio": "audio/story-clock-library/s4-24.mp3",
+      "voice": "The book fell. My hands turned to paper.",
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.057,
+          "end": 0.114
+        },
+        {
+          "text": "book",
+          "start": 0.123,
+          "end": 0.294
+        },
+        {
+          "text": "fell.",
+          "start": 0.303,
+          "end": 0.625
+        },
+        {
+          "text": "My",
+          "start": 0.956,
+          "end": 1.101
+        },
+        {
+          "text": "hands",
+          "start": 1.111,
+          "end": 1.528
+        },
+        {
+          "text": "turned",
+          "start": 1.537,
+          "end": 1.75
+        },
+        {
+          "text": "to",
+          "start": 1.75,
+          "end": 1.799
+        },
+        {
+          "text": "paper.",
+          "start": 1.809,
+          "end": 2.206
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.328,
+        "summary": [
+          "speak:'The book fell.' rate=+32% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'My hands turned to paper.' rate=+29% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-25": {
+      "audio": "audio/story-clock-library/s4-25.mp3",
+      "voice": "Comment PART 2 if you want the rest.",
+      "duration": 2.256,
+      "voiceStart": 0.22,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.048,
+          "end": 0.375
+        },
+        {
+          "text": "PART",
+          "start": 0.681,
+          "end": 1.006
+        },
+        {
+          "text": "2",
+          "start": 1.218,
+          "end": 1.36
+        },
+        {
+          "text": "if",
+          "start": 1.408,
+          "end": 1.474
+        },
+        {
+          "text": "you",
+          "start": 1.483,
+          "end": 1.55
+        },
+        {
+          "text": "want",
+          "start": 1.559,
+          "end": 1.663
+        },
+        {
+          "text": "the",
+          "start": 1.663,
+          "end": 1.701
+        },
+        {
+          "text": "rest.",
+          "start": 1.711,
+          "end": 2.127
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.256,
+        "summary": [
+          "speak:'Comment' rate=+30% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+31% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+32% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-14": {
+      "audio": "audio/story-clock-library/s4-14.mp3",
+      "voice": "I asked who owned it. She pointed at me.",
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.058,
+          "end": 0.224
+        },
+        {
+          "text": "asked",
+          "start": 0.273,
+          "end": 0.505
+        },
+        {
+          "text": "who",
+          "start": 0.505,
+          "end": 0.613
+        },
+        {
+          "text": "owned",
+          "start": 0.613,
+          "end": 0.77
+        },
+        {
+          "text": "it.",
+          "start": 0.77,
+          "end": 0.902
+        },
+        {
+          "text": "She",
+          "start": 1.219,
+          "end": 1.37
+        },
+        {
+          "text": "pointed",
+          "start": 1.379,
+          "end": 1.714
+        },
+        {
+          "text": "at",
+          "start": 1.722,
+          "end": 1.815
+        },
+        {
+          "text": "me.",
+          "start": 1.815,
+          "end": 1.983
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.112,
+        "summary": [
+          "speak:'I asked who owned it.' rate=+51% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'She pointed at me.' rate=+49% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-10": {
+      "audio": "audio/story-clock-library/s4-10.mp3",
+      "voice": "Page three showed my room. My bed was made.",
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Page",
+          "start": 0.057,
+          "end": 0.357
+        },
+        {
+          "text": "three",
+          "start": 0.365,
+          "end": 0.536
+        },
+        {
+          "text": "showed",
+          "start": 0.544,
+          "end": 0.771
+        },
+        {
+          "text": "my",
+          "start": 0.779,
+          "end": 0.877
+        },
+        {
+          "text": "room.",
+          "start": 0.885,
+          "end": 1.161
+        },
+        {
+          "text": "My",
+          "start": 1.476,
+          "end": 1.606
+        },
+        {
+          "text": "bed",
+          "start": 1.606,
+          "end": 1.787
+        },
+        {
+          "text": "was",
+          "start": 1.787,
+          "end": 1.899
+        },
+        {
+          "text": "made.",
+          "start": 1.907,
+          "end": 2.226
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'Page three showed my room.' rate=+54% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'My bed was made.' rate=+45% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-11": {
+      "audio": "audio/story-clock-library/s4-11.mp3",
+      "voice": "I slammed it shut. The lights went out.",
+      "duration": 1.968,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
           "start": 0.063,
-          "end": 0.1
-        },
-        {
-          "text": "shelved",
-          "start": 0.1,
-          "end": 0.399
-        },
-        {
-          "text": "books",
-          "start": 0.399,
-          "end": 0.661
-        },
-        {
-          "text": "in",
-          "start": 0.67,
-          "end": 0.707
-        },
-        {
-          "text": "the",
-          "start": 0.716,
-          "end": 0.761
-        },
-        {
-          "text": "town",
-          "start": 0.761,
-          "end": 0.969
-        },
-        {
-          "text": "library.",
-          "start": 0.969,
-          "end": 1.386
-        }
-      ]
-    },
-    "s4-04": {
-      "audio": "audio/story-clock-library/s4-04.mp3",
-      "voice": "One night, a book had my name.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.072,
-          "end": 0.163
-        },
-        {
-          "text": "night,",
-          "start": 0.163,
-          "end": 0.371
-        },
-        {
-          "text": "a",
-          "start": 0.39,
-          "end": 0.426
-        },
-        {
-          "text": "book",
-          "start": 0.426,
-          "end": 0.58
-        },
-        {
-          "text": "had",
-          "start": 0.589,
-          "end": 0.688
-        },
-        {
-          "text": "my",
-          "start": 0.697,
-          "end": 0.77
-        },
-        {
-          "text": "name.",
-          "start": 0.77,
-          "end": 1.005
-        }
-      ]
-    },
-    "s4-05": {
-      "audio": "audio/story-clock-library/s4-05.mp3",
-      "voice": "Why was my name printed in gold?",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Why",
-          "start": 0.072,
-          "end": 0.163
-        },
-        {
-          "text": "was",
-          "start": 0.163,
-          "end": 0.245
-        },
-        {
-          "text": "my",
-          "start": 0.245,
-          "end": 0.308
-        },
-        {
-          "text": "name",
-          "start": 0.308,
-          "end": 0.444
-        },
-        {
-          "text": "printed",
-          "start": 0.453,
-          "end": 0.634
-        },
-        {
-          "text": "in",
-          "start": 0.634,
-          "end": 0.697
-        },
-        {
-          "text": "gold?",
-          "start": 0.697,
-          "end": 0.978
-        }
-      ]
-    },
-    "s4-06": {
-      "audio": "audio/story-clock-library/s4-06.mp3",
-      "voice": "I opened it. Page one was dated tomorrow.",
-      "duration": 2.184,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.082,
-          "end": 0.19
-        },
-        {
-          "text": "opened",
-          "start": 0.199,
-          "end": 0.399
-        },
-        {
-          "text": "it.",
-          "start": 0.399,
-          "end": 0.516
-        },
-        {
-          "text": "Page",
-          "start": 0.806,
-          "end": 0.996
-        },
-        {
-          "text": "one",
-          "start": 1.005,
-          "end": 1.177
-        },
-        {
-          "text": "was",
-          "start": 1.187,
-          "end": 1.295
-        },
-        {
-          "text": "dated",
-          "start": 1.295,
-          "end": 1.485
-        },
-        {
-          "text": "tomorrow.",
-          "start": 1.495,
-          "end": 1.911
-        }
-      ]
-    },
-    "s4-07": {
-      "audio": "audio/story-clock-library/s4-07.mp3",
-      "voice": "It showed my house. Mum was crying outside.",
-      "duration": 1.992,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "showed",
-          "start": 0.109,
-          "end": 0.263
-        },
-        {
-          "text": "my",
-          "start": 0.263,
-          "end": 0.344
-        },
-        {
-          "text": "house.",
-          "start": 0.344,
-          "end": 0.716
-        },
-        {
-          "text": "Mum",
-          "start": 0.996,
-          "end": 1.042
-        },
-        {
-          "text": "was",
-          "start": 1.042,
-          "end": 1.105
-        },
-        {
-          "text": "crying",
-          "start": 1.105,
-          "end": 1.322
-        },
-        {
-          "text": "outside.",
-          "start": 1.322,
-          "end": 1.712
-        }
-      ]
-    },
-    "s4-08": {
-      "audio": "audio/story-clock-library/s4-08.mp3",
-      "voice": "Page two showed a girl in my red hoodie.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Page",
-          "start": 0.072,
-          "end": 0.263
-        },
-        {
-          "text": "two",
-          "start": 0.272,
-          "end": 0.408
-        },
-        {
-          "text": "showed",
-          "start": 0.408,
-          "end": 0.598
-        },
-        {
-          "text": "a",
-          "start": 0.598,
-          "end": 0.625
-        },
-        {
-          "text": "girl",
-          "start": 0.625,
-          "end": 0.861
-        },
-        {
-          "text": "in",
-          "start": 0.861,
-          "end": 0.888
-        },
-        {
-          "text": "my",
-          "start": 0.888,
-          "end": 0.987
-        },
-        {
-          "text": "red",
-          "start": 0.987,
-          "end": 1.178
-        },
-        {
-          "text": "hoodie.",
-          "start": 1.178,
-          "end": 1.458
-        }
-      ]
-    },
-    "s4-09": {
-      "audio": "audio/story-clock-library/s4-09.mp3",
-      "voice": "She was smiling. She had my face.",
-      "duration": 1.944,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.082,
-          "end": 0.199
-        },
-        {
-          "text": "was",
-          "start": 0.199,
-          "end": 0.29
-        },
-        {
-          "text": "smiling.",
-          "start": 0.29,
-          "end": 0.661
-        },
-        {
-          "text": "She",
-          "start": 0.951,
-          "end": 1.033
-        },
-        {
-          "text": "had",
-          "start": 1.033,
-          "end": 1.105
-        },
-        {
-          "text": "my",
-          "start": 1.105,
-          "end": 1.214
-        },
-        {
-          "text": "face.",
-          "start": 1.223,
-          "end": 1.676
-        }
-      ]
-    },
-    "s4-10": {
-      "audio": "audio/story-clock-library/s4-10.mp3",
-      "voice": "Page three showed my room. My bed was made.",
-      "duration": 2.184,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Page",
-          "start": 0.072,
-          "end": 0.299
-        },
-        {
-          "text": "three",
-          "start": 0.371,
-          "end": 0.553
-        },
-        {
-          "text": "showed",
-          "start": 0.553,
-          "end": 0.743
-        },
-        {
-          "text": "my",
-          "start": 0.743,
-          "end": 0.833
-        },
-        {
-          "text": "room.",
-          "start": 0.833,
-          "end": 1.042
-        },
-        {
-          "text": "My",
-          "start": 1.332,
-          "end": 1.413
-        },
-        {
-          "text": "bed",
-          "start": 1.413,
-          "end": 1.567
-        },
-        {
-          "text": "was",
-          "start": 1.567,
-          "end": 1.658
-        },
-        {
-          "text": "made.",
-          "start": 1.667,
-          "end": 1.911
-        }
-      ]
-    },
-    "s4-11": {
-      "audio": "audio/story-clock-library/s4-11.mp3",
-      "voice": "I slammed it shut. The lights went out.",
-      "duration": 1.848,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.109
+          "end": 0.166
         },
         {
           "text": "slammed",
-          "start": 0.118,
-          "end": 0.408
+          "start": 0.174,
+          "end": 0.498
         },
         {
           "text": "it",
-          "start": 0.408,
-          "end": 0.453
+          "start": 0.498,
+          "end": 0.546
         },
         {
           "text": "shut.",
-          "start": 0.453,
-          "end": 0.716
+          "start": 0.554,
+          "end": 0.831
         },
         {
           "text": "The",
-          "start": 1.005,
-          "end": 1.042
+          "start": 1.144,
+          "end": 1.192
         },
         {
           "text": "lights",
-          "start": 1.042,
-          "end": 1.25
+          "start": 1.192,
+          "end": 1.481
         },
         {
           "text": "went",
-          "start": 1.25,
-          "end": 1.35
+          "start": 1.489,
+          "end": 1.601
         },
         {
           "text": "out.",
-          "start": 1.35,
-          "end": 1.567
+          "start": 1.609,
+          "end": 1.825
         }
-      ]
-    },
-    "s4-12": {
-      "audio": "audio/story-clock-library/s4-12.mp3",
-      "voice": "The librarian stood behind me. 'Too far.'",
-      "duration": 2.28,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "librarian",
-          "start": 0.118,
-          "end": 0.553
-        },
-        {
-          "text": "stood",
-          "start": 0.553,
-          "end": 0.77
-        },
-        {
-          "text": "behind",
-          "start": 0.77,
-          "end": 1.033
-        },
-        {
-          "text": "me.",
-          "start": 1.042,
-          "end": 1.205
-        },
-        {
-          "text": "Too",
-          "start": 1.549,
-          "end": 1.576
-        },
-        {
-          "text": "far",
-          "start": 1.63,
-          "end": 1.984
-        }
-      ]
-    },
-    "s4-13": {
-      "audio": "audio/story-clock-library/s4-13.mp3",
-      "voice": "She said, 'Every book ends with a new owner.'",
-      "duration": 2.376,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.072,
-          "end": 0.19
-        },
-        {
-          "text": "said,",
-          "start": 0.19,
-          "end": 0.417
-        },
-        {
-          "text": "Every",
-          "start": 0.806,
-          "end": 0.969
-        },
-        {
-          "text": "book",
-          "start": 0.978,
-          "end": 1.196
-        },
-        {
-          "text": "ends",
-          "start": 1.304,
-          "end": 1.422
-        },
-        {
-          "text": "with",
-          "start": 1.422,
-          "end": 1.495
-        },
-        {
-          "text": "a",
-          "start": 1.495,
-          "end": 1.504
-        },
-        {
-          "text": "new",
-          "start": 1.504,
-          "end": 1.73
-        },
-        {
-          "text": "owner",
-          "start": 1.739,
-          "end": 2.038
-        }
-      ]
-    },
-    "s4-14": {
-      "audio": "audio/story-clock-library/s4-14.mp3",
-      "voice": "I asked who owned it. She pointed at me.",
-      "duration": 1.8,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "asked",
-          "start": 0.127,
-          "end": 0.254
-        },
-        {
-          "text": "who",
-          "start": 0.254,
-          "end": 0.362
-        },
-        {
-          "text": "owned",
-          "start": 0.362,
-          "end": 0.507
-        },
-        {
-          "text": "it.",
-          "start": 0.516,
-          "end": 0.634
-        },
-        {
-          "text": "She",
-          "start": 0.915,
-          "end": 1.014
-        },
-        {
-          "text": "pointed",
-          "start": 1.014,
-          "end": 1.232
-        },
-        {
-          "text": "at",
-          "start": 1.241,
-          "end": 1.332
-        },
-        {
-          "text": "me.",
-          "start": 1.341,
-          "end": 1.504
-        }
-      ]
-    },
-    "s4-15": {
-      "audio": "audio/story-clock-library/s4-15.mp3",
-      "voice": "I dropped it. It stuck to my hands.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "dropped",
-          "start": 0.118,
-          "end": 0.371
-        },
-        {
-          "text": "it.",
-          "start": 0.371,
-          "end": 0.462
-        },
-        {
-          "text": "It",
-          "start": 0.761,
-          "end": 0.806
-        },
-        {
-          "text": "stuck",
-          "start": 0.815,
-          "end": 0.969
-        },
-        {
-          "text": "to",
-          "start": 0.969,
-          "end": 1.014
-        },
-        {
-          "text": "my",
-          "start": 1.014,
-          "end": 1.123
-        },
-        {
-          "text": "hands.",
-          "start": 1.123,
-          "end": 1.576
-        }
-      ]
-    },
-    "s4-16": {
-      "audio": "audio/story-clock-library/s4-16.mp3",
-      "voice": "The pages turned on their own.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.082,
-          "end": 0.127
-        },
-        {
-          "text": "pages",
-          "start": 0.127,
-          "end": 0.444
-        },
-        {
-          "text": "turned",
-          "start": 0.444,
-          "end": 0.607
-        },
-        {
-          "text": "on",
-          "start": 0.607,
-          "end": 0.679
-        },
-        {
-          "text": "their",
-          "start": 0.688,
-          "end": 0.806
-        },
-        {
-          "text": "own.",
-          "start": 0.806,
-          "end": 1.024
-        }
-      ]
-    },
-    "s4-17": {
-      "audio": "audio/story-clock-library/s4-17.mp3",
-      "voice": "There I was on page forty, running.",
-      "duration": 1.704,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "There",
-          "start": 0.082,
-          "end": 0.127
-        },
-        {
-          "text": "I",
-          "start": 0.127,
-          "end": 0.163
-        },
-        {
-          "text": "was",
-          "start": 0.163,
-          "end": 0.263
-        },
-        {
-          "text": "on",
-          "start": 0.263,
-          "end": 0.371
-        },
-        {
-          "text": "page",
-          "start": 0.38,
-          "end": 0.643
-        },
-        {
-          "text": "forty,",
-          "start": 0.652,
-          "end": 0.996
-        },
-        {
-          "text": "running.",
-          "start": 1.205,
-          "end": 1.449
-        }
-      ]
-    },
-    "s4-18": {
-      "audio": "audio/story-clock-library/s4-18.mp3",
-      "voice": "I ran. Shelves blocked every door.",
-      "duration": 2.256,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "ran.",
-          "start": 0.127,
-          "end": 0.435
-        },
-        {
-          "text": "Shelves",
-          "start": 0.734,
-          "end": 0.933
-        },
-        {
-          "text": "blocked",
-          "start": 0.942,
-          "end": 1.341
-        },
-        {
-          "text": "every",
-          "start": 1.486,
-          "end": 1.658
-        },
-        {
-          "text": "door.",
-          "start": 1.658,
-          "end": 1.975
-        }
-      ]
-    },
-    "s4-19": {
-      "audio": "audio/story-clock-library/s4-19.mp3",
-      "voice": "A new chapter started under my eyes.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "A",
-          "start": 0.054,
-          "end": 0.081
-        },
-        {
-          "text": "new",
-          "start": 0.082,
-          "end": 0.254
-        },
-        {
-          "text": "chapter",
-          "start": 0.254,
-          "end": 0.598
-        },
-        {
-          "text": "started",
-          "start": 0.607,
-          "end": 0.897
-        },
-        {
-          "text": "under",
-          "start": 0.897,
-          "end": 1.014
-        },
-        {
-          "text": "my",
-          "start": 1.024,
-          "end": 1.168
-        },
-        {
-          "text": "eyes.",
-          "start": 1.168,
-          "end": 1.594
-        }
-      ]
-    },
-    "s4-20": {
-      "audio": "audio/story-clock-library/s4-20.mp3",
-      "voice": "I climbed the ladder to the top shelf.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "climbed",
-          "start": 0.127,
-          "end": 0.399
-        },
-        {
-          "text": "the",
-          "start": 0.399,
-          "end": 0.453
-        },
-        {
-          "text": "ladder",
-          "start": 0.462,
-          "end": 0.743
-        },
-        {
-          "text": "to",
-          "start": 0.743,
-          "end": 0.806
-        },
-        {
-          "text": "the",
-          "start": 0.806,
-          "end": 0.87
-        },
-        {
-          "text": "top",
-          "start": 0.879,
-          "end": 1.06
-        },
-        {
-          "text": "shelf.",
-          "start": 1.06,
-          "end": 1.485
-        }
-      ]
-    },
-    "s4-21": {
-      "audio": "audio/story-clock-library/s4-21.mp3",
-      "voice": "The book followed. It floated in the air.",
-      "duration": 1.896,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.082,
-          "end": 0.136
-        },
-        {
-          "text": "book",
-          "start": 0.136,
-          "end": 0.263
-        },
-        {
-          "text": "followed.",
-          "start": 0.272,
-          "end": 0.634
-        },
-        {
-          "text": "It",
-          "start": 0.924,
-          "end": 0.978
-        },
-        {
-          "text": "floated",
-          "start": 0.987,
-          "end": 1.232
-        },
-        {
-          "text": "in",
-          "start": 1.232,
-          "end": 1.286
-        },
-        {
-          "text": "the",
-          "start": 1.295,
-          "end": 1.332
-        },
-        {
-          "text": "air.",
-          "start": 1.332,
-          "end": 1.612
-        }
-      ]
-    },
-    "s4-22": {
-      "audio": "audio/story-clock-library/s4-22.mp3",
-      "voice": "It opened. The last page was still wet.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "opened.",
-          "start": 0.127,
-          "end": 0.38
-        },
-        {
-          "text": "The",
-          "start": 0.679,
-          "end": 0.725
-        },
-        {
-          "text": "last",
-          "start": 0.725,
-          "end": 0.942
-        },
-        {
-          "text": "page",
-          "start": 0.942,
-          "end": 1.196
-        },
-        {
-          "text": "was",
-          "start": 1.196,
-          "end": 1.295
-        },
-        {
-          "text": "still",
-          "start": 1.304,
-          "end": 1.549
-        },
-        {
-          "text": "wet.",
-          "start": 1.549,
-          "end": 1.793
-        }
-      ]
-    },
-    "s4-23": {
-      "audio": "audio/story-clock-library/s4-23.mp3",
-      "voice": "It said, 'A new librarian starts tonight.'",
-      "duration": 2.4,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "said,",
-          "start": 0.136,
-          "end": 0.353
-        },
-        {
-          "text": "A",
-          "start": 0.679,
-          "end": 0.697
-        },
-        {
-          "text": "new",
-          "start": 0.697,
-          "end": 0.842
-        },
-        {
-          "text": "librarian",
-          "start": 0.842,
-          "end": 1.404
-        },
-        {
-          "text": "starts",
-          "start": 1.486,
-          "end": 1.757
-        },
-        {
-          "text": "tonight",
-          "start": 1.757,
-          "end": 2.056
-        }
-      ]
-    },
-    "s4-24": {
-      "audio": "audio/story-clock-library/s4-24.mp3",
-      "voice": "The book fell. My hands turned to paper.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "book",
-          "start": 0.118,
-          "end": 0.235
-        },
-        {
-          "text": "fell.",
-          "start": 0.245,
-          "end": 0.562
-        },
-        {
-          "text": "My",
-          "start": 0.842,
-          "end": 0.933
-        },
-        {
-          "text": "hands",
-          "start": 0.933,
-          "end": 1.223
-        },
-        {
-          "text": "turned",
-          "start": 1.223,
-          "end": 1.386
-        },
-        {
-          "text": "to",
-          "start": 1.395,
-          "end": 1.431
-        },
-        {
-          "text": "paper.",
-          "start": 1.431,
-          "end": 1.793
-        }
-      ]
-    },
-    "s4-25": {
-      "audio": "audio/story-clock-library/s4-25.mp3",
-      "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
-      "voiceStart": 0.22,
-      "words": [
-        {
-          "text": "Comment",
-          "start": 0.072,
-          "end": 0.272
-        },
-        {
-          "text": "PART 2",
-          "start": 0.272,
-          "end": 0.697
-        },
-        {
-          "text": "if",
-          "start": 0.77,
-          "end": 0.842
-        },
-        {
-          "text": "you",
-          "start": 0.851,
-          "end": 0.897
-        },
-        {
-          "text": "want",
-          "start": 0.897,
-          "end": 0.987
-        },
-        {
-          "text": "the",
-          "start": 0.987,
-          "end": 1.033
-        },
-        {
-          "text": "rest.",
-          "start": 1.033,
-          "end": 1.377
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.968,
+        "summary": [
+          "speak:'I slammed it shut.' rate=+58% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'The lights went out.' rate=+56% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

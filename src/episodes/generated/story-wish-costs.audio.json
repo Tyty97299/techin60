@@ -1,7 +1,8 @@
 {
   "slug": "story-wish-costs",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
   "scenes": {
     "s3-03": {
       "audio": "audio/story-wish-costs/s3-03.mp3",
@@ -12,941 +13,166 @@
         {
           "text": "My",
           "start": 0.072,
-          "end": 0.145
+          "end": 0.217
         },
         {
           "text": "sister",
-          "start": 0.154,
-          "end": 0.371
+          "start": 0.227,
+          "end": 0.589
         },
         {
           "text": "Mia",
-          "start": 0.371,
-          "end": 0.562
+          "start": 0.589,
+          "end": 0.795
         },
         {
           "text": "wished",
-          "start": 0.562,
-          "end": 0.734
+          "start": 0.806,
+          "end": 1.105
         },
         {
           "text": "for",
-          "start": 0.734,
-          "end": 0.815
+          "start": 1.105,
+          "end": 1.188
         },
         {
           "text": "a",
-          "start": 0.815,
-          "end": 0.833
+          "start": 1.188,
+          "end": 1.219
         },
         {
           "text": "new",
-          "start": 0.842,
-          "end": 0.978
+          "start": 1.219,
+          "end": 1.395
         },
         {
           "text": "bike.",
-          "start": 0.978,
-          "end": 1.277
+          "start": 1.395,
+          "end": 1.746
         }
-      ]
-    },
-    "s3-04": {
-      "audio": "audio/story-wish-costs/s3-04.mp3",
-      "voice": "She got it. She forgot Dad's birthday.",
-      "duration": 2.016,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.082,
-          "end": 0.19
-        },
-        {
-          "text": "got",
-          "start": 0.19,
-          "end": 0.344
-        },
-        {
-          "text": "it.",
-          "start": 0.344,
-          "end": 0.426
-        },
-        {
-          "text": "She",
-          "start": 0.725,
-          "end": 0.815
-        },
-        {
-          "text": "forgot",
-          "start": 0.824,
-          "end": 1.087
-        },
-        {
-          "text": "Dad's",
-          "start": 1.087,
-          "end": 1.313
-        },
-        {
-          "text": "birthday.",
-          "start": 1.322,
-          "end": 1.73
-        }
-      ]
-    },
-    "s3-06": {
-      "audio": "audio/story-wish-costs/s3-06.mp3",
-      "voice": "Last night, I threw a coin in the well.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Last",
-          "start": 0.063,
-          "end": 0.263
-        },
-        {
-          "text": "night,",
-          "start": 0.263,
-          "end": 0.453
-        },
-        {
-          "text": "I",
-          "start": 0.652,
-          "end": 0.688
-        },
-        {
-          "text": "threw",
-          "start": 0.688,
-          "end": 0.797
-        },
-        {
-          "text": "a",
-          "start": 0.797,
-          "end": 0.833
-        },
-        {
-          "text": "coin",
-          "start": 0.833,
-          "end": 1.069
-        },
-        {
-          "text": "in",
-          "start": 1.069,
-          "end": 1.114
-        },
-        {
-          "text": "the",
-          "start": 1.123,
-          "end": 1.178
-        },
-        {
-          "text": "well.",
-          "start": 1.187,
-          "end": 1.458
-        }
-      ]
-    },
-    "s3-08": {
-      "audio": "audio/story-wish-costs/s3-08.mp3",
-      "voice": "The water glowed. Gold coins spilled over.",
-      "duration": 2.184,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.063,
-          "end": 0.109
-        },
-        {
-          "text": "water",
-          "start": 0.109,
-          "end": 0.335
-        },
-        {
-          "text": "glowed.",
-          "start": 0.335,
-          "end": 0.634
-        },
-        {
-          "text": "Gold",
-          "start": 0.915,
-          "end": 1.078
-        },
-        {
-          "text": "coins",
-          "start": 1.078,
-          "end": 1.341
-        },
-        {
-          "text": "spilled",
-          "start": 1.35,
-          "end": 1.649
-        },
-        {
-          "text": "over.",
-          "start": 1.649,
-          "end": 1.92
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.872,
+        "summary": [
+          "speak:'My sister Mia wished for a new bike.' rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-01": {
       "audio": "audio/story-wish-costs/s3-01.mp3",
       "voice": "In this town, wishes cost you a memory.",
-      "duration": 1.968,
+      "duration": 2.208,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "In",
-          "start": 0.063,
-          "end": 0.145
+          "start": 0.06,
+          "end": 0.149
         },
         {
           "text": "this",
-          "start": 0.145,
-          "end": 0.263
-        },
-        {
-          "text": "town,",
-          "start": 0.263,
-          "end": 0.562
-        },
-        {
-          "text": "wishes",
-          "start": 0.761,
-          "end": 1.024
-        },
-        {
-          "text": "cost",
-          "start": 1.024,
-          "end": 1.259
-        },
-        {
-          "text": "you",
-          "start": 1.259,
-          "end": 1.331
-        },
-        {
-          "text": "a",
-          "start": 1.332,
-          "end": 1.35
-        },
-        {
-          "text": "memory.",
-          "start": 1.359,
-          "end": 1.694
-        }
-      ]
-    },
-    "s3-11": {
-      "audio": "audio/story-wish-costs/s3-11.mp3",
-      "voice": "Here is the trick: the well never takes coins.",
-      "duration": 2.688,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Here",
-          "start": 0.091,
-          "end": 0.272
-        },
-        {
-          "text": "is",
-          "start": 0.453,
-          "end": 0.516
-        },
-        {
-          "text": "the",
-          "start": 0.516,
-          "end": 0.562
-        },
-        {
-          "text": "trick:",
-          "start": 0.562,
-          "end": 0.86
-        },
-        {
-          "text": "the",
-          "start": 1.132,
-          "end": 1.223
-        },
-        {
-          "text": "well",
-          "start": 1.223,
-          "end": 1.495
-        },
-        {
-          "text": "never",
-          "start": 1.576,
-          "end": 1.766
-        },
-        {
-          "text": "takes",
-          "start": 1.766,
-          "end": 1.966
-        },
-        {
-          "text": "coins.",
-          "start": 1.975,
-          "end": 2.418
-        }
-      ]
-    },
-    "s3-10": {
-      "audio": "audio/story-wish-costs/s3-10.mp3",
-      "voice": "I ran home with gold in my coat.",
-      "duration": 1.632,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "ran",
-          "start": 0.127,
-          "end": 0.326
-        },
-        {
-          "text": "home",
-          "start": 0.326,
-          "end": 0.58
-        },
-        {
-          "text": "with",
-          "start": 0.589,
-          "end": 0.688
-        },
-        {
-          "text": "gold",
-          "start": 0.688,
-          "end": 0.906
-        },
-        {
-          "text": "in",
-          "start": 0.906,
-          "end": 0.942
-        },
-        {
-          "text": "my",
-          "start": 0.951,
-          "end": 1.06
-        },
-        {
-          "text": "coat.",
-          "start": 1.06,
-          "end": 1.359
-        }
-      ]
-    },
-    "s3-09": {
-      "audio": "audio/story-wish-costs/s3-09.mp3",
-      "voice": "Mum ran over. 'Where did you get that?'",
-      "duration": 1.8,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.208
-        },
-        {
-          "text": "ran",
-          "start": 0.208,
-          "end": 0.371
-        },
-        {
-          "text": "over.",
-          "start": 0.371,
-          "end": 0.643
-        },
-        {
-          "text": "Where",
-          "start": 1.005,
-          "end": 1.014
-        },
-        {
-          "text": "did",
-          "start": 1.014,
-          "end": 1.096
-        },
-        {
-          "text": "you",
-          "start": 1.096,
-          "end": 1.15
-        },
-        {
-          "text": "get",
-          "start": 1.15,
-          "end": 1.304
-        },
-        {
-          "text": "that",
-          "start": 1.304,
-          "end": 1.522
-        }
-      ]
-    },
-    "s3-14": {
-      "audio": "audio/story-wish-costs/s3-14.mp3",
-      "voice": "I ran back to the well with the gold.",
-      "duration": 1.92,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "ran",
-          "start": 0.154,
-          "end": 0.471
-        },
-        {
-          "text": "back",
-          "start": 0.48,
-          "end": 0.688
-        },
-        {
-          "text": "to",
-          "start": 0.688,
-          "end": 0.752
-        },
-        {
-          "text": "the",
-          "start": 0.752,
-          "end": 0.833
-        },
-        {
-          "text": "well",
-          "start": 0.833,
-          "end": 1.114
-        },
-        {
-          "text": "with",
-          "start": 1.168,
-          "end": 1.268
-        },
-        {
-          "text": "the",
-          "start": 1.277,
-          "end": 1.331
-        },
-        {
-          "text": "gold.",
-          "start": 1.341,
-          "end": 1.639
-        }
-      ]
-    },
-    "s3-15": {
-      "audio": "audio/story-wish-costs/s3-15.mp3",
-      "voice": "'Take it back!' I cried. 'Give her back!'",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Take",
-          "start": 0.109,
-          "end": 0.127
-        },
-        {
-          "text": "it",
-          "start": 0.163,
-          "end": 0.208
-        },
-        {
-          "text": "back",
-          "start": 0.217,
-          "end": 0.489
-        },
-        {
-          "text": "I",
-          "start": 0.77,
-          "end": 0.833
-        },
-        {
-          "text": "cried.",
-          "start": 0.833,
-          "end": 1.159
-        },
-        {
-          "text": "Give",
-          "start": 1.513,
-          "end": 1.54
-        },
-        {
-          "text": "her",
-          "start": 1.54,
-          "end": 1.594
-        },
-        {
-          "text": "back",
-          "start": 1.594,
-          "end": 1.875
-        }
-      ]
-    },
-    "s3-16": {
-      "audio": "audio/story-wish-costs/s3-16.mp3",
-      "voice": "The water whispered, 'A wish is a trade.'",
-      "duration": 2.208,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "water",
-          "start": 0.118,
-          "end": 0.399
-        },
-        {
-          "text": "whispered,",
-          "start": 0.399,
-          "end": 0.77
-        },
-        {
-          "text": "a",
-          "start": 1.051,
-          "end": 1.114
-        },
-        {
-          "text": "wish",
-          "start": 1.114,
-          "end": 1.404
-        },
-        {
-          "text": "is",
-          "start": 1.486,
-          "end": 1.567
-        },
-        {
-          "text": "a",
-          "start": 1.567,
-          "end": 1.594
-        },
-        {
-          "text": "trade",
-          "start": 1.603,
-          "end": 1.92
-        }
-      ]
-    },
-    "s3-07": {
-      "audio": "audio/story-wish-costs/s3-07.mp3",
-      "voice": "I wished for gold to save our house.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "wished",
-          "start": 0.127,
-          "end": 0.281
-        },
-        {
-          "text": "for",
-          "start": 0.281,
-          "end": 0.371
-        },
-        {
-          "text": "gold",
-          "start": 0.371,
-          "end": 0.607
-        },
-        {
-          "text": "to",
-          "start": 0.616,
-          "end": 0.67
-        },
-        {
-          "text": "save",
-          "start": 0.679,
-          "end": 0.888
-        },
-        {
-          "text": "our",
-          "start": 0.888,
-          "end": 0.978
-        },
-        {
-          "text": "house.",
-          "start": 0.978,
-          "end": 1.368
-        }
-      ]
-    },
-    "s3-13": {
-      "audio": "audio/story-wish-costs/s3-13.mp3",
-      "voice": "Mr. Pick asked Mia, 'Who is this girl?'",
-      "duration": 1.848,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mr.",
-          "start": 0.072,
-          "end": 0.208
-        },
-        {
-          "text": "Pick",
-          "start": 0.208,
+          "start": 0.149,
           "end": 0.317
         },
         {
-          "text": "asked",
-          "start": 0.326,
-          "end": 0.553
+          "text": "town,",
+          "start": 0.317,
+          "end": 0.754
         },
         {
-          "text": "Mia,",
-          "start": 0.562,
-          "end": 0.752
+          "text": "wishes",
+          "start": 1.019,
+          "end": 1.304
         },
         {
-          "text": "Who",
-          "start": 0.951,
-          "end": 1.069
+          "text": "cost",
+          "start": 1.314,
+          "end": 1.57
         },
         {
-          "text": "is",
-          "start": 1.078,
-          "end": 1.159
+          "text": "you",
+          "start": 1.58,
+          "end": 1.659
         },
         {
-          "text": "this",
-          "start": 1.168,
-          "end": 1.268
+          "text": "a",
+          "start": 1.669,
+          "end": 1.698
         },
         {
-          "text": "girl",
-          "start": 1.268,
-          "end": 1.495
+          "text": "memory.",
+          "start": 1.708,
+          "end": 2.072
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'wishes cost you a memory.' rate=+27% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-02": {
       "audio": "audio/story-wish-costs/s3-02.mp3",
       "voice": "Drop one coin in the well. Forget something.",
-      "duration": 2.184,
+      "duration": 2.64,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Drop",
-          "start": 0.072,
-          "end": 0.308
+          "start": 0.069,
+          "end": 0.327
         },
         {
           "text": "one",
-          "start": 0.317,
-          "end": 0.534
+          "start": 0.337,
+          "end": 0.575
         },
         {
           "text": "coin",
-          "start": 0.534,
-          "end": 0.752
+          "start": 0.585,
+          "end": 0.883
         },
         {
           "text": "in",
-          "start": 0.752,
-          "end": 0.788
-        },
-        {
-          "text": "the",
-          "start": 0.788,
-          "end": 0.851
-        },
-        {
-          "text": "well.",
-          "start": 0.851,
-          "end": 1.123
-        },
-        {
-          "text": "Forget",
-          "start": 1.422,
-          "end": 1.567
-        },
-        {
-          "text": "something.",
-          "start": 1.567,
-          "end": 1.893
-        }
-      ]
-    },
-    "s3-18": {
-      "audio": "audio/story-wish-costs/s3-18.mp3",
-      "voice": "Mia blinked. 'I remember now,' she said.",
-      "duration": 2.472,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mia",
-          "start": 0.054,
-          "end": 0.263
-        },
-        {
-          "text": "blinked.",
-          "start": 0.263,
-          "end": 0.661
-        },
-        {
-          "text": "I",
-          "start": 0.996,
-          "end": 1.014
-        },
-        {
-          "text": "remember",
-          "start": 1.014,
-          "end": 1.214
-        },
-        {
-          "text": "now",
-          "start": 1.223,
-          "end": 1.467
-        },
-        {
-          "text": "she",
-          "start": 1.766,
-          "end": 1.893
-        },
-        {
-          "text": "said.",
-          "start": 1.893,
-          "end": 2.183
-        }
-      ]
-    },
-    "s3-19": {
-      "audio": "audio/story-wish-costs/s3-19.mp3",
-      "voice": "Mia whispered, 'Mum wished for a second daughter.'",
-      "duration": 2.448,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mia",
-          "start": 0.054,
-          "end": 0.263
-        },
-        {
-          "text": "whispered,",
-          "start": 0.263,
-          "end": 0.67
-        },
-        {
-          "text": "Mum",
-          "start": 0.915,
-          "end": 1.168
-        },
-        {
-          "text": "wished",
-          "start": 1.168,
-          "end": 1.404
-        },
-        {
-          "text": "for",
-          "start": 1.404,
-          "end": 1.486
-        },
-        {
-          "text": "a",
-          "start": 1.495,
-          "end": 1.531
-        },
-        {
-          "text": "second",
-          "start": 1.531,
-          "end": 1.848
-        },
-        {
-          "text": "daughter",
-          "start": 1.848,
-          "end": 2.12
-        }
-      ]
-    },
-    "s3-17": {
-      "audio": "audio/story-wish-costs/s3-17.mp3",
-      "voice": "I dropped every coin. 'Mia, remember me.'",
-      "duration": 2.256,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "dropped",
-          "start": 0.109,
-          "end": 0.362
-        },
-        {
-          "text": "every",
-          "start": 0.371,
-          "end": 0.507
-        },
-        {
-          "text": "coin.",
-          "start": 0.507,
-          "end": 0.788
-        },
-        {
-          "text": "Mia",
-          "start": 1.123,
-          "end": 1.277
-        },
-        {
-          "text": "remember",
-          "start": 1.658,
-          "end": 1.866
-        },
-        {
-          "text": "me",
-          "start": 1.866,
-          "end": 2.038
-        }
-      ]
-    },
-    "s3-20": {
-      "audio": "audio/story-wish-costs/s3-20.mp3",
-      "voice": "Mum walked past. 'Mia, who are you talking to?'",
-      "duration": 2.208,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.154
-        },
-        {
-          "text": "walked",
-          "start": 0.154,
-          "end": 0.317
-        },
-        {
-          "text": "past.",
-          "start": 0.317,
-          "end": 0.688
-        },
-        {
-          "text": "Mia",
-          "start": 1.014,
-          "end": 1.141
-        },
-        {
-          "text": "who",
-          "start": 1.368,
-          "end": 1.413
-        },
-        {
-          "text": "are",
-          "start": 1.413,
-          "end": 1.467
-        },
-        {
-          "text": "you",
-          "start": 1.467,
-          "end": 1.531
-        },
-        {
-          "text": "talking",
-          "start": 1.531,
-          "end": 1.775
-        },
-        {
-          "text": "to",
-          "start": 1.775,
-          "end": 1.92
-        }
-      ]
-    },
-    "s3-12": {
-      "audio": "audio/story-wish-costs/s3-12.mp3",
-      "voice": "Mia looked up. 'Who are you?'",
-      "duration": 1.392,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mia",
-          "start": 0.063,
-          "end": 0.181
-        },
-        {
-          "text": "looked",
-          "start": 0.181,
-          "end": 0.335
-        },
-        {
-          "text": "up.",
-          "start": 0.335,
-          "end": 0.471
-        },
-        {
-          "text": "Who",
-          "start": 0.824,
-          "end": 0.833
-        },
-        {
-          "text": "are",
-          "start": 0.833,
+          "start": 0.893,
           "end": 0.942
         },
         {
-          "text": "you",
-          "start": 0.942,
-          "end": 1.105
-        }
-      ]
-    },
-    "s3-21": {
-      "audio": "audio/story-wish-costs/s3-21.mp3",
-      "voice": "Comment RULE if you want the rest.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Comment",
-          "start": 0.063,
-          "end": 0.317
-        },
-        {
-          "text": "RULE",
-          "start": 0.317,
-          "end": 0.516
-        },
-        {
-          "text": "if",
-          "start": 0.562,
-          "end": 0.634
-        },
-        {
-          "text": "you",
-          "start": 0.634,
-          "end": 0.679
-        },
-        {
-          "text": "want",
-          "start": 0.688,
-          "end": 0.77
-        },
-        {
           "text": "the",
-          "start": 0.77,
-          "end": 0.806
+          "start": 0.952,
+          "end": 1.022
         },
         {
-          "text": "rest.",
-          "start": 0.806,
-          "end": 1.15
+          "text": "well.",
+          "start": 1.022,
+          "end": 1.359
+        },
+        {
+          "text": "Forget",
+          "start": 1.682,
+          "end": 1.936
+        },
+        {
+          "text": "something.",
+          "start": 1.947,
+          "end": 2.498
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.64,
+        "summary": [
+          "speak:'Drop one coin in the well.' rate=+26% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Forget something.' rate=+18% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s3-05": {
       "audio": "audio/story-wish-costs/s3-05.mp3",
@@ -956,40 +182,994 @@
       "words": [
         {
           "text": "Mum",
-          "start": 0.063,
-          "end": 0.217
+          "start": 0.056,
+          "end": 0.235
         },
         {
           "text": "said,",
-          "start": 0.217,
-          "end": 0.489
+          "start": 0.244,
+          "end": 0.583
         },
         {
           "text": "Never",
-          "start": 0.806,
-          "end": 1.042
+          "start": 0.949,
+          "end": 1.231
         },
         {
           "text": "wish",
-          "start": 1.042,
-          "end": 1.187
+          "start": 1.231,
+          "end": 1.391
         },
         {
           "text": "for",
-          "start": 1.187,
-          "end": 1.268
+          "start": 1.391,
+          "end": 1.466
         },
         {
           "text": "money,",
-          "start": 1.268,
-          "end": 1.449
+          "start": 1.466,
+          "end": 1.664
         },
         {
           "text": "Mia",
-          "start": 1.449,
-          "end": 1.712
+          "start": 1.682,
+          "end": 2.002
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.136,
+        "summary": [
+          "speak:\"Mum said, 'Never wish for money, Mia.'\" rate=+33% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-04": {
+      "audio": "audio/story-wish-costs/s3-04.mp3",
+      "voice": "She got it. She forgot Dad's birthday.",
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.069,
+          "end": 0.198
+        },
+        {
+          "text": "got",
+          "start": 0.208,
+          "end": 0.377
+        },
+        {
+          "text": "it.",
+          "start": 0.377,
+          "end": 0.536
+        },
+        {
+          "text": "She",
+          "start": 0.851,
+          "end": 1.0
+        },
+        {
+          "text": "forgot",
+          "start": 1.011,
+          "end": 1.332
+        },
+        {
+          "text": "Dad's",
+          "start": 1.342,
+          "end": 1.641
+        },
+        {
+          "text": "birthday.",
+          "start": 1.641,
+          "end": 2.111
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.232,
+        "summary": [
+          "speak:'She got it.' rate=+26% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"She forgot Dad's birthday.\" rate=+17% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-07": {
+      "audio": "audio/story-wish-costs/s3-07.mp3",
+      "voice": "I wished for gold to save our house.",
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.069,
+          "end": 0.167
+        },
+        {
+          "text": "wished",
+          "start": 0.167,
+          "end": 0.453
+        },
+        {
+          "text": "for",
+          "start": 0.463,
+          "end": 0.561
+        },
+        {
+          "text": "gold",
+          "start": 0.571,
+          "end": 0.935
+        },
+        {
+          "text": "to",
+          "start": 1.014,
+          "end": 1.083
+        },
+        {
+          "text": "save",
+          "start": 1.093,
+          "end": 1.339
+        },
+        {
+          "text": "our",
+          "start": 1.348,
+          "end": 1.417
+        },
+        {
+          "text": "house.",
+          "start": 1.427,
+          "end": 1.811
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.944,
+        "summary": [
+          "speak:'I wished for gold to save our house.' rate=+27% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-10": {
+      "audio": "audio/story-wish-costs/s3-10.mp3",
+      "voice": "I ran home with gold in my coat.",
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.058,
+          "end": 0.15
+        },
+        {
+          "text": "ran",
+          "start": 0.16,
+          "end": 0.447
+        },
+        {
+          "text": "home",
+          "start": 0.458,
+          "end": 0.785
+        },
+        {
+          "text": "with",
+          "start": 0.796,
+          "end": 0.919
+        },
+        {
+          "text": "gold",
+          "start": 0.929,
+          "end": 1.165
+        },
+        {
+          "text": "in",
+          "start": 1.175,
+          "end": 1.226
+        },
+        {
+          "text": "my",
+          "start": 1.236,
+          "end": 1.359
+        },
+        {
+          "text": "coat.",
+          "start": 1.359,
+          "end": 1.708
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.848,
+        "summary": [
+          "speak:'I ran home with gold in my coat.' rate=+22% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-06": {
+      "audio": "audio/story-wish-costs/s3-06.mp3",
+      "voice": "Last night, I threw a coin in the well.",
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.04,
+          "end": 0.367
+        },
+        {
+          "text": "night,",
+          "start": 0.367,
+          "end": 0.724
+        },
+        {
+          "text": "I",
+          "start": 1.004,
+          "end": 1.168
+        },
+        {
+          "text": "threw",
+          "start": 1.168,
+          "end": 1.363
+        },
+        {
+          "text": "a",
+          "start": 1.373,
+          "end": 1.424
+        },
+        {
+          "text": "coin",
+          "start": 1.435,
+          "end": 1.762
+        },
+        {
+          "text": "in",
+          "start": 1.773,
+          "end": 1.834
+        },
+        {
+          "text": "the",
+          "start": 1.844,
+          "end": 1.916
+        },
+        {
+          "text": "well.",
+          "start": 1.916,
+          "end": 2.264
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'Last night,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'I threw a coin in the well.' rate=+22% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-11": {
+      "audio": "audio/story-wish-costs/s3-11.mp3",
+      "voice": "Here is the trick: the well never takes coins.",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.068,
+          "end": 0.263
+        },
+        {
+          "text": "is",
+          "start": 0.273,
+          "end": 0.365
+        },
+        {
+          "text": "the",
+          "start": 0.376,
+          "end": 0.437
+        },
+        {
+          "text": "trick:",
+          "start": 0.447,
+          "end": 0.837
+        },
+        {
+          "text": "the",
+          "start": 1.062,
+          "end": 1.165
+        },
+        {
+          "text": "well",
+          "start": 1.165,
+          "end": 1.369
+        },
+        {
+          "text": "never",
+          "start": 1.38,
+          "end": 1.595
+        },
+        {
+          "text": "takes",
+          "start": 1.605,
+          "end": 1.882
+        },
+        {
+          "text": "coins.",
+          "start": 1.882,
+          "end": 2.363
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.496,
+        "summary": [
+          "speak:'Here is the trick: the well never takes coins.' rate=+22% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-09": {
+      "audio": "audio/story-wish-costs/s3-09.mp3",
+      "voice": "Mum ran over. 'Where did you get that?'",
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.072,
+          "end": 0.372
+        },
+        {
+          "text": "ran",
+          "start": 0.382,
+          "end": 0.568
+        },
+        {
+          "text": "over.",
+          "start": 0.579,
+          "end": 0.93
+        },
+        {
+          "text": "Where",
+          "start": 1.238,
+          "end": 1.311
+        },
+        {
+          "text": "did",
+          "start": 1.362,
+          "end": 1.455
+        },
+        {
+          "text": "you",
+          "start": 1.466,
+          "end": 1.548
+        },
+        {
+          "text": "get",
+          "start": 1.559,
+          "end": 1.724
+        },
+        {
+          "text": "that",
+          "start": 1.734,
+          "end": 2.034
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.16,
+        "summary": [
+          "speak:'Mum ran over.' rate=+21% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Where did you get that?'\" rate=+21% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-08": {
+      "audio": "audio/story-wish-costs/s3-08.mp3",
+      "voice": "The water glowed. Gold coins spilled over.",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.072,
+          "end": 0.165
+        },
+        {
+          "text": "water",
+          "start": 0.165,
+          "end": 0.475
+        },
+        {
+          "text": "glowed.",
+          "start": 0.486,
+          "end": 0.909
+        },
+        {
+          "text": "Gold",
+          "start": 1.216,
+          "end": 1.438
+        },
+        {
+          "text": "coins",
+          "start": 1.449,
+          "end": 1.819
+        },
+        {
+          "text": "spilled",
+          "start": 1.819,
+          "end": 2.137
+        },
+        {
+          "text": "over.",
+          "start": 2.148,
+          "end": 2.476
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'The water glowed.' rate=+21% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Gold coins spilled over.' rate=+18% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-14": {
+      "audio": "audio/story-wish-costs/s3-14.mp3",
+      "voice": "I ran back to the well with the gold.",
+      "duration": 1.8,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.061,
+          "end": 0.17
+        },
+        {
+          "text": "ran",
+          "start": 0.18,
+          "end": 0.468
+        },
+        {
+          "text": "back",
+          "start": 0.478,
+          "end": 0.716
+        },
+        {
+          "text": "to",
+          "start": 0.726,
+          "end": 0.795
+        },
+        {
+          "text": "the",
+          "start": 0.805,
+          "end": 0.894
+        },
+        {
+          "text": "well",
+          "start": 0.894,
+          "end": 1.133
+        },
+        {
+          "text": "with",
+          "start": 1.142,
+          "end": 1.252
+        },
+        {
+          "text": "the",
+          "start": 1.252,
+          "end": 1.321
+        },
+        {
+          "text": "gold.",
+          "start": 1.321,
+          "end": 1.678
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.8,
+        "summary": [
+          "speak:'I ran back to the well with the gold.' rate=+26% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-12": {
+      "audio": "audio/story-wish-costs/s3-12.mp3",
+      "voice": "Mia looked up. 'Who are you?'",
+      "duration": 1.536,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mia",
+          "start": 0.06,
+          "end": 0.218
+        },
+        {
+          "text": "looked",
+          "start": 0.228,
+          "end": 0.417
+        },
+        {
+          "text": "up.",
+          "start": 0.427,
+          "end": 0.675
+        },
+        {
+          "text": "Who",
+          "start": 1.003,
+          "end": 1.043
+        },
+        {
+          "text": "are",
+          "start": 1.043,
+          "end": 1.155
+        },
+        {
+          "text": "you",
+          "start": 1.165,
+          "end": 1.399
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.536,
+        "summary": [
+          "speak:'Mia looked up.' rate=+26% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'Who are you?'\" rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-13": {
+      "audio": "audio/story-wish-costs/s3-13.mp3",
+      "voice": "Mr. Pick asked Mia, 'Who's this girl?'",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.045,
+          "end": 0.479
+        },
+        {
+          "text": "Pick",
+          "start": 0.788,
+          "end": 0.891
+        },
+        {
+          "text": "asked",
+          "start": 0.901,
+          "end": 1.157
+        },
+        {
+          "text": "Mia,",
+          "start": 1.167,
+          "end": 1.403
+        },
+        {
+          "text": "Who's",
+          "start": 1.772,
+          "end": 2.018
+        },
+        {
+          "text": "this",
+          "start": 2.018,
+          "end": 2.182
+        },
+        {
+          "text": "girl",
+          "start": 2.192,
+          "end": 2.489
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'Mr.' rate=+24% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"Pick asked Mia, 'Who's this girl?'\" rate=+22% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-15": {
+      "audio": "audio/story-wish-costs/s3-15.mp3",
+      "voice": "'Take it back!' I cried. 'Give her back!'",
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Take",
+          "start": 0.074,
+          "end": 0.135
+        },
+        {
+          "text": "it",
+          "start": 0.186,
+          "end": 0.247
+        },
+        {
+          "text": "back",
+          "start": 0.247,
+          "end": 0.572
+        },
+        {
+          "text": "I",
+          "start": 0.907,
+          "end": 1.09
+        },
+        {
+          "text": "cried.",
+          "start": 1.1,
+          "end": 1.548
+        },
+        {
+          "text": "Give",
+          "start": 1.851,
+          "end": 1.862
+        },
+        {
+          "text": "her",
+          "start": 1.914,
+          "end": 1.988
+        },
+        {
+          "text": "back",
+          "start": 1.988,
+          "end": 2.376
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.52,
+        "summary": [
+          "speak:\"'Take it back!' I cried.\" rate=+23% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:\"'Give her back!'\" rate=+19% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-17": {
+      "audio": "audio/story-wish-costs/s3-17.mp3",
+      "voice": "I dropped every coin. 'Mia, remember me.'",
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.072,
+          "end": 0.165
+        },
+        {
+          "text": "dropped",
+          "start": 0.176,
+          "end": 0.558
+        },
+        {
+          "text": "every",
+          "start": 0.703,
+          "end": 0.909
+        },
+        {
+          "text": "coin.",
+          "start": 0.909,
+          "end": 1.271
+        },
+        {
+          "text": "Mia",
+          "start": 1.567,
+          "end": 1.948
+        },
+        {
+          "text": "remember",
+          "start": 2.012,
+          "end": 2.298
+        },
+        {
+          "text": "me",
+          "start": 2.309,
+          "end": 2.521
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.664,
+        "summary": [
+          "speak:'I dropped every coin.' rate=+21% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Mia, remember me.'\" rate=+18% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-16": {
+      "audio": "audio/story-wish-costs/s3-16.mp3",
+      "voice": "The water whispered, 'A wish is a trade.'",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.069,
+          "end": 0.179
+        },
+        {
+          "text": "water",
+          "start": 0.189,
+          "end": 0.496
+        },
+        {
+          "text": "whispered,",
+          "start": 0.506,
+          "end": 0.903
+        },
+        {
+          "text": "a",
+          "start": 1.174,
+          "end": 1.174
+        },
+        {
+          "text": "wish",
+          "start": 1.223,
+          "end": 1.479
+        },
+        {
+          "text": "is",
+          "start": 1.489,
+          "end": 1.568
+        },
+        {
+          "text": "a",
+          "start": 1.578,
+          "end": 1.627
+        },
+        {
+          "text": "trade",
+          "start": 1.637,
+          "end": 2.001
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.136,
+        "summary": [
+          "speak:'The water whispered,' rate=+26% pitch=+5Hz vol=+0% gap=0.07",
+          "speak:\"'A wish is a trade.'\" rate=+27% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-18": {
+      "audio": "audio/story-wish-costs/s3-18.mp3",
+      "voice": "Mia blinked. 'I remember now,' she said.",
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mia",
+          "start": 0.062,
+          "end": 0.3
+        },
+        {
+          "text": "blinked.",
+          "start": 0.31,
+          "end": 0.733
+        },
+        {
+          "text": "I",
+          "start": 1.039,
+          "end": 1.081
+        },
+        {
+          "text": "remember",
+          "start": 1.122,
+          "end": 1.411
+        },
+        {
+          "text": "now",
+          "start": 1.422,
+          "end": 1.7
+        },
+        {
+          "text": "she",
+          "start": 1.731,
+          "end": 1.886
+        },
+        {
+          "text": "said.",
+          "start": 1.897,
+          "end": 2.217
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'Mia blinked.' rate=+21% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'I remember now,' she said.\" rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-19": {
+      "audio": "audio/story-wish-costs/s3-19.mp3",
+      "voice": "Mia whispered, 'Mum wished for a second daughter.'",
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mia",
+          "start": 0.046,
+          "end": 0.258
+        },
+        {
+          "text": "whispered,",
+          "start": 0.269,
+          "end": 0.777
+        },
+        {
+          "text": "Mum",
+          "start": 1.046,
+          "end": 1.17
+        },
+        {
+          "text": "wished",
+          "start": 1.232,
+          "end": 1.573
+        },
+        {
+          "text": "for",
+          "start": 1.583,
+          "end": 1.687
+        },
+        {
+          "text": "a",
+          "start": 1.697,
+          "end": 1.749
+        },
+        {
+          "text": "second",
+          "start": 1.759,
+          "end": 2.079
+        },
+        {
+          "text": "daughter",
+          "start": 2.079,
+          "end": 2.42
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.544,
+        "summary": [
+          "speak:'Mia whispered,' rate=+18% pitch=-1Hz vol=+0% gap=0.07",
+          "speak:\"'Mum wished for a second daughter.'\" rate=+21% pitch=-1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-20": {
+      "audio": "audio/story-wish-costs/s3-20.mp3",
+      "voice": "Mum walked past. 'Mia, who are you talking to?'",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.051,
+          "end": 0.224
+        },
+        {
+          "text": "walked",
+          "start": 0.224,
+          "end": 0.472
+        },
+        {
+          "text": "past.",
+          "start": 0.472,
+          "end": 0.946
+        },
+        {
+          "text": "Mia",
+          "start": 1.257,
+          "end": 1.698
+        },
+        {
+          "text": "who",
+          "start": 1.887,
+          "end": 1.961
+        },
+        {
+          "text": "are",
+          "start": 1.961,
+          "end": 2.034
+        },
+        {
+          "text": "you",
+          "start": 2.045,
+          "end": 2.118
+        },
+        {
+          "text": "talking",
+          "start": 2.129,
+          "end": 2.454
+        },
+        {
+          "text": "to",
+          "start": 2.465,
+          "end": 2.623
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'Mum walked past.' rate=+16% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'Mia, who are you talking to?'\" rate=+19% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s3-21": {
+      "audio": "audio/story-wish-costs/s3-21.mp3",
+      "voice": "Comment RULE if you want the rest.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "RULE",
+          "start": 0.725,
+          "end": 1.187
+        },
+        {
+          "text": "if",
+          "start": 1.407,
+          "end": 1.502
+        },
+        {
+          "text": "you",
+          "start": 1.512,
+          "end": 1.586
+        },
+        {
+          "text": "want",
+          "start": 1.596,
+          "end": 1.775
+        },
+        {
+          "text": "the",
+          "start": 1.785,
+          "end": 1.827
+        },
+        {
+          "text": "rest.",
+          "start": 1.838,
+          "end": 2.342
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.472,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'RULE' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'if you want the rest.' rate=+19% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

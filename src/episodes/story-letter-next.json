@@ -7,8 +7,8 @@
   "rule": "Letters arrive one week before you write them.",
   "accent": "#FF4D4D",
   "accent2": "#FFD23F",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
   "voiceStart": 0.05,
   "voiceTail": 0.1,
   "captionStyle": "lowerThird",
@@ -872,7 +872,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Low angle up at Mum pointing at the letter; push in on the hero pulling it away."
+      "shot": "Low angle up at Mum pointing at the letter; push in on the hero pulling it away.",
+      "voiceRate": "+60%"
     },
     {
       "id": "s5-10",
@@ -1325,7 +1326,8 @@
         }
       ],
       "touch": true,
-      "shot": "Push-in on the hero writing on a cream letter in her hand, the pen moving; orbit around her determined face."
+      "shot": "Push-in on the hero writing on a cream letter in her hand, the pen moving; orbit around her determined face.",
+      "voiceRate": "+50%"
     },
     {
       "id": "s5-15",
@@ -1703,7 +1705,8 @@
         }
       ],
       "walk": true,
-      "shot": "Over Mum's shoulder: the hero runs to the back wall where Mia sits waiting under the pigeonholes; orbit around the two sisters."
+      "shot": "Over Mum's shoulder: the hero runs to the back wall where Mia sits waiting under the pigeonholes; orbit around the two sisters.",
+      "voiceRate": "+42%"
     },
     {
       "id": "s5-19",
@@ -2378,7 +2381,7 @@
         "fov": 56,
         "at": 1.45
       },
-      "seconds": 4.2,
+      "seconds": 4.2333,
       "cast": [
         {
           "look": "girl",
@@ -2492,5 +2495,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 8.6
+  "hookScore": 8.6,
+  "voiceStyle": "storytime"
 }

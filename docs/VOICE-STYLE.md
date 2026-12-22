@@ -108,3 +108,39 @@ The overnight build (00:30 ET, one batch per night for the next day) uses this
 setting for every new In This Town story: `scripts/tts.py` selects the storytime
 layer by default for the `in-this-town` niche. Re-run one story with
 `python3 scripts/tts.py <slug>` (add `--style flat` only for an A/B test).
+
+## 8. Final settings (all 10 stories, 2026-12-22)
+
+The storytime layer is now the voice for the whole run:
+
+| Batch | Stories | Base rate | Voice |
+|---|---|---|---|
+| 2026-12-22 v4 voice | mirror-midnight, last-train, wish-costs, last-call, pick-your-shadow | `+24%` | `en-US-AvaMultilingualNeural` |
+| 2026-12-23 voice | photo-face, night-bus, candle-diner, clock-library, letter-next | `+36%` | `en-US-AvaMultilingualNeural` |
+
+* 12-23 shots are shorter (2.18-2.95 s, 25 shots), so that batch uses base
+  `+36%`; the relative rules (fast lists +7, twist/end -6, ALL-CAPS -5 / +14Hz,
+  ellipsis -6, short punch -4) are the same.
+* Per-scene speed override `voiceRate` is used where a line needs to fit a short
+  shot: v4 range `+30%..+48%`, 12-23 range `+40%..+70%`. Hooks, trick lines and
+  end CTA lines keep their exact wording. Spoken lines use contractions
+  (`didn't`, `wasn't`, `I'm`, `it's`...).
+* Every line fits its shot: 0 overflows across all 10 stories. `scripts/tts.py`
+  (single story) and `scripts/tts_storytime_batch.py <slugs...>` (parallel batch)
+  write the mp3s + manifests with the `perf` plan for each line.
+* Timing: `voiceStart` 0.05 s, `voiceTail` 0.08 s; 12-23 end shot extended by
+  1-6 frames so every file is exactly 1950 frames = 65.00 s.
+* Mix: voice 1.0; SFX whoosh 0.18, click 0.13, pop 0.16, ding 0.19, boing 0.19,
+  boom 0.21, knock 0.27, bell 0.19; no music bed in these stories.
+* Gates: `node scripts/check-v4.mjs` passes the 5 v4 stories (storytime voice +
+  rate allowed); `node scripts/sanity.mjs <10 slugs>` passes 10/10 with 0
+  safe-zone exits.
+
+### Voice releases
+
+* `batch-2026-12-22-v4-voice` - 5 MP4s + 5 contact sheets (mirror-midnight,
+  last-train, wish-costs, last-call, pick-your-shadow), storytime voice.
+* `batch-2026-12-23-voice` - 5 MP4s + 5 contact sheets (photo-face, night-bus,
+  candle-diner, clock-library, letter-next), storytime voice.
+* `voice-sample-2026-12-22` - first sample (mirror-midnight plus old/new
+  voice-only clips).

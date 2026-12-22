@@ -1,7 +1,8 @@
 {
   "slug": "story-pick-your-shadow",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
   "scenes": {
     "s5-02": {
       "audio": "audio/story-pick-your-shadow/s5-02.mp3",
@@ -11,965 +12,1142 @@
       "words": [
         {
           "text": "A",
-          "start": 0.072,
-          "end": 0.109
+          "start": 0.061,
+          "end": 0.122
         },
         {
           "text": "tall",
-          "start": 0.109,
-          "end": 0.353
+          "start": 0.122,
+          "end": 0.396
         },
         {
           "text": "shadow",
-          "start": 0.353,
-          "end": 0.806
+          "start": 0.406,
+          "end": 0.833
         },
         {
           "text": "means",
-          "start": 0.924,
-          "end": 1.096
+          "start": 0.955,
+          "end": 1.169
         },
         {
           "text": "you",
-          "start": 1.096,
-          "end": 1.132
+          "start": 1.169,
+          "end": 1.22
         },
         {
           "text": "will",
-          "start": 1.132,
-          "end": 1.187
+          "start": 1.23,
+          "end": 1.301
         },
         {
           "text": "be",
-          "start": 1.196,
-          "end": 1.268
+          "start": 1.311,
+          "end": 1.413
         },
         {
           "text": "brave.",
-          "start": 1.268,
-          "end": 1.667
+          "start": 1.413,
+          "end": 1.809
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.944,
+        "summary": [
+          "speak:'A tall shadow means you will be brave.' rate=+23% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-03": {
       "audio": "audio/story-pick-your-shadow/s5-03.mp3",
       "voice": "A small shadow means you will be rich.",
-      "duration": 1.872,
+      "duration": 2.112,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "A",
-          "start": 0.072,
-          "end": 0.1
+          "start": 0.069,
+          "end": 0.119
         },
         {
           "text": "small",
-          "start": 0.1,
-          "end": 0.326
+          "start": 0.119,
+          "end": 0.436
         },
         {
           "text": "shadow",
-          "start": 0.326,
-          "end": 0.743
+          "start": 0.446,
+          "end": 0.873
         },
         {
           "text": "means",
-          "start": 0.879,
-          "end": 1.042
+          "start": 1.131,
+          "end": 1.329
         },
         {
           "text": "you",
-          "start": 1.042,
-          "end": 1.087
+          "start": 1.339,
+          "end": 1.399
         },
         {
           "text": "will",
-          "start": 1.087,
-          "end": 1.141
+          "start": 1.409,
+          "end": 1.488
         },
         {
           "text": "be",
-          "start": 1.141,
-          "end": 1.232
+          "start": 1.498,
+          "end": 1.597
         },
         {
           "text": "rich.",
-          "start": 1.232,
-          "end": 1.576
+          "start": 1.607,
+          "end": 1.984
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.112,
+        "summary": [
+          "speak:'A small shadow means you will be rich.' rate=+26% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-04": {
       "audio": "audio/story-pick-your-shadow/s5-04.mp3",
       "voice": "A crooked shadow means you will be lucky.",
-      "duration": 2.064,
+      "duration": 2.112,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "A",
-          "start": 0.072,
-          "end": 0.1
+          "start": 0.069,
+          "end": 0.129
         },
         {
           "text": "crooked",
-          "start": 0.109,
-          "end": 0.362
+          "start": 0.139,
+          "end": 0.456
         },
         {
           "text": "shadow",
-          "start": 0.371,
-          "end": 0.824
+          "start": 0.466,
+          "end": 0.853
         },
         {
           "text": "means",
-          "start": 1.024,
-          "end": 1.259
+          "start": 1.111,
+          "end": 1.31
         },
         {
           "text": "you",
-          "start": 1.259,
-          "end": 1.313
+          "start": 1.319,
+          "end": 1.389
         },
         {
           "text": "will",
-          "start": 1.322,
-          "end": 1.377
+          "start": 1.399,
+          "end": 1.468
         },
         {
           "text": "be",
-          "start": 1.386,
-          "end": 1.458
+          "start": 1.478,
+          "end": 1.558
         },
         {
           "text": "lucky.",
-          "start": 1.458,
-          "end": 1.784
+          "start": 1.558,
+          "end": 1.974
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.112,
+        "summary": [
+          "speak:'A crooked shadow means you will be lucky.' rate=+26% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-01": {
       "audio": "audio/story-pick-your-shadow/s5-01.mp3",
       "voice": "In this town, pick your shadow at thirteen.",
-      "duration": 2.136,
+      "duration": 2.376,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "In",
-          "start": 0.072,
-          "end": 0.136
+          "start": 0.06,
+          "end": 0.149
         },
         {
           "text": "this",
-          "start": 0.136,
-          "end": 0.245
+          "start": 0.149,
+          "end": 0.317
         },
         {
           "text": "town,",
-          "start": 0.245,
-          "end": 0.534
+          "start": 0.317,
+          "end": 0.754
         },
         {
           "text": "pick",
-          "start": 0.815,
-          "end": 0.951
+          "start": 1.02,
+          "end": 1.15
         },
         {
           "text": "your",
-          "start": 0.951,
-          "end": 1.024
+          "start": 1.16,
+          "end": 1.23
         },
         {
           "text": "shadow",
-          "start": 1.024,
-          "end": 1.359
+          "start": 1.24,
+          "end": 1.61
         },
         {
           "text": "at",
-          "start": 1.359,
-          "end": 1.413
+          "start": 1.66,
+          "end": 1.78
         },
         {
           "text": "thirteen.",
-          "start": 1.413,
-          "end": 1.857
+          "start": 1.79,
+          "end": 2.24
         }
-      ]
-    },
-    "s5-08": {
-      "audio": "audio/story-pick-your-shadow/s5-08.mp3",
-      "voice": "It counts coins all night. Click, click.",
-      "duration": 1.968,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "counts",
-          "start": 0.127,
-          "end": 0.272
-        },
-        {
-          "text": "coins",
-          "start": 0.272,
-          "end": 0.543
-        },
-        {
-          "text": "all",
-          "start": 0.553,
-          "end": 0.661
-        },
-        {
-          "text": "night.",
-          "start": 0.67,
-          "end": 0.942
-        },
-        {
-          "text": "Click,",
-          "start": 1.232,
-          "end": 1.413
-        },
-        {
-          "text": "click.",
-          "start": 1.431,
-          "end": 1.685
-        }
-      ]
-    },
-    "s5-07": {
-      "audio": "audio/story-pick-your-shadow/s5-07.mp3",
-      "voice": "My cousin Mia picked a rich one.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "My",
-          "start": 0.063,
-          "end": 0.136
-        },
-        {
-          "text": "cousin",
-          "start": 0.136,
-          "end": 0.326
-        },
-        {
-          "text": "Mia",
-          "start": 0.335,
-          "end": 0.543
-        },
-        {
-          "text": "picked",
-          "start": 0.553,
-          "end": 0.707
-        },
-        {
-          "text": "a",
-          "start": 0.707,
-          "end": 0.734
-        },
-        {
-          "text": "rich",
-          "start": 0.734,
-          "end": 0.924
-        },
-        {
-          "text": "one.",
-          "start": 0.924,
-          "end": 1.132
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.376,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'pick your shadow at thirteen.' rate=+25% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-05": {
       "audio": "audio/story-pick-your-shadow/s5-05.mp3",
       "voice": "My brother Leo picked a tall shadow.",
-      "duration": 1.992,
+      "duration": 1.872,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "My",
-          "start": 0.063,
-          "end": 0.154
+          "start": 0.07,
+          "end": 0.21
         },
         {
           "text": "brother",
-          "start": 0.154,
-          "end": 0.38
+          "start": 0.22,
+          "end": 0.47
         },
         {
           "text": "Leo",
-          "start": 0.38,
-          "end": 0.725
+          "start": 0.48,
+          "end": 0.77
         },
         {
           "text": "picked",
-          "start": 0.779,
-          "end": 0.987
+          "start": 0.78,
+          "end": 0.97
         },
         {
           "text": "a",
-          "start": 0.996,
-          "end": 1.024
+          "start": 0.97,
+          "end": 1.01
         },
         {
           "text": "tall",
-          "start": 1.033,
-          "end": 1.286
+          "start": 1.02,
+          "end": 1.3
         },
         {
           "text": "shadow.",
-          "start": 1.286,
-          "end": 1.712
+          "start": 1.31,
+          "end": 1.74
         }
-      ]
-    },
-    "s5-09": {
-      "audio": "audio/story-pick-your-shadow/s5-09.mp3",
-      "voice": "Mum whispered, 'Everyone picks at thirteen.'",
-      "duration": 2.064,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.181
-        },
-        {
-          "text": "whispered,",
-          "start": 0.19,
-          "end": 0.534
-        },
-        {
-          "text": "Everyone",
-          "start": 0.851,
-          "end": 1.123
-        },
-        {
-          "text": "picks",
-          "start": 1.123,
-          "end": 1.313
-        },
-        {
-          "text": "at",
-          "start": 1.313,
-          "end": 1.359
-        },
-        {
-          "text": "thirteen",
-          "start": 1.359,
-          "end": 1.757
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.872,
+        "summary": [
+          "speak:'My brother Leo picked a tall shadow.' rate=+25% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-06": {
       "audio": "audio/story-pick-your-shadow/s5-06.mp3",
       "voice": "Now he jumps off everything he sees.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Now",
-          "start": 0.072,
-          "end": 0.154
-        },
-        {
-          "text": "he",
-          "start": 0.154,
-          "end": 0.217
-        },
-        {
-          "text": "jumps",
-          "start": 0.226,
-          "end": 0.444
-        },
-        {
-          "text": "off",
-          "start": 0.444,
-          "end": 0.589
-        },
-        {
-          "text": "everything",
-          "start": 0.688,
-          "end": 0.978
-        },
-        {
-          "text": "he",
-          "start": 0.978,
-          "end": 1.051
-        },
-        {
-          "text": "sees.",
-          "start": 1.06,
-          "end": 1.522
-        }
-      ]
-    },
-    "s5-12": {
-      "audio": "audio/story-pick-your-shadow/s5-12.mp3",
-      "voice": "A hundred shadows waved at me from the hooks.",
-      "duration": 2.304,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "A",
-          "start": 0.072,
-          "end": 0.136
-        },
-        {
-          "text": "hundred",
-          "start": 0.136,
-          "end": 0.38
-        },
-        {
-          "text": "shadows",
-          "start": 0.38,
-          "end": 0.915
-        },
-        {
-          "text": "waved",
-          "start": 1.033,
-          "end": 1.35
-        },
-        {
-          "text": "at",
-          "start": 1.35,
-          "end": 1.395
-        },
-        {
-          "text": "me",
-          "start": 1.395,
-          "end": 1.504
-        },
-        {
-          "text": "from",
-          "start": 1.504,
-          "end": 1.603
-        },
-        {
-          "text": "the",
-          "start": 1.603,
-          "end": 1.649
-        },
-        {
-          "text": "hooks.",
-          "start": 1.658,
-          "end": 2.029
-        }
-      ]
-    },
-    "s5-11": {
-      "audio": "audio/story-pick-your-shadow/s5-11.mp3",
-      "voice": "Here is the trick: the shadows choose the hooks.",
-      "duration": 2.424,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Here",
-          "start": 0.072,
-          "end": 0.199
-        },
-        {
-          "text": "is",
-          "start": 0.344,
-          "end": 0.408
-        },
-        {
-          "text": "the",
-          "start": 0.408,
-          "end": 0.462
-        },
-        {
-          "text": "trick:",
-          "start": 0.462,
-          "end": 0.752
-        },
-        {
-          "text": "the",
-          "start": 1.051,
-          "end": 1.096
-        },
-        {
-          "text": "shadows",
-          "start": 1.096,
-          "end": 1.504
-        },
-        {
-          "text": "choose",
-          "start": 1.504,
-          "end": 1.739
-        },
-        {
-          "text": "the",
-          "start": 1.739,
-          "end": 1.784
-        },
-        {
-          "text": "hooks.",
-          "start": 1.784,
-          "end": 2.156
-        }
-      ]
-    },
-    "s5-10": {
-      "audio": "audio/story-pick-your-shadow/s5-10.mp3",
-      "voice": "Then one silver hook swung by itself.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Then",
-          "start": 0.082,
-          "end": 0.19
-        },
-        {
-          "text": "one",
-          "start": 0.199,
-          "end": 0.362
-        },
-        {
-          "text": "silver",
-          "start": 0.362,
-          "end": 0.607
-        },
-        {
-          "text": "hook",
-          "start": 0.607,
-          "end": 0.824
-        },
-        {
-          "text": "swung",
-          "start": 0.888,
-          "end": 1.187
-        },
-        {
-          "text": "by",
-          "start": 1.196,
-          "end": 1.341
-        },
-        {
-          "text": "itself.",
-          "start": 1.35,
-          "end": 1.821
-        }
-      ]
-    },
-    "s5-18": {
-      "audio": "audio/story-pick-your-shadow/s5-18.mp3",
-      "voice": "It climbed onto June's feet and held on.",
-      "duration": 1.92,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "climbed",
-          "start": 0.136,
-          "end": 0.39
-        },
-        {
-          "text": "onto",
-          "start": 0.399,
-          "end": 0.543
-        },
-        {
-          "text": "June's",
-          "start": 0.543,
-          "end": 0.842
-        },
-        {
-          "text": "feet",
-          "start": 0.842,
-          "end": 1.123
-        },
-        {
-          "text": "and",
-          "start": 1.223,
-          "end": 1.277
-        },
-        {
-          "text": "held",
-          "start": 1.277,
-          "end": 1.44
-        },
-        {
-          "text": "on.",
-          "start": 1.44,
-          "end": 1.639
-        }
-      ]
-    },
-    "s5-15": {
-      "audio": "audio/story-pick-your-shadow/s5-15.mp3",
-      "voice": "It waved at me. Then it pointed at June.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "waved",
-          "start": 0.145,
-          "end": 0.371
-        },
-        {
-          "text": "at",
-          "start": 0.38,
-          "end": 0.435
-        },
-        {
-          "text": "me.",
-          "start": 0.444,
-          "end": 0.607
-        },
-        {
-          "text": "Then",
-          "start": 0.906,
-          "end": 0.96
-        },
-        {
-          "text": "it",
-          "start": 0.96,
-          "end": 1.014
-        },
-        {
-          "text": "pointed",
-          "start": 1.024,
-          "end": 1.277
-        },
-        {
-          "text": "at",
-          "start": 1.277,
-          "end": 1.322
-        },
-        {
-          "text": "June.",
-          "start": 1.332,
-          "end": 1.603
-        }
-      ]
-    },
-    "s5-16": {
-      "audio": "audio/story-pick-your-shadow/s5-16.mp3",
-      "voice": "June stood in the corner. She had no shadow.",
-      "duration": 2.28,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "June",
-          "start": 0.072,
-          "end": 0.299
-        },
-        {
-          "text": "stood",
-          "start": 0.308,
-          "end": 0.489
-        },
-        {
-          "text": "in",
-          "start": 0.489,
-          "end": 0.534
-        },
-        {
-          "text": "the",
-          "start": 0.534,
-          "end": 0.589
-        },
-        {
-          "text": "corner.",
-          "start": 0.589,
-          "end": 0.906
-        },
-        {
-          "text": "She",
-          "start": 1.214,
-          "end": 1.313
-        },
-        {
-          "text": "had",
-          "start": 1.313,
-          "end": 1.431
-        },
-        {
-          "text": "no",
-          "start": 1.431,
-          "end": 1.567
-        },
-        {
-          "text": "shadow.",
-          "start": 1.567,
-          "end": 1.993
-        }
-      ]
-    },
-    "s5-14": {
-      "audio": "audio/story-pick-your-shadow/s5-14.mp3",
-      "voice": "That night, my shadow climbed my wall.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "That",
-          "start": 0.072,
-          "end": 0.199
-        },
-        {
-          "text": "night,",
-          "start": 0.208,
-          "end": 0.471
-        },
-        {
-          "text": "my",
-          "start": 0.761,
-          "end": 0.851
-        },
-        {
-          "text": "shadow",
-          "start": 0.861,
-          "end": 1.205
-        },
-        {
-          "text": "climbed",
-          "start": 1.214,
-          "end": 1.431
-        },
-        {
-          "text": "my",
-          "start": 1.431,
-          "end": 1.522
-        },
-        {
-          "text": "wall.",
-          "start": 1.522,
-          "end": 1.812
-        }
-      ]
-    },
-    "s5-19": {
-      "audio": "audio/story-pick-your-shadow/s5-19.mp3",
-      "voice": "June smiled. 'You picked mine.'",
-      "duration": 1.728,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "June",
-          "start": 0.072,
-          "end": 0.254
-        },
-        {
-          "text": "smiled.",
-          "start": 0.263,
-          "end": 0.625
-        },
-        {
-          "text": "You",
-          "start": 0.96,
-          "end": 0.987
-        },
-        {
-          "text": "picked",
-          "start": 0.987,
-          "end": 1.132
-        },
-        {
-          "text": "mine",
-          "start": 1.132,
-          "end": 1.377
-        }
-      ]
-    },
-    "s5-20": {
-      "audio": "audio/story-pick-your-shadow/s5-20.mp3",
-      "voice": "The hall doors slammed shut. We were locked in.",
-      "duration": 2.136,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.1
-        },
-        {
-          "text": "hall",
-          "start": 0.109,
-          "end": 0.29
-        },
-        {
-          "text": "doors",
-          "start": 0.29,
-          "end": 0.516
-        },
-        {
-          "text": "slammed",
-          "start": 0.516,
-          "end": 0.752
-        },
-        {
-          "text": "shut.",
-          "start": 0.761,
-          "end": 1.042
-        },
-        {
-          "text": "We",
-          "start": 1.332,
-          "end": 1.386
-        },
-        {
-          "text": "were",
-          "start": 1.386,
-          "end": 1.449
-        },
-        {
-          "text": "locked",
-          "start": 1.449,
-          "end": 1.685
-        },
-        {
-          "text": "in.",
-          "start": 1.694,
-          "end": 1.848
-        }
-      ]
-    },
-    "s5-13": {
-      "audio": "audio/story-pick-your-shadow/s5-13.mp3",
-      "voice": "I picked the smallest one. It was hiding.",
       "duration": 2.016,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
+          "text": "Now",
+          "start": 0.069,
+          "end": 0.258
         },
         {
-          "text": "picked",
-          "start": 0.136,
-          "end": 0.317
+          "text": "he",
+          "start": 0.268,
+          "end": 0.387
         },
         {
-          "text": "the",
-          "start": 0.326,
-          "end": 0.389
+          "text": "jumps",
+          "start": 0.387,
+          "end": 0.645
         },
         {
-          "text": "smallest",
-          "start": 0.39,
-          "end": 0.77
+          "text": "off",
+          "start": 0.655,
+          "end": 0.853
         },
         {
-          "text": "one.",
-          "start": 0.77,
-          "end": 0.951
+          "text": "everything",
+          "start": 0.962,
+          "end": 1.29
         },
         {
-          "text": "It",
-          "start": 1.25,
-          "end": 1.295
+          "text": "he",
+          "start": 1.3,
+          "end": 1.409
         },
         {
-          "text": "was",
-          "start": 1.304,
-          "end": 1.377
-        },
-        {
-          "text": "hiding.",
-          "start": 1.377,
-          "end": 1.73
+          "text": "sees.",
+          "start": 1.419,
+          "end": 1.895
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.016,
+        "summary": [
+          "speak:'Now he jumps off everything he sees.' rate=+26% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s5-21": {
-      "audio": "audio/story-pick-your-shadow/s5-21.mp3",
-      "voice": "Comment SHADOW if you want the rest.",
-      "duration": 1.872,
+    "s5-07": {
+      "audio": "audio/story-pick-your-shadow/s5-07.mp3",
+      "voice": "My cousin Mia picked a rich one.",
+      "duration": 1.752,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Comment",
-          "start": 0.072,
-          "end": 0.308
+          "text": "My",
+          "start": 0.061,
+          "end": 0.184
         },
         {
-          "text": "SHADOW",
-          "start": 0.308,
-          "end": 0.643
+          "text": "cousin",
+          "start": 0.195,
+          "end": 0.482
         },
         {
-          "text": "if",
-          "start": 0.652,
-          "end": 0.725
+          "text": "Mia",
+          "start": 0.482,
+          "end": 0.789
         },
         {
-          "text": "you",
-          "start": 0.725,
-          "end": 0.779
+          "text": "picked",
+          "start": 0.799,
+          "end": 1.014
         },
         {
-          "text": "want",
-          "start": 0.779,
-          "end": 0.879
+          "text": "a",
+          "start": 1.025,
+          "end": 1.086
+        },
+        {
+          "text": "rich",
+          "start": 1.096,
+          "end": 1.332
+        },
+        {
+          "text": "one.",
+          "start": 1.342,
+          "end": 1.629
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.752,
+        "summary": [
+          "speak:'My cousin Mia picked a rich one.' rate=+22% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-09": {
+      "audio": "audio/story-pick-your-shadow/s5-09.mp3",
+      "voice": "Mum whispered, 'Everyone picks at thirteen.'",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.06,
+          "end": 0.188
+        },
+        {
+          "text": "whispered,",
+          "start": 0.198,
+          "end": 0.556
+        },
+        {
+          "text": "Everyone",
+          "start": 0.952,
+          "end": 1.329
+        },
+        {
+          "text": "picks",
+          "start": 1.339,
+          "end": 1.558
+        },
+        {
+          "text": "at",
+          "start": 1.567,
+          "end": 1.637
+        },
+        {
+          "text": "thirteen",
+          "start": 1.637,
+          "end": 2.073
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.208,
+        "summary": [
+          "speak:\"Mum whispered, 'Everyone picks at thirteen.'\" rate=+26% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-11": {
+      "audio": "audio/story-pick-your-shadow/s5-11.mp3",
+      "voice": "Here is the trick: the shadows choose the hooks.",
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.056,
+          "end": 0.216
+        },
+        {
+          "text": "is",
+          "start": 0.226,
+          "end": 0.306
         },
         {
           "text": "the",
-          "start": 0.879,
-          "end": 0.924
+          "start": 0.316,
+          "end": 0.376
         },
         {
-          "text": "rest.",
-          "start": 0.924,
-          "end": 1.268
+          "text": "trick:",
+          "start": 0.386,
+          "end": 0.716
+        },
+        {
+          "text": "the",
+          "start": 1.146,
+          "end": 1.206
+        },
+        {
+          "text": "shadows",
+          "start": 1.216,
+          "end": 1.696
+        },
+        {
+          "text": "choose",
+          "start": 1.706,
+          "end": 1.996
+        },
+        {
+          "text": "the",
+          "start": 1.996,
+          "end": 2.046
+        },
+        {
+          "text": "hooks.",
+          "start": 2.056,
+          "end": 2.446
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.568,
+        "summary": [
+          "speak:'Here is the trick: the shadows choose the hooks.' rate=+25% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-10": {
+      "audio": "audio/story-pick-your-shadow/s5-10.mp3",
+      "voice": "Then one silver hook swung by itself.",
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.062,
+          "end": 0.32
+        },
+        {
+          "text": "one",
+          "start": 0.331,
+          "end": 0.578
+        },
+        {
+          "text": "silver",
+          "start": 0.589,
+          "end": 0.899
+        },
+        {
+          "text": "hook",
+          "start": 0.899,
+          "end": 1.074
+        },
+        {
+          "text": "swung",
+          "start": 1.074,
+          "end": 1.384
+        },
+        {
+          "text": "by",
+          "start": 1.395,
+          "end": 1.539
+        },
+        {
+          "text": "itself.",
+          "start": 1.55,
+          "end": 2.035
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.16,
+        "summary": [
+          "speak:'Then one silver hook swung by itself.' rate=+21% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-12": {
+      "audio": "audio/story-pick-your-shadow/s5-12.mp3",
+      "voice": "A hundred shadows waved at me from the hooks.",
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.06,
+          "end": 0.1
+        },
+        {
+          "text": "hundred",
+          "start": 0.11,
+          "end": 0.46
+        },
+        {
+          "text": "shadows",
+          "start": 0.46,
+          "end": 1.01
+        },
+        {
+          "text": "waved",
+          "start": 1.02,
+          "end": 1.36
+        },
+        {
+          "text": "at",
+          "start": 1.37,
+          "end": 1.44
+        },
+        {
+          "text": "me",
+          "start": 1.45,
+          "end": 1.57
+        },
+        {
+          "text": "from",
+          "start": 1.58,
+          "end": 1.73
+        },
+        {
+          "text": "the",
+          "start": 1.74,
+          "end": 1.79
+        },
+        {
+          "text": "hooks.",
+          "start": 1.8,
+          "end": 2.2
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.328,
+        "summary": [
+          "speak:'A hundred shadows waved at me from the hooks.' rate=+25% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-08": {
+      "audio": "audio/story-pick-your-shadow/s5-08.mp3",
+      "voice": "It counts coins all night. Click, click.",
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.061,
+          "end": 0.154
+        },
+        {
+          "text": "counts",
+          "start": 0.154,
+          "end": 0.564
+        },
+        {
+          "text": "coins",
+          "start": 0.574,
+          "end": 0.973
+        },
+        {
+          "text": "all",
+          "start": 1.086,
+          "end": 1.322
+        },
+        {
+          "text": "night.",
+          "start": 1.332,
+          "end": 1.66
+        },
+        {
+          "text": "Click,",
+          "start": 1.971,
+          "end": 2.249
+        },
+        {
+          "text": "click.",
+          "start": 2.259,
+          "end": 2.612
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.736,
+        "summary": [
+          "speak:'It counts coins all night.' rate=+22% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Click, click.' rate=+17% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-14": {
+      "audio": "audio/story-pick-your-shadow/s5-14.mp3",
+      "voice": "That night, my shadow climbed my wall.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "That",
+          "start": 0.048,
+          "end": 0.232
+        },
+        {
+          "text": "night,",
+          "start": 0.232,
+          "end": 0.581
+        },
+        {
+          "text": "my",
+          "start": 0.949,
+          "end": 1.062
+        },
+        {
+          "text": "shadow",
+          "start": 1.072,
+          "end": 1.503
+        },
+        {
+          "text": "climbed",
+          "start": 1.503,
+          "end": 1.8
+        },
+        {
+          "text": "my",
+          "start": 1.81,
+          "end": 1.923
+        },
+        {
+          "text": "wall.",
+          "start": 1.933,
+          "end": 2.343
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.472,
+        "summary": [
+          "speak:'That night, my shadow climbed my wall.' rate=+22% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-17": {
       "audio": "audio/story-pick-your-shadow/s5-17.mp3",
       "voice": "I followed my shadow across the hall.",
-      "duration": 1.872,
+      "duration": 1.752,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.069,
+          "end": 0.177
+        },
+        {
+          "text": "followed",
+          "start": 0.187,
+          "end": 0.512
+        },
+        {
+          "text": "my",
+          "start": 0.512,
+          "end": 0.62
+        },
+        {
+          "text": "shadow",
+          "start": 0.63,
+          "end": 1.004
+        },
+        {
+          "text": "across",
+          "start": 1.014,
+          "end": 1.25
+        },
+        {
+          "text": "the",
+          "start": 1.26,
+          "end": 1.299
+        },
+        {
+          "text": "hall.",
+          "start": 1.309,
+          "end": 1.614
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.752,
+        "summary": [
+          "speak:'I followed my shadow across the hall.' rate=+27% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-18": {
+      "audio": "audio/story-pick-your-shadow/s5-18.mp3",
+      "voice": "It climbed onto June's feet and held on.",
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.05,
+          "end": 0.14
+        },
+        {
+          "text": "climbed",
+          "start": 0.14,
+          "end": 0.51
+        },
+        {
+          "text": "onto",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "June's",
+          "start": 0.69,
+          "end": 1.01
+        },
+        {
+          "text": "feet",
+          "start": 1.02,
+          "end": 1.31
+        },
+        {
+          "text": "and",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "held",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "text": "on.",
+          "start": 1.69,
+          "end": 1.98
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.112,
+        "summary": [
+          "speak:\"It climbed onto June's feet and held on.\" rate=+25% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-13": {
+      "audio": "audio/story-pick-your-shadow/s5-13.mp3",
+      "voice": "I picked the smallest one. It was hiding.",
+      "duration": 2.424,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
           "start": 0.072,
-          "end": 0.109
+          "end": 0.164
         },
         {
-          "text": "followed",
-          "start": 0.109,
-          "end": 0.353
-        },
-        {
-          "text": "my",
-          "start": 0.353,
-          "end": 0.444
-        },
-        {
-          "text": "shadow",
-          "start": 0.453,
-          "end": 0.788
-        },
-        {
-          "text": "across",
-          "start": 0.788,
-          "end": 1.033
+          "text": "picked",
+          "start": 0.164,
+          "end": 0.451
         },
         {
           "text": "the",
-          "start": 1.033,
-          "end": 1.078
+          "start": 0.451,
+          "end": 0.533
         },
         {
-          "text": "hall.",
-          "start": 1.078,
-          "end": 1.332
+          "text": "smallest",
+          "start": 0.543,
+          "end": 0.984
+        },
+        {
+          "text": "one.",
+          "start": 0.994,
+          "end": 1.229
+        },
+        {
+          "text": "It",
+          "start": 1.559,
+          "end": 1.63
+        },
+        {
+          "text": "was",
+          "start": 1.64,
+          "end": 1.773
+        },
+        {
+          "text": "hiding.",
+          "start": 1.783,
+          "end": 2.291
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.424,
+        "summary": [
+          "speak:'I picked the smallest one.' rate=+22% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'It was hiding.' rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-15": {
+      "audio": "audio/story-pick-your-shadow/s5-15.mp3",
+      "voice": "It waved at me. Then it pointed at June.",
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.069,
+          "end": 0.177
+        },
+        {
+          "text": "waved",
+          "start": 0.177,
+          "end": 0.472
+        },
+        {
+          "text": "at",
+          "start": 0.472,
+          "end": 0.561
+        },
+        {
+          "text": "me.",
+          "start": 0.571,
+          "end": 0.807
+        },
+        {
+          "text": "Then",
+          "start": 1.117,
+          "end": 1.229
+        },
+        {
+          "text": "it",
+          "start": 1.239,
+          "end": 1.31
+        },
+        {
+          "text": "pointed",
+          "start": 1.31,
+          "end": 1.605
+        },
+        {
+          "text": "at",
+          "start": 1.605,
+          "end": 1.686
+        },
+        {
+          "text": "June.",
+          "start": 1.686,
+          "end": 2.042
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.184,
+        "summary": [
+          "speak:'It waved at me.' rate=+27% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Then it pointed at June.' rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-16": {
+      "audio": "audio/story-pick-your-shadow/s5-16.mp3",
+      "voice": "June stood in the corner. She had no shadow.",
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "June",
+          "start": 0.057,
+          "end": 0.291
+        },
+        {
+          "text": "stood",
+          "start": 0.301,
+          "end": 0.484
+        },
+        {
+          "text": "in",
+          "start": 0.484,
+          "end": 0.525
+        },
+        {
+          "text": "the",
+          "start": 0.535,
+          "end": 0.586
+        },
+        {
+          "text": "corner.",
+          "start": 0.586,
+          "end": 0.952
+        },
+        {
+          "text": "She",
+          "start": 1.26,
+          "end": 1.428
+        },
+        {
+          "text": "had",
+          "start": 1.428,
+          "end": 1.617
+        },
+        {
+          "text": "no",
+          "start": 1.617,
+          "end": 1.785
+        },
+        {
+          "text": "shadow.",
+          "start": 1.796,
+          "end": 2.279
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'June stood in the corner.' rate=+23% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'She had no shadow.' rate=+19% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-19": {
+      "audio": "audio/story-pick-your-shadow/s5-19.mp3",
+      "voice": "June smiled. 'You picked mine.'",
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "June",
+          "start": 0.059,
+          "end": 0.296
+        },
+        {
+          "text": "smiled.",
+          "start": 0.307,
+          "end": 0.792
+        },
+        {
+          "text": "You",
+          "start": 1.111,
+          "end": 1.111
+        },
+        {
+          "text": "picked",
+          "start": 1.175,
+          "end": 1.369
+        },
+        {
+          "text": "mine",
+          "start": 1.38,
+          "end": 1.714
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.848,
+        "summary": [
+          "speak:'June smiled.' rate=+21% pitch=-1Hz vol=+0% gap=0.11",
+          "speak:\"'You picked mine.'\" rate=+16% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-20": {
+      "audio": "audio/story-pick-your-shadow/s5-20.mp3",
+      "voice": "The hall doors slammed shut. We were locked in.",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.06,
+          "end": 0.102
+        },
+        {
+          "text": "hall",
+          "start": 0.102,
+          "end": 0.417
+        },
+        {
+          "text": "doors",
+          "start": 0.428,
+          "end": 0.795
+        },
+        {
+          "text": "slammed",
+          "start": 0.806,
+          "end": 1.131
+        },
+        {
+          "text": "shut.",
+          "start": 1.131,
+          "end": 1.468
+        },
+        {
+          "text": "We",
+          "start": 1.78,
+          "end": 1.874
+        },
+        {
+          "text": "were",
+          "start": 1.874,
+          "end": 1.978
+        },
+        {
+          "text": "locked",
+          "start": 1.988,
+          "end": 2.311
+        },
+        {
+          "text": "in.",
+          "start": 2.322,
+          "end": 2.634
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'The hall doors slammed shut.' rate=+19% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'We were locked in.' rate=+20% pitch=-1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-21": {
+      "audio": "audio/story-pick-your-shadow/s5-21.mp3",
+      "voice": "Comment SHADOW if you want the rest.",
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "SHADOW",
+          "start": 0.746,
+          "end": 1.229
+        },
+        {
+          "text": "if",
+          "start": 1.455,
+          "end": 1.55
+        },
+        {
+          "text": "you",
+          "start": 1.56,
+          "end": 1.634
+        },
+        {
+          "text": "want",
+          "start": 1.644,
+          "end": 1.823
+        },
+        {
+          "text": "the",
+          "start": 1.833,
+          "end": 1.875
+        },
+        {
+          "text": "rest.",
+          "start": 1.886,
+          "end": 2.39
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.52,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'SHADOW' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'if you want the rest.' rate=+19% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

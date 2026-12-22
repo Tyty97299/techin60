@@ -7,8 +7,8 @@
   "rule": "Library books show your future on the last page.",
   "accent": "#F4C95D",
   "accent2": "#3FD08A",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
   "voiceStart": 0.05,
   "voiceTail": 0.1,
   "captionStyle": "lowerThird",
@@ -716,7 +716,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Orbit around the hero and her crying Mum — a vision standing in the library light; push in on Mum."
+      "shot": "Orbit around the hero and her crying Mum — a vision standing in the library light; push in on Mum.",
+      "voiceRate": "+42%"
     },
     {
       "id": "s4-08",
@@ -907,7 +908,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Snap zoom on the copy's sly smile — the hero's own face; pull out on the real hero backing away."
+      "shot": "Snap zoom on the copy's sly smile — the hero's own face; pull out on the real hero backing away.",
+      "voiceRate": "+42%"
     },
     {
       "id": "s4-10",
@@ -1006,7 +1008,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "High orbit looking down on the hero, the copy and the glowing pedestal; snap zoom on the open book."
+      "shot": "High orbit looking down on the hero, the copy and the glowing pedestal; snap zoom on the open book.",
+      "voiceRate": "+52%"
     },
     {
       "id": "s4-11",
@@ -1109,7 +1112,8 @@
           "volume": 0.22
         }
       ],
-      "shot": "Low angle as the hero slams the book shut; whip cut to a wide shot of the library plunged into darkness."
+      "shot": "Low angle as the hero slams the book shut; whip cut to a wide shot of the library plunged into darkness.",
+      "voiceRate": "+58%"
     },
     {
       "id": "s4-12",
@@ -1394,7 +1398,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Low angle up at the librarian pointing straight at the hero; whip cut to a punch-in on the hero's shocked face."
+      "shot": "Low angle up at the librarian pointing straight at the hero; whip cut to a punch-in on the hero's shocked face.",
+      "voiceRate": "+54%"
     },
     {
       "id": "s4-15",
@@ -2483,7 +2488,7 @@
         "fov": 56,
         "at": 1.45
       },
-      "seconds": 4.2,
+      "seconds": 4.3,
       "cast": [
         {
           "look": "hero",
@@ -2591,5 +2596,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 9
+  "hookScore": 9,
+  "voiceStyle": "storytime"
 }

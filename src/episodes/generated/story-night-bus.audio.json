@@ -1,788 +1,709 @@
 {
   "slug": "story-night-bus",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
+  "voiceStyle": "storytime",
   "scenes": {
+    "s2-03": {
+      "audio": "audio/story-night-bus/s2-03.mp3",
+      "voice": "Mum and I had a terrible fight.",
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.056,
+          "end": 0.404
+        },
+        {
+          "text": "and",
+          "start": 0.667,
+          "end": 0.789
+        },
+        {
+          "text": "I",
+          "start": 0.799,
+          "end": 0.893
+        },
+        {
+          "text": "had",
+          "start": 0.902,
+          "end": 1.043
+        },
+        {
+          "text": "a",
+          "start": 1.043,
+          "end": 1.09
+        },
+        {
+          "text": "terrible",
+          "start": 1.1,
+          "end": 1.494
+        },
+        {
+          "text": "fight.",
+          "start": 1.504,
+          "end": 1.814
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.944,
+        "summary": [
+          "speak:'Mum and I had a terrible fight.' rate=+33% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
     "s2-01": {
       "audio": "audio/story-night-bus/s2-01.mp3",
       "voice": "In this town, night buses visit your memories.",
-      "duration": 2.52,
+      "duration": 2.4,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "In",
-          "start": 0.063,
+          "start": 0.054,
           "end": 0.136
         },
         {
           "text": "this",
           "start": 0.136,
-          "end": 0.245
+          "end": 0.272
         },
         {
           "text": "town,",
-          "start": 0.245,
-          "end": 0.571
+          "start": 0.281,
+          "end": 0.625
         },
         {
           "text": "night",
-          "start": 0.77,
-          "end": 1.005
+          "start": 0.906,
+          "end": 1.169
         },
         {
           "text": "buses",
-          "start": 1.014,
-          "end": 1.386
+          "start": 1.178,
+          "end": 1.507
         },
         {
           "text": "visit",
-          "start": 1.458,
-          "end": 1.712
+          "start": 1.517,
+          "end": 1.714
         },
         {
           "text": "your",
-          "start": 1.721,
-          "end": 1.784
+          "start": 1.723,
+          "end": 1.808
         },
         {
           "text": "memories.",
-          "start": 1.784,
-          "end": 2.255
+          "start": 1.817,
+          "end": 2.269
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'In this town,' rate=+38% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'night buses visit your memories.' rate=+33% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-02": {
       "audio": "audio/story-night-bus/s2-02.mp3",
       "voice": "One ticket. The bus finds your happiest day.",
-      "duration": 2.256,
+      "duration": 2.352,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "One",
-          "start": 0.072,
+          "start": 0.066,
           "end": 0.254
         },
         {
           "text": "ticket.",
           "start": 0.254,
-          "end": 0.543
+          "end": 0.62
         },
         {
           "text": "The",
-          "start": 0.833,
-          "end": 0.879
+          "start": 0.915,
+          "end": 0.971
         },
         {
           "text": "bus",
-          "start": 0.879,
-          "end": 1.051
+          "start": 0.98,
+          "end": 1.232
         },
         {
           "text": "finds",
-          "start": 1.051,
-          "end": 1.268
+          "start": 1.241,
+          "end": 1.502
         },
         {
           "text": "your",
-          "start": 1.277,
-          "end": 1.331
+          "start": 1.502,
+          "end": 1.586
         },
         {
           "text": "happiest",
-          "start": 1.332,
-          "end": 1.73
+          "start": 1.596,
+          "end": 1.969
         },
         {
           "text": "day.",
-          "start": 1.73,
-          "end": 1.975
+          "start": 1.969,
+          "end": 2.211
         }
-      ]
-    },
-    "s2-03": {
-      "audio": "audio/story-night-bus/s2-03.mp3",
-      "voice": "Mum and I had a terrible fight.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.235
-        },
-        {
-          "text": "and",
-          "start": 0.399,
-          "end": 0.462
-        },
-        {
-          "text": "I",
-          "start": 0.462,
-          "end": 0.525
-        },
-        {
-          "text": "had",
-          "start": 0.525,
-          "end": 0.616
-        },
-        {
-          "text": "a",
-          "start": 0.616,
-          "end": 0.652
-        },
-        {
-          "text": "terrible",
-          "start": 0.652,
-          "end": 0.96
-        },
-        {
-          "text": "fight.",
-          "start": 0.969,
-          "end": 1.259
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'One ticket.' rate=+33% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'The bus finds your happiest day.' rate=+34% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-04": {
       "audio": "audio/story-night-bus/s2-04.mp3",
       "voice": "I ran out. The last bus was waiting.",
-      "duration": 1.968,
+      "duration": 2.16,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
-          "start": 0.072,
-          "end": 0.127
+          "start": 0.064,
+          "end": 0.137
         },
         {
           "text": "ran",
-          "start": 0.136,
-          "end": 0.281
+          "start": 0.146,
+          "end": 0.356
         },
         {
           "text": "out.",
-          "start": 0.281,
-          "end": 0.498
+          "start": 0.356,
+          "end": 0.602
         },
         {
           "text": "The",
-          "start": 0.797,
-          "end": 0.842
+          "start": 0.928,
+          "end": 0.983
         },
         {
           "text": "last",
-          "start": 0.842,
-          "end": 1.096
+          "start": 0.992,
+          "end": 1.357
         },
         {
           "text": "bus",
-          "start": 1.096,
-          "end": 1.268
+          "start": 1.366,
+          "end": 1.557
         },
         {
           "text": "was",
-          "start": 1.268,
-          "end": 1.377
+          "start": 1.567,
+          "end": 1.676
         },
         {
           "text": "waiting.",
-          "start": 1.377,
-          "end": 1.694
+          "start": 1.685,
+          "end": 2.023
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.16,
+        "summary": [
+          "speak:'I ran out.' rate=+37% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'The last bus was waiting.' rate=+37% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-05": {
       "audio": "audio/story-night-bus/s2-05.mp3",
       "voice": "The driver smiled. 'Where to, sweetheart?'",
-      "duration": 2.16,
+      "duration": 2.256,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "The",
-          "start": 0.082,
-          "end": 0.109
+          "start": 0.063,
+          "end": 0.108
         },
         {
           "text": "driver",
-          "start": 0.109,
-          "end": 0.389
+          "start": 0.117,
+          "end": 0.468
         },
         {
           "text": "smiled.",
-          "start": 0.39,
-          "end": 0.752
+          "start": 0.477,
+          "end": 0.908
         },
         {
           "text": "Where",
-          "start": 1.078,
-          "end": 1.15
+          "start": 1.216,
+          "end": 1.322
         },
         {
           "text": "to,",
-          "start": 1.196,
-          "end": 1.368
+          "start": 1.371,
+          "end": 1.584
         },
         {
           "text": "sweetheart",
-          "start": 1.368,
-          "end": 1.866
+          "start": 1.603,
+          "end": 2.117
         }
-      ]
-    },
-    "s2-06": {
-      "audio": "audio/story-night-bus/s2-06.mp3",
-      "voice": "I said, 'Home.' He laughed. 'Wrong answer.'",
-      "duration": 2.496,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.1
-        },
-        {
-          "text": "said,",
-          "start": 0.109,
-          "end": 0.281
-        },
-        {
-          "text": "Home",
-          "start": 0.299,
-          "end": 0.562
-        },
-        {
-          "text": "He",
-          "start": 0.942,
-          "end": 0.978
-        },
-        {
-          "text": "laughed.",
-          "start": 0.978,
-          "end": 1.313
-        },
-        {
-          "text": "Wrong",
-          "start": 1.639,
-          "end": 1.784
-        },
-        {
-          "text": "answer",
-          "start": 1.83,
-          "end": 2.201
-        }
-      ]
-    },
-    "s2-07": {
-      "audio": "audio/story-night-bus/s2-07.mp3",
-      "voice": "The bus stopped. Outside was my old kitchen.",
-      "duration": 2.28,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.082,
-          "end": 0.118
-        },
-        {
-          "text": "bus",
-          "start": 0.118,
-          "end": 0.317
-        },
-        {
-          "text": "stopped.",
-          "start": 0.326,
-          "end": 0.67
-        },
-        {
-          "text": "Outside",
-          "start": 0.969,
-          "end": 1.286
-        },
-        {
-          "text": "was",
-          "start": 1.286,
-          "end": 1.368
-        },
-        {
-          "text": "my",
-          "start": 1.368,
-          "end": 1.504
-        },
-        {
-          "text": "old",
-          "start": 1.504,
-          "end": 1.685
-        },
-        {
-          "text": "kitchen.",
-          "start": 1.694,
-          "end": 2.002
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.256,
+        "summary": [
+          "speak:'The driver smiled.' rate=+39% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Where to, sweetheart?'\" rate=+29% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-08": {
       "audio": "audio/story-night-bus/s2-08.mp3",
       "voice": "Why was my kitchen outside the bus?",
-      "duration": 1.872,
+      "duration": 1.632,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Why",
-          "start": 0.082,
-          "end": 0.154
+          "start": 0.063,
+          "end": 0.198
         },
         {
           "text": "was",
-          "start": 0.163,
-          "end": 0.245
+          "start": 0.198,
+          "end": 0.306
         },
         {
           "text": "my",
-          "start": 0.254,
-          "end": 0.353
+          "start": 0.306,
+          "end": 0.423
         },
         {
           "text": "kitchen",
-          "start": 0.353,
-          "end": 0.589
+          "start": 0.432,
+          "end": 0.773
         },
         {
           "text": "outside",
-          "start": 0.589,
-          "end": 0.915
+          "start": 0.791,
+          "end": 1.079
         },
         {
           "text": "the",
-          "start": 0.915,
-          "end": 0.951
+          "start": 1.079,
+          "end": 1.124
         },
         {
           "text": "bus?",
-          "start": 0.951,
-          "end": 1.322
+          "start": 1.133,
+          "end": 1.511
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.632,
+        "summary": [
+          "speak:'Why was my kitchen outside the bus?' rate=+39% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-09": {
-      "audio": "audio/story-night-bus/s2-09.mp3",
-      "voice": "Young Mum was inside, stirring soup at the stove.",
-      "duration": 2.424,
+    "s2-06": {
+      "audio": "audio/story-night-bus/s2-06.mp3",
+      "voice": "I said, 'Home.' He laughed. 'Wrong answer.'",
+      "duration": 2.784,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Young",
-          "start": 0.072,
-          "end": 0.226
+          "text": "I",
+          "start": 0.064,
+          "end": 0.136
         },
         {
-          "text": "Mum",
-          "start": 0.235,
-          "end": 0.353
+          "text": "said,",
+          "start": 0.144,
+          "end": 0.401
         },
         {
-          "text": "was",
-          "start": 0.353,
-          "end": 0.453
+          "text": "Home",
+          "start": 0.665,
+          "end": 0.954
         },
         {
-          "text": "inside,",
-          "start": 0.453,
-          "end": 0.897
+          "text": "He",
+          "start": 1.426,
+          "end": 1.466
         },
         {
-          "text": "stirring",
-          "start": 1.178,
-          "end": 1.458
+          "text": "laughed.",
+          "start": 1.466,
+          "end": 1.811
         },
         {
-          "text": "soup",
-          "start": 1.458,
-          "end": 1.703
+          "text": "Wrong",
+          "start": 2.121,
+          "end": 2.29
         },
         {
-          "text": "at",
-          "start": 1.703,
-          "end": 1.739
-        },
-        {
-          "text": "the",
-          "start": 1.739,
-          "end": 1.784
-        },
-        {
-          "text": "stove.",
-          "start": 1.784,
-          "end": 2.147
+          "text": "answer",
+          "start": 2.33,
+          "end": 2.653
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.784,
+        "summary": [
+          "speak:\"I said, 'Home.' He laughed.\" rate=+56% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Wrong answer.'\" rate=+55% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-10": {
       "audio": "audio/story-night-bus/s2-10.mp3",
       "voice": "She looked up and waved at me.",
-      "duration": 1.368,
+      "duration": 1.44,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "She",
-          "start": 0.072,
-          "end": 0.163
+          "start": 0.057,
+          "end": 0.201
         },
         {
           "text": "looked",
-          "start": 0.163,
-          "end": 0.299
+          "start": 0.21,
+          "end": 0.381
         },
         {
           "text": "up",
-          "start": 0.299,
-          "end": 0.417
+          "start": 0.39,
+          "end": 0.525
         },
         {
           "text": "and",
-          "start": 0.516,
-          "end": 0.598
+          "start": 0.659,
+          "end": 0.794
         },
         {
           "text": "waved",
-          "start": 0.607,
-          "end": 0.851
+          "start": 0.803,
+          "end": 1.019
         },
         {
           "text": "at",
-          "start": 0.861,
-          "end": 0.924
+          "start": 1.028,
+          "end": 1.091
         },
         {
           "text": "me.",
-          "start": 0.924,
-          "end": 1.096
+          "start": 1.1,
+          "end": 1.316
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.44,
+        "summary": [
+          "speak:'She looked up and waved at me.' rate=+39% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-11": {
-      "audio": "audio/story-night-bus/s2-11.mp3",
-      "voice": "I ran. The driver grabbed my ticket.",
-      "duration": 1.968,
+    "s2-07": {
+      "audio": "audio/story-night-bus/s2-07.mp3",
+      "voice": "The bus stopped. Outside was my old kitchen.",
+      "duration": 2.376,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "ran.",
-          "start": 0.136,
-          "end": 0.426
-        },
-        {
           "text": "The",
-          "start": 0.725,
-          "end": 0.761
+          "start": 0.064,
+          "end": 0.119
         },
         {
-          "text": "driver",
-          "start": 0.761,
-          "end": 1.042
+          "text": "bus",
+          "start": 0.128,
+          "end": 0.347
         },
         {
-          "text": "grabbed",
-          "start": 1.051,
-          "end": 1.268
+          "text": "stopped.",
+          "start": 0.347,
+          "end": 0.693
+        },
+        {
+          "text": "Outside",
+          "start": 1.001,
+          "end": 1.38
+        },
+        {
+          "text": "was",
+          "start": 1.38,
+          "end": 1.501
         },
         {
           "text": "my",
-          "start": 1.268,
-          "end": 1.35
+          "start": 1.51,
+          "end": 1.658
         },
         {
-          "text": "ticket.",
-          "start": 1.359,
-          "end": 1.685
+          "text": "old",
+          "start": 1.658,
+          "end": 1.88
+        },
+        {
+          "text": "kitchen.",
+          "start": 1.88,
+          "end": 2.251
         }
-      ]
-    },
-    "s2-12": {
-      "audio": "audio/story-night-bus/s2-12.mp3",
-      "voice": "'One ride back. One happy day. You choose.'",
-      "duration": 2.568,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.127,
-          "end": 0.181
-        },
-        {
-          "text": "ride",
-          "start": 0.235,
-          "end": 0.399
-        },
-        {
-          "text": "back",
-          "start": 0.399,
-          "end": 0.688
-        },
-        {
-          "text": "One",
-          "start": 0.987,
-          "end": 1.06
-        },
-        {
-          "text": "happy",
-          "start": 1.06,
-          "end": 1.232
-        },
-        {
-          "text": "day.",
-          "start": 1.232,
-          "end": 1.476
-        },
-        {
-          "text": "You",
-          "start": 1.775,
-          "end": 1.839
-        },
-        {
-          "text": "choose",
-          "start": 1.848,
-          "end": 2.274
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.376,
+        "summary": [
+          "speak:'The bus stopped.' rate=+37% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Outside was my old kitchen.' rate=+35% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-13": {
       "audio": "audio/story-night-bus/s2-13.mp3",
       "voice": "I stepped off into the warm kitchen.",
-      "duration": 1.872,
+      "duration": 1.608,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
-          "start": 0.082,
-          "end": 0.127
+          "start": 0.065,
+          "end": 0.168
         },
         {
           "text": "stepped",
-          "start": 0.127,
-          "end": 0.335
+          "start": 0.178,
+          "end": 0.441
         },
         {
           "text": "off",
-          "start": 0.335,
-          "end": 0.543
+          "start": 0.45,
+          "end": 0.619
         },
         {
           "text": "into",
-          "start": 0.553,
-          "end": 0.634
+          "start": 0.629,
+          "end": 0.741
         },
         {
           "text": "the",
-          "start": 0.634,
-          "end": 0.706
+          "start": 0.751,
+          "end": 0.826
         },
         {
           "text": "warm",
-          "start": 0.707,
-          "end": 1.005
+          "start": 0.835,
+          "end": 1.07
         },
         {
           "text": "kitchen.",
-          "start": 1.014,
-          "end": 1.332
+          "start": 1.08,
+          "end": 1.475
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.608,
+        "summary": [
+          "speak:'I stepped off into the warm kitchen.' rate=+33% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-14": {
-      "audio": "audio/story-night-bus/s2-14.mp3",
-      "voice": "Mum hugged me. She smelled like birthday cake.",
-      "duration": 2.16,
+    "s2-09": {
+      "audio": "audio/story-night-bus/s2-09.mp3",
+      "voice": "Young Mum was inside, stirring soup at the stove.",
+      "duration": 2.616,
       "voiceStart": 0.05,
       "words": [
         {
+          "text": "Young",
+          "start": 0.047,
+          "end": 0.263
+        },
+        {
           "text": "Mum",
-          "start": 0.072,
-          "end": 0.145
+          "start": 0.273,
+          "end": 0.413
         },
         {
-          "text": "hugged",
-          "start": 0.145,
-          "end": 0.326
+          "text": "was",
+          "start": 0.414,
+          "end": 0.508
         },
         {
-          "text": "me.",
-          "start": 0.335,
-          "end": 0.489
+          "text": "inside,",
+          "start": 0.517,
+          "end": 1.015
         },
         {
-          "text": "She",
-          "start": 0.797,
-          "end": 0.897
+          "text": "stirring",
+          "start": 1.271,
+          "end": 1.6
         },
         {
-          "text": "smelled",
-          "start": 0.906,
-          "end": 1.15
+          "text": "soup",
+          "start": 1.609,
+          "end": 1.901
         },
         {
-          "text": "like",
-          "start": 1.15,
-          "end": 1.268
+          "text": "at",
+          "start": 1.91,
+          "end": 1.976
         },
         {
-          "text": "birthday",
-          "start": 1.277,
-          "end": 1.576
+          "text": "the",
+          "start": 1.985,
+          "end": 2.042
         },
         {
-          "text": "cake.",
-          "start": 1.576,
-          "end": 1.884
+          "text": "stove.",
+          "start": 2.051,
+          "end": 2.474
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'Young Mum was inside,' rate=+33% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'stirring soup at the stove.' rate=+33% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-15": {
       "audio": "audio/story-night-bus/s2-15.mp3",
       "voice": "Then I saw a photo on the fridge.",
-      "duration": 1.872,
+      "duration": 1.416,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Then",
-          "start": 0.072,
-          "end": 0.118
+          "start": 0.056,
+          "end": 0.149
         },
         {
           "text": "I",
-          "start": 0.127,
-          "end": 0.163
+          "start": 0.149,
+          "end": 0.205
         },
         {
           "text": "saw",
-          "start": 0.172,
-          "end": 0.353
+          "start": 0.215,
+          "end": 0.42
         },
         {
           "text": "a",
-          "start": 0.353,
-          "end": 0.39
+          "start": 0.429,
+          "end": 0.476
         },
         {
           "text": "photo",
-          "start": 0.39,
-          "end": 0.707
+          "start": 0.485,
+          "end": 0.728
         },
         {
           "text": "on",
-          "start": 0.716,
-          "end": 0.779
+          "start": 0.737,
+          "end": 0.812
         },
         {
           "text": "the",
-          "start": 0.779,
-          "end": 0.815
+          "start": 0.812,
+          "end": 0.858
         },
         {
           "text": "fridge.",
-          "start": 0.815,
-          "end": 1.25
+          "start": 0.858,
+          "end": 1.278
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.416,
+        "summary": [
+          "speak:'Then I saw a photo on the fridge.' rate=+34% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-16": {
-      "audio": "audio/story-night-bus/s2-16.mp3",
-      "voice": "It was Mum and me. I was six.",
-      "duration": 1.8,
+    "s2-11": {
+      "audio": "audio/story-night-bus/s2-11.mp3",
+      "voice": "I ran. The driver grabbed my ticket.",
+      "duration": 2.04,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "was",
-          "start": 0.109,
+          "text": "I",
+          "start": 0.051,
           "end": 0.181
         },
         {
-          "text": "Mum",
-          "start": 0.19,
-          "end": 0.344
+          "text": "ran.",
+          "start": 0.181,
+          "end": 0.526
         },
         {
-          "text": "and",
-          "start": 0.344,
-          "end": 0.389
+          "text": "The",
+          "start": 0.833,
+          "end": 0.889
         },
         {
-          "text": "me.",
-          "start": 0.399,
-          "end": 0.643
+          "text": "driver",
+          "start": 0.899,
+          "end": 1.225
         },
         {
-          "text": "I",
-          "start": 0.942,
-          "end": 0.996
-        },
-        {
-          "text": "was",
-          "start": 0.996,
-          "end": 1.096
-        },
-        {
-          "text": "six.",
-          "start": 1.105,
-          "end": 1.513
-        }
-      ]
-    },
-    "s2-17": {
-      "audio": "audio/story-night-bus/s2-17.mp3",
-      "voice": "I looked at my hands. They were small.",
-      "duration": 1.92,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "looked",
-          "start": 0.127,
-          "end": 0.263
-        },
-        {
-          "text": "at",
-          "start": 0.263,
-          "end": 0.29
+          "text": "grabbed",
+          "start": 1.234,
+          "end": 1.458
         },
         {
           "text": "my",
-          "start": 0.29,
-          "end": 0.38
+          "start": 1.458,
+          "end": 1.533
         },
         {
-          "text": "hands.",
-          "start": 0.38,
-          "end": 0.851
-        },
-        {
-          "text": "They",
-          "start": 1.159,
-          "end": 1.214
-        },
-        {
-          "text": "were",
-          "start": 1.223,
-          "end": 1.304
-        },
-        {
-          "text": "small.",
-          "start": 1.304,
-          "end": 1.639
+          "text": "ticket.",
+          "start": 1.542,
+          "end": 1.906
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.04,
+        "summary": [
+          "speak:'I ran.' rate=+34% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'The driver grabbed my ticket.' rate=+34% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-18": {
       "audio": "audio/story-night-bus/s2-18.mp3",
@@ -792,351 +713,655 @@
       "words": [
         {
           "text": "Mum",
-          "start": 0.063,
-          "end": 0.172
+          "start": 0.043,
+          "end": 0.182
         },
         {
           "text": "said,",
-          "start": 0.172,
-          "end": 0.408
+          "start": 0.191,
+          "end": 0.477
         },
         {
           "text": "Eat",
-          "start": 0.752,
-          "end": 0.833
+          "start": 0.851,
+          "end": 0.911
         },
         {
           "text": "your",
-          "start": 0.833,
-          "end": 0.915
+          "start": 0.92,
+          "end": 0.998
         },
         {
           "text": "soup,",
-          "start": 0.924,
-          "end": 1.168
+          "start": 1.007,
+          "end": 1.345
         },
         {
           "text": "birthday",
-          "start": 1.187,
-          "end": 1.458
+          "start": 1.363,
+          "end": 1.623
         },
         {
           "text": "girl",
-          "start": 1.467,
-          "end": 1.712
+          "start": 1.632,
+          "end": 1.927
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.064,
+        "summary": [
+          "speak:\"Mum said, 'Eat your soup, birthday girl.'\" rate=+44% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-19": {
-      "audio": "audio/story-night-bus/s2-19.mp3",
-      "voice": "I asked, 'What year is it?' She laughed.",
-      "duration": 1.944,
+    "s2-14": {
+      "audio": "audio/story-night-bus/s2-14.mp3",
+      "voice": "Mum hugged me. She smelled like birthday cake.",
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.065,
+          "end": 0.213
+        },
+        {
+          "text": "hugged",
+          "start": 0.222,
+          "end": 0.481
+        },
+        {
+          "text": "me.",
+          "start": 0.491,
+          "end": 0.704
+        },
+        {
+          "text": "She",
+          "start": 1.033,
+          "end": 1.17
+        },
+        {
+          "text": "smelled",
+          "start": 1.179,
+          "end": 1.507
+        },
+        {
+          "text": "like",
+          "start": 1.507,
+          "end": 1.69
+        },
+        {
+          "text": "birthday",
+          "start": 1.699,
+          "end": 1.973
+        },
+        {
+          "text": "cake.",
+          "start": 1.982,
+          "end": 2.283
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.424,
+        "summary": [
+          "speak:'Mum hugged me.' rate=+35% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'She smelled like birthday cake.' rate=+37% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-16": {
+      "audio": "audio/story-night-bus/s2-16.mp3",
+      "voice": "It was Mum and me. I was six.",
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.05,
+          "end": 0.126
+        },
+        {
+          "text": "was",
+          "start": 0.134,
+          "end": 0.243
+        },
+        {
+          "text": "Mum",
+          "start": 0.252,
+          "end": 0.503
+        },
+        {
+          "text": "and",
+          "start": 0.646,
+          "end": 0.738
+        },
+        {
+          "text": "me.",
+          "start": 0.747,
+          "end": 0.931
+        },
+        {
+          "text": "I",
+          "start": 1.227,
+          "end": 1.344
+        },
+        {
+          "text": "was",
+          "start": 1.352,
+          "end": 1.477
+        },
+        {
+          "text": "six.",
+          "start": 1.477,
+          "end": 1.844
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.968,
+        "summary": [
+          "speak:'It was Mum and me.' rate=+49% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'I was six.' rate=+50% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-12": {
+      "audio": "audio/story-night-bus/s2-12.mp3",
+      "voice": "'One ride back. One happy day. You choose.'",
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.066,
+          "end": 0.19
+        },
+        {
+          "text": "ride",
+          "start": 0.234,
+          "end": 0.419
+        },
+        {
+          "text": "back.",
+          "start": 0.427,
+          "end": 0.709
+        },
+        {
+          "text": "One",
+          "start": 1.016,
+          "end": 1.165
+        },
+        {
+          "text": "happy",
+          "start": 1.175,
+          "end": 1.426
+        },
+        {
+          "text": "day.",
+          "start": 1.426,
+          "end": 1.706
+        },
+        {
+          "text": "You",
+          "start": 2.061,
+          "end": 2.161
+        },
+        {
+          "text": "choose",
+          "start": 2.17,
+          "end": 2.65
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.784,
+        "summary": [
+          "speak:\"'One ride back.\" rate=+42% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'One happy day.' rate=+34% pitch=+4Hz vol=+0% gap=0.16",
+          "speak:\"You choose.'\" rate=+38% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-17": {
+      "audio": "audio/story-night-bus/s2-17.mp3",
+      "voice": "I looked at my hands. They were small.",
+      "duration": 1.992,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
           "start": 0.072,
-          "end": 0.127
+          "end": 0.137
         },
         {
-          "text": "asked,",
-          "start": 0.136,
-          "end": 0.344
+          "text": "looked",
+          "start": 0.137,
+          "end": 0.313
         },
         {
-          "text": "What",
-          "start": 0.344,
-          "end": 0.462
+          "text": "at",
+          "start": 0.322,
+          "end": 0.359
         },
         {
-          "text": "year",
-          "start": 0.471,
-          "end": 0.652
+          "text": "my",
+          "start": 0.359,
+          "end": 0.452
         },
         {
-          "text": "is",
-          "start": 0.652,
-          "end": 0.77
+          "text": "hands.",
+          "start": 0.461,
+          "end": 0.933
         },
         {
-          "text": "it",
-          "start": 0.77,
-          "end": 0.879
+          "text": "They",
+          "start": 1.243,
+          "end": 1.319
         },
         {
-          "text": "She",
-          "start": 1.187,
-          "end": 1.304
+          "text": "were",
+          "start": 1.329,
+          "end": 1.395
         },
         {
-          "text": "laughed.",
-          "start": 1.313,
-          "end": 1.649
+          "text": "small.",
+          "start": 1.405,
+          "end": 1.863
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.992,
+        "summary": [
+          "speak:'I looked at my hands.' rate=+35% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'They were small.' rate=+31% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-20": {
       "audio": "audio/story-night-bus/s2-20.mp3",
       "voice": "My phone buzzed. The screen said 'Tomorrow.'",
-      "duration": 2.448,
+      "duration": 2.376,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "My",
-          "start": 0.072,
-          "end": 0.163
+          "start": 0.066,
+          "end": 0.179
         },
         {
           "text": "phone",
-          "start": 0.163,
-          "end": 0.353
+          "start": 0.188,
+          "end": 0.47
         },
         {
           "text": "buzzed.",
-          "start": 0.353,
-          "end": 0.707
+          "start": 0.47,
+          "end": 0.855
         },
         {
           "text": "The",
-          "start": 1.005,
-          "end": 1.042
+          "start": 1.155,
+          "end": 1.201
         },
         {
           "text": "screen",
-          "start": 1.051,
-          "end": 1.413
+          "start": 1.211,
+          "end": 1.546
         },
         {
           "text": "said",
-          "start": 1.422,
-          "end": 1.685
+          "start": 1.556,
+          "end": 1.845
         },
         {
           "text": "Tomorrow",
-          "start": 1.694,
-          "end": 2.092
+          "start": 1.854,
+          "end": 2.255
         }
-      ]
-    },
-    "s2-21": {
-      "audio": "audio/story-night-bus/s2-21.mp3",
-      "voice": "It was a message from Mum. 'Please come home.'",
-      "duration": 1.944,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "was",
-          "start": 0.109,
-          "end": 0.181
-        },
-        {
-          "text": "a",
-          "start": 0.181,
-          "end": 0.208
-        },
-        {
-          "text": "message",
-          "start": 0.208,
-          "end": 0.516
-        },
-        {
-          "text": "from",
-          "start": 0.516,
-          "end": 0.625
-        },
-        {
-          "text": "Mum.",
-          "start": 0.625,
-          "end": 0.842
-        },
-        {
-          "text": "Please",
-          "start": 1.178,
-          "end": 1.241
-        },
-        {
-          "text": "come",
-          "start": 1.277,
-          "end": 1.386
-        },
-        {
-          "text": "home",
-          "start": 1.395,
-          "end": 1.658
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.376,
+        "summary": [
+          "speak:'My phone buzzed.' rate=+33% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"The screen said 'Tomorrow.'\" rate=+34% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-22": {
       "audio": "audio/story-night-bus/s2-22.mp3",
       "voice": "The young Mum dropped her spoon.",
-      "duration": 1.872,
+      "duration": 1.32,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "The",
-          "start": 0.072,
-          "end": 0.1
+          "start": 0.064,
+          "end": 0.101
         },
         {
           "text": "young",
-          "start": 0.1,
-          "end": 0.308
+          "start": 0.11,
+          "end": 0.377
         },
         {
           "text": "Mum",
-          "start": 0.317,
-          "end": 0.507
+          "start": 0.386,
+          "end": 0.542
         },
         {
           "text": "dropped",
-          "start": 0.534,
-          "end": 0.761
+          "start": 0.551,
+          "end": 0.763
         },
         {
           "text": "her",
-          "start": 0.761,
-          "end": 0.833
+          "start": 0.763,
+          "end": 0.827
         },
         {
           "text": "spoon.",
-          "start": 0.842,
-          "end": 1.132
+          "start": 0.827,
+          "end": 1.186
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.32,
+        "summary": [
+          "speak:'The young Mum dropped her spoon.' rate=+36% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-23": {
       "audio": "audio/story-night-bus/s2-23.mp3",
       "voice": "She whispered, 'You brought tomorrow here.'",
-      "duration": 2.088,
+      "duration": 2.208,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "She",
-          "start": 0.072,
-          "end": 0.199
+          "start": 0.053,
+          "end": 0.189
         },
         {
           "text": "whispered,",
           "start": 0.199,
-          "end": 0.589
+          "end": 0.557
         },
         {
           "text": "You",
-          "start": 0.788,
-          "end": 0.851
+          "start": 0.974,
+          "end": 1.1
         },
         {
           "text": "brought",
-          "start": 0.851,
-          "end": 1.042
+          "start": 1.1,
+          "end": 1.352
         },
         {
           "text": "tomorrow",
-          "start": 1.051,
-          "end": 1.395
+          "start": 1.352,
+          "end": 1.691
         },
         {
           "text": "here",
-          "start": 1.404,
-          "end": 1.766
+          "start": 1.701,
+          "end": 2.069
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.208,
+        "summary": [
+          "speak:\"She whispered, 'You brought tomorrow here.'\" rate=+29% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-21": {
+      "audio": "audio/story-night-bus/s2-21.mp3",
+      "voice": "It was a message from Mum. 'Please come home.'",
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.064,
+          "end": 0.128
+        },
+        {
+          "text": "was",
+          "start": 0.128,
+          "end": 0.21
+        },
+        {
+          "text": "a",
+          "start": 0.21,
+          "end": 0.246
+        },
+        {
+          "text": "message",
+          "start": 0.255,
+          "end": 0.593
+        },
+        {
+          "text": "from",
+          "start": 0.593,
+          "end": 0.703
+        },
+        {
+          "text": "Mum.",
+          "start": 0.712,
+          "end": 1.004
+        },
+        {
+          "text": "Please",
+          "start": 1.311,
+          "end": 1.45
+        },
+        {
+          "text": "come",
+          "start": 1.487,
+          "end": 1.607
+        },
+        {
+          "text": "home",
+          "start": 1.607,
+          "end": 1.885
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.016,
+        "summary": [
+          "speak:'It was a message from Mum.' rate=+37% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Please come home.'\" rate=+35% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-24": {
       "audio": "audio/story-night-bus/s2-24.mp3",
       "voice": "Outside, the night bus honked. It was waiting.",
-      "duration": 2.304,
+      "duration": 2.712,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Outside,",
-          "start": 0.072,
-          "end": 0.489
+          "start": 0.068,
+          "end": 0.527
         },
         {
           "text": "the",
-          "start": 0.489,
-          "end": 0.543
+          "start": 0.645,
+          "end": 0.713
         },
         {
           "text": "night",
-          "start": 0.543,
-          "end": 0.734
+          "start": 0.723,
+          "end": 0.996
         },
         {
           "text": "bus",
-          "start": 0.734,
-          "end": 0.915
+          "start": 1.006,
+          "end": 1.172
         },
         {
           "text": "honked.",
-          "start": 0.915,
-          "end": 1.223
+          "start": 1.182,
+          "end": 1.514
         },
         {
           "text": "It",
-          "start": 1.513,
-          "end": 1.567
+          "start": 1.83,
+          "end": 1.908
         },
         {
           "text": "was",
-          "start": 1.567,
-          "end": 1.649
+          "start": 1.918,
+          "end": 2.055
         },
         {
           "text": "waiting.",
-          "start": 1.658,
-          "end": 2.038
+          "start": 2.064,
+          "end": 2.572
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.712,
+        "summary": [
+          "speak:'Outside, the night bus honked.' rate=+28% pitch=-1Hz vol=+0% gap=0.11",
+          "speak:'It was waiting.' rate=+28% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-25": {
       "audio": "audio/story-night-bus/s2-25.mp3",
       "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
+      "duration": 2.256,
       "voiceStart": 0.22,
       "words": [
         {
           "text": "Comment",
-          "start": 0.072,
-          "end": 0.281
+          "start": 0.048,
+          "end": 0.375
         },
         {
-          "text": "PART 2",
-          "start": 0.281,
-          "end": 0.697
+          "text": "PART",
+          "start": 0.691,
+          "end": 0.987
+        },
+        {
+          "text": "2",
+          "start": 1.218,
+          "end": 1.36
         },
         {
           "text": "if",
-          "start": 0.788,
-          "end": 0.86
+          "start": 1.408,
+          "end": 1.474
         },
         {
           "text": "you",
-          "start": 0.861,
-          "end": 0.915
+          "start": 1.483,
+          "end": 1.55
         },
         {
           "text": "want",
-          "start": 0.915,
-          "end": 1.005
+          "start": 1.559,
+          "end": 1.663
         },
         {
           "text": "the",
-          "start": 1.005,
-          "end": 1.042
+          "start": 1.663,
+          "end": 1.701
         },
         {
           "text": "rest.",
-          "start": 1.042,
-          "end": 1.395
+          "start": 1.711,
+          "end": 2.127
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.256,
+        "summary": [
+          "speak:'Comment' rate=+30% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+31% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+32% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-19": {
+      "audio": "audio/story-night-bus/s2-19.mp3",
+      "voice": "I asked, 'What year is it?' She laughed.",
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.065,
+          "end": 0.137
+        },
+        {
+          "text": "asked,",
+          "start": 0.137,
+          "end": 0.452
+        },
+        {
+          "text": "What",
+          "start": 0.721,
+          "end": 0.769
+        },
+        {
+          "text": "year",
+          "start": 0.801,
+          "end": 0.922
+        },
+        {
+          "text": "is",
+          "start": 0.93,
+          "end": 1.019
+        },
+        {
+          "text": "it",
+          "start": 1.027,
+          "end": 1.197
+        },
+        {
+          "text": "She",
+          "start": 1.463,
+          "end": 1.584
+        },
+        {
+          "text": "laughed.",
+          "start": 1.584,
+          "end": 1.955
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.088,
+        "summary": [
+          "speak:'I asked,' rate=+55% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:\"'What year is it?' She laughed.\" rate=+55% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

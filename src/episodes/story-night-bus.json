@@ -7,8 +7,8 @@
   "rule": "The night bus only stops at your happiest day.",
   "accent": "#B8F03A",
   "accent2": "#A26BFF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
   "voiceStart": 0.05,
   "voiceTail": 0.1,
   "captionStyle": "lowerThird",
@@ -602,7 +602,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Orbit around the hero and the driver as he laughs at her answer; whip cut to a punch-in on his sly smile."
+      "shot": "Orbit around the hero and the driver as he laughs at her answer; whip cut to a punch-in on his sly smile.",
+      "voiceRate": "+58%"
     },
     {
       "id": "s2-07",
@@ -1181,7 +1182,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Low angle on the driver raising one finger; orbit around the hero as she looks back at the open door."
+      "shot": "Low angle on the driver raising one finger; orbit around the hero as she looks back at the open door.",
+      "voiceRate": "+40%"
     },
     {
       "id": "s2-13",
@@ -1566,7 +1568,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Tight pull-out on the hero's shocked face over the old photo; orbit around young Mum as her smile turns sly."
+      "shot": "Tight pull-out on the hero's shocked face over the old photo; orbit around young Mum as her smile turns sly.",
+      "voiceRate": "+52%"
     },
     {
       "id": "s2-17",
@@ -1842,7 +1845,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Over the hero's shoulder at Mum laughing in the kitchen light; snap to the hero's worried face."
+      "shot": "Over the hero's shoulder at Mum laughing in the kitchen light; snap to the hero's worried face.",
+      "voiceRate": "+54%"
     },
     {
       "id": "s2-20",
@@ -2404,7 +2408,7 @@
         "fov": 56,
         "at": 1.45
       },
-      "seconds": 4.2,
+      "seconds": 4.3333,
       "cast": [
         {
           "look": "hero",
@@ -2515,5 +2519,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 7.8
+  "hookScore": 7.8,
+  "voiceStyle": "storytime"
 }

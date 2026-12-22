@@ -17,8 +17,8 @@
   ],
   "accent": "#FFC44D",
   "accent2": "#4A8CFF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
   "voiceStart": 0.05,
   "voiceTail": 0.08,
   "captionStyle": "viral",
@@ -270,7 +270,8 @@
           "color": "#FFE14D"
         }
       ],
-      "shot": "Two-shot push-in: the hero points at the station clock reading 12:01 while Leo holds his ticket tight and Mr. Vale watches."
+      "shot": "Two-shot push-in: the hero points at the station clock reading 12:01 while Leo holds his ticket tight and Mr. Vale watches.",
+      "voiceRate": "+30%"
     },
     {
       "id": "s2-03",
@@ -694,7 +695,8 @@
           "volume": 0.2
         }
       ],
-      "shot": "Two-shot: warm light spills from the train across the hero and Leo; Mr. Vale backs away from the empty cab."
+      "shot": "Two-shot: warm light spills from the train across the hero and Leo; Mr. Vale backs away from the empty cab.",
+      "voiceRate": "+50%"
     },
     {
       "id": "s2-07",
@@ -799,7 +801,8 @@
           "volume": 0.2
         }
       ],
-      "shot": "Snap zoom on the single open train door glowing warm as the hero, Leo and Mr. Vale stare at it."
+      "shot": "Snap zoom on the single open train door glowing warm as the hero, Leo and Mr. Vale stare at it.",
+      "voiceRate": "+46%"
     },
     {
       "id": "s2-08",
@@ -1015,7 +1018,7 @@
     },
     {
       "id": "s2-10",
-      "voice": "Mr. Vale shouted, 'The train takes one passenger!'",
+      "voice": "Mr. Vale shouted, 'One passenger!'",
       "keyWord": "takes",
       "type": "story3d",
       "set": "trainPlatform",
@@ -1118,7 +1121,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Low angle: Mr. Vale throws one arm out toward the train door while the hero and Leo freeze in the warm light."
+      "shot": "Low angle: Mr. Vale throws one arm out toward the train door while the hero and Leo freeze in the warm light.",
+      "voiceRate": "+30%"
     },
     {
       "id": "s2-11",
@@ -1346,7 +1350,7 @@
     },
     {
       "id": "s2-13",
-      "voice": "Mr. Vale's radio crackled. Same platform next year.",
+      "voice": "His radio crackled. 'Same platform next year.'",
       "keyWord": "Next",
       "type": "story3d",
       "set": "trainPlatform",
@@ -1456,7 +1460,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "High orbit: Mr. Vale holds up his crackling radio while the train pulls away behind the hero, Leo and Rose."
+      "shot": "High orbit: Mr. Vale holds up his crackling radio while the train pulls away behind the hero, Leo and Rose.",
+      "voiceRate": "+38%"
     },
     {
       "id": "s2-14",
@@ -1885,7 +1890,7 @@
     },
     {
       "id": "s2-18",
-      "voice": "Then the platform shook. Mr. Vale blew his whistle.",
+      "voice": "The platform shook. Mr. Vale blew his whistle.",
       "keyWord": "whistle",
       "type": "story3d",
       "set": "trainPlatform",
@@ -1988,7 +1993,8 @@
           "volume": 0.22
         }
       ],
-      "shot": "Two-shot: the platform shakes and Mr. Vale blows his whistle hard; the hero and Rose grab each other."
+      "shot": "Two-shot: the platform shakes and Mr. Vale blows his whistle hard; the hero and Rose grab each other.",
+      "voiceRate": "+54%"
     },
     {
       "id": "s2-19",
@@ -2416,5 +2422,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 9.6
+  "hookScore": 9.6,
+  "voiceStyle": "storytime"
 }

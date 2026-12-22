@@ -7,8 +7,8 @@
   "rule": "Cameras keep the last face they see.",
   "accent": "#FF5A5F",
   "accent2": "#FFD166",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+36%",
   "voiceStart": 0.05,
   "voiceTail": 0.1,
   "captionStyle": "lowerThird",
@@ -141,7 +141,8 @@
         }
       ],
       "wideSet": true,
-      "shot": "Wide orbit across the whole photo studio: the family posed, the photographer waving, the big vintage camera on its tripod, paper lanterns and the wall of photos; cut to a medium push-in on the family."
+      "shot": "Wide orbit across the whole photo studio: the family posed, the photographer waving, the big vintage camera on its tripod, paper lanterns and the wall of photos; cut to a medium push-in on the family.",
+      "voiceRate": "+46%"
     },
     {
       "id": "s1-02",
@@ -909,7 +910,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Orbit around Mia lifting the old camera to her chest while her sister backs off; snap to a tight look at the glowing camera in her hands."
+      "shot": "Orbit around Mia lifting the old camera to her chest while her sister backs off; snap to a tight look at the glowing camera in her hands.",
+      "voiceRate": "+42%"
     },
     {
       "id": "s1-10",
@@ -1001,7 +1003,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Over the sister's shoulder as she grabs Mia's arm; whip cut to a tight side angle on Mia's sly smile and the camera in her hands."
+      "shot": "Over the sister's shoulder as she grabs Mia's arm; whip cut to a tight side angle on Mia's sly smile and the camera in her hands.",
+      "voiceRate": "+42%"
     },
     {
       "id": "s1-11",
@@ -1190,7 +1193,8 @@
           "volume": 0.2
         }
       ],
-      "shot": "Pull-out from the fresh photo in the sister's hand (a smiling man in a red jumper); cut to a tight push on her shocked face."
+      "shot": "Pull-out from the fresh photo in the sister's hand (a smiling man in a red jumper); cut to a tight push on her shocked face.",
+      "voiceRate": "+54%"
     },
     {
       "id": "s1-13",
@@ -1399,7 +1403,8 @@
           "volume": 0.14
         }
       ],
-      "shot": "Medium two-shot on the sisters as they hear the word; push on the photo as the man's mouth moves."
+      "shot": "Medium two-shot on the sisters as they hear the word; push on the photo as the man's mouth moves.",
+      "voiceRate": "+54%"
     },
     {
       "id": "s1-15",
@@ -2493,7 +2498,7 @@
         "fov": 56,
         "at": 1.45
       },
-      "seconds": 4.2,
+      "seconds": 4.2667,
       "cast": [
         {
           "look": "girl",
@@ -2606,5 +2611,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 8.5
+  "hookScore": 8.5,
+  "voiceStyle": "storytime"
 }
