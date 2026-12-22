@@ -1,0 +1,156 @@
+name: Render storytime voice batches (2026-12-22-v4-voice + 2026-12-23-voice, 10 stories)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-voice-all
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  RELEASE_V4: batch-2026-12-22-v4-voice
+  RELEASE_23: batch-2026-12-23-voice
+  SYNC_URL: https://pomf2.lain.la/f/2ttgwm6c.tar.gz
+  SLUGS_V4: story-mirror-midnight story-last-train story-wish-costs story-last-call story-pick-your-shadow
+  SLUGS_23: story-photo-face story-night-bus story-candle-diner story-clock-library story-letter-next
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync storytime voice source and push to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git add -A src scripts docs README.md public/audio public/fonts || true
+          if git diff --cached --quiet; then
+            echo "no source changes to commit"
+          else
+            git commit -m "feat: storytime voice for all 10 stories (v4 voice + 12-23 voice) [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || { echo "ERROR: push to main failed"; exit 1; }
+          fi
+      - name: Create both voice releases early with notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view "$RELEASE_V4" >/dev/null 2>&1; then
+            printf 'In This Town storytime voice batch: batch-2026-12-22-v4-voice\nSame stories and visuals, new voice layer (young casual voice, short uneven chunks, slow twist, real beats, quiet breaths, SFX under the voice, no music bed). See docs/VOICE-STYLE.md.\n' > /tmp/notes.txt
+            gh release create "$RELEASE_V4" --title "In This Town - batch-2026-12-22-v4-voice (storytime voice)" --notes-file /tmp/notes.txt
+          fi
+          if ! gh release view "$RELEASE_23" >/dev/null 2>&1; then
+            printf 'In This Town storytime voice batch: batch-2026-12-23-voice\nSame stories and visuals, new voice layer (young casual voice, short uneven chunks, slow twist, real beats, quiet breaths, SFX under the voice, no music bed). See docs/VOICE-STYLE.md.\n' > /tmp/notes.txt
+            gh release create "$RELEASE_23" --title "In This Town - batch-2026-12-23-voice (storytime voice)" --notes-file /tmp/notes.txt
+          fi
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        slug:
+          # 14:00 ET and 17:00 ET posts first, then the rest of 12-22, then 12-23
+          - story-last-train
+          - story-wish-costs
+          - story-mirror-midnight
+          - story-last-call
+          - story-pick-your-shadow
+          - story-photo-face
+          - story-night-bus
+          - story-candle-diner
+          - story-clock-library
+          - story-letter-next
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
+      - name: Sync tarball
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
+        run: |
+          node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4 2>&1 | tee /tmp/render.log
+          exit ${PIPESTATUS[0]}
+      - name: Check duration and format (gate 64.9-65.1 s)
+        run: |
+          f="out/${{ matrix.slug }}.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i "out/${{ matrix.slug }}.mp4" \
+            -vf "select='eq(n\\,45)+eq(n\\,360)+eq(n\\,720)+eq(n\\,1080)+eq(n\\,1500)+eq(n\\,1830)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 "out/${{ matrix.slug }}-contact-sheet.jpg"
+      - name: Publish story to its voice release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          case " $SLUGS_V4 " in *" ${{ matrix.slug }} "*) tag="$RELEASE_V4" ;; *) tag="$RELEASE_23" ;; esac
+          echo "uploading ${{ matrix.slug }} to $tag"
+          gh release upload "$tag" "out/${{ matrix.slug }}.mp4" "out/${{ matrix.slug }}-contact-sheet.jpg" --clobber
+      - name: Publish render log on failure
+        if: failure()
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp /tmp/render.log "docs/_render-debug-${{ matrix.slug }}.txt" 2>/dev/null || echo "no render log" > "docs/_render-debug-${{ matrix.slug }}.txt"
+          git fetch origin main
+          git checkout -B main origin/main
+          git add "docs/_render-debug-${{ matrix.slug }}.txt"
+          git commit -m "debug: render log ${{ matrix.slug }} [skip ci]" || true
+          git push origin main || echo "WARN: debug push skipped"
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify 5 stories and 5 contact sheets on each voice release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          fail=0
+          check() {
+            tag="$1"; slugs="$2"
+            echo "== $tag"
+            gh release view "$tag" --json assets --jq '.assets[].name' | sort > /tmp/a.txt
+            cat /tmp/a.txt
+            for s in $slugs; do
+              grep -qx "${s}.mp4" /tmp/a.txt || { echo "MISSING ${s}.mp4 in $tag"; fail=1; }
+              grep -qx "${s}-contact-sheet.jpg" /tmp/a.txt || { echo "MISSING ${s}-contact-sheet.jpg in $tag"; fail=1; }
+            done
+            test "$(wc -l < /tmp/a.txt)" -eq 10 || { echo "expected 10 assets in $tag"; fail=1; }
+          }
+          check "$RELEASE_V4" "$SLUGS_V4"
+          check "$RELEASE_23" "$SLUGS_23"
+          exit $fail
