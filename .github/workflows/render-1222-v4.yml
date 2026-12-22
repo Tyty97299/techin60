@@ -14,7 +14,7 @@ env:
   GH_REPO: Tyty97299/techin60
   BATCH_SLUGS: story-mirror-midnight story-last-train story-wish-costs story-last-call story-pick-your-shadow
   RELEASE_TAG: batch-2026-12-22-v4
-  SYNC_URL: https://pomf2.lain.la/f/a86ihxr4.tar.gz
+  SYNC_URL: https://pomf2.lain.la/f/v6q57dou.tar.gz
 
 jobs:
   prepare:
@@ -32,7 +32,7 @@ jobs:
           git checkout -B main origin/main
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
-          git add -A src public/audio public/fonts scripts docs README.md analytics metrics .github || true
+          git add -A src public/audio public/fonts scripts docs README.md analytics metrics || true
           if git diff --cached --quiet; then
             echo "no source changes to commit"
           else
