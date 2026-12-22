@@ -1,0 +1,83 @@
+name: Voice sample - story-mirror-midnight storytime voice (65 s MP4 + voice-only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice-sample-2026-12-22
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  SLUG: story-mirror-midnight
+  RELEASE_TAG: voice-sample-2026-12-22
+  SYNC_URL: https://pomf2.lain.la/f/vlgpbcvf.tar.gz
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync voice sample source and push to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git add -A src scripts docs README.md public/audio public/fonts voice-samples || true
+          if git diff --cached --quiet; then
+            echo "no source changes to commit"
+          else
+            git commit -m "feat: storytime voice layer + story-mirror-midnight sample [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || { echo "ERROR: push to main failed"; exit 1; }
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
+      - name: Sync tarball again and generate SFX
+        run: |
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          node scripts/generate-sfx.mjs 66
+      - name: Render story-mirror-midnight with the storytime voice layer
+        run: node scripts/render.mjs story-mirror-midnight out/voice-sample-story-mirror-midnight-storytime.mp4
+      - name: Check duration and format
+        run: |
+          f="out/voice-sample-story-mirror-midnight-storytime.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$f"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of default=nw=1 "$f"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          echo "duration=$dur"
+          awk -v d="$dur" 'BEGIN { if (d < 64.9 || d > 65.1) exit 1 }'
+      - name: Contact sheet
+        run: |
+          ffmpeg -y -loglevel error -i out/voice-sample-story-mirror-midnight-storytime.mp4 \
+            -vf "select='eq(n\\,45)+eq(n\\,360)+eq(n\\,720)+eq(n\\,1080)+eq(n\\,1500)+eq(n\\,1830)',scale=540:960,tile=3x2" \
+            -frames:v 1 -q:v 3 out/voice-sample-story-mirror-midnight-storytime-contact-sheet.jpg
+      - name: Publish sample files to the voice-sample-2026-12-22 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp voice-samples/story-mirror-midnight-storytime-voice-only.mp3 out/story-mirror-midnight-storytime-voice-only.mp3
+          cp voice-samples/story-mirror-midnight-old-voice-only.mp3 out/story-mirror-midnight-old-voice-only.mp3
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" out/voice-sample-story-mirror-midnight-storytime.mp4 out/voice-sample-story-mirror-midnight-storytime-contact-sheet.jpg out/story-mirror-midnight-storytime-voice-only.mp3 out/story-mirror-midnight-old-voice-only.mp3 --clobber
+          else
+            gh release create "$RELEASE_TAG" --title "Voice sample 2026-12-22 - story-mirror-midnight storytime voice (new vs old)" --notes "New storytime voice layer (scripts/storytime.py): en-US-AvaMultilingualNeural +24%, short uneven chunks, slow twist, real beats, quiet breaths, SFX under voice. Compare with the old flat narrator read in batch-2026-12-22-v4. Docs: docs/VOICE-STYLE.md." out/voice-sample-story-mirror-midnight-storytime.mp4 out/voice-sample-story-mirror-midnight-storytime-contact-sheet.jpg out/story-mirror-midnight-storytime-voice-only.mp3 out/story-mirror-midnight-old-voice-only.mp3
+          fi
