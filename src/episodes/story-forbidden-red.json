@@ -1,60 +1,130 @@
 {
   "slug": "story-forbidden-red",
-  "title": "In This Town, One Colour Is Forbidden: Red",
-  "topic": "grey town / red paint / the sister",
+  "title": "In This Town, Red Gets Your House Taken",
+  "topic": "grey town / red hoodie / the sister in the red coat",
   "niche": "in-this-town",
-  "storyNumber": 3,
-  "rule": "Red is forbidden. The Wardens take your house if you wear it.",
+  "storyNumber": 1,
+  "rule": "Red gets your house taken.",
   "accent": "#FF3448",
   "accent2": "#C8D2F0",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+32%",
+  "rate": "+52%",
   "voiceStart": 0.05,
-  "voiceTail": 0.06,
-  "captionStyle": "lowerThird",
-  "altHooks": [
-    "In this town, red is illegal. I found a red paintbrush in my birthday box.",
-    "In this town, one colour gets your whole family arrested.",
-    "In this town, nobody has seen a red flower in thirty years."
+  "voiceTail": 0.1,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-21T17:00:00-05:00",
+  "captionLine": "Red gets your house taken. Type your name the way my town says it: all grey. PART 1. Made-up story. Comment PART 2 if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#forbiddenred",
+    "#redhoodie",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#familytwist",
+    "#twistending"
   ],
-  "shotSummary": "25 shots: grey town square hook with one red splash, gold-trimmed Wardens, grey roofs, white-door medal, silent classrooms, red scarf on a chimney, birthday box + glowing brush, brush paints a red circle that opens as a portal, girl in a red coat, Wardens knock, Mum\u2019s \u201cshe is your sister\u201d twist, the front door opens.",
+  "altHooks": [
+    "In this town, red gets your house taken.",
+    "In this town, red socks cost your house.",
+    "In this town, red paint takes your house."
+  ],
+  "shotSummary": "34 shots in the grey town square: the red-hoodie hero, five silly roll-call gags (baker, mailman, grandma, mayor, teacher), the Greyest Family Contest, plans one-two-three, Grandma's red paintbrush opens a red door, the sister in the red coat walks onto the contest stage, and the whole town turns on the hero.",
   "scenes": [
     {
-      "id": "s3-01",
-      "voice": "In this town, one colour is forbidden: red.",
+      "id": "s1-01",
+      "voice": "In this town, red gets your house taken.",
+      "keyWord": "red",
       "type": "story3d",
       "set": "paintTown",
+      "framing": "two",
+      "move": "pull",
       "cam": {
+        "move": "pull",
         "from": [
-          1.14,
-          1.73,
-          6.32
+          0,
+          2.63,
+          7.8
         ],
         "to": [
-          -0.07,
-          1.51,
-          4.94
+          0,
+          2.47,
+          7.2
         ],
         "lookFrom": [
-          -1,
-          1.45,
-          -1.8
+          0,
+          2,
+          0.45
         ],
         "lookTo": [
-          -1,
-          1.45,
-          -1.8
+          0,
+          2,
+          0.45
         ],
-        "fov": 54
+        "fov": 56
       },
-      "seconds": 2.73,
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.57,
+          2.52,
+          6.8
+        ],
+        "to": [
+          1.12,
+          2.41,
+          6.8
+        ],
+        "lookFrom": [
+          0,
+          2,
+          0.45
+        ],
+        "lookTo": [
+          0,
+          2,
+          0.45
+        ],
+        "fov": 52,
+        "at": 1.45
+      },
+      "seconds": 2.33,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.5,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
       "cast": [
         {
-          "look": "kid",
-          "x": 0.15,
-          "z": 0.9,
+          "look": "hero",
+          "x": 0.05,
+          "z": 0.95,
+          "rot": 0,
           "pose": "stand",
           "face": "blank"
+        },
+        {
+          "look": "guard",
+          "x": 1.65,
+          "z": 0.45,
+          "rot": -28,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "mum",
+          "x": -1.6,
+          "z": 0.55,
+          "rot": 24,
+          "pose": "scared",
+          "face": "fear"
         }
       ],
       "props": {
@@ -62,1458 +132,3639 @@
       },
       "fx": {
         "particles": "dust",
-        "fog": 0.3
+        "fog": 0.22
       },
       "hook": {
         "big": "IN THIS TOWN...",
-        "small": "RED IS FORBIDDEN"
+        "small": "RED GETS YOUR HOUSE TAKEN"
       },
+      "shot": "Hook: medium two-shot, hero dead centre in his red hoodie and gold star, a Warden pointing at him, the red splash and NO RED sign behind; camera pulls back then cuts to a low orbit.",
+      "beat": "rule"
+    },
+    {
+      "id": "s1-02",
+      "voice": "My baker paints every strawberry grey.",
+      "keyWord": "baker",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.6,
+          2.26,
+          6.7
+        ],
+        "to": [
+          -0.54,
+          2.2,
+          6.1
+        ],
+        "lookFrom": [
+          0.02,
+          1.9,
+          0.78
+        ],
+        "lookTo": [
+          0.02,
+          1.9,
+          0.78
+        ],
+        "fov": 44
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.21,
+          2.32,
+          6.29
+        ],
+        "to": [
+          0.79,
+          2.26,
+          6.27
+        ],
+        "lookFrom": [
+          0.02,
+          1.9,
+          0.78
+        ],
+        "lookTo": [
+          0.02,
+          1.9,
+          0.78
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.44,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "baker",
+          "x": 0.02,
+          "z": 0.78,
+          "rot": 6,
+          "pose": "touch",
+          "face": "happy",
+          "hold": "strawberry"
+        }
+      ],
+      "props": {
+        "splash": 0.6
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GREY IT!",
+          "x": 810,
+          "y": 600,
+          "rot": 7,
+          "at": 0.5,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Insert push on the baker holding a bright red strawberry; orbit round to the hero watching.",
+      "beat": "rollcall",
+      "touch": true
+    },
+    {
+      "id": "s1-03",
+      "voice": "My mailman sprays red love hearts grey.",
+      "keyWord": "mailman",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.61,
+          0.83,
+          6.85
+        ],
+        "to": [
+          1.46,
+          0.99,
+          6.27
+        ],
+        "lookFrom": [
+          0.1,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          0.1,
+          1.95,
+          0.8
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.51,
+          1.43,
+          6.08
+        ],
+        "to": [
+          -1.36,
+          1.48,
+          5.6
+        ],
+        "lookFrom": [
+          0.2,
+          1.85,
+          0.8
+        ],
+        "lookTo": [
+          0.2,
+          1.85,
+          0.8
+        ],
+        "fov": 44,
+        "fovFrom": 58,
+        "fovTo": 44,
+        "at": 1.35
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "mailman",
+          "x": 0.2,
+          "z": 0.8,
+          "rot": -5,
+          "pose": "touch",
+          "face": "sly",
+          "hold": "bell"
+        }
+      ],
+      "props": {
+        "splash": 0.45
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "stickers": [
+        {
+          "kind": "zzz",
+          "x": 840,
+          "y": 590,
+          "rot": -8,
+          "at": 0.35,
+          "size": 54
+        }
+      ],
+      "shot": "Low push on the mailman with his grey spray bottle, a kid beside him; snap to a side angle.",
+      "beat": "rollcall",
+      "touch": true
+    },
+    {
+      "id": "s1-04",
+      "voice": "My grandma dyes her hair grey every Sunday.",
+      "keyWord": "grandma",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.32,
+          5.39,
+          8
+        ],
+        "to": [
+          1.55,
+          4.75,
+          7.87
+        ],
+        "lookFrom": [
+          0.3,
+          1.9,
+          0.8
+        ],
+        "lookTo": [
+          0.3,
+          1.9,
+          0.8
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.1,
+          2.36,
+          6.49
+        ],
+        "to": [
+          1.03,
+          2.31,
+          6
+        ],
+        "lookFrom": [
+          0.3,
+          2,
+          0.8
+        ],
+        "lookTo": [
+          0.3,
+          2,
+          0.8
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.8,
+          "rot": 0,
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "splash": 0.5
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "High orbit looking down on Grandma showing off her grey hair, the hero beside her; push on Grandma.",
+      "beat": "rollcall"
+    },
+    {
+      "id": "s1-05",
+      "voice": "The mayor painted his own face grey. He got a medal.",
+      "keyWord": "mayor",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.94,
+          2.41,
+          7.02
+        ],
+        "to": [
+          1.24,
+          2.29,
+          6.75
+        ],
+        "lookFrom": [
+          0.15,
+          2,
+          0.6
+        ],
+        "lookTo": [
+          0.15,
+          2,
+          0.6
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.67,
+          2.75,
+          1.81
+        ],
+        "to": [
+          1.78,
+          2.74,
+          1.02
+        ],
+        "lookFrom": [
+          2.5,
+          3.05,
+          -4.08
+        ],
+        "lookTo": [
+          2.5,
+          3.05,
+          -4.08
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "mayor",
+          "x": 0.15,
+          "z": 0.65,
+          "rot": -4,
+          "pose": "cheer",
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": -1.45,
+          "z": 0.95,
+          "rot": 24,
+          "pose": "stand",
+          "face": "blank"
+        },
+        {
+          "look": "guard",
+          "x": 1.6,
+          "z": 0.4,
+          "rot": -25,
+          "pose": "point",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "medal": true,
+        "splash": 0.4
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MEDAL!",
+          "x": 800,
+          "y": 580,
+          "rot": 6,
+          "at": 0.45,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Medium two-shot of the mayor cheering in his top hat, the hero and a Warden beside him; snap to the glowing gold medal on the wall.",
+      "beat": "rollcall"
+    },
+    {
+      "id": "s1-06",
+      "voice": "My teacher makes us mouth the word red.",
+      "keyWord": "teacher",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.65,
+          0.94,
+          6.83
+        ],
+        "to": [
+          -0.57,
+          1.1,
+          6.23
+        ],
+        "lookFrom": [
+          0.2,
+          2,
+          0.75
+        ],
+        "lookTo": [
+          0.2,
+          2,
+          0.75
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.03,
+          1.46,
+          6.26
+        ],
+        "to": [
+          1.16,
+          1.52,
+          6.21
+        ],
+        "lookFrom": [
+          0.2,
+          2,
+          0.75
+        ],
+        "lookTo": [
+          0.2,
+          2,
+          0.75
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.14,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "teacher",
+          "x": 0.05,
+          "z": 0.75,
+          "rot": -8,
+          "pose": "point",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "splash": 0.45
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "Low push on the teacher pointing one finger, lips pressed shut; low orbit round her as she mouths the word red.",
+      "beat": "rollcall"
+    },
+    {
+      "id": "s1-07",
+      "voice": "One boy whispered it. His tongue turned grey.",
+      "keyWord": "tongue",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "tight",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.77,
+          2.34,
+          6.12
+        ],
+        "to": [
+          0.74,
+          2.35,
+          5.82
+        ],
+        "lookFrom": [
+          0.2,
+          2.1,
+          0.7
+        ],
+        "lookTo": [
+          0.2,
+          2.1,
+          0.7
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.53,
+          1.42,
+          6.17
+        ],
+        "to": [
+          -1.37,
+          1.47,
+          5.69
+        ],
+        "lookFrom": [
+          0.25,
+          1.9,
+          0.7
+        ],
+        "lookTo": [
+          0.25,
+          1.9,
+          0.7
+        ],
+        "fov": 44,
+        "fovFrom": 58,
+        "fovTo": 44,
+        "at": 1.4
+      },
+      "seconds": 2.55,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "knock",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "kid",
+          "x": 0.25,
+          "z": 0.7,
+          "rot": -5,
+          "pose": "scared",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "splash": 0.4
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.25
+      },
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 840,
+          "y": 600,
+          "rot": 8,
+          "at": 0.55,
+          "size": 58
+        }
+      ],
+      "shot": "Tight snap on the whispering boy clapping a hand to his mouth, the hero blurred behind him; snap to a low side angle.",
+      "beat": "rollcall"
+    },
+    {
+      "id": "s1-08",
+      "voice": "We chant, No red, no red, grey instead!",
+      "keyWord": "chant",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -5.06,
+          3.4,
+          11.67
+        ],
+        "to": [
+          -1.23,
+          3.08,
+          11.98
+        ],
+        "lookFrom": [
+          0,
+          2.1,
+          0.3
+        ],
+        "lookTo": [
+          0,
+          2.1,
+          0.3
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.21,
+          2.46,
+          7.54
+        ],
+        "to": [
+          1.1,
+          2.35,
+          6.95
+        ],
+        "lookFrom": [
+          0,
+          2,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          2,
+          0.7
+        ],
+        "fov": 52,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "kid",
+          "x": -1.9,
+          "z": 0.85,
+          "rot": 10,
+          "pose": "cheer",
+          "face": "happy"
+        },
+        {
+          "look": "friend",
+          "x": -0.95,
+          "z": 0.8,
+          "rot": 5,
+          "pose": "cheer",
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "stand",
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.95,
+          "z": 0.85,
+          "rot": -10,
+          "pose": "cheer",
+          "face": "happy"
+        },
+        {
+          "look": "teacher",
+          "x": 1.9,
+          "z": 0.45,
+          "rot": -14,
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "splash": 0.7
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "Wide orbit across the whole grey square: the school kids jump and chant the town rhyme, the hero in the middle; push in on the chant.",
+      "beat": "rollcall"
+    },
+    {
+      "id": "s1-09",
+      "voice": "But me? I was born in this red hoodie.",
+      "keyWord": "hoodie",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.58,
+          0.94,
+          7.13
+        ],
+        "to": [
+          -0.5,
+          1.16,
+          6.53
+        ],
+        "lookFrom": [
+          0.3,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.3,
+          2,
+          0.85
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.14,
+          1.52,
+          6.51
+        ],
+        "to": [
+          -0.47,
+          1.58,
+          6.34
+        ],
+        "lookFrom": [
+          0.3,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.3,
+          2,
+          0.85
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.25,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.15,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "stand",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "splash": 0.7
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "Low hero push: the red hoodie and gold star fill the centre, Mum half hidden beside him; low orbit from the other side.",
+      "beat": "me"
+    },
+    {
+      "id": "s1-10",
+      "voice": "It has a gold star, and I cannot take it off.",
+      "keyWord": "star",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.39,
+          2.28,
+          6.52
+        ],
+        "to": [
+          -0.3,
+          2.3,
+          5.62
+        ],
+        "lookFrom": [
+          0.2,
+          1.8,
+          0.9
+        ],
+        "lookTo": [
+          0.2,
+          1.8,
+          0.9
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          1.23,
+          2.28,
+          5.74
+        ],
+        "to": [
+          1.42,
+          2.33,
+          6.62
+        ],
+        "lookFrom": [
+          0.2,
+          1.85,
+          0.9
+        ],
+        "lookTo": [
+          0.2,
+          1.85,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.46,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.2,
+          "z": 0.9,
+          "rot": 0,
+          "pose": "point",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "splash": 0.6
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "Snap zoom on the hero pointing at his glowing gold star, then pull out to show Mum behind him.",
+      "beat": "me"
+    },
+    {
+      "id": "s1-11",
+      "voice": "Every morning, the Wardens knock on our street.",
+      "keyWord": "wardens",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          2.35,
+          2.44,
+          5
+        ],
+        "to": [
+          2.18,
+          2.33,
+          4.38
+        ],
+        "lookFrom": [
+          -0.25,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          -0.25,
+          1.95,
+          0.8
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.68,
+          0.96,
+          6.95
+        ],
+        "to": [
+          1.56,
+          1.13,
+          6.47
+        ],
+        "lookFrom": [
+          0.15,
+          1.9,
+          0.8
+        ],
+        "lookTo": [
+          0.15,
+          1.9,
+          0.8
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "seconds": 2.36,
       "sfx": [
         {
           "at": 0.05,
           "name": "whoosh",
-          "volume": 0.16
+          "volume": 0.15
+        },
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 1.1,
+          "name": "knock",
+          "volume": 0.2
         }
       ],
-      "shot": "Wide hook push-in: grey houses, grey sky, and one bright red paint splash on a garden wall."
-    },
-    {
-      "id": "s3-02",
-      "voice": "If you wear red, the Wardens take your house.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          1.77,
-          0.73,
-          4.52
-        ],
-        "to": [
-          1,
-          1.16,
-          3.95
-        ],
-        "lookFrom": [
-          1,
-          1.5,
-          0.3
-        ],
-        "lookTo": [
-          1,
-          1.5,
-          0.3
-        ],
-        "fov": 48
-      },
-      "seconds": 2.54,
       "cast": [
         {
           "look": "guard",
-          "x": 1,
-          "z": 0.35,
-          "rot": -8,
+          "x": 1.2,
+          "z": 1.45,
+          "rot": 170,
           "pose": "point",
           "face": "angry"
         },
         {
-          "look": "kid",
-          "x": -0.2,
-          "z": 0.9,
-          "rot": 15,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "fx": {
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "click",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Low angle on a white-and-gold Warden pointing; the narrator edges back."
-    },
-    {
-      "id": "s3-03",
-      "voice": "We painted every roof grey. Every flower too.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -3.77,
-          2.2,
-          5.28
-        ],
-        "to": [
-          3.61,
-          1.86,
-          4.86
-        ],
-        "lookFrom": [
-          -0.2,
-          2.2,
-          -3.2
-        ],
-        "lookTo": [
-          -0.2,
-          2.2,
-          -3.2
-        ],
-        "fov": 56
-      },
-      "seconds": 2.68,
-      "cast": [
-        {
-          "look": "mover",
-          "x": 2.1,
-          "z": 0.3,
-          "rot": -12,
-          "pose": "press"
-        },
-        {
-          "look": "mum",
-          "x": -2.2,
-          "z": 0.6,
-          "rot": 10,
-          "face": "sad"
-        },
-        {
-          "look": "kid",
-          "x": -1.3,
-          "z": 0.9,
-          "rot": 10,
-          "face": "blank"
-        }
-      ],
-      "fx": {
-        "fog": 0.32,
-        "particles": "dust"
-      },
-      "shot": "Wide orbit across the square: three grey houses, grey roofs, a worker painting, no colour anywhere."
-    },
-    {
-      "id": "s3-04",
-      "voice": "My neighbour painted his door white. He got a medal.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          1.01,
-          1.49,
-          4.93
-        ],
-        "to": [
-          1.63,
-          1.42,
-          4.35
-        ],
-        "lookFrom": [
-          1.9,
-          1.55,
-          0.5
-        ],
-        "lookTo": [
-          1.9,
-          1.55,
-          0.5
-        ],
-        "fov": 50
-      },
-      "seconds": 2.41,
-      "cast": [
-        {
-          "look": "friend",
-          "x": 1.9,
-          "z": 0.6,
-          "rot": -12,
-          "pose": "cheer"
+          "look": "hero",
+          "x": -0.35,
+          "z": 0.85,
+          "rot": 25,
+          "pose": "stand",
+          "face": "fear"
         },
         {
           "look": "guard",
-          "x": 0.8,
+          "x": 0.55,
           "z": 0.15,
-          "rot": 20,
-          "face": "happy"
-        }
-      ],
-      "props": {
-        "medal": true
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "ding",
-          "volume": 0.22
-        }
-      ],
-      "shot": "The neighbour jumps for joy under a glowing gold medal on the house wall; a Warden nods."
-    },
-    {
-      "id": "s3-05",
-      "voice": "My teacher made us say \u201cred\u201d with our mouths closed.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.21,
-          1.91,
-          4.57
-        ],
-        "to": [
-          0.1,
-          1.74,
-          4.57
-        ],
-        "lookFrom": [
-          0.1,
-          1.8,
-          0.7
-        ],
-        "lookTo": [
-          0.1,
-          1.8,
-          0.7
-        ],
-        "fov": 42
-      },
-      "seconds": 2.66,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.1,
-          "z": 0.7,
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "flower": 0.8
-      },
-      "fx": {
-        "fog": 0.3
-      },
-      "shot": "Close-up on the narrator\u2019s face, lips pressed shut; a single grey flower by the wall."
-    },
-    {
-      "id": "s3-06",
-      "voice": "One boy whispered it. His tongue turned grey.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.56,
-          1.82,
-          4.57
-        ],
-        "to": [
-          0.35,
-          1.6,
-          4.57
-        ],
-        "lookFrom": [
-          0.35,
-          1.78,
-          0.7
-        ],
-        "lookTo": [
-          0.35,
-          1.78,
-          0.7
-        ],
-        "fov": 42
-      },
-      "seconds": 2.59,
-      "cast": [
-        {
-          "look": "friend",
-          "x": 0.35,
-          "z": 0.7,
-          "rot": -6,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "fx": {
-        "dark": 0.14,
-        "fog": 0.35,
-        "particles": "sparks"
-      },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Tight close-up: a boy claps a hand over his mouth, eyes wide."
-    },
-    {
-      "id": "s3-07",
-      "voice": "At school, we drew with charcoal and faded blue.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -2.07,
-          1.75,
-          5.11
-        ],
-        "to": [
-          -0.94,
-          1.53,
-          4.54
-        ],
-        "lookFrom": [
-          0,
-          1.35,
-          -1.8
-        ],
-        "lookTo": [
-          0,
-          1.35,
-          -1.8
-        ],
-        "fov": 54
-      },
-      "seconds": 2.85,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.15,
-          "z": 0.9,
           "rot": -10,
-          "pose": "crouch",
-          "face": "sad"
+          "pose": "press",
+          "face": "angry"
         },
         {
-          "look": "friend",
-          "x": 1.1,
-          "z": 0.8,
-          "rot": -5,
-          "pose": "crouch",
-          "face": "sad"
-        }
-      ],
-      "fx": {
-        "fog": 0.38,
-        "particles": "dust"
-      },
-      "shot": "Low wide shot of two kids crouched in the grey square, drawing on the stones."
-    },
-    {
-      "id": "s3-08",
-      "voice": "Mum hid a red scarf inside the chimney.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          1.22,
-          1.44,
-          4.44
-        ],
-        "to": [
-          -0.25,
-          1.62,
-          2.86
-        ],
-        "lookFrom": [
-          -3.2,
-          3.1,
-          -4.4
-        ],
-        "lookTo": [
-          -3.2,
-          3.1,
-          -4.4
-        ],
-        "fov": 50
-      },
-      "seconds": 2.1,
-      "cast": [
-        {
           "look": "mum",
-          "x": -1.3,
-          "z": 0.3,
-          "rot": 20,
-          "pose": "point",
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "scarf": true
-      },
-      "fx": {
-        "dark": 0.12,
-        "fog": 0.35
-      },
-      "shot": "Push-in past Mum (pointing up-left) to a red scarf glowing on the chimney of the far house."
-    },
-    {
-      "id": "s3-09",
-      "voice": "Every night she checked it. Every morning she smiled.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -2,
-          1.61,
-          4.7
-        ],
-        "to": [
-          -1,
-          1.55,
-          4.14
-        ],
-        "lookFrom": [
-          -0.6,
-          1.55,
-          0.5
-        ],
-        "lookTo": [
-          -0.6,
-          1.55,
-          0.5
-        ],
-        "fov": 50
-      },
-      "seconds": 2.83,
-      "cast": [
-        {
-          "look": "mum",
-          "x": -0.85,
+          "x": -1.8,
           "z": 0.6,
-          "rot": 10,
-          "pose": "wave"
-        },
-        {
-          "look": "kid",
-          "x": 0.15,
-          "z": 0.85,
-          "rot": -8,
-          "face": "happy"
+          "rot": 25,
+          "pose": "scared",
+          "face": "fear"
         }
       ],
       "props": {
-        "scarf": true
+        "splash": 0.6
       },
       "fx": {
-        "fog": 0.3,
-        "particles": "dust"
+        "particles": "dust",
+        "fog": 0.24
       },
-      "shot": "Two-shot push-in: Mum waves and smiles; the scarf still glows on the chimney behind her."
+      "shot": "Over a Warden's shoulder as he hammers the door; the hero and Mum shrink back; cut to a low push past a second Warden.",
+      "beat": "me"
     },
     {
-      "id": "s3-10",
-      "voice": "I asked her why red was dangerous. She went quiet.",
+      "id": "s1-12",
+      "voice": "Mum checks the locks and whispers, Grey is safe.",
+      "keyWord": "locks",
       "type": "story3d",
       "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
       "cam": {
+        "move": "orbit",
         "from": [
-          -1.52,
-          1.61,
-          4.9
+          -2.04,
+          2.41,
+          6.93
         ],
         "to": [
-          1.44,
-          1.55,
-          4.39
+          1.25,
+          2.3,
+          6.74
         ],
         "lookFrom": [
-          0,
-          1.55,
-          0.6
+          0.2,
+          2,
+          0.78
         ],
         "lookTo": [
-          0,
-          1.55,
-          0.6
+          0.2,
+          2,
+          0.78
         ],
         "fov": 50
       },
-      "seconds": 2.83,
-      "cast": [
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.67,
+          2.36,
+          6.4
+        ],
+        "to": [
+          -0.56,
+          2.3,
+          5.91
+        ],
+        "lookFrom": [
+          0.55,
+          2,
+          0.68
+        ],
+        "lookTo": [
+          0.55,
+          2,
+          0.68
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "sfx": [
         {
-          "look": "kid",
-          "x": -0.55,
-          "z": 0.65,
-          "rot": 20,
-          "face": "sad"
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
         },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
         {
           "look": "mum",
           "x": 0.55,
-          "z": 0.5,
-          "rot": -20,
-          "face": "blank"
+          "z": 0.68,
+          "rot": -18,
+          "pose": "wave",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.9,
+          "z": 0.95,
+          "rot": 16,
+          "pose": "stand",
+          "face": "fear"
         }
       ],
-      "fx": {
-        "fog": 0.4,
-        "dark": 0.12
+      "props": {
+        "splash": 0.5
       },
-      "shot": "Slow orbit around the two-shot; Mum\u2019s face goes blank and she looks away."
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "shot": "Orbit round Mum checking the lock and waving the hero quiet; push on her worried face.",
+      "beat": "me"
     },
     {
-      "id": "s3-11",
-      "voice": "On my fifteenth birthday, I found a red box.",
+      "id": "s1-13",
+      "voice": "On my birthday, the mayor announced a contest.",
+      "keyWord": "contest",
       "type": "story3d",
       "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
       "cam": {
+        "move": "orbit",
         "from": [
-          1.18,
-          1.71,
-          4.45
+          -4.77,
+          3.49,
+          11.22
         ],
         "to": [
-          0.46,
-          1.16,
-          4.57
+          -0.85,
+          3.17,
+          11.52
+        ],
+        "lookFrom": [
+          0,
+          2.3,
+          -0.6
+        ],
+        "lookTo": [
+          0,
+          2.3,
+          -0.6
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          3.33,
+          2.43,
+          6.45
+        ],
+        "to": [
+          3.19,
+          2.32,
+          5.87
+        ],
+        "lookFrom": [
+          1.7,
+          2.2,
+          -0.1
+        ],
+        "lookTo": [
+          1.7,
+          2.2,
+          -0.1
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.57,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 0.85,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 10,
+          "pose": "stand",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": -1.9,
+          "z": 0.8,
+          "rot": 20,
+          "pose": "stand",
+          "face": "shock"
+        },
+        {
+          "look": "mayor",
+          "x": 1.9,
+          "z": -0.1,
+          "rot": -15,
+          "pose": "point",
+          "face": "happy"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.72,
+          "rot": -5,
+          "pose": "wave",
+          "face": "happy"
+        },
+        {
+          "look": "baker",
+          "x": 0.95,
+          "z": 0.85,
+          "rot": -15,
+          "pose": "stand",
+          "face": "happy",
+          "hold": "cake"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "splash": 0.5
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Wide orbit across the whole contest square: banner, bunting, podium, golden key and the crowd; push on the mayor pointing.",
+      "beat": "trigger"
+    },
+    {
+      "id": "s1-14",
+      "voice": "The Greyest Family in Town wins a golden key!",
+      "keyWord": "key",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          3.56,
+          2.11,
+          4.96
+        ],
+        "to": [
+          3.39,
+          2.13,
+          3.97
+        ],
+        "lookFrom": [
+          2.55,
+          1.45,
+          -0.8
+        ],
+        "lookTo": [
+          2.55,
+          1.45,
+          -0.8
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          -0.71,
+          2.47,
+          7.03
+        ],
+        "to": [
+          -0.82,
+          2.4,
+          7.83
+        ],
+        "lookFrom": [
+          0.2,
+          2,
+          0.55
+        ],
+        "lookTo": [
+          0.2,
+          2,
+          0.55
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "mayor",
+          "x": 1.3,
+          "z": 0.15,
+          "rot": -20,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "splash": 0.5
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GOLDEN KEY!",
+          "x": 300,
+          "y": 590,
+          "rot": -7,
+          "at": 0.3,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Snap zoom on the golden key on its podium, the mayor pointing beside it; pull out to the hero and Mum.",
+      "beat": "trigger"
+    },
+    {
+      "id": "s1-15",
+      "voice": "I wanted that key. Mum wanted it more.",
+      "keyWord": "wanted",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.8,
+          2.41,
+          7.21
+        ],
+        "to": [
+          0.74,
+          2.3,
+          6.62
+        ],
+        "lookFrom": [
+          0.13,
+          2,
+          0.8
+        ],
+        "lookTo": [
+          0.13,
+          2,
+          0.8
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.91,
+          2.3,
+          6.46
+        ],
+        "to": [
+          0.89,
+          2.24,
+          6.26
+        ],
+        "lookFrom": [
+          -0.07,
+          2,
+          0.8
+        ],
+        "lookTo": [
+          -0.07,
+          2,
+          0.8
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.03,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.37,
+          "z": 0.95,
+          "rot": 10,
+          "pose": "stand",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 1.08,
+          "z": 0.66,
+          "rot": -18,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Push on the hero and Mum; Mum points at the prize with a sly grin; cut to an orbit.",
+      "beat": "trigger"
+    },
+    {
+      "id": "s1-16",
+      "voice": "But my hoodie was still red. I had one hour.",
+      "keyWord": "hour",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.27,
+          5.63,
+          8.31
+        ],
+        "to": [
+          1.15,
+          4.79,
+          7.95
         ],
         "lookFrom": [
           0.15,
-          0.55,
-          1.3
+          1.6,
+          0.85
         ],
         "lookTo": [
           0.15,
-          0.55,
-          1.3
+          1.6,
+          0.85
         ],
-        "fov": 48
+        "fov": 54
       },
-      "seconds": 2.54,
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.15,
+          2.37,
+          6.51
+        ],
+        "to": [
+          1.06,
+          2.32,
+          6.02
+        ],
+        "lookFrom": [
+          0.15,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          0.15,
+          1.95,
+          0.85
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.33,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
       "cast": [
         {
-          "look": "kid",
-          "x": 0.1,
+          "look": "hero",
+          "x": 0.03,
+          "z": 0.85,
+          "rot": 0,
+          "pose": "stand",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "hour",
+          "text": "1 HOUR LATER",
+          "x": 760,
+          "y": 520,
+          "rot": -5,
+          "at": 0.3,
+          "until": 2.45,
+          "bg": "#FFE14D",
+          "size": 40
+        }
+      ],
+      "shot": "High orbit down on the hero alone in his red hoodie; push in as the 1 HOUR LATER sticker pops.",
+      "beat": "trigger"
+    },
+    {
+      "id": "s1-17",
+      "voice": "Plan one: paint my hoodie grey. The paint slid off.",
+      "keyWord": "plan",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.66,
+          0.96,
+          7.26
+        ],
+        "to": [
+          0.6,
+          1.12,
+          6.66
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.95
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.95
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.17,
+          2.23,
+          6.47
+        ],
+        "to": [
+          1.05,
+          2.24,
+          5.89
+        ],
+        "lookFrom": [
+          0,
+          1.75,
+          0.95
+        ],
+        "lookTo": [
+          0,
+          1.75,
+          0.95
+        ],
+        "fov": 44,
+        "fovFrom": 58,
+        "fovTo": 44,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "boing",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.23,
+          "z": 0.95,
+          "rot": 8,
+          "pose": "press",
+          "face": "sad",
+          "hold": "bucket"
+        }
+      ],
+      "props": {
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SPLAT!",
+          "x": 820,
+          "y": 650,
+          "rot": 8,
+          "at": 0.45,
+          "bg": "#FFFDF7"
+        }
+      ],
+      "shot": "Low push on the hero slapping grey paint from a bucket onto his red hoodie; snap zoom as the paint slides off and the SPLAT sticker pops.",
+      "beat": "plan"
+    },
+    {
+      "id": "s1-18",
+      "voice": "Plan two: hide in a grey coat. I sneezed.",
+      "keyWord": "coat",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.42,
+          5.41,
+          8.04
+        ],
+        "to": [
+          1.18,
+          4.78,
+          7.85
+        ],
+        "lookFrom": [
+          0.2,
+          1.7,
+          0.85
+        ],
+        "lookTo": [
+          0.2,
+          1.7,
+          0.85
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.61,
+          2.38,
+          6.69
+        ],
+        "to": [
+          -0.54,
+          2.33,
+          6.19
+        ],
+        "lookFrom": [
+          0.2,
+          1.9,
+          0.9
+        ],
+        "lookTo": [
+          0.2,
+          1.9,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "boing",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
           "z": 0.9,
-          "rot": -6,
+          "rot": 0,
+          "pose": "crouch",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ACHOO!",
+          "x": 290,
+          "y": 610,
+          "rot": -8,
+          "at": 0.5,
+          "bg": "#FFFDF7"
+        }
+      ],
+      "shot": "High orbit down on the hero crouching inside a giant grey coat, Mum beside him; push in as the coat shakes and the ACHOO sticker pops.",
+      "beat": "plan"
+    },
+    {
+      "id": "s1-19",
+      "voice": "Plan three: no plan. I opened my box.",
+      "keyWord": "box",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.92,
+          2.21,
+          7.37
+        ],
+        "to": [
+          0.78,
+          2.26,
+          6.36
+        ],
+        "lookFrom": [
+          0.07,
+          0.8,
+          1.3
+        ],
+        "lookTo": [
+          0.07,
+          0.8,
+          1.3
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.03,
+          2.33,
+          6.72
+        ],
+        "to": [
+          0.87,
+          2.28,
+          6.64
+        ],
+        "lookFrom": [
+          0.07,
+          1.5,
+          0.95
+        ],
+        "lookTo": [
+          0.07,
+          1.5,
+          0.95
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.22
+        },
+        {
+          "at": 0.9,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.07,
+          "z": 1,
+          "rot": 0,
           "pose": "crouch",
           "face": "shock"
         }
       ],
       "props": {
+        "contest": true,
         "redBox": true
       },
       "fx": {
-        "dark": 0.2,
-        "fog": 0.4,
-        "particles": "embers"
+        "particles": "sparks",
+        "fog": 0.2
       },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "pop",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Low push-in: the narrator crouches beside a red box glowing on the ground."
+      "shot": "Snap zoom down on the glowing red birthday box on the ground, the hero crouching over it and Mum behind; orbit to the hero's shocked face.",
+      "beat": "plan"
     },
     {
-      "id": "s3-12",
-      "voice": "Inside was a paintbrush. The bristles were bright red.",
+      "id": "s1-20",
+      "voice": "Inside was a red paintbrush from my grandma.",
+      "keyWord": "brush",
       "type": "story3d",
       "set": "paintTown",
+      "framing": "low",
+      "move": "push",
       "cam": {
+        "move": "push",
         "from": [
-          0.49,
-          1.77,
-          4.49
+          -0.44,
+          0.97,
+          7.28
         ],
         "to": [
-          0.39,
-          1.7,
-          4.51
+          -0.4,
+          1.13,
+          6.68
         ],
         "lookFrom": [
-          0.15,
-          1.35,
-          0.85
+          0,
+          1.85,
+          0.95
         ],
         "lookTo": [
-          0.15,
-          1.35,
-          0.85
+          0,
+          1.85,
+          0.95
         ],
-        "fov": 44
+        "fov": 50
       },
-      "seconds": 2.85,
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.34,
+          2.15,
+          6.33
+        ],
+        "to": [
+          1.2,
+          2.16,
+          5.75
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.95
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.95
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42,
+        "at": 1.4
+      },
+      "seconds": 2.33,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
       "cast": [
         {
-          "look": "kid",
-          "x": 0.15,
-          "z": 0.85,
-          "rot": -8,
-          "pose": "shock",
+          "look": "hero",
+          "x": -0.08,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "touch",
           "face": "shock",
           "hold": "brush"
         }
       ],
       "props": {
-        "redBox": true
+        "redBox": true,
+        "contest": true
       },
       "fx": {
-        "dark": 0.18,
-        "particles": "embers",
-        "fog": 0.35
+        "particles": "sparks",
+        "fog": 0.2
       },
-      "sfx": [
+      "stickers": [
         {
-          "at": 0.2,
-          "name": "ding",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Close-up: the narrator holds up a paintbrush with glowing red bristles, mouth open."
-    },
-    {
-      "id": "s3-13",
-      "voice": "I hid it under my bed.",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.84,
-          1.74,
-          5.14
-        ],
-        "to": [
-          0.48,
-          1.04,
-          4.15
-        ],
-        "lookFrom": [
-          0.6,
-          0.85,
-          -0.8
-        ],
-        "lookTo": [
-          0.6,
-          0.85,
-          -0.8
-        ],
-        "fov": 52
-      },
-      "seconds": 2.02,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.55,
-          "z": 0.25,
-          "rot": -20,
-          "pose": "crouch",
-          "face": "scared",
-          "hold": "brush"
-        }
-      ],
-      "fx": {
-        "dark": 0.2,
-        "fog": 0.42
-      },
-      "shot": "Dark bedroom: the narrator crouches by the bed, trying to shove the glowing brush underneath."
-    },
-    {
-      "id": "s3-14",
-      "voice": "The brush slid out by itself. It drew a red circle.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -0.31,
-          1.55,
-          4.5
-        ],
-        "to": [
-          -1.75,
-          1.39,
-          2.34
-        ],
-        "lookFrom": [
-          -2.5,
-          1.2,
-          -2.3
-        ],
-        "lookTo": [
-          -2.5,
-          1.2,
-          -2.3
-        ],
-        "fov": 48
-      },
-      "seconds": 3.2,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.2,
-          "z": 0.8,
-          "rot": -25,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "props": {
-        "circle": 0.55,
-        "splash": 0.7
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "whoosh",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Push-in on the garden wall: a red ring is being painted across it, glowing brighter."
-    },
-    {
-      "id": "s3-15",
-      "voice": "The red circle opened like a door.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -1.16,
-          1.39,
-          3.12
-        ],
-        "to": [
-          -2.09,
-          1.22,
-          1.54
-        ],
-        "lookFrom": [
-          -2.55,
-          1.15,
-          -2.3
-        ],
-        "lookTo": [
-          -2.55,
-          1.15,
-          -2.3
-        ],
-        "fov": 48
-      },
-      "seconds": 2.14,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.3,
-          "z": 0.85,
-          "rot": -25,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "props": {
-        "circle": 1
-      },
-      "fx": {
-        "flashAt": 0.75,
-        "shake": 5,
-        "particles": "embers"
-      },
-      "sfx": [
-        {
-          "at": 0.75,
-          "name": "boom",
-          "volume": 0.26
-        }
-      ],
-      "shot": "Fast dolly into the red circle as it snaps open into a dark doorway; flash."
-    },
-    {
-      "id": "s3-16",
-      "voice": "A girl stepped out, wearing a red coat.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.13,
-          0.95,
-          4.69
-        ],
-        "to": [
-          -0.78,
-          1.31,
-          3.82
-        ],
-        "lookFrom": [
-          -1.9,
-          1.25,
-          -0.8
-        ],
-        "lookTo": [
-          -1.9,
-          1.25,
-          -0.8
-        ],
-        "fov": 52
-      },
-      "seconds": 2.14,
-      "cast": [
-        {
-          "look": "redcoat",
-          "from": [
-            -2.4,
-            -1.9
-          ],
-          "x": -1.5,
-          "z": 0.45,
-          "pose": "walk"
-        },
-        {
-          "look": "kid",
-          "x": 0.6,
-          "z": 0.9,
-          "rot": -20,
-          "pose": "shock",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "circle": 1
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.4,
-          "name": "whoosh",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Low angle: a girl in a bright red coat walks out of the red circle toward the shocked narrator."
-    },
-    {
-      "id": "s3-17",
-      "voice": "She looked at our grey street and cried.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -0.31,
-          1.75,
-          4.07
-        ],
-        "to": [
-          -0.63,
-          1.65,
-          4.14
-        ],
-        "lookFrom": [
-          -1.2,
-          1.75,
-          0.5
-        ],
-        "lookTo": [
-          -1.2,
-          1.75,
-          0.5
-        ],
-        "fov": 44
-      },
-      "seconds": 2.22,
-      "cast": [
-        {
-          "look": "redcoat",
-          "x": -1.2,
-          "z": 0.5,
-          "rot": 10,
-          "face": "sad"
-        },
-        {
-          "look": "kid",
-          "x": 0.5,
-          "z": 1,
-          "rot": -15,
-          "face": "sad"
-        }
-      ],
-      "props": {
-        "circle": 0.85
-      },
-      "fx": {
-        "fog": 0.4,
-        "particles": "dust"
-      },
-      "shot": "Close-up on the red-coat girl, tears in her eyes, the grey houses behind her."
-    },
-    {
-      "id": "s3-18",
-      "voice": "She said, \u201cDon\u2019t you remember colours?\u201d",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          -1.83,
-          1.66,
-          4.69
-        ],
-        "to": [
-          1.29,
-          1.6,
-          4.17
-        ],
-        "lookFrom": [
-          -0.3,
-          1.6,
-          0.6
-        ],
-        "lookTo": [
-          -0.3,
-          1.6,
-          0.6
-        ],
-        "fov": 50
-      },
-      "seconds": 2.36,
-      "cast": [
-        {
-          "look": "redcoat",
-          "x": -0.95,
-          "z": 0.5,
-          "rot": 20,
-          "pose": "point",
-          "face": "sad"
-        },
-        {
-          "look": "kid",
-          "x": 0.45,
-          "z": 0.75,
-          "rot": -20,
-          "pose": "shock",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "circle": 0.75
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Orbit two-shot: the red-coat girl points at the narrator, who freezes."
-    },
-    {
-      "id": "s3-19",
-      "voice": "Then the Wardens knocked on our front door.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0,
-          1.62,
-          4.55
-        ],
-        "to": [
-          0,
-          1.51,
-          3.35
-        ],
-        "lookFrom": [
-          0,
-          1.45,
-          -3.8
-        ],
-        "lookTo": [
-          0,
-          1.45,
-          -3.8
-        ],
-        "fov": 52
-      },
-      "seconds": 2.02,
-      "cast": [
-        {
-          "look": "guard",
-          "x": 0.42,
-          "z": -3.05,
-          "rot": 176,
-          "pose": "press"
-        },
-        {
-          "look": "guard",
-          "x": 1.5,
-          "z": -3.2,
-          "rot": 172,
-          "pose": "stand"
-        },
-        {
-          "look": "kid",
-          "x": -1.25,
-          "z": 0.2,
-          "rot": 170,
-          "pose": "scared"
-        },
-        {
-          "look": "mum",
-          "x": 1.25,
-          "z": 0.2,
-          "rot": 170,
-          "pose": "scared"
-        }
-      ],
-      "fx": {
-        "fog": 0.35,
-        "shake": 4
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "knock",
-          "volume": 0.34
-        },
-        {
+          "kind": "question",
+          "x": 850,
+          "y": 575,
+          "rot": 8,
           "at": 0.55,
-          "name": "knock",
-          "volume": 0.3
+          "size": 58
         }
       ],
-      "shot": "Low push-in to the front door: two Wardens hammer on it while Mum and the narrator watch from the sides."
+      "shot": "Low push on the hero lifting the glowing red paintbrush from Grandma; snap zoom on the brush and a ??? sticker.",
+      "beat": "plan",
+      "touch": true
     },
     {
-      "id": "s3-20",
-      "voice": "Mum whispered, \u201cHide her. She\u2019s your sister.\u201d",
+      "id": "s1-21",
+      "voice": "The brush jumped out and drew a red circle on the wall.",
+      "keyWord": "circle",
       "type": "story3d",
       "set": "paintTown",
+      "framing": "insert",
+      "move": "push",
       "cam": {
+        "move": "push",
         "from": [
-          0.2,
-          1.7,
-          4.34
+          -0.1,
+          1.88,
+          3.87
         ],
         "to": [
-          -0.12,
-          1.57,
-          4.1
+          -0.55,
+          1.96,
+          2.75
         ],
         "lookFrom": [
-          -0.2,
-          1.7,
-          0.6
+          -2.55,
+          1.35,
+          -2.2
         ],
         "lookTo": [
-          -0.2,
-          1.7,
-          0.6
-        ],
-        "fov": 46
-      },
-      "seconds": 2.49,
-      "cast": [
-        {
-          "look": "mum",
-          "x": -0.6,
-          "z": 0.7,
-          "rot": 12,
-          "pose": "scared",
-          "face": "scared"
-        },
-        {
-          "look": "kid",
-          "x": 0.45,
-          "z": 0.8,
-          "rot": -12,
-          "pose": "scared",
-          "face": "shock"
-        },
-        {
-          "look": "redcoat",
-          "x": -1.85,
-          "z": 0.25,
-          "rot": 15,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "fx": {
-        "fog": 0.4,
-        "shake": 3
-      },
-      "sfx": [
-        {
-          "at": 0.4,
-          "name": "knock",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Tight two-shot: Mum grips the narrator\u2019s shoulder, whispering; the red-coat girl hides behind them."
-    },
-    {
-      "id": "s3-21",
-      "voice": "I said, \u201cI don\u2019t have a sister.\u201d Mum shook her head.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.97,
-          1.78,
-          4.42
-        ],
-        "to": [
-          0.61,
-          1.66,
-          4.49
-        ],
-        "lookFrom": [
-          0.05,
-          1.72,
-          0.85
-        ],
-        "lookTo": [
-          0.05,
-          1.72,
-          0.85
+          -2.55,
+          1.35,
+          -2.2
         ],
         "fov": 44
       },
-      "seconds": 2.98,
-      "cast": [
-        {
-          "look": "kid",
-          "x": 0.15,
-          "z": 0.85,
-          "rot": -8,
-          "pose": "shock",
-          "face": "shock"
-        },
-        {
-          "look": "mum",
-          "x": -0.75,
-          "z": 0.45,
-          "rot": 15,
-          "face": "sad"
-        }
-      ],
-      "fx": {
-        "fog": 0.4
-      },
-      "shot": "Close-up on the narrator; Mum shakes her head slowly behind him."
-    },
-    {
-      "id": "s3-22",
-      "voice": "She said, \u201cYou did. The town took her.\u201d",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.54,
-          1.79,
-          4.6
-        ],
-        "to": [
-          0.25,
-          1.66,
-          4.62
-        ],
-        "lookFrom": [
-          0.1,
-          1.72,
-          0.75
-        ],
-        "lookTo": [
-          0.1,
-          1.72,
-          0.75
-        ],
-        "fov": 42
-      },
-      "seconds": 2.49,
-      "cast": [
-        {
-          "look": "mum",
-          "x": 0.1,
-          "z": 0.75,
-          "rot": -5,
-          "pose": "point",
-          "face": "sad"
-        },
-        {
-          "look": "kid",
-          "x": -0.85,
-          "z": 0.95,
-          "rot": 20,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "fx": {
-        "fog": 0.4,
-        "dark": 0.15
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "boing",
-          "volume": 0.14
-        }
-      ],
-      "shot": "Close-up snap to Mum pointing at the narrator, eyes wet. Twist lands."
-    },
-    {
-      "id": "s3-23",
-      "voice": "The front door shook. The girl grabbed my hand.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.61,
-          0.92,
-          4.84
-        ],
-        "to": [
-          0.25,
-          1.29,
-          4.25
-        ],
-        "lookFrom": [
-          0,
-          1.35,
-          -0.4
-        ],
-        "lookTo": [
-          0,
-          1.35,
-          -0.4
-        ],
-        "fov": 52
-      },
-      "seconds": 2.41,
-      "cast": [
-        {
-          "look": "redcoat",
-          "from": [
-            -1.6,
-            0.4
-          ],
-          "x": -0.15,
-          "z": 0.72,
-          "pose": "walk",
-          "face": "scared"
-        },
-        {
-          "look": "kid",
-          "x": 0.35,
-          "z": 0.9,
-          "rot": -15,
-          "pose": "scared",
-          "face": "scared"
-        },
-        {
-          "look": "mum",
-          "x": 1,
-          "z": 0.6,
-          "rot": 15,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "fx": {
-        "shake": 7,
-        "fog": 0.35,
-        "particles": "dust"
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "knock",
-          "volume": 0.3
-        },
-        {
-          "at": 0.75,
-          "name": "boom",
-          "volume": 0.22
-        }
-      ],
-      "shot": "Low wide shot with camera shake: the red-coat girl grabs the narrator\u2019s arm as the house shakes."
-    },
-    {
-      "id": "s3-24",
-      "voice": "The door opened. Everything red went silent.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0,
-          1.95,
-          6.55
-        ],
-        "to": [
-          0,
-          1.73,
-          5.55
-        ],
-        "lookFrom": [
-          0,
-          1.5,
-          -2.4
-        ],
-        "lookTo": [
-          0,
-          1.5,
-          -2.4
-        ],
-        "fov": 54
-      },
-      "seconds": 2.72,
       "cam2": {
-        "at": 1.5,
+        "move": "whip",
         "from": [
-          -3.6,
-          2.65,
-          3.65
+          -4.2,
+          1.65,
+          2.89
         ],
         "to": [
-          -2.87,
-          2.32,
-          2.87
+          -4.08,
+          1.78,
+          2.5
         ],
         "lookFrom": [
-          0,
+          -2.55,
           1.35,
-          -3.9
+          -2.2
         ],
         "lookTo": [
-          0,
+          -2.55,
           1.35,
-          -3.9
+          -2.2
         ],
-        "fov": 52
+        "fov": 44,
+        "at": 1.4
       },
-      "cast": [
-        {
-          "look": "kid",
-          "x": -1.2,
-          "z": 0.4,
-          "rot": 0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        {
-          "look": "redcoat",
-          "x": -0.15,
-          "z": 0.55,
-          "rot": 0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        {
-          "look": "mum",
-          "x": 0.95,
-          "z": 0.5,
-          "rot": 0,
-          "pose": "scared",
-          "face": "scared"
-        }
-      ],
-      "props": {
-        "houseDoor": 1
-      },
-      "fx": {
-        "dark": 0.35,
-        "flashAt": 0.15,
-        "fog": 0.55,
-        "particles": "dust"
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "boom",
-          "volume": 0.24
-        },
-        {
-          "at": 0.32,
-          "name": "whoosh",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Push-in on the front door swinging open on blinding white light; everyone freezes, colour drains."
-    },
-    {
-      "id": "s3-25",
-      "voice": "Comment PART 2 if you want the rest.",
-      "type": "story3d",
-      "set": "paintTown",
-      "cam": {
-        "from": [
-          0.76,
-          1.73,
-          6.14
-        ],
-        "to": [
-          0.2,
-          1.5,
-          5.14
-        ],
-        "lookFrom": [
-          -0.5,
-          1.5,
-          -1.2
-        ],
-        "lookTo": [
-          -0.5,
-          1.5,
-          -1.2
-        ],
-        "fov": 54
-      },
-      "seconds": 4.2,
-      "cast": [
-        {
-          "look": "redcoat",
-          "x": -1.2,
-          "z": 0.45,
-          "rot": 10,
-          "face": "sad"
-        },
-        {
-          "look": "kid",
-          "x": 0.1,
-          "z": 0.85,
-          "rot": -10,
-          "face": "shock"
-        },
-        {
-          "look": "mum",
-          "x": 1,
-          "z": 0.6,
-          "rot": -12,
-          "pose": "scared"
-        }
-      ],
-      "props": {
-        "circle": 1,
-        "flower": 1
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.4
-      },
+      "seconds": 2.6,
       "sfx": [
         {
           "at": 0.05,
           "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.4,
+          "name": "boing",
+          "volume": 0.2
+        },
+        {
+          "at": 0.9,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1,
+          "z": 0.2,
+          "rot": 24,
+          "pose": "touch",
+          "face": "shock",
+          "hold": "brush"
+        },
+        {
+          "look": "mum",
+          "x": 0.2,
+          "z": 0.9,
+          "rot": 0,
+          "pose": "scared",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "circle": 1,
+        "splash": 0.9,
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "shot": "Insert push on the garden wall as a giant glowing red circle is painted across it, the hero's arm reaching in; whip cut to a wide low angle on the wall.",
+      "beat": "plan",
+      "touch": true
+    },
+    {
+      "id": "s1-22",
+      "voice": "The circle opened like a door. A girl stepped out.",
+      "keyWord": "door",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.48,
+          0.89,
+          5.61
+        ],
+        "to": [
+          0.21,
+          1.1,
+          4.76
+        ],
+        "lookFrom": [
+          -1.6,
+          1.7,
+          -0.8
+        ],
+        "lookTo": [
+          -1.6,
+          1.7,
+          -0.8
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.63,
+          0.86,
+          5.52
+        ],
+        "to": [
+          -1.59,
+          1.02,
+          5.03
+        ],
+        "lookFrom": [
+          -1.2,
+          1.8,
+          -0.6
+        ],
+        "lookTo": [
+          -1.2,
+          1.8,
+          -0.6
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "boom",
+          "volume": 0.22
+        },
+        {
+          "at": 0.5,
+          "name": "whoosh",
+          "volume": 0.18
+        },
+        {
+          "at": 1,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -1.4,
+          "z": -1,
+          "from": [
+            -2.3,
+            -2
+          ],
+          "rot": 5,
+          "pose": "walk",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.33,
+          "z": 0.85,
+          "rot": -15,
+          "pose": "scared",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1.13,
+          "z": 0.72,
+          "rot": -20,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "circle": 0.75,
+        "splash": 1,
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "flashAt": 0.1
+      },
+      "shot": "Low push on the red circle as it opens like a door and the girl in the red coat walks out toward the shocked hero and Mum; second low angle.",
+      "beat": "town",
+      "walk": true
+    },
+    {
+      "id": "s1-23",
+      "voice": "She wore a red coat. She looked just like me.",
+      "keyWord": "coat",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.46,
+          5.18,
+          7.9
+        ],
+        "to": [
+          0.56,
+          4.54,
+          7.54
+        ],
+        "lookFrom": [
+          -0.4,
+          1.9,
+          0.72
+        ],
+        "lookTo": [
+          -0.4,
+          1.9,
+          0.72
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.6,
+          2.36,
+          6.38
+        ],
+        "to": [
+          0.51,
+          2.31,
+          5.89
+        ],
+        "lookFrom": [
+          -0.4,
+          2,
+          0.72
+        ],
+        "lookTo": [
+          -0.4,
+          2,
+          0.72
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.25,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -0.55,
+          "z": 0.72,
+          "rot": 10,
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "circle": 0.4,
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "shot": "High orbit down on the girl in the red coat waving at us; push in on her coat.",
+      "beat": "town"
+    },
+    {
+      "id": "s1-24",
+      "voice": "She looked at our grey town and started to cry.",
+      "keyWord": "cry",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -0.55,
+          2.34,
+          6
+        ],
+        "to": [
+          -0.59,
+          2.34,
+          6.4
+        ],
+        "lookFrom": [
+          0,
+          2.1,
+          0.78
+        ],
+        "lookTo": [
+          0,
+          2.1,
+          0.78
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          1.47,
+          2.3,
+          5.92
+        ],
+        "to": [
+          1.69,
+          2.24,
+          6.69
+        ],
+        "lookFrom": [
+          0,
+          2,
+          0.78
+        ],
+        "lookTo": [
+          0,
+          2,
+          0.78
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.44,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "pose": "stand",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "circle": 0.3,
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "shot": "Tight pull-out on the red-coat girl crying, the hero visible beside her; pull further back to a wider two-shot.",
+      "beat": "town"
+    },
+    {
+      "id": "s1-25",
+      "voice": "She grabbed my hoodie. Do you remember colours?",
+      "keyWord": "colours",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.43,
+          2.35,
+          6.95
+        ],
+        "to": [
+          0.39,
+          2.3,
+          6.36
+        ],
+        "lookFrom": [
+          0,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          0,
+          2,
+          0.82
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.5,
+          2.3,
+          6.06
+        ],
+        "to": [
+          -1.36,
+          2.31,
+          5.58
+        ],
+        "lookFrom": [
+          0,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          0,
+          2,
+          0.82
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42,
+        "at": 1.35
+      },
+      "seconds": 2.33,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": -0.55,
+          "z": 0.82,
+          "rot": 18,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0.9,
+          "z": 0.92,
+          "rot": -18,
+          "pose": "shock",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "circle": 0.2,
+        "contest": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "shot": "Push on the girl grabbing the hero's red hoodie and asking about colours; snap to a side angle on both faces.",
+      "beat": "town",
+      "touch": true
+    },
+    {
+      "id": "s1-26",
+      "voice": "Then the mayor's contest started. The whole town came.",
+      "keyWord": "town",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -5.35,
+          3.54,
+          11.31
+        ],
+        "to": [
+          -1.08,
+          3.22,
+          11.6
+        ],
+        "lookFrom": [
+          0,
+          2.35,
+          -0.7
+        ],
+        "lookTo": [
+          0,
+          2.35,
+          -0.7
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          3.33,
+          2.43,
+          6.65
+        ],
+        "to": [
+          3.19,
+          2.32,
+          6.07
+        ],
+        "lookFrom": [
+          1.7,
+          2.2,
+          0.1
+        ],
+        "lookTo": [
+          1.7,
+          2.2,
+          0.1
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.45,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 0.85,
+          "name": "bell",
+          "volume": 0.16
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "stand",
+          "face": "fear"
+        },
+        {
+          "look": "redcoat",
+          "x": -1.27,
+          "z": 0.72,
+          "rot": 12,
+          "pose": "stand",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": -1.9,
+          "z": 0.7,
+          "rot": 24,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mayor",
+          "x": 1.9,
+          "z": -0.1,
+          "rot": -20,
+          "pose": "point",
+          "face": "happy"
+        },
+        {
+          "look": "baker",
+          "x": 0.63,
+          "z": 0.82,
+          "rot": -8,
+          "pose": "stand",
+          "face": "happy",
+          "hold": "cake"
+        },
+        {
+          "look": "mailman",
+          "x": 1.27,
+          "z": 0.9,
+          "rot": -15,
+          "pose": "wave",
+          "face": "happy",
+          "hold": "bell"
+        },
+        {
+          "look": "grandma",
+          "x": -0.63,
+          "z": 0.35,
+          "rot": 0,
+          "pose": "cheer",
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.2,
+        "splash": 0.6
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Big wide orbit of the whole contest square packed with the roll-call townspeople, the mayor pointing from the stage; push in on the podium.",
+      "beat": "town"
+    },
+    {
+      "id": "s1-27",
+      "voice": "The girl walked right onto the stage in her red coat.",
+      "keyWord": "stage",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.38,
+          0.75,
+          7.68
+        ],
+        "to": [
+          -0.23,
+          0.97,
+          7
+        ],
+        "lookFrom": [
+          1.15,
+          1.9,
+          0.5
+        ],
+        "lookTo": [
+          1.15,
+          1.9,
+          0.5
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.01,
+          1.41,
+          6.74
+        ],
+        "to": [
+          0.22,
+          1.52,
+          6.59
+        ],
+        "lookFrom": [
+          1.05,
+          2,
+          0.7
+        ],
+        "lookTo": [
+          1.05,
+          2,
+          0.7
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.55,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": 0.8,
+          "z": 0.85,
+          "from": [
+            -1.35,
+            0.55
+          ],
+          "rot": -8,
+          "pose": "walk",
+          "face": "sad"
+        },
+        {
+          "look": "mayor",
+          "x": 1.9,
+          "z": 0.1,
+          "rot": -25,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "hero",
+          "x": -0.65,
+          "z": 0.95,
+          "rot": 20,
+          "pose": "stand",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": -1.9,
+          "z": 0.7,
+          "rot": 24,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.15
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Low push as the red-coat girl marches across the square onto the contest stage, the mayor pointing and the hero frozen; low orbit from the other side.",
+      "beat": "town",
+      "walk": true
+    },
+    {
+      "id": "s1-28",
+      "voice": "Everyone gasped. The mayor pointed at her.",
+      "keyWord": "gasp",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.47,
+          5.62,
+          7.97
+        ],
+        "to": [
+          2.31,
+          4.88,
+          7.7
+        ],
+        "lookFrom": [
+          1.28,
+          1.7,
+          0.4
+        ],
+        "lookTo": [
+          1.28,
+          1.7,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          4.17,
+          1.39,
+          6.01
+        ],
+        "to": [
+          4.04,
+          1.5,
+          5.53
+        ],
+        "lookFrom": [
+          2.48,
+          2.1,
+          0.1
+        ],
+        "lookTo": [
+          2.48,
+          2.1,
+          0.1
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.36,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "knock",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "mayor",
+          "x": 1.85,
+          "z": 0.05,
+          "rot": -24,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "redcoat",
+          "x": 1.43,
+          "z": 0.85,
+          "rot": -6,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -1.36,
+          "z": 0.95,
+          "rot": 18,
+          "pose": "stand",
+          "face": "shock"
+        },
+        {
+          "look": "baker",
+          "x": -0.02,
+          "z": 0.68,
+          "rot": 0,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mailman",
+          "x": -1.9,
+          "z": 0.68,
+          "rot": 20,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "grandma",
+          "x": 1.88,
+          "z": 0.82,
+          "rot": -15,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.15
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GASP!",
+          "x": 250,
+          "y": 555,
+          "rot": -7,
+          "at": 0.3,
+          "bg": "#FFFDF7"
+        }
+      ],
+      "shot": "High orbit down on the crowd as everyone gasps and throws their hands up, the red-coat girl in the middle; push on the mayor pointing.",
+      "beat": "town"
+    },
+    {
+      "id": "s1-29",
+      "voice": "Mum grabbed my arm. Hide her. She is your sister.",
+      "keyWord": "sister",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.83,
+          2.51,
+          5.12
+        ],
+        "to": [
+          -1.05,
+          2.4,
+          4.53
+        ],
+        "lookFrom": [
+          -1.78,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          -1.78,
+          2,
+          0.82
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -3.17,
+          2.36,
+          6.4
+        ],
+        "to": [
+          -3.05,
+          2.31,
+          5.91
+        ],
+        "lookFrom": [
+          -1.78,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          -1.78,
+          2,
+          0.82
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": 1.1,
+          "z": 1.45,
+          "rot": 170,
+          "pose": "stand",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -1.58,
+          "z": 0.86,
+          "rot": -12,
+          "pose": "scared",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": -0.13,
+          "z": 0.76,
+          "rot": 18,
+          "pose": "press",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.12
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Over the red-coat girl's shoulder as Mum grabs the hero's arm and whispers; push in on the pair.",
+      "beat": "flip"
+    },
+    {
+      "id": "s1-30",
+      "voice": "I said, No sister. Mum shook her head.",
+      "keyWord": "head",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.79,
+          2.41,
+          6.98
+        ],
+        "to": [
+          1.23,
+          2.3,
+          6.71
+        ],
+        "lookFrom": [
+          0.2,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.2,
+          2,
+          0.85
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.85,
+          2.35,
+          6.28
+        ],
+        "to": [
+          -0.75,
+          2.36,
+          5.79
+        ],
+        "lookFrom": [
+          0.3,
+          2.05,
+          0.85
+        ],
+        "lookTo": [
+          0.3,
+          2.05,
+          0.85
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42,
+        "at": 1.4
+      },
+      "seconds": 2.52,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.35,
+          "z": 0.86,
+          "rot": -6,
+          "pose": "stand",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": -1.1,
+          "z": 0.78,
+          "rot": 20,
+          "pose": "wave",
+          "face": "sad"
+        },
+        {
+          "look": "redcoat",
+          "x": 1.8,
+          "z": 0.66,
+          "rot": -22,
+          "pose": "stand",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "shot": "Orbit round the hero and Mum as she shakes her head, the red-coat girl behind them; snap to the hero's frightened face.",
+      "beat": "flip"
+    },
+    {
+      "id": "s1-31",
+      "voice": "She said, You did. The town took her for wearing red.",
+      "keyWord": "took",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "tight",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.38,
+          2.34,
+          6.16
+        ],
+        "to": [
+          0.36,
+          2.35,
+          5.86
+        ],
+        "lookFrom": [
+          0,
+          2.1,
+          0.72
+        ],
+        "lookTo": [
+          0,
+          2.1,
+          0.72
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          -1.4,
+          2.36,
+          6
+        ],
+        "to": [
+          -1.62,
+          2.29,
+          6.77
+        ],
+        "lookFrom": [
+          0.1,
+          2,
+          0.76
+        ],
+        "lookTo": [
+          0.1,
+          2,
+          0.76
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "bell",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.02,
+          "z": 0.72,
+          "rot": 0,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -1.43,
+          "z": 0.95,
+          "rot": 22,
+          "pose": "stand",
+          "face": "shock"
+        },
+        {
+          "look": "redcoat",
+          "x": 1.47,
+          "z": 0.72,
+          "rot": -22,
+          "pose": "stand",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "SISTER?!",
+          "x": 790,
+          "y": 565,
+          "rot": 8,
+          "at": 0.5,
+          "size": 54
+        }
+      ],
+      "shot": "Tight push on Mum pointing and telling the truth, the hero and the red-coat girl on either side; pull out as the SISTER?! sticker pops.",
+      "beat": "flip"
+    },
+    {
+      "id": "s1-32",
+      "voice": "The girl smiled. I learned their rule. She pointed at me.",
+      "keyWord": "rule",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.01,
+          0.83,
+          7.29
+        ],
+        "to": [
+          0.93,
+          1.05,
+          6.7
+        ],
+        "lookFrom": [
+          0.1,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          0.1,
+          2,
+          0.82
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.04,
+          1.53,
+          6.69
+        ],
+        "to": [
+          1.12,
+          1.58,
+          6.58
+        ],
+        "lookFrom": [
+          0.1,
+          2,
+          0.82
+        ],
+        "lookTo": [
+          0.1,
+          2,
+          0.82
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.6,
+      "sfx": [
+        {
+          "at": 0.06,
+          "name": "whoosh",
+          "volume": 0.15
+        },
+        {
+          "at": 0.58,
+          "name": "pop",
+          "volume": 0.17
+        }
+      ],
+      "cast": [
+        {
+          "look": "redcoat",
+          "x": 0.4,
+          "z": 0.82,
+          "rot": -10,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "shot": "Low push on the red-coat girl smiling and pointing straight at the hero, Mum behind; low orbit round the three.",
+      "beat": "flip",
+      "twist": true
+    },
+    {
+      "id": "s1-33",
+      "voice": "Red hoodie. Red star. Take the house!",
+      "keyWord": "take",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.72,
+          5.52,
+          8.07
+        ],
+        "to": [
+          1.72,
+          4.88,
+          7.8
+        ],
+        "lookFrom": [
+          0.71,
+          1.7,
+          0.6
+        ],
+        "lookTo": [
+          0.71,
+          1.7,
+          0.6
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.99,
+          1.53,
+          6.86
+        ],
+        "to": [
+          1.88,
+          1.58,
+          6.37
+        ],
+        "lookFrom": [
+          0.71,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.71,
+          2,
+          0.85
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.46,
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 0.9,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.38,
+          "rot": 4,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "hero",
+          "x": 0.61,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "redcoat",
+          "x": 1.9,
+          "z": 0.72,
+          "rot": -20,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": -1.9,
+          "z": 0.72,
+          "rot": 22,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "shot": "High orbit down as the Warden turns and points at the hero, the red-coat sister grinning beside him and Mum backing away; push in on the hero.",
+      "beat": "flip",
+      "twist": true
+    },
+    {
+      "id": "s1-end",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "part",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.66,
+          3.5,
+          10.94
+        ],
+        "to": [
+          -1.59,
+          3.07,
+          10.74
+        ],
+        "lookFrom": [
+          0,
+          2.2,
+          -0.6
+        ],
+        "lookTo": [
+          0,
+          2.2,
+          -0.6
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.17,
+          2.46,
+          7.68
+        ],
+        "to": [
+          1.07,
+          2.35,
+          6.99
+        ],
+        "lookFrom": [
+          0.2,
+          2,
+          0.8
+        ],
+        "lookTo": [
+          0.2,
+          2,
+          0.8
+        ],
+        "fov": 52,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "sfx": [
+        {
+          "at": 0.08,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.5,
+          "name": "whoosh",
           "volume": 0.14
         }
       ],
+      "wideSet": true,
+      "wide": true,
       "end": {
         "label": "PART 1",
         "note": "MADE-UP STORY",
         "prompt": "Comment PART 2 if you want the rest"
       },
-      "shot": "End lockup: slow push-in on the frozen family, the red portal still glowing behind them.",
-      "voiceStart": 0.2,
-      "voiceTail": 0.25
+      "voiceStart": 0.22,
+      "voiceTail": 0.3,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.63,
+          "z": 0.95,
+          "rot": 0,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "redcoat",
+          "x": 1.9,
+          "z": 0.72,
+          "rot": -18,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": -1.9,
+          "z": 0.72,
+          "rot": 20,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "guard",
+          "x": -0.63,
+          "z": 0.4,
+          "rot": 0,
+          "pose": "point",
+          "face": "angry"
+        }
+      ],
+      "props": {
+        "contest": true,
+        "circle": 0.15,
+        "splash": 0.8
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "shot": "PART 1 lockup: wide orbit over the contest square with the frozen family, the grinning sister and the Warden pointing at the hero.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          -1.28,
+          2.34,
+          6.86
+        ],
+        "to": [
+          -1.44,
+          2.33,
+          7.65
+        ],
+        "lookFrom": [
+          0,
+          2.1,
+          0.85
+        ],
+        "lookTo": [
+          0,
+          2.1,
+          0.85
+        ],
+        "fov": 50,
+        "at": 2.85
+      }
     }
-  ]
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, red gets your house taken.",
+      "total": 8.5,
+      "curiosity": 10.4,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, red socks cost your house.",
+      "total": 8.3,
+      "curiosity": 8.6,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, red paint takes your house.",
+      "total": 8.3,
+      "curiosity": 8.6,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.5
 }

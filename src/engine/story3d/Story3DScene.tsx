@@ -239,6 +239,53 @@ const Foreground: React.FC<{setName: string; t: number; duration: number}> = ({s
           <rect x={1080 - 54 + dx} y={500} width={64} height={1420} fill={fill} />
           <rect x={1000 - dx} y={0} width={120} height={210} fill={fill} />
         </>
+      ) : setName === 'photoStudio' ? (
+        <>
+          <rect x={-dx} y={0} width={52} height={1920} fill={fill} />
+          <circle cx={70 - dx} cy={260} r={74} fill={fill} />
+          <rect x={1080 - 78 + dx} y={0} width={86} height={1920} fill={fill} />
+          <rect x={1080 - 150 + dx} y={560} width={72} height={52} fill={fill} rx={10} />
+          <circle cx={1080 - 44 + dx} cy={640} r={30} fill="#FFE08A" opacity={0.45 + 0.25 * Math.abs(Math.sin(t * 7.4))} />
+        </>
+      ) : setName === 'nightBus' ? (
+        <>
+          <rect x={0} y={0} width={1080} height={70} fill={fill} />
+          <rect x={-dx} y={0} width={64} height={1920} fill={fill} />
+          <rect x={1080 - 64 + dx} y={0} width={64} height={1920} fill={fill} />
+          {[130, 400, 800, 1010].map((sx, i) => (
+            <g key={i}>
+              <rect x={sx - 8 - dx * 0.4} y={0} width={16} height={150} fill={fill} />
+              <circle cx={sx - dx * 0.4} cy={176} r={34} fill="none" stroke={fill} strokeWidth={12} />
+            </g>
+          ))}
+        </>
+      ) : setName === 'candleDiner' ? (
+        <>
+          <rect x={-dx} y={0} width={76} height={1920} fill={fill} />
+          <rect x={1080 - 60 + dx} y={500} width={76} height={1420} fill={fill} />
+          <rect x={980 - dx} y={0} width={150} height={300} fill={fill} rx={16} />
+          {[300, 540, 780].map((lx, i) => (
+            <g key={i}>
+              <rect x={lx - 4} y={0} width={8} height={120} fill={fill} />
+              <path d={`M ${lx - 70} 190 Q ${lx} 110 ${lx + 70} 190 Z`} fill={fill} />
+            </g>
+          ))}
+        </>
+      ) : setName === 'clockLibrary' ? (
+        <>
+          <rect x={-dx} y={0} width={84} height={1920} fill={fill} />
+          <rect x={1080 - 72 + dx} y={260} width={84} height={1660} fill={fill} />
+          <rect x={970 - dx} y={0} width={150} height={120} fill={fill} />
+          <circle cx={-dx + 26} cy={1400} r={130} fill={fill} />
+        </>
+      ) : setName === 'postOffice' ? (
+        <>
+          <rect x={-dx} y={0} width={72} height={1920} fill={fill} />
+          <rect x={1080 - 72 + dx} y={0} width={72} height={1920} fill={fill} />
+          <rect x={0} y={0} width={1080} height={64} fill={fill} />
+          <rect x={-dx - 20} y={1320} width={230} height={600} fill={fill} rx={18} />
+          <circle cx={1080 - 60 + dx} cy={440} r={38} fill={fill} />
+        </>
       ) : setName === 'elevatorHall' ? (
         <>
           <rect x={-dx} y={0} width={54} height={1920} fill={fill} />
@@ -269,6 +316,89 @@ const Foreground: React.FC<{setName: string; t: number; duration: number}> = ({s
 };
 
 /* ------------------------------------------------------------------ */
+/* Screen-space comic stickers (speed lines, ZZZ, ???, clock, 1 HOUR LATER) */
+/* ------------------------------------------------------------------ */
+
+const Sticker: React.FC<{s: NonNullable<Story3DSceneType['stickers']>[number]; t: number; duration: number}> = ({s, t, duration}) => {
+  const at = s.at ?? 0.12;
+  const until = s.until ?? duration;
+  if (t < at || t > until) return null;
+  const pop = Math.min(1, (t - at) / 0.16);
+  const scale = 0.55 + 0.45 * easeOut(pop);
+  const rot = s.rot ?? 0;
+  const color = s.color ?? '#FFE14D';
+  const bg = s.bg ?? '#FFE14D';
+  const size = s.size ?? 46;
+  const base: React.CSSProperties = {
+    position: 'absolute',
+    left: s.x,
+    top: s.y,
+    transform: `translate(-50%, -50%) rotate(${rot}deg) scale(${scale})`,
+    opacity: Math.min(1, pop * 1.4),
+    fontFamily: theme.fonts.display,
+    fontWeight: 900,
+    whiteSpace: 'nowrap',
+    pointerEvents: 'none',
+    userSelect: 'none',
+  };
+  if (s.kind === 'lines') {
+    return (
+      <svg width={360} height={300} viewBox="-180 -150 360 300" style={{position: 'absolute', left: s.x - 180, top: s.y - 150, opacity: Math.min(1, pop * 1.4), pointerEvents: 'none'}}>
+        {Array.from({length: 9}).map((_, i) => {
+          const a = (-110 + i * 22) * (Math.PI / 180);
+          const r0 = 62 + (i % 3) * 12;
+          const r1 = 142 + (i % 2) * 20;
+          return <line key={i} x1={Math.cos(a) * r0} y1={Math.sin(a) * r0} x2={Math.cos(a) * r1} y2={Math.sin(a) * r1} stroke={color} strokeWidth={12} strokeLinecap="round" />;
+        })}
+      </svg>
+    );
+  }
+  if (s.kind === 'clock') {
+    return (
+      <div style={{...base, width: 108, height: 108, borderRadius: '50%', background: '#FFFDF7', border: '8px solid #081020', boxShadow: '0 8px 0 rgba(2,6,16,0.4)'}}>
+        <svg width={92} height={92} viewBox="-46 -46 92 92" style={{position: 'absolute', left: 0, top: 0}}>
+          <circle r={38} fill="none" stroke="#081020" strokeWidth={6} />
+          <line x1={0} y1={0} x2={0} y2={-26} stroke="#081020" strokeWidth={8} strokeLinecap="round" />
+          <line x1={0} y1={0} x2={20} y2={10} stroke={color} strokeWidth={8} strokeLinecap="round" />
+          <circle r={6} fill="#081020" />
+        </svg>
+        {s.text ? <div style={{position: 'absolute', left: -60, right: -60, top: 112, textAlign: 'center', fontSize: 26, color: '#FFFDF7', WebkitTextStroke: '6px #081020', paintOrder: 'stroke fill', textTransform: 'uppercase'}}>{s.text}</div> : null}
+      </div>
+    );
+  }
+  const bob = s.kind === 'zzz' ? Math.sin(t * 4.2) * 10 : 0;
+  return (
+    <div
+      style={{
+        ...base,
+        top: s.y + bob,
+        padding: s.kind === 'burst' || s.kind === 'hour' ? '10px 22px 12px' : '0 10px 4px',
+        borderRadius: 22,
+        background: s.kind === 'burst' || s.kind === 'hour' ? bg : 'transparent',
+        border: s.kind === 'burst' || s.kind === 'hour' ? '6px solid #081020' : undefined,
+        boxShadow: s.kind === 'burst' || s.kind === 'hour' ? '0 8px 0 rgba(2,6,16,0.45)' : undefined,
+        color: s.kind === 'burst' || s.kind === 'hour' ? '#081020' : color,
+        WebkitTextStroke: s.kind === 'burst' || s.kind === 'hour' ? undefined : '7px #081020',
+        paintOrder: 'stroke fill',
+        fontSize: s.kind === 'hour' ? Math.max(28, size * 0.72) : size,
+        letterSpacing: s.kind === 'hour' ? 2 : 1,
+        textTransform: 'uppercase',
+      }}
+    >
+      {s.kind === 'zzz' ? 'ZZZ' : s.kind === 'question' ? (s.text ?? '???') : s.kind === 'hour' ? (s.text ?? '1 HOUR LATER') : (s.text ?? '')}
+    </div>
+  );
+};
+
+const Stickers: React.FC<{items: NonNullable<Story3DSceneType['stickers']>; t: number; duration: number}> = ({items, t, duration}) => (
+  <div style={{position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none'}}>
+    {items.map((s, i) => (
+      <Sticker key={i} s={s} t={t} duration={duration} />
+    ))}
+  </div>
+);
+
+/* ------------------------------------------------------------------ */
 /* Pure view                                                           */
 /* ------------------------------------------------------------------ */
 
@@ -282,18 +412,28 @@ export const Story3DView: React.FC<{
   const duration = scene.seconds;
   const bg = BG_STYLES[scene.set] ?? BG_STYLES.elevatorHall;
   const fx = scene.fx ?? {};
+  void scene.cam3;
 
   // ---- camera (with optional hard cut to cam2) ----
+  // ---- camera: multi-cut chain (cam -> cam2 -> cam3), each with its own move ----
   let camState: CamState;
+  let sinceCut = t;
+  let activeMove: string | undefined = scene.cam.move;
   {
-    const cam2 = scene.cam2;
-    if (cam2 && t >= cam2.at) {
-      const p = (t - cam2.at) / Math.max(0.05, duration - cam2.at);
-      camState = camAt(cam2 as CamSpec, p, easeOut);
-    } else {
-      const span = cam2 ? Math.min(duration, cam2.at) : duration;
-      camState = camAt(scene.cam, t / Math.max(0.05, span), (v) => (v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2));
+    const cuts: (CamSpec & {at?: number})[] = [scene.cam as CamSpec & {at?: number}];
+    if (scene.cam2) cuts.push(scene.cam2 as CamSpec & {at?: number});
+    if (scene.cam3) cuts.push(scene.cam3 as CamSpec & {at?: number});
+    let active = 0;
+    for (let i = 1; i < cuts.length; i++) {
+      if (t >= (cuts[i].at ?? Infinity)) active = i;
     }
+    const cur = cuts[active];
+    const start = cur.at ?? 0;
+    const end = active + 1 < cuts.length ? (cuts[active + 1].at ?? duration) : duration;
+    const p = (t - start) / Math.max(0.05, end - start);
+    sinceCut = t - start;
+    activeMove = cur.move;
+    camState = camAt(cur, p, (v) => (v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2));
     const shake = fx.shake ?? 0;
     if (shake > 0) {
       camState = {
@@ -460,6 +600,14 @@ export const Story3DView: React.FC<{
           <circle key={`pt${i}`} cx={p.px} cy={p.py} r={p.r} fill={particleKind === 'embers' ? palette.accent : '#DCE6FF'} opacity={p.op} />
         ))}
         <Foreground setName={scene.set} t={t} duration={duration} />
+        {/* whip-cut streak: a fast horizontal blur flash on the first ~0.14 s of a whip cut */}
+        {sinceCut < 0.14 && activeMove === 'whip' ? (
+          <g opacity={(1 - sinceCut / 0.14) * 0.55}>
+            {Array.from({length: 11}).map((_, i) => (
+              <rect key={`wh${i}`} x={0} y={160 + i * 150 + ((i * 47) % 60)} width={VIEW_W} height={10 + (i % 3) * 8} fill="#FFFDF7" opacity={0.5} />
+            ))}
+          </g>
+        ) : null}
         <rect width={VIEW_W} height={VIEW_H} fill="url(#sgVignette)" />
         {danger ? <rect width={VIEW_W} height={VIEW_H} fill="#FF263C" opacity={0.1 + 0.05 * Math.sin(t * 9)} /> : null}
         {dark > 0 ? <rect width={VIEW_W} height={VIEW_H} fill="#02040A" opacity={dark * 0.55} /> : null}
@@ -471,6 +619,7 @@ export const Story3DView: React.FC<{
   return (
     <AbsoluteFill style={{background: bg.bottom, overflow: 'hidden'}}>
       {body}
+      {scene.stickers?.length ? <Stickers items={scene.stickers} t={t} duration={duration} /> : null}
       {scene.hook ? (
         <div
           style={{

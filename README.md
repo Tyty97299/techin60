@@ -8,7 +8,24 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
 > (for example `batch-2026-12-22`) stay untouched as an archive. Every new video is one
 > standalone, made-up **Part 1** story built on a new absurd town rule.
 
-## Latest urgent pass — `batch-2026-12-21-v4` (two remade stories, 86 s, 7 beats)
+## Current batch — `batch-2026-12-24` (5 stories, plain rule + personal choice, 65 s)
+
+Built on the clear winner from 2026-12-21 (`story-elevator-remembers`, 1,285 views / 60 likes / 2 saves): every story is a **plain spoken town rule** (8 words or fewer, first word at 0.05 s, readable with the sound off) plus **one personal choice inside one place**. Release: **`batch-2026-12-24`** on `Tyty97299/techin60`, one video per TikTok slot on 2026-12-24 ET.
+
+| Slot (ET) | # | Slug | Rule | Set |
+| --- | --- | --- | --- | --- |
+| 08:00 | 1 | `story-train-voice` | In this town, the 9:15 takes your voice. | `trainPlatform` |
+| 11:00 | 2 | `story-well-name` | In this town, the well keeps one name. | `wellSquare` |
+| 14:00 | 3 | `story-mirror-spare` | In this town, mirrors swap faces at nine. | `mirrorHall` |
+| 17:00 | 4 | `story-toy-secret` | In this town, old toys keep one secret. | `attic` |
+| 20:00 | 5 | `story-shadow-lie` | In this town, every lie shrinks your shadow. | `shadowHall` |
+
+- **Review fixes in this batch:** zero tight face close-ups (push-ins and orbits instead), 2+ people visible in every body shot, real shoulder + elbow arms with idle motion in every shot, a new composition every 1.5–1.7 s (hard cut at 1.53 s inside every 3.07 s shot), cover-ready first frame, 65.00 s each.
+- **Docs:** [`docs/stories-2026-12-24.md`](docs/stories-2026-12-24.md), [`docs/release-notes-batch-2026-12-24.md`](docs/release-notes-batch-2026-12-24.md), format notes in section 10 of [`docs/in-this-town-format.md`](docs/in-this-town-format.md).
+- **Gate:** `node scripts/check-v6.mjs`; hooks with `node scripts/score-story-hooks.mjs src/episodes/batch-2026-12-24.json`; timing with `node scripts/alloc_v6.py` + `node scripts/finalize_v6.mjs`.
+- **Metrics:** `analytics/metrics.json` and `metrics/metrics.json` carry the real 2026-12-21 numbers and the winner pattern.
+
+## URGENT pass — `batch-2026-12-21-v4` (two remade stories, 86 s, 7 beats)
 
 URGENT remake of the two 2026-12-21 stories that had not posted yet: `story-forbidden-red` (17:00 ET slot, posts 17:36 ET) and `story-bell-chooses` (20:15 ET slot, posts 20:48 ET). `story-door-future` was live and is not touched. Release: **`batch-2026-12-21-v4`** on `Tyty97299/techin60`.
 
@@ -44,7 +61,7 @@ URGENT remake of the two 2026-12-21 stories that had not posted yet: `story-forb
   accent colour, current word in the ink pill, font 48–54 px, always inside the safe zone.
 - **Original stories:** every story is made up for @tylian.dev and is not copied from another creator.
 
-## Current batch — `batch-2026-12-23` (5 standalone Part 1 stories, v4 shots, 2026-12-23)
+## Previous batch — `batch-2026-12-23` (5 standalone Part 1 stories, v4 shots, 2026-12-23)
 
 | Slot (ET) | # | Slug | Absurd rule | New set | Accent | Release assets |
 | --- | --- | --- | --- | --- | --- | --- |

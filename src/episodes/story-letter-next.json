@@ -1,0 +1,2496 @@
+{
+  "slug": "story-letter-next",
+  "title": "In This Town, Letters Arrive Before You Write",
+  "topic": "town post office / letter from Mia / the red postbox",
+  "niche": "in-this-town",
+  "storyNumber": 5,
+  "rule": "Letters arrive one week before you write them.",
+  "accent": "#FF4D4D",
+  "accent2": "#FFD23F",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-23T20:00:00-05:00",
+  "captionLine": "A letter from next week just arrived. Do you open it?",
+  "hashtags": [
+    "#inthistown",
+    "#postofficestory",
+    "#lettertale",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#timeloop",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, letters arrive before you write.",
+    "In this town, letters come from next week.",
+    "In this town, never open tomorrow's mail."
+  ],
+  "shotSummary": "25 shots in a warm red-and-mustard post office: a red envelope dated tomorrow, a letter from Mia who vanished three years ago, the humming postbox, a reply from the old parcel dock, Mia waiting there, and a thousand letters pouring out in the hero's handwriting.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this town, letters arrive before you write.",
+      "keyWord": "arrive",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.86,
+          2.94,
+          8.03
+        ],
+        "to": [
+          -1.69,
+          2.73,
+          8.5
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.31,
+          1.95,
+          6.99
+        ],
+        "to": [
+          0.19,
+          1.89,
+          6.2
+        ],
+        "lookFrom": [
+          -0.55,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -0.55,
+          1.95,
+          0.9
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.8,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.49,
+          "z": 0.95,
+          "rot": 8,
+          "face": "blank",
+          "pose": "touch",
+          "hold": "letter"
+        },
+        {
+          "look": "clerk",
+          "x": 1.49,
+          "z": -3.9,
+          "rot": 0,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "reply": false
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "LETTERS ARRIVE BEFORE YOU WRITE"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.5,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit across the whole post office: pigeonhole wall full of letters, red postbox, globe lamps, parcel stacks and the clerk waving behind the counter; cut to a medium push on the hero."
+    },
+    {
+      "id": "s5-02",
+      "voice": "Every morning, I sort the mail before school.",
+      "keyWord": "mail",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.77,
+          1.96,
+          6.75
+        ],
+        "to": [
+          -0.59,
+          1.9,
+          5.77
+        ],
+        "lookFrom": [
+          0.37,
+          1.9,
+          0.3
+        ],
+        "lookTo": [
+          0.37,
+          1.9,
+          0.3
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.05,
+          1.9,
+          5.74
+        ],
+        "to": [
+          1.52,
+          1.96,
+          5.73
+        ],
+        "lookFrom": [
+          0.37,
+          1.9,
+          0.3
+        ],
+        "lookTo": [
+          0.37,
+          1.9,
+          0.3
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.61,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.53,
+          "z": 0.9,
+          "rot": 10,
+          "face": "happy",
+          "pose": "touch",
+          "hold": "letter"
+        },
+        {
+          "look": "clerk",
+          "x": 1.02,
+          "z": 0.4,
+          "rot": -18,
+          "face": "happy",
+          "pose": "point"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Medium two-shot: the hero holds a cream envelope while a clerk points to the sorting wall; orbit around the pair."
+    },
+    {
+      "id": "s5-03",
+      "voice": "One red envelope had tomorrow's date on it.",
+      "keyWord": "tomorrow",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.8,
+          5.72
+        ],
+        "to": [
+          0.73,
+          1.86,
+          5.04
+        ],
+        "lookFrom": [
+          -0.3,
+          1.8,
+          0.92
+        ],
+        "lookTo": [
+          -0.3,
+          1.8,
+          0.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.8,
+          2.04,
+          6.16
+        ],
+        "to": [
+          -1.64,
+          2.04,
+          5.58
+        ],
+        "lookFrom": [
+          -0.3,
+          2.1,
+          0.92
+        ],
+        "lookTo": [
+          -0.3,
+          2.1,
+          0.92
+        ],
+        "fov": 40,
+        "at": 1.45
+      },
+      "seconds": 2.61,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.3,
+          "z": 0.92,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Snap zoom on a red-sealed envelope in the hero's hands, its date glowing; push in on her shocked face."
+    },
+    {
+      "id": "s5-04",
+      "voice": "The handwriting was my sister Mia's.",
+      "keyWord": "handwriting",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.61,
+          2.1,
+          6.09
+        ],
+        "to": [
+          0.7,
+          2.04,
+          6.58
+        ],
+        "lookFrom": [
+          -0.3,
+          2.12,
+          0.92
+        ],
+        "lookTo": [
+          -0.3,
+          2.12,
+          0.92
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.72,
+          1.8,
+          5.87
+        ],
+        "to": [
+          -1.5,
+          1.86,
+          5.1
+        ],
+        "lookFrom": [
+          -0.3,
+          1.8,
+          0.92
+        ],
+        "lookTo": [
+          -0.3,
+          1.8,
+          0.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.31,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.3,
+          "z": 0.92,
+          "rot": 8,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Tight pull-out on the hero's frightened face; snap to a low look at the handwriting on the envelope."
+    },
+    {
+      "id": "s5-05",
+      "voice": "Mia disappeared three winters ago.",
+      "keyWord": "disappeared",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.08,
+          0.79,
+          6.79
+        ],
+        "to": [
+          0.83,
+          0.99,
+          5.93
+        ],
+        "lookFrom": [
+          -0.67,
+          1.9,
+          0.7
+        ],
+        "lookTo": [
+          -0.67,
+          1.9,
+          0.7
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.3,
+          1.99,
+          5.78
+        ],
+        "to": [
+          -1.11,
+          1.99,
+          5.11
+        ],
+        "lookFrom": [
+          0.23,
+          2.05,
+          0.45
+        ],
+        "lookTo": [
+          0.23,
+          2.05,
+          0.45
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.67,
+          "z": 0.8,
+          "rot": 8,
+          "face": "sad",
+          "pose": "press",
+          "hold": "letter"
+        },
+        {
+          "look": "mum",
+          "x": 0.88,
+          "z": 0.45,
+          "rot": -14,
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle up at the hero clutching the red envelope; push in on Mum's sad face beside her."
+    },
+    {
+      "id": "s5-06",
+      "voice": "Why was she writing to me from next week?",
+      "keyWord": "week",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -4.65,
+          1.95,
+          5.95
+        ],
+        "to": [
+          -4.23,
+          1.89,
+          5.27
+        ],
+        "lookFrom": [
+          -1.5,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -1.5,
+          1.95,
+          0.9
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0,
+          2.04,
+          6.16
+        ],
+        "to": [
+          -0.16,
+          2.04,
+          5.58
+        ],
+        "lookFrom": [
+          -1.5,
+          2.1,
+          0.92
+        ],
+        "lookTo": [
+          -1.5,
+          2.1,
+          0.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.31,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 1.45,
+          "rot": -26,
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.9,
+          "rot": 10,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over Mum's shoulder at the hero staring at the red envelope; snap to the hero's worried face."
+    },
+    {
+      "id": "s5-07",
+      "voice": "The letter said, 'Don't go to the river bridge.'",
+      "keyWord": "river",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.53,
+          1.75,
+          6.19
+        ],
+        "to": [
+          -1.37,
+          1.88,
+          5.3
+        ],
+        "lookFrom": [
+          -0.6,
+          1.75,
+          0.92
+        ],
+        "lookTo": [
+          -0.6,
+          1.75,
+          0.92
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.3,
+          1.89,
+          6.37
+        ],
+        "to": [
+          -1.37,
+          1.95,
+          6.28
+        ],
+        "lookFrom": [
+          -0.2,
+          1.95,
+          0.75
+        ],
+        "lookTo": [
+          -0.2,
+          1.95,
+          0.75
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.72,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.6,
+          "z": 0.92,
+          "rot": 8,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "letter"
+        },
+        {
+          "look": "mum",
+          "x": 0.95,
+          "z": 0.4,
+          "rot": -16,
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Push-in on the open red envelope and glowing writing; orbit around the hero and Mum."
+    },
+    {
+      "id": "s5-08",
+      "voice": "I ran to Mum. Her face went white.",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.75,
+          1.89,
+          6.27
+        ],
+        "to": [
+          0.9,
+          1.95,
+          6.08
+        ],
+        "lookFrom": [
+          -0.25,
+          1.95,
+          0.65
+        ],
+        "lookTo": [
+          -0.25,
+          1.95,
+          0.65
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          1.56,
+          1.99,
+          5.77
+        ],
+        "to": [
+          1.32,
+          1.99,
+          5.11
+        ],
+        "lookFrom": [
+          -0.3,
+          2.05,
+          0.65
+        ],
+        "lookTo": [
+          -0.3,
+          2.05,
+          0.65
+        ],
+        "fov": 42,
+        "at": 1.4
+      },
+      "seconds": 2.44,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.55,
+          "z": 0.55,
+          "rot": 18,
+          "face": "shock"
+        },
+        {
+          "look": "girl",
+          "from": [
+            2.85,
+            1.1
+          ],
+          "x": 1,
+          "z": 0.9,
+          "rot": -68,
+          "pose": "run",
+          "face": "fear",
+          "hold": "letter"
+        }
+      ],
+      "props": {},
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.55,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Orbit around the hero running up to Mum with the letter; whip cut to a close push on Mum's face draining of colour."
+    },
+    {
+      "id": "s5-09",
+      "voice": "Mum said, 'Burn it. We don't read those.'",
+      "keyWord": "Burn",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -2.49,
+          0.76,
+          6.57
+        ],
+        "to": [
+          -2.24,
+          0.96,
+          5.81
+        ],
+        "lookFrom": [
+          -0.53,
+          2.08,
+          0.55
+        ],
+        "lookTo": [
+          -0.53,
+          2.08,
+          0.55
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.55,
+          1.99,
+          6.23
+        ],
+        "to": [
+          1.36,
+          1.99,
+          5.56
+        ],
+        "lookFrom": [
+          0.02,
+          2.05,
+          0.9
+        ],
+        "lookTo": [
+          0.02,
+          2.05,
+          0.9
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.44,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.53,
+          "z": 0.55,
+          "rot": 14,
+          "face": "angry",
+          "pose": "point"
+        },
+        {
+          "look": "girl",
+          "x": 1.02,
+          "z": 0.9,
+          "rot": -10,
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle up at Mum pointing at the letter; push in on the hero pulling it away."
+    },
+    {
+      "id": "s5-10",
+      "voice": "But I kept the letter under my pillow.",
+      "keyWord": "pillow",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          2.05,
+          1.95,
+          5.9
+        ],
+        "to": [
+          1.63,
+          1.89,
+          5.22
+        ],
+        "lookFrom": [
+          -1.1,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          -1.1,
+          1.95,
+          0.85
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -3.33,
+          1.89,
+          6.32
+        ],
+        "to": [
+          0.22,
+          1.95,
+          6.09
+        ],
+        "lookFrom": [
+          -1.1,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          -1.1,
+          1.95,
+          0.8
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.31,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.65,
+          "z": 1.45,
+          "rot": -26,
+          "face": "angry"
+        },
+        {
+          "look": "girl",
+          "x": -1.1,
+          "z": 0.85,
+          "rot": 6,
+          "face": "sly",
+          "pose": "press",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Over Mum's shoulder at the hero hiding the red letter against her chest; orbit around the two of them."
+    },
+    {
+      "id": "s5-11",
+      "voice": "Next morning, a second letter was waiting.",
+      "keyWord": "waiting",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.93,
+          1.99,
+          5.41
+        ],
+        "to": [
+          -2.18,
+          2.05,
+          4.03
+        ],
+        "lookFrom": [
+          -3,
+          2.05,
+          -0.65
+        ],
+        "lookTo": [
+          -3,
+          2.05,
+          -0.65
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -2.42,
+          1.95,
+          6.41
+        ],
+        "to": [
+          -2.28,
+          1.89,
+          5.62
+        ],
+        "lookFrom": [
+          -1.35,
+          1.95,
+          0.35
+        ],
+        "lookTo": [
+          -1.35,
+          1.95,
+          0.35
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.47,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.35,
+          "z": 0.35,
+          "rot": 28,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.45,
+          "z": 0.55,
+          "rot": -12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "reply": true,
+        "hum": 0.2
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        },
+        {
+          "at": 0.55,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the red postbox as a fresh envelope pushes out of its slot and glows; cut to a push on the hero staring at it."
+    },
+    {
+      "id": "s5-12",
+      "voice": "It said, 'I'm sorry I missed your birthday.'",
+      "keyWord": "birthday",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.95,
+          1.89,
+          6.17
+        ],
+        "to": [
+          -1.7,
+          1.95,
+          5.98
+        ],
+        "lookFrom": [
+          -0.55,
+          1.95,
+          0.55
+        ],
+        "lookTo": [
+          -0.55,
+          1.95,
+          0.55
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -2.87,
+          2.01,
+          5.83
+        ],
+        "to": [
+          -2.65,
+          2.01,
+          5.16
+        ],
+        "lookFrom": [
+          -1.15,
+          1.95,
+          0.55
+        ],
+        "lookTo": [
+          -1.15,
+          1.95,
+          0.55
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.05,
+          "z": 0.75,
+          "rot": 22,
+          "face": "sad",
+          "pose": "touch",
+          "hold": "letter"
+        },
+        {
+          "look": "mum",
+          "x": 0.5,
+          "z": 0.45,
+          "rot": -14,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "reply": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around the hero reading the second letter beside Mum; push in on the hero's face."
+    },
+    {
+      "id": "s5-13",
+      "voice": "My birthday is next week.",
+      "keyWord": "week",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "tight",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.42,
+          2.04,
+          6.04
+        ],
+        "to": [
+          0.27,
+          2.1,
+          5.46
+        ],
+        "lookFrom": [
+          -0.9,
+          2.1,
+          0.75
+        ],
+        "lookTo": [
+          -0.9,
+          2.1,
+          0.75
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          -2.1,
+          1.8,
+          5.55
+        ],
+        "to": [
+          -2.27,
+          1.86,
+          6.23
+        ],
+        "lookFrom": [
+          -0.9,
+          1.8,
+          0.75
+        ],
+        "lookTo": [
+          -0.9,
+          1.8,
+          0.75
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.31,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.9,
+          "z": 0.75,
+          "rot": 14,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Snap zoom on the hero's shocked face as she realises the date; pull out to the letter shaking in her hands."
+    },
+    {
+      "id": "s5-14",
+      "voice": "I wrote back. 'Mia, where are you?'",
+      "keyWord": "wrote",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.01,
+          1.8,
+          6.13
+        ],
+        "to": [
+          0.83,
+          1.86,
+          5.25
+        ],
+        "lookFrom": [
+          -0.1,
+          1.8,
+          0.9
+        ],
+        "lookTo": [
+          -0.1,
+          1.8,
+          0.9
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.33,
+          1.89,
+          6.37
+        ],
+        "to": [
+          1.22,
+          1.95,
+          6.14
+        ],
+        "lookFrom": [
+          -0.1,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          -0.1,
+          1.95,
+          0.85
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.12,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.1,
+          "z": 0.88,
+          "rot": 8,
+          "face": "sad",
+          "pose": "write",
+          "hold": "letter"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 0.55,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Push-in on the hero writing on a cream letter in her hand, the pen moving; orbit around her determined face."
+    },
+    {
+      "id": "s5-15",
+      "voice": "The postbox swallowed my letter. It hummed.",
+      "keyWord": "hummed",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.01,
+          0.76,
+          4.53
+        ],
+        "to": [
+          -1.25,
+          0.97,
+          3.77
+        ],
+        "lookFrom": [
+          -2.9,
+          2,
+          -1.3
+        ],
+        "lookTo": [
+          -2.9,
+          2,
+          -1.3
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -3.93,
+          1.99,
+          4.63
+        ],
+        "to": [
+          -3.74,
+          1.99,
+          3.96
+        ],
+        "lookFrom": [
+          -2.4,
+          2.05,
+          -0.7
+        ],
+        "lookTo": [
+          -2.4,
+          2.05,
+          -0.7
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.88,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": -0.25,
+          "rot": 34,
+          "face": "sad",
+          "pose": "press",
+          "hold": "letter"
+        }
+      ],
+      "props": {
+        "hum": 1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 0.55,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Low angle on the red postbox shuddering as the hero pushes her letter into the slot; push in on the glowing slot."
+    },
+    {
+      "id": "s5-16",
+      "voice": "Ten minutes later, a reply fell out.",
+      "keyWord": "reply",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.9,
+          5.05,
+          5.05
+        ],
+        "to": [
+          -1.48,
+          4.41,
+          4.73
+        ],
+        "lookFrom": [
+          -2.7,
+          1.6,
+          -1
+        ],
+        "lookTo": [
+          -2.7,
+          1.6,
+          -1
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.94,
+          1.99,
+          5.44
+        ],
+        "to": [
+          -2.14,
+          2.05,
+          4.05
+        ],
+        "lookFrom": [
+          -2.8,
+          2.05,
+          -0.65
+        ],
+        "lookTo": [
+          -2.8,
+          2.05,
+          -0.65
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.53,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": -0.2,
+          "rot": 34,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "reply": true,
+        "hum": 0.5
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "pop",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit looking down on the postbox and the hero as a reply flutters out of the slot; snap zoom on the glowing envelope."
+    },
+    {
+      "id": "s5-17",
+      "voice": "It said, 'I'm at the old parcel dock.'",
+      "keyWord": "dock",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.33,
+          1.8,
+          4.69
+        ],
+        "to": [
+          -0.45,
+          1.86,
+          4.1
+        ],
+        "lookFrom": [
+          -1.4,
+          1.8,
+          -0.35
+        ],
+        "lookTo": [
+          -1.4,
+          1.8,
+          -0.35
+        ],
+        "fov": 40
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          -2.69,
+          2.04,
+          4.84
+        ],
+        "to": [
+          -2.82,
+          1.98,
+          5.33
+        ],
+        "lookFrom": [
+          -1.4,
+          2.1,
+          -0.35
+        ],
+        "lookTo": [
+          -1.4,
+          2.1,
+          -0.35
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.47,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.4,
+          "z": -0.35,
+          "rot": 20,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "letter"
+        }
+      ],
+      "props": {
+        "reply": false,
+        "hum": 0.3
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Push-in on the glowing reply in the hero's shaking hand; pull out on her terrified face as she reads it."
+    },
+    {
+      "id": "s5-18",
+      "voice": "I ran to the back. Mia was sitting there.",
+      "keyWord": "sitting",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          3.72,
+          2,
+          3
+        ],
+        "to": [
+          3.32,
+          1.95,
+          2.31
+        ],
+        "lookFrom": [
+          0.55,
+          1.65,
+          -2.5
+        ],
+        "lookTo": [
+          0.55,
+          1.65,
+          -2.5
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.08,
+          1.93,
+          4
+        ],
+        "to": [
+          1.89,
+          1.99,
+          3.78
+        ],
+        "lookFrom": [
+          0.5,
+          1.75,
+          -1.8
+        ],
+        "lookTo": [
+          0.5,
+          1.75,
+          -1.8
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.55,
+          "z": 1.25,
+          "rot": -30,
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "from": [
+            -0.2,
+            0.9
+          ],
+          "x": 0.3,
+          "z": -1.55,
+          "rot": -14,
+          "pose": "run",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.85,
+          "z": -2.85,
+          "rot": -6,
+          "pose": "sit",
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Over Mum's shoulder: the hero runs to the back wall where Mia sits waiting under the pigeonholes; orbit around the two sisters."
+    },
+    {
+      "id": "s5-19",
+      "voice": "I hugged her. She was cold and soaking wet.",
+      "keyWord": "cold",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.87,
+          3.52
+        ],
+        "to": [
+          1.75,
+          1.93,
+          3.33
+        ],
+        "lookFrom": [
+          0.6,
+          1.75,
+          -2.1
+        ],
+        "lookTo": [
+          0.6,
+          1.75,
+          -2.1
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.62,
+          1.86,
+          2.29
+        ],
+        "to": [
+          -0.46,
+          1.86,
+          1.72
+        ],
+        "lookFrom": [
+          0.85,
+          1.8,
+          -2.85
+        ],
+        "lookTo": [
+          0.85,
+          1.8,
+          -2.85
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.74,
+      "cast": [
+        {
+          "look": "girl",
+          "x": 0.45,
+          "z": -1.9,
+          "rot": 4,
+          "face": "sad",
+          "pose": "press"
+        },
+        {
+          "look": "mia",
+          "x": 0.85,
+          "z": -2.85,
+          "rot": -8,
+          "pose": "sit",
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around the hero hugging Mia on the floor by the pigeonholes; push in on Mia's cold, sad face."
+    },
+    {
+      "id": "s5-20",
+      "voice": "She whispered, 'You shouldn't have written back.'",
+      "keyWord": "written",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "tight",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.96,
+          1.83,
+          2.38
+        ],
+        "to": [
+          1.84,
+          1.95,
+          1.8
+        ],
+        "lookFrom": [
+          0.85,
+          1.95,
+          -2.85
+        ],
+        "lookTo": [
+          0.85,
+          1.95,
+          -2.85
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          -0.84,
+          1.9,
+          3.29
+        ],
+        "to": [
+          -0.97,
+          1.84,
+          3.78
+        ],
+        "lookFrom": [
+          0.45,
+          1.9,
+          -1.9
+        ],
+        "lookTo": [
+          0.45,
+          1.9,
+          -1.9
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.53,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.85,
+          "z": -2.85,
+          "rot": -8,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "girl",
+          "x": 0.45,
+          "z": -1.9,
+          "rot": 4,
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Snap zoom on Mia's sly face as she whispers; pull out on the hero pulling back."
+    },
+    {
+      "id": "s5-21",
+      "voice": "Behind her, the red postbox started to shake.",
+      "keyWord": "shake",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -4.86,
+          0.77,
+          4.72
+        ],
+        "to": [
+          -4.61,
+          0.98,
+          3.96
+        ],
+        "lookFrom": [
+          -2.9,
+          2,
+          -1.3
+        ],
+        "lookTo": [
+          -2.9,
+          2,
+          -1.3
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.8,
+          1.92,
+          3.13
+        ],
+        "to": [
+          2.58,
+          1.92,
+          2.57
+        ],
+        "lookFrom": [
+          0.65,
+          1.8,
+          -2.2
+        ],
+        "lookTo": [
+          0.65,
+          1.8,
+          -2.2
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.66,
+      "cast": [
+        {
+          "look": "mia",
+          "x": -0.12,
+          "z": -1.6,
+          "rot": 12,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "girl",
+          "x": -1.67,
+          "z": -1.1,
+          "rot": 16,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 1,
+        "burst": 0.3
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 5
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "boom",
+          "volume": 0.18
+        },
+        {
+          "at": 0.45,
+          "name": "knock",
+          "volume": 0.24
+        }
+      ],
+      "shot": "Low angle on the red postbox rattling on its bolts as letters start to spill; whip cut to a two-shot of the sisters."
+    },
+    {
+      "id": "s5-22",
+      "voice": "A thousand letters poured out. All in my handwriting.",
+      "keyWord": "letters",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          3.73,
+          2.89,
+          8.07
+        ],
+        "to": [
+          0.27,
+          2.68,
+          8.32
+        ],
+        "lookFrom": [
+          -0.4,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          -0.4,
+          1.9,
+          -1.2
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.99,
+          1.88,
+          5.49
+        ],
+        "to": [
+          -2.21,
+          2,
+          3.9
+        ],
+        "lookFrom": [
+          -2.9,
+          2,
+          -1
+        ],
+        "lookTo": [
+          -2.9,
+          2,
+          -1
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 0,
+          "rot": 14,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": -0.58,
+          "z": -0.9,
+          "rot": -10,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.58,
+          "z": 0.6,
+          "rot": -18,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 1.75,
+          "z": -3.9,
+          "rot": 0,
+          "face": "shock",
+          "pose": "shock"
+        }
+      ],
+      "props": {
+        "hum": 1,
+        "burst": 1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.85,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the whole post office as hundreds of glowing letters burst out of the red postbox; snap zoom on the fountain of letters."
+    },
+    {
+      "id": "s5-23",
+      "voice": "Mia smiled. 'Now they know where you are.'",
+      "keyWord": "know",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -4.32,
+          1.95,
+          5.3
+        ],
+        "to": [
+          -3.9,
+          1.89,
+          4.62
+        ],
+        "lookFrom": [
+          -1.17,
+          1.95,
+          0.25
+        ],
+        "lookTo": [
+          -1.17,
+          1.95,
+          0.25
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.83,
+          2.04,
+          5.79
+        ],
+        "to": [
+          0.67,
+          2.04,
+          5.21
+        ],
+        "lookFrom": [
+          -0.67,
+          2.1,
+          0.55
+        ],
+        "lookTo": [
+          -0.67,
+          2.1,
+          0.55
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.73,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.38,
+          "z": 0.95,
+          "rot": -18,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "girl",
+          "x": -1.17,
+          "z": 0.25,
+          "rot": 18,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "burst": 0.8,
+        "hum": 0.6
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over Mia's shoulder at the hero as letters whirl around them; snap zoom on Mia's sly smile.",
+      "twist": true
+    },
+    {
+      "id": "s5-24",
+      "voice": "The last letter said, 'You're next.'",
+      "keyWord": "next",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.51,
+          0.77,
+          6.27
+        ],
+        "to": [
+          0.23,
+          0.97,
+          5.42
+        ],
+        "lookFrom": [
+          -1.45,
+          2,
+          0.25
+        ],
+        "lookTo": [
+          -1.45,
+          2,
+          0.25
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -6.4,
+          2.9,
+          7.88
+        ],
+        "to": [
+          -6.12,
+          2.57,
+          7.13
+        ],
+        "lookFrom": [
+          -3.2,
+          1.95,
+          -0.9
+        ],
+        "lookTo": [
+          -3.2,
+          1.95,
+          -0.9
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.5533,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.45,
+          "z": 0.25,
+          "rot": 14,
+          "face": "fear",
+          "pose": "scared",
+          "hold": "letter"
+        },
+        {
+          "look": "mia",
+          "x": 0.1,
+          "z": 0.9,
+          "rot": -18,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 1.65,
+          "z": 0.55,
+          "rot": -18,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "burst": 1,
+        "hum": 0.8
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.26,
+        "shake": 4,
+        "flashAt": 0.7
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.18
+        },
+        {
+          "at": 0.55,
+          "name": "knock",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low angle on the hero holding a glowing letter as it reads \"You're next\"; whip cut to a wide shot of the post office full of flying letters.",
+      "twist": true
+    },
+    {
+      "id": "s5-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "postOffice",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.5,
+          2.95,
+          8.94
+        ],
+        "to": [
+          -2.03,
+          2.73,
+          8.43
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -1.1
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -1.1
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.63,
+          2.18,
+          9.68
+        ],
+        "to": [
+          2.17,
+          2.01,
+          9.18
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.5
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 0.25,
+          "rot": 14,
+          "face": "fear",
+          "pose": "scared",
+          "hold": "letter"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.9,
+          "rot": -18,
+          "pose": "sit",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 1.75,
+          "z": 0.55,
+          "rot": -18,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "burst": 0.8,
+        "hum": 0.5
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "wideSet": true,
+      "shot": "End lockup: orbit wide over the post office full of flying letters; cut to a push on the hero, Mia and Mum.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          1.16,
+          2.13,
+          8.77
+        ],
+        "to": [
+          1.25,
+          2.01,
+          9.36
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.5
+        ],
+        "fov": 52,
+        "at": 2.9
+      },
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, letters arrive before you write.",
+      "total": 8.6,
+      "curiosity": 10.4,
+      "stake": 5.9,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, letters come from next week.",
+      "total": 7.2,
+      "curiosity": 8.6,
+      "stake": 1.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never open tomorrow's mail.",
+      "total": 5.8,
+      "curiosity": 5.4,
+      "stake": 1,
+      "clarity": 8,
+      "contrast": 7.5,
+      "tension": 6.9,
+      "words": 7,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6
+}

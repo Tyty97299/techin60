@@ -11,6 +11,7 @@ capped at 3.2 s per shot; if every shot is capped the cap rises to 3.6 s).
 Usage: python3 scripts/alloc_story.py
 """
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -19,8 +20,8 @@ EP = ROOT / "src" / "episodes"
 TARGET = 65.0
 END_MIN = 4.2
 MIN_SHOT = 1.75
-CAP = 3.2
-CAP_HARD = 3.6
+CAP = 2.95
+CAP_HARD = 3.04
 
 batch = json.loads((EP / "batch.json").read_text())
 slugs = [e["slug"] for e in batch["episodes"]]
@@ -95,7 +96,7 @@ for slug in slugs:
     secs[target_i] = round(secs[target_i] + diff, 2)
     # The engine converts every scene with round(seconds * 30). Nudge the last body
     # shot by a few frames so the composition is exactly 1950 frames = 65.00 s.
-    fr = [round(v * 30) for v in secs] + [round(end_sec * 30)]
+    fr = [int(math.floor(v * 30 + 0.5)) for v in secs] + [int(math.floor(end_sec * 30 + 0.5))]
     diff_frames = 1950 - sum(fr)
     if diff_frames:
         secs[-1] = round(secs[-1] + diff_frames / 30.0, 4)
@@ -103,7 +104,7 @@ for slug in slugs:
     for s, sec in zip(body, secs):
         s["seconds"] = sec
     total = sum(s["seconds"] for s in ep["scenes"])
-    frames = sum(round(s["seconds"] * 30) for s in ep["scenes"])
+    frames = sum(int(math.floor(s["seconds"] * 30 + 0.5)) for s in ep["scenes"])
     ep_p.write_text(json.dumps(ep, indent=2) + "\n")
     mins = min(s["seconds"] - need[s["id"]] for s in body)
     lens = [s["seconds"] for s in ep["scenes"]]

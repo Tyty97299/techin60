@@ -133,6 +133,27 @@ import storyWishAudio from './generated/story-wish-costs.audio.json';
 import storyWish from './story-wish-costs.json';
 import storyCallAudio from './generated/story-last-call.audio.json';
 import storyCall from './story-last-call.json';
+import storyPhotoAudio from './generated/story-photo-face.audio.json';
+import storyPhoto from './story-photo-face.json';
+import storyBusAudio from './generated/story-night-bus.audio.json';
+import storyBus from './story-night-bus.json';
+import storyDinerAudio from './generated/story-candle-diner.audio.json';
+import storyDiner from './story-candle-diner.json';
+import storyLibraryAudio from './generated/story-clock-library.audio.json';
+import storyLibrary from './story-clock-library.json';
+import storyLetterAudio from './generated/story-letter-next.audio.json';
+import storyLetter from './story-letter-next.json';
+// "In this town..." storytime niche — batch-2026-12-24 (5 stories, plain rule + personal choice, 65 s)
+import storyTrainV6Audio from './generated/story-train-voice.audio.json';
+import storyTrainV6 from './story-train-voice.json';
+import storyWellV6Audio from './generated/story-well-name.audio.json';
+import storyWellV6 from './story-well-name.json';
+import storyMirrorV6Audio from './generated/story-mirror-spare.audio.json';
+import storyMirrorV6 from './story-mirror-spare.json';
+import storyToyV6Audio from './generated/story-toy-secret.audio.json';
+import storyToyV6 from './story-toy-secret.json';
+import storyLiesV6Audio from './generated/story-shadow-lie.audio.json';
+import storyLiesV6 from './story-shadow-lie.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -216,6 +237,18 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-last-train': entry(storyTrain, storyTrainAudio),
   'story-wish-costs': entry(storyWish, storyWishAudio),
   'story-last-call': entry(storyCall, storyCallAudio),
+  // "In this town..." storytime niche — batch-2026-12-23 (5 stories, v4 shots)
+  'story-photo-face': entry(storyPhoto, storyPhotoAudio),
+  'story-night-bus': entry(storyBus, storyBusAudio),
+  'story-candle-diner': entry(storyDiner, storyDinerAudio),
+  'story-clock-library': entry(storyLibrary, storyLibraryAudio),
+  'story-letter-next': entry(storyLetter, storyLetterAudio),
+  // "In this town..." storytime niche — batch-2026-12-24 (5 stories, plain rule + personal choice, 65 s)
+  'story-train-voice': entry(storyTrainV6, storyTrainV6Audio),
+  'story-well-name': entry(storyWellV6, storyWellV6Audio),
+  'story-mirror-spare': entry(storyMirrorV6, storyMirrorV6Audio),
+  'story-toy-secret': entry(storyToyV6, storyToyV6Audio),
+  'story-shadow-lie': entry(storyLiesV6, storyLiesV6Audio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {Captions} from './components/Captions';
+import {ViralCaptions} from './components/ViralCaptions';
 import {LookLayer} from './components/LookLayer';
 import {PopCaptions} from './components/PopCaptions';
 import {PunchWords} from './components/PunchWords';
@@ -57,7 +58,7 @@ export const SceneRouter: React.FC<{
   palette: Palette;
   audio: SceneAudio | undefined;
   stripAssets: string[];
-  captionStyle?: 'lowerThird' | 'pop' | 'none';
+  captionStyle?: 'lowerThird' | 'pop' | 'none' | 'viral';
 }> = ({scene, palette, audio, stripAssets, captionStyle = 'lowerThird'}) => {
   let visual: React.ReactNode = null;
   switch (scene.type) {
@@ -115,6 +116,10 @@ export const SceneRouter: React.FC<{
         {scene.punchWords?.length ? <PunchWords words={scene.punchWords} accent={palette.accent} /> : null}
         {captionStyle === 'pop' ? (
           <PopCaptions scene={scene} audio={audio} accent={palette.accent} />
+        ) : captionStyle === 'viral' ? (
+          scene.type === 'story3d' && (scene as Story3DSceneType).end ? null : (
+            <ViralCaptions scene={scene} audio={audio} accent={palette.accent} />
+          )
         ) : captionStyle === 'none' ? null : scene.type === 'story3d' && (scene as Story3DSceneType).end ? null : (
           // Story PART 1 lockup already shows the comment prompt in big type: no duplicate caption.
           <Captions scene={scene} audio={audio} accent={palette.accent} />

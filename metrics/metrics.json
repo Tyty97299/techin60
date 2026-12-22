@@ -1,39 +1,291 @@
 {
-  "source": "TikTok @tylian.dev via Zernio, account 6b24597852be72d711755661, synced 2026-12-20",
-  "date": "2026-12-20",
+  "source": "TikTok @tylian.dev via Zernio (account 6b24597852be72d711755661) pulls + Tylian's 2026-12-22 report for the 2026-12-21 slots",
+  "date": "2026-12-21",
   "account": "6b24597852be72d711755661",
-  "notes": "Zernio pull on 2026-12-20. 2026-12-18 had 514 views and 8 likes over 8 posts. 2026-12-19 had 11 posts with 2 views total, 0 likes and 0 comments; the two viewed posts had average watch time 32.1 s and 17.2 s. Every post since 2026-12-18 17:00 ET shows 0 views. The account may be under a platform restriction, so hooks and first frames matter more than volume now. The per-episode rows below come from the earlier 2026-12-19 10:49 UTC pull and can lag these daily totals.",
+  "notes": "2026-12-21 results from Tylian: story-elevator-remembers 1,285 views / 60 likes / 2 saves (clear winner), story-door-future 185 views / 9 likes, story-last-call 107 views / 3 likes, story-bell-chooses (v4 remake) 75 views / 3 likes / 2.6% completion rate, and the old Tech in 60 video at 08:00 had 7 views. Winner pattern: a plain spoken rule plus a personal choice inside one place. Batch 2026-12-24 copies that pattern for all five stories. Earlier rows (2026-12-18..20) come from earlier Zernio pulls and can lag those daily totals.",
   "restriction": {
     "possible": true,
     "note": "The account may be under a platform restriction. Every post since 2026-12-18 17:00 ET shows 0 views. Hooks and first frames matter more than volume now. Do not increase output to fix it; cap is 5 videos per day."
   },
   "daily": [
-    {"date": "2026-12-18", "posts": 8, "views": 514, "likes": 8, "comments": null, "note": "8 posts, 514 views, 8 likes."},
-    {"date": "2026-12-19", "posts": 11, "views": 2, "likes": 0, "comments": 0, "note": "11 posts, 2 views total, 0 likes, 0 comments. Both viewed posts had average watch time 32.1 s and 17.2 s."},
-    {"date": "2026-12-20", "posts": null, "views": 0, "likes": null, "comments": null, "note": "Every post since 2026-12-18 17:00 ET shows 0 views."}
+    {
+      "date": "2026-12-18",
+      "posts": 8,
+      "views": 514,
+      "likes": 8,
+      "comments": null,
+      "note": "8 posts, 514 views, 8 likes."
+    },
+    {
+      "date": "2026-12-19",
+      "posts": 11,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "note": "11 posts, 2 views total, 0 likes, 0 comments. Both viewed posts had average watch time 32.1 s and 17.2 s."
+    },
+    {
+      "date": "2026-12-20",
+      "posts": null,
+      "views": 0,
+      "likes": null,
+      "comments": null,
+      "note": "Every post since 2026-12-18 17:00 ET shows 0 views."
+    },
+    {
+      "date": "2026-12-21",
+      "posts": 5,
+      "views": 1659,
+      "likes": 75,
+      "comments": null,
+      "saves": 2,
+      "note": "elevator-remembers 1,285 views / 60 likes / 2 saves; door-future 185 / 9; last-call 107 / 3; bell-chooses 75 / 3 (2.6% completion); old tech video 08:00 7 views. Likes total 75; saves total only counts the reported 2."
+    }
   ],
   "retention": {
     "avgWatchSecMin": 17.2,
     "avgWatchSecMax": 32.1,
     "viewedPosts": [
-      {"date": "2026-12-19", "avgWatchSec": 32.1},
-      {"date": "2026-12-19", "avgWatchSec": 17.2}
+      {
+        "date": "2026-12-19",
+        "avgWatchSec": 32.1
+      },
+      {
+        "date": "2026-12-19",
+        "avgWatchSec": 17.2
+      }
     ],
     "note": "Only two posts had watch time in this pull (both from 2026-12-19): 32.1 s and 17.2 s. Per-video watch time for the other posts was not in this pull, so watchPct is left empty (not zero)."
   },
   "followers": 0,
   "followsGained": 1,
   "episodes": [
-    {"slug": "exag-cheap-charger", "date": "2026-12-18", "publishAt": "08:00", "views": 87, "likes": 1, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "exag-nuclear-earbuds", "date": "2026-12-18", "publishAt": "09:30", "views": 88, "likes": 1, "comments": 0, "shares": 0, "saves": 0, "follows": 1, "durationSec": 65},
-    {"slug": "exag-lightning-phone", "date": "2026-12-18", "publishAt": "11:00", "views": 115, "likes": 3, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "exag-combine-lawn", "date": "2026-12-18", "publishAt": "12:30", "views": 89, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "exag-liquid-nitrogen-soda", "date": "2026-12-18", "publishAt": "14:00", "views": 85, "likes": 1, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "exag-hurricane-hands", "date": "2026-12-18", "publishAt": "15:30", "views": 36, "likes": 1, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "whatif-internet-day", "date": "2026-12-19", "publishAt": "17:00", "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "whatif-no-battery-phone", "date": "2026-12-19", "publishAt": "18:30", "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "whatif-computers-never-existed", "date": "2026-12-19", "publishAt": "20:00", "views": 1, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "explainer-wifi-radio", "date": "2026-12-19", "publishAt": "21:30", "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65},
-    {"slug": "explainer-touchscreen", "date": "2026-12-19", "publishAt": "23:00", "views": 0, "likes": 0, "comments": 0, "shares": 0, "saves": 0, "follows": 0, "durationSec": 65}
-  ]
+    {
+      "slug": "exag-cheap-charger",
+      "date": "2026-12-18",
+      "publishAt": "08:00",
+      "views": 87,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "exag-nuclear-earbuds",
+      "date": "2026-12-18",
+      "publishAt": "09:30",
+      "views": 88,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 1,
+      "durationSec": 65
+    },
+    {
+      "slug": "exag-lightning-phone",
+      "date": "2026-12-18",
+      "publishAt": "11:00",
+      "views": 115,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "exag-combine-lawn",
+      "date": "2026-12-18",
+      "publishAt": "12:30",
+      "views": 89,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "exag-liquid-nitrogen-soda",
+      "date": "2026-12-18",
+      "publishAt": "14:00",
+      "views": 85,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "exag-hurricane-hands",
+      "date": "2026-12-18",
+      "publishAt": "15:30",
+      "views": 36,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "whatif-internet-day",
+      "date": "2026-12-19",
+      "publishAt": "17:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "whatif-no-battery-phone",
+      "date": "2026-12-19",
+      "publishAt": "18:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "whatif-computers-never-existed",
+      "date": "2026-12-19",
+      "publishAt": "20:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "explainer-wifi-radio",
+      "date": "2026-12-19",
+      "publishAt": "21:30",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "explainer-touchscreen",
+      "date": "2026-12-19",
+      "publishAt": "23:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "durationSec": 65
+    },
+    {
+      "slug": "old-tech-video-0800",
+      "date": "2026-12-21",
+      "publishAt": "08:00",
+      "views": 7,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null,
+      "durationSec": null,
+      "note": "Old Tech in 60 video at 08:00 ET; slug not in this report."
+    },
+    {
+      "slug": "story-elevator-remembers",
+      "date": "2026-12-21",
+      "publishAt": "",
+      "views": 1285,
+      "likes": 60,
+      "comments": null,
+      "shares": null,
+      "saves": 2,
+      "follows": null,
+      "durationSec": 65,
+      "note": "Clear winner: plain rule + one personal choice inside one place."
+    },
+    {
+      "slug": "story-door-future",
+      "date": "2026-12-21",
+      "publishAt": "14:24",
+      "views": 185,
+      "likes": 9,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null,
+      "durationSec": 65,
+      "note": "Already live at 14:24 ET; not touched by the v4 remake."
+    },
+    {
+      "slug": "story-last-call",
+      "date": "2026-12-21",
+      "publishAt": "",
+      "views": 107,
+      "likes": 3,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null,
+      "durationSec": 65,
+      "note": ""
+    },
+    {
+      "slug": "story-bell-chooses",
+      "date": "2026-12-21",
+      "publishAt": "20:48",
+      "views": 75,
+      "likes": 3,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows": null,
+      "durationSec": 86,
+      "completionRatePct": 2.6,
+      "note": "v4 remake (86 s, 7 beats); completion rate 2.6%."
+    }
+  ],
+  "learning": {
+    "date": "2026-12-21",
+    "winner": "story-elevator-remembers",
+    "pattern": "Plain spoken town rule + one personal choice inside one place (the elevator choice).",
+    "evidence": {
+      "story-elevator-remembers": {
+        "views": 1285,
+        "likes": 60,
+        "saves": 2
+      },
+      "story-door-future": {
+        "views": 185,
+        "likes": 9
+      },
+      "story-last-call": {
+        "views": 107,
+        "likes": 3
+      },
+      "story-bell-chooses": {
+        "views": 75,
+        "likes": 3,
+        "completionRatePct": 2.6
+      },
+      "old-tech-video-0800": {
+        "views": 7
+      }
+    },
+    "decision": "All five stories in batch-2026-12-24 use a plain 8-word-or-shorter spoken rule plus a personal choice in one place, with a cover-ready first frame."
+  }
 }

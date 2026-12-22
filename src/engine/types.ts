@@ -320,7 +320,8 @@ export type EndCardScene = SceneBase & {
 
 /** (i) "In this town..." 3D story scene: blocky 3D characters in a lit set, moving 3D camera. */
 export type StoryVec3 = [number, number, number];
-export type StoryCamSpec = {from: StoryVec3; to: StoryVec3; lookFrom: StoryVec3; lookTo: StoryVec3; fov?: number};
+export type StoryCamMove = 'push' | 'pull' | 'orbit' | 'snap' | 'whip';
+export type StoryCamSpec = {from: StoryVec3; to: StoryVec3; lookFrom: StoryVec3; lookTo: StoryVec3; fov?: number; move?: StoryCamMove; fovFrom?: number; fovTo?: number};
 export type StoryLook =
   | 'hero'
   | 'leo'
@@ -336,10 +337,34 @@ export type StoryLook =
   | 'mover'
   | 'redcoat'
   | 'pale'
-  | 'june';
-export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer' | 'sit';
+  | 'june'
+  | 'photographer'
+  | 'driver'
+  | 'waitress'
+  | 'librarian'
+  | 'baker'
+  | 'mailman'
+  | 'grandma'
+  | 'mayor'
+  | 'teacher'
+  | 'teddy';
+export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer' | 'sit' | 'touch' | 'write';
 export type StoryFace = 'happy' | 'shock' | 'fear' | 'scared' | 'sly' | 'blank' | 'sad' | 'angry';
-export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'rope' | 'ticket' | 'coin' | 'none';
+export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'rope' | 'ticket' | 'coin' | 'letter' | 'book' | 'camera' | 'trophy' | 'bell' | 'bucket' | 'cake' | 'strawberry' | 'coat' | 'none';
+export type StorySticker = {
+  kind?: 'tag' | 'burst' | 'zzz' | 'question' | 'clock' | 'lines' | 'hour';
+  text?: string;
+  /** Screen position in 1080x1920 pixels. */
+  x: number;
+  y: number;
+  rot?: number;
+  size?: number;
+  color?: string;
+  bg?: string;
+  /** Local seconds when the sticker pops in / out (defaults: 0.12 / scene end). */
+  at?: number;
+  until?: number;
+};
 export type StoryCastDef = {
   look: StoryLook;
   x: number;
@@ -365,7 +390,13 @@ export type StorySetName =
   | 'bellTower'
   | 'mirrorHall'
   | 'trainPlatform'
-  | 'wellSquare';
+  | 'wellSquare'
+  | 'photoStudio'
+  | 'nightBus'
+  | 'candleDiner'
+  | 'clockLibrary'
+  | 'postOffice';
+export type StoryFraming = 'wide' | 'two' | 'ots' | 'low' | 'high' | 'insert' | 'tight';
 export type StoryFx = {
   fog?: number;
   particles?: 'dust' | 'embers' | 'snow' | 'sparks';
@@ -380,6 +411,15 @@ export type Story3DScene = SceneBase & {
   cam: StoryCamSpec;
   /** Optional hard cut to a second camera move at `at` seconds. */
   cam2?: StoryCamSpec & {at: number};
+  /** Optional third camera set-up (used on the 4.2 s end lockup). */
+  cam3?: StoryCamSpec & {at: number};
+  /** Shot variety tags (checked by scripts/check-story-shots.mjs). */
+  framing?: StoryFraming;
+  move?: StoryCamMove;
+  walk?: boolean;
+  touch?: boolean;
+  wideSet?: boolean;
+  twist?: boolean;
   cast?: StoryCastDef[];
   props?: Record<string, number | string | boolean>;
   fx?: StoryFx;
@@ -387,6 +427,8 @@ export type Story3DScene = SceneBase & {
   hook?: {big: string; small?: string};
   /** End-of-part lockup: PART 1, made-up story, comment prompt. */
   end?: {label?: string; note?: string; prompt?: string};
+  /** Small comic stickers drawn in screen space (speed lines, ZZZ, ???, clock, 1 HOUR LATER). */
+  stickers?: StorySticker[];
 };
 
 export type Scene =
@@ -418,7 +460,7 @@ export type EpisodeScript = {
   /** Content lane: exaggerated myth-busting, tech what-if, or explainer. */
   category?: 'exaggerated' | 'whatIf' | 'explainer';
   /** Caption style: clean lower-third (default), big word-by-word pop captions, or none. */
-  captionStyle?: 'lowerThird' | 'pop' | 'none';
+  captionStyle?: 'lowerThird' | 'pop' | 'none' | 'viral';
   /** Hook style label for the batch list (e.g. "shock claim", "question", "POV"). */
   hookStyle?: string;
   /** Canonical hook formula id from docs/hooks.md (e.g. "bold-claim", "pov", "question"). */

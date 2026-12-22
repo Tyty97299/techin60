@@ -1,0 +1,2448 @@
+{
+  "slug": "story-mirror-spare",
+  "title": "In This Town, Mirrors Swap Faces at Nine",
+  "topic": "mirror hall / face swap at nine / the spare face",
+  "niche": "in-this-town",
+  "storyNumber": 3,
+  "rule": "In this town, mirrors swap faces at nine.",
+  "names": [
+    "June",
+    "Mum",
+    "Mr. Glass"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#8FB4FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-24T14:00:00-05:00",
+  "captionLine": "At nine every night two faces swap. Whose face would you give back? PART 1. Made-up story. Comment PART 2 if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#mirrorstory",
+    "#facestory",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#twistending",
+    "#mirrorhall"
+  ],
+  "altHooks": [
+    "In this town, mirrors swap faces at nine.",
+    "In this town, mirrors trade faces at nine.",
+    "In this town, never look at a mirror at nine."
+  ],
+  "shotSummary": "21 shots in the dark Mirror Hall: Mum covers every mirror, June comes back with a stranger's face, Mr. Glass offers a hand mirror, Mum ends up with June's face, and the reflection shows the real June trapped in the glass.",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "voice": "In this town, mirrors swap faces at nine.",
+      "keyWord": "nine",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "june",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.65
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit across the whole Mirror Hall: the huge glowing mirror behind the hero, June, Mum, Mr. Glass and Mia under the sign MIRRORS SWAP AT NINE.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, MIRRORS SWAP FACES AT NINE."
+      }
+    },
+    {
+      "id": "s3-02",
+      "voice": "Every night at 9:09, two faces trade places.",
+      "keyWord": "trade",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.55
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "9:09",
+          "x": 760,
+          "y": 330,
+          "size": 58,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot push-in: the hero points at a small clock reading 9:09 while June and Mum stand close."
+    },
+    {
+      "id": "s3-03",
+      "voice": "Mum covered every mirror with a grey cloth.",
+      "keyWord": "cloth",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "june",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "cloth": 1,
+        "glassGlow": 0.05
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mum pulls a grey cloth over the big mirror; the hero, June and Mia watch."
+    },
+    {
+      "id": "s3-04",
+      "voice": "She said her face swapped once and stayed gone.",
+      "keyWord": "stayed",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "cloth": 1,
+        "glassGlow": 0
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Two-shot: Mum touches her own face and looks away; the hero and June stare in shock."
+    },
+    {
+      "id": "s3-05",
+      "voice": "Last night, June got up to use the bathroom.",
+      "keyWord": "bathroom",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "blank",
+          "from": [
+            2.4,
+            1.68
+          ]
+        },
+        {
+          "look": "mum",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.35,
+        "cloth": 1
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit of the dark hall as June walks in past the covered mirror; the hero and Mum sit up in front."
+    },
+    {
+      "id": "s3-06",
+      "voice": "At 9:00, she screamed. A stranger looked back.",
+      "keyWord": "screamed",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.85
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks",
+        "flashAt": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "boom",
+          "volume": 0.18
+        },
+        {
+          "at": 0.4,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle as a flash lights up the hall: June screams in front of the uncovered mirror while the hero and Mia rush in."
+    },
+    {
+      "id": "s3-07",
+      "voice": "The stranger smiled at me from June's face.",
+      "keyWord": "smiled",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "???",
+          "x": 230,
+          "y": 380,
+          "rot": -8,
+          "size": 84,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Push-in two-shot: June’s face wears a sly smile that is not hers; the hero backs up, Mum behind her."
+    },
+    {
+      "id": "s3-08",
+      "voice": "Mr. Glass held out a small silver mirror.",
+      "keyWord": "silver",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle on Mr. Glass holding a small glowing hand mirror up to the hero; June watches with a sly smile."
+    },
+    {
+      "id": "s3-09",
+      "voice": "'Pick one face to swap back,' he said.",
+      "keyWord": "swap",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mr. Glass points from the hand mirror to the hero, Mum standing beside them."
+    },
+    {
+      "id": "s3-10",
+      "voice": "Inside the glass, I saw Mum's old face.",
+      "keyWord": "old",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.69
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.6
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.75,
+        "handprints": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Snap zoom on the hand mirror in the hero’s hands: a younger face glows inside; Mum and Mr. Glass stand behind."
+    },
+    {
+      "id": "s3-11",
+      "voice": "I touched the glass. It was warm like skin.",
+      "keyWord": "warm",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          5.86
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.8,
+        "handprints": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit down on the hero pressing her hand to the glowing hand mirror; June and Mr. Glass look on."
+    },
+    {
+      "id": "s3-12",
+      "voice": "June's face came back. She smiled at me.",
+      "keyWord": "back",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot: June waves happily with her own face back; the hero and Mum smile with relief."
+    },
+    {
+      "id": "s3-13",
+      "voice": "Then Mum walked in with June’s old face.",
+      "keyWord": "Mum",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.65
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GASP!",
+          "x": 600,
+          "y": 330,
+          "rot": 5,
+          "size": 60,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Whip cut to Mum walking in wearing June’s young face; June and the hero gasp."
+    },
+    {
+      "id": "s3-14",
+      "voice": "June now had Mum's face. She looked old.",
+      "keyWord": "old",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle: June and Mum stand side by side with each other’s faces; the hero stares from between them."
+    },
+    {
+      "id": "s3-15",
+      "voice": "'A swap needs a spare face,' Mr. Glass said.",
+      "keyWord": "spare",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two-shot: Mr. Glass shrugs with a sly smile; the hero and June turn toward him."
+    },
+    {
+      "id": "s3-16",
+      "voice": "He pointed at me. 'Yours is the spare.'",
+      "keyWord": "spare",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.75
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "High orbit down on Mr. Glass pointing straight at the hero; Mum and June step away from her."
+    },
+    {
+      "id": "s3-17",
+      "voice": "I held the mirror up. 'Give Mum her face back.'",
+      "keyWord": "face",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.8
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot push-in: the hero holds the hand mirror up toward Mr. Glass, Mum reaching for her."
+    },
+    {
+      "id": "s3-18",
+      "voice": "The mirror went black. Then it showed my face.",
+      "keyWord": "black",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.69
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.6
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.25
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Snap zoom on the hand mirror going black, then lighting up with the hero’s own face; June and Mr. Glass behind her."
+    },
+    {
+      "id": "s3-19",
+      "voice": "Mr. Glass smiled. 'You are not the sister.'",
+      "keyWord": "sister",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.8
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low angle on Mr. Glass smiling with his hands out; the hero and June freeze in shock.",
+      "twist": true
+    },
+    {
+      "id": "s3-20",
+      "voice": "The mirror showed the real June trapped inside.",
+      "keyWord": "trapped",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "ots",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 1,
+        "handprints": true,
+        "crack": true
+      },
+      "fx": {
+        "fog": 0.52,
+        "particles": "embers",
+        "shake": 0.5,
+        "flashAt": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "INSIDE?!",
+          "x": 520,
+          "y": 330,
+          "rot": -5,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Whip cut to the big mirror cracking and glowing: June's real face appears behind the glass while the whole cast turns to stare.",
+      "twist": true
+    },
+    {
+      "id": "s3-21",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "mirrorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: orbit wide across the Mirror Hall with the cracked glowing mirror, Mr. Glass waving and the family frozen.",
+      "props": {
+        "signText": "MIRRORS SWAP AT NINE",
+        "glassGlow": 0.95,
+        "handprints": true,
+        "crack": true
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ]
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, mirrors swap faces at nine.",
+      "total": 8.2,
+      "curiosity": 6.8,
+      "stake": 8.3,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, mirrors trade faces at nine.",
+      "total": 6.3,
+      "curiosity": 3.7,
+      "stake": 8.3,
+      "clarity": 7.5,
+      "contrast": 5.1,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 0.3
+    },
+    {
+      "hook": "In this town, never look at a mirror at nine.",
+      "total": 6.7,
+      "curiosity": 5.2,
+      "stake": 4.7,
+      "clarity": 7.3,
+      "contrast": 7.5,
+      "tension": 8.6,
+      "words": 10,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.2
+}

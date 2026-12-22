@@ -1,0 +1,2535 @@
+{
+  "slug": "story-shadow-lie",
+  "title": "In This Town, Shadows Pay for Every Lie",
+  "topic": "Shadow Hall / broken trophy / the boy with no shadow",
+  "niche": "in-this-town",
+  "storyNumber": 5,
+  "rule": "In this town, every lie shrinks your shadow.",
+  "names": [
+    "Sam",
+    "Mum",
+    "Mrs. Cole",
+    "Leo",
+    "Mr. Shade"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#A98BFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-24T20:00:00-05:00",
+  "captionLine": "Every lie shrinks your shadow. Would you tell the truth to get it back? PART 1. Made-up story. Comment PART 2 if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#shadowstory",
+    "#liarstory",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#twistending",
+    "#schoolsecret"
+  ],
+  "altHooks": [
+    "In this town, every lie shrinks your shadow.",
+    "In this town, shadows pay for every lie.",
+    "In this town, never tell a lie after dark."
+  ],
+  "shotSummary": "21 shots in the violet Shadow Hall: Sam loses a hand off his shadow for one lie, the hero's shadow runs off the school wall, Mr. Shade asks for one truth, the shadow returns and points at Leo, who has no shadow at all.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this town, every lie shrinks your shadow.",
+      "keyWord": "shadow",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "teacher",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.6
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit across the whole Shadow Hall: rows of hanging shadows on silver hooks behind the hero, Sam, Mum, Mrs. Cole and Leo under the sign LIES SHRINK SHADOWS.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, EVERY LIE SHRINKS YOUR SHADOW."
+      }
+    },
+    {
+      "id": "s5-02",
+      "voice": "Tell one lie and your shadow loses an inch.",
+      "keyWord": "inch",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.5,
+        "smallShadow": false
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "1 INCH",
+          "x": 760,
+          "y": 330,
+          "rot": 6,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot push-in: the hero holds her fingers one inch apart; Mum and Sam look at their own shadows."
+    },
+    {
+      "id": "s5-03",
+      "voice": "My little brother Sam told one lie. Look.",
+      "keyWord": "lie",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.55
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle on Sam looking down as the hero points at him; Mum stands behind them."
+    },
+    {
+      "id": "s5-04",
+      "voice": "His shadow was missing a hand that night.",
+      "keyWord": "hand",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "people",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "smallShadow": true,
+        "highlight": 0.9
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GASP!",
+          "x": 600,
+          "y": 330,
+          "rot": 5,
+          "size": 60,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "High orbit down on the family as a small glowing shadow on the wall waves one hand and has no other; Sam, the hero and Mum gasp."
+    },
+    {
+      "id": "s5-05",
+      "voice": "Mum said, 'Say sorry, Sam. It grows back.'",
+      "keyWord": "sorry",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "smallShadow": true,
+        "highlight": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot: Mum points at Sam and tells him to say sorry; the hero watches from the side."
+    },
+    {
+      "id": "s5-06",
+      "voice": "Sam said sorry. His shadow stayed small.",
+      "keyWord": "small",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "smallShadow": true,
+        "highlight": 0.8
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Sam looks up at the wall where his shadow is still missing a hand; the hero and Mum follow his eyes."
+    },
+    {
+      "id": "s5-07",
+      "voice": "So who was telling the bigger lie?",
+      "keyWord": "lie",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat1",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.8,
+          1.55,
+          4
+        ],
+        "to": [
+          0.3,
+          1.4,
+          3.3
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          1
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.42,
+          3.5
+        ],
+        "to": [
+          0.8,
+          1.62,
+          4.4
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "???",
+          "x": 230,
+          "y": 380,
+          "rot": -8,
+          "size": 84,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Snap zoom on the hero looking down at her own hands; Sam and Mum stare at her."
+    },
+    {
+      "id": "s5-08",
+      "voice": "At school, Mrs. Cole held up a broken trophy.",
+      "keyWord": "trophy",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "look": "kid",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Wide orbit of the Shadow Hall as Mrs. Cole holds a broken trophy high; the hero, Leo, Sam and Mum stand in a line."
+    },
+    {
+      "id": "s5-09",
+      "voice": "'Who broke it?' she asked. Nobody spoke.",
+      "keyWord": "Nobody",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "angry"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.45
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot push-in: Mrs. Cole points at the class; the hero and Leo stand silent."
+    },
+    {
+      "id": "s5-10",
+      "voice": "My shadow slid off the wall and ran.",
+      "keyWord": "ran",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "teacher",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.7,
+        "dimOthers": 0.35
+      },
+      "fx": {
+        "fog": 0.46,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "High orbit down on the hero as a dark shadow darts off the wall behind her; Mrs. Cole and Sam gasp while Leo smirks."
+    },
+    {
+      "id": "s5-11",
+      "voice": "I ran to the Shadow Hall with Leo.",
+      "keyWord": "Leo",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "blank",
+          "from": [
+            0.9,
+            1.81
+          ]
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "fear",
+          "from": [
+            -2.9,
+            1.68
+          ]
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.55
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Wide orbit of the Shadow Hall as the hero runs in from the left and Leo from the right; Mr. Shade waits by the pedestal with Sam."
+    },
+    {
+      "id": "s5-12",
+      "voice": "Every person in town had a shadow on the wall.",
+      "keyWord": "wall",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.6,
+        "waveAll": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle across the hall: rows of silver hooks with waving shadows on the wall; the hero, Leo, Mr. Shade and Sam look up at them."
+    },
+    {
+      "id": "s5-13",
+      "voice": "Mine was gone. A small shadow waved at me.",
+      "keyWord": "small",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "smallShadow": true,
+        "highlight": 0.95,
+        "waveAll": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Two-shot: the hero points at the empty space on the wall where her shadow should be; a small glowing shadow waves beside Mr. Shade."
+    },
+    {
+      "id": "s5-14",
+      "voice": "Mr. Shade said, 'A shadow never leaves.'",
+      "keyWord": "shadow",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mr. Shade points at the hero; Leo stands beside her, blank-faced."
+    },
+    {
+      "id": "s5-15",
+      "voice": "'Tell one truth you never told,' he said.",
+      "keyWord": "truth",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.65
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle on Mr. Shade holding up one finger; the hero and Sam look at each other."
+    },
+    {
+      "id": "s5-16",
+      "voice": "I took a breath. 'I broke it. Not Sam.'",
+      "keyWord": "broke",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot: the hero closes her eyes and confesses; Sam and Mr. Shade turn to her, Leo watching."
+    },
+    {
+      "id": "s5-17",
+      "voice": "My shadow ran back across the wall to me.",
+      "keyWord": "shadow",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          5.86
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "happy"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.85,
+        "waveAll": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "High orbit down on the hero smiling as a shadow races along the wall to her feet; Sam smiles beside her."
+    },
+    {
+      "id": "s5-18",
+      "voice": "Then Sam's shadow stopped waving. It pointed at Leo.",
+      "keyWord": "pointed",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "choice",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "smallShadow": true,
+        "highlight": 1,
+        "dimOthers": 0.4
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle on the wall: the small glowing shadow points straight at Leo; the hero, Mr. Shade and Sam turn to him."
+    },
+    {
+      "id": "s5-19",
+      "voice": "Leo had no shadow on the wall at all.",
+      "keyWord": "shadow",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.9,
+        "dimOthers": 1
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Two-shot: Mr. Shade points behind Leo at the bare wall where no shadow hangs; the hero and Sam stare in horror.",
+      "twist": true
+    },
+    {
+      "id": "s5-20",
+      "voice": "He smiled. 'The real Leo left last year.'",
+      "keyWord": "Leo",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.95,
+        "dimOthers": 0.6,
+        "waveAll": true
+      },
+      "fx": {
+        "fog": 0.54,
+        "particles": "embers",
+        "shake": 0.5
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.22
+        },
+        {
+          "at": 0.7,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NOT LEO?!",
+          "x": 520,
+          "y": 330,
+          "rot": -5,
+          "size": 56,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Low angle on Leo smiling a slow sly smile as every shadow on the wall starts to wave; the hero, Sam and Mr. Shade step back.",
+      "twist": true
+    },
+    {
+      "id": "s5-21",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "shadowHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "leo",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: orbit wide across the Shadow Hall with Leo smiling among the waving shadows and the family stepping away.",
+      "props": {
+        "signText": "LIES SHRINK SHADOWS",
+        "highlight": 0.9,
+        "dimOthers": 0.5,
+        "waveAll": true
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ]
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, every lie shrinks your shadow.",
+      "total": 8.6,
+      "curiosity": 6.8,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, shadows pay for every lie.",
+      "total": 8.3,
+      "curiosity": 6.8,
+      "stake": 4.9,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 10,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never tell a lie after dark.",
+      "total": 6.4,
+      "curiosity": 7.2,
+      "stake": 1.2,
+      "clarity": 7.6,
+      "contrast": 7.5,
+      "tension": 8.6,
+      "words": 9,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6
+}

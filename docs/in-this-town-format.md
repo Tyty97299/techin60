@@ -390,3 +390,59 @@ elevator Part 1 = 73.2K IG likes, 98K FB likes, 6.4M views; Part 2 = 55K likes,
 Full scripts, 7-beat map, shot tables, 3 scored hooks, hashtags and caption lines:
 [`docs/stories-2026-12-21-v4.md`](stories-2026-12-21-v4.md) and
 [`docs/release-notes-batch-2026-12-21-v4.md`](release-notes-batch-2026-12-21-v4.md).
+
+---
+
+## 10. Batch 2026-12-24 (v6: plain rule + personal choice, 65 s)
+
+Release: **`batch-2026-12-24`** on `Tyty97299/techin60` — 5 MP4s + 5 contact sheets,
+one per TikTok slot on 2026-12-24 ET. Built on the 2026-12-21 winner
+`story-elevator-remembers` (1,285 views / 60 likes / 2 saves): a **plain spoken
+rule** plus **one personal choice inside one place**.
+
+| Slot (ET) | # | slug | Rule | Set |
+| --- | --- | --- | --- | --- |
+| 08:00 | 1 | `story-train-voice` | In this town, the 9:15 takes your voice. | `trainPlatform` |
+| 11:00 | 2 | `story-well-name` | In this town, the well keeps one name. | `wellSquare` |
+| 14:00 | 3 | `story-mirror-spare` | In this town, mirrors swap faces at nine. | `mirrorHall` |
+| 17:00 | 4 | `story-toy-secret` | In this town, old toys keep one secret. | `attic` |
+| 20:00 | 5 | `story-shadow-lie` | In this town, every lie shrinks your shadow. | `shadowHall` |
+
+### 10.1 Story rules for this pass
+
+- First line is the rule, **8 words or fewer**, starting "In this town, ...", spoken from **0.05 s**, with the rule lockup on screen from frame 0 (readable with the sound off).
+- **One location per story**; 20 body shots + one PART 1 lockup. 3–5 named people; a number in the first 3 s; one personal choice that drives the ending.
+- Beats: rule (1) → people (2–4) → beat 1 (5–7) → beat 2 (8–10) → beat 3 (11–13) → beat 4 (14–17) → personal choice (17–18) → **twist in the last 10 s** (19–20) → PART 1 lockup with "Comment PART 2 if you want the rest." Every beat ends on a small cliffhanger.
+- Caption line ends with the exact "PART 1. Made-up story. Comment PART 2 if you want the rest."
+
+### 10.2 Review fixes carried in this pass
+
+- **No tight face close-ups** (0 per story). Push-ins, pulls, orbits, snap zooms and whip cuts instead.
+- **2+ people visible in every body shot** (20/20 in all five stories); 2–5 cast per shot.
+- **Real arms and idle life:** shoulder + elbow arm chains with blocky hands and thumbs; every character has breathing, arm sway, blinking, eye glance, head turn and talking mouth in every shot.
+- **Composition change every 1.5–1.7 s:** every body shot is 92 frames (3.067 s) with a hard cut to `cam2` at **1.533 s** (46 frames); every set-up has a real camera move. The end lockup is 110 frames (3.667 s) with `cam2` at 1.50 s and `cam3` at 3.00 s.
+- **Cover-ready first frame:** shot 1 is always a lit wide multi-person shot with the hero and the rule lockup.
+- **World-text sign on each set:** `trainPlatform` `signText` ("9:15 • ONE VOICE"), and a `signBoard` prop on `wellSquare`, `mirrorHall`, `attic` and `shadowHall`; new `teddy` look (old teddy Captain).
+
+### 10.3 Pipeline and gate
+
+```bash
+node out/build_stories_1224.mjs                                         # writes 5 episodes + batch-2026-12-24.json
+node scripts/score-story-hooks.mjs src/episodes/batch-2026-12-24.json    # scores 3 hooks, scene 1 = best
+python3 out/tts_batch_1224.py                                          # parallel voice + word timings
+python3 scripts/alloc_v6.py                                            # exact 1950 frames (65.00 s), voice fit check
+node scripts/finalize_v6.mjs                                           # marks the twist shots (last 10 s)
+node scripts/check-v6.mjs                                              # batch gate
+node scripts/sanity.mjs <5 slugs>                                      # captions + lockups inside safe zones
+node scripts/render.mjs <slug> out/<slug>.mp4
+```
+
+`scripts/check-v6.mjs` enforces: exact 2026-12-24 slots, rule ≤ 8 words spoken by
+0.05 s with a sound-off hook tag, 3–5 named people who all speak, a number in the
+first 3 s, exactly one location, 20 body shots + lockup, composition gap 1.4–1.76 s,
+zero/one tight shots, multi-person ≥ 50 %, walk + touch + wide shots, a cliffhanger
+on the last shot of every beat, twist in the last 10 s, PART 1 lockup, exact caption
+ending, SFX in every shot, 65.0 s runtime (1950 frames).
+
+Docs: [`docs/stories-2026-12-24.md`](stories-2026-12-24.md) and
+[`docs/release-notes-batch-2026-12-24.md`](release-notes-batch-2026-12-24.md).

@@ -1,0 +1,2451 @@
+{
+  "slug": "story-well-name",
+  "title": "In This Town, the Well Keeps One Name",
+  "topic": "town square / wishing well / one name a year",
+  "niche": "in-this-town",
+  "storyNumber": 2,
+  "rule": "In this town, the well keeps one name.",
+  "names": [
+    "Toby",
+    "Mum",
+    "Nana Ruth",
+    "Mr. Pick"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#4FD8FF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-24T11:00:00-05:00",
+  "captionLine": "The well keeps one name every year. Whose name would you give it? PART 1. Made-up story. Comment PART 2 if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#wellstory",
+    "#wishingwell",
+    "#storytime",
+    "#part1",
+    "#familytwist",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, the well keeps one name.",
+    "In this town, the well keeps every coin.",
+    "In this town, the well takes one coin."
+  ],
+  "shotSummary": "21 shots in the moonlit town square: Toby wishes for Mum to get better, Mum forgets his name, Toby writes his sister's name on a paper coin, and Mr. Pick opens a book that says Toby is not her brother.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "voice": "In this town, the well keeps one name.",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "wide",
+      "move": "push",
+      "beat": "rule",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.99
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          7.01
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 57,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.6,
+        "coins": 0.2
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit across the whole town square: the glowing well in the middle, the hero, Toby, Mum, Nana Ruth and Mr. Pick around it under the sign ONE NAME A YEAR.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, THE WELL KEEPS ONE NAME."
+      }
+    },
+    {
+      "id": "s2-02",
+      "voice": "Every autumn, one name goes down the well.",
+      "keyWord": "autumn",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.36
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.67
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.5,
+        "coins": 0.3
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot push-in: the hero points at the well while Nana Ruth shakes her head and Toby watches."
+    },
+    {
+      "id": "s2-03",
+      "voice": "My brother Toby wished for Mum to get better.",
+      "keyWord": "Toby",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "ots",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.77
+        ],
+        "to": [
+          0.53,
+          1.76,
+          5.13
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.65,
+        "coins": 0.45
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Toby holds a paper coin over the well, the hero and Mum close behind him."
+    },
+    {
+      "id": "s2-04",
+      "voice": "Next morning, Mum called him 'the boy'.",
+      "keyWord": "boy",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.36
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.67
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.35
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "???",
+          "x": 230,
+          "y": 390,
+          "rot": -8,
+          "size": 84,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot: Mum looks past Toby and calls him \"the boy\"; the hero stares in shock."
+    },
+    {
+      "id": "s2-05",
+      "voice": "Nana Ruth said, 'The well took his name.'",
+      "keyWord": "took",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.3
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.34
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.55
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Low angle on Nana Ruth pointing at the well while the hero and Toby stand close together."
+    },
+    {
+      "id": "s2-06",
+      "voice": "'Write one name,' Mr. Pick said.",
+      "keyWord": "Pick",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.36
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.67
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.6,
+        "coins": 0.4
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two-shot: Mr. Pick holds out a paper coin to the hero; Toby watches from the side."
+    },
+    {
+      "id": "s2-07",
+      "voice": "I reached for the pen. Toby grabbed it first.",
+      "keyWord": "pen",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.77
+        ],
+        "to": [
+          0.53,
+          1.76,
+          5.13
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "blank",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.6,
+        "coins": 0.4
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Toby snatches the pen from under the hero's hand; Mr. Pick smiles behind them."
+    },
+    {
+      "id": "s2-08",
+      "voice": "He wrote my name in big letters. 'Sorry.'",
+      "keyWord": "wrote",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          6.06
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.89
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 52,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "write",
+          "face": "sad"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.65,
+        "coins": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit looking down on Toby writing the hero's name on a paper coin; the hero and Nana Ruth look on."
+    },
+    {
+      "id": "s2-09",
+      "voice": "I dropped the coin in. The water went cold.",
+      "keyWord": "cold",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.89
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.8
+        ],
+        "lookFrom": [
+          0,
+          1.15,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.15,
+          0.2
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0,
+          1.15,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.15,
+          0.2
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.9,
+        "coins": 0.5,
+        "splash": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "boom",
+          "volume": 0.12
+        }
+      ],
+      "shot": "Snap zoom on the hero's hand dropping the coin into the well; the water flashes white and Toby steps back."
+    },
+    {
+      "id": "s2-10",
+      "voice": "Mum ran over. 'Toby, where is your sister?'",
+      "keyWord": "sister",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.36
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.67
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Push-in two-shot: Mum grabs Toby by the shoulders and asks for his sister while the hero stands right beside them."
+    },
+    {
+      "id": "s2-11",
+      "voice": "She looked straight at me. 'Who are you?'",
+      "keyWord": "Who",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.77
+        ],
+        "to": [
+          0.53,
+          1.76,
+          5.13
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mum points at the hero and asks who she is; Toby smirks behind her."
+    },
+    {
+      "id": "s2-12",
+      "voice": "Toby smiled. 'She's nobody, Mum. Just a girl.'",
+      "keyWord": "nobody",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.43
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.52
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.45
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle on Toby shrugging with a sly smile; the hero backs away and Mum stares blankly."
+    },
+    {
+      "id": "s2-13",
+      "voice": "My name was gone from every photo.",
+      "keyWord": "photo",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.89
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.8
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          1.05
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          1.05
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad",
+          "hold": "photo"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GONE!",
+          "x": 590,
+          "y": 330,
+          "rot": 5,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Snap zoom on the hero holding a blank photo where her face should be; Toby points and Nana Ruth looks away."
+    },
+    {
+      "id": "s2-14",
+      "voice": "I ran to the well and grabbed the rope.",
+      "keyWord": "rope",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.71
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "fear",
+          "from": [
+            -2.9,
+            1.68
+          ]
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "walk": true,
+      "wideSet": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.7,
+        "coins": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Wide orbit of the square as the hero runs in from the side toward the well rope; Mr. Pick, Toby and Nana Ruth watch."
+    },
+    {
+      "id": "s2-15",
+      "voice": "One paper coin floated up. It said TOBY.",
+      "keyWord": "TOBY",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.89
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.8
+        ],
+        "lookFrom": [
+          0,
+          1.3,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.3,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0,
+          1.3,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.3,
+          0.4
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 1,
+        "coins": 0.8,
+        "splash": 0.4
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Binary insert: a glowing paper coin rises from the bucket in the hero's hand; Mr. Pick and Toby stand behind her."
+    },
+    {
+      "id": "s2-16",
+      "voice": "Under his name, someone wrote: 'ONE BACK.'",
+      "keyWord": "back",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          6.06
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.89
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 52,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "coin"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.95,
+        "coins": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "ONE BACK?",
+          "x": 320,
+          "y": 350,
+          "rot": -5,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "High orbit down on the hero reading the glowing coin while Mr. Pick points and Nana Ruth covers her mouth."
+    },
+    {
+      "id": "s2-17",
+      "voice": "I grabbed the pen. 'Take my name. Give Toby's.'",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "choice",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.4
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.38
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "write",
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.8,
+        "coins": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot push-in: the hero grabs the pen and faces Mr. Pick, Toby frozen behind them."
+    },
+    {
+      "id": "s2-18",
+      "voice": "The water glowed gold. Toby started to cry.",
+      "keyWord": "gold",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.43
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.52
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 1,
+        "coins": 1,
+        "splash": 0.8
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.24
+        },
+        {
+          "at": 0.8,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Low angle on Toby crying as gold light bursts from the well; the hero and Mum stand behind him."
+    },
+    {
+      "id": "s2-19",
+      "voice": "Mr. Pick opened his book. 'Toby is not your brother.'",
+      "keyWord": "brother",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.4
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.38
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sly",
+          "hold": "book"
+        },
+        {
+          "look": "kid",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 0.9,
+        "coins": 0.8
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Two-shot: Mr. Pick opens a glowing green book and points at Toby; the hero and Nana Ruth stare at the boy.",
+      "twist": true
+    },
+    {
+      "id": "s2-20",
+      "voice": "The boy in our photo had no face.",
+      "keyWord": "face",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "twist",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.8,
+          1.55,
+          4
+        ],
+        "to": [
+          0.3,
+          1.4,
+          3.3
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          1.05
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.42,
+          3.5
+        ],
+        "to": [
+          0.8,
+          1.62,
+          4.4
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "fear",
+          "hold": "photo"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 1,
+        "coins": 0.9
+      },
+      "fx": {
+        "fog": 0.52,
+        "particles": "embers",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "WHO IS HE?",
+          "x": 560,
+          "y": 330,
+          "rot": 5,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Snap zoom on the old family photo in the hero's hands: the boy beside her has a blank white face; Toby smiles behind her.",
+      "twist": true
+    },
+    {
+      "id": "s2-21",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.98
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.8
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.3
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.3
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.74
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.59
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.7
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.8
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly",
+          "hold": "coin"
+        },
+        {
+          "look": "kid",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: orbit wide over the glowing square with the whole family around the well and Toby smiling.",
+      "props": {
+        "signText": "ONE NAME A YEAR",
+        "wellGlow": 1,
+        "coins": 0.9,
+        "splash": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ]
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, the well keeps one name.",
+      "total": 7.1,
+      "curiosity": 6.8,
+      "stake": 4.9,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, the well keeps every coin.",
+      "total": 6.2,
+      "curiosity": 6.8,
+      "stake": 1.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, the well takes one coin.",
+      "total": 6.2,
+      "curiosity": 6.8,
+      "stake": 1.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 7.1
+}

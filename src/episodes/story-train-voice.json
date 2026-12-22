@@ -1,0 +1,2453 @@
+{
+  "slug": "story-train-voice",
+  "title": "In This Town, the 9:15 Train Takes Your Voice",
+  "topic": "night train platform / the 9:15 / one voice",
+  "niche": "in-this-town",
+  "storyNumber": 1,
+  "rule": "In this town, the 9:15 takes your voice.",
+  "names": [
+    "Rose",
+    "Leo",
+    "Mr. Bell"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#4A8CFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-24T08:00:00-05:00",
+  "captionLine": "The 9:15 takes one voice every night. Would you trade yours? PART 1. Made-up story. Comment PART 2 if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#trainstory",
+    "#voicestory",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#twistending",
+    "#nighttrain"
+  ],
+  "altHooks": [
+    "In this town, the 9:15 takes your voice.",
+    "In this town, the 9:15 keeps one voice.",
+    "In this town, never ride the 9:15."
+  ],
+  "shotSummary": "21 shots on the night platform of the 9:15: Rose comes home silent, Mr. Bell rings his bell three times, Rose's voice glows in his lantern, the hero offers her own voice, and Leo opens his mouth to let a train whistle out.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, the 9:15 takes your voice.",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.35,
+        "whistle": 0.25
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit across the whole night platform: the 9:15 glowing behind the red-hoodie hero, Rose, Leo, Mr. Bell by the train door and the station sign 9:15 ONE VOICE.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, THE 9:15 TAKES YOUR VOICE."
+      }
+    },
+    {
+      "id": "s1-02",
+      "voice": "Last winter, my sister Rose lost hers.",
+      "keyWord": "Rose",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "girl",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ]
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.15
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot push-in: the hero points at her sister Rose, who stares at the train with a sad face."
+    },
+    {
+      "id": "s1-03",
+      "voice": "She came home silent. She smiled. Nothing came out.",
+      "keyWord": "silent",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.15
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Rose shrugs with a blank face while the hero and Leo watch her."
+    },
+    {
+      "id": "s1-04",
+      "voice": "Now Rose writes on her notebook: 'Nine fifteen.'",
+      "keyWord": "fifteen",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.69
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.6
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "write",
+          "face": "sad",
+          "hold": "book"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.2
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "9:15??",
+          "x": 760,
+          "y": 420,
+          "rot": 6,
+          "size": 58,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Snap zoom on Rose writing 9:15 in her notebook; the hero and Leo lean in behind her."
+    },
+    {
+      "id": "s1-05",
+      "voice": "Every night, the 9:15 opens its doors.",
+      "keyWord": "doors",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "blank",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.9,
+        "whistle": 0.4
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Wide orbit of the platform as the train doors slide open and warm light spills onto the hero and Rose."
+    },
+    {
+      "id": "s1-06",
+      "voice": "The conductor rings his bell three times.",
+      "keyWord": "three",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "bell",
+          "volume": 0.3
+        },
+        {
+          "at": 0.8,
+          "name": "bell",
+          "volume": 0.3
+        },
+        {
+          "at": 1.35,
+          "name": "bell",
+          "volume": 0.32
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RING! RING!",
+          "x": 610,
+          "y": 330,
+          "rot": -6,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Low angle up at Mr. Bell shaking his lantern and bell while the hero and Rose flinch."
+    },
+    {
+      "id": "s1-07",
+      "voice": "'One voice off. One voice free,' Mr. Bell says.",
+      "keyWord": "free",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two-shot: Mr. Bell shrugs with a sly smile while the hero and Rose exchange a worried look."
+    },
+    {
+      "id": "s1-08",
+      "voice": "He points at Rose's voice in his lantern.",
+      "keyWord": "lantern",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mr. Bell points at the glowing lantern in his hand while Rose and the hero back away."
+    },
+    {
+      "id": "s1-09",
+      "voice": "It calls my name. It sounds like Rose.",
+      "keyWord": "calls",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.45
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "???",
+          "x": 220,
+          "y": 380,
+          "rot": -8,
+          "size": 84,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Push-in on the hero and Rose as a voice calls from the lantern; Leo watches from the side."
+    },
+    {
+      "id": "s1-10",
+      "voice": "Rose grabs my arm. 'Don't answer it.'",
+      "keyWord": "answer",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.4
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "High orbit looking down on Rose grabbing the hero's arm as the lantern light grows below them."
+    },
+    {
+      "id": "s1-11",
+      "voice": "'Choose one voice to trade,' Mr. Bell smiles.",
+      "keyWord": "trade",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle: Mr. Bell holds out his lantern like an offer to the hero, Leo hovering behind."
+    },
+    {
+      "id": "s1-12",
+      "voice": "Leo pulls my sleeve. 'Give him your voice.'",
+      "keyWord": "sleeve",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.45
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit two-shot: Leo tugs the hero's sleeve and points at Mr. Bell while Rose shakes her head."
+    },
+    {
+      "id": "s1-13",
+      "voice": "I touch the lantern. It burns warm.",
+      "keyWord": "warm",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.8,
+          1.55,
+          4
+        ],
+        "to": [
+          0.3,
+          1.4,
+          3.3
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.42,
+          3.5
+        ],
+        "to": [
+          0.8,
+          1.62,
+          4.4
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.18
+        },
+        {
+          "at": 0.7,
+          "name": "boom",
+          "volume": 0.12
+        }
+      ],
+      "shot": "Snap zoom on the hero's hand touching the glowing lantern; Mr. Bell grins and Rose covers her mouth."
+    },
+    {
+      "id": "s1-14",
+      "voice": "The 9:15 doors open. Voices pour out.",
+      "keyWord": "voices",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 1,
+        "whistle": 0.7
+      },
+      "fx": {
+        "fog": 0.45,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "bell",
+          "volume": 0.28
+        },
+        {
+          "at": 0.9,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Wide orbit of the platform: the 9:15 doors are wide open, light pours out over the whole cast."
+    },
+    {
+      "id": "s1-15",
+      "voice": "One voice inside shouts: 'Next stop, Rose!'",
+      "keyWord": "Rose",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.85
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Whip cut to Rose as a voice from inside the train shouts her name; the hero and Leo freeze."
+    },
+    {
+      "id": "s1-16",
+      "voice": "I grab a ticket. 'Take mine instead.'",
+      "keyWord": "ticket",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad",
+          "hold": "ticket"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.8,
+        "ticket": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit down on the hero holding out a golden ticket to Mr. Bell; Rose reaches for her."
+    },
+    {
+      "id": "s1-17",
+      "voice": "Mr. Bell laughs. 'You gave it at six.'",
+      "keyWord": "six",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.75
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "boing",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "AT SIX?!",
+          "x": 300,
+          "y": 360,
+          "rot": -5,
+          "size": 52,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot: Mr. Bell laughs and points at the hero, who freezes in shock; Rose gasps."
+    },
+    {
+      "id": "s1-18",
+      "voice": "So I write one name on the ticket: LEO.",
+      "keyWord": "LEO",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.2,
+          1.68,
+          3.69
+        ],
+        "to": [
+          0.8,
+          1.52,
+          3.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.8,
+          1.5,
+          3.9
+        ],
+        "to": [
+          -1,
+          1.56,
+          3.4
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 44,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "write",
+          "face": "sad",
+          "hold": "ticket"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.7,
+        "ticket": true
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Snap zoom on the hero writing LEO on the ticket; Leo stares ahead and Rose tugs her arm."
+    },
+    {
+      "id": "s1-19",
+      "voice": "Mr. Bell smiles. 'Leo gave his last week.'",
+      "keyWord": "week",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "conductor",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.85
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "bell",
+          "volume": 0.28
+        }
+      ],
+      "shot": "Low angle on Mr. Bell pointing his lantern at Leo; the hero turns to Leo in horror.",
+      "twist": true
+    },
+    {
+      "id": "s1-20",
+      "voice": "Leo opens his mouth. A train whistle comes out.",
+      "keyWord": "whistle",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "girl",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 1,
+        "whistle": 1
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers",
+        "shake": 0.5
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.5,
+          "name": "whoosh",
+          "volume": 0.24
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "WHOOOO!",
+          "x": 560,
+          "y": 330,
+          "rot": 5,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Push-in two-shot: Leo's mouth opens wide and white train steam bursts out; the hero and Rose scream.",
+      "twist": true
+    },
+    {
+      "id": "s1-21",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "wave",
+          "face": "sly",
+          "hold": "lamp"
+        },
+        {
+          "look": "girl",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "shot": "End lockup: orbit wide over the platform as the 9:15 waits open, Mr. Bell waving the hero on, Leo steaming.",
+      "props": {
+        "signText": "9:15  •  ONE VOICE",
+        "trainOpen": 0.9,
+        "whistle": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ]
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, the 9:15 takes your voice.",
+      "total": 7.4,
+      "curiosity": 6.6,
+      "stake": 9.4,
+      "clarity": 9.6,
+      "contrast": 9.2,
+      "tension": 2.3,
+      "words": 9,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, the 9:15 keeps one voice.",
+      "total": 6.5,
+      "curiosity": 6.6,
+      "stake": 4.9,
+      "clarity": 9.6,
+      "contrast": 9.2,
+      "tension": 2.3,
+      "words": 9,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never ride the 9:15.",
+      "total": 5.1,
+      "curiosity": 5.8,
+      "stake": 1.4,
+      "clarity": 8,
+      "contrast": 3.5,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 7.4
+}

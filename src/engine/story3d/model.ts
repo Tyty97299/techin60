@@ -11,7 +11,8 @@ export const VIEW_H = 1920;
 
 export type V3 = [number, number, number];
 export type CamState = {pos: V3; look: V3; fov: number; roll?: number};
-export type CamSpec = {from: V3; to: V3; lookFrom: V3; lookTo: V3; fov?: number};
+export type CamMove = 'push' | 'pull' | 'orbit' | 'snap' | 'whip';
+export type CamSpec = {from: V3; to: V3; lookFrom: V3; lookTo: V3; fov?: number; move?: CamMove; fovFrom?: number; fovTo?: number};
 
 export const vadd = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 export const vsub = (a: V3, b: V3): V3 => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
@@ -30,12 +31,57 @@ export const easeInOut = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - Math.pow(
 export const easeOut = (v: number) => 1 - Math.pow(1 - v, 3);
 
 export const camAt = (cam: CamSpec, p: number, easing: (n: number) => number = easeInOut): CamState => {
-  const k = easing(clamp01(p));
-  return {
-    pos: vlerp(cam.from, cam.to, k),
-    look: vlerp(cam.lookFrom, cam.lookTo, k),
-    fov: cam.fov ?? 52,
-  };
+  const q = clamp01(p);
+  const baseFov = cam.fov ?? 52;
+  const fovAt = (k: number) => (cam.fovFrom ?? cam.fovTo) === undefined ? baseFov : (cam.fovFrom ?? baseFov) + ((cam.fovTo ?? baseFov) - (cam.fovFrom ?? baseFov)) * k;
+  switch (cam.move) {
+    case 'orbit': {
+      // True arc around the look point (left/right orbit), with radius / height / look lerp.
+      const k = easing(q);
+      const look = vlerp(cam.lookFrom, cam.lookTo, k);
+      const a = vsub(cam.from, cam.lookFrom);
+      const b = vsub(cam.to, cam.lookTo);
+      const rA = Math.hypot(a[0], a[2]);
+      const rB = Math.hypot(b[0], b[2]);
+      const aA = Math.atan2(a[0], a[2]);
+      let d = Math.atan2(b[0], b[2]) - aA;
+      while (d > Math.PI) d -= Math.PI * 2;
+      while (d < -Math.PI) d += Math.PI * 2;
+      const ang = aA + d * k;
+      const r = rA + (rB - rA) * k;
+      return {
+        pos: [look[0] + Math.sin(ang) * r, cam.from[1] + (cam.to[1] - cam.from[1]) * k, look[2] + Math.cos(ang) * r],
+        look,
+        fov: fovAt(k),
+      };
+    }
+    case 'snap': {
+      // Snap zoom: the move lands in the first ~38% of the shot, then holds.
+      const k = easeOut(clamp01(q / 0.38));
+      return {
+        pos: vlerp(cam.from, cam.to, k),
+        look: vlerp(cam.lookFrom, cam.lookTo, k),
+        fov: fovAt(k),
+      };
+    }
+    case 'whip': {
+      // Whip cut: a fast eased swing that settles in the first ~28% of the shot.
+      const k = easeOut(clamp01(q / 0.28));
+      return {
+        pos: vlerp(cam.from, cam.to, k),
+        look: vlerp(cam.lookFrom, cam.lookTo, k),
+        fov: fovAt(k),
+      };
+    }
+    default: {
+      const k = easing(q);
+      return {
+        pos: vlerp(cam.from, cam.to, k),
+        look: vlerp(cam.lookFrom, cam.lookTo, k),
+        fov: fovAt(k),
+      };
+    }
+  }
 };
 
 export const hexRgb = (hex: string): [number, number, number] => {

@@ -1,0 +1,2610 @@
+{
+  "slug": "story-photo-face",
+  "title": "In This Town, Cameras Keep Your Last Face",
+  "topic": "photo studio / family portrait / the new photo on the wall",
+  "niche": "in-this-town",
+  "storyNumber": 1,
+  "rule": "Cameras keep the last face they see.",
+  "accent": "#FF5A5F",
+  "accent2": "#FFD166",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-23T08:00:00-05:00",
+  "captionLine": "Smile for the camera. What would it keep of you?",
+  "hashtags": [
+    "#inthistown",
+    "#photostory",
+    "#cameratale",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#twistending",
+    "#familysecret"
+  ],
+  "altHooks": [
+    "In this town, cameras keep your last face.",
+    "In this town, cameras keep the last face.",
+    "In this town, never smile at a camera."
+  ],
+  "shotSummary": "25 shots in a warm coral photo studio: a family portrait, Mia loses her smile to the big camera, Dad's old camera prints him alive, the lens turns, Mum smashes it, and a brand-new photo of the sleeping hero appears on the wall.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, cameras keep your last face.",
+      "keyWord": "face",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -6.29,
+          3.35,
+          13.29
+        ],
+        "to": [
+          -2.35,
+          3.03,
+          13.74
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.46,
+          1.97,
+          6.89
+        ],
+        "to": [
+          0.34,
+          1.91,
+          6.1
+        ],
+        "lookFrom": [
+          -0.4,
+          1.85,
+          0.8
+        ],
+        "lookTo": [
+          -0.4,
+          1.85,
+          0.8
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.45,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.8,
+          "z": 0.95,
+          "rot": 8,
+          "face": "blank"
+        },
+        {
+          "look": "mia",
+          "x": -0.6,
+          "z": 0.82,
+          "rot": -4,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.6,
+          "z": 0.55,
+          "rot": -12,
+          "face": "happy"
+        },
+        {
+          "look": "photographer",
+          "x": 1.8,
+          "z": -0.05,
+          "rot": -22,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "CAMERAS KEEP YOUR LAST FACE"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.5,
+          "name": "click",
+          "volume": 0.2
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit across the whole photo studio: the family posed, the photographer waving, the big vintage camera on its tripod, paper lanterns and the wall of photos; cut to a medium push-in on the family."
+    },
+    {
+      "id": "s1-02",
+      "voice": "Smile once, and the camera keeps that smile.",
+      "keyWord": "smile",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.32,
+          1.97,
+          6.5
+        ],
+        "to": [
+          -0.15,
+          1.91,
+          5.52
+        ],
+        "lookFrom": [
+          0.78,
+          1.85,
+          0.25
+        ],
+        "lookTo": [
+          0.78,
+          1.85,
+          0.25
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.79,
+          1.23,
+          4.76
+        ],
+        "to": [
+          5.97,
+          1.46,
+          3.05
+        ],
+        "lookFrom": [
+          1.98,
+          2,
+          -0.8
+        ],
+        "lookTo": [
+          1.98,
+          2,
+          -0.8
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.74,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.12,
+          "z": 0.95,
+          "rot": 10,
+          "face": "blank"
+        },
+        {
+          "look": "mia",
+          "x": 0.43,
+          "z": 0.82,
+          "rot": -6,
+          "face": "happy"
+        },
+        {
+          "look": "photographer",
+          "x": 1.05,
+          "z": -0.08,
+          "rot": -18,
+          "pose": "point",
+          "face": "sly"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 0.75,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Medium two-shot: the photographer points at the huge camera beside the smiling family; low orbit around the camera and its glowing lens."
+    },
+    {
+      "id": "s1-03",
+      "voice": "My little sister Mia loved having her picture taken.",
+      "keyWord": "picture",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.35,
+          1.4,
+          4.49
+        ],
+        "to": [
+          0,
+          1.56,
+          3.55
+        ],
+        "lookFrom": [
+          1.55,
+          1.98,
+          -0.72
+        ],
+        "lookTo": [
+          1.55,
+          1.98,
+          -0.72
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          1.2,
+          2.01,
+          5.62
+        ],
+        "to": [
+          1.44,
+          1.95,
+          6.59
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          0.82
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          0.82
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 2.66,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.23,
+          "z": 0.82,
+          "rot": -8,
+          "face": "happy",
+          "pose": "cheer"
+        },
+        {
+          "look": "girl",
+          "x": -1.32,
+          "z": 0.95,
+          "rot": 10,
+          "face": "happy"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the big vintage camera with its gold lens and flash bulb, Mia cheering behind it; cut to a pull-out on smiling Mia and her sister."
+    },
+    {
+      "id": "s1-04",
+      "voice": "Last month, she smiled for her school photo.",
+      "keyWord": "school",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "tight",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.16,
+          2.12,
+          6.09
+        ],
+        "to": [
+          1.07,
+          2.1,
+          5.6
+        ],
+        "lookFrom": [
+          0.23,
+          2.12,
+          0.82
+        ],
+        "lookTo": [
+          0.23,
+          2.12,
+          0.82
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          5.23,
+          1.45,
+          4.04
+        ],
+        "to": [
+          4.95,
+          1.56,
+          3.63
+        ],
+        "lookFrom": [
+          1.88,
+          2.05,
+          -0.75
+        ],
+        "lookTo": [
+          1.88,
+          2.05,
+          -0.75
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.69,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.23,
+          "z": 0.82,
+          "rot": -8,
+          "face": "happy",
+          "pose": "cheer"
+        },
+        {
+          "look": "girl",
+          "x": -1.32,
+          "z": 0.95,
+          "rot": 10,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "flash": 0.7
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2,
+        "flashAt": 0.12
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "click",
+          "volume": 0.22
+        },
+        {
+          "at": 0.16,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Tight face snap on happy Mia as the flash fires; whip cut to a low angle on the camera lens and lanterns."
+    },
+    {
+      "id": "s1-05",
+      "voice": "She came home with a blank face. No smile.",
+      "keyWord": "blank",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          4.47,
+          1.92,
+          5.59
+        ],
+        "to": [
+          4.02,
+          1.91,
+          4.92
+        ],
+        "lookFrom": [
+          1.25,
+          2.1,
+          0.82
+        ],
+        "lookTo": [
+          1.25,
+          2.1,
+          0.82
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.87,
+          1.08,
+          5.95
+        ],
+        "to": [
+          -0.65,
+          1.17,
+          5.39
+        ],
+        "lookFrom": [
+          1.2,
+          2.1,
+          0.82
+        ],
+        "lookTo": [
+          1.2,
+          2.1,
+          0.82
+        ],
+        "fov": 44,
+        "fovFrom": 58,
+        "fovTo": 44,
+        "at": 1.4
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 1.2,
+          "z": 0.82,
+          "rot": -4,
+          "face": "blank"
+        },
+        {
+          "look": "girl",
+          "x": -1,
+          "z": 1.45,
+          "rot": 16,
+          "pose": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.7,
+          "name": "click",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Over the sister's shoulder at Mia: her face is completely blank; snap to a low angle from the other side showing the empty expression."
+    },
+    {
+      "id": "s1-06",
+      "voice": "Mum whispered, 'The camera kept it.'",
+      "keyWord": "kept",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.18,
+          1.89,
+          6.08
+        ],
+        "to": [
+          1.88,
+          1.95,
+          6.18
+        ],
+        "lookFrom": [
+          0.71,
+          1.95,
+          0.65
+        ],
+        "lookTo": [
+          0.71,
+          1.95,
+          0.65
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.79,
+          2.04,
+          5.77
+        ],
+        "to": [
+          -0.58,
+          2.04,
+          5.2
+        ],
+        "lookFrom": [
+          1.11,
+          2.1,
+          0.55
+        ],
+        "lookTo": [
+          1.11,
+          2.1,
+          0.55
+        ],
+        "fov": 40,
+        "at": 1.5
+      },
+      "seconds": 2.24,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.16,
+          "z": 0.55,
+          "rot": -16,
+          "face": "sad",
+          "pose": "point"
+        },
+        {
+          "look": "girl",
+          "x": -0.39,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": -1.8,
+          "z": 0.7,
+          "rot": 8,
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around Mum and the older sister: Mum points a warning finger at the camera; cut to a tight push on Mum's worried face."
+    },
+    {
+      "id": "s1-07",
+      "voice": "Why did Mum lock every camera in the house?",
+      "keyWord": "lock",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          2.54,
+          0.8,
+          6.57
+        ],
+        "to": [
+          2.26,
+          1,
+          5.71
+        ],
+        "lookFrom": [
+          0.58,
+          2.15,
+          0.55
+        ],
+        "lookTo": [
+          0.58,
+          2.15,
+          0.55
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.97,
+          4.84,
+          7.11
+        ],
+        "to": [
+          1.42,
+          4.41,
+          7.44
+        ],
+        "lookFrom": [
+          0.18,
+          2.4,
+          -1.4
+        ],
+        "lookTo": [
+          0.18,
+          2.4,
+          -1.4
+        ],
+        "fov": 54,
+        "at": 1.45
+      },
+      "seconds": 2.4,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.63,
+          "z": 0.55,
+          "rot": -10,
+          "face": "angry",
+          "pose": "shrug"
+        },
+        {
+          "look": "girl",
+          "x": -0.92,
+          "z": 0.95,
+          "rot": 12,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "cameraTurn": 0.2
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 0.7,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle up at Mum shrugging, the camera hanging out of reach behind her; cut to a high orbit over the whole locked studio."
+    },
+    {
+      "id": "s1-08",
+      "voice": "Mia found Dad's old camera in the attic.",
+      "keyWord": "camera",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.06,
+          1.58,
+          5.75
+        ],
+        "to": [
+          -0.85,
+          1.6,
+          5.08
+        ],
+        "lookFrom": [
+          0.53,
+          1.7,
+          0.85
+        ],
+        "lookTo": [
+          0.53,
+          1.7,
+          0.85
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          2.51,
+          2.06,
+          5.74
+        ],
+        "to": [
+          2.83,
+          1.94,
+          6.47
+        ],
+        "lookFrom": [
+          0.33,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.33,
+          2,
+          0.85
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.69,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.33,
+          "z": 0.85,
+          "rot": -8,
+          "face": "sly",
+          "pose": "touch",
+          "hold": "camera"
+        },
+        {
+          "look": "girl",
+          "x": -1.23,
+          "z": 0.8,
+          "rot": 14,
+          "face": "shock"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.65,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Insert-push on Mia's hand lifting Dad's old camera, its lens glowing; cut to a pull-out on Mia holding it and her shocked sister."
+    },
+    {
+      "id": "s1-09",
+      "voice": "She held it up. 'Dad's smile is in here.'",
+      "keyWord": "smile",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.89,
+          6.2
+        ],
+        "to": [
+          1.98,
+          1.95,
+          6.09
+        ],
+        "lookFrom": [
+          0.48,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          0.48,
+          1.95,
+          0.85
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.9,
+          2.09,
+          5.99
+        ],
+        "to": [
+          1.77,
+          2.09,
+          5.51
+        ],
+        "lookFrom": [
+          0.43,
+          2.15,
+          0.85
+        ],
+        "lookTo": [
+          0.43,
+          2.15,
+          0.85
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38,
+        "at": 1.5
+      },
+      "seconds": 2.29,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.48,
+          "z": 0.85,
+          "rot": -6,
+          "face": "sly",
+          "pose": "press",
+          "hold": "camera"
+        },
+        {
+          "look": "girl",
+          "x": -1.08,
+          "z": 0.9,
+          "rot": 14,
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit around Mia lifting the old camera to her chest while her sister backs off; snap to a tight look at the glowing camera in her hands."
+    },
+    {
+      "id": "s1-10",
+      "voice": "I grabbed her arm. 'Mia, please don't press it.'",
+      "keyWord": "press",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.7,
+          1.93,
+          5.73
+        ],
+        "to": [
+          -1.38,
+          1.93,
+          5.22
+        ],
+        "lookFrom": [
+          1.35,
+          2.05,
+          0.85
+        ],
+        "lookTo": [
+          1.35,
+          2.05,
+          0.85
+        ],
+        "fov": 46,
+        "fovFrom": 60,
+        "fovTo": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          3.59,
+          1.95,
+          5.85
+        ],
+        "to": [
+          3.4,
+          1.89,
+          5.39
+        ],
+        "lookFrom": [
+          1.55,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          1.55,
+          1.95,
+          0.8
+        ],
+        "fov": 46,
+        "at": 1.35
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.15,
+          "z": 1.35,
+          "rot": 18,
+          "face": "angry",
+          "pose": "press"
+        },
+        {
+          "look": "mia",
+          "x": 1.45,
+          "z": 0.8,
+          "rot": -6,
+          "face": "sly",
+          "pose": "press",
+          "hold": "camera"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over the sister's shoulder as she grabs Mia's arm; whip cut to a tight side angle on Mia's sly smile and the camera in her hands."
+    },
+    {
+      "id": "s1-11",
+      "voice": "Flash. The camera spat out a photograph.",
+      "keyWord": "Flash",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.18,
+          0.76,
+          5.08
+        ],
+        "to": [
+          -0.85,
+          0.97,
+          4.35
+        ],
+        "lookFrom": [
+          1.4,
+          2.05,
+          -0.7
+        ],
+        "lookTo": [
+          1.4,
+          2.05,
+          -0.7
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          3.11,
+          3.17,
+          6.67
+        ],
+        "to": [
+          2.77,
+          2.72,
+          5.96
+        ],
+        "lookFrom": [
+          0.25,
+          2,
+          0.8
+        ],
+        "lookTo": [
+          0.25,
+          2,
+          0.8
+        ],
+        "fov": 52,
+        "at": 1.4
+      },
+      "seconds": 2.84,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.5,
+          "z": 0.8,
+          "rot": -6,
+          "face": "sly",
+          "pose": "press",
+          "hold": "camera"
+        },
+        {
+          "look": "girl",
+          "x": -1.05,
+          "z": 0.92,
+          "rot": 14,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "flash": 1
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "flashAt": 0.1,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.22
+        },
+        {
+          "at": 0.45,
+          "name": "pop",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low push-in on the big camera flaring white while Mia holds Dad's camera; whip cut to a high angle on the family as a photo curls out."
+    },
+    {
+      "id": "s1-12",
+      "voice": "It was Dad. Smiling. Alive.",
+      "keyWord": "Alive",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -1.77,
+          1.91,
+          5.99
+        ],
+        "to": [
+          -1.94,
+          1.97,
+          6.77
+        ],
+        "lookFrom": [
+          -0.7,
+          1.85,
+          0.95
+        ],
+        "lookTo": [
+          -0.7,
+          1.85,
+          0.95
+        ],
+        "fov": 44
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.7,
+          2.04,
+          6.16
+        ],
+        "to": [
+          0.54,
+          2.03,
+          5.58
+        ],
+        "lookFrom": [
+          -0.8,
+          2.12,
+          0.92
+        ],
+        "lookTo": [
+          -0.8,
+          2.12,
+          0.92
+        ],
+        "fov": 40,
+        "at": 1.4
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.85,
+          "z": 0.95,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "photo"
+        },
+        {
+          "look": "mia",
+          "x": 0.7,
+          "z": 0.85,
+          "rot": -10,
+          "face": "blank"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Pull-out from the fresh photo in the sister's hand (a smiling man in a red jumper); cut to a tight push on her shocked face."
+    },
+    {
+      "id": "s1-13",
+      "voice": "Then Dad's photo blinked.",
+      "keyWord": "blinked",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.96,
+          5.04,
+          6.95
+        ],
+        "to": [
+          -0.5,
+          4.5,
+          7.13
+        ],
+        "lookFrom": [
+          -1.18,
+          1.5,
+          0.7
+        ],
+        "lookTo": [
+          -1.18,
+          1.5,
+          0.7
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.56,
+          1.91,
+          6.05
+        ],
+        "to": [
+          -0.66,
+          1.91,
+          5.36
+        ],
+        "lookFrom": [
+          -1.28,
+          1.85,
+          0.95
+        ],
+        "lookTo": [
+          -1.28,
+          1.85,
+          0.95
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.24,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.28,
+          "z": 0.95,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "photo"
+        },
+        {
+          "look": "mia",
+          "x": 0.26,
+          "z": 0.85,
+          "rot": -10,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.8,
+          "z": 0.45,
+          "rot": -20,
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "High orbit looking down on the three of them around the photo; snap to the photo in her hand, its face turned up."
+    },
+    {
+      "id": "s1-14",
+      "voice": "Dad's smile moved. He mouthed one word: 'Run.'",
+      "keyWord": "Run",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.49,
+          1.95,
+          6.82
+        ],
+        "to": [
+          -1.29,
+          1.95,
+          6.04
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          0.85
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.3,
+          1.91,
+          5.54
+        ],
+        "to": [
+          1.08,
+          1.91,
+          4.98
+        ],
+        "lookFrom": [
+          -0.55,
+          1.85,
+          0.95
+        ],
+        "lookTo": [
+          -0.55,
+          1.85,
+          0.95
+        ],
+        "fov": 40,
+        "at": 1.4
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.29,
+          "z": 0.95,
+          "rot": 8,
+          "pose": "touch",
+          "hold": "photo",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.25,
+          "z": 0.85,
+          "rot": -10,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.8,
+          "z": 0.45,
+          "rot": -20,
+          "face": "shock",
+          "pose": "scared"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.25,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 0.6,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Medium two-shot on the sisters as they hear the word; push on the photo as the man's mouth moves."
+    },
+    {
+      "id": "s1-15",
+      "voice": "The big camera turned by itself.",
+      "keyWord": "turned",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          5.3,
+          3.35,
+          13.51
+        ],
+        "to": [
+          0.93,
+          3.03,
+          13.71
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.53,
+          1.52,
+          4.36
+        ],
+        "to": [
+          -0.15,
+          1.65,
+          3.44
+        ],
+        "lookFrom": [
+          1.55,
+          2,
+          -0.78
+        ],
+        "lookTo": [
+          1.55,
+          2,
+          -0.78
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.05,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.8,
+          "z": 0.95,
+          "rot": 14,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": -0.6,
+          "z": 0.82,
+          "rot": -6,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.6,
+          "z": 0.45,
+          "rot": -20,
+          "face": "shock"
+        },
+        {
+          "look": "photographer",
+          "x": 1.8,
+          "z": -0.15,
+          "rot": -30,
+          "face": "fear",
+          "pose": "shock"
+        }
+      ],
+      "props": {
+        "cameraTurn": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.25,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.5,
+          "name": "click",
+          "volume": 0.22
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the whole studio as the big camera swivels on its tripod toward the family; snap zoom onto the turning lens."
+    },
+    {
+      "id": "s1-16",
+      "voice": "Mia and I ran for the studio door.",
+      "keyWord": "ran",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          3.95,
+          1.92,
+          6.03
+        ],
+        "to": [
+          3.55,
+          1.92,
+          5.33
+        ],
+        "lookFrom": [
+          0.88,
+          1.8,
+          0.7
+        ],
+        "lookTo": [
+          0.88,
+          1.8,
+          0.7
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -3.23,
+          1.94,
+          6.1
+        ],
+        "to": [
+          -2.94,
+          1.82,
+          5.57
+        ],
+        "lookFrom": [
+          -0.62,
+          1.7,
+          1.2
+        ],
+        "lookTo": [
+          -0.62,
+          1.7,
+          1.2
+        ],
+        "fov": 46,
+        "at": 1.35
+      },
+      "seconds": 2.11,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.95,
+          "z": 1.45,
+          "rot": -28,
+          "face": "fear",
+          "pose": "shock"
+        },
+        {
+          "look": "girl",
+          "from": [
+            -2.12,
+            1.1
+          ],
+          "x": 1.78,
+          "z": 0.8,
+          "rot": 70,
+          "pose": "run",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "from": [
+            -3.1,
+            1
+          ],
+          "x": 1.8,
+          "z": 0.75,
+          "rot": 70,
+          "pose": "run",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "cameraTurn": 0.9
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.7,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Over Mum's shoulder: the two sisters sprint across the studio toward the door; whip cut to a low angle as they pass the camera."
+    },
+    {
+      "id": "s1-17",
+      "voice": "Every photo on the wall turned to look.",
+      "keyWord": "wall",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -0.32,
+          1.8,
+          3.74
+        ],
+        "to": [
+          -0.01,
+          2.14,
+          4.69
+        ],
+        "lookFrom": [
+          -2.9,
+          2.7,
+          -4.2
+        ],
+        "lookTo": [
+          -2.9,
+          2.7,
+          -4.2
+        ],
+        "fov": 56
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.75,
+          2.88,
+          0.82
+        ],
+        "to": [
+          -0.82,
+          3,
+          -0.18
+        ],
+        "lookFrom": [
+          -1.15,
+          3,
+          -4.92
+        ],
+        "lookTo": [
+          -1.15,
+          3,
+          -4.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.24,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.53,
+          "z": 0.6,
+          "rot": 30,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 1.53,
+          "z": 0.9,
+          "rot": 24,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "photos": true,
+        "newPhoto": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.26,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Pull-out wide on the back wall of framed photos as the sisters run past; snap to the new black-framed photo of the sleeping girl."
+    },
+    {
+      "id": "s1-18",
+      "voice": "Mum stepped between us and the camera.",
+      "keyWord": "between",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.81,
+          0.8,
+          6.42
+        ],
+        "to": [
+          -0.51,
+          1.07,
+          5.68
+        ],
+        "lookFrom": [
+          1.56,
+          2.15,
+          0.55
+        ],
+        "lookTo": [
+          1.56,
+          2.15,
+          0.55
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.61,
+          1.94,
+          5.93
+        ],
+        "to": [
+          -0.02,
+          1.94,
+          6.12
+        ],
+        "lookFrom": [
+          0.91,
+          2,
+          0.85
+        ],
+        "lookTo": [
+          0.91,
+          2,
+          0.85
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.24,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.46,
+          "z": 0.55,
+          "rot": 46,
+          "face": "angry",
+          "pose": "point"
+        },
+        {
+          "look": "girl",
+          "x": -1.63,
+          "z": 1,
+          "rot": 16,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mia",
+          "x": -0.09,
+          "z": 0.9,
+          "rot": 8,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "cameraTurn": 0.6
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.65,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle on Mum throwing an arm out to shield the girls; cut to an orbit around the standoff with the camera looming behind."
+    },
+    {
+      "id": "s1-19",
+      "voice": "She smashed the lens. Glass flew everywhere.",
+      "keyWord": "smashed",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.33,
+          1.43,
+          4.34
+        ],
+        "to": [
+          0.19,
+          1.66,
+          3.26
+        ],
+        "lookFrom": [
+          2.1,
+          1.85,
+          -0.65
+        ],
+        "lookTo": [
+          2.1,
+          1.85,
+          -0.65
+        ],
+        "fov": 42,
+        "fovFrom": 56,
+        "fovTo": 42
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.91,
+          2.91,
+          7.48
+        ],
+        "to": [
+          -0.99,
+          2.58,
+          6.96
+        ],
+        "lookFrom": [
+          0.75,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          0.75,
+          1.9,
+          -1.2
+        ],
+        "fov": 56,
+        "at": 1.4
+      },
+      "seconds": 2.84,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.25,
+          "rot": 36,
+          "face": "angry",
+          "pose": "press"
+        },
+        {
+          "look": "girl",
+          "x": -1.59,
+          "z": 0.95,
+          "rot": 14,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": -0.05,
+          "z": 0.85,
+          "rot": 6,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "smashed": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "flashAt": 0.1,
+        "shake": 6
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.4,
+          "name": "knock",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Snap zoom on the camera smashing onto the floor in glass shards; orbit out wide to the family frozen around it."
+    },
+    {
+      "id": "s1-20",
+      "voice": "Mia smiled. Her face came back.",
+      "keyWord": "smiled",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.18,
+          1.95,
+          6.71
+        ],
+        "to": [
+          1.04,
+          1.95,
+          5.92
+        ],
+        "lookFrom": [
+          0.15,
+          1.95,
+          0.85
+        ],
+        "lookTo": [
+          0.15,
+          1.95,
+          0.85
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.23,
+          2.07,
+          6.15
+        ],
+        "to": [
+          -1.04,
+          2.12,
+          5.48
+        ],
+        "lookFrom": [
+          0.3,
+          2.12,
+          0.82
+        ],
+        "lookTo": [
+          0.3,
+          2.12,
+          0.82
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38,
+        "at": 1.5
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.3,
+          "z": 0.82,
+          "rot": -6,
+          "face": "happy"
+        },
+        {
+          "look": "girl",
+          "x": -1.25,
+          "z": 0.95,
+          "rot": 14,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "smashed": true
+      },
+      "fx": {
+        "particles": "dust",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.7,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Medium two-shot: Mia's big smile is back and her sister laughs with relief; snap to a tight face look at Mia smiling."
+    },
+    {
+      "id": "s1-21",
+      "voice": "Mum hugged her. 'Where is Dad's photo?'",
+      "keyWord": "photo",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          3.71,
+          2.01,
+          8.35
+        ],
+        "to": [
+          1.4,
+          1.96,
+          8.48
+        ],
+        "lookFrom": [
+          0.05,
+          1.9,
+          0.85
+        ],
+        "lookTo": [
+          0.05,
+          1.9,
+          0.85
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.96,
+          1.9,
+          7.2
+        ],
+        "to": [
+          -1.73,
+          1.9,
+          6.43
+        ],
+        "lookFrom": [
+          -0.15,
+          1.9,
+          0.9
+        ],
+        "lookTo": [
+          -0.15,
+          1.9,
+          0.9
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.55,
+          "z": 0.62,
+          "rot": -8,
+          "face": "sad",
+          "pose": "press"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.92,
+          "rot": 6,
+          "face": "happy"
+        },
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 1.4,
+          "rot": 24,
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "particles": "dust",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over the older sister's shoulder: Mum hugs Mia and looks around for the photo; push in on the empty hand where it was."
+    },
+    {
+      "id": "s1-22",
+      "voice": "On the wall, a brand-new photo was hanging.",
+      "keyWord": "new",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.53,
+          2.93,
+          0.97
+        ],
+        "to": [
+          -0.66,
+          3.05,
+          -0.33
+        ],
+        "lookFrom": [
+          -1.15,
+          3.05,
+          -4.95
+        ],
+        "lookTo": [
+          -1.15,
+          3.05,
+          -4.95
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          3.07,
+          1.92,
+          6.13
+        ],
+        "to": [
+          2.67,
+          1.92,
+          5.43
+        ],
+        "lookFrom": [
+          0,
+          2.1,
+          0.8
+        ],
+        "lookTo": [
+          0,
+          2.1,
+          0.8
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.67,
+          "z": 0.95,
+          "rot": 16,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.88,
+          "z": 0.6,
+          "rot": -14,
+          "face": "fear",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "newPhoto": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        },
+        {
+          "at": 0.6,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the brand-new black-framed photo of the sleeping girl on the wall, its glow pulsing; whip cut to the hero staring at it."
+    },
+    {
+      "id": "s1-23",
+      "voice": "It showed me, asleep. I never posed for it.",
+      "keyWord": "asleep",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.36,
+          2.1,
+          6.09
+        ],
+        "to": [
+          0.47,
+          2.04,
+          6.57
+        ],
+        "lookFrom": [
+          -0.73,
+          2.12,
+          0.95
+        ],
+        "lookTo": [
+          -0.73,
+          2.12,
+          0.95
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -3.91,
+          2.53,
+          0.99
+        ],
+        "to": [
+          0.31,
+          2.76,
+          0.76
+        ],
+        "lookFrom": [
+          -1.53,
+          3,
+          -4.9
+        ],
+        "lookTo": [
+          -1.53,
+          3,
+          -4.9
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.84,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.73,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.83,
+          "z": 0.82,
+          "rot": -10,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "newPhoto": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Tight pull-out on the hero's frightened face as she realises what the photo shows; cut to an orbit on the photo on the wall.",
+      "twist": true
+    },
+    {
+      "id": "s1-24",
+      "voice": "The camera clicked. I couldn't open my eyes.",
+      "keyWord": "eyes",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.47,
+          5.14,
+          7.45
+        ],
+        "to": [
+          1.13,
+          4.39,
+          6.74
+        ],
+        "lookFrom": [
+          -1.29,
+          1.45,
+          0.75
+        ],
+        "lookTo": [
+          -1.29,
+          1.45,
+          0.75
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.99,
+          1.52,
+          4.44
+        ],
+        "to": [
+          -1.7,
+          1.69,
+          3.8
+        ],
+        "lookFrom": [
+          0.31,
+          2.02,
+          -0.72
+        ],
+        "lookTo": [
+          0.31,
+          2.02,
+          -0.72
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.7733,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.39,
+          "z": 0.9,
+          "rot": 6,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 1.7,
+          "z": 0.75,
+          "rot": -12,
+          "face": "shock",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0.15,
+          "z": 0.3,
+          "rot": -6,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "newPhoto": true,
+        "flash": 0.9
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "flashAt": 0.1,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "click",
+          "volume": 0.26
+        },
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit down on the hero squeezing her eyes shut as a flash goes off; whip cut to the lens of Dad's old camera glowing in the ruins.",
+      "twist": true
+    },
+    {
+      "id": "s1-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          3.52,
+          3.35,
+          14.51
+        ],
+        "to": [
+          -2.86,
+          3.03,
+          13.85
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.63,
+          2.23,
+          9.68
+        ],
+        "to": [
+          2.17,
+          2.07,
+          9.18
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.5
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.8,
+          "z": 0.95,
+          "rot": 12,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.85,
+          "rot": -4,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.8,
+          "z": 0.55,
+          "rot": -14,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "newPhoto": true,
+        "cameraTurn": 0.4,
+        "smashed": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "wideSet": true,
+      "shot": "End lockup: orbit wide over the studio with the new photo glowing on the wall and the family frozen; cut to a push on the family.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          1.16,
+          2.13,
+          8.77
+        ],
+        "to": [
+          1.25,
+          2.01,
+          9.36
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.5
+        ],
+        "fov": 52,
+        "at": 2.9
+      },
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, cameras keep your last face.",
+      "total": 8.5,
+      "curiosity": 6.8,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, cameras keep the last face.",
+      "total": 7.6,
+      "curiosity": 6.8,
+      "stake": 4.9,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never smile at a camera.",
+      "total": 5.8,
+      "curiosity": 5.4,
+      "stake": 1,
+      "clarity": 8,
+      "contrast": 7.5,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.5
+}

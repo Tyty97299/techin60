@@ -1,0 +1,2519 @@
+{
+  "slug": "story-night-bus",
+  "title": "In This Town, Night Buses Visit Your Memories",
+  "topic": "night bus 13 / young Mum / tomorrow's message",
+  "niche": "in-this-town",
+  "storyNumber": 2,
+  "rule": "The night bus only stops at your happiest day.",
+  "accent": "#B8F03A",
+  "accent2": "#A26BFF",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-23T11:00:00-05:00",
+  "captionLine": "The night bus stops at your happiest day. Do you get off?",
+  "hashtags": [
+    "#inthistown",
+    "#nightbus",
+    "#busstory",
+    "#storytime",
+    "#part1",
+    "#timetravel",
+    "#nostalgia",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, night buses visit your memories.",
+    "In this town, the bus only stops in your past.",
+    "In this town, never take the last bus home."
+  ],
+  "shotSummary": "25 shots inside the lime-and-violet night bus 13: hero's ticket, a fight with Mum, the glowing door to her old kitchen, young Mum waving, the photo on the fridge, a phone message from tomorrow and the little twist in the aisle.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "voice": "In this town, night buses visit your memories.",
+      "keyWord": "memories",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -5.17,
+          2.89,
+          7.76
+        ],
+        "to": [
+          -1.69,
+          2.67,
+          8.4
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -1.2
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.48,
+          1.95,
+          6.79
+        ],
+        "to": [
+          0.37,
+          1.89,
+          6
+        ],
+        "lookFrom": [
+          -0.35,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -0.35,
+          1.95,
+          0.9
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 1.12,
+          "z": 0.9,
+          "rot": 8,
+          "face": "blank"
+        },
+        {
+          "look": "driver",
+          "x": -1.12,
+          "z": -2.2,
+          "rot": 12,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.35,
+        "memory": 0.2
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "NIGHT BUSES VISIT YOUR MEMORIES"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.4,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit through the whole bus: lime seats, swinging yellow straps, the NIGHT BUS 13 sign, the driver waving by the cab and the hero in the aisle; cut to a medium push on the hero."
+    },
+    {
+      "id": "s2-02",
+      "voice": "One ticket. The bus finds your happiest day.",
+      "keyWord": "happiest",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.58,
+          1.96,
+          6.29
+        ],
+        "to": [
+          -0.44,
+          1.9,
+          5.3
+        ],
+        "lookFrom": [
+          0.33,
+          1.9,
+          -0.2
+        ],
+        "lookTo": [
+          0.33,
+          1.9,
+          -0.2
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.74,
+          1.76,
+          5.64
+        ],
+        "to": [
+          1.58,
+          1.83,
+          5.06
+        ],
+        "lookFrom": [
+          0.38,
+          1.7,
+          0.88
+        ],
+        "lookTo": [
+          0.38,
+          1.7,
+          0.88
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.71,
+      "cast": [
+        {
+          "look": "driver",
+          "x": 0.88,
+          "z": 0.45,
+          "rot": -18,
+          "face": "happy",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.67,
+          "z": 0.9,
+          "rot": 10,
+          "face": "blank",
+          "pose": "touch",
+          "hold": "ticket"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.2,
+        "memory": 0.1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Medium two-shot: the driver points at a glowing ticket in the hero's hand; snap zoom on the ticket and her fingers."
+    },
+    {
+      "id": "s2-03",
+      "voice": "Mum and I had a terrible fight.",
+      "keyWord": "fight",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.56,
+          2.1,
+          6.07
+        ],
+        "to": [
+          0.65,
+          2.04,
+          6.56
+        ],
+        "lookFrom": [
+          -0.35,
+          2.12,
+          0.9
+        ],
+        "lookTo": [
+          -0.35,
+          2.12,
+          0.9
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2.43,
+          1.74,
+          6.05
+        ],
+        "to": [
+          -2.17,
+          1.8,
+          5.4
+        ],
+        "lookFrom": [
+          -0.35,
+          1.8,
+          0.9
+        ],
+        "lookTo": [
+          -0.35,
+          1.8,
+          0.9
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.28,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.35,
+          "z": 0.9,
+          "rot": 8,
+          "face": "sad",
+          "pose": "touch",
+          "hold": "phone"
+        }
+      ],
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on the hero's sad face lit by her phone; whip cut to a low angle on the phone in her hand, screen glowing violet."
+    },
+    {
+      "id": "s2-04",
+      "voice": "I ran out. The last bus was waiting.",
+      "keyWord": "waiting",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -4.47,
+          1.97,
+          5.9
+        ],
+        "to": [
+          -4.05,
+          1.91,
+          5.22
+        ],
+        "lookFrom": [
+          -1.32,
+          1.85,
+          0.85
+        ],
+        "lookTo": [
+          -1.32,
+          1.85,
+          0.85
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          0.39,
+          3.09,
+          5.98
+        ],
+        "to": [
+          0.19,
+          2.63,
+          5.43
+        ],
+        "lookFrom": [
+          -1.57,
+          1.9,
+          0.6
+        ],
+        "lookTo": [
+          -1.57,
+          1.9,
+          0.6
+        ],
+        "fov": 52,
+        "at": 1.4
+      },
+      "seconds": 2.38,
+      "cast": [
+        {
+          "look": "driver",
+          "x": 0.4,
+          "z": 1.5,
+          "rot": -30,
+          "face": "happy",
+          "pose": "wave"
+        },
+        {
+          "look": "hero",
+          "from": [
+            1.93,
+            1
+          ],
+          "x": -1.32,
+          "z": 0.85,
+          "rot": -80,
+          "pose": "run",
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.2,
+        "memory": 0.1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Over the driver's shoulder: the hero runs in through the front of the bus; whip cut to a high orbit over the aisle as the doors hiss."
+    },
+    {
+      "id": "s2-05",
+      "voice": "The driver smiled. 'Where to, sweetheart?'",
+      "keyWord": "smiled",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.16,
+          0.8,
+          6.47
+        ],
+        "to": [
+          -0.94,
+          1.01,
+          5.81
+        ],
+        "lookFrom": [
+          0.8,
+          2.15,
+          0.45
+        ],
+        "lookTo": [
+          0.8,
+          2.15,
+          0.45
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.93,
+          1.89,
+          5.78
+        ],
+        "to": [
+          1.81,
+          1.89,
+          5.19
+        ],
+        "lookFrom": [
+          0.8,
+          1.95,
+          0.45
+        ],
+        "lookTo": [
+          0.8,
+          1.95,
+          0.45
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "cast": [
+        {
+          "look": "driver",
+          "x": 0.8,
+          "z": 0.45,
+          "rot": -20,
+          "face": "happy",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.75,
+          "z": 0.9,
+          "rot": 12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.2,
+        "memory": 0.1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle up at the smiling driver as he leans on the fare box; push in on his face from the side."
+    },
+    {
+      "id": "s2-06",
+      "voice": "I said, 'Home.' He laughed. 'Wrong answer.'",
+      "keyWord": "Wrong",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.11,
+          1.89,
+          6.08
+        ],
+        "to": [
+          0.93,
+          1.95,
+          6.08
+        ],
+        "lookFrom": [
+          -0.22,
+          1.95,
+          0.65
+        ],
+        "lookTo": [
+          -0.22,
+          1.95,
+          0.65
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.48,
+          1.89,
+          5.41
+        ],
+        "to": [
+          2.26,
+          1.89,
+          4.85
+        ],
+        "lookFrom": [
+          0.48,
+          1.95,
+          0.45
+        ],
+        "lookTo": [
+          0.48,
+          1.95,
+          0.45
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.62,
+          "z": 0.9,
+          "rot": 10,
+          "face": "shock"
+        },
+        {
+          "look": "driver",
+          "x": 0.93,
+          "z": 0.45,
+          "rot": -20,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.25,
+        "memory": 0.1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.18
+        },
+        {
+          "at": 0.7,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around the hero and the driver as he laughs at her answer; whip cut to a punch-in on his sly smile."
+    },
+    {
+      "id": "s2-07",
+      "voice": "The bus stopped. Outside was my old kitchen.",
+      "keyWord": "kitchen",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.33,
+          2.89,
+          7.87
+        ],
+        "to": [
+          0.87,
+          2.68,
+          8.12
+        ],
+        "lookFrom": [
+          0.2,
+          1.9,
+          -1.4
+        ],
+        "lookTo": [
+          0.2,
+          1.9,
+          -1.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.04,
+          1.93,
+          1.57
+        ],
+        "to": [
+          1.94,
+          1.87,
+          0.57
+        ],
+        "lookFrom": [
+          1.4,
+          1.75,
+          -4.55
+        ],
+        "lookTo": [
+          1.4,
+          1.75,
+          -4.55
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.73,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 1.12,
+          "z": 0.95,
+          "rot": 20,
+          "face": "shock"
+        },
+        {
+          "look": "driver",
+          "x": -1.12,
+          "z": -2.2,
+          "rot": 14,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boom",
+          "volume": 0.14
+        },
+        {
+          "at": 0.55,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit inside the bus: the back door is open on a glowing yellow kitchen; push in toward the warm doorway."
+    },
+    {
+      "id": "s2-08",
+      "voice": "Why was my kitchen outside the bus?",
+      "keyWord": "kitchen",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.28,
+          1.86,
+          2.88
+        ],
+        "to": [
+          0.39,
+          1.86,
+          2.09
+        ],
+        "lookFrom": [
+          1.3,
+          1.8,
+          -4.4
+        ],
+        "lookTo": [
+          1.3,
+          1.8,
+          -4.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.2,
+          2.05,
+          3.32
+        ],
+        "to": [
+          1.05,
+          2.05,
+          2.64
+        ],
+        "lookFrom": [
+          0,
+          2.05,
+          -2.3
+        ],
+        "lookTo": [
+          0,
+          2.05,
+          -2.3
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.28,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -2.3,
+          "rot": 6,
+          "face": "fear"
+        },
+        {
+          "look": "driver",
+          "x": -1.2,
+          "z": -1.4,
+          "rot": 16,
+          "pose": "shrug",
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over the hero's shoulder down the aisle to the glowing kitchen door; snap zoom on her frightened face."
+    },
+    {
+      "id": "s2-09",
+      "voice": "Young Mum was inside, stirring soup at the stove.",
+      "keyWord": "Young",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -0.51,
+          1.97,
+          5.04
+        ],
+        "to": [
+          -0.37,
+          1.91,
+          4.26
+        ],
+        "lookFrom": [
+          0.7,
+          1.85,
+          -1.8
+        ],
+        "lookTo": [
+          0.7,
+          1.85,
+          -1.8
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          2.26,
+          2.04,
+          1.93
+        ],
+        "to": [
+          2.14,
+          2.04,
+          1.35
+        ],
+        "lookFrom": [
+          1.15,
+          2.1,
+          -3.3
+        ],
+        "lookTo": [
+          1.15,
+          2.1,
+          -3.3
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.89,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.45,
+          "z": 0.9,
+          "rot": 28,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": -3.35,
+          "rot": -6,
+          "face": "happy",
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Medium two-shot down the aisle: the hero stares at young Mum standing in the glowing doorway; snap to Mum's warm smile."
+    },
+    {
+      "id": "s2-10",
+      "voice": "She looked up and waved at me.",
+      "keyWord": "waved",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          1.88,
+          2.1,
+          1.85
+        ],
+        "to": [
+          1.96,
+          2.04,
+          2.44
+        ],
+        "lookFrom": [
+          1.15,
+          2.12,
+          -3.35
+        ],
+        "lookTo": [
+          1.15,
+          2.12,
+          -3.35
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2.71,
+          1.95,
+          5.97
+        ],
+        "to": [
+          -2.42,
+          1.89,
+          5.33
+        ],
+        "lookFrom": [
+          -0.45,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -0.45,
+          1.95,
+          0.9
+        ],
+        "fov": 44,
+        "at": 1.4
+      },
+      "seconds": 1.93,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.45,
+          "z": 0.9,
+          "rot": 28,
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": -3.35,
+          "rot": -6,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.7,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on young Mum waving from the doorway; whip cut to a low angle on the hero gripping the seat."
+    },
+    {
+      "id": "s2-11",
+      "voice": "I ran. The driver grabbed my ticket.",
+      "keyWord": "grabbed",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -3.07,
+          1.91,
+          5.9
+        ],
+        "to": [
+          -2.67,
+          1.91,
+          5.21
+        ],
+        "lookFrom": [
+          -0.1,
+          1.85,
+          0.75
+        ],
+        "lookTo": [
+          -0.1,
+          1.85,
+          0.75
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.02,
+          1.8,
+          5.56
+        ],
+        "to": [
+          0.88,
+          1.86,
+          4.97
+        ],
+        "lookFrom": [
+          -0.15,
+          1.8,
+          0.85
+        ],
+        "lookTo": [
+          -0.15,
+          1.8,
+          0.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.38,
+      "cast": [
+        {
+          "look": "driver",
+          "x": 1,
+          "z": 0.35,
+          "rot": -24,
+          "face": "sly",
+          "pose": "press"
+        },
+        {
+          "look": "hero",
+          "x": -0.55,
+          "z": 0.9,
+          "rot": 12,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "ticket"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.8,
+        "memory": 0.8
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Over the driver's shoulder as his hand closes on the hero's glowing ticket; snap zoom on the ticket between their hands."
+    },
+    {
+      "id": "s2-12",
+      "voice": "'One ride back. One happy day. You choose.'",
+      "keyWord": "choose",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          2.72,
+          0.81,
+          6.43
+        ],
+        "to": [
+          2.5,
+          1.01,
+          5.67
+        ],
+        "lookFrom": [
+          0.98,
+          2.12,
+          0.35
+        ],
+        "lookTo": [
+          0.98,
+          2.12,
+          0.35
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.95,
+          1.89,
+          5.82
+        ],
+        "to": [
+          -0.31,
+          1.95,
+          5.95
+        ],
+        "lookFrom": [
+          0.43,
+          1.95,
+          0.65
+        ],
+        "lookTo": [
+          0.43,
+          1.95,
+          0.65
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "driver",
+          "x": 0.98,
+          "z": 0.35,
+          "rot": -20,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.58,
+          "z": 0.9,
+          "rot": 10,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.8,
+        "memory": 0.8
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle on the driver raising one finger; orbit around the hero as she looks back at the open door."
+    },
+    {
+      "id": "s2-13",
+      "voice": "I stepped off into the warm kitchen.",
+      "keyWord": "stepped",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.65,
+          2.79,
+          7.29
+        ],
+        "to": [
+          1.67,
+          2.58,
+          7.26
+        ],
+        "lookFrom": [
+          0.4,
+          1.8,
+          -1.8
+        ],
+        "lookTo": [
+          0.4,
+          1.8,
+          -1.8
+        ],
+        "fov": 56
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.15,
+          1.91,
+          2.82
+        ],
+        "to": [
+          1.98,
+          1.85,
+          2.04
+        ],
+        "lookFrom": [
+          0.95,
+          1.85,
+          -2.8
+        ],
+        "lookTo": [
+          0.95,
+          1.85,
+          -2.8
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.28,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -2.57,
+            1.2
+          ],
+          "x": -1.12,
+          "z": -2.55,
+          "rot": 12,
+          "pose": "walk",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 1.12,
+          "z": -3.35,
+          "rot": -10,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Wide orbit of the bus as the hero walks down the aisle to the glowing door; push in on her reaching young Mum."
+    },
+    {
+      "id": "s2-14",
+      "voice": "Mum hugged me. She smelled like birthday cake.",
+      "keyWord": "hugged",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.2,
+          1.9,
+          3.24
+        ],
+        "to": [
+          1.09,
+          1.9,
+          2.45
+        ],
+        "lookFrom": [
+          0.37,
+          1.9,
+          -2.65
+        ],
+        "lookTo": [
+          0.37,
+          1.9,
+          -2.65
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.15,
+          1.9,
+          2.52
+        ],
+        "to": [
+          1.66,
+          1.96,
+          2.54
+        ],
+        "lookFrom": [
+          0.37,
+          1.9,
+          -2.65
+        ],
+        "lookTo": [
+          0.37,
+          1.9,
+          -2.65
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.6,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.22,
+          "z": -2.5,
+          "rot": 16,
+          "face": "happy",
+          "pose": "press"
+        },
+        {
+          "look": "mum",
+          "x": 1.32,
+          "z": -3,
+          "rot": -16,
+          "face": "happy",
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Medium two-shot in the warm doorway as Mum wraps the hero in a hug; orbit around the two of them."
+    },
+    {
+      "id": "s2-15",
+      "voice": "Then I saw a photo on the fridge.",
+      "keyWord": "photo",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.35,
+          1.8,
+          2.6
+        ],
+        "to": [
+          -0.15,
+          1.86,
+          1.82
+        ],
+        "lookFrom": [
+          0.9,
+          1.8,
+          -2.4
+        ],
+        "lookTo": [
+          0.9,
+          1.8,
+          -2.4
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.52,
+          1.99,
+          2.29
+        ],
+        "to": [
+          2.35,
+          1.99,
+          1.61
+        ],
+        "lookFrom": [
+          1.2,
+          2.05,
+          -3
+        ],
+        "lookTo": [
+          1.2,
+          2.05,
+          -3
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.28,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": -2.35,
+          "rot": 4,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "photo"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -10,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "touch": true,
+      "shot": "Snap zoom on a small photo stuck to the fridge in the hero's hand; push in on young Mum watching her."
+    },
+    {
+      "id": "s2-16",
+      "voice": "It was Mum and me. I was six.",
+      "keyWord": "six",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -0.29,
+          2.1,
+          2.74
+        ],
+        "to": [
+          -0.4,
+          2.04,
+          3.22
+        ],
+        "lookFrom": [
+          0.8,
+          2.12,
+          -2.4
+        ],
+        "lookTo": [
+          0.8,
+          2.12,
+          -2.4
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.37,
+          1.9,
+          2.79
+        ],
+        "to": [
+          -0.2,
+          1.96,
+          2.78
+        ],
+        "lookFrom": [
+          0.95,
+          1.9,
+          -2.65
+        ],
+        "lookTo": [
+          0.95,
+          1.9,
+          -2.65
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": -2.35,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "photo"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.2,
+          "rot": -12,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on the hero's shocked face over the old photo; orbit around young Mum as her smile turns sly."
+    },
+    {
+      "id": "s2-17",
+      "voice": "I looked at my hands. They were small.",
+      "keyWord": "small",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.1,
+          0.79,
+          3.34
+        ],
+        "to": [
+          -0.82,
+          1,
+          2.48
+        ],
+        "lookFrom": [
+          0.8,
+          1.85,
+          -2.5
+        ],
+        "lookTo": [
+          0.8,
+          1.85,
+          -2.5
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          3.78,
+          5.02,
+          6.93
+        ],
+        "to": [
+          -0.61,
+          4.38,
+          6.82
+        ],
+        "lookFrom": [
+          0.6,
+          1.7,
+          -1.8
+        ],
+        "lookTo": [
+          0.6,
+          1.7,
+          -1.8
+        ],
+        "fov": 54,
+        "at": 1.45
+      },
+      "seconds": 2.33,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": -2.5,
+          "rot": 8,
+          "face": "fear",
+          "pose": "touch"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle up at the hero staring at her own hands; cut to a high orbit over the whole bus."
+    },
+    {
+      "id": "s2-18",
+      "voice": "Mum said, 'Eat your soup, birthday girl.'",
+      "keyWord": "soup",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.55,
+          1.9,
+          2.92
+        ],
+        "to": [
+          1.91,
+          1.96,
+          2.77
+        ],
+        "lookFrom": [
+          0.95,
+          1.9,
+          -2.7
+        ],
+        "lookTo": [
+          0.95,
+          1.9,
+          -2.7
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.27,
+          1.98,
+          1.94
+        ],
+        "to": [
+          -0.11,
+          1.98,
+          1.37
+        ],
+        "lookFrom": [
+          1.2,
+          2.08,
+          -3.2
+        ],
+        "lookTo": [
+          1.2,
+          2.08,
+          -3.2
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.49,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "happy",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0.75,
+          "z": -2.45,
+          "rot": 14,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around the two of them in the doorway: Mum points at the kitchen table, the hero frozen; push in on Mum's bright smile."
+    },
+    {
+      "id": "s2-19",
+      "voice": "I asked, 'What year is it?' She laughed.",
+      "keyWord": "year",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          4.37,
+          1.95,
+          1.83
+        ],
+        "to": [
+          3.95,
+          1.89,
+          1.15
+        ],
+        "lookFrom": [
+          1.22,
+          1.95,
+          -3.22
+        ],
+        "lookTo": [
+          1.22,
+          1.95,
+          -3.22
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.72,
+          2.04,
+          2.79
+        ],
+        "to": [
+          -0.56,
+          2.04,
+          2.21
+        ],
+        "lookFrom": [
+          0.78,
+          2.1,
+          -2.45
+        ],
+        "lookTo": [
+          0.78,
+          2.1,
+          -2.45
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.36,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.65,
+          "z": -2,
+          "rot": 20,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over the hero's shoulder at Mum laughing in the kitchen light; snap to the hero's worried face."
+    },
+    {
+      "id": "s2-20",
+      "voice": "My phone buzzed. The screen said 'Tomorrow.'",
+      "keyWord": "Tomorrow",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          2.16,
+          1.74,
+          2.31
+        ],
+        "to": [
+          1.97,
+          1.83,
+          1.64
+        ],
+        "lookFrom": [
+          0.8,
+          1.8,
+          -2.45
+        ],
+        "lookTo": [
+          0.8,
+          1.8,
+          -2.45
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.2,
+          1.95,
+          2.63
+        ],
+        "to": [
+          -0.98,
+          1.89,
+          2.07
+        ],
+        "lookFrom": [
+          0.95,
+          1.95,
+          -2.7
+        ],
+        "lookTo": [
+          0.95,
+          1.95,
+          -2.7
+        ],
+        "fov": 46,
+        "at": 1.35
+      },
+      "seconds": 2.92,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": -2.45,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "phone"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.7,
+        "memory": 0.6
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.22
+        },
+        {
+          "at": 0.5,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the hero's vibrating phone in her hand, screen glowing violet; whip cut to a two-shot as Mum's smile drops."
+    },
+    {
+      "id": "s2-21",
+      "voice": "It was a message from Mum. 'Please come home.'",
+      "keyWord": "come",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          1.89,
+          2.1,
+          2.69
+        ],
+        "to": [
+          2,
+          2.04,
+          3.17
+        ],
+        "lookFrom": [
+          0.8,
+          2.12,
+          -2.45
+        ],
+        "lookTo": [
+          0.8,
+          2.12,
+          -2.45
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.3,
+          1.85,
+          2.23
+        ],
+        "to": [
+          2.11,
+          1.81,
+          1.66
+        ],
+        "lookFrom": [
+          0.8,
+          1.85,
+          -2.38
+        ],
+        "lookTo": [
+          0.8,
+          1.85,
+          -2.38
+        ],
+        "fov": 40,
+        "at": 1.4
+      },
+      "seconds": 2.36,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": -2.45,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "phone"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.6,
+        "memory": 0.4
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on the hero reading the message in horror; push in on the glowing phone screen."
+    },
+    {
+      "id": "s2-22",
+      "voice": "The young Mum dropped her spoon.",
+      "keyWord": "spoon",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.67,
+          0.75,
+          2.61
+        ],
+        "to": [
+          -0.43,
+          0.95,
+          1.85
+        ],
+        "lookFrom": [
+          1.22,
+          2.08,
+          -3.22
+        ],
+        "lookTo": [
+          1.22,
+          2.08,
+          -3.22
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.22,
+          1.96,
+          6.08
+        ],
+        "to": [
+          1.06,
+          1.91,
+          4.89
+        ],
+        "lookFrom": [
+          0.2,
+          1.85,
+          -1.2
+        ],
+        "lookTo": [
+          0.2,
+          1.85,
+          -1.2
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.28,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "shock",
+          "pose": "shock"
+        },
+        {
+          "look": "hero",
+          "x": 0.5,
+          "z": -1.4,
+          "rot": 14,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.6,
+        "memory": 0.4
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.22
+        },
+        {
+          "at": 0.55,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle snap on young Mum throwing her hands up as her spoon clatters; push in from the aisle."
+    },
+    {
+      "id": "s2-23",
+      "voice": "She whispered, 'You brought tomorrow here.'",
+      "keyWord": "tomorrow",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.2,
+          1.95,
+          1.93
+        ],
+        "to": [
+          2.37,
+          1.95,
+          2.21
+        ],
+        "lookFrom": [
+          1.22,
+          1.95,
+          -3.22
+        ],
+        "lookTo": [
+          1.22,
+          1.95,
+          -3.22
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.07,
+          2.04,
+          1.97
+        ],
+        "to": [
+          0.07,
+          2.08,
+          1.39
+        ],
+        "lookFrom": [
+          1.22,
+          2.08,
+          -3.22
+        ],
+        "lookTo": [
+          1.22,
+          2.08,
+          -3.22
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38,
+        "at": 1.45
+      },
+      "seconds": 2.75,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.35,
+          "z": -1.85,
+          "rot": 18,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.25,
+          "z": -3.25,
+          "rot": -12,
+          "face": "fear",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "doorOpen": 0.5,
+        "memory": 0.3
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Over the hero's shoulder as young Mum points at her in fear; snap to Mum's terrified face.",
+      "twist": true
+    },
+    {
+      "id": "s2-24",
+      "voice": "Outside, the night bus honked. It was waiting.",
+      "keyWord": "waiting",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.11,
+          2.89,
+          8.05
+        ],
+        "to": [
+          1.76,
+          2.68,
+          8
+        ],
+        "lookFrom": [
+          0.1,
+          1.9,
+          -1.4
+        ],
+        "lookTo": [
+          0.1,
+          1.9,
+          -1.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.21,
+          1.92,
+          5.1
+        ],
+        "to": [
+          1.98,
+          1.92,
+          4.33
+        ],
+        "lookFrom": [
+          0.4,
+          1.8,
+          -1.2
+        ],
+        "lookTo": [
+          0.4,
+          1.8,
+          -1.2
+        ],
+        "fov": 48,
+        "at": 1.4
+      },
+      "seconds": 2.8867,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -1.6,
+          "rot": 20,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.32,
+          "z": -3.25,
+          "rot": -12,
+          "face": "fear"
+        },
+        {
+          "look": "driver",
+          "x": -1.32,
+          "z": -2.2,
+          "rot": 16,
+          "face": "sly",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 0.3
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 3,
+        "flashAt": 0.7
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.65,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the bus: the hero turns, the driver waves from the cab and the headlights flare; whip cut to a push down the aisle.",
+      "twist": true
+    },
+    {
+      "id": "s2-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "nightBus",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.6,
+          2.89,
+          8.64
+        ],
+        "to": [
+          -1.93,
+          2.68,
+          8.13
+        ],
+        "lookFrom": [
+          0.1,
+          1.9,
+          -1.4
+        ],
+        "lookTo": [
+          0.1,
+          1.9,
+          -1.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.58,
+          2.18,
+          6.99
+        ],
+        "to": [
+          2.12,
+          2.01,
+          6.49
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -2
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -2
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0,
+          "z": -1.6,
+          "rot": 20,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 1.32,
+          "z": -3.2,
+          "rot": -12,
+          "face": "fear"
+        },
+        {
+          "look": "driver",
+          "x": -1.32,
+          "z": -2.2,
+          "rot": 16,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "doorOpen": 1,
+        "memory": 0.4
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "wideSet": true,
+      "shot": "End lockup: orbit wide through the bus with the glowing kitchen door behind the hero; cut to a push on the hero, Mum and the driver.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          1.16,
+          2.13,
+          6.27
+        ],
+        "to": [
+          1.25,
+          2.01,
+          6.86
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -2
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -2
+        ],
+        "fov": 52,
+        "at": 2.9
+      },
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, night buses visit your memories.",
+      "total": 7.8,
+      "curiosity": 6.8,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 3.7,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, the bus only stops in your past.",
+      "total": 5,
+      "curiosity": 5.1,
+      "stake": 5.9,
+      "clarity": 6.7,
+      "contrast": 5.1,
+      "tension": 2.3,
+      "words": 10,
+      "ruleForm": 0.3
+    },
+    {
+      "hook": "In this town, never take the last bus home.",
+      "total": 7.5,
+      "curiosity": 8.2,
+      "stake": 1.2,
+      "clarity": 9.6,
+      "contrast": 10,
+      "tension": 8.6,
+      "words": 9,
+      "ruleForm": 1
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 7.8
+}

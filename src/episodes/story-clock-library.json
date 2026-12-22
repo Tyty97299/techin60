@@ -1,0 +1,2595 @@
+{
+  "slug": "story-clock-library",
+  "title": "In This Town, Library Books Know Your Future",
+  "topic": "clock library / book with my name / new librarian",
+  "niche": "in-this-town",
+  "storyNumber": 4,
+  "rule": "Library books show your future on the last page.",
+  "accent": "#F4C95D",
+  "accent2": "#3FD08A",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-23T17:00:00-05:00",
+  "captionLine": "You open a book and it shows your ending. Do you read on?",
+  "hashtags": [
+    "#inthistown",
+    "#librarystory",
+    "#booktale",
+    "#storytime",
+    "#part1",
+    "#scarystories",
+    "#timeloop",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, library books know your future.",
+    "In this town, every book ends with your name.",
+    "In this town, never read the last page."
+  ],
+  "shotSummary": "25 shots in a green-and-gold clock library with a glowing book on a pedestal, a rolling ladder and a brass chandelier: a book with the hero's name, a girl in her red hoodie, the lights going out, floating pages and paper hands.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this town, library books know your future.",
+      "keyWord": "future",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.86,
+          2.94,
+          8.03
+        ],
+        "to": [
+          -1.69,
+          2.73,
+          8.5
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.31,
+          1.95,
+          6.99
+        ],
+        "to": [
+          0.19,
+          1.89,
+          6.2
+        ],
+        "lookFrom": [
+          -0.55,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -0.55,
+          1.95,
+          0.9
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.57,
+          "z": 0.95,
+          "rot": 8,
+          "face": "blank"
+        },
+        {
+          "look": "librarian",
+          "x": 1.57,
+          "z": 0.4,
+          "rot": -22,
+          "face": "blank",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 0.2,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "LIBRARY BOOKS KNOW YOUR FUTURE"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.5,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit across the whole clock library: tall shelves, rolling ladder, green banker lamps, arched moon window and the glowing book on its pedestal; cut to a medium push on the hero."
+    },
+    {
+      "id": "s4-02",
+      "voice": "Open one. The last page shows your ending.",
+      "keyWord": "ending",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.81,
+          1.81,
+          3.89
+        ],
+        "to": [
+          -0.61,
+          2.01,
+          2.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.72,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          1.72,
+          -2.2
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -3,
+          1.89,
+          6.32
+        ],
+        "to": [
+          0.67,
+          1.95,
+          6.23
+        ],
+        "lookFrom": [
+          -0.5,
+          1.95,
+          0.7
+        ],
+        "lookTo": [
+          -0.5,
+          1.95,
+          0.7
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.81,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.6,
+          "z": 0.9,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.1,
+          "z": 0.3,
+          "rot": -16,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 0.9,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the glowing open book on the pedestal, its cream pages fluttering; orbit around the hero and librarian."
+    },
+    {
+      "id": "s4-03",
+      "voice": "I shelved books in the town library.",
+      "keyWord": "shelved",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -2.59,
+          1.96,
+          7.25
+        ],
+        "to": [
+          -2.41,
+          1.9,
+          6.27
+        ],
+        "lookFrom": [
+          -1.45,
+          1.9,
+          0.8
+        ],
+        "lookTo": [
+          -1.45,
+          1.9,
+          0.8
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -0.6,
+          2.86,
+          6.49
+        ],
+        "to": [
+          -0.82,
+          2.52,
+          5.73
+        ],
+        "lookFrom": [
+          -2.35,
+          1.8,
+          0.4
+        ],
+        "lookTo": [
+          -2.35,
+          1.8,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.4
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            -3.15,
+            1.15
+          ],
+          "x": -0.7,
+          "z": 0.95,
+          "rot": 80,
+          "pose": "walk",
+          "hold": "book",
+          "face": "blank"
+        },
+        {
+          "look": "librarian",
+          "x": -1.85,
+          "z": 0.45,
+          "rot": 16,
+          "face": "happy",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.65,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Medium two-shot at the reading table: the hero walks in carrying books while the librarian points to a shelf; whip cut to a high wide of the library."
+    },
+    {
+      "id": "s4-04",
+      "voice": "One night, a book had my name.",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.15,
+          1.8,
+          5.7
+        ],
+        "to": [
+          0.98,
+          1.86,
+          5.02
+        ],
+        "lookFrom": [
+          -0.05,
+          1.8,
+          0.9
+        ],
+        "lookTo": [
+          -0.05,
+          1.8,
+          0.9
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.55,
+          2.04,
+          6.16
+        ],
+        "to": [
+          -1.39,
+          2.04,
+          5.58
+        ],
+        "lookFrom": [
+          -0.05,
+          2.1,
+          0.92
+        ],
+        "lookTo": [
+          -0.05,
+          2.1,
+          0.92
+        ],
+        "fov": 40,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.05,
+          "z": 0.92,
+          "rot": 8,
+          "face": "shock",
+          "pose": "touch",
+          "hold": "book"
+        },
+        {
+          "look": "librarian",
+          "x": -1.85,
+          "z": 0.5,
+          "rot": 10,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "knock",
+          "volume": 0.14
+        }
+      ],
+      "touch": true,
+      "shot": "Snap zoom on a dark-green book held in the hero's hands, its gold title glowing; push in on her shocked face."
+    },
+    {
+      "id": "s4-05",
+      "voice": "Why was my name printed in gold?",
+      "keyWord": "gold",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.86,
+          2.1,
+          6.09
+        ],
+        "to": [
+          0.95,
+          2.04,
+          6.58
+        ],
+        "lookFrom": [
+          -0.05,
+          2.12,
+          0.92
+        ],
+        "lookTo": [
+          -0.05,
+          2.12,
+          0.92
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.47,
+          1.8,
+          5.85
+        ],
+        "to": [
+          -1.25,
+          1.86,
+          5.08
+        ],
+        "lookFrom": [
+          -0.05,
+          1.8,
+          0.9
+        ],
+        "lookTo": [
+          -0.05,
+          1.8,
+          0.9
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.05,
+          "z": 0.92,
+          "rot": 8,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "book"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Tight pull-out on the hero's worried face; snap to a low look at the gold lettering on the book."
+    },
+    {
+      "id": "s4-06",
+      "voice": "I opened it. Page one was dated tomorrow.",
+      "keyWord": "opened",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          3.31,
+          1.98,
+          3.02
+        ],
+        "to": [
+          2.83,
+          1.92,
+          2.25
+        ],
+        "lookFrom": [
+          0.05,
+          1.8,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          1.8,
+          -2.2
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.81,
+          1.81,
+          3.89
+        ],
+        "to": [
+          -0.61,
+          2.01,
+          2.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.72,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          1.72,
+          -2.2
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.7,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.25,
+          "z": 1.4,
+          "rot": 20,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.5,
+          "z": -1,
+          "rot": -24,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over the hero's shoulder down at the open book on the pedestal; snap zoom on the glowing page."
+    },
+    {
+      "id": "s4-07",
+      "voice": "It showed my house. Mum was crying outside.",
+      "keyWord": "crying",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.56,
+          1.9,
+          6.08
+        ],
+        "to": [
+          1.34,
+          1.96,
+          5.92
+        ],
+        "lookFrom": [
+          0.1,
+          1.9,
+          0.1
+        ],
+        "lookTo": [
+          0.1,
+          1.9,
+          0.1
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.98,
+          1.99,
+          5.43
+        ],
+        "to": [
+          -0.79,
+          1.99,
+          4.76
+        ],
+        "lookFrom": [
+          0.55,
+          2.05,
+          0.1
+        ],
+        "lookTo": [
+          0.55,
+          2.05,
+          0.1
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.48,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.65,
+          "z": 0.95,
+          "rot": 14,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.65,
+          "z": 0.15,
+          "rot": -10,
+          "face": "sad",
+          "pose": "scared"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.7,
+        "bookOpen": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit around the hero and her crying Mum — a vision standing in the library light; push in on Mum."
+    },
+    {
+      "id": "s4-08",
+      "voice": "Page two showed a girl in my red hoodie.",
+      "keyWord": "hoodie",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          1.25,
+          1.87,
+          3.52
+        ],
+        "to": [
+          1.08,
+          2,
+          2.74
+        ],
+        "lookFrom": [
+          0.05,
+          1.75,
+          -2.1
+        ],
+        "lookTo": [
+          0.05,
+          1.75,
+          -2.1
+        ],
+        "fov": 44
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.28,
+          1.99,
+          4.08
+        ],
+        "to": [
+          2.07,
+          1.99,
+          3.42
+        ],
+        "lookFrom": [
+          0.6,
+          2.05,
+          -1.1
+        ],
+        "lookTo": [
+          0.6,
+          2.05,
+          -1.1
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.75,
+          "z": 0.95,
+          "rot": 14,
+          "face": "shock"
+        },
+        {
+          "look": "hero",
+          "x": 0.6,
+          "z": -1.1,
+          "rot": -14,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Push-in on the open book on the pedestal as a second girl in the hero's red hoodie steps out beside it; cut to the smiling copy."
+    },
+    {
+      "id": "s4-09",
+      "voice": "She was smiling. She had my face.",
+      "keyWord": "smiling",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "tight",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.69,
+          2.03,
+          4.09
+        ],
+        "to": [
+          -0.55,
+          2.1,
+          3.51
+        ],
+        "lookFrom": [
+          0.6,
+          2.12,
+          -1.1
+        ],
+        "lookTo": [
+          0.6,
+          2.12,
+          -1.1
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.72,
+          2.05,
+          6.09
+        ],
+        "to": [
+          0.86,
+          1.99,
+          6.57
+        ],
+        "lookFrom": [
+          -0.75,
+          2.05,
+          0.95
+        ],
+        "lookTo": [
+          -0.75,
+          2.05,
+          0.95
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.43,
+      "cast": [
+        {
+          "look": "hero",
+          "x": 0.6,
+          "z": -1.1,
+          "rot": -14,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.75,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.65,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the copy's sly smile — the hero's own face; pull out on the real hero backing away."
+    },
+    {
+      "id": "s4-10",
+      "voice": "Page three showed my room. My bed was made.",
+      "keyWord": "room",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.41,
+          5.15,
+          6.81
+        ],
+        "to": [
+          1.36,
+          4.51,
+          6.62
+        ],
+        "lookFrom": [
+          0,
+          1.4,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.4,
+          0.2
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.91,
+          1.87,
+          3.94
+        ],
+        "to": [
+          0.71,
+          2,
+          2.55
+        ],
+        "lookFrom": [
+          0.05,
+          1.75,
+          -2.15
+        ],
+        "lookTo": [
+          0.05,
+          1.75,
+          -2.15
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.7,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.75,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0.6,
+          "z": -1.1,
+          "rot": -14,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "High orbit looking down on the hero, the copy and the glowing pedestal; snap zoom on the open book."
+    },
+    {
+      "id": "s4-11",
+      "voice": "I slammed it shut. The lights went out.",
+      "keyWord": "shut",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.49,
+          0.79,
+          6.5
+        ],
+        "to": [
+          1.27,
+          1,
+          5.73
+        ],
+        "lookFrom": [
+          -0.2,
+          1.85,
+          0.6
+        ],
+        "lookTo": [
+          -0.2,
+          1.85,
+          0.6
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2.89,
+          2.8,
+          7.89
+        ],
+        "to": [
+          -2.64,
+          2.47,
+          7.13
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          -1
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          -1
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.32,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.2,
+          "z": 0.6,
+          "rot": 8,
+          "face": "angry",
+          "pose": "press"
+        },
+        {
+          "look": "librarian",
+          "x": 1.4,
+          "z": 0.3,
+          "rot": -24,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.3,
+        "bookOpen": 0,
+        "lightsOut": 1,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 4,
+        "flashAt": 0.12
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.5,
+          "name": "knock",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low angle as the hero slams the book shut; whip cut to a wide shot of the library plunged into darkness."
+    },
+    {
+      "id": "s4-12",
+      "voice": "The librarian stood behind me. 'Too far.'",
+      "keyWord": "far",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          4.1,
+          1.93,
+          5.45
+        ],
+        "to": [
+          3.68,
+          1.87,
+          4.77
+        ],
+        "lookFrom": [
+          0.95,
+          2.05,
+          0.4
+        ],
+        "lookTo": [
+          0.95,
+          2.05,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.29,
+          1.99,
+          5.79
+        ],
+        "to": [
+          2.12,
+          1.93,
+          5.11
+        ],
+        "lookFrom": [
+          0.95,
+          2.05,
+          0.4
+        ],
+        "lookTo": [
+          0.95,
+          2.05,
+          0.4
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.81,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.6,
+          "z": 1.45,
+          "rot": 26,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.95,
+          "z": 0.4,
+          "rot": -16,
+          "face": "angry",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.4,
+        "lightsOut": 0.8,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.26
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over the hero's shoulder at the librarian pointing one finger; push in on her stern face."
+    },
+    {
+      "id": "s4-13",
+      "voice": "She said, 'Every book ends with a new owner.'",
+      "keyWord": "owner",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.28,
+          1.89,
+          7.23
+        ],
+        "to": [
+          1.2,
+          1.95,
+          6.95
+        ],
+        "lookFrom": [
+          0.1,
+          1.95,
+          0.7
+        ],
+        "lookTo": [
+          0.1,
+          1.95,
+          0.7
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.38,
+          1.98,
+          5.78
+        ],
+        "to": [
+          -0.21,
+          1.98,
+          5.21
+        ],
+        "lookFrom": [
+          1.15,
+          2.08,
+          0.45
+        ],
+        "lookTo": [
+          1.15,
+          2.08,
+          0.45
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.92,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.9,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.15,
+          "z": 0.45,
+          "rot": -16,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "lightsOut": 0.7,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit around the hero and the librarian; push in on the librarian's sly face."
+    },
+    {
+      "id": "s4-14",
+      "voice": "I asked who owned it. She pointed at me.",
+      "keyWord": "pointed",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.78,
+          0.76,
+          6.47
+        ],
+        "to": [
+          -0.53,
+          0.96,
+          5.71
+        ],
+        "lookFrom": [
+          1.18,
+          2.08,
+          0.45
+        ],
+        "lookTo": [
+          1.18,
+          2.08,
+          0.45
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          0.66,
+          2.04,
+          6.28
+        ],
+        "to": [
+          0.47,
+          2.04,
+          5.61
+        ],
+        "lookFrom": [
+          -0.87,
+          2.08,
+          0.95
+        ],
+        "lookTo": [
+          -0.87,
+          2.08,
+          0.95
+        ],
+        "fov": 42,
+        "at": 1.4
+      },
+      "seconds": 2.26,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": 0.98,
+          "z": 0.4,
+          "rot": -16,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": -0.58,
+          "z": 0.95,
+          "rot": 12,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "lightsOut": 0.7,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.6,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle up at the librarian pointing straight at the hero; whip cut to a punch-in on the hero's shocked face."
+    },
+    {
+      "id": "s4-15",
+      "voice": "I dropped it. It stuck to my hands.",
+      "keyWord": "stuck",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.08,
+          1.8,
+          5.68
+        ],
+        "to": [
+          0.89,
+          1.86,
+          5.01
+        ],
+        "lookFrom": [
+          -0.28,
+          1.8,
+          0.92
+        ],
+        "lookTo": [
+          -0.28,
+          1.8,
+          0.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.51,
+          1.89,
+          6.42
+        ],
+        "to": [
+          1.04,
+          1.95,
+          6.19
+        ],
+        "lookFrom": [
+          -0.28,
+          1.95,
+          0.9
+        ],
+        "lookTo": [
+          -0.28,
+          1.95,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.28,
+          "z": 0.92,
+          "rot": 8,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "book"
+        },
+        {
+          "look": "librarian",
+          "x": 1.27,
+          "z": 0.3,
+          "rot": -20,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "lightsOut": 0.4,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Snap zoom on the green book stuck to the hero's open hand; orbit around her and the smiling librarian."
+    },
+    {
+      "id": "s4-16",
+      "voice": "The pages turned on their own.",
+      "keyWord": "turned",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.61,
+          5.26,
+          4.43
+        ],
+        "to": [
+          -1.04,
+          4.4,
+          4.27
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          -1.9
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          -1.9
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -0.98,
+          2.2,
+          3.66
+        ],
+        "to": [
+          -0.77,
+          2.32,
+          2.48
+        ],
+        "lookFrom": [
+          0.05,
+          2.2,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          2.2,
+          -2.2
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.65,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.35,
+          "z": 0.4,
+          "rot": -24,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 0.5,
+        "pages": 0.8,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit over the pedestal as the book lifts and its pages turn by themselves; snap zoom on the floating pages."
+    },
+    {
+      "id": "s4-17",
+      "voice": "There I was on page forty, running.",
+      "keyWord": "running",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -4.6,
+          1.97,
+          5.9
+        ],
+        "to": [
+          -4.18,
+          1.91,
+          5.22
+        ],
+        "lookFrom": [
+          -1.45,
+          1.85,
+          0.85
+        ],
+        "lookTo": [
+          -1.45,
+          1.85,
+          0.85
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          1.88,
+          2.91,
+          7.79
+        ],
+        "to": [
+          1.6,
+          2.58,
+          7.04
+        ],
+        "lookFrom": [
+          -1.25,
+          1.85,
+          -0.8
+        ],
+        "lookTo": [
+          -1.25,
+          1.85,
+          -0.8
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.15,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": 0.65,
+          "z": 1.55,
+          "rot": -30,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "from": [
+            1.35,
+            1
+          ],
+          "x": -1.6,
+          "z": 0.85,
+          "rot": -80,
+          "pose": "run",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 1,
+        "bookFloat": 0.8,
+        "pages": 0.9,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "shot": "Over the librarian's shoulder as the hero runs through the floating pages; whip cut to a high wide."
+    },
+    {
+      "id": "s4-18",
+      "voice": "I ran. Shelves blocked every door.",
+      "keyWord": "blocked",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.63,
+          3.3,
+          13.03
+        ],
+        "to": [
+          0.89,
+          2.98,
+          13.02
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.3
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.3
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.15,
+          1.91,
+          6.33
+        ],
+        "to": [
+          -0.8,
+          1.91,
+          5.61
+        ],
+        "lookFrom": [
+          1.55,
+          1.85,
+          0.8
+        ],
+        "lookTo": [
+          1.55,
+          1.85,
+          0.8
+        ],
+        "fov": 46,
+        "at": 1.4
+      },
+      "seconds": 2.78,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            1.63,
+            1.05
+          ],
+          "x": -1.57,
+          "z": 0.8,
+          "rot": -75,
+          "pose": "run",
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.57,
+          "z": 0.2,
+          "rot": -24,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 1,
+        "bookFloat": 0.8,
+        "pages": 0.9,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.22
+        },
+        {
+          "at": 0.65,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "walk": true,
+      "wideSet": true,
+      "shot": "Wide orbit of the whole library as the hero sprints across the green floor; cut to an over-the-shoulder shot chasing her."
+    },
+    {
+      "id": "s4-19",
+      "voice": "A new chapter started under my eyes.",
+      "keyWord": "chapter",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -1.41,
+          2.1,
+          6.09
+        ],
+        "to": [
+          -1.52,
+          2.04,
+          6.57
+        ],
+        "lookFrom": [
+          -0.32,
+          2.12,
+          0.95
+        ],
+        "lookTo": [
+          -0.32,
+          2.12,
+          0.95
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          1.08,
+          1.79,
+          5.72
+        ],
+        "to": [
+          0.91,
+          1.85,
+          5.04
+        ],
+        "lookFrom": [
+          -0.12,
+          1.85,
+          0.92
+        ],
+        "lookTo": [
+          -0.12,
+          1.85,
+          0.92
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.32,
+          "z": 0.95,
+          "rot": 10,
+          "face": "fear",
+          "pose": "touch",
+          "hold": "book"
+        },
+        {
+          "look": "librarian",
+          "x": 1.23,
+          "z": 0.4,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 1,
+        "bookFloat": 0.5,
+        "pages": 0.7,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Tight pull-out on the hero's face lit by the book in her hand; snap zoom on the flicking pages."
+    },
+    {
+      "id": "s4-20",
+      "voice": "I climbed the ladder to the top shelf.",
+      "keyWord": "ladder",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.55,
+          0.79,
+          3.93
+        ],
+        "to": [
+          0.21,
+          0.99,
+          2.99
+        ],
+        "lookFrom": [
+          -1.75,
+          1.95,
+          -2.4
+        ],
+        "lookTo": [
+          -1.75,
+          1.95,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2.15,
+          2.73,
+          5.89
+        ],
+        "to": [
+          -1.93,
+          2.39,
+          5.12
+        ],
+        "lookFrom": [
+          -0.35,
+          1.85,
+          -0.4
+        ],
+        "lookTo": [
+          -0.35,
+          1.85,
+          -0.4
+        ],
+        "fov": 52,
+        "at": 1.4
+      },
+      "seconds": 2.34,
+      "cast": [
+        {
+          "look": "hero",
+          "from": [
+            0.05,
+            0.9
+          ],
+          "x": -1.85,
+          "z": -2.6,
+          "rot": 20,
+          "pose": "touch",
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.2,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 1,
+        "bookFloat": 0.8,
+        "pages": 0.8,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.65,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "walk": true,
+      "touch": true,
+      "shot": "Low angle pushing up toward the rolling ladder as the hero runs to it and grabs a rung; whip cut to a wide shot of the shelves."
+    },
+    {
+      "id": "s4-21",
+      "voice": "The book followed. It floated in the air.",
+      "keyWord": "floated",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.48,
+          5.22,
+          4.81
+        ],
+        "to": [
+          1.61,
+          4.59,
+          4.47
+        ],
+        "lookFrom": [
+          0,
+          1.6,
+          -2
+        ],
+        "lookTo": [
+          0,
+          1.6,
+          -2
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.88,
+          2.48,
+          3.69
+        ],
+        "to": [
+          0.71,
+          2.6,
+          2.5
+        ],
+        "lookFrom": [
+          0.05,
+          2.6,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          2.6,
+          -2.2
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.37,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.85,
+          "z": -0.5,
+          "rot": 24,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.3,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 1,
+        "pages": 1,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit over the library as the glowing book floats above the pedestal; snap zoom on the floating book."
+    },
+    {
+      "id": "s4-22",
+      "voice": "It opened. The last page was still wet.",
+      "keyWord": "wet",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -0.95,
+          2.57,
+          3.46
+        ],
+        "to": [
+          -0.81,
+          2.75,
+          2.67
+        ],
+        "lookFrom": [
+          0.05,
+          2.75,
+          -2.2
+        ],
+        "lookTo": [
+          0.05,
+          2.75,
+          -2.2
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.87,
+          1.99,
+          4.83
+        ],
+        "to": [
+          -1.06,
+          1.99,
+          4.16
+        ],
+        "lookFrom": [
+          -2.4,
+          2.05,
+          -0.5
+        ],
+        "lookTo": [
+          -2.4,
+          2.05,
+          -0.5
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.59,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.85,
+          "z": -0.5,
+          "rot": 24,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.3,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 1,
+        "pages": 1,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Pull-out from the floating book's last page, ink glistening; push in on the hero watching from by the ladder."
+    },
+    {
+      "id": "s4-23",
+      "voice": "It said, 'A new librarian starts tonight.'",
+      "keyWord": "librarian",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "tight",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -0.53,
+          2.04,
+          4.79
+        ],
+        "to": [
+          -0.68,
+          2.1,
+          4.21
+        ],
+        "lookFrom": [
+          -1.85,
+          2.1,
+          -0.5
+        ],
+        "lookTo": [
+          -1.85,
+          2.1,
+          -0.5
+        ],
+        "fov": 38,
+        "fovFrom": 52,
+        "fovTo": 38
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -3.1,
+          2.9,
+          7.84
+        ],
+        "to": [
+          2.14,
+          2.68,
+          7.81
+        ],
+        "lookFrom": [
+          0.55,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          0.55,
+          1.9,
+          -1.2
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.85,
+          "z": -0.5,
+          "rot": 24,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.3,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly",
+          "pose": "point"
+        }
+      ],
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 1,
+        "pages": 1,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.6,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Snap zoom on the hero's terrified face by the ladder; orbit wide over the library as the librarian points at her."
+    },
+    {
+      "id": "s4-24",
+      "voice": "The book fell. My hands turned to paper.",
+      "keyWord": "paper",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.11,
+          0.79,
+          5.53
+        ],
+        "to": [
+          -0.17,
+          0.99,
+          4.67
+        ],
+        "lookFrom": [
+          -1.85,
+          1.9,
+          -0.5
+        ],
+        "lookTo": [
+          -1.85,
+          1.9,
+          -0.5
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -3.95,
+          3.3,
+          12.65
+        ],
+        "to": [
+          -3.67,
+          2.99,
+          11.9
+        ],
+        "lookFrom": [
+          0.55,
+          1.85,
+          0.3
+        ],
+        "lookTo": [
+          0.55,
+          1.85,
+          0.3
+        ],
+        "fov": 60,
+        "at": 1.4
+      },
+      "seconds": 2.86,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.85,
+          "z": -0.5,
+          "rot": 20,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "librarian",
+          "x": 1.3,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 1,
+        "bookFloat": 0,
+        "pages": 1,
+        "lightsOut": 0.4,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.26,
+        "shake": 4
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.18
+        },
+        {
+          "at": 0.55,
+          "name": "whoosh",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Low angle on the hero staring at her pale hands as loose pages swirl around her; whip cut to a wide shot of the library.",
+      "twist": true
+    },
+    {
+      "id": "s4-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          3.33,
+          3.3,
+          13.69
+        ],
+        "to": [
+          -2.69,
+          2.98,
+          13.01
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.35
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.35
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.63,
+          2.18,
+          9.63
+        ],
+        "to": [
+          2.17,
+          2.02,
+          9.13
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.45
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.45
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.57,
+          "z": -0.4,
+          "rot": 22,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 1.57,
+          "z": 0.3,
+          "rot": -22,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "bookOpen": 1,
+        "bookFloat": 0.3,
+        "pages": 0.6,
+        "lightsOut": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "wideSet": true,
+      "shot": "End lockup: orbit wide over the clock library with the glowing book and floating pages; cut to a push on the hero and librarian.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          1.16,
+          2.13,
+          8.72
+        ],
+        "to": [
+          1.25,
+          2.02,
+          9.31
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.45
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.45
+        ],
+        "fov": 52,
+        "at": 2.9
+      },
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, library books know your future.",
+      "total": 9,
+      "curiosity": 8.6,
+      "stake": 9.4,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, every book ends with your name.",
+      "total": 7.3,
+      "curiosity": 6.4,
+      "stake": 9.2,
+      "clarity": 9.6,
+      "contrast": 9.2,
+      "tension": 2.3,
+      "words": 9,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never read the last page.",
+      "total": 5.7,
+      "curiosity": 5.8,
+      "stake": 1.4,
+      "clarity": 8,
+      "contrast": 3.5,
+      "tension": 10,
+      "words": 8,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 9
+}

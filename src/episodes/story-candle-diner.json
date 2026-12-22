@@ -1,0 +1,2537 @@
+{
+  "slug": "story-candle-diner",
+  "title": "In This Town, Candles Steal Your Family's Years",
+  "topic": "retro diner / sixteenth birthday / second cake",
+  "niche": "in-this-town",
+  "storyNumber": 3,
+  "rule": "Blowing out a candle steals one year from your family.",
+  "accent": "#FF5FA2",
+  "accent2": "#2EE6C9",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+38%",
+  "voiceStart": 0.05,
+  "voiceTail": 0.1,
+  "captionStyle": "lowerThird",
+  "publishAt": "2026-12-23T14:00:00-05:00",
+  "captionLine": "Sixteen candles. Would you blow them out?",
+  "hashtags": [
+    "#inthistown",
+    "#birthdaystory",
+    "#dinerstory",
+    "#storytime",
+    "#part1",
+    "#familytwist",
+    "#magicalrealism",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, candles steal your family's years.",
+    "In this town, candles age the ones you love.",
+    "In this town, never blow out a birthday candle."
+  ],
+  "shotSummary": "25 shots in a teal-and-pink neon diner: sixteen candles on a pink cake, Mum turning grey candle by candle, a second cake with one candle and a card for \"LILY\", old hands, and a little girl calling the hero Mummy.",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "voice": "In this town, candles steal your family's years.",
+      "keyWord": "candles",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.76,
+          2.94,
+          7.86
+        ],
+        "to": [
+          -1.66,
+          2.73,
+          8.3
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -1.1
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0.51,
+          1.95,
+          6.84
+        ],
+        "to": [
+          0.39,
+          1.89,
+          6.05
+        ],
+        "lookFrom": [
+          -0.35,
+          1.95,
+          0.75
+        ],
+        "lookTo": [
+          -0.35,
+          1.95,
+          0.75
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 1,
+          "rot": 8,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.8,
+          "rot": -12,
+          "face": "happy"
+        },
+        {
+          "look": "waitress",
+          "x": 1.75,
+          "z": 0.55,
+          "rot": -25,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "CANDLES STEAL YOUR FAMILY'S YEARS"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        },
+        {
+          "at": 0.45,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit across the whole diner: checker floor, chrome counter, glowing DINER sign, jukebox, booths and the birthday cake with all sixteen candles lit; cut to a push on the hero and Mum."
+    },
+    {
+      "id": "s3-02",
+      "voice": "One candle. One year gone from someone.",
+      "keyWord": "year",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.43,
+          1.89,
+          3.39
+        ],
+        "to": [
+          -1.24,
+          2.01,
+          2
+        ],
+        "lookFrom": [
+          -0.55,
+          1.95,
+          -2.9
+        ],
+        "lookTo": [
+          -0.55,
+          1.95,
+          -2.9
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.58,
+          1.91,
+          6
+        ],
+        "to": [
+          1.2,
+          1.97,
+          5.82
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.2
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.26,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1,
+          "z": 0.9,
+          "rot": 10,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.55,
+          "z": 0.55,
+          "rot": -12,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.55,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Snap zoom on the pink birthday cake with sixteen burning candles; orbit around the hero and Mum behind it."
+    },
+    {
+      "id": "s3-03",
+      "voice": "Tonight was my sixteenth birthday at the diner.",
+      "keyWord": "sixteenth",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.04,
+          3,
+          7.88
+        ],
+        "to": [
+          0.65,
+          2.67,
+          8.12
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -1.2
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.05,
+          1.95,
+          6.95
+        ],
+        "to": [
+          -0.88,
+          1.89,
+          5.97
+        ],
+        "lookFrom": [
+          0.05,
+          1.95,
+          0.7
+        ],
+        "lookTo": [
+          0.05,
+          1.95,
+          0.7
+        ],
+        "fov": 50,
+        "at": 1.45
+      },
+      "seconds": 2.58,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 0.95,
+          "rot": 8,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.7,
+          "rot": -12,
+          "face": "happy",
+          "pose": "cheer"
+        },
+        {
+          "look": "waitress",
+          "x": 1.75,
+          "z": 0.5,
+          "rot": -25,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the diner from the other side: neon DINER sign, jukebox, counter and the birthday party; cut to a medium two-shot."
+    },
+    {
+      "id": "s3-04",
+      "voice": "Mum lit sixteen candles and smiled.",
+      "keyWord": "lit",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.22,
+          0.76,
+          6.74
+        ],
+        "to": [
+          -0.97,
+          0.96,
+          5.87
+        ],
+        "lookFrom": [
+          0.53,
+          2.05,
+          0.65
+        ],
+        "lookTo": [
+          0.53,
+          2.05,
+          0.65
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.7,
+          1.9,
+          3.21
+        ],
+        "to": [
+          0.45,
+          2.02,
+          1.83
+        ],
+        "lookFrom": [
+          -0.37,
+          1.92,
+          -2.85
+        ],
+        "lookTo": [
+          -0.37,
+          1.92,
+          -2.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.18,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.53,
+          "z": 0.65,
+          "rot": -12,
+          "face": "happy",
+          "pose": "touch",
+          "hold": "candle"
+        },
+        {
+          "look": "girl",
+          "x": -1.02,
+          "z": 0.95,
+          "rot": 10,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.65,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Low angle up at Mum holding a burning candle, smiling at her daughter; snap zoom on the cake candles behind her."
+    },
+    {
+      "id": "s3-05",
+      "voice": "Why was she hiding her hands?",
+      "keyWord": "hands",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -4.75,
+          1.94,
+          5.95
+        ],
+        "to": [
+          -4.33,
+          1.88,
+          5.27
+        ],
+        "lookFrom": [
+          -1.6,
+          2,
+          0.9
+        ],
+        "lookTo": [
+          -1.6,
+          2,
+          0.9
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -0.07,
+          1.99,
+          6.23
+        ],
+        "to": [
+          -0.26,
+          1.93,
+          5.56
+        ],
+        "lookFrom": [
+          -1.6,
+          2.05,
+          0.9
+        ],
+        "lookTo": [
+          -1.6,
+          2.05,
+          0.9
+        ],
+        "fov": 42,
+        "at": 1.4
+      },
+      "seconds": 2.26,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.45,
+          "z": 1.4,
+          "rot": -26,
+          "face": "sly"
+        },
+        {
+          "look": "girl",
+          "x": -1.6,
+          "z": 0.9,
+          "rot": 10,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over Mum's shoulder at the hero shrugging, confused; whip cut to a tight look at the hero's worried face."
+    },
+    {
+      "id": "s3-06",
+      "voice": "I blew out one candle. Mum's hair turned grey.",
+      "keyWord": "grey",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          1.49,
+          2.1,
+          5.92
+        ],
+        "to": [
+          1.58,
+          2.04,
+          6.41
+        ],
+        "lookFrom": [
+          0.58,
+          2.12,
+          0.75
+        ],
+        "lookTo": [
+          0.58,
+          2.12,
+          0.75
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.7,
+          1.9,
+          3.17
+        ],
+        "to": [
+          -1.41,
+          2.02,
+          1.8
+        ],
+        "lookFrom": [
+          -0.42,
+          1.92,
+          -2.85
+        ],
+        "lookTo": [
+          -0.42,
+          1.92,
+          -2.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.85,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.58,
+          "z": 0.75,
+          "rot": -12,
+          "face": "shock"
+        },
+        {
+          "look": "girl",
+          "x": -0.98,
+          "z": 0.95,
+          "rot": 10,
+          "face": "sly",
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "lit": 15
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on Mum's shocked face as the hero blows; snap zoom on the cake with one candle out."
+    },
+    {
+      "id": "s3-07",
+      "voice": "I laughed. 'Nice wig, Mum.' She didn't laugh.",
+      "keyWord": "laugh",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.07,
+          1.89,
+          6.33
+        ],
+        "to": [
+          0.97,
+          1.95,
+          6.19
+        ],
+        "lookFrom": [
+          -0.37,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          -0.37,
+          1.95,
+          0.8
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.45,
+          1.98,
+          5.93
+        ],
+        "to": [
+          -1.27,
+          1.98,
+          5.36
+        ],
+        "lookFrom": [
+          0.23,
+          2.08,
+          0.75
+        ],
+        "lookTo": [
+          0.23,
+          2.08,
+          0.75
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.87,
+          "z": 0.95,
+          "rot": 12,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.68,
+          "z": 0.75,
+          "rot": -12,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "lit": 15
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around laughing girl and silent Mum; push in on Mum's sad face."
+    },
+    {
+      "id": "s3-08",
+      "voice": "Second candle. Her hands shook. The knife fell.",
+      "keyWord": "shook",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          3.6,
+          1.95,
+          5.8
+        ],
+        "to": [
+          3.18,
+          1.89,
+          5.12
+        ],
+        "lookFrom": [
+          0.45,
+          1.95,
+          0.75
+        ],
+        "lookTo": [
+          0.45,
+          1.95,
+          0.75
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.73,
+          1.9,
+          3.17
+        ],
+        "to": [
+          0.44,
+          2.02,
+          1.8
+        ],
+        "lookFrom": [
+          -0.55,
+          1.9,
+          -2.85
+        ],
+        "lookTo": [
+          -0.55,
+          1.9,
+          -2.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.4
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.45,
+          "z": 0.75,
+          "rot": -12,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "girl",
+          "x": -0.6,
+          "z": 1.35,
+          "rot": 20,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "lit": 14
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over the hero's shoulder at Mum shaking, hands raised; snap zoom on the cake with two candles out."
+    },
+    {
+      "id": "s3-09",
+      "voice": "I stopped. 'Mum, what's happening?'",
+      "keyWord": "happening",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "high",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -2.4,
+          3.62,
+          7.28
+        ],
+        "to": [
+          -2.2,
+          3.42,
+          6.5
+        ],
+        "lookFrom": [
+          -0.82,
+          2.05,
+          0.95
+        ],
+        "lookTo": [
+          -0.82,
+          2.05,
+          0.95
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.87,
+          0.82,
+          6.65
+        ],
+        "to": [
+          1.62,
+          1.03,
+          5.78
+        ],
+        "lookFrom": [
+          0.18,
+          2,
+          0.75
+        ],
+        "lookTo": [
+          0.18,
+          2,
+          0.75
+        ],
+        "fov": 48,
+        "at": 1.45
+      },
+      "seconds": 2.05,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.82,
+          "z": 0.95,
+          "rot": 10,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.73,
+          "z": 0.75,
+          "rot": -12,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "lit": 14
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "High push-in looking down at the hero as she stops; whip cut to a low push-in on Mum from below."
+    },
+    {
+      "id": "s3-10",
+      "voice": "She said, 'Keep blowing, sweetheart. It's my turn.'",
+      "keyWord": "turn",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.81,
+          1.89,
+          6.6
+        ],
+        "to": [
+          -0.94,
+          1.95,
+          6.33
+        ],
+        "lookFrom": [
+          0.23,
+          1.95,
+          0.8
+        ],
+        "lookTo": [
+          0.23,
+          1.95,
+          0.8
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.18,
+          1.98,
+          5.9
+        ],
+        "to": [
+          -0.98,
+          1.98,
+          5.34
+        ],
+        "lookFrom": [
+          0.68,
+          2.08,
+          0.78
+        ],
+        "lookTo": [
+          0.68,
+          2.08,
+          0.78
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.68,
+          "z": 0.78,
+          "rot": -12,
+          "face": "sad",
+          "pose": "press"
+        },
+        {
+          "look": "girl",
+          "x": -0.87,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "lit": 14
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Orbit around Mum leaning toward her daughter; push in on Mum's sad, steady face."
+    },
+    {
+      "id": "s3-11",
+      "voice": "Wait. Whose birthday was it?",
+      "keyWord": "Whose",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "high",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.18,
+          5.15,
+          7.01
+        ],
+        "to": [
+          1.57,
+          4.51,
+          6.71
+        ],
+        "lookFrom": [
+          0.23,
+          1.4,
+          0.4
+        ],
+        "lookTo": [
+          0.23,
+          1.4,
+          0.4
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.18,
+          1.9,
+          3.24
+        ],
+        "to": [
+          -0.98,
+          2.02,
+          1.85
+        ],
+        "lookFrom": [
+          -0.32,
+          1.9,
+          -2.85
+        ],
+        "lookTo": [
+          -0.32,
+          1.9,
+          -2.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 1.94,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.87,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.68,
+          "z": 0.78,
+          "rot": -12,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "lit": 14
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "High orbit looking down at the party table and the cake; snap zoom on the candles."
+    },
+    {
+      "id": "s3-12",
+      "voice": "Mum pushed the cake closer. 'Make a wish.'",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.99,
+          1.75,
+          3.49
+        ],
+        "to": [
+          0.8,
+          1.87,
+          2.71
+        ],
+        "lookFrom": [
+          -0.35,
+          1.75,
+          -1.9
+        ],
+        "lookTo": [
+          -0.35,
+          1.75,
+          -1.9
+        ],
+        "fov": 44
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.38,
+          1.9,
+          6.19
+        ],
+        "to": [
+          1.42,
+          1.96,
+          5.98
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          0.3
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          0.3
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.05,
+          "z": -1,
+          "rot": -8,
+          "face": "sly",
+          "pose": "touch"
+        },
+        {
+          "look": "girl",
+          "x": -0.75,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "lit": 14
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.6,
+          "name": "ding",
+          "volume": 0.16
+        }
+      ],
+      "touch": true,
+      "shot": "Insert-push on the birthday cake with Mum's hand at the plate pushing it forward; orbit around the hero watching her."
+    },
+    {
+      "id": "s3-13",
+      "voice": "I refused. She blew out the rest herself.",
+      "keyWord": "refused",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          -1.91,
+          0.76,
+          5.02
+        ],
+        "to": [
+          -1.66,
+          0.97,
+          4.26
+        ],
+        "lookFrom": [
+          0.05,
+          2.05,
+          -1
+        ],
+        "lookTo": [
+          0.05,
+          2.05,
+          -1
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.38,
+          2.82,
+          8.33
+        ],
+        "to": [
+          2.13,
+          2.49,
+          7.58
+        ],
+        "lookFrom": [
+          -0.2,
+          1.75,
+          0.4
+        ],
+        "lookTo": [
+          -0.2,
+          1.75,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.95,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.05,
+          "z": -1,
+          "rot": -8,
+          "face": "sly",
+          "pose": "press"
+        },
+        {
+          "look": "girl",
+          "from": [
+            -0.85,
+            0.2
+          ],
+          "x": -0.85,
+          "z": 0.95,
+          "rot": 12,
+          "pose": "run",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "lit": 1
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.2
+        },
+        {
+          "at": 0.55,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "walk": true,
+      "shot": "Low angle on Mum leaning over the cake and blowing as the hero steps back; whip cut to a wide shot with only one candle left."
+    },
+    {
+      "id": "s3-14",
+      "voice": "One by one, the candles went dark.",
+      "keyWord": "dark",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.9,
+          2.84
+        ],
+        "to": [
+          0.14,
+          2.02,
+          2.05
+        ],
+        "lookFrom": [
+          -0.55,
+          1.9,
+          -2.85
+        ],
+        "lookTo": [
+          -0.55,
+          1.9,
+          -2.85
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.58,
+          1.94,
+          4.33
+        ],
+        "to": [
+          1.39,
+          1.94,
+          3.66
+        ],
+        "lookFrom": [
+          0.05,
+          2,
+          -1
+        ],
+        "lookTo": [
+          0.05,
+          2,
+          -1
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.37,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.05,
+          "z": -1,
+          "rot": -8,
+          "face": "sly",
+          "pose": "press"
+        },
+        {
+          "look": "girl",
+          "x": -0.85,
+          "z": 0.95,
+          "rot": 12,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "lit": 0
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.26
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "whoosh",
+          "volume": 0.18
+        },
+        {
+          "at": 0.55,
+          "name": "knock",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Pull-out from the cake: every candle is out, a thin smoke glow left; push in on Mum's sly face."
+    },
+    {
+      "id": "s3-15",
+      "voice": "The diner went quiet. The lights flickered.",
+      "keyWord": "flickered",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.13,
+          2.89,
+          8.07
+        ],
+        "to": [
+          1.33,
+          2.68,
+          8.25
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -1.2
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.57,
+          4.92,
+          6.55
+        ],
+        "to": [
+          2.35,
+          4.4,
+          6.01
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.2
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.42,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.49,
+          "z": 0.95,
+          "rot": 12,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 1.49,
+          "z": -1,
+          "rot": -8,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "lit": 0
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.28,
+        "shake": 2,
+        "flashAt": 0.8
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.7,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the dark diner with the neon sign and jukebox flickering; whip cut to a high angle on the cake table."
+    },
+    {
+      "id": "s3-16",
+      "voice": "Mum shrank. Her apron swallowed her.",
+      "keyWord": "shrank",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "high",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -2.06,
+          5.06,
+          5.6
+        ],
+        "to": [
+          -1.76,
+          4.34,
+          4.66
+        ],
+        "lookFrom": [
+          0.05,
+          1.3,
+          -0.9
+        ],
+        "lookTo": [
+          0.05,
+          1.3,
+          -0.9
+        ],
+        "fov": 52
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.47,
+          2.04,
+          6.24
+        ],
+        "to": [
+          0.32,
+          2.04,
+          5.66
+        ],
+        "lookFrom": [
+          -0.85,
+          2.1,
+          0.95
+        ],
+        "lookTo": [
+          -0.85,
+          2.1,
+          0.95
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.58,
+      "cast": [
+        {
+          "look": "mum",
+          "x": 0.05,
+          "z": -0.9,
+          "rot": -8,
+          "face": "shock",
+          "pose": "crouch"
+        },
+        {
+          "look": "girl",
+          "x": -0.85,
+          "z": 0.95,
+          "rot": 12,
+          "face": "shock",
+          "pose": "scared"
+        }
+      ],
+      "props": {
+        "lit": 0
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.26,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boing",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "High push-in looking down at Mum crouching small in her oversized apron; snap to the hero's shocked face."
+    },
+    {
+      "id": "s3-17",
+      "voice": "She was a little girl in Mum's booth.",
+      "keyWord": "little",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.35,
+          1.83,
+          6.37
+        ],
+        "to": [
+          1.49,
+          1.89,
+          6.13
+        ],
+        "lookFrom": [
+          0.15,
+          1.65,
+          0.75
+        ],
+        "lookTo": [
+          0.15,
+          1.65,
+          0.75
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.05,
+          1.64,
+          5.81
+        ],
+        "to": [
+          -0.87,
+          1.64,
+          5.24
+        ],
+        "lookFrom": [
+          0.6,
+          1.7,
+          0.72
+        ],
+        "lookTo": [
+          0.6,
+          1.7,
+          0.72
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.26,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 12,
+          "face": "shock"
+        },
+        {
+          "look": "mia",
+          "x": 0.6,
+          "z": 0.72,
+          "rot": -8,
+          "face": "sad",
+          "scale": 0.72
+        }
+      ],
+      "props": {
+        "lit": 0
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit around the hero and the tiny girl standing where Mum was; push in on the child's sad face."
+    },
+    {
+      "id": "s3-18",
+      "voice": "She looked up. 'Are you my mummy now?'",
+      "keyWord": "mummy",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          2.5,
+          0.72,
+          6.56
+        ],
+        "to": [
+          2.25,
+          0.88,
+          5.8
+        ],
+        "lookFrom": [
+          0.6,
+          1.55,
+          0.72
+        ],
+        "lookTo": [
+          0.6,
+          1.55,
+          0.72
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -0.65,
+          1.32,
+          5.72
+        ],
+        "to": [
+          -0.52,
+          1.31,
+          5.23
+        ],
+        "lookFrom": [
+          0.6,
+          1.5,
+          0.72
+        ],
+        "lookTo": [
+          0.6,
+          1.5,
+          0.72
+        ],
+        "fov": 42,
+        "at": 1.45
+      },
+      "seconds": 2.05,
+      "cast": [
+        {
+          "look": "mia",
+          "x": 0.6,
+          "z": 0.72,
+          "rot": -8,
+          "face": "sad",
+          "scale": 0.72
+        },
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 12,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "lit": 0
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle up at the little girl looking up; push in on her face from the side."
+    },
+    {
+      "id": "s3-19",
+      "voice": "The waitress brought a second cake with one candle.",
+      "keyWord": "second",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.23,
+          2.89,
+          7.97
+        ],
+        "to": [
+          0.77,
+          2.68,
+          8.22
+        ],
+        "lookFrom": [
+          0.1,
+          1.9,
+          -1.3
+        ],
+        "lookTo": [
+          0.1,
+          1.9,
+          -1.3
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          0,
+          1.92,
+          3.46
+        ],
+        "to": [
+          0.14,
+          1.92,
+          2.67
+        ],
+        "lookFrom": [
+          1,
+          1.8,
+          -2.2
+        ],
+        "lookTo": [
+          1,
+          1.8,
+          -2.2
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.58,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 0.95,
+          "rot": 12,
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.75,
+          "rot": -8,
+          "face": "sad",
+          "scale": 0.72
+        },
+        {
+          "look": "waitress",
+          "x": 1.75,
+          "z": -1,
+          "rot": -8,
+          "face": "blank",
+          "pose": "press"
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "embers",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "click",
+          "volume": 0.16
+        }
+      ],
+      "wideSet": true,
+      "shot": "Wide orbit of the diner as the waitress sets a second cake on the counter; push in toward the single candle."
+    },
+    {
+      "id": "s3-20",
+      "voice": "The candle flickered. It showed my face.",
+      "keyWord": "flickered",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          2.18,
+          1.9,
+          3.01
+        ],
+        "to": [
+          1.97,
+          2.02,
+          1.83
+        ],
+        "lookFrom": [
+          1.15,
+          1.9,
+          -2.85
+        ],
+        "lookTo": [
+          1.15,
+          1.9,
+          -2.85
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2.23,
+          2.04,
+          6.28
+        ],
+        "to": [
+          -2.04,
+          2.04,
+          5.61
+        ],
+        "lookFrom": [
+          -0.7,
+          2.08,
+          0.95
+        ],
+        "lookTo": [
+          -0.7,
+          2.08,
+          0.95
+        ],
+        "fov": 42,
+        "at": 1.4
+      },
+      "seconds": 2.5,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.92,
+          "z": 0.95,
+          "rot": 12,
+          "face": "shock"
+        },
+        {
+          "look": "mia",
+          "x": 0.63,
+          "z": 0.75,
+          "rot": -8,
+          "face": "sly",
+          "scale": 0.72
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        },
+        {
+          "at": 0.55,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Snap zoom on the second cake's single candle and its \"LILY\" card; whip cut to a punch-in on the hero's shocked face."
+    },
+    {
+      "id": "s3-21",
+      "voice": "I looked down. My hands were wrinkled and old.",
+      "keyWord": "old",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "tight",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          -1.79,
+          2.1,
+          6.09
+        ],
+        "to": [
+          -1.92,
+          2.04,
+          6.67
+        ],
+        "lookFrom": [
+          -0.7,
+          2.1,
+          0.95
+        ],
+        "lookTo": [
+          -0.7,
+          2.1,
+          0.95
+        ],
+        "fov": 38
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.33,
+          0.73,
+          6.53
+        ],
+        "to": [
+          1.06,
+          0.94,
+          5.78
+        ],
+        "lookFrom": [
+          -0.7,
+          1.8,
+          0.95
+        ],
+        "lookTo": [
+          -0.7,
+          1.8,
+          0.95
+        ],
+        "fov": 46,
+        "at": 1.45
+      },
+      "seconds": 2.58,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.7,
+          "z": 0.95,
+          "rot": 10,
+          "face": "fear",
+          "pose": "touch"
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 2
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "knock",
+          "volume": 0.2
+        },
+        {
+          "at": 0.6,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Tight pull-out on the hero staring at her own hands; low push-in on her trembling hands."
+    },
+    {
+      "id": "s3-22",
+      "voice": "Mum giggled and reached up. 'Carry me, Mummy.'",
+      "keyWord": "Mummy",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.57,
+          1.73,
+          6.24
+        ],
+        "to": [
+          -0.98,
+          1.79,
+          6.13
+        ],
+        "lookFrom": [
+          0.15,
+          1.55,
+          0.8
+        ],
+        "lookTo": [
+          0.15,
+          1.55,
+          0.8
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          2.07,
+          1.32,
+          5.86
+        ],
+        "to": [
+          1.91,
+          1.31,
+          5.29
+        ],
+        "lookFrom": [
+          0.6,
+          1.5,
+          0.72
+        ],
+        "lookTo": [
+          0.6,
+          1.5,
+          0.72
+        ],
+        "fov": 44,
+        "at": 1.45
+      },
+      "seconds": 2.55,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 12,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.6,
+          "z": 0.72,
+          "rot": -8,
+          "face": "happy",
+          "pose": "cheer",
+          "scale": 0.72
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Orbit around the hero and the giggling little girl reaching up with both arms; push in on the child."
+    },
+    {
+      "id": "s3-23",
+      "voice": "A card read, 'Happy forty-sixth, Lily.'",
+      "keyWord": "Lily",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.76,
+          1.61,
+          3.12
+        ],
+        "to": [
+          0.9,
+          1.8,
+          2.33
+        ],
+        "lookFrom": [
+          1.72,
+          1.55,
+          -2.35
+        ],
+        "lookTo": [
+          1.72,
+          1.55,
+          -2.35
+        ],
+        "fov": 42
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          0.62,
+          2.04,
+          6.24
+        ],
+        "to": [
+          0.47,
+          2.04,
+          5.66
+        ],
+        "lookFrom": [
+          -0.7,
+          2.1,
+          0.95
+        ],
+        "lookTo": [
+          -0.7,
+          2.1,
+          0.95
+        ],
+        "fov": 40,
+        "fovFrom": 54,
+        "fovTo": 40,
+        "at": 1.45
+      },
+      "seconds": 2.86,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 10,
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.6,
+          "z": 0.72,
+          "rot": -8,
+          "face": "happy",
+          "scale": 0.72
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Pull-out from the little \"LILY\" card beside the second cake; snap zoom on the hero's face as she reads it.",
+      "twist": true
+    },
+    {
+      "id": "s3-24",
+      "voice": "I picked up the knife. 'Who blows out mine?'",
+      "keyWord": "mine",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          1.01,
+          0.76,
+          6.97
+        ],
+        "to": [
+          0.76,
+          0.97,
+          6.21
+        ],
+        "lookFrom": [
+          -0.95,
+          2.05,
+          0.95
+        ],
+        "lookTo": [
+          -0.95,
+          2.05,
+          0.95
+        ],
+        "fov": 48,
+        "fovFrom": 62,
+        "fovTo": 48
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -3.17,
+          2.81,
+          7.23
+        ],
+        "to": [
+          -2.9,
+          2.48,
+          6.48
+        ],
+        "lookFrom": [
+          -0.25,
+          1.85,
+          -0.8
+        ],
+        "lookTo": [
+          -0.25,
+          1.85,
+          -0.8
+        ],
+        "fov": 54,
+        "at": 1.4
+      },
+      "seconds": 2.6467,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.95,
+          "z": 0.95,
+          "rot": 10,
+          "face": "angry",
+          "pose": "point"
+        },
+        {
+          "look": "mia",
+          "x": 0.6,
+          "z": 0.72,
+          "rot": -8,
+          "face": "sly",
+          "scale": 0.72
+        },
+        {
+          "look": "waitress",
+          "x": 1.25,
+          "z": -1,
+          "rot": -8,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24,
+        "shake": 3
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.55,
+          "name": "whoosh",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle on the hero pointing at the second cake; whip cut to a wide shot of the diner and the two cakes.",
+      "twist": true
+    },
+    {
+      "id": "s3-25",
+      "voice": "Comment PART 2 if you want the rest.",
+      "keyWord": "PART",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.45,
+          2.95,
+          8.64
+        ],
+        "to": [
+          -1.98,
+          2.73,
+          8.14
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -1.2
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -1.2
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -2.63,
+          2.18,
+          9.88
+        ],
+        "to": [
+          2.17,
+          2.02,
+          9.38
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.7
+        ],
+        "fov": 56,
+        "at": 1.45
+      },
+      "seconds": 4.2,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.75,
+          "z": 0.95,
+          "rot": 10,
+          "face": "angry"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.72,
+          "rot": -8,
+          "face": "sly",
+          "scale": 0.72
+        },
+        {
+          "look": "waitress",
+          "x": 1.75,
+          "z": -1,
+          "rot": -8,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "lit": 0,
+        "secondCake": true
+      },
+      "fx": {
+        "particles": "sparks",
+        "fog": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PART 2 if you want the rest"
+      },
+      "wideSet": true,
+      "shot": "End lockup: orbit wide over the neon diner with the two cakes and the little girl; cut to a push on the hero and child.",
+      "cam3": {
+        "move": "pull",
+        "from": [
+          1.16,
+          2.13,
+          8.97
+        ],
+        "to": [
+          1.25,
+          2.02,
+          9.56
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.7
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.7
+        ],
+        "fov": 52,
+        "at": 2.9
+      },
+      "voiceStart": 0.22,
+      "voiceTail": 0.3
+    }
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, candles steal your family's years.",
+      "total": 8.6,
+      "curiosity": 6.6,
+      "stake": 10.2,
+      "clarity": 10,
+      "contrast": 9.2,
+      "tension": 6.9,
+      "words": 8,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, candles age the ones you love.",
+      "total": 7.2,
+      "curiosity": 6.2,
+      "stake": 5.5,
+      "clarity": 9.6,
+      "contrast": 9.2,
+      "tension": 5.5,
+      "words": 9,
+      "ruleForm": 1
+    },
+    {
+      "hook": "In this town, never blow out a birthday candle.",
+      "total": 5.5,
+      "curiosity": 5.6,
+      "stake": 1.4,
+      "clarity": 7.6,
+      "contrast": 7.5,
+      "tension": 5.5,
+      "words": 9,
+      "ruleForm": 0.45
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6
+}
