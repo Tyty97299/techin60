@@ -102,6 +102,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -116,7 +117,29 @@ jobs:
       - name: Batch 2026-12-24 shot and story gate
         run: node scripts/check-v6.mjs
       - name: Visual sanity check (captions + safe zones, all 5 stories)
-        run: node scripts/sanity.mjs $BATCH_SLUGS
+        run: |
+          {
+            echo "--- env ---"; node -v; uname -a;
+            CH=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1);
+            echo "chrome=$CH";
+            if [ -n "$CH" ]; then ldd "$CH" 2>&1 | grep "not found" || echo "no missing chrome libs"; fi
+            echo "--- sanity ---";
+            node scripts/sanity.mjs $BATCH_SLUGS 2>&1;
+            echo "SANITY_EXIT=$?";
+          } | tee /tmp/sanity.txt
+          grep -q "SANITY_EXIT=0" /tmp/sanity.txt
+      - name: Publish sanity log on failure
+        if: failure()
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          cp /tmp/sanity.txt docs/_sanity-debug.txt 2>/dev/null || echo "no sanity output captured" > docs/_sanity-debug.txt
+          git add docs/_sanity-debug.txt
+          git commit -m "debug: batch 2026-12-24 sanity log [skip ci]" || true
+          git pull --rebase --autostash origin main || true
+          git push origin main || echo "WARN: debug push skipped"
 
   render:
     needs: [prepare, sanity]
