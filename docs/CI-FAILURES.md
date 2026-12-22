@@ -55,3 +55,15 @@ Every GitHub Actions failure notice is written here with what failed and how to 
 - **Fixed in the episode:** `src/episodes/story-shadow-lie.json` (shot s5-01) now uses the short tag `LIES SHRINK YOUR SHADOW.`; the generator is `out/story_1224_5_shadow.mjs` (`hookSmall`).
 - **Verified locally:** `node scripts/sanity.mjs story-train-voice story-well-name story-mirror-spare story-toy-secret story-shadow-lie` -> 5/5 PASS, 0 overlaps, 0 safe-zone exits; the same run also passed the new v4 remakes (10/10 PASS, 2960 sample frames).
 - **Workflow:** `render-1222-v4.yml` runs the v4 remake; it syncs the tarball that carries this fix, and pushes the fixed engine, episode JSON and docs back to main in its prepare job. The batch-2026-12-24 render workflow (`render-1224-v6.yml`) gets the same fixed tarball URL, so its next overnight run passes the sanity gate.
+
+## 2026-12-22 15:00Z - storytime voice batch, story-night-bus + story-candle-diner duration gate
+
+Run 51085642086 (render-voice-all): all renders succeeded except the duration
+gate on story-night-bus (1954 frames, 65.13 s) and story-candle-diner (1956
+frames, 65.20 s). Cause: extra frames were added to the last shot of the five
+2026-12-23 stories, but those stories already totalled exactly 1950 frames in
+the engine (JS `Math.round`). Resolution: the added frames were removed (last
+shot back to 4.2 s, JS frame total 1950 = 65.00 s for all five) and those two
+stories were re-rendered. The other 3 stories (photo-face 1952, clock-library,
+letter-next 1953) passed and stay as rendered.
+

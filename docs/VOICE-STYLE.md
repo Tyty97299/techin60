@@ -128,8 +128,8 @@ The storytime layer is now the voice for the whole run:
 * Every line fits its shot: 0 overflows across all 10 stories. `scripts/tts.py`
   (single story) and `scripts/tts_storytime_batch.py <slugs...>` (parallel batch)
   write the mp3s + manifests with the `perf` plan for each line.
-* Timing: `voiceStart` 0.05 s, `voiceTail` 0.08 s; 12-23 end shot extended by
-  1-6 frames so every file is exactly 1950 frames = 65.00 s.
+* Timing: `voiceStart` 0.05 s, `voiceTail` 0.08 s; every file is exactly 1950
+  frames = 65.00 s (gate 64.9-65.1 s).
 * Mix: voice 1.0; SFX whoosh 0.18, click 0.13, pop 0.16, ding 0.19, boing 0.19,
   boom 0.21, knock 0.27, bell 0.19; no music bed in these stories.
 * Gates: `node scripts/check-v4.mjs` passes the 5 v4 stories (storytime voice +
