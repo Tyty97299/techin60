@@ -1,4 +1,4 @@
-name: Re-render 12-23 voice fix (story-night-bus, story-candle-diner -> batch-2026-12-23-voice)
+name: Re-render 12-23 voice fix (night-bus, candle-diner, clock-library -> batch-2026-12-23-voice)
 
 on:
   workflow_dispatch:
@@ -26,6 +26,7 @@ jobs:
         slug:
           - story-night-bus
           - story-candle-diner
+          - story-clock-library
     steps:
       - uses: actions/checkout@v4
         with:
@@ -86,6 +87,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          sleep 15
+          sleep 30
           gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort
           test "$(gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | wc -l)" -eq 10
