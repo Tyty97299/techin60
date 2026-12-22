@@ -1,0 +1,54 @@
+{
+  "release": "batch-2026-12-22-v4",
+  "date": "2026-12-22",
+  "format": "In This Town — experiment remake (rule-first hook + labelled THE TRICK + one comment word per story, 65 s)",
+  "ctaWords": {
+    "story-mirror-midnight": "PART 2",
+    "story-last-train": "TOWN",
+    "story-wish-costs": "RULE",
+    "story-last-call": "TOMORROW",
+    "story-pick-your-shadow": "SHADOW"
+  },
+  "episodes": [
+    {
+      "slug": "story-mirror-midnight",
+      "slot": "2026-12-22T11:00:00-05:00",
+      "rule": "In this town, your reflection walks at midnight.",
+      "title": "In This Town, Your Reflection Leaves at Midnight",
+      "experiment": "Cold-open rule hook + labelled THE TRICK at 32 s (copies imitate you), then the hero uses the trick against the copy.",
+      "ctaWord": "PART 2"
+    },
+    {
+      "slug": "story-last-train",
+      "slot": "2026-12-22T14:00:00-05:00",
+      "rule": "In this town, last trains keep your soul.",
+      "title": "In This Town, the Last Train Keeps One Soul",
+      "experiment": "Number-first hook (\"12:01, one train, one passenger\") with the rule tag, plus a labelled THE TRICK volunteer reveal at 32 s.",
+      "ctaWord": "TOWN"
+    },
+    {
+      "slug": "story-wish-costs",
+      "slot": "2026-12-22T17:00:00-05:00",
+      "rule": "In this town, every wish costs one memory.",
+      "title": "In This Town, Every Wish Costs One Memory",
+      "experiment": "Caption opens on the rule in capitals, and the midpoint THE TRICK names the real price (memories, not coins).",
+      "ctaWord": "RULE"
+    },
+    {
+      "slug": "story-last-call",
+      "slot": "2026-12-22T20:00:00-05:00",
+      "rule": "In this town, last calls come from tomorrow.",
+      "title": "In This Town, Last Calls Come From Tomorrow",
+      "experiment": "Warning-question hook and a midpoint THE TRICK that reframes the caller (\"she is not warning you, she is rehearsing you\").",
+      "ctaWord": "TOMORROW"
+    },
+    {
+      "slug": "story-pick-your-shadow",
+      "slot": "2026-12-22T08:00:00-05:00",
+      "rule": "At thirteen, you pick your shadow from the Shadow Hall.",
+      "title": "In This Town, You Pick Your Shadow at Thirteen",
+      "experiment": "SHADOW comment keyword and a midpoint THE TRICK (\"the shadows choose the hooks\") so the twist pays off the label.",
+      "ctaWord": "SHADOW"
+    }
+  ]
+}

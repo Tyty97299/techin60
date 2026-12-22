@@ -3,6 +3,8 @@
   "title": "In This Town, Shadows Pay for Every Lie",
   "topic": "Shadow Hall / broken trophy / the boy with no shadow",
   "niche": "in-this-town",
+  "release": "batch-2026-12-24",
+  "ctaWord": "PART 2",
   "storyNumber": 5,
   "rule": "In this town, every lie shrinks your shadow.",
   "names": [
@@ -159,7 +161,7 @@
       "voiceStart": 0.05,
       "hook": {
         "big": "IN THIS TOWN...",
-        "small": "IN THIS TOWN, EVERY LIE SHRINKS YOUR SHADOW."
+        "small": "LIES SHRINK YOUR SHADOW."
       }
     },
     {
@@ -721,14 +723,40 @@
       "cam": {
         "move": "snap",
         "from": [
-          0.8,
-          1.55,
-          4
+          0.9,
+          1.62,
+          5.2
         ],
         "to": [
           0.3,
-          1.4,
-          3.3
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0,
+          1.45,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
         ],
         "lookFrom": [
           0,
@@ -741,32 +769,6 @@
           1
         ],
         "fov": 48,
-        "fovFrom": 56,
-        "fovTo": 42
-      },
-      "cam2": {
-        "move": "pull",
-        "from": [
-          0.25,
-          1.42,
-          3.5
-        ],
-        "to": [
-          0.8,
-          1.62,
-          4.4
-        ],
-        "lookFrom": [
-          0,
-          1.45,
-          1
-        ],
-        "lookTo": [
-          0,
-          1.45,
-          1
-        ],
-        "fov": 46,
         "at": 1.5333
       },
       "seconds": 3.0667,

@@ -61,3 +61,15 @@ Compare the experiments across batches here. Every experiment in `src/episodes/b
 | Visual style: 2D cartoon character in a 3D room with 3D camera moves | `explainer-touchscreen` | 0 | 0 | 0x virality |
 
 The two flat-vector cartoon experiments in the exaggerated lane beat the account average. The pop-caption What-if and the 3D-room explainer did not get views. The sample is very small (one video each), so treat this as a hint, not proof.
+
+## batch-2026-12-22-v4 — labelled trick + comment word experiment (2026-12-22)
+
+Remake of today's 5 stories. Every story plants a `THE TRICK` badge and "Here is the trick: ..." line at shot 11 (about 31 s), ends the caption with one capitalised comment word, and follows `docs/STYLE-SHEET.md`.
+
+| Slug | Idea under test | Comment word | Logged metric (to fill after posting) |
+| --- | --- | --- | --- |
+| story-mirror-midnight | Cold-open rule + trick names the copy's weakness (she copies you), hero uses it | PART 2 | comments, avg watch % |
+| story-last-train | Number-first hook + trick says the train only takes volunteers | TOWN | comments, avg watch % |
+| story-wish-costs | Caption opens with the rule in caps + trick says the well takes memories, not coins | RULE | comments, avg watch % |
+| story-last-call | Warning-question hook + trick reframes the caller (rehearsing you) | TOMORROW | comments, avg watch % |
+| story-pick-your-shadow | SHADOW keyword + trick says the shadows choose the hooks | SHADOW | comments, avg watch % |

@@ -1,19 +1,29 @@
 {
   "slug": "story-last-train",
   "title": "In This Town, the Last Train Keeps One Soul",
-  "topic": "night train platform / Leo / bedroom wall",
+  "topic": "night platform / last train takes one / the ticket with your name",
   "niche": "in-this-town",
+  "release": "batch-2026-12-22-v4",
+  "experiment": "Number-first hook (\"12:01, one train, one passenger\") with the rule tag, plus a labelled THE TRICK volunteer reveal at 32 s.",
+  "trickShot": "s2-11",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; 100% real camera moves with a cut every 1.53 s; 1-2 word captions at 48-54 px; voice + SFX, no music; CTA TOWN.",
+  "ctaWord": "TOWN",
   "storyNumber": 2,
-  "rule": "The last train keeps one passenger every night.",
-  "accent": "#FFB347",
-  "accent2": "#5FA8FF",
+  "rule": "In this town, last trains keep your soul.",
+  "names": [
+    "Leo",
+    "Rose",
+    "Mr. Vale"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#4A8CFF",
   "voice": "en-US-AndrewMultilingualNeural",
   "rate": "+38%",
   "voiceStart": 0.05,
-  "voiceTail": 0.1,
-  "captionStyle": "lowerThird",
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
   "publishAt": "2026-12-22T14:00:00-05:00",
-  "captionLine": "The last train leaves at 12:01. Would you get on?",
+  "captionLine": "RULE: the last train keeps one soul every night. Would you get on? PART 1. Made-up story. Comment TOWN",
   "hashtags": [
     "#inthistown",
     "#nighttrain",
@@ -21,15 +31,15 @@
     "#storytime",
     "#part1",
     "#ghoststory",
-    "#midnighttale",
-    "#twistending"
+    "#twistending",
+    "#midnighttale"
   ],
   "altHooks": [
     "In this town, last trains keep your soul.",
-    "In this town, never walk a friend to the last train.",
-    "In this town, the midnight train always leaves with one passenger."
+    "In this town, the last train takes one soul.",
+    "In this town, never ride the last train."
   ],
-  "shotSummary": "24 shots on the amber night platform + bedroom: Leo's ticket, the door with no driver, \"one passenger only\", the doors slam, Leo sitting on the bed looking forty, a ticket with my name, and a train door opening in the bedroom wall.",
+  "shotSummary": "21 shots on the night platform: Leo asks for one favour, the 12:01 train arrives with no driver, one door opens for one passenger, the trick says the train only takes volunteers, Leo and Rose both hold tickets with the hero's name, and the platform wall opens into a train door.",
   "scenes": [
     {
       "id": "s2-01",
@@ -37,360 +47,437 @@
       "keyWord": "soul",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "wide",
+      "move": "push",
+      "beat": "rule",
       "cam": {
+        "move": "push",
         "from": [
-          0,
-          2.02,
-          7.95
+          0.5,
+          2.15,
+          8.4
         ],
         "to": [
-          0,
-          1.34,
-          6.15
+          -0.35,
+          1.6,
+          7
         ],
         "lookFrom": [
           0,
-          1.8,
-          -1.6
+          1.65,
+          0.2
         ],
         "lookTo": [
           0,
-          1.8,
-          -1.6
+          1.65,
+          0.2
         ],
-        "fov": 56
+        "fov": 58
       },
-      "seconds": 2.73,
       "cam2": {
-        "at": 1.8,
+        "move": "orbit",
         "from": [
-          -0.64,
-          1.17,
-          4.34
+          2.87,
+          1.75,
+          6.59
         ],
         "to": [
-          0.03,
-          1.21,
-          4.29
+          -1.77,
+          1.95,
+          6.61
         ],
         "lookFrom": [
-          -0.5,
+          0,
           1.65,
-          0.85
+          0.2
         ],
         "lookTo": [
-          -0.5,
+          0,
           1.65,
-          0.85
+          0.2
         ],
-        "fov": 46
+        "fov": 57,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
           "look": "hero",
-          "x": 0.45,
-          "z": 0.9,
-          "rot": -8,
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "face": "blank"
         },
         {
           "look": "leo",
-          "x": -0.65,
-          "z": 0.8,
-          "rot": 10,
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
           "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
         }
       ],
+      "wideSet": true,
       "props": {
-        "trainOpen": 0.25
+        "signText": "LAST TRAIN 12:01"
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.4
-      },
-      "hook": {
-        "big": "IN THIS TOWN...",
-        "small": "THE LAST TRAIN KEEPS ONE SOUL"
+        "fog": 0.42,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.05,
           "name": "whoosh",
           "volume": 0.16
-        },
-        {
-          "at": 0.35,
-          "name": "boom",
-          "volume": 0.14
         }
       ],
-      "shot": "Wide hook push-in on the foggy night platform with the dark train behind the two friends; cut to a close two shot."
+      "shot": "Wide orbit along the night platform: the glowing train waits behind the hero, Leo, Mr. Vale and Rose under the sign LAST TRAIN 12:01.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, LAST TRAINS KEEP YOUR SOUL."
+      }
     },
     {
       "id": "s2-02",
-      "voice": "Every night, it takes someone and leaves.",
-      "keyWord": "takes",
+      "voice": "At 12:01, one train takes one passenger.",
+      "keyWord": "12:01",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "people",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.23,
-          1.93,
-          6.95
+          -1.51,
+          1.68,
+          4.96
         ],
         "to": [
-          0.23,
-          1.59,
-          6.15
+          1.33,
+          1.56,
+          5.27
         ],
         "lookFrom": [
           0,
           1.65,
-          -1.4
+          0.2
         ],
         "lookTo": [
           0,
           1.65,
-          -1.4
+          0.2
         ],
-        "fov": 54
+        "fov": 48
       },
-      "seconds": 2.87,
       "cam2": {
-        "at": 1.5,
+        "move": "snap",
         "from": [
-          1.73,
-          1.68,
-          3.34
+          -1.75,
+          1.72,
+          5.4
         ],
         "to": [
-          1.26,
-          1.68,
-          2.75
+          -1.35,
+          1.62,
+          4.75
         ],
         "lookFrom": [
-          0.9,
-          1.8,
-          -2.6
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.9,
-          1.8,
-          -2.6
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 46
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "x": -1.3,
-          "z": 0.8,
-          "rot": 15,
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
           "face": "fear"
         },
         {
           "look": "leo",
-          "x": 0.75,
-          "z": 0.9,
-          "rot": -10,
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sad"
         },
         {
           "look": "conductor",
-          "x": 0.95,
-          "z": -1.75,
-          "rot": 6,
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
           "face": "blank"
         }
       ],
       "props": {
-        "trainOpen": 0.6
+        "signText": "LAST TRAIN 12:01"
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.45
+        "fog": 0.4,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "whoosh",
+          "name": "click",
           "volume": 0.2
         }
       ],
-      "shot": "Wide: an open train door glows amber while the silent conductor waits beside it; cut to the doorway."
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "12:01",
+          "x": 760,
+          "y": 330,
+          "size": 58,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot push-in: the hero points at the station clock reading 12:01 while Leo holds his ticket tight and Mr. Vale watches."
     },
     {
       "id": "s2-03",
-      "voice": "My best friend Leo asked me one favour.",
+      "voice": "My friend Leo asked me one favour.",
       "keyWord": "favour",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "ots",
+      "move": "push",
+      "beat": "people",
       "cam": {
+        "move": "push",
         "from": [
-          0.24,
-          1.66,
-          6.15
+          -1.9,
+          1.75,
+          5.3
         ],
         "to": [
-          0.25,
-          1.6,
-          5.35
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.8
-        ],
-        "fov": 50
-      },
-      "seconds": 2.65,
-      "cam2": {
-        "at": 1.4,
-        "from": [
-          1.6,
-          1.68,
-          4.36
-        ],
-        "to": [
-          1.33,
-          1.64,
-          4.42
-        ],
-        "lookFrom": [
-          0.6,
-          1.82,
-          0.82
-        ],
-        "lookTo": [
-          0.6,
-          1.82,
-          0.82
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "x": -0.45,
-          "z": 0.85,
-          "rot": 8,
-          "pose": "point",
-          "face": "sad"
-        },
-        {
-          "look": "hero",
-          "x": 0.6,
-          "z": 0.8,
-          "rot": -10,
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "trainOpen": 0.2
-      },
-      "fx": {
-        "particles": "snow",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Two shot: Leo turns to the hero and points at the platform; cut to the hero listening."
-    },
-    {
-      "id": "s2-04",
-      "voice": "'Walk me to the station. Nothing more.'",
-      "keyWord": "Nothing",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.63,
-          1.6,
-          5.34
-        ],
-        "to": [
-          0.27,
-          1.53,
-          4.65
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.8
-        ],
-        "fov": 46
-      },
-      "seconds": 2.28,
-      "cam2": {
-        "at": 1.2,
-        "from": [
-          1.61,
-          1.66,
-          4.54
-        ],
-        "to": [
-          1.32,
+          -1.3,
           1.62,
           4.6
         ],
         "lookFrom": [
-          0.6,
-          1.8,
-          0.8
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.6,
-          1.8,
-          0.8
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 42
+        "fov": 47
       },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.37
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.73
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "leo",
-          "x": -0.4,
-          "z": 0.85,
-          "rot": 8,
-          "face": "fear"
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
         },
         {
           "look": "hero",
-          "x": 0.6,
-          "z": 0.8,
-          "rot": -10,
-          "face": "fear"
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
         }
       ],
       "props": {
-        "trainOpen": 0.3
+        "signText": "LAST TRAIN 12:01"
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.35
+        "fog": 0.4,
+        "particles": "embers"
       },
       "sfx": [
         {
-          "at": 0.35,
-          "name": "click",
-          "volume": 0.18
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
         }
       ],
-      "shot": "Push-in on the two friends; cut to the hero's face as she hears the rule."
+      "shot": "Over-the-shoulder shot: Leo asks the hero something with both hands on his ticket; Rose stands near the glass doors."
+    },
+    {
+      "id": "s2-04",
+      "voice": "'Walk me to the platform. Nothing more.'",
+      "keyWord": "Nothing",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.03
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.12
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle: Leo points at the platform floor and begs with wide eyes; the hero and Mr. Vale stand beside him."
     },
     {
       "id": "s2-05",
@@ -398,259 +485,321 @@
       "keyWord": "ticket",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat1",
       "cam": {
+        "move": "push",
         "from": [
-          0.39,
-          1.67,
-          4.95
+          0.5,
+          2.15,
+          8.4
         ],
         "to": [
-          0.29,
+          -0.35,
           1.6,
-          4.52
+          7
         ],
         "lookFrom": [
           0,
-          1.6,
-          0.85
+          1.65,
+          0.2
         ],
         "lookTo": [
           0,
-          1.6,
-          0.85
+          1.65,
+          0.2
         ],
-        "fov": 44
+        "fov": 58
       },
-      "seconds": 2.06,
       "cam2": {
-        "at": 1.2,
+        "move": "orbit",
         "from": [
-          1.78,
-          1.62,
-          4.36
+          2.87,
+          1.75,
+          6.59
         ],
         "to": [
-          1.68,
-          1.6,
-          4.41
+          -1.77,
+          1.95,
+          6.61
         ],
         "lookFrom": [
-          0.05,
-          1.35,
-          0.9
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.05,
-          1.35,
-          0.9
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 42
+        "fov": 57,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "leo",
+          "look": "girl",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
           "x": 0,
-          "z": 0.85,
-          "pose": "stand",
-          "hold": "ticket",
-          "face": "fear"
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "blank",
+          "from": [
+            2.4,
+            1.68
+          ]
+        },
+        {
+          "look": "leo",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "sad",
+          "from": [
+            -1.3,
+            1.81
+          ]
         }
       ],
+      "walk": true,
       "props": {
-        "trainOpen": 0.3
+        "signText": "LAST TRAIN 12:01"
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.35
+        "fog": 0.46,
+        "particles": "embers"
       },
       "sfx": [
         {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.18
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.16
         }
       ],
-      "shot": "Close on Leo clutching a glowing ticket to his chest; cut to a tight snap on the ticket in his hand."
+      "shot": "Wide orbit of the platform as Leo and the hero walk toward the glowing train; Rose waits by the pillar."
     },
     {
       "id": "s2-06",
-      "voice": "At 12:01, the train arrived. No driver.",
+      "voice": "The train arrived. No driver. Warm air.",
       "keyWord": "driver",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.22,
-          1.92,
-          7.35
+          -1.51,
+          1.68,
+          4.96
         ],
         "to": [
-          0,
-          1.64,
-          6.35
+          1.33,
+          1.56,
+          5.27
         ],
         "lookFrom": [
           0,
-          1.7,
-          -2
+          1.65,
+          0.2
         ],
         "lookTo": [
           0,
-          1.7,
-          -2
+          1.65,
+          0.2
         ],
-        "fov": 54
+        "fov": 48
       },
-      "seconds": 3.2,
       "cam2": {
-        "at": 1.5,
+        "move": "snap",
         "from": [
-          0.79,
-          1.58,
-          3.15
+          -1.75,
+          1.72,
+          5.4
         ],
         "to": [
-          0.43,
-          1.58,
-          2.55
+          -1.35,
+          1.62,
+          4.75
         ],
         "lookFrom": [
-          0.9,
-          1.75,
-          -4.2
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.9,
-          1.75,
-          -4.2
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 44
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "x": -1.2,
-          "z": 0.8,
-          "rot": 15,
-          "face": "shock"
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
         },
         {
           "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
           "x": 0.8,
-          "z": 0.85,
-          "rot": -10,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
           "face": "fear"
         }
       ],
       "props": {
-        "trainOpen": 0.9,
-        "whistle": 1
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.4
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.4,
-        "flashAt": 0.05,
-        "shake": 3
-      },
-      "sfx": [
-        {
-          "at": 0.1,
-          "name": "bell",
-          "volume": 0.22
-        },
-        {
-          "at": 0.5,
-          "name": "whoosh",
-          "volume": 0.22
-        }
-      ],
-      "shot": "Flash and shake: the train headlight flares and the doors slide open on an empty cab; cut to the open door."
-    },
-    {
-      "id": "s2-07",
-      "voice": "One door opened. Warm air rolled out.",
-      "keyWord": "Warm",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.39,
-          1.59,
-          5.75
-        ],
-        "to": [
-          0.27,
-          1.59,
-          4.95
-        ],
-        "lookFrom": [
-          0.5,
-          1.65,
-          -1.6
-        ],
-        "lookTo": [
-          0.5,
-          1.65,
-          -1.6
-        ],
-        "fov": 50
-      },
-      "seconds": 2.51,
-      "cam2": {
-        "at": 1.4,
-        "from": [
-          -0.82,
-          1.69,
-          4.12
-        ],
-        "to": [
-          -1.08,
-          1.75,
-          3.51
-        ],
-        "lookFrom": [
-          0.7,
-          1.75,
-          -2.2
-        ],
-        "lookTo": [
-          0.7,
-          1.75,
-          -2.2
-        ],
-        "fov": 46
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": -1.3,
-          "z": 0.8,
-          "rot": 15,
-          "face": "fear"
-        },
-        {
-          "look": "leo",
-          "x": 0.85,
-          "z": 0.9,
-          "rot": -8,
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "trainOpen": 1
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3
+        "fog": 0.48,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "whoosh",
+          "name": "whistle",
           "volume": 0.2
         }
       ],
-      "shot": "Warm embers drift out of the open train door across the blue platform; cut to the glowing doorway."
+      "shot": "Two-shot: warm light spills from the train across the hero and Leo; Mr. Vale backs away from the empty cab."
+    },
+    {
+      "id": "s2-07",
+      "voice": "One door opened. A voice said, 'One passenger.'",
+      "keyWord": "One",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.56
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.52
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.8
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Snap zoom on the single open train door glowing warm as the hero, Leo and Mr. Vale stare at it."
     },
     {
       "id": "s2-08",
@@ -658,980 +807,414 @@
       "keyWord": "smiled",
       "type": "story3d",
       "set": "trainPlatform",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat2",
       "cam": {
+        "move": "orbit",
         "from": [
-          -0.56,
-          1.61,
-          5.54
+          -1.92,
+          3.4,
+          5.66
         ],
         "to": [
-          0.12,
-          1.61,
-          4.75
-        ],
-        "lookFrom": [
-          0.7,
-          1.55,
-          -1.9
-        ],
-        "lookTo": [
-          0.7,
-          1.55,
-          -1.9
-        ],
-        "fov": 48
-      },
-      "seconds": 2.11,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          0.2,
-          1.65,
-          3.54
-        ],
-        "to": [
-          -0.06,
-          1.65,
-          2.94
-        ],
-        "lookFrom": [
-          0.8,
-          1.65,
-          -2.2
-        ],
-        "lookTo": [
-          0.8,
-          1.65,
-          -2.2
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "from": [
-            1.7,
-            -1.4
-          ],
-          "x": 0.85,
-          "z": -2.35,
-          "rot": 172,
-          "pose": "walk",
-          "face": "sly"
-        },
-        {
-          "look": "hero",
-          "x": -1.1,
-          "z": 0.85,
-          "rot": 15,
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "trainOpen": 1
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Leo walks to the open door, turns and gives the hero a sly smile; cut to him at the doorway."
-    },
-    {
-      "id": "s2-09",
-      "voice": "A voice said, 'One passenger only, please.'",
-      "keyWord": "One",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.55,
-          1.71,
-          5.15
-        ],
-        "to": [
-          0.2,
-          1.71,
-          4.35
-        ],
-        "lookFrom": [
-          0.2,
-          1.65,
-          -1.8
-        ],
-        "lookTo": [
-          0.2,
-          1.65,
-          -1.8
-        ],
-        "fov": 48
-      },
-      "seconds": 3.2,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          0.91,
-          1.58,
-          3.95
-        ],
-        "to": [
-          0.54,
-          1.58,
-          3.35
-        ],
-        "lookFrom": [
-          0.85,
-          1.7,
-          -1.8
-        ],
-        "lookTo": [
-          0.85,
-          1.7,
-          -1.8
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "conductor",
-          "x": 1,
-          "z": -1.55,
-          "rot": 4,
-          "pose": "point",
-          "face": "angry"
-        },
-        {
-          "look": "leo",
-          "x": 0.35,
-          "z": -2.1,
-          "rot": -25,
-          "pose": "scared",
-          "face": "fear"
-        },
-        {
-          "look": "hero",
-          "x": -1.2,
-          "z": 0.85,
-          "rot": 15,
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "trainOpen": 1
-      },
-      "fx": {
-        "particles": "snow",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "click",
-          "volume": 0.2
-        },
-        {
-          "at": 0.6,
-          "name": "bell",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The conductor steps forward, one finger raised; Leo shrinks back against the train."
-    },
-    {
-      "id": "s2-10",
-      "voice": "Leo grabbed my sleeve. 'Get on. Please.'",
-      "keyWord": "Please",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.32,
-          1.66,
-          5.75
-        ],
-        "to": [
-          0.2,
-          1.6,
-          4.95
-        ],
-        "lookFrom": [
-          0.2,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0.2,
-          1.6,
-          0.8
-        ],
-        "fov": 48
-      },
-      "seconds": 3.13,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          -1.24,
-          1.68,
-          4.57
-        ],
-        "to": [
-          -0.98,
-          1.65,
-          4.63
-        ],
-        "lookFrom": [
-          -0.15,
-          1.8,
-          0.85
-        ],
-        "lookTo": [
-          -0.15,
-          1.8,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "from": [
-            -0.2,
-            -1.5
-          ],
-          "x": -0.15,
-          "z": 0.82,
-          "rot": -14,
-          "pose": "walk",
-          "face": "fear"
-        },
-        {
-          "look": "hero",
-          "x": 0.8,
-          "z": 0.85,
-          "rot": -15,
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "trainOpen": 0.9
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
-          "volume": 0.18
-        },
-        {
-          "at": 0.7,
-          "name": "knock",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Leo runs back down the platform and grabs the hero's sleeve, pulling her toward the train; cut to his desperate face."
-    },
-    {
-      "id": "s2-11",
-      "voice": "What would you do? I pulled him back.",
-      "keyWord": "pulled",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.05,
-          1.66,
-          5.55
-        ],
-        "to": [
-          -0.09,
-          1.6,
-          4.85
-        ],
-        "lookFrom": [
-          0.3,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0.3,
-          1.6,
-          0.8
-        ],
-        "fov": 48
-      },
-      "seconds": 2.08,
-      "cam2": {
-        "at": 1.2,
-        "from": [
-          -1.3,
-          1.73,
-          4.48
-        ],
-        "to": [
-          -1.12,
-          1.71,
-          4.54
-        ],
-        "lookFrom": [
-          0.05,
-          1.8,
-          0.85
-        ],
-        "lookTo": [
-          0.05,
-          1.8,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.05,
-          "z": 0.9,
-          "rot": -10,
-          "pose": "point",
-          "face": "angry"
-        },
-        {
-          "look": "leo",
-          "x": 0.85,
-          "z": 0.8,
-          "rot": 15,
-          "pose": "scared",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "trainOpen": 0.8
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3,
-        "shake": 3
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "boom",
-          "volume": 0.14
-        },
-        {
-          "at": 0.5,
-          "name": "knock",
-          "volume": 0.2
-        }
-      ],
-      "shot": "The hero plants her feet and yanks a shocked Leo back from the train; cut to the hero's angry face."
-    },
-    {
-      "id": "s2-12",
-      "voice": "The doors slammed shut. He stayed inside.",
-      "keyWord": "slammed",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.29,
-          1.82,
-          5.75
-        ],
-        "to": [
-          0.17,
-          1.71,
-          4.95
-        ],
-        "lookFrom": [
-          0.4,
-          1.65,
-          -2
-        ],
-        "lookTo": [
-          0.4,
-          1.65,
-          -2
-        ],
-        "fov": 50
-      },
-      "seconds": 2.82,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          0.56,
-          1.75,
-          3.35
-        ],
-        "to": [
-          0.31,
-          1.75,
-          2.75
-        ],
-        "lookFrom": [
-          0.85,
-          1.75,
-          -3
-        ],
-        "lookTo": [
-          0.85,
-          1.75,
-          -3
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "x": 0.9,
-          "z": -3.35,
-          "pose": "press",
-          "face": "fear"
-        },
-        {
-          "look": "hero",
-          "x": -1.1,
-          "z": 0.85,
-          "rot": 15,
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "trainOpen": 0
-      },
-      "fx": {
-        "particles": "snow",
-        "fog": 0.35,
-        "flashAt": 0.1,
-        "shake": 4
-      },
-      "sfx": [
-        {
-          "at": 0.08,
-          "name": "boom",
-          "volume": 0.22
-        },
-        {
-          "at": 0.4,
-          "name": "knock",
-          "volume": 0.24
-        }
-      ],
-      "shot": "Flash: the train doors slam shut with Leo pressed behind the glass, mouth open; cut to Leo in the window."
-    },
-    {
-      "id": "s2-13",
-      "voice": "The train pulled away. I walked home alone.",
-      "keyWord": "alone",
-      "type": "story3d",
-      "set": "trainPlatform",
-      "cam": {
-        "from": [
-          0.67,
-          1.93,
-          7.15
-        ],
-        "to": [
-          0.34,
-          1.71,
-          6.15
+          1.27,
+          3.05,
+          5.49
         ],
         "lookFrom": [
           0,
-          1.6,
-          -2
+          1.65,
+          0.2
         ],
         "lookTo": [
           0,
-          1.6,
-          -2
+          1.65,
+          0.2
         ],
         "fov": 54
       },
-      "seconds": 2.51,
       "cam2": {
-        "at": 1.4,
+        "move": "push",
         "from": [
-          -0.58,
-          1.58,
-          4.57
+          1.6,
+          3.15,
+          5.4
         ],
         "to": [
-          0.07,
-          1.35,
-          4.33
+          1,
+          2.9,
+          4.8
         ],
         "lookFrom": [
-          -1.5,
-          1.35,
-          1.2
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          -1.5,
-          1.35,
-          1.2
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 46
+        "fov": 52,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
           "look": "hero",
-          "from": [
-            -1.6,
-            -1
-          ],
-          "x": -1.55,
-          "z": 1.5,
-          "rot": 30,
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
           "pose": "walk",
-          "face": "sad"
+          "face": "happy",
+          "from": [
+            3.2,
+            1.81
+          ]
         }
       ],
       "props": {
-        "trainOpen": 0,
-        "trainGone": 1
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.8
       },
       "fx": {
-        "particles": "snow",
-        "fog": 0.45
+        "fog": 0.46,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "whoosh",
-          "volume": 0.22
+          "name": "pop",
+          "volume": 0.16
         }
       ],
-      "shot": "The empty platform in fog; the hero walks off with her head down; cut to her sad face."
+      "shot": "High orbit down as Leo steps into the open train door and smiles back at the hero; Rose grabs the hero's arm."
     },
     {
-      "id": "s2-14",
-      "voice": "At home, someone was sitting on my bed.",
-      "keyWord": "sitting",
+      "id": "s2-09",
+      "voice": "He grabbed my sleeve. 'Get on. Please.'",
+      "keyWord": "Please",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
       "cam": {
+        "move": "push",
         "from": [
-          0.26,
-          1.61,
-          5.55
+          -1.9,
+          1.75,
+          5.3
         ],
         "to": [
-          0.12,
-          1.55,
-          4.85
+          -1.3,
+          1.62,
+          4.6
         ],
         "lookFrom": [
-          0.5,
-          1.55,
+          0,
+          1.65,
           0.2
         ],
         "lookTo": [
-          0.5,
-          1.55,
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.37
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.73
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Leo grabs the hero's sleeve from the doorway; Mr. Vale steps back behind them."
+    },
+    {
+      "id": "s2-10",
+      "voice": "Mr. Vale shouted, 'The train takes one passenger!'",
+      "keyWord": "takes",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.03
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.12
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
           0.2
         ],
         "fov": 50
       },
-      "seconds": 2.39,
       "cam2": {
-        "at": 1.4,
+        "move": "snap",
         "from": [
-          0.82,
-          1.59,
-          4.35
+          -1.9,
+          1,
+          5.6
         ],
         "to": [
-          0.43,
-          1.59,
-          3.74
+          -1.35,
+          1.2,
+          4.9
         ],
         "lookFrom": [
-          1.25,
+          0,
           1.65,
-          -0.85
+          0.2
         ],
         "lookTo": [
-          1.25,
+          0,
           1.65,
-          -0.85
+          0.2
         ],
-        "fov": 44
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "from": [
-            -2.8,
-            1
-          ],
-          "x": -0.75,
-          "z": 0.85,
-          "face": "fear",
-          "pose": "walk"
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
         },
         {
           "look": "leo",
-          "x": 1.3,
-          "y": 0.72,
-          "z": -1,
-          "rot": -15,
-          "pose": "sit",
-          "face": "sly"
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.7
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.35
+        "fog": 0.4,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.4,
-          "name": "knock",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The hero walks in and stops: Leo sits on her bed in the dark; cut to Leo on the bed."
-    },
-    {
-      "id": "s2-15",
-      "voice": "It was Leo. He looked forty years old.",
-      "keyWord": "forty",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.18,
-          1.61,
-          5.35
-        ],
-        "to": [
-          0.05,
-          1.55,
-          4.65
-        ],
-        "lookFrom": [
-          0.3,
-          1.55,
-          0.1
-        ],
-        "lookTo": [
-          0.3,
-          1.55,
-          0.1
-        ],
-        "fov": 48
-      },
-      "seconds": 2.51,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          0.82,
-          1.69,
-          4.15
-        ],
-        "to": [
-          0.43,
-          1.69,
-          3.53
-        ],
-        "lookFrom": [
-          1.25,
-          1.75,
-          -0.9
-        ],
-        "lookTo": [
-          1.25,
-          1.75,
-          -0.9
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "x": 1.3,
-          "y": 0.72,
-          "z": -1,
-          "rot": -20,
-          "pose": "sit",
-          "face": "sly"
-        },
-        {
-          "look": "hero",
-          "x": -0.75,
-          "z": 0.85,
-          "rot": 15,
-          "face": "shock"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
+          "name": "boom",
           "volume": 0.16
         }
       ],
-      "shot": "Two shot in the dark bedroom: the hero stares at Leo, who smiles back from the bed; cut to Leo's sly face."
+      "shot": "Low angle: Mr. Vale throws one arm out toward the train door while the hero and Leo freeze in the warm light."
     },
     {
-      "id": "s2-16",
-      "voice": "He said, 'Thanks for the seat, old friend.'",
-      "keyWord": "Thanks",
+      "id": "s2-11",
+      "voice": "Here is the trick: the train only takes volunteers.",
+      "keyWord": "trick",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat3",
       "cam": {
+        "move": "orbit",
         "from": [
+          -1.76,
+          1.72,
+          4.56
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.52
+        ],
+        "lookFrom": [
           0.05,
-          1.6,
-          5.15
-        ],
-        "to": [
-          -0.09,
-          1.54,
-          4.45
-        ],
-        "lookFrom": [
-          0.3,
-          1.6,
-          0.2
+          1.5,
+          1
         ],
         "lookTo": [
-          0.3,
-          1.6,
-          0.2
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 46
+        "fov": 50
       },
-      "seconds": 2.99,
       "cam2": {
-        "at": 1.3,
+        "move": "whip",
         "from": [
-          0.83,
-          1.6,
-          3.95
+          -2,
+          1.56,
+          5
         ],
         "to": [
-          0.43,
-          1.6,
-          3.33
+          -1.1,
+          1.62,
+          4.5
         ],
         "lookFrom": [
-          1.2,
-          1.6,
-          -0.85
+          0.05,
+          1.5,
+          1
         ],
         "lookTo": [
-          1.2,
-          1.6,
-          -0.85
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 42
+        "fov": 46,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
-        {
-          "look": "leo",
-          "x": 1.2,
-          "y": 0.72,
-          "z": -1,
-          "rot": -15,
-          "pose": "wave",
-          "face": "sly"
-        },
         {
           "look": "hero",
           "x": -0.8,
-          "z": 0.85,
-          "rot": 12,
-          "pose": "scared",
-          "face": "fear"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.32
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "click",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Leo gives a lazy wave from the bed; the hero backs up; cut to Leo waving."
-    },
-    {
-      "id": "s2-17",
-      "voice": "I asked, 'How did you get in here?'",
-      "keyWord": "How",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          -0.35,
-          1.6,
-          4.95
-        ],
-        "to": [
-          -0.23,
-          1.53,
-          4.35
-        ],
-        "lookFrom": [
-          -0.1,
-          1.6,
-          0.45
-        ],
-        "lookTo": [
-          -0.1,
-          1.6,
-          0.45
-        ],
-        "fov": 46
-      },
-      "seconds": 2.39,
-      "cam2": {
-        "at": 1.2,
-        "from": [
-          -1.56,
-          1.67,
-          4.6
-        ],
-        "to": [
-          -1.22,
-          1.63,
-          4.67
-        ],
-        "lookFrom": [
-          -0.6,
-          1.8,
-          0.85
-        ],
-        "lookTo": [
-          -0.6,
-          1.8,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": -0.6,
-          "z": 0.85,
-          "rot": 8,
-          "pose": "shrug",
-          "face": "fear"
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "blank"
         },
         {
           "look": "leo",
-          "x": 1.2,
-          "y": 0.72,
-          "z": -1,
-          "rot": -10,
-          "pose": "sit",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "blank"
         }
       ],
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "ticket": 1,
+        "trainOpen": 0.6
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The hero throws her hands open; Leo just sits there; cut to the hero's scared face."
-    },
-    {
-      "id": "s2-18",
-      "voice": "He held up a ticket. My name was on it.",
-      "keyWord": "name",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.13,
-          1.56,
-          5.15
-        ],
-        "to": [
-          0,
-          1.5,
-          4.45
-        ],
-        "lookFrom": [
-          0,
-          1.5,
-          0.65
-        ],
-        "lookTo": [
-          0,
-          1.5,
-          0.65
-        ],
-        "fov": 46
-      },
-      "seconds": 2.23,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.16,
-          1.62,
-          4.52
-        ],
-        "to": [
-          0.66,
-          1.56,
-          4.57
-        ],
-        "lookFrom": [
-          0.55,
-          1.45,
-          0.7
-        ],
-        "lookTo": [
-          0.55,
-          1.45,
-          0.7
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "leo",
-          "x": 0.6,
-          "z": 0.65,
-          "rot": -8,
-          "pose": "point",
-          "hold": "ticket",
-          "face": "sly"
-        },
-        {
-          "look": "hero",
-          "x": -0.85,
-          "z": 0.85,
-          "rot": 12,
-          "face": "shock"
-        }
-      ],
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.3
+        "fog": 0.4,
+        "particles": "sparks"
       },
       "sfx": [
         {
@@ -1640,539 +1223,1169 @@
           "volume": 0.2
         }
       ],
-      "shot": "Leo holds up a glowing ticket; the hero's eyes go wide; cut to the ticket in his hand."
+      "trick": true,
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TRICK",
+          "x": 540,
+          "y": 1192,
+          "rot": -2,
+          "size": 44,
+          "bg": "#FFE14D",
+          "at": 0.1
+        }
+      ],
+      "shot": "Snap zoom on the ticket in the hero's hand; THE TRICK badge pops above the captions while Leo and Mr. Vale stand in the doorway."
     },
     {
-      "id": "s2-19",
-      "voice": "'It's your turn next year,' he whispered.",
-      "keyWord": "next",
+      "id": "s2-12",
+      "voice": "I pulled him back. The doors slammed shut.",
+      "keyWord": "pulled",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat3",
       "cam": {
+        "move": "orbit",
         "from": [
-          0,
-          1.6,
-          4.85
+          -1.51,
+          1.68,
+          4.96
         ],
         "to": [
-          0,
-          1.53,
-          4.25
+          1.33,
+          1.56,
+          5.27
         ],
         "lookFrom": [
           0,
-          1.6,
-          0.65
+          1.65,
+          0.2
         ],
         "lookTo": [
           0,
-          1.6,
-          0.65
+          1.65,
+          0.2
         ],
-        "fov": 46
+        "fov": 48
       },
-      "seconds": 2.11,
       "cam2": {
-        "at": 1.3,
+        "move": "snap",
         "from": [
-          -1.54,
-          1.66,
-          4.65
+          -1.75,
+          1.72,
+          5.4
         ],
         "to": [
-          -1.05,
-          1.6,
-          4.71
+          -1.35,
+          1.62,
+          4.75
         ],
         "lookFrom": [
-          -0.8,
-          1.85,
-          0.85
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          -0.8,
-          1.85,
-          0.85
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 42
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
-        {
-          "look": "leo",
-          "x": 0.55,
-          "z": 0.65,
-          "rot": -8,
-          "hold": "ticket",
-          "face": "sly"
-        },
         {
           "look": "hero",
           "x": -0.8,
-          "z": 0.85,
-          "rot": 12,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
         }
       ],
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.2
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.35
+        "fog": 0.5,
+        "particles": "embers",
+        "flashAt": 0.35
       },
       "sfx": [
         {
           "at": 0.35,
-          "name": "knock",
+          "name": "whip",
           "volume": 0.2
         }
       ],
-      "shot": "Close on Leo leaning in with the ticket; cut to the hero shaking at the side."
+      "shot": "Two-shot: the hero pulls Leo back from the door as it slams shut behind them; Mr. Vale gasps."
     },
     {
-      "id": "s2-20",
-      "voice": "I laughed. 'That train can't reach my house.'",
-      "keyWord": "reach",
+      "id": "s2-13",
+      "voice": "Mr. Vale's radio crackled. Same platform next year.",
+      "keyWord": "Next",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat3",
       "cam": {
+        "move": "pull",
         "from": [
-          0.07,
-          1.6,
-          4.95
+          0.35,
+          2.95,
+          5.1
         ],
         "to": [
-          -0.07,
-          1.53,
-          4.25
+          0.7,
+          3.45,
+          5.9
         ],
         "lookFrom": [
-          0.2,
-          1.6,
-          0.7
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.2,
-          1.6,
-          0.7
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 46
+        "fov": 54
       },
-      "seconds": 2.93,
       "cam2": {
-        "at": 1.4,
+        "move": "orbit",
         "from": [
-          1.09,
-          1.64,
-          4.41
+          1.77,
+          3.05,
+          5.54
         ],
         "to": [
-          0.55,
-          1.6,
-          4.41
+          -0.95,
+          3.35,
+          5.34
         ],
         "lookFrom": [
-          0.85,
-          1.8,
-          0.55
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.85,
-          1.8,
-          0.55
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 42
+        "fov": 54,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
           "look": "hero",
-          "x": -0.3,
-          "z": 0.85,
-          "rot": -8,
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "shrug",
-          "face": "sly"
+          "face": "fear"
         },
         {
           "look": "leo",
-          "x": 0.85,
-          "z": 0.55,
-          "rot": -12,
-          "face": "sly"
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.52,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "High orbit: Mr. Vale holds up his crackling radio while the train pulls away behind the hero, Leo and Rose."
+    },
+    {
+      "id": "s2-14",
+      "voice": "Next morning, Rose was waiting with a ticket.",
+      "keyWord": "Rose",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.12
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "ticket": 1
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.3,
           "name": "click",
-          "volume": 0.18
+          "volume": 0.2
         }
       ],
-      "shot": "The hero laughs and shrugs at Leo; cut to Leo smiling back, unbothered."
+      "shot": "Over-the-shoulder shot: Rose holds up a train ticket on the morning platform; the hero and Mr. Vale turn to her."
     },
     {
-      "id": "s2-21",
-      "voice": "Then the floor shook. A whistle blew outside.",
-      "keyWord": "whistle",
+      "id": "s2-15",
+      "voice": "She looked forty. She held up my ticket.",
+      "keyWord": "forty",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
       "cam": {
+        "move": "push",
         "from": [
-          0.03,
-          1.6,
-          5.55
+          0.5,
+          2.15,
+          8.4
         ],
         "to": [
-          0.15,
-          1.54,
-          4.85
+          -0.35,
+          1.6,
+          7
         ],
         "lookFrom": [
-          0.4,
-          1.6,
-          0.3
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          0.4,
-          1.6,
-          0.3
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 50
+        "fov": 58
       },
-      "seconds": 2.93,
       "cam2": {
-        "at": 1.35,
+        "move": "orbit",
         "from": [
-          0.23,
-          1.64,
-          3.74
+          2.87,
+          1.75,
+          6.59
         ],
         "to": [
-          -0.93,
-          1.64,
-          3.09
+          -1.77,
+          1.95,
+          6.61
         ],
         "lookFrom": [
-          1.5,
-          1.7,
-          -3.4
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          1.5,
-          1.7,
-          -3.4
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 46
+        "fov": 57,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
           "look": "hero",
-          "x": -1.35,
-          "z": 0.8,
-          "rot": 15,
-          "pose": "shock",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "conductor",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "LAST TRAIN 12:01"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit: Rose stands older and tired with the ticket held out; Leo, the hero and Mr. Vale gather around her."
+    },
+    {
+      "id": "s2-16",
+      "voice": "My name was on it. 'It's your turn next year.'",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat4",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
           "face": "shock"
         },
         {
           "look": "leo",
-          "x": -0.05,
-          "z": 0.2,
-          "rot": -18,
-          "pose": "wave",
-          "face": "sly"
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
         }
       ],
+      "cliffhanger": true,
+      "touch": true,
       "props": {
-        "wallTrain": true
+        "signText": "LAST TRAIN 12:01",
+        "ticket": 1
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.32,
-        "shake": 7,
-        "flashAt": 0.72
+        "fog": 0.4,
+        "particles": "sparks"
       },
       "sfx": [
         {
-          "at": 0.65,
+          "at": 0.35,
           "name": "boom",
-          "volume": 0.2
-        },
-        {
-          "at": 0.72,
-          "name": "bell",
-          "volume": 0.22
+          "volume": 0.16
         }
       ],
-      "shot": "Shake: the hero staggers as light bursts from the wall behind her; whip cut to a train door glowing in the wall."
+      "shot": "Snap zoom on the ticket with the hero's own name on it; Rose and Leo lean in behind the hero."
     },
     {
-      "id": "s2-22",
-      "voice": "A train door opened right in my bedroom wall.",
-      "keyWord": "wall",
+      "id": "s2-17",
+      "voice": "I laughed. 'That train can't reach me.'",
+      "keyWord": "reach",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "push",
+      "beat": "choice",
       "cam": {
+        "move": "push",
         "from": [
-          0.73,
-          1.77,
-          6.35
+          0.9,
+          0.86,
+          5.1
         ],
         "to": [
-          0.38,
-          1.66,
-          5.54
+          0.35,
+          1.02,
+          4.5
         ],
         "lookFrom": [
-          1.3,
-          1.6,
-          -1.8
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          1.3,
-          1.6,
-          -1.8
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 54
+        "fov": 49
       },
-      "seconds": 2.99,
       "cam2": {
-        "at": 1.4,
+        "move": "orbit",
         "from": [
-          1.29,
-          1.59,
-          3.85
+          -1.58,
+          1.05,
+          4.9
         ],
         "to": [
-          0.82,
-          1.59,
-          3.24
+          0.42,
+          0.86,
+          4.94
         ],
         "lookFrom": [
-          1.75,
+          0,
           1.65,
-          -3.6
+          0.2
         ],
         "lookTo": [
-          1.75,
+          0,
           1.65,
-          -3.6
+          0.2
         ],
-        "fov": 46
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "x": -1.5,
-          "z": 0.9,
-          "rot": 25,
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST TRAIN 12:01"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle: the hero laughs and waves the ticket away while Leo and Mr. Vale stare in fear."
+    },
+    {
+      "id": "s2-18",
+      "voice": "Then the platform shook. Mr. Vale blew his whistle.",
+      "keyWord": "whistle",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          4.96
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.27
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "conductor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST TRAIN 12:01"
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers",
+        "shake": 0.5
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whistle",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Two-shot: the platform shakes and Mr. Vale blows his whistle hard; the hero and Rose grab each other."
+    },
+    {
+      "id": "s2-19",
+      "voice": "The wall behind me opened. A train door.",
+      "keyWord": "wall",
+      "type": "story3d",
+      "set": "trainPlatform",
+      "framing": "low",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          4.9
+        ],
+        "to": [
+          0.42,
+          0.86,
+          4.94
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.2
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
           "look": "leo",
-          "x": -0.55,
-          "z": 0.45,
-          "rot": -28,
-          "pose": "wave",
-          "face": "sly"
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
         }
       ],
       "props": {
-        "wallTrain": true
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.9
       },
       "fx": {
+        "fog": 0.52,
         "particles": "embers",
-        "fog": 0.35,
-        "flashAt": 0.2,
-        "shake": 4
+        "flashAt": 0.4,
+        "shake": 0.4
       },
       "sfx": [
         {
-          "at": 0.15,
-          "name": "whoosh",
-          "volume": 0.22
-        },
-        {
-          "at": 0.3,
+          "at": 0.4,
           "name": "boom",
           "volume": 0.2
         }
       ],
-      "shot": "Wide push-in: a full train door glows and slides open inside the bedroom wall; cut to the open door."
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ALL ABOARD!",
+          "x": 540,
+          "y": 330,
+          "rot": -4,
+          "size": 56,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Whip cut to the platform wall splitting open into a glowing train door behind the hero; Mr. Vale, Rose and Leo turn to stare.",
+      "twist": true
     },
     {
-      "id": "s2-23",
-      "voice": "The train doors opened. A voice said, 'All aboard.'",
+      "id": "s2-20",
+      "voice": "Mr. Vale smiled. 'All aboard, Leo.'",
       "keyWord": "aboard",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "twist",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.75,
-          1.71,
-          6.15
+          -2.13,
+          1.78,
+          4.12
         ],
         "to": [
-          0.4,
-          1.59,
-          5.34
+          -0.74,
+          1.62,
+          4.95
         ],
         "lookFrom": [
-          1.2,
+          0,
           1.65,
-          -2
+          0.2
         ],
         "lookTo": [
-          1.2,
+          0,
           1.65,
-          -2
+          0.2
         ],
         "fov": 50
       },
-      "seconds": 3.18,
       "cam2": {
-        "at": 1.4,
+        "move": "whip",
         "from": [
-          -0.47,
-          1.74,
-          4.62
+          2.2,
+          1.64,
+          5
         ],
         "to": [
-          0.27,
-          1.71,
-          4.37
+          1.5,
+          1.58,
+          4.45
         ],
         "lookFrom": [
-          -1.35,
-          1.9,
-          0.85
+          0,
+          1.65,
+          0.2
         ],
         "lookTo": [
-          -1.35,
-          1.9,
-          0.85
+          0,
+          1.65,
+          0.2
         ],
-        "fov": 42
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
           "look": "hero",
-          "x": -1.4,
-          "z": 0.9,
-          "rot": 22,
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
           "look": "leo",
-          "x": -0.05,
-          "z": 0.2,
-          "rot": -15,
-          "pose": "point",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "conductor",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sly"
         }
       ],
+      "cliffhanger": true,
       "props": {
-        "wallTrain": true
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 1,
+        "ticket": 1
       },
       "fx": {
-        "particles": "sparks",
-        "fog": 0.35,
-        "flashAt": 0.15
+        "fog": 0.54,
+        "particles": "embers"
       },
       "sfx": [
         {
-          "at": 0.12,
-          "name": "boom",
-          "volume": 0.2
-        },
-        {
-          "at": 0.55,
+          "at": 0.4,
           "name": "bell",
-          "volume": 0.2
+          "volume": 0.22
         }
       ],
-      "shot": "Leo points at the glowing train door in the wall while the hero trembles; cut to the hero's terrified face."
+      "shot": "Over-the-shoulder shot: Mr. Vale smiles and points into the train door, but he says Leo's name; the hero, Leo and Rose freeze.",
+      "twist": true
     },
     {
-      "id": "s2-24",
-      "voice": "Comment PART 2 if you want the rest.",
-      "keyWord": "PART",
+      "id": "s2-21",
+      "voice": "Comment TOWN if you want the rest.",
+      "keyWord": "TOWN",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "trainPlatform",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.76,
-          1.81,
-          6.75
+          -2.7,
+          2.05,
+          6.58
         ],
         "to": [
-          0.41,
-          1.69,
-          5.95
+          1.62,
+          1.8,
+          6.4
         ],
         "lookFrom": [
-          1.1,
-          1.75,
-          -1.6
+          0,
+          1.7,
+          -0.09999999999999998
         ],
         "lookTo": [
-          1.1,
-          1.75,
-          -1.6
+          0,
+          1.7,
+          -0.09999999999999998
         ],
-        "fov": 54
+        "fov": 60
       },
-      "seconds": 4.2,
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.34
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.19
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.30000000000000004
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.30000000000000004
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
           "look": "hero",
-          "x": -1.4,
-          "z": 0.9,
-          "rot": 20,
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
           "look": "leo",
-          "x": -0.05,
-          "z": 0.2,
-          "rot": -15,
-          "pose": "wave",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "conductor",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sly"
         }
       ],
-      "props": {
-        "wallTrain": true
-      },
       "fx": {
-        "particles": "embers",
-        "fog": 0.35
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment TOWN if you want the rest"
+      },
+      "shot": "End lockup: wide orbit along the platform with the glowing train door open in the wall and all four characters frozen.",
+      "props": {
+        "signText": "LAST TRAIN 12:01",
+        "trainOpen": 0.9,
+        "ticket": 1
       },
       "sfx": [
         {
           "at": 0.05,
-          "name": "whoosh",
-          "volume": 0.14
+          "name": "whistle",
+          "volume": 0.16
         }
-      ],
-      "end": {
-        "label": "PART 1",
-        "note": "MADE-UP STORY",
-        "prompt": "Comment PART 2 if you want the rest"
-      },
-      "shot": "End lockup: slow push-in on the bedroom with the glowing train door in the wall and Leo waving.",
-      "voiceStart": 0.22,
-      "voiceTail": 0.3
+      ]
     }
   ],
   "altHookScores": [
     {
       "hook": "In this town, last trains keep your soul.",
-      "total": 9.5,
-      "curiosity": 8.4,
-      "stake": 9.2,
+      "total": 9.6,
+      "curiosity": 8.6,
+      "stake": 9.4,
       "clarity": 10,
       "contrast": 10,
       "tension": 10,
@@ -2180,28 +2393,28 @@
       "ruleForm": 1
     },
     {
-      "hook": "In this town, never walk a friend to the last train.",
-      "total": 8.1,
-      "curiosity": 8,
+      "hook": "In this town, the last train takes one soul.",
+      "total": 8.3,
+      "curiosity": 8.4,
       "stake": 4.9,
-      "clarity": 8.9,
+      "clarity": 9.6,
       "contrast": 10,
       "tension": 8.6,
-      "words": 11,
+      "words": 9,
       "ruleForm": 1
     },
     {
-      "hook": "In this town, the midnight train always leaves with one passenger.",
-      "total": 6.8,
-      "curiosity": 8,
-      "stake": 1.4,
-      "clarity": 8.9,
-      "contrast": 10,
-      "tension": 5.5,
-      "words": 11,
-      "ruleForm": 1
+      "hook": "In this town, never ride the last train.",
+      "total": 6.5,
+      "curiosity": 5.6,
+      "stake": 1.2,
+      "clarity": 8,
+      "contrast": 7.5,
+      "tension": 10,
+      "words": 8,
+      "ruleForm": 0.45
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 9.5
+  "hookScore": 9.6
 }

@@ -1,41 +1,59 @@
-import json, sys
+#!/usr/bin/env python3
+"""
+Allocate the exact 65.0 s runtime (1950 frames) for batch-2026-12-22-v4.
+
+Every story has 20 body shots (92 frames = 3.0667 s each, with a hard camera cut
+inside every shot at 1.5333 s so the composition changes every 1.5-1.7 s) and one
+end lockup of 110 frames (3.6667 s, cam2 at 1.50 s and cam3 at 3.00 s).
+It also checks that each voice line fits inside its shot.
+
+Usage: python3 scripts/alloc_v6.py
+"""
+import json
+import sys
 from pathlib import Path
 
-SLUGS = """exag-glass-fire-hydrant exag-paper-plane-railgun exag-pool-laptop-charger whatif-absolute-zero-computer explainer-audio-match""".split()
-TARGET = 65.0
+ROOT = Path(__file__).resolve().parent.parent
+EP = ROOT / "src" / "episodes"
+BODY_SHOTS = 20
+BODY_FRAMES = 92
+END_FRAMES = 110
+
+batch = json.loads((EP / "batch-2026-12-22-v4.json").read_text())
 bad = 0
-for slug in SLUGS:
-    ep_p = Path('src/episodes') / f'{slug}.json'
-    mn_p = Path('src/episodes/generated') / f'{slug}.audio.json'
+for b in batch["episodes"]:
+    slug = b["slug"]
+    ep_p = EP / f"{slug}.json"
+    mn_p = EP / "generated" / f"{slug}.audio.json"
+    if not mn_p.exists():
+        print(f"{slug}: missing audio manifest")
+        bad += 1
+        continue
     ep = json.loads(ep_p.read_text())
     mn = json.loads(mn_p.read_text())
-    need = {}
-    for sc in ep['scenes']:
-        m = mn['scenes'][sc['id']]
-        lead = float(sc.get('voiceStart', ep.get('voiceStart', 0.06)))
-        tail = float(sc.get('voiceTail', ep.get('voiceTail', 0.1)))
-        n = lead + float(m['duration']) + tail
-        need[sc['id']] = n
-    end = next(s for s in ep['scenes'] if s['type'] == 'endCard')
-    body = [s for s in ep['scenes'] if s['type'] != 'endCard']
-    end_sec = max(4.0, round(need[end['id']] + 0.05, 2))
-    rem = TARGET - end_sec
-    s_need = sum(need[s['id']] for s in body)
-    extra = rem - s_need
-    if extra < -0.01:
-        print(f'{slug}: VOICE TOO LONG by {-extra:.2f}s')
+    scenes = ep["scenes"]
+    if len(scenes) != BODY_SHOTS + 1:
+        print(f"{slug}: expected {BODY_SHOTS + 1} scenes, found {len(scenes)}")
         bad += 1
-    secs = []
-    for s in body:
-        sec = need[s['id']] + extra * (need[s['id']] / s_need)
-        secs.append(max(need[s['id']] + 0.02, round(sec, 2)))
-    total = sum(secs) + end_sec
-    secs[-1] = round(secs[-1] + (TARGET - total), 2)
-    end['seconds'] = end_sec
-    for s, sec in zip(body, secs):
-        s['seconds'] = sec
-    ep_p.write_text(json.dumps(ep, indent=2) + '\n')
-    total = sum(s['seconds'] for s in ep['scenes'])
-    mins = min(s['seconds'] - need[s['id']] for s in body)
-    print(f"{slug}: sum={total:.2f}s endcard={end_sec}s slack_min={mins:+.2f}s lengths={[s['seconds'] for s in ep['scenes']]}")
+        continue
+    overflow = 0
+    for i, sc in enumerate(scenes):
+        frames = END_FRAMES if i == BODY_SHOTS else BODY_FRAMES
+        sec = round(frames / 30.0, 4)
+        m = mn["scenes"].get(sc["id"])
+        if not m:
+            print(f"{slug}/{sc['id']}: missing in audio manifest")
+            bad += 1
+            continue
+        lead = float(sc.get("voiceStart", ep.get("voiceStart", 0.05)))
+        tail = float(sc.get("voiceTail", ep.get("voiceTail", 0.08)))
+        need = lead + float(m["duration"]) + tail
+        if need > sec + 0.005:
+            print(f"{slug}/{sc['id']}: VOICE TOO LONG need={need:.2f}s shot={sec:.2f}s -> {sc['voice']}")
+            overflow += 1
+        sc["seconds"] = sec
+    ep_p.write_text(json.dumps(ep, indent=2) + "\n")
+    frames = sum(int(round(s["seconds"] * 30)) for s in scenes)
+    print(f"{slug}: {len(scenes)} scenes, {frames} frames = {frames / 30:.2f} s, overflows={overflow}")
+    bad += overflow
 sys.exit(1 if bad else 0)

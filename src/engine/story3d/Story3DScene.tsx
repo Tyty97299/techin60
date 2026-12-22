@@ -661,12 +661,14 @@ export const Story3DView: React.FC<{
                 fontFamily: theme.fonts.body,
                 color: '#FFFFFF',
                 fontWeight: 900,
-                fontSize: 38,
+                fontSize: Math.max(22, Math.min(38, Math.floor((928 - 56) / (Math.max(1, (scene.hook.small || '').length) * 0.64)))),
                 letterSpacing: 1.5,
                 lineHeight: 1.1,
                 textTransform: 'uppercase',
                 textAlign: 'center',
                 whiteSpace: 'nowrap',
+                maxWidth: 928,
+                boxSizing: 'border-box',
                 boxShadow: '0 8px 0 rgba(2,6,16,0.45)',
               }}
             >

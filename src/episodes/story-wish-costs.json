@@ -1,19 +1,29 @@
 {
   "slug": "story-wish-costs",
   "title": "In This Town, Every Wish Costs One Memory",
-  "topic": "town well square / sister Mia / gold coins",
+  "topic": "town well / a wish costs one memory / mum wished for a second daughter",
   "niche": "in-this-town",
+  "release": "batch-2026-12-22-v4",
+  "experiment": "Caption opens on the rule in capitals, and the midpoint THE TRICK names the real price (memories, not coins).",
+  "trickShot": "s3-11",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; 100% real camera moves with a cut every 1.53 s; 1-2 word captions at 48-54 px; voice + SFX, no music; CTA RULE.",
+  "ctaWord": "RULE",
   "storyNumber": 3,
-  "rule": "Every wish costs one memory.",
-  "accent": "#FFB020",
-  "accent2": "#4FD8FF",
+  "rule": "In this town, every wish costs one memory.",
+  "names": [
+    "Mia",
+    "Mum",
+    "Mr. Pick"
+  ],
+  "accent": "#FFD166",
+  "accent2": "#4FE3FF",
   "voice": "en-US-AndrewMultilingualNeural",
   "rate": "+38%",
   "voiceStart": 0.05,
-  "voiceTail": 0.1,
-  "captionStyle": "lowerThird",
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
   "publishAt": "2026-12-22T17:00:00-05:00",
-  "captionLine": "What would you trade to save your family? Comment below.",
+  "captionLine": "RULE: every wish costs one memory. The well never takes coins. PART 1. Made-up story. Comment RULE",
   "hashtags": [
     "#inthistown",
     "#wishingwell",
@@ -21,89 +31,118 @@
     "#storytime",
     "#part1",
     "#familytwist",
-    "#magicalrealism",
-    "#twistending"
+    "#twistending",
+    "#magicalrealism"
   ],
   "altHooks": [
     "In this town, every wish costs one memory.",
-    "In this town, the wishing well takes more than coins.",
-    "In this town, never wish for money at the well."
+    "In this town, wishes cost you a memory.",
+    "In this town, never wish at the well."
   ],
-  "shotSummary": "25 shots in the glowing well square + bedroom: gold coins spill from the well, Mia forgets her sister, water whispers \"a wish is a trade\", Mia remembers the truth, and Mum asks who Mia is talking to.",
+  "shotSummary": "21 shots at the town well: Mia wishes for a bike and forgets her dad's birthday, the hero wishes for gold to save the house, the trick says the well never takes coins, Mia forgets her own sister, and the twist says Mum wished for a second daughter and cannot see her.",
   "scenes": [
     {
       "id": "s3-01",
-      "voice": "In this town, every wish costs one memory.",
+      "voice": "In this town, wishes cost you a memory.",
       "keyWord": "memory",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.89,
-          1.93,
-          7.54
+          -3.7,
+          2.05,
+          6.21
         ],
         "to": [
-          0.23,
-          1.48,
-          5.95
+          2.15,
+          1.8,
+          7.3
         ],
         "lookFrom": [
           0,
           1.65,
-          -1.4
+          0.1
         ],
         "lookTo": [
           0,
           1.65,
-          -1.4
+          0.1
         ],
-        "fov": 56
+        "fov": 60
       },
-      "seconds": 2.91,
       "cam2": {
-        "at": 1.8,
+        "move": "push",
         "from": [
-          0.16,
-          1.44,
-          5.14
+          -1.1,
+          1.6,
+          6.8
         ],
         "to": [
-          -0.14,
+          -0.4,
           1.5,
-          4.52
+          5.8
         ],
         "lookFrom": [
-          0.8,
-          1.7,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.8,
-          1.7,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 46
+        "fov": 54,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": 0.9,
-          "z": 0.9,
-          "rot": -10,
+          "look": "elder",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
           "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mia",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
         }
       ],
+      "wideSet": true,
       "props": {
-        "wellGlow": 0.5
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.6
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.4
-      },
-      "hook": {
-        "big": "IN THIS TOWN...",
-        "small": "EVERY WISH COSTS A MEMORY"
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
@@ -112,94 +151,117 @@
           "volume": 0.16
         }
       ],
-      "shot": "Wide hook push-in on the glowing well in the square with the blue-hoodie girl beside it; cut to her face."
+      "shot": "Wide orbit across the night square: the glowing well behind the hero, Mia, Mum and Mr. Pick under the sign WISHES COST MEMORY.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, EVERY WISH COSTS ONE MEMORY."
+      }
     },
     {
       "id": "s3-02",
-      "voice": "Drop a coin in the well. Forget something.",
+      "voice": "Drop one coin in the well. Forget something.",
       "keyWord": "Forget",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
       "cam": {
+        "move": "push",
         "from": [
-          1.04,
-          1.62,
-          5.94
+          0.5,
+          1.68,
+          5.8
         ],
         "to": [
-          0.59,
-          1.56,
-          5.15
+          0,
+          1.58,
+          4.95
         ],
         "lookFrom": [
           0,
-          1.5,
-          -1
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.5,
-          -1
+          1.65,
+          0.1
         ],
-        "fov": 50
+        "fov": 46
       },
-      "seconds": 2.44,
       "cam2": {
-        "at": 1.4,
+        "move": "orbit",
         "from": [
-          1.24,
-          1.52,
-          4.16
+          1.81,
+          1.6,
+          4.9
         ],
         "to": [
-          0.98,
-          1.52,
-          4.22
+          -0.72,
+          1.72,
+          4.88
         ],
         "lookFrom": [
-          0.35,
-          1.25,
-          0.6
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.35,
-          1.25,
-          0.6
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 44
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": 0.6,
-          "z": 0.9,
-          "rot": -15,
-          "pose": "press",
-          "hold": "coin",
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
           "face": "blank"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
         }
       ],
       "props": {
-        "wellGlow": 0.65,
-        "splash": 0.5
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.55,
+        "coin": 1
       },
       "fx": {
-        "particles": "embers",
-        "fog": 0.35
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
-          "at": 0.25,
-          "name": "pop",
-          "volume": 0.16
-        },
-        {
-          "at": 0.6,
-          "name": "ding",
+          "at": 0.3,
+          "name": "coin",
           "volume": 0.2
         }
       ],
-      "shot": "The girl holds a brass coin over the well; cut to the coin in her hand above the glowing water."
+      "shot": "Two-shot push-in: the hero drops a coin into the well while Mia and Mr. Pick watch the water glow."
     },
     {
       "id": "s3-03",
@@ -207,86 +269,102 @@
       "keyWord": "bike",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.23,
-          1.95,
-          7.55
+          -2.13,
+          1.78,
+          4.02
         ],
         "to": [
-          0.23,
-          1.5,
-          5.75
+          -0.74,
+          1.62,
+          4.85
         ],
         "lookFrom": [
           0,
-          1.5,
-          -0.8
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.5,
-          -0.8
+          1.65,
+          0.1
         ],
-        "fov": 54
+        "fov": 50
       },
-      "seconds": 2.33,
       "cam2": {
-        "at": 1.5,
+        "move": "whip",
         "from": [
-          1.33,
-          1.54,
-          4.38
+          2.2,
+          1.64,
+          5
         ],
         "to": [
-          1.05,
-          1.57,
-          4.44
+          1.5,
+          1.58,
+          4.45
         ],
         "lookFrom": [
-          0.5,
-          1.75,
-          0.8
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.5,
-          1.75,
-          0.8
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 44
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
           "look": "mia",
-          "x": 0.5,
-          "z": 0.8,
-          "rot": -12,
-          "pose": "cheer",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "happy"
         },
         {
-          "look": "girl",
-          "x": -0.75,
-          "z": 0.9,
-          "rot": 12,
-          "face": "happy"
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
         }
       ],
       "props": {
+        "signText": "WISHES COST MEMORY",
         "wellGlow": 0.55
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.35
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "pop",
-          "volume": 0.16
+          "name": "ding",
+          "volume": 0.2
         }
       ],
-      "shot": "Wide on the square: little Mia jumps with joy beside the well; cut to her happy face."
+      "shot": "Over-the-shoulder shot: Mia points at a shiny new bike beside the well; the hero and Mum stand behind her."
     },
     {
       "id": "s3-04",
@@ -294,240 +372,95 @@
       "keyWord": "forgot",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "low",
+      "move": "push",
+      "beat": "people",
       "cam": {
+        "move": "push",
         "from": [
-          0.12,
-          1.6,
-          5.75
+          0.9,
+          0.86,
+          5.1
         ],
         "to": [
-          0,
-          1.54,
-          5.05
+          0.35,
+          1.02,
+          4.5
         ],
         "lookFrom": [
           0,
-          1.6,
-          0.8
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.6,
-          0.8
+          1.65,
+          0.1
         ],
-        "fov": 48
+        "fov": 49
       },
-      "seconds": 2.5,
       "cam2": {
-        "at": 1.25,
+        "move": "orbit",
         "from": [
-          1.53,
-          1.6,
-          4.58
+          -1.58,
+          1.05,
+          4.8
         ],
         "to": [
-          1.24,
-          1.56,
-          4.65
+          0.42,
+          0.86,
+          4.84
         ],
         "lookFrom": [
-          0.5,
-          1.75,
-          0.85
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.5,
-          1.75,
-          0.85
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 42
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
           "look": "mia",
-          "x": 0.5,
-          "z": 0.85,
-          "rot": -10,
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
           "pose": "shrug",
           "face": "blank"
         },
         {
-          "look": "girl",
-          "x": -0.7,
-          "z": 0.9,
-          "rot": 12,
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "wellGlow": 0.35
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Mia shrugs with an empty face while the older sister stares; cut to Mia's blank look."
-    },
-    {
-      "id": "s3-05",
-      "voice": "Why would anyone risk a wish like that?",
-      "keyWord": "risk",
-      "type": "story3d",
-      "set": "wellSquare",
-      "cam": {
-        "from": [
-          0.2,
-          1.6,
-          5.35
-        ],
-        "to": [
-          0.07,
-          1.53,
-          4.75
-        ],
-        "lookFrom": [
-          0.2,
-          1.6,
-          0.9
-        ],
-        "lookTo": [
-          0.2,
-          1.6,
-          0.9
-        ],
-        "fov": 46
-      },
-      "seconds": 2.33,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.43,
-          1.62,
-          4.59
-        ],
-        "to": [
-          1.15,
-          1.54,
-          4.66
-        ],
-        "lookFrom": [
-          0.2,
-          1.85,
-          0.92
-        ],
-        "lookTo": [
-          0.2,
-          1.85,
-          0.92
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "girl",
-          "x": 0.2,
-          "z": 0.95,
-          "pose": "shrug",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "wellGlow": 0.4
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.38
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "click",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Push-in on the girl's worried face; cut to a tighter snap."
-    },
-    {
-      "id": "s3-06",
-      "voice": "Mum said, 'Never wish for money.'",
-      "keyWord": "money",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0,
-          1.6,
-          5.35
-        ],
-        "to": [
-          0,
-          1.53,
-          4.65
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.7
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.7
-        ],
-        "fov": 48
-      },
-      "seconds": 2.33,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.66,
-          1.66,
-          4.41
-        ],
-        "to": [
-          1.4,
-          1.6,
-          4.47
-        ],
-        "lookFrom": [
-          0.55,
-          1.85,
-          0.7
-        ],
-        "lookTo": [
-          0.55,
-          1.85,
-          0.7
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
           "look": "mum",
-          "x": 0.55,
-          "z": 0.7,
-          "rot": -12,
-          "pose": "point",
-          "face": "angry"
-        },
-        {
-          "look": "girl",
-          "x": -0.7,
-          "z": 0.85,
-          "rot": 12,
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
           "face": "sad"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.4
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
@@ -536,1641 +469,1919 @@
           "volume": 0.16
         }
       ],
-      "shot": "Bedroom: Mum raises a warning finger at her daughter; cut to Mum's angry face."
+      "stickers": [
+        {
+          "kind": "question",
+          "text": "???",
+          "x": 230,
+          "y": 360,
+          "rot": -8,
+          "size": 84,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Low angle: Mia shrugs at Mum's birthday cake sticker; Mum looks scared and the hero stares."
     },
     {
-      "id": "s3-07",
+      "id": "s3-05",
+      "voice": "Mum said, 'Never wish for money, Mia.'",
+      "keyWord": "money",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.21
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.3
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "sad",
+          "from": [
+            -0.9,
+            1.68
+          ]
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.5
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Wide orbit as Mum walks Mia away from the well; the hero and Mr. Pick stay by the glowing stone."
+    },
+    {
+      "id": "s3-06",
       "voice": "Last night, I threw a coin in the well.",
       "keyWord": "coin",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat1",
       "cam": {
+        "move": "push",
         "from": [
-          0.83,
-          1.57,
-          5.54
+          0.5,
+          1.68,
+          5.8
         ],
         "to": [
-          0.49,
-          1.51,
-          4.85
+          0,
+          1.58,
+          4.95
         ],
         "lookFrom": [
           0,
-          1.45,
-          -0.4
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.45,
-          -0.4
+          1.65,
+          0.1
         ],
-        "fov": 48
+        "fov": 46
       },
-      "seconds": 2.33,
       "cam2": {
-        "at": 1.4,
+        "move": "orbit",
         "from": [
-          -0.43,
-          1.5,
-          4.53
+          1.81,
+          1.6,
+          4.9
         ],
         "to": [
-          -1.2,
-          1.6,
-          4.3
+          -0.72,
+          1.72,
+          4.88
         ],
         "lookFrom": [
-          0.2,
-          1.5,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.2,
-          1.5,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 44
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": 0.3,
-          "z": 0.95,
-          "rot": 5,
-          "pose": "press",
-          "hold": "coin",
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
         }
       ],
+      "touch": true,
       "props": {
-        "wellGlow": 0.7,
-        "splash": 0.7
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.6,
+        "coin": 1
       },
       "fx": {
-        "particles": "embers",
-        "fog": 0.4
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
-          "at": 0.25,
-          "name": "ding",
+          "at": 0.3,
+          "name": "coin",
           "volume": 0.2
-        },
-        {
-          "at": 0.6,
-          "name": "knock",
-          "volume": 0.14
         }
       ],
-      "shot": "Night in the square: the girl stretches her hand over the well and drops the coin; cut to her sad face."
+      "shot": "Two-shot: the hero holds a gold coin over the well; Mr. Pick and Mia watch from the side."
     },
     {
-      "id": "s3-08",
-      "voice": "I wished for enough gold to save our house.",
+      "id": "s3-07",
+      "voice": "I wished for gold to save our house.",
       "keyWord": "gold",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat1",
       "cam": {
+        "move": "snap",
         "from": [
-          0.73,
-          1.6,
-          5.34
+          0.9,
+          1.62,
+          5.2
         ],
         "to": [
-          0.38,
-          1.54,
-          4.65
+          0.3,
+          1.48,
+          4.5
         ],
         "lookFrom": [
-          0,
-          1.6,
-          0.2
+          0.05,
+          1.5,
+          1
         ],
         "lookTo": [
-          0,
-          1.6,
-          0.2
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 48
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
       },
-      "seconds": 2.41,
       "cam2": {
-        "at": 1.25,
+        "move": "pull",
         "from": [
-          0,
-          1.89,
-          4.35
+          0.25,
+          1.48,
+          4.7
         ],
         "to": [
-          0,
-          1.83,
-          3.75
+          0.8,
+          1.66,
+          5.5
         ],
         "lookFrom": [
-          0,
-          1.95,
-          -1.6
+          0.05,
+          1.5,
+          1
         ],
         "lookTo": [
-          0,
-          1.95,
-          -1.6
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 44
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": -1.25,
-          "z": 0.9,
-          "rot": 18,
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
         }
       ],
+      "cliffhanger": true,
       "props": {
-        "wellGlow": 1,
-        "splash": 0.9
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.85,
+        "coins": 0.5
       },
       "fx": {
-        "particles": "embers",
-        "fog": 0.3,
-        "flashAt": 0.45,
-        "shake": 3
+        "fog": 0.4,
+        "particles": "sparks"
       },
       "sfx": [
         {
-          "at": 0.42,
-          "name": "boom",
-          "volume": 0.18
-        },
-        {
-          "at": 0.6,
+          "at": 0.35,
           "name": "ding",
-          "volume": 0.22
+          "volume": 0.2
         }
       ],
-      "shot": "The well flares gold and shakes; cut to the blazing well head itself."
+      "shot": "Snap zoom on the coin hitting the glowing water; the hero, Mr. Pick and Mia lean over the stone rim."
     },
     {
-      "id": "s3-09",
+      "id": "s3-08",
       "voice": "The water glowed. Gold coins spilled over.",
       "keyWord": "Gold",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
       "cam": {
+        "move": "pull",
         "from": [
-          0.73,
-          1.93,
-          6.12
+          0.35,
+          2.95,
+          5.1
         ],
         "to": [
-          0.27,
-          1.67,
-          5.23
+          0.7,
+          3.45,
+          5.9
         ],
         "lookFrom": [
-          -0.1,
-          0.75,
-          0.2
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          -0.1,
-          0.75,
-          0.2
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 52
+        "fov": 54
       },
-      "seconds": 2.69,
       "cam2": {
-        "at": 1.4,
+        "move": "orbit",
         "from": [
-          1.22,
-          1.28,
-          3.88
+          1.77,
+          3.05,
+          5.44
         ],
         "to": [
-          0.98,
-          1.32,
-          3.54
+          -0.95,
+          3.35,
+          5.24
         ],
         "lookFrom": [
-          -0.1,
-          0.55,
-          0.3
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          -0.1,
-          0.55,
-          0.3
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 46
+        "fov": 54,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": -1.4,
-          "z": 0.9,
-          "rot": 20,
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
           "face": "shock"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "shock"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
         }
       ],
       "props": {
+        "signText": "WISHES COST MEMORY",
         "wellGlow": 1,
-        "coins": 1,
-        "splash": 0.6
+        "coins": 1
       },
       "fx": {
-        "particles": "embers",
-        "fog": 0.3
+        "fog": 0.46,
+        "particles": "embers"
       },
       "sfx": [
         {
-          "at": 0.25,
-          "name": "ding",
-          "volume": 0.22
-        },
-        {
-          "at": 0.5,
-          "name": "ding",
-          "volume": 0.18
-        },
-        {
-          "at": 0.8,
+          "at": 0.3,
           "name": "boom",
-          "volume": 0.14
+          "volume": 0.16
         }
       ],
-      "shot": "Low push-in on a pile of glowing gold coins spilling over the well lip while the girl stares; cut to the coin pile."
+      "shot": "High orbit down as gold coins spill over the well rim; Mr. Pick, the hero and Mia jump back."
     },
     {
-      "id": "s3-10",
-      "voice": "I ran home with a heavy coat.",
-      "keyWord": "home",
+      "id": "s3-09",
+      "voice": "Mum ran over. 'Where did you get that?'",
+      "keyWord": "Where",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "wellSquare",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat2",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.25,
-          1.61,
-          5.55
+          -2.13,
+          1.78,
+          4.02
         ],
         "to": [
-          0.13,
-          1.55,
+          -0.74,
+          1.62,
           4.85
         ],
         "lookFrom": [
           0,
-          1.55,
-          0.75
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.55,
-          0.75
+          1.65,
+          0.1
         ],
         "fov": 50
       },
-      "seconds": 2.33,
       "cam2": {
-        "at": 1.3,
+        "move": "whip",
         "from": [
-          1.19,
-          1.6,
-          4.33
+          2.2,
+          1.64,
+          5
         ],
         "to": [
-          0.96,
-          1.56,
-          4.4
+          1.5,
+          1.58,
+          4.45
         ],
         "lookFrom": [
           0,
-          1.75,
-          0.85
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.75,
-          0.85
+          1.65,
+          0.1
         ],
-        "fov": 44
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "from": [
-            -2.8,
-            0.8
-          ],
-          "x": -0.2,
-          "z": 0.85,
-          "rot": 0,
-          "pose": "run",
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
         }
       ],
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.8,
+        "coins": 0.8
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "whoosh",
-          "volume": 0.2
-        },
-        {
-          "at": 0.7,
           "name": "pop",
           "volume": 0.16
         }
       ],
-      "shot": "The girl bursts through the bedroom door and skids to a stop, grinning; cut to her happy face."
+      "shot": "Over-the-shoulder shot: Mum points at the pile of gold in the hero's coat; Mr. Pick watches from the well."
+    },
+    {
+      "id": "s3-10",
+      "voice": "I ran home with gold in my coat.",
+      "keyWord": "coat",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          4.8
+        ],
+        "to": [
+          0.42,
+          0.86,
+          4.84
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "happy",
+          "from": [
+            -2.4,
+            1.68
+          ]
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "walk": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.7,
+        "coins": 0.6
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low tracking shot: the hero hurries across the square holding the gold; Mr. Pick and Mia watch from the well."
     },
     {
       "id": "s3-11",
-      "voice": "Mia saw me. 'Who are you?'",
-      "keyWord": "Who",
+      "voice": "Here is the trick: the well never takes coins.",
+      "keyWord": "trick",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
       "cam": {
+        "move": "snap",
         "from": [
-          0.13,
-          1.6,
-          5.15
+          0.9,
+          1.62,
+          5.2
         ],
         "to": [
-          0,
-          1.53,
-          4.55
+          0.3,
+          1.48,
+          4.5
         ],
         "lookFrom": [
-          0,
-          1.6,
-          0.8
+          0.05,
+          1.5,
+          1
         ],
         "lookTo": [
-          0,
-          1.6,
-          0.8
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 48
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
       },
-      "seconds": 1.99,
       "cam2": {
-        "at": 1.2,
+        "move": "pull",
         "from": [
-          1.21,
-          1.59,
-          4.57
+          0.25,
+          1.48,
+          4.7
         ],
         "to": [
-          0.85,
-          1.55,
-          4.64
+          0.8,
+          1.66,
+          5.5
         ],
         "lookFrom": [
-          0.35,
-          1.75,
-          0.8
+          0.05,
+          1.5,
+          1
         ],
         "lookTo": [
-          0.35,
-          1.75,
-          0.8
+          0.05,
+          1.5,
+          1
         ],
-        "fov": 42
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "mia",
-          "x": 0.35,
-          "z": 0.8,
-          "rot": -8,
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
           "face": "blank"
         },
         {
-          "look": "girl",
-          "x": -0.75,
-          "z": 0.85,
-          "rot": 12,
-          "face": "shock"
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
         }
       ],
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.9,
+        "coin": 1
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "trick": true,
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TRICK",
+          "x": 540,
+          "y": 1192,
+          "rot": -2,
+          "size": 44,
+          "bg": "#FFE14D",
+          "at": 0.1
+        }
+      ],
+      "shot": "Snap zoom on a single coin spinning above the glowing well; THE TRICK badge pops above the captions while Mr. Pick points and Mia watches."
+    },
+    {
+      "id": "s3-12",
+      "voice": "Mia looked up. 'Who are you?'",
+      "keyWord": "Who",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          4.9
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          4.88
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mia",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.7
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.3,
           "name": "pop",
-          "volume": 0.18
+          "volume": 0.16
         }
       ],
-      "shot": "Mia looks up at her sister with no clue who she is; cut to Mia's blank face."
+      "shot": "Two-shot: Mia looks at the hero with empty eyes while Mum pulls her close."
     },
     {
-      "id": "s3-12",
-      "voice": "She didn't remember her own sister.",
-      "keyWord": "sister",
+      "id": "s3-13",
+      "voice": "Mr. Pick asked Mia, 'Who is this girl?'",
+      "keyWord": "girl",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "wellSquare",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat3",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.1,
-          1.6,
-          5.15
+          -1.92,
+          3.4,
+          5.56
         ],
         "to": [
-          -0.04,
-          1.53,
-          4.45
+          1.27,
+          3.05,
+          5.39
         ],
         "lookFrom": [
-          0.1,
-          1.6,
-          0.8
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.1,
-          1.6,
-          0.8
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 46
+        "fov": 54
       },
-      "seconds": 1.98,
       "cam2": {
-        "at": 1.3,
+        "move": "push",
         "from": [
-          -1.41,
-          1.69,
-          4.57
+          1.6,
+          3.15,
+          5.4
         ],
         "to": [
-          -1.12,
-          1.64,
-          4.64
+          1,
+          2.9,
+          4.8
         ],
         "lookFrom": [
-          -0.3,
-          1.85,
-          0.86
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          -0.3,
-          1.85,
-          0.86
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 42
+        "fov": 52,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": -0.3,
-          "z": 0.85,
+          "look": "elder",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
           "look": "mia",
-          "x": 0.65,
-          "z": 0.8,
-          "rot": -20,
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "blank"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.32
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "knock",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The older sister grips her hoodie, hurt; Mia just stands there; cut to the sister's scared face."
-    },
-    {
-      "id": "s3-13",
-      "voice": "I shouted, 'Mia! Remember the treehouse?'",
-      "keyWord": "Remember",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.13,
-          1.6,
-          5.35
-        ],
-        "to": [
-          0,
-          1.53,
-          4.65
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.85
-        ],
-        "fov": 48
-      },
-      "seconds": 3.13,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          -1.85,
-          1.68,
-          4.48
-        ],
-        "to": [
-          -1.62,
-          1.63,
-          4.55
-        ],
-        "lookFrom": [
-          -0.5,
-          1.85,
-          0.85
-        ],
-        "lookTo": [
-          -0.5,
-          1.85,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "girl",
-          "x": -0.6,
-          "z": 0.9,
-          "rot": 8,
-          "pose": "point",
-          "face": "fear"
         },
         {
-          "look": "mia",
-          "x": 0.55,
-          "z": 0.8,
-          "rot": -15,
-          "face": "sad"
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.65
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.46,
+        "particles": "embers"
       },
       "sfx": [
         {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.18
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
         }
       ],
-      "shot": "The sister points at Mia, begging her to remember; cut to the sister's desperate face."
+      "shot": "High orbit down on Mr. Pick pointing at the hero while Mia hides behind Mum; the hero stands alone."
     },
     {
       "id": "s3-14",
-      "voice": "She shook her head. 'I have no sister.'",
-      "keyWord": "no",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.36,
-          1.6,
-          4.95
-        ],
-        "to": [
-          0.24,
-          1.53,
-          4.35
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.8
-        ],
-        "fov": 46
-      },
-      "seconds": 2.44,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.53,
-          1.61,
-          4.51
-        ],
-        "to": [
-          1.27,
-          1.55,
-          4.58
-        ],
-        "lookFrom": [
-          0.25,
-          1.78,
-          0.85
-        ],
-        "lookTo": [
-          0.25,
-          1.78,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "mia",
-          "x": 0.25,
-          "z": 0.85,
-          "rot": -6,
-          "pose": "shrug",
-          "face": "sad"
-        },
-        {
-          "look": "girl",
-          "x": -0.95,
-          "z": 0.85,
-          "rot": 15,
-          "face": "shock"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.32
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "click",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Mia shakes her head and turns her palms up; cut to Mia's sad shrug."
-    },
-    {
-      "id": "s3-15",
       "voice": "I ran back to the well with the gold.",
       "keyWord": "well",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
       "cam": {
+        "move": "push",
         "from": [
-          0.47,
-          1.66,
-          6.15
+          0.5,
+          2.15,
+          8.4
         ],
         "to": [
-          0.24,
-          1.54,
-          5.35
+          -0.35,
+          1.6,
+          7
         ],
         "lookFrom": [
           0,
-          1.6,
-          -0.6
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.6,
-          -0.6
+          1.65,
+          0.1
         ],
-        "fov": 52
+        "fov": 58
       },
-      "seconds": 2.39,
       "cam2": {
-        "at": 1.35,
+        "move": "orbit",
         "from": [
-          1.59,
-          1.56,
-          4.44
+          2.87,
+          1.75,
+          6.49
         ],
         "to": [
-          1.36,
-          1.51,
-          4.5
+          -1.77,
+          1.95,
+          6.51
         ],
         "lookFrom": [
-          0.6,
-          1.7,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.6,
-          1.7,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 44
+        "fov": 57,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
+          "look": "elder",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "sad",
           "from": [
-            2.5,
-            0.9
-          ],
-          "x": 0.75,
-          "z": 0.9,
-          "rot": -28,
-          "pose": "run",
-          "face": "fear"
+            2.4,
+            1.68
+          ]
+        },
+        {
+          "look": "mia",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
         }
       ],
+      "walk": true,
       "props": {
-        "wellGlow": 0.9,
-        "coins": 0.5
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.75,
+        "coins": 0.9
       },
       "fx": {
-        "particles": "embers",
-        "fog": 0.42
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
-          "at": 0.3,
+          "at": 0.25,
           "name": "whoosh",
-          "volume": 0.22
+          "volume": 0.16
         }
       ],
-      "shot": "The girl sprints back into the square toward the glowing well; cut to her running in panic."
+      "shot": "Wide orbit as the hero runs back to the glowing well with gold spilling from both arms; Mr. Pick and Mia watch."
     },
     {
-      "id": "s3-16",
+      "id": "s3-15",
       "voice": "'Take it back!' I cried. 'Give her back!'",
       "keyWord": "Give",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.32,
-          1.6,
-          5.35
+          -1.51,
+          1.68,
+          4.86
         ],
         "to": [
-          0.07,
-          1.54,
-          4.75
+          1.33,
+          1.56,
+          5.17
         ],
         "lookFrom": [
-          0.2,
-          1.6,
-          0.4
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.2,
-          1.6,
-          0.4
+          0,
+          1.65,
+          0.1
         ],
         "fov": 48
       },
-      "seconds": 2.66,
       "cam2": {
-        "at": 1.3,
+        "move": "snap",
         "from": [
-          -1.71,
-          1.61,
-          4.08
+          -1.75,
+          1.72,
+          5.4
         ],
         "to": [
-          -1.76,
-          1.56,
-          4.04
+          -1.35,
+          1.62,
+          4.75
         ],
         "lookFrom": [
-          0.5,
-          1.8,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.5,
-          1.8,
-          0.9
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 42
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": 0.5,
-          "z": 0.9,
-          "rot": -8,
-          "pose": "shock",
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
           "face": "fear"
         }
       ],
+      "touch": true,
       "props": {
-        "wellGlow": 1,
-        "splash": 0.8,
-        "coins": 0.2
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.8,
+        "coins": 0.5
       },
       "fx": {
-        "particles": "sparks",
-        "fog": 0.38,
-        "shake": 3
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
-          "at": 0.15,
-          "name": "boom",
-          "volume": 0.16
-        },
-        {
-          "at": 0.5,
-          "name": "knock",
-          "volume": 0.2
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.18
         }
       ],
-      "shot": "The girl throws her arms out at the well, shouting; cut to her panicked face."
+      "shot": "Two-shot: the hero throws gold back into the well and begs; Mr. Pick and Mia stand beside the stone rim."
     },
     {
-      "id": "s3-17",
+      "id": "s3-16",
       "voice": "The water whispered, 'A wish is a trade.'",
       "keyWord": "trade",
       "type": "story3d",
       "set": "wellSquare",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat4",
       "cam": {
+        "move": "push",
         "from": [
-          0.69,
-          1.68,
-          5.75
+          0.9,
+          0.86,
+          5.1
         ],
         "to": [
           0.35,
-          1.62,
-          4.95
-        ],
-        "lookFrom": [
-          0,
-          1.8,
-          -1.5
-        ],
-        "lookTo": [
-          0,
-          1.8,
-          -1.5
-        ],
-        "fov": 50
-      },
-      "seconds": 2.72,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          -0.37,
-          1.95,
-          3.75
-        ],
-        "to": [
-          -0.63,
-          1.9,
-          3.14
-        ],
-        "lookFrom": [
-          0,
-          1.65,
-          -1.55
-        ],
-        "lookTo": [
-          0,
-          1.65,
-          -1.55
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "girl",
-          "x": -1.25,
-          "z": 0.9,
-          "rot": 25,
-          "pose": "scared",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "wellGlow": 1,
-        "splash": 0.6
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.36
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "knock",
-          "volume": 0.2
-        },
-        {
-          "at": 0.5,
-          "name": "ding",
-          "volume": 0.2
-        }
-      ],
-      "shot": "The well water glows and a ripple rises like a ghost; cut to the glowing mouth of the well."
-    },
-    {
-      "id": "s3-18",
-      "voice": "'Gold goes back. Another memory goes.'",
-      "keyWord": "memory",
-      "type": "story3d",
-      "set": "wellSquare",
-      "cam": {
-        "from": [
-          0.69,
-          1.69,
-          5.75
-        ],
-        "to": [
-          0.35,
-          1.63,
-          4.95
-        ],
-        "lookFrom": [
-          0,
-          1.75,
-          -1.5
-        ],
-        "lookTo": [
-          0,
-          1.75,
-          -1.5
-        ],
-        "fov": 50
-      },
-      "seconds": 2.61,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          0,
-          1.68,
-          4.57
-        ],
-        "to": [
-          -0.22,
-          1.65,
-          4.63
-        ],
-        "lookFrom": [
-          -1.25,
-          1.8,
-          0.9
-        ],
-        "lookTo": [
-          -1.25,
-          1.8,
-          0.9
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "girl",
-          "x": -1.3,
-          "z": 0.9,
-          "rot": 22,
-          "pose": "scared",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "wellGlow": 1,
-        "splash": 0.4,
-        "coins": 0.6
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.36
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "boom",
-          "volume": 0.16
-        },
-        {
-          "at": 0.5,
-          "name": "knock",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The well churns; the girl stares into it; cut to her terrified face."
-    },
-    {
-      "id": "s3-19",
-      "voice": "I dropped every coin. Mia remembered me.",
-      "keyWord": "every",
-      "type": "story3d",
-      "set": "wellSquare",
-      "cam": {
-        "from": [
-          0.47,
-          1.61,
-          5.55
-        ],
-        "to": [
-          0.23,
-          1.55,
-          4.85
-        ],
-        "lookFrom": [
-          0.1,
-          1.55,
-          0.4
-        ],
-        "lookTo": [
-          0.1,
-          1.55,
-          0.4
-        ],
-        "fov": 48
-      },
-      "seconds": 2.77,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.34,
-          1.56,
-          4.48
-        ],
-        "to": [
-          1.05,
-          1.51,
-          4.54
-        ],
-        "lookFrom": [
-          0.4,
-          1.4,
-          0.92
-        ],
-        "lookTo": [
-          0.4,
-          1.4,
-          0.92
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "girl",
-          "x": 0.4,
-          "z": 0.9,
-          "rot": -5,
-          "pose": "press",
-          "face": "sad"
-        }
-      ],
-      "props": {
-        "wellGlow": 0.8,
-        "splash": 1,
-        "coins": 0.05
-      },
-      "fx": {
-        "particles": "embers",
-        "fog": 0.3,
-        "flashAt": 0.88
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "ding",
-          "volume": 0.2
-        },
-        {
-          "at": 0.5,
-          "name": "ding",
-          "volume": 0.18
-        },
-        {
-          "at": 0.88,
-          "name": "whoosh",
-          "volume": 0.2
-        }
-      ],
-      "shot": "The last coins splash into the well and light flashes; cut to the girl's soft sad face."
-    },
-    {
-      "id": "s3-20",
-      "voice": "Mia hugged me. 'I remember now,' she whispered.",
-      "keyWord": "remember",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.13,
-          1.65,
-          4.75
-        ],
-        "to": [
-          0,
-          1.58,
-          4.35
-        ],
-        "lookFrom": [
-          0,
-          1.65,
-          0.85
-        ],
-        "lookTo": [
-          0,
-          1.65,
-          0.85
-        ],
-        "fov": 46
-      },
-      "seconds": 3.2,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.82,
-          1.66,
-          4.37
-        ],
-        "to": [
-          1.68,
-          1.6,
-          4.43
-        ],
-        "lookFrom": [
-          0.2,
-          1.8,
-          0.85
-        ],
-        "lookTo": [
-          0.2,
-          1.8,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "mia",
-          "x": 0.35,
-          "z": 0.85,
-          "rot": -20,
-          "pose": "cheer",
-          "face": "happy"
-        },
-        {
-          "look": "girl",
-          "x": -0.35,
-          "z": 0.85,
-          "rot": 18,
-          "face": "shock"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.26
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Home again: Mia hugs her sister tight while the sister freezes; cut to the sister's shock."
-    },
-    {
-      "id": "s3-21",
-      "voice": "'Mum wished for a second daughter. That was you.'",
-      "keyWord": "second",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.13,
-          1.63,
-          4.95
-        ],
-        "to": [
-          0,
-          1.57,
-          4.53
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.85
-        ],
-        "fov": 44
-      },
-      "seconds": 2.58,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          -1.75,
-          1.68,
-          4.55
-        ],
-        "to": [
-          -1.5,
-          1.62,
-          4.62
-        ],
-        "lookFrom": [
-          -0.45,
-          1.85,
-          0.9
-        ],
-        "lookTo": [
-          -0.45,
-          1.85,
-          0.9
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "mia",
-          "x": 0.45,
-          "z": 0.8,
-          "rot": -18,
-          "pose": "point",
-          "face": "sad"
-        },
-        {
-          "look": "girl",
-          "x": -0.45,
-          "z": 0.9,
-          "rot": 15,
-          "face": "shock"
-        }
-      ],
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.32,
-        "flashAt": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.1,
-          "name": "boom",
-          "volume": 0.18
-        }
-      ],
-      "shot": "TWIST: Mia points at her sister and explains; flash; cut to the sister's stunned face."
-    },
-    {
-      "id": "s3-22",
-      "voice": "I laughed. 'Then why doesn't Mum know me?'",
-      "keyWord": "Mum",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0,
-          1.6,
-          4.85
-        ],
-        "to": [
-          0,
-          1.52,
-          4.53
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.85
-        ],
-        "fov": 44
-      },
-      "seconds": 2.44,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.45,
-          1.61,
-          4.57
-        ],
-        "to": [
           1.02,
-          1.54,
-          4.65
+          4.5
         ],
         "lookFrom": [
-          0.5,
-          1.8,
-          0.82
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.5,
-          1.8,
-          0.82
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 42
+        "fov": 49
       },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          4.8
+        ],
+        "to": [
+          0.42,
+          0.86,
+          4.84
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "girl",
-          "x": -0.5,
-          "z": 0.9,
-          "rot": 10,
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
           "pose": "shrug",
           "face": "fear"
         },
         {
           "look": "mia",
-          "x": 0.5,
-          "z": 0.8,
-          "rot": -15,
-          "face": "sad"
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 1,
+        "ropeDrop": 0.4
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.3
+        "fog": 0.5,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle at the well mouth as the water glows and a rope of light rises; the hero, Mr. Pick and Mia step back."
+    },
+    {
+      "id": "s3-17",
+      "voice": "I dropped every coin. 'Mia, remember me.'",
+      "keyWord": "remember",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "choice",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        },
+        {
+          "look": "mia",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.9,
+        "coins": 0.2
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "embers"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "click",
-          "volume": 0.18
+          "name": "coin",
+          "volume": 0.22
         }
       ],
-      "shot": "The sister laughs it off, hands open; Mia looks away, guilty; cut to Mia."
+      "shot": "Snap zoom on the hero's hands pushing the last gold coins into the glowing well; Mia and Mr. Pick watch."
     },
     {
-      "id": "s3-23",
-      "voice": "Mum walked in. She looked straight through me.",
-      "keyWord": "through",
+      "id": "s3-18",
+      "voice": "Mia blinked. 'I remember now,' she said.",
+      "keyWord": "remember",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "wellSquare",
+      "framing": "two",
+      "move": "push",
+      "beat": "choice",
       "cam": {
+        "move": "push",
         "from": [
-          0.23,
-          1.66,
-          5.35
+          0.5,
+          1.68,
+          5.8
         ],
         "to": [
-          -0.03,
-          1.6,
-          4.65
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.7
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.7
-        ],
-        "fov": 48
-      },
-      "seconds": 2.7,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          0.98,
-          1.62,
-          4.66
-        ],
-        "to": [
-          0.35,
-          1.56,
-          4.64
-        ],
-        "lookFrom": [
-          0.8,
-          1.85,
-          0.8
-        ],
-        "lookTo": [
-          0.8,
-          1.85,
-          0.8
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "mum",
-          "from": [
-            -2.9,
-            0.7
-          ],
-          "x": -1.85,
-          "z": 0.7,
-          "rot": -35,
-          "pose": "walk",
-          "face": "blank"
-        },
-        {
-          "look": "girl",
-          "x": -0.3,
-          "z": 0.9,
-          "rot": 5,
-          "pose": "scared",
-          "face": "fear"
-        },
-        {
-          "look": "mia",
-          "x": 0.85,
-          "z": 0.8,
-          "rot": -18,
-          "face": "sad"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "knock",
-          "volume": 0.16
-        },
-        {
-          "at": 0.5,
-          "name": "boom",
-          "volume": 0.12
-        }
-      ],
-      "shot": "Mum walks in and her eyes slide right past her older daughter; cut to Mum's blank face."
-    },
-    {
-      "id": "s3-24",
-      "voice": "'Mia,' Mum asked, 'who are you talking to?'",
-      "keyWord": "talking",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.11,
-          1.65,
-          5.15
-        ],
-        "to": [
-          -0.02,
+          0,
           1.58,
-          4.45
+          4.95
         ],
         "lookFrom": [
-          0.05,
+          0,
           1.65,
-          0.8
+          0.1
         ],
         "lookTo": [
-          0.05,
+          0,
           1.65,
-          0.8
+          0.1
         ],
         "fov": 46
       },
-      "seconds": 2.59,
       "cam2": {
-        "at": 1.35,
+        "move": "orbit",
         "from": [
-          0.39,
-          1.7,
-          4.61
+          1.81,
+          1.6,
+          4.9
         ],
         "to": [
-          0.29,
-          1.66,
-          4.62
+          -0.72,
+          1.72,
+          4.88
         ],
         "lookFrom": [
-          0.1,
-          1.85,
-          0.75
+          0,
+          1.65,
+          0.1
         ],
         "lookTo": [
-          0.1,
-          1.85,
-          0.75
+          0,
+          1.65,
+          0.1
         ],
-        "fov": 42
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "mum",
-          "x": 0.05,
-          "z": 0.7,
-          "rot": -12,
-          "pose": "point",
-          "face": "blank"
-        },
-        {
-          "look": "girl",
-          "x": -1.25,
-          "z": 0.6,
-          "rot": 18,
-          "pose": "scared",
-          "face": "fear"
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
         },
         {
           "look": "mia",
-          "x": 0.85,
-          "z": 0.8,
-          "rot": -18,
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sad"
         }
       ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.7
+      },
       "fx": {
-        "particles": "dust",
-        "fog": 0.36
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
-          "at": 0.25,
-          "name": "pop",
-          "volume": 0.18
-        },
-        {
-          "at": 0.7,
-          "name": "knock",
-          "volume": 0.18
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
         }
       ],
-      "shot": "Mum points at the empty air beside Mia; the older sister stands right there, invisible; cut to Mum's blank stare."
+      "shot": "Two-shot: Mia hugs the hero with a smile while Mum stands behind them, looking past the hero."
     },
     {
-      "id": "s3-25",
-      "voice": "Comment PART 2 if you want the rest.",
-      "keyWord": "PART",
+      "id": "s3-19",
+      "voice": "Mia whispered, 'Mum wished for a second daughter.'",
+      "keyWord": "second",
       "type": "story3d",
-      "set": "bedroom",
+      "set": "wellSquare",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.12,
-          1.76,
-          6.35
+          1.91,
+          0.82,
+          4.93
         ],
         "to": [
-          0,
-          1.64,
-          5.55
+          -0.51,
+          1,
+          5.02
         ],
         "lookFrom": [
           0,
-          1.7,
-          0.5
+          1.65,
+          0.1
         ],
         "lookTo": [
           0,
-          1.7,
-          0.5
+          1.65,
+          0.1
         ],
-        "fov": 52
+        "fov": 50
       },
-      "seconds": 4.2,
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "mum",
-          "x": 0.1,
-          "z": 0.7,
-          "rot": -12,
-          "pose": "press",
-          "face": "blank"
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
         },
         {
-          "look": "girl",
-          "x": -0.65,
-          "z": 0.9,
-          "rot": 12,
+          "look": "mia",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.85
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle: Mia whispers to the hero while Mum stares straight ahead with empty eyes; all three stand by the glowing well.",
+      "twist": true
+    },
+    {
+      "id": "s3-20",
+      "voice": "Mum walked past. 'Mia, who are you talking to?'",
+      "keyWord": "talking",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "ots",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.27
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.63
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.1
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.1
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
           "look": "mia",
-          "x": 0.85,
-          "z": 0.8,
-          "rot": -18,
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "blank",
+          "from": [
+            3.55,
+            1.68
+          ]
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.9
+      },
+      "fx": {
+        "fog": 0.52,
+        "particles": "embers",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "INVISIBLE?!",
+          "x": 540,
+          "y": 330,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Over-the-shoulder shot: Mum walks past the hero and speaks to Mia as if the hero is not there; Mr. Pick stares from the well.",
+      "twist": true
+    },
+    {
+      "id": "s3-21",
+      "voice": "Comment RULE if you want the rest.",
+      "keyWord": "RULE",
+      "type": "story3d",
+      "set": "wellSquare",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.48
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.3
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          -0.19999999999999998
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          -0.19999999999999998
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.24
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.09
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.2
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.2
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.30000000000000004
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.30000000000000004
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mia",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
         }
       ],
       "fx": {
-        "particles": "dust",
-        "fog": 0.36
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment RULE if you want the rest"
+      },
+      "shot": "End lockup: wide orbit across the square with the glowing well and all four characters frozen in the gold light.",
+      "props": {
+        "signText": "WISHES COST MEMORY",
+        "wellGlow": 0.9
       },
       "sfx": [
         {
@@ -2178,15 +2389,7 @@
           "name": "whoosh",
           "volume": 0.14
         }
-      ],
-      "end": {
-        "label": "PART 1",
-        "note": "MADE-UP STORY",
-        "prompt": "Comment PART 2 if you want the rest"
-      },
-      "shot": "End lockup: slow push-in on the bedroom, Mum beside Mia, the older sister unseen at the side.",
-      "voiceStart": 0.22,
-      "voiceTail": 0.3
+      ]
     }
   ],
   "altHookScores": [
@@ -2202,28 +2405,28 @@
       "ruleForm": 1
     },
     {
-      "hook": "In this town, the wishing well takes more than coins.",
-      "total": 5.7,
-      "curiosity": 6,
-      "stake": 1,
-      "clarity": 9.2,
+      "hook": "In this town, wishes cost you a memory.",
+      "total": 8.3,
+      "curiosity": 8.4,
+      "stake": 9.2,
+      "clarity": 10,
       "contrast": 10,
-      "tension": 2.3,
-      "words": 10,
+      "tension": 3.7,
+      "words": 8,
       "ruleForm": 1
     },
     {
-      "hook": "In this town, never wish for money at the well.",
-      "total": 6.8,
-      "curiosity": 8,
+      "hook": "In this town, never wish at the well.",
+      "total": 7.3,
+      "curiosity": 8.4,
       "stake": 1.2,
-      "clarity": 9.2,
+      "clarity": 10,
       "contrast": 10,
-      "tension": 5.5,
-      "words": 10,
+      "tension": 6.9,
+      "words": 8,
       "ruleForm": 1
     }
   ],
-  "chosenHookIndex": 0,
-  "hookScore": 7.4
+  "chosenHookIndex": 1,
+  "hookScore": 8.3
 }

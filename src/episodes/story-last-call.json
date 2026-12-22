@@ -1,19 +1,29 @@
 {
   "slug": "story-last-call",
   "title": "In This Town, Last Calls Come From Tomorrow",
-  "topic": "bedroom / phone from tomorrow / muddy shoes",
+  "topic": "midnight phone / calls from tomorrow / muddy shoes from tomorrow's rain",
   "niche": "in-this-town",
+  "release": "batch-2026-12-22-v4",
+  "experiment": "Warning-question hook and a midpoint THE TRICK that reframes the caller (\"she is not warning you, she is rehearsing you\").",
+  "trickShot": "s4-11",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; 100% real camera moves with a cut every 1.53 s; 1-2 word captions at 48-54 px; voice + SFX, no music; CTA TOMORROW.",
+  "ctaWord": "TOMORROW",
   "storyNumber": 4,
-  "rule": "The last phone call of the night comes from tomorrow.",
-  "accent": "#7BE0FF",
-  "accent2": "#FFB347",
+  "rule": "In this town, last calls come from tomorrow.",
+  "names": [
+    "Sam",
+    "Mum",
+    "Mrs. Cole"
+  ],
+  "accent": "#B18CFF",
+  "accent2": "#4FE3FF",
   "voice": "en-US-AndrewMultilingualNeural",
   "rate": "+38%",
   "voiceStart": 0.05,
-  "voiceTail": 0.1,
-  "captionStyle": "lowerThird",
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
   "publishAt": "2026-12-22T20:00:00-05:00",
-  "captionLine": "Your phone rings at midnight. Do you pick up?",
+  "captionLine": "RULE: the last call of the night comes from tomorrow. Would you answer? PART 1. Made-up story. Comment TOMORROW",
   "hashtags": [
     "#inthistown",
     "#midnightcall",
@@ -21,15 +31,15 @@
     "#storytime",
     "#part1",
     "#scarystories",
-    "#timeloop",
-    "#twistending"
+    "#twistending",
+    "#timeloop"
   ],
   "altHooks": [
     "In this town, last calls come from tomorrow.",
-    "In this town, never answer the phone at midnight.",
-    "In this town, someone calls you from ten hours ahead."
+    "In this town, midnight calls come from tomorrow.",
+    "In this town, never answer the midnight call."
   ],
-  "shotSummary": "24 shots in the bedroom: the phone glowing \"Calling from tomorrow\", Sam's warning, three knocks, crawling under the bed, muddy shoes that are mine, and the phone ringing again: \"Calling from today.\"",
+  "shotSummary": "21 shots in the dark bedroom: the midnight phone rings, Sam answered once and stopped speaking, a girl warns not to open the door, the trick says she is rehearsing you, three knocks come in Mrs. Cole's voice, and the muddy shoes under the bed are the hero's own from tomorrow.",
   "scenes": [
     {
       "id": "s4-01",
@@ -37,88 +47,114 @@
       "keyWord": "tomorrow",
       "type": "story3d",
       "set": "bedroom",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.25,
-          1.7,
-          5.75
+          -3.7,
+          2.05,
+          6.51
         ],
         "to": [
-          0.13,
-          1.57,
-          4.95
+          2.15,
+          1.8,
+          7.6
         ],
         "lookFrom": [
           0,
-          1.7,
-          0.7
+          1.65,
+          0.4
         ],
         "lookTo": [
           0,
-          1.7,
-          0.7
+          1.65,
+          0.4
         ],
-        "fov": 52
+        "fov": 60
       },
-      "seconds": 2.53,
       "cam2": {
-        "at": 1.8,
+        "move": "push",
         "from": [
-          0.82,
-          1.58,
-          4.51
+          -1.1,
+          1.6,
+          6.8
         ],
         "to": [
-          0.67,
-          1.55,
-          4.54
+          -0.4,
+          1.5,
+          5.8
         ],
         "lookFrom": [
-          0.1,
+          0,
           1.65,
-          0.9
+          0.4
         ],
         "lookTo": [
-          0.1,
+          0,
           1.65,
-          0.9
+          0.4
         ],
-        "fov": 44
+        "fov": 54,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
           "look": "hero",
-          "x": 0,
-          "z": 0.9,
-          "rot": 0,
-          "hold": "phone",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
           "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
         }
       ],
+      "wideSet": true,
       "props": {
-        "phone": true
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "hook": {
-        "big": "IN THIS TOWN...",
-        "small": "LAST CALLS FROM TOMORROW"
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.05,
           "name": "whoosh",
           "volume": 0.16
-        },
-        {
-          "at": 0.4,
-          "name": "ding",
-          "volume": 0.18
         }
       ],
-      "shot": "Wide hook push-in on the dark bedroom with the hero holding a glowing phone; cut to a close-up on her scared face."
+      "shot": "Wide orbit of the dark bedroom: the hero, Sam, Mum and Mrs. Cole around a glowing phone on the nightstand under the sign LAST CALL AT MIDNIGHT.",
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "IN THIS TOWN, LAST CALLS COME FROM TOMORROW."
+      }
     },
     {
       "id": "s4-02",
@@ -126,2013 +162,2225 @@
       "keyWord": "midnight",
       "type": "story3d",
       "set": "bedroom",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
       "cam": {
+        "move": "push",
         "from": [
-          0.2,
-          1.66,
-          5.35
+          0.5,
+          1.68,
+          5.8
         ],
         "to": [
-          0.07,
-          1.6,
-          4.75
+          0,
+          1.58,
+          4.95
         ],
         "lookFrom": [
-          0.2,
-          1.6,
-          0.8
+          0,
+          1.65,
+          0.4
         ],
         "lookTo": [
-          0.2,
-          1.6,
-          0.8
+          0,
+          1.65,
+          0.4
         ],
-        "fov": 48
+        "fov": 46
       },
-      "seconds": 2.61,
       "cam2": {
-        "at": 1.3,
+        "move": "orbit",
         "from": [
-          1.24,
-          1.57,
-          4.41
+          1.81,
+          1.6,
+          5.2
         ],
         "to": [
-          0.94,
-          1.51,
-          4.49
+          -0.72,
+          1.72,
+          5.18
         ],
         "lookFrom": [
-          0.15,
-          1.4,
-          0.9
+          0,
+          1.65,
+          0.4
         ],
         "lookTo": [
-          0.15,
-          1.4,
-          0.9
+          0,
+          1.65,
+          0.4
         ],
-        "fov": 44
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "x": 0.15,
-          "z": 0.9,
-          "rot": 0,
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "click",
-          "volume": 0.16
-        },
-        {
-          "at": 0.55,
-          "name": "click",
-          "volume": 0.14
-        }
-      ],
-      "shot": "The phone on the bed buzzes and lights up blue; the hero turns toward it; cut to the glowing screen."
-    },
-    {
-      "id": "s4-03",
-      "voice": "Nobody answers. Nobody wants to hear it.",
-      "keyWord": "Nobody",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0,
-          1.6,
-          5.35
-        ],
-        "to": [
-          0,
-          1.53,
-          4.65
-        ],
-        "lookFrom": [
-          0,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0,
-          1.6,
-          0.8
-        ],
-        "fov": 48
-      },
-      "seconds": 2.37,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.41,
-          1.59,
-          4.57
-        ],
-        "to": [
-          1.05,
-          1.55,
-          4.64
-        ],
-        "lookFrom": [
-          0.55,
-          1.75,
-          0.8
-        ],
-        "lookTo": [
-          0.55,
-          1.75,
-          0.8
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": -0.5,
-          "z": 0.85,
-          "rot": 12,
-          "pose": "scared",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
           "face": "fear"
         },
         {
-          "look": "friend",
-          "x": 0.55,
-          "z": 0.8,
-          "rot": -12,
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
           "face": "sad"
         }
       ],
       "props": {
-        "phone": true
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.35
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.3,
-          "name": "click",
-          "volume": 0.16
+          "name": "ring",
+          "volume": 0.2
         }
       ],
-      "shot": "Two shot: the hero shrinks back while Sam stares at the ringing phone; cut to Sam's sad face."
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "12:00",
+          "x": 760,
+          "y": 330,
+          "size": 58,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "Two-shot push-in: the hero points at the glowing phone as a clock sticker reads 12:00; Sam and Mum step back."
     },
     {
-      "id": "s4-04",
+      "id": "s4-03",
       "voice": "My brother Sam answered once. He stopped speaking.",
       "keyWord": "stopped",
       "type": "story3d",
       "set": "bedroom",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.1,
-          1.6,
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
           5.15
         ],
-        "to": [
-          -0.03,
-          1.53,
-          4.55
-        ],
         "lookFrom": [
-          0.1,
-          1.6,
-          0.8
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.8
-        ],
-        "fov": 46
-      },
-      "seconds": 2.99,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.43,
-          1.58,
-          4.51
-        ],
-        "to": [
-          1.17,
-          1.52,
-          4.58
-        ],
-        "lookFrom": [
-          0.15,
-          1.75,
-          0.85
-        ],
-        "lookTo": [
-          0.15,
-          1.75,
-          0.85
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "friend",
-          "x": 0.15,
-          "z": 0.85,
-          "rot": 0,
-          "hold": "phone",
-          "face": "blank"
-        },
-        {
-          "look": "hero",
-          "x": -0.95,
-          "z": 0.85,
-          "rot": 15,
-          "face": "sad"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.4,
-        "dark": 0.12
-      },
-      "sfx": [
-        {
-          "at": 0.35,
-          "name": "click",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Sam holds the phone to his ear with a dead face; the hero watches from the side; cut to Sam's blank stare."
-    },
-    {
-      "id": "s4-05",
-      "voice": "What did the voice say? Tonight, I found out.",
-      "keyWord": "voice",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.23,
-          1.63,
-          5.15
-        ],
-        "to": [
-          0.1,
-          1.57,
-          4.55
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "fov": 46
-      },
-      "seconds": 2.48,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.47,
+          0,
           1.65,
-          4.5
-        ],
-        "to": [
-          1.24,
-          1.59,
-          4.58
-        ],
-        "lookFrom": [
-          0.1,
-          1.82,
-          0.88
-        ],
-        "lookTo": [
-          0.1,
-          1.82,
-          0.88
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.9,
-          "rot": 0,
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Push-in on the hero alone in the blue phone glow; cut to her fearful face."
-    },
-    {
-      "id": "s4-06",
-      "voice": "At midnight, my phone rang. 'Calling from tomorrow.'",
-      "keyWord": "tomorrow",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.53,
-          1.57,
-          4.74
-        ],
-        "to": [
-          0.31,
-          1.58,
-          4.52
-        ],
-        "lookFrom": [
-          0,
-          1.5,
-          0.85
+          0.4
         ],
         "lookTo": [
           0,
-          1.5,
-          0.85
+          1.65,
+          0.4
         ],
-        "fov": 44
+        "fov": 50
       },
-      "seconds": 2.99,
       "cam2": {
-        "at": 1.35,
+        "move": "whip",
         "from": [
-          1.22,
+          2.2,
           1.64,
-          4.71
+          5
         ],
         "to": [
-          1.09,
-          1.62,
-          4.75
-        ],
-        "lookFrom": [
-          0.15,
-          1.35,
-          1
-        ],
-        "lookTo": [
-          0.15,
-          1.35,
-          1
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": -0.1,
-          "z": 0.9,
-          "rot": 0,
-          "hold": "phone",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.3
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "ding",
-          "volume": 0.2
-        },
-        {
-          "at": 0.55,
-          "name": "ding",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The phone blazes in the hero's hand; she lifts it up; cut to a tight snap on the glowing phone."
-    },
-    {
-      "id": "s4-07",
-      "voice": "I picked up. A girl whispered, 'Don't answer the door.'",
-      "keyWord": "door",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.36,
-          1.63,
-          4.95
-        ],
-        "to": [
-          0.1,
-          1.6,
-          4.53
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "fov": 44
-      },
-      "seconds": 2.94,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.52,
+          1.5,
           1.58,
-          4.5
-        ],
-        "to": [
-          1.4,
-          1.52,
-          4.55
-        ],
-        "lookFrom": [
-          0.1,
-          1.62,
-          0.9
-        ],
-        "lookTo": [
-          0.1,
-          1.62,
-          0.9
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.9,
-          "rot": 0,
-          "hold": "phone",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.35
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "click",
-          "volume": 0.18
-        },
-        {
-          "at": 0.6,
-          "name": "knock",
-          "volume": 0.14
-        }
-      ],
-      "shot": "The hero presses the phone to her ear and freezes; cut to a tighter close-up."
-    },
-    {
-      "id": "s4-08",
-      "voice": "'Who is this?' She said, 'You. Tomorrow.'",
-      "keyWord": "You",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.36,
-          1.6,
-          4.85
-        ],
-        "to": [
-          0.1,
-          1.57,
-          4.72
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "fov": 42
-      },
-      "seconds": 2.88,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.82,
-          1.65,
-          4.55
-        ],
-        "to": [
-          1.69,
-          1.55,
-          4.6
-        ],
-        "lookFrom": [
-          0.1,
-          1.82,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.82,
-          0.85
-        ],
-        "fov": 40
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.88,
-          "rot": 0,
-          "hold": "phone",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.32
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The hero's face drops as she hears the answer; cut to a tight snap on her wide eyes."
-    },
-    {
-      "id": "s4-09",
-      "voice": "Why did she sound so scared?",
-      "keyWord": "scared",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.36,
-          1.59,
-          4.75
-        ],
-        "to": [
-          0.1,
-          1.59,
-          4.53
-        ],
-        "lookFrom": [
-          0.1,
-          1.62,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.62,
-          0.85
-        ],
-        "fov": 44
-      },
-      "seconds": 2.29,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.53,
-          1.66,
-          4.48
-        ],
-        "to": [
-          1.31,
-          1.6,
-          4.55
-        ],
-        "lookFrom": [
-          0.1,
-          1.84,
-          0.88
-        ],
-        "lookTo": [
-          0.1,
-          1.84,
-          0.88
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.9,
-          "rot": 0,
-          "hold": "phone",
-          "face": "fear"
-        }
-      ],
-      "fx": {
-        "particles": "dust",
-        "fog": 0.4
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "knock",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The phone trembles in the hero's hand; her eyes dart around the dark room; cut to her scared face."
-    },
-    {
-      "id": "s4-10",
-      "voice": "'At 12:10, someone knocks. Don't open the door.'",
-      "keyWord": "open",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.63,
-          1.63,
-          5.14
-        ],
-        "to": [
-          0.27,
-          1.57,
           4.45
         ],
         "lookFrom": [
           0,
-          1.6,
-          0.7
+          1.65,
+          0.4
         ],
         "lookTo": [
           0,
-          1.6,
-          0.7
-        ],
-        "fov": 46
-      },
-      "seconds": 3.1,
-      "cam2": {
-        "at": 1.4,
-        "from": [
-          1.47,
-          1.54,
-          4.5
-        ],
-        "to": [
-          1.24,
-          1.5,
-          4.58
-        ],
-        "lookFrom": [
-          0.1,
-          1.68,
-          0.88
-        ],
-        "lookTo": [
-          0.1,
-          1.68,
-          0.88
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": -0.4,
-          "z": 0.9,
-          "rot": 8,
-          "hold": "phone",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "phone": true,
-        "doorOpen": 0.2
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.36
-      },
-      "sfx": [
-        {
-          "at": 0.4,
-          "name": "click",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The hero glances from the phone to her bedroom door; cut back to her face."
-    },
-    {
-      "id": "s4-11",
-      "voice": "I waited. The clock hit 12:10.",
-      "keyWord": "waited",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.49,
-          1.62,
-          4.95
-        ],
-        "to": [
-          0.24,
-          1.59,
-          4.4
-        ],
-        "lookFrom": [
-          0.1,
-          1.55,
-          0.9
-        ],
-        "lookTo": [
-          0.1,
-          1.55,
-          0.9
-        ],
-        "fov": 46
-      },
-      "seconds": 2.37,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.42,
-          1.47,
-          4.35
-        ],
-        "to": [
-          1.21,
-          1.41,
-          4.43
-        ],
-        "lookFrom": [
-          0.1,
-          1.3,
-          0.92
-        ],
-        "lookTo": [
-          0.1,
-          1.3,
-          0.92
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0,
-          "z": 0.95,
-          "rot": 0,
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.4
-      },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "click",
-          "volume": 0.18
-        },
-        {
-          "at": 0.7,
-          "name": "click",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The hero stands frozen in the middle of the room, listening; cut to her tense face."
-    },
-    {
-      "id": "s4-12",
-      "voice": "Three knocks. Then Sam's voice: 'Open up.'",
-      "keyWord": "knocks",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.85,
-          1.71,
-          5.92
-        ],
-        "to": [
-          0.66,
-          1.66,
-          5.12
-        ],
-        "lookFrom": [
-          -1.3,
-          1.6,
-          -1.9
-        ],
-        "lookTo": [
-          -1.3,
-          1.6,
-          -1.9
-        ],
-        "fov": 52
-      },
-      "seconds": 3.12,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          -0.27,
-          1.7,
-          4.09
-        ],
-        "to": [
-          -0.7,
-          1.7,
-          3.5
-        ],
-        "lookFrom": [
-          -3,
-          1.7,
-          -3.3
-        ],
-        "lookTo": [
-          -3,
-          1.7,
-          -3.3
-        ],
-        "fov": 46
-      },
-      "cast": [
-        {
-          "look": "friend",
-          "x": -3.1,
-          "z": -3.35,
-          "scale": 0.9,
-          "face": "blank",
-          "pose": "press"
-        },
-        {
-          "look": "hero",
-          "x": 0.55,
-          "z": 0.6,
-          "rot": -30,
-          "pose": "scared",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "phone": true,
-        "doorOpen": 0.6
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.38
-      },
-      "sfx": [
-        {
-          "at": 0.15,
-          "name": "knock",
-          "volume": 0.26
-        },
-        {
-          "at": 0.45,
-          "name": "knock",
-          "volume": 0.26
-        },
-        {
-          "at": 0.75,
-          "name": "knock",
-          "volume": 0.3
-        }
-      ],
-      "shot": "Wide toward the bedroom door: Sam stands in the doorway knocking; the hero spins around; cut to Sam in the doorway."
-    },
-    {
-      "id": "s4-13",
-      "voice": "I didn't move. The knocking grew louder.",
-      "keyWord": "louder",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.64,
-          1.57,
-          4.92
-        ],
-        "to": [
-          0.31,
-          1.54,
-          4.23
-        ],
-        "lookFrom": [
-          -0.6,
-          1.45,
-          0.2
-        ],
-        "lookTo": [
-          -0.6,
-          1.45,
-          0.2
-        ],
-        "fov": 46
-      },
-      "seconds": 2.45,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.5,
-          1.68,
-          4.3
-        ],
-        "to": [
-          1.54,
           1.65,
-          4.28
+          0.4
         ],
-        "lookFrom": [
-          -0.35,
-          1.75,
-          0.9
-        ],
-        "lookTo": [
-          -0.35,
-          1.75,
-          0.9
-        ],
-        "fov": 42
+        "fov": 48,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
           "look": "hero",
-          "x": -0.35,
-          "z": 0.9,
-          "rot": 5,
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
           "pose": "scared",
           "face": "fear"
         },
         {
-          "look": "friend",
-          "x": -3.1,
-          "z": -3.35,
-          "scale": 0.9,
-          "face": "angry",
-          "pose": "press"
-        }
-      ],
-      "props": {
-        "phone": true,
-        "doorOpen": 0.75
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.36,
-        "shake": 4
-      },
-      "sfx": [
-        {
-          "at": 0.1,
-          "name": "knock",
-          "volume": 0.26
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
         },
         {
-          "at": 0.38,
-          "name": "knock",
-          "volume": 0.3
-        },
-        {
-          "at": 0.66,
-          "name": "knock",
-          "volume": 0.32
-        },
-        {
-          "at": 0.95,
-          "name": "knock",
-          "volume": 0.34
-        }
-      ],
-      "shot": "The hero hugs herself as the door rattles in its frame; cut to her terrified face."
-    },
-    {
-      "id": "s4-14",
-      "voice": "Then my phone buzzed. Sam's name on screen.",
-      "keyWord": "Sam's",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.48,
-          1.58,
-          4.75
-        ],
-        "to": [
-          0.23,
-          1.56,
-          4.58
-        ],
-        "lookFrom": [
-          0.15,
-          1.45,
-          0.9
-        ],
-        "lookTo": [
-          0.15,
-          1.45,
-          0.9
-        ],
-        "fov": 44
-      },
-      "seconds": 2.51,
-      "cam2": {
-        "at": 1.3,
-        "from": [
-          1.34,
-          1.57,
-          4.65
-        ],
-        "to": [
-          1.11,
-          1.54,
-          4.71
-        ],
-        "lookFrom": [
-          0.2,
-          1.38,
-          0.95
-        ],
-        "lookTo": [
-          0.2,
-          1.38,
-          0.95
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.2,
-          "z": 0.9,
-          "rot": -5,
-          "hold": "phone",
-          "face": "shock"
-        }
-      ],
-      "props": {
-        "phone": true,
-        "doorOpen": 0.3
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.32
-      },
-      "sfx": [
-        {
-          "at": 0.2,
-          "name": "ding",
-          "volume": 0.2
-        },
-        {
-          "at": 0.5,
-          "name": "click",
-          "volume": 0.16
-        }
-      ],
-      "shot": "The hero's phone lights up in her hand again; she stares at the screen; cut to the phone."
-    },
-    {
-      "id": "s4-15",
-      "voice": "'Don't open,' said Sam. 'That's not me.'",
-      "keyWord": "not",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.36,
-          1.6,
-          4.75
-        ],
-        "to": [
-          0.1,
-          1.57,
-          4.72
-        ],
-        "lookFrom": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "lookTo": [
-          0.1,
-          1.6,
-          0.85
-        ],
-        "fov": 42
-      },
-      "seconds": 2.61,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.87,
-          1.64,
-          4.55
-        ],
-        "to": [
-          1.73,
-          1.58,
-          4.61
-        ],
-        "lookFrom": [
-          0.15,
-          1.82,
-          0.85
-        ],
-        "lookTo": [
-          0.15,
-          1.82,
-          0.85
-        ],
-        "fov": 40
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.9,
-          "rot": 0,
-          "hold": "phone",
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
           "face": "fear"
         }
       ],
       "props": {
-        "phone": true,
-        "doorOpen": 0.25
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "fx": {
-        "particles": "sparks",
-        "fog": 0.34
+        "fog": 0.4,
+        "particles": "dust"
       },
       "sfx": [
         {
           "at": 0.3,
           "name": "pop",
-          "volume": 0.18
+          "volume": 0.16
         }
       ],
-      "shot": "On the phone, the hero's eyes flick to the door and back; cut to a tight close-up."
+      "shot": "Over-the-shoulder shot: Sam sits on the bed with empty eyes while the hero and Mum watch him."
     },
     {
-      "id": "s4-16",
-      "voice": "So who was standing outside my door?",
-      "keyWord": "outside",
+      "id": "s4-04",
+      "voice": "Mum hid every phone in the house.",
+      "keyWord": "hid",
       "type": "story3d",
       "set": "bedroom",
+      "framing": "low",
+      "move": "push",
+      "beat": "people",
       "cam": {
+        "move": "push",
         "from": [
-          0.77,
-          1.66,
-          5.31
+          0.9,
+          0.86,
+          5.1
         ],
         "to": [
           0.35,
-          1.6,
-          4.52
+          1.02,
+          4.5
         ],
         "lookFrom": [
-          -1.3,
-          1.6,
-          -1.6
+          0,
+          1.65,
+          0.4
         ],
         "lookTo": [
-          -1.3,
-          1.6,
-          -1.6
+          0,
+          1.65,
+          0.4
         ],
-        "fov": 50
+        "fov": 49
       },
-      "seconds": 1.96,
       "cam2": {
-        "at": 1.35,
+        "move": "orbit",
         "from": [
-          -0.28,
-          1.7,
-          4.09
+          -1.58,
+          1.05,
+          5.1
         ],
         "to": [
-          -0.7,
-          1.7,
-          3.5
+          0.42,
+          0.86,
+          5.14
         ],
         "lookFrom": [
-          -3,
-          1.68,
-          -3.4
+          0,
+          1.65,
+          0.4
         ],
         "lookTo": [
-          -3,
-          1.68,
-          -3.4
+          0,
+          1.65,
+          0.4
         ],
-        "fov": 46
+        "fov": 50,
+        "at": 1.5333
       },
+      "seconds": 3.0667,
       "cast": [
         {
-          "look": "friend",
-          "x": -3.1,
-          "z": -3.3,
-          "scale": 0.9,
-          "face": "sly",
-          "pose": "stand"
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
         },
         {
           "look": "hero",
-          "x": 0.55,
-          "z": 0.6,
-          "rot": -30,
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low angle: Mum pushes the phone into a drawer under the bed while the hero, Sam and Mrs. Cole watch."
+    },
+    {
+      "id": "s4-05",
+      "voice": "Last night, one rang under my pillow.",
+      "keyWord": "pillow",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "fear",
+          "from": [
+            -3.5,
+            1.81
+          ]
+        },
+        {
+          "look": "leo",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "ring",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Wide orbit as the hero walks to the bed where a phone buzzes under the pillow; Sam and Mum watch from the side."
+    },
+    {
+      "id": "s4-06",
+      "voice": "I picked up. A girl whispered, 'Don't open the door.'",
+      "keyWord": "door",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whisper",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot: the hero holds the glowing phone to her ear; a ghost girl appears beside her whispering, Mum behind them."
+    },
+    {
+      "id": "s4-07",
+      "voice": "'Who is this?' She said, 'You. Tomorrow.'",
+      "keyWord": "You",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat1",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Snap zoom on the glowing phone screen reading CALLING FROM TOMORROW; the hero, the girl and Sam react."
+    },
+    {
+      "id": "s4-08",
+      "voice": "'At 12:10, someone knocks. Don't open it,' she said.",
+      "keyWord": "knocks",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.46,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whisper",
+          "volume": 0.2
+        }
+      ],
+      "shot": "High orbit down as the girl points at the bedroom door while the hero and Mum hold still."
+    },
+    {
+      "id": "s4-09",
+      "voice": "I asked, 'Why are you calling me?'",
+      "keyWord": "calling",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Over-the-shoulder shot: the hero asks the girl a question while Sam sits blankly on the bed behind them."
+    },
+    {
+      "id": "s4-10",
+      "voice": "'Because you are me,' she whispered.",
+      "keyWord": "me",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shock",
+          "face": "shock"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Low angle: the girl points at the hero; Mum gasps and the hero backs into the bed."
+    },
+    {
+      "id": "s4-11",
+      "voice": "Here is the trick: she is not warning you.",
+      "keyWord": "trick",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "trick": true,
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TRICK",
+          "x": 540,
+          "y": 1192,
+          "rot": -2,
+          "size": 44,
+          "bg": "#FFE14D",
+          "at": 0.1
+        }
+      ],
+      "shot": "Snap zoom on the girl beside the glowing phone; THE TRICK badge pops above the captions while the hero and Sam stare."
+    },
+    {
+      "id": "s4-12",
+      "voice": "'She is rehearsing you,' the girl whispered.",
+      "keyWord": "rehearsing",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.48,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "whisper",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Two-shot: the girl leans close to the hero's ear while Mum looks on from the doorway."
+    },
+    {
+      "id": "s4-13",
+      "voice": "The clock hit 12:10. Three knocks.",
+      "keyWord": "knocks",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "high",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          5.86
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "dust",
+        "shake": 0.4,
+        "flashAt": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "KNOCK!",
+          "x": 600,
+          "y": 330,
+          "rot": 5,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "High orbit down on the hero, Mum, Sam and Mrs. Cole freezing as three loud knocks shake the bedroom door."
+    },
+    {
+      "id": "s4-14",
+      "voice": "Then Mrs. Cole's voice: 'Open up, it's me.'",
+      "keyWord": "open",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
           "pose": "shrug",
           "face": "fear"
         }
       ],
       "props": {
-        "phone": true,
-        "doorOpen": 0.85
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "fx": {
+        "fog": 0.48,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.2
+        }
+      ],
+      "shot": "Low angle as a smiling Mrs. Cole stands inside the room speaking toward the hero and Mum."
+    },
+    {
+      "id": "s4-15",
+      "voice": "I did not move. The knocking got louder.",
+      "keyWord": "louder",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
         "particles": "dust",
-        "fog": 0.4
+        "shake": 0.3
       },
       "sfx": [
         {
           "at": 0.3,
           "name": "knock",
-          "volume": 0.2
+          "volume": 0.22
         }
       ],
-      "shot": "The hero looks toward the open door; the figure in the doorway smiles a sly smile; cut to him in the doorway."
+      "shot": "Wide orbit of the bedroom: the hero stands frozen in the middle while Mrs. Cole points at her and Mum and Sam cover their ears."
+    },
+    {
+      "id": "s4-16",
+      "voice": "My phone buzzed. Mrs. Cole's name on screen.",
+      "keyWord": "buzzed",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "touch",
+          "face": "shock"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.4,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ring",
+          "volume": 0.22
+        }
+      ],
+      "shot": "Snap zoom on the buzzing phone with MRS. COLE on screen; the hero, the smiling copy and Mum stand behind it."
     },
     {
       "id": "s4-17",
+      "voice": "'Don't open,' she texted. 'That is not me.'",
+      "keyWord": "not",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "Two-shot: Mum holds the phone with the message up to the hero while Mrs. Cole smiles behind them."
+    },
+    {
+      "id": "s4-18",
+      "voice": "So who was standing in my bedroom?",
+      "keyWord": "standing",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "ots",
+      "move": "push",
+      "beat": "choice",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "leo",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Over-the-shoulder shot: the hero stares at Mrs. Cole pointing from the doorway; Mum and Sam back away."
+    },
+    {
+      "id": "s4-19",
       "voice": "I crawled under the bed and held my breath.",
       "keyWord": "under",
       "type": "story3d",
       "set": "bedroom",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
       "cam": {
+        "move": "orbit",
         "from": [
-          0.63,
-          0.57,
-          4.34
+          1.91,
+          0.82,
+          5.23
         ],
         "to": [
-          0.43,
-          0.42,
-          4.09
-        ],
-        "lookFrom": [
-          0.1,
-          0.5,
-          0.6
-        ],
-        "lookTo": [
-          0.1,
-          0.5,
-          0.6
-        ],
-        "fov": 46
-      },
-      "seconds": 2.4,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.16,
-          0.42,
-          4.13
-        ],
-        "to": [
-          0.95,
-          0.34,
-          4.19
-        ],
-        "lookFrom": [
-          0.05,
-          0.42,
-          0.62
-        ],
-        "lookTo": [
-          0.05,
-          0.42,
-          0.62
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.55,
-          "rot": 0,
-          "pose": "crouch",
-          "face": "fear"
-        }
-      ],
-      "props": {
-        "doorOpen": 0.8,
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.42
-      },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "knock",
-          "volume": 0.2
-        },
-        {
-          "at": 0.6,
-          "name": "click",
-          "volume": 0.16
-        }
-      ],
-      "shot": "Low floor-level angle: the hero drops and crawls under her bed; cut to her scared face near the floor."
-    },
-    {
-      "id": "s4-18",
-      "voice": "The door opened. Wet footsteps crossed my room.",
-      "keyWord": "footsteps",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          1.28,
-          1.15,
-          4.87
-        ],
-        "to": [
-          0.85,
-          0.96,
-          4.18
-        ],
-        "lookFrom": [
-          -0.7,
-          0.9,
-          0.3
-        ],
-        "lookTo": [
-          -0.7,
-          0.9,
-          0.3
-        ],
-        "fov": 48
-      },
-      "seconds": 2.75,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          -0.06,
-          0.55,
-          3.49
-        ],
-        "to": [
-          -0.49,
-          0.49,
-          3
-        ],
-        "lookFrom": [
-          -2.4,
-          0.55,
-          -2.6
-        ],
-        "lookTo": [
-          -2.4,
-          0.55,
-          -2.6
-        ],
-        "fov": 46
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0,
-          "z": 0.6,
-          "rot": 0,
-          "pose": "crouch",
-          "face": "fear"
-        },
-        {
-          "look": "friend",
-          "from": [
-            -3,
-            0.3
-          ],
-          "x": -1.2,
-          "z": 0.45,
-          "rot": 55,
-          "pose": "walk",
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "doorOpen": 1
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.45,
-        "flashAt": 0.1
-      },
-      "sfx": [
-        {
-          "at": 0.08,
-          "name": "boom",
-          "volume": 0.18
-        },
-        {
-          "at": 0.35,
-          "name": "whoosh",
-          "volume": 0.2
-        },
-        {
-          "at": 0.8,
-          "name": "knock",
-          "volume": 0.18
-        }
-      ],
-      "shot": "Flash: the door swings wide and boots step into the room, crossing the floor toward the bed; whip cut to the doorway."
-    },
-    {
-      "id": "s4-19",
-      "voice": "A pair of shoes stopped before my face.",
-      "keyWord": "shoes",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.52,
-          0.22,
-          3.85
-        ],
-        "to": [
-          0.23,
-          0.08,
-          3.87
-        ],
-        "lookFrom": [
-          0,
-          0.5,
-          0.4
-        ],
-        "lookTo": [
-          0,
-          0.5,
-          0.4
-        ],
-        "fov": 46
-      },
-      "seconds": 2.59,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.46,
-          1.12,
-          3.58
-        ],
-        "to": [
-          1.35,
-          1.22,
-          3.61
-        ],
-        "lookFrom": [
-          -0.1,
-          0.5,
-          0.3
-        ],
-        "lookTo": [
-          -0.1,
-          0.5,
-          0.3
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.25,
-          "z": 0.55,
-          "rot": 0,
-          "pose": "crouch",
-          "face": "fear"
-        },
-        {
-          "look": "friend",
-          "x": -0.25,
-          "z": 0.25,
-          "rot": 20,
-          "face": "blank"
-        }
-      ],
-      "props": {
-        "doorOpen": 1,
-        "phone": true
-      },
-      "fx": {
-        "particles": "dust",
-        "fog": 0.42
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "knock",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Floor-level POV from under the bed: two shoes stop in front of the hero's wide eyes; cut up to the standing figure."
-    },
-    {
-      "id": "s4-20",
-      "voice": "They were mine. Muddy, from tomorrow's rain.",
-      "keyWord": "mine",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.62,
-          0.25,
-          3.84
-        ],
-        "to": [
-          0.43,
-          0.06,
-          3.84
-        ],
-        "lookFrom": [
-          0,
-          0.55,
-          0.4
-        ],
-        "lookTo": [
-          0,
-          0.55,
-          0.4
-        ],
-        "fov": 46
-      },
-      "seconds": 2.59,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          0.76,
-          1.7,
-          4.11
-        ],
-        "to": [
-          0.72,
-          1.8,
-          4.1
-        ],
-        "lookFrom": [
-          0.15,
+          -0.51,
           1,
-          0.55
-        ],
-        "lookTo": [
-          0.15,
-          1,
-          0.55
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.25,
-          "z": 0.55,
-          "rot": 0,
-          "pose": "crouch",
-          "face": "shock"
-        },
-        {
-          "look": "friend",
-          "x": -0.25,
-          "z": 0.25,
-          "rot": 20,
-          "face": "sly"
-        }
-      ],
-      "props": {
-        "doorOpen": 0.6,
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.4,
-        "flashAt": 0.3,
-        "shake": 4
-      },
-      "sfx": [
-        {
-          "at": 0.1,
-          "name": "boom",
-          "volume": 0.2
-        }
-      ],
-      "shot": "TWIST: flash and shake as the shoes tilt into the light; cut to a tight snap on the hero's shocked face with Sam's sly grin behind her."
-    },
-    {
-      "id": "s4-21",
-      "voice": "The girl on the phone whispered, 'That's you.'",
-      "keyWord": "you",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.68,
-          0.6,
-          4
-        ],
-        "to": [
-          0.52,
-          0.51,
-          4.02
-        ],
-        "lookFrom": [
-          0.05,
-          0.6,
-          0.55
-        ],
-        "lookTo": [
-          0.05,
-          0.6,
-          0.55
-        ],
-        "fov": 46
-      },
-      "seconds": 2.29,
-      "cam2": {
-        "at": 1.2,
-        "from": [
-          0.88,
-          0.45,
-          4.4
-        ],
-        "to": [
-          0.46,
-          0.29,
-          4.45
-        ],
-        "lookFrom": [
-          0.12,
-          0.5,
-          0.6
-        ],
-        "lookTo": [
-          0.12,
-          0.5,
-          0.6
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.15,
-          "z": 0.55,
-          "rot": 0,
-          "pose": "crouch",
-          "hold": "phone",
-          "face": "fear"
-        },
-        {
-          "look": "friend",
-          "x": -0.35,
-          "z": 0.25,
-          "rot": 20,
-          "pose": "stand",
-          "face": "sly"
-        }
-      ],
-      "props": {
-        "doorOpen": 0.6,
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.36
-      },
-      "sfx": [
-        {
-          "at": 0.25,
-          "name": "knock",
-          "volume": 0.16
-        },
-        {
-          "at": 0.55,
-          "name": "ding",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Low shot under the bed: the hero clutches the glowing phone while the figure stands over her; cut to the phone."
-    },
-    {
-      "id": "s4-22",
-      "voice": "'Ten hours from now. Run before you become it.'",
-      "keyWord": "Run",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.69,
-          0.67,
-          4.13
-        ],
-        "to": [
-          0.53,
-          0.54,
-          3.95
-        ],
-        "lookFrom": [
-          -0.05,
-          0.7,
-          0.5
-        ],
-        "lookTo": [
-          -0.05,
-          0.7,
-          0.5
-        ],
-        "fov": 46
-      },
-      "seconds": 2.79,
-      "cam2": {
-        "at": 1.25,
-        "from": [
-          1.5,
-          0.66,
-          4.21
-        ],
-        "to": [
-          1.25,
-          0.53,
-          4.29
-        ],
-        "lookFrom": [
-          0.15,
-          0.75,
-          0.58
-        ],
-        "lookTo": [
-          0.15,
-          0.75,
-          0.58
-        ],
-        "fov": 42
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.05,
-          "z": 0.6,
-          "rot": 0,
-          "pose": "crouch",
-          "hold": "phone",
-          "face": "fear"
-        },
-        {
-          "look": "friend",
-          "x": -0.3,
-          "z": 0.25,
-          "rot": 20,
-          "pose": "point",
-          "face": "sly"
-        }
-      ],
-      "props": {
-        "doorOpen": 0.6,
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.36,
-        "shake": 3
-      },
-      "sfx": [
-        {
-          "at": 0.3,
-          "name": "pop",
-          "volume": 0.18
-        }
-      ],
-      "shot": "The figure above points down at the hero; she presses the phone to her ear; cut to her terrified face."
-    },
-    {
-      "id": "s4-23",
-      "voice": "Then my phone rang again. Screen: 'Calling from today.'",
-      "keyWord": "today",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.66,
-          0.72,
-          4.34
-        ],
-        "to": [
-          0.43,
-          0.6,
-          3.81
+          5.32
         ],
         "lookFrom": [
           0,
-          0.72,
-          0.5
+          1.65,
+          0.4
         ],
         "lookTo": [
           0,
-          0.72,
-          0.5
-        ],
-        "fov": 48
-      },
-      "seconds": 3.1567,
-      "cam2": {
-        "at": 1.35,
-        "from": [
-          1.45,
-          0.68,
-          4.04
-        ],
-        "to": [
-          1.2,
-          0.63,
-          4.13
-        ],
-        "lookFrom": [
-          0.1,
-          0.55,
-          0.62
-        ],
-        "lookTo": [
-          0.1,
-          0.55,
-          0.62
-        ],
-        "fov": 44
-      },
-      "cast": [
-        {
-          "look": "hero",
-          "x": 0.1,
-          "z": 0.6,
-          "rot": 0,
-          "pose": "crouch",
-          "hold": "phone",
-          "face": "shock"
-        },
-        {
-          "look": "friend",
-          "x": -0.3,
-          "z": 0.25,
-          "rot": 20,
-          "pose": "wave",
-          "face": "sly"
-        }
-      ],
-      "props": {
-        "doorOpen": 0.6,
-        "phone": true
-      },
-      "fx": {
-        "particles": "sparks",
-        "fog": 0.4,
-        "flashAt": 0.15,
-        "shake": 4
-      },
-      "sfx": [
-        {
-          "at": 0.1,
-          "name": "boom",
-          "volume": 0.18
-        },
-        {
-          "at": 0.3,
-          "name": "ding",
-          "volume": 0.2
-        },
-        {
-          "at": 0.62,
-          "name": "ding",
-          "volume": 0.2
-        }
-      ],
-      "shot": "Flash: the phone lights up again in her hand as the figure waves; cut to a tight snap on the glowing phone."
-    },
-    {
-      "id": "s4-24",
-      "voice": "Comment PART 2 if you want the rest.",
-      "keyWord": "PART",
-      "type": "story3d",
-      "set": "bedroom",
-      "cam": {
-        "from": [
-          0.76,
-          1.14,
-          5.14
-        ],
-        "to": [
-          0.41,
-          0.95,
-          4.44
-        ],
-        "lookFrom": [
-          -0.05,
-          0.95,
-          0.45
-        ],
-        "lookTo": [
-          -0.05,
-          0.95,
-          0.45
+          1.65,
+          0.4
         ],
         "fov": 50
       },
-      "seconds": 4.2,
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
       "cast": [
         {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
           "look": "hero",
-          "x": 0.1,
-          "z": 0.7,
-          "rot": 0,
-          "pose": "crouch",
-          "hold": "phone",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "walk",
+          "face": "fear",
+          "from": [
+            2.4,
+            1.68
+          ]
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
+      },
+      "fx": {
+        "fog": 0.5,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Low tracking shot: the hero dives toward the bed while Mrs. Cole steps closer and Mum covers her mouth.",
+      "twist": true
+    },
+    {
+      "id": "s4-20",
+      "voice": "The shoes before my face were mine. Muddy.",
+      "keyWord": "mine",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5333
+      },
+      "seconds": 3.0667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "scale": 0.85,
+          "pose": "scared",
           "face": "fear"
         },
         {
-          "look": "friend",
-          "x": -0.35,
-          "z": 0.3,
-          "rot": 18,
-          "face": "sly"
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "point",
+          "face": "sad"
         }
       ],
+      "cliffhanger": true,
+      "touch": true,
       "props": {
-        "doorOpen": 0.5,
-        "phone": true
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "fx": {
-        "particles": "dust",
-        "fog": 0.4
+        "fog": 0.54,
+        "particles": "embers",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY SHOES?!",
+          "x": 520,
+          "y": 330,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Whip cut to muddy shoes on the bedroom floor in front of the hero's face; the girl points and Mrs. Cole smiles behind them.",
+      "twist": true
+    },
+    {
+      "id": "s4-21",
+      "voice": "Comment TOMORROW if you want the rest.",
+      "keyWord": "TOMORROW",
+      "type": "story3d",
+      "set": "bedroom",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 3
+      },
+      "seconds": 3.6667,
+      "cast": [
+        {
+          "look": "girl",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "pose": "scared",
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.91,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "sad"
+        },
+        {
+          "look": "leo",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "pose": "shrug",
+          "face": "fear"
+        }
+      ],
+      "fx": {
+        "fog": 0.5,
+        "particles": "embers"
+      },
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment TOMORROW if you want the rest"
+      },
+      "shot": "End lockup: wide orbit of the dark bedroom with the hero on the floor, the girl, Mrs. Cole, Mum and Sam around the glowing phone.",
+      "props": {
+        "signText": "LAST CALL AT MIDNIGHT"
       },
       "sfx": [
         {
           "at": 0.05,
-          "name": "whoosh",
-          "volume": 0.14
+          "name": "ring",
+          "volume": 0.16
         }
-      ],
-      "end": {
-        "label": "PART 1",
-        "note": "MADE-UP STORY",
-        "prompt": "Comment PART 2 if you want the rest"
-      },
-      "shot": "End lockup: slow push-in low across the bedroom floor with the hero under the bed and the sly figure standing over her.",
-      "voiceStart": 0.22,
-      "voiceTail": 0.3
+      ]
     }
   ],
   "altHookScores": [
@@ -2148,25 +2396,25 @@
       "ruleForm": 1
     },
     {
-      "hook": "In this town, never answer the phone at midnight.",
-      "total": 8.6,
-      "curiosity": 10,
-      "stake": 4.7,
-      "clarity": 9.6,
+      "hook": "In this town, midnight calls come from tomorrow.",
+      "total": 9.1,
+      "curiosity": 10.4,
+      "stake": 4.9,
+      "clarity": 10,
       "contrast": 10,
-      "tension": 8.6,
-      "words": 9,
+      "tension": 10,
+      "words": 8,
       "ruleForm": 1
     },
     {
-      "hook": "In this town, someone calls you from ten hours ahead.",
-      "total": 7.3,
-      "curiosity": 6,
-      "stake": 10,
-      "clarity": 9.2,
-      "contrast": 9.2,
-      "tension": 2.3,
-      "words": 10,
+      "hook": "In this town, never answer the midnight call.",
+      "total": 8.9,
+      "curiosity": 10,
+      "stake": 4.5,
+      "clarity": 10,
+      "contrast": 10,
+      "tension": 10,
+      "words": 8,
       "ruleForm": 1
     }
   ],

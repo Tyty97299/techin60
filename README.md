@@ -8,7 +8,18 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
 > (for example `batch-2026-12-22`) stay untouched as an archive. Every new video is one
 > standalone, made-up **Part 1** story built on a new absurd town rule.
 
-## Current batch — `batch-2026-12-24` (5 stories, plain rule + personal choice, 65 s)
+## Current pass — `batch-2026-12-22-v4` (experiment remake of today's 5 stories, 65 s)
+
+Remake of today's 5 stories for the swapped TikTok slots (16:00Z, 19:00Z, 22:00Z, 2026-12-23 01:00Z) plus the live 13:00Z story as a backup. Release: **`batch-2026-12-22-v4`**. Each story tests one clear idea: rule-first hook, a labelled **THE TRICK** beat at shot 11 (about 31 s), and one capitalised comment word at the end of the caption.
+
+- **Inspiration:** [`docs/inspiration/2026-12-22-pedrambuilds-reels-studio.md`](docs/inspiration/2026-12-22-pedrambuilds-reels-studio.md) — the @pedrambuilds "Reels Studio" reel: numbered recipe, labelled "the trick", named system, style sheet, one comment keyword.
+- **Style sheet:** [`docs/STYLE-SHEET.md`](docs/STYLE-SHEET.md) — the living "In This Town" rules (hook timing, shot length, camera motion, caption rhythm, sound, CTA word, colour). Every episode carries a one-line style-sheet check in the batch notes.
+- **Docs:** [`docs/stories-2026-12-22-v4.md`](docs/stories-2026-12-22-v4.md), [`docs/release-notes-batch-2026-12-22-v4.md`](docs/release-notes-batch-2026-12-22-v4.md).
+- **Comment words:** `story-mirror-midnight` PART 2, `story-last-train` TOWN, `story-wish-costs` RULE, `story-last-call` TOMORROW, `story-pick-your-shadow` SHADOW.
+- **Gate:** `node scripts/check-v4.mjs`; timing with `node scripts/alloc_v4.py` + `node scripts/finalize_v4.mjs`; sanity with `node scripts/sanity.mjs <slugs>`.
+- **Build rule from 2026-12-22:** future Tech in 60 / In This Town batches are built only overnight, one per night for the next day. This remake is only for today.
+
+## Next batch — `batch-2026-12-24` (5 stories, plain rule + personal choice, 65 s)
 
 Built on the clear winner from 2026-12-21 (`story-elevator-remembers`, 1,285 views / 60 likes / 2 saves): every story is a **plain spoken town rule** (8 words or fewer, first word at 0.05 s, readable with the sound off) plus **one personal choice inside one place**. Release: **`batch-2026-12-24`** on `Tyty97299/techin60`, one video per TikTok slot on 2026-12-24 ET.
 
@@ -25,7 +36,7 @@ Built on the clear winner from 2026-12-21 (`story-elevator-remembers`, 1,285 vie
 - **Gate:** `node scripts/check-v6.mjs`; hooks with `node scripts/score-story-hooks.mjs src/episodes/batch-2026-12-24.json`; timing with `node scripts/alloc_v6.py` + `node scripts/finalize_v6.mjs`.
 - **Metrics:** `analytics/metrics.json` and `metrics/metrics.json` carry the real 2026-12-21 numbers and the winner pattern.
 
-## URGENT pass — `batch-2026-12-21-v4` (two remade stories, 86 s, 7 beats)
+## Earlier pass — `batch-2026-12-21-v4` (two remade stories, 86 s, 7 beats)
 
 URGENT remake of the two 2026-12-21 stories that had not posted yet: `story-forbidden-red` (17:00 ET slot, posts 17:36 ET) and `story-bell-chooses` (20:15 ET slot, posts 20:48 ET). `story-door-future` was live and is not touched. Release: **`batch-2026-12-21-v4`** on `Tyty97299/techin60`.
 
