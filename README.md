@@ -1,5 +1,8 @@
 # In This Town — storytime video engine (@tylian.dev)
 
+> **Voice setting (new, 2026-12-22):** overnight In This Town builds use the storytime voice layer (`scripts/storytime.py`, `scripts/tts.py` default for this niche): young casual voice `en-US-AvaMultilingualNeural` at +24%, short uneven chunks, real beats, quiet breaths, SFX pulled down under the voice. Details: [docs/VOICE-STYLE.md](docs/VOICE-STYLE.md). Sample: release `voice-sample-2026-12-22`.
+
+
 Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this town..."**:
 65 s viral storytime shorts with Roblox-style blocky 3D characters.
 

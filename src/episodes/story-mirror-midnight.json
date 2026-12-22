@@ -17,8 +17,8 @@
   ],
   "accent": "#4FE3FF",
   "accent2": "#B18CFF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
   "voiceStart": 0.05,
   "voiceTail": 0.08,
   "captionStyle": "viral",
@@ -160,7 +160,7 @@
     },
     {
       "id": "s1-02",
-      "voice": "Every night at twelve, mine waves and walks away.",
+      "voice": "At twelve, mine waves... and walks away.",
       "keyWord": "waves",
       "type": "story3d",
       "set": "mirrorHall",
@@ -373,7 +373,8 @@
           "volume": 0.16
         }
       ],
-      "shot": "Over-the-shoulder shot: Mum points a warning finger at June in front of the mirror; the reflection waves behind them."
+      "shot": "Over-the-shoulder shot: Mum points a warning finger at June in front of the mirror; the reflection waves behind them.",
+      "voiceRate": "+36%"
     },
     {
       "id": "s1-04",
@@ -482,7 +483,7 @@
     },
     {
       "id": "s1-05",
-      "voice": "Last midnight, my reflection did not leave.",
+      "voice": "Last midnight... mine didn't leave.",
       "keyWord": "leave",
       "type": "story3d",
       "set": "mirrorHall",
@@ -805,7 +806,7 @@
     },
     {
       "id": "s1-08",
-      "voice": "Then the mirror rippled. She stepped out.",
+      "voice": "Then the mirror rippled... and she stepped out.",
       "keyWord": "stepped",
       "type": "story3d",
       "set": "mirrorHall",
@@ -913,7 +914,7 @@
     },
     {
       "id": "s1-09",
-      "voice": "I stepped in. The glass sealed shut.",
+      "voice": "I stepped in. [pause 0.12] The glass sealed shut.",
       "keyWord": "sealed",
       "type": "story3d",
       "set": "mirrorHall",
@@ -1262,7 +1263,7 @@
     },
     {
       "id": "s1-12",
-      "voice": "So I smiled. She smiled back.",
+      "voice": "So I smiled. [pause 0.10] She smiled back.",
       "keyWord": "smiled",
       "type": "story3d",
       "set": "mirrorHall",
@@ -2005,7 +2006,7 @@
     },
     {
       "id": "s1-19",
-      "voice": "Mum whispered, 'You have been the reflection all along.'",
+      "voice": "Mum whispered... 'You were the reflection all along.'",
       "keyWord": "reflection",
       "type": "story3d",
       "set": "mirrorHall",
@@ -2108,6 +2109,7 @@
         }
       ],
       "shot": "Low angle on Mum holding June's face in her hands while the copy waves behind them; June freezes in shock.",
+      "voiceRate": "+31%",
       "twist": true
     },
     {
@@ -2425,5 +2427,6 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 9
+  "hookScore": 9,
+  "voiceStyle": "storytime"
 }

@@ -25,11 +25,12 @@ export const theme = {
   },
 } as const;
 
-/** Shared audio levels. Voice-first: no music bed, SFX only under the voice. */
+/** Shared audio levels. Voice-first: no music bed in In This Town stories, SFX only under the voice. */
 export const AUDIO = {
+  // Close-mic storytime mix: voice sits fully forward, SFX are pulled ~2 dB lower
+  // than before so the speaker sounds close to the phone (see docs/VOICE-STYLE.md).
   voice: 1.0,
-  // SFX sit under the voice: every level was set from measured RMS in scripts/mixcheck.mjs.
-  sfxDefault: {whoosh: 0.22, click: 0.16, pop: 0.2, ding: 0.24, boing: 0.24, boom: 0.26, knock: 0.34, bell: 0.24} as Record<string, number>,
+  sfxDefault: {whoosh: 0.18, click: 0.13, pop: 0.16, ding: 0.19, boing: 0.19, boom: 0.21, knock: 0.27, bell: 0.19} as Record<string, number>,
 } as const;
 
 export type Palette = {accent: string; accent2: string};

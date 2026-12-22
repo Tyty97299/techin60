@@ -93,3 +93,7 @@ Pipeline: story JSON -> voice (`scripts/tts.py`) -> timing (`alloc_*.py`) -> gat
 | --- | --- | --- |
 | batch-2026-12-22-v4 | story-mirror-midnight, story-last-train, story-wish-costs, story-last-call, story-pick-your-shadow | PART 2, TOWN, RULE, TOMORROW, SHADOW |
 | batch-2026-12-24 | story-train-voice, story-well-name, story-mirror-spare, story-toy-secret, story-shadow-lie | PART 2 (all five) |
+
+## Voice
+
+Storytime voice layer: see [VOICE-STYLE.md](VOICE-STYLE.md). Young casual voice (`en-US-AvaMultilingualNeural`, +24% base), short uneven chunks, slow twist, real beats, quiet `[breath]`/`[huh]`/`[laugh]` cues, SFX about 2 dB under the voice, no music bed.

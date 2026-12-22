@@ -73,7 +73,11 @@ for (const b of batch.episodes) {
   if (batch.ctaWords[slug] !== cta) err(slug, 'ctaWords log mismatch');
   if (!ep.captionLine || !ep.captionLine.includes('PART 1. Made-up story.')) err(slug, 'caption missing PART 1 / Made-up story');
   if (ep.captionStyle !== 'viral') err(slug, 'captionStyle must be viral');
-  if (ep.rate !== '+38%') err(slug, `rate ${ep.rate}`);
+  // Flat v4 stories: old announcer rate. Storytime stories: new voice layer (docs/VOICE-STYLE.md).
+  if (ep.voiceStyle === 'storytime') {
+    if (ep.voice !== 'en-US-AvaMultilingualNeural') err(slug, `voice ${ep.voice}`);
+    if (ep.rate !== '+24%') err(slug, `rate ${ep.rate}`);
+  } else if (ep.rate !== '+38%') err(slug, `rate ${ep.rate}`);
   if (sc[0].voiceStart !== 0.05) err(slug, 'hook must start at 0.05 s');
   if (!/^In this town,/i.test(sc[0].voice)) err(slug, 'hook must start "In this town,"');
   if (wc(sc[0].voice) > 8) err(slug, `hook has ${wc(sc[0].voice)} words > 8`);

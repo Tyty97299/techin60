@@ -34,6 +34,11 @@ ROOT = Path(__file__).resolve().parent.parent
 EPISODES_DIR = ROOT / "src" / "episodes"
 GENERATED_DIR = EPISODES_DIR / "generated"
 PUBLIC_AUDIO = ROOT / "public" / "audio"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import storytime as _storytime
+except Exception:  # pragma: no cover
+    _storytime = None
 
 DEFAULT_VOICE = "en-US-AndrewMultilingualNeural"
 DEFAULT_RATE = "+8%"
@@ -132,14 +137,22 @@ async def synth(text: str, voice: str, rate: str, out_path: Path) -> list[dict]:
     raise RuntimeError(f"edge-tts failed after 5 attempts: {last_error}")
 
 
-async def run(slug: str, voice_override: str | None, rate_override: str | None) -> int:
+async def run(slug: str, voice_override: str | None, rate_override: str | None, style: str | None = None) -> int:
     episode_path = EPISODES_DIR / f"{slug}.json"
     if not episode_path.exists():
         print(f"Episode script not found: {episode_path}")
         return 1
     episode = json.loads(episode_path.read_text(encoding="utf-8"))
-    voice = voice_override or episode.get("voice", DEFAULT_VOICE)
-    rate = rate_override or episode.get("rate", DEFAULT_RATE)
+    # In This Town stories default to the storytime voice layer (scripts/storytime.py):
+    # young casual voice, short uneven chunks, real beats, quiet breaths.
+    if style is None:
+        style = "storytime" if episode.get("niche") == "in-this-town" or episode.get("voiceStyle") == "storytime" else "flat"
+    if style == "storytime" and _storytime is not None:
+        voice = voice_override or _storytime.STORYTIME_VOICE
+        rate = rate_override or _storytime.STORYTIME_RATE
+    else:
+        voice = voice_override or episode.get("voice", DEFAULT_VOICE)
+        rate = rate_override or episode.get("rate", DEFAULT_RATE)
 
     out_dir = PUBLIC_AUDIO / slug
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -149,6 +162,7 @@ async def run(slug: str, voice_override: str | None, rate_override: str | None) 
         "slug": slug,
         "voice": voice,
         "rate": rate,
+        "voiceStyle": style,
         "scenes": {},
     }
     rows = []
@@ -157,8 +171,13 @@ async def run(slug: str, voice_override: str | None, rate_override: str | None) 
         sid = scene["id"]
         line = scene["voice"].strip()
         mp3_path = out_dir / f"{sid}.mp3"
-        words = await synth(line, voice, rate, mp3_path)
-        duration = mp3_duration(mp3_path)
+        plan = None
+        if style == "storytime" and _storytime is not None:
+            words, plan = await _storytime.synth_line(line, voice, scene.get("voiceRate", rate), scene, episode, mp3_path, align_words=align_words)
+            duration = mp3_duration(mp3_path)
+        else:
+            words = await synth(line, voice, rate, mp3_path)
+            duration = mp3_duration(mp3_path)
         await asyncio.sleep(0.4)  # stay polite to the free TTS endpoint
         lead = float(scene.get("voiceStart", episode.get("voiceStart", DEFAULT_VOICE_START)))
         tail = float(scene.get("voiceTail", DEFAULT_TAIL))
@@ -175,6 +194,8 @@ async def run(slug: str, voice_override: str | None, rate_override: str | None) 
             "voiceStart": lead,
             "words": words,
         }
+        if plan:
+            manifest["scenes"][sid]["perf"] = plan
 
     manifest_path = GENERATED_DIR / f"{slug}.audio.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -195,8 +216,9 @@ def main() -> None:
     parser.add_argument("slug")
     parser.add_argument("--voice", default=None)
     parser.add_argument("--rate", default=None)
+    parser.add_argument("--style", default=None, choices=["storytime", "flat"], help="storytime = In This Town voice layer (default for that niche)")
     args = parser.parse_args()
-    sys.exit(asyncio.run(run(args.slug, args.voice, args.rate)))
+    sys.exit(asyncio.run(run(args.slug, args.voice, args.rate, args.style)))
 
 
 if __name__ == "__main__":
