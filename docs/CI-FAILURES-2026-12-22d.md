@@ -1,0 +1,8 @@
+# CI failure log (Tech in 60) - 2026-12-22, part d
+
+## 2026-12-22
+
+### Run 51085642086 - Render storytime voice batches (2026-12-22-v4-voice + 2026-12-23-voice, 10 stories) - main - commit ee2c253
+- Failed jobs: `render (story-candle-diner)` (job 157742354375), `render (story-night-bus)` (job 157742354465) and `render (story-clock-library)` (job 157742354424). The `publish` job was skipped, so the two voice releases did not publish these stories.
+- What failed: every render job got through setup, ffmpeg, Chrome, the sync tarball and step 8 `Render <story> (65 s, 1080x1920, 30 fps, H.264 + AAC)` successfully. Each then failed step 9, `Check duration and format (gate 64.9-65.1 s)`, with exit code 1. So the new storytime voice track changed the length of these three episodes and pushed the finished MP4 outside the 65 s gate. The other 7 stories passed the same gate: story-last-train, story-mirror-midnight, story-last-call, story-pick-your-shadow, story-wish-costs, story-photo-face and story-letter-next. Only the warning in each job was the Node.js 20 deprecation notice, which is harmless.
+- How to fix: stop letting the voice track set the episode length. In `scripts/storytime.py` and `scripts/tts.py`, measure the spoken audio per shot after generation, then fit it to the shot's fixed duration (time-stretch within about 3 %, or move pauses and cut filler words) before muxing, and pad the last shot with silence so the total is exactly 65.0 s. Add a pre-flight in the render job that prints each shot's voice length and the expected total, so a mismatch is visible before the gate. Then re-run only the three failed jobs (`Re-run failed jobs` on run 51085642086) so the voice releases publish all 10 stories.
