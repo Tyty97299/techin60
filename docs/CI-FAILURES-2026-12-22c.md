@@ -1,0 +1,8 @@
+# CI failure log (Tech in 60) - 2026-12-22, part c
+
+## 2026-12-22
+
+### Run 51070664987 - Render batch 2026-12-22-v4 - 13:41 UTC - main - commit 592d66e
+- Failed job/step: all five render jobs, step `Render <slug> (65 s, 1080x1920, 30 fps, H.264 + AAC)`. Third attempt of this batch (see `docs/CI-FAILURES-2026-12-22b.md` for the same failure on run 51067876977 and `docs/CI-FAILURES.md` for the prepare failure on run 51067538321).
+- What failed: prepare and sanity both passed again (sanity green for all 5 stories), then every render job died inside its render step within about a minute, exactly as before. The total run took 8 minutes 13 seconds, `publish` was skipped, and `batch-2026-12-22-v4` still holds no video assets. Nothing changed between attempts, so the same code path is failing.
+- How to fix: do not re-run the workflow again until one story renders locally. Run `node scripts/render.mjs story-mirror-midnight out/story-mirror-midnight.mp4` in a checkout and read the first stack trace. The two most likely causes: a file the composition imports is missing from the sync tarball (the v4 batch registers new slugs `story-train-voice`, `story-well-name`, `story-mirror-spare`, `story-toy-secret`, `story-shadow-lie` in `src/episodes/index.ts`, and each needs its `generated/<slug>.audio.json` plus every `public/audio/<slug>/*.mp3` in the tarball), or a prop or component change in the new v4 composition that throws on first frame. Add `2>&1 | head -60` of the render output to `$GITHUB_STEP_SUMMARY` on failure, and always run one local render before starting an Actions run for a new batch.
