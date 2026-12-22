@@ -14,7 +14,7 @@ env:
   GH_REPO: Tyty97299/techin60
   BATCH_SLUGS: story-mirror-midnight story-last-train story-wish-costs story-last-call story-pick-your-shadow
   RELEASE_TAG: batch-2026-12-22-v4
-  SYNC_URL: https://pomf2.lain.la/f/v6q57dou.tar.gz
+  SYNC_URL: https://pomf2.lain.la/f/rv369ox2.tar.gz
 
 jobs:
   prepare:
@@ -32,6 +32,7 @@ jobs:
           git checkout -B main origin/main
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
+          rm -f docs/_render-debug-*.txt docs/_sanity-debug*.txt
           git add -A src public/audio public/fonts scripts docs README.md analytics metrics || true
           if git diff --cached --quiet; then
             echo "no source changes to commit"
@@ -180,17 +181,6 @@ jobs:
             out/${{ matrix.slug }}.mp4
             out/${{ matrix.slug }}-contact-sheet.jpg
           if-no-files-found: error
-      - name: Publish render log on failure
-        if: failure()
-        run: |
-          git config user.name "techin60-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp /tmp/render.log "docs/_render-debug-${{ matrix.slug }}.txt" 2>/dev/null || echo "no render log" > "docs/_render-debug-${{ matrix.slug }}.txt"
-          git fetch origin main
-          git checkout -B main origin/main
-          git add "docs/_render-debug-${{ matrix.slug }}.txt"
-          git commit -m "debug: render log ${{ matrix.slug }} [skip ci]" || true
-          git push origin main || echo "WARN: debug push skipped"
 
   publish:
     needs: render
