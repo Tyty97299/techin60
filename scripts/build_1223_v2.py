@@ -74,7 +74,7 @@ STORIES.append({
     "hookSmall": "I LOST MY VOICE. MY FAMILY STOPPED MISSING ME.",
     "experiment": "Copies the 1,297-view elevator story: family forgets the hero, dark dinner image, tape recorder twist, comment word VOICE.",
     "shotSummary": "21 shots in the Candle Diner: Eva wakes on her 16th birthday with no voice, Mum sets four plates, Dad calls her the quiet one, the trick is that the family forgets one piece of her a day, and the twist is a tape recorder that has played her begging voice 1,297 times.",
-    "fx": {"fog": 0.32, "particles": "dust"},
+    "fx": {"fog": 0.32, "particles": "dust", "dark": 0.30},
     "baseProps": {"lit": 16},
     "shots": [
         ("In this town, I lost my voice the night my family stopped missing me.", "voice",
@@ -157,7 +157,7 @@ STORIES.append({
     "hookSmall": "I FORGOT HER BIRTHDAY. NOW A STRANGER WEARS HER APRON.",
     "experiment": "Copies the 1,297-view elevator story: a family member taken on the hook, dark figure in an ordinary room, proven 16:00Z slot, comment word MUM.",
     "shotSummary": "21 shots in the Candle Diner: Tess forgot her mum's birthday on the 21st, a woman in Mum's yellow apron cooks breakfast and never blinks, Dad does not notice, the trick is that the new mum only knows what Dad remembers, and the twist is that Tess's own hands never blink.",
-    "fx": {"fog": 0.28, "particles": "dust"},
+    "fx": {"fog": 0.28, "particles": "dust", "dark": 0.22},
     "baseProps": {"lit": 16},
     "shots": [
         ("In this town, I lost my mum the day I forgot her birthday.", "mum",
@@ -241,7 +241,7 @@ STORIES.append({
     "hookSmall": "I CAME HOME. A STRANGER WAS IN MY BED.",
     "experiment": "Copies the 1,297-view elevator story: being erased and replaced at home, dark bedroom image, childhood photo twist, comment word HOME.",
     "shotSummary": "21 shots in the Bedroom: Nora comes home at eighteen to find Lily asleep in her bed, wearing her jumper and calling Mum 'Mum', the trick is that the town makes each child from the last, and the twist is Lily's nightstand photo of Nora at six with Lily's face.",
-    "fx": {"fog": 0.36, "particles": "dust"},
+    "fx": {"fog": 0.36, "particles": "dust", "dark": 0.22},
     "baseProps": {},
     "shots": [
         ("In this town, I came home and a stranger was sleeping in my bed.", "stranger",
@@ -324,7 +324,7 @@ STORIES.append({
     "hookSmall": "THE BLACK PHONE RINGS WHEN THEY FORGET YOU.",
     "experiment": "Copies the 1,297-view elevator story: one dark object plus a rule about being forgotten (the black phone like the black elevator), comment word RING.",
     "shotSummary": "21 shots in the Bedroom: a black phone rings on Sam's pillow at midnight, it is his sister Rose asking 'Do I know you?', each call takes one memory of him, the trick is that every call takes one memory, and the twist is Rose reading Sam's name off her hand and coming home to wipe it off.",
-    "fx": {"fog": 0.38, "particles": "dust"},
+    "fx": {"fog": 0.38, "particles": "dust", "dark": 0.25},
     "baseProps": {"phone": True},
     "shots": [
         ("In this town, the black phone rings when the people you love forget you.", "forget",
@@ -405,7 +405,7 @@ STORIES.append({
     "hookSmall": "I THREW AWAY DAD'S LAST PHOTO. NOW NOBODY KNOWS HIM.",
     "experiment": "Copies the 1,297-view elevator story: a parent erased in first person, dark opening image, fading-photo twist, comment word DAD.",
     "shotSummary": "21 shots in the Photo Studio: Jess fights with Dad at seventeen and tears his last photo, next morning every picture of him is gone and Mum asks 'Who is Dad?', the trick is that the town erases whoever still remembers, and the twist is the torn photo in Jess's pocket where her own face is fading.",
-    "fx": {"fog": 0.26, "particles": "sparks"},
+    "fx": {"fog": 0.26, "particles": "sparks", "dark": 0.16},
     "baseProps": {"photos": True},
     "shots": [
         ("In this town, I threw away Dad's last photo. Now nobody remembers him.", "Dad's",
@@ -451,7 +451,7 @@ STORIES.append({
          {"props": {"photos": False}}),
         ("Dad's photo was in my pocket. Torn, but there.", "pocket",
          [("hero", "shock", "shrug"), ("mum", "blank", "shrug"), ("dad", "fear", "shrug"), ("photographer", "fear", "shrug")],
-         {"props": {"photos": False}, "fx": {"fog": 0.26, "particles": "sparks"}, "sfx": [{"at": 0.3, "name": "ding", "volume": 0.2}]}),
+         {"props": {"photos": False}, "fx": {"fog": 0.26, "particles": "sparks", "dark": 0.16}, "sfx": [{"at": 0.3, "name": "ding", "volume": 0.2}]}),
         ("When I looked at it, Dad's face was there.", "face",
          [("hero", "shock", "touch"), ("mum", "blank", "shrug"), ("dad", "sad", "shrug")],
          {"props": {"photos": False}, "fx": {"fog": 0.3, "particles": "sparks"}, "sfx": [{"at": 0.35, "name": "ding", "volume": 0.22}]}),
@@ -558,7 +558,7 @@ def make_episode(story):
             s["wideSet"] = True
             s["end"] = {"label": "PART 1", "note": "MADE-UP STORY", "prompt": f"Comment {story['ctaWord']} if you want the rest"}
             sfx = [{"at": 0.05, "name": "whoosh", "volume": 0.14}]
-            fx = {"fog": 0.46, "particles": "embers"}
+            fx = {"fog": 0.46, "particles": "embers", "dark": 0.24}
             shot_desc = "Wide end lockup: PART 1, MADE-UP STORY and the comment prompt over the whole set."
         else:
             voice, key, cast_src, opts = story["shots"][i]
