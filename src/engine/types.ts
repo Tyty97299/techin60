@@ -347,7 +347,11 @@ export type StoryLook =
   | 'grandma'
   | 'mayor'
   | 'teacher'
-  | 'teddy';
+  | 'teddy'
+  | 'dad'
+  | 'mumYellow'
+  | 'lily'
+  | 'rose';
 export type StoryPose = 'stand' | 'walk' | 'run' | 'point' | 'shock' | 'scared' | 'press' | 'wave' | 'shrug' | 'crouch' | 'cheer' | 'sit' | 'touch' | 'write';
 export type StoryFace = 'happy' | 'shock' | 'fear' | 'scared' | 'sly' | 'blank' | 'sad' | 'angry';
 export type StoryHold = 'key' | 'suitcase' | 'brush' | 'candle' | 'photo' | 'phone' | 'scarf' | 'lamp' | 'rope' | 'ticket' | 'coin' | 'letter' | 'book' | 'camera' | 'trophy' | 'bell' | 'bucket' | 'cake' | 'strawberry' | 'coat' | 'none';

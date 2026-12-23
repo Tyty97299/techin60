@@ -1,0 +1,2447 @@
+{
+  "slug": "story-lost-voice",
+  "title": "In This Town, I Lost My Voice the Night My Family Stopped Missing Me",
+  "topic": "family dinner / the girl nobody hears / the tape recorder in her coat",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-23-v2",
+  "experiment": "Copies the 1,297-view elevator story: family forgets the hero, dark dinner image, tape recorder twist, comment word VOICE.",
+  "trickShot": "s8-11",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; camera moves with a cut every 1.5 s; zero tight face close-ups; captions 48-54 px; storytime voice + SFX, no music; CTA VOICE.",
+  "ctaWord": "VOICE",
+  "storyNumber": 1,
+  "rule": "In this town, I lost my voice the night my family stopped missing me.",
+  "names": [
+    "Mum",
+    "Dad",
+    "Eva"
+  ],
+  "accent": "#FFB703",
+  "accent2": "#FF5FA2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-23T08:00:00-05:00",
+  "captionLine": "RULE: I lost my voice the night my family stopped missing me. PART 1. Made-up story. Comment VOICE",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#familytwist",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, I lost my voice the night my family stopped missing me.",
+    "In this town, I woke up silent and my family forgot me.",
+    "In this town, my voice fades when my family stops missing me."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, I lost my voice the night my family stopped missing me.",
+      "score": 10
+    },
+    {
+      "hook": "In this town, I woke up silent and my family forgot me.",
+      "score": 8
+    },
+    {
+      "hook": "In this town, my voice fades when my family stops missing me.",
+      "score": 7
+    }
+  ],
+  "chosenHookIndex": 0,
+  "shotSummary": "21 shots in the Candle Diner: Eva wakes on her 16th birthday with no voice, Mum sets four plates, Dad calls her the quiet one, the trick is that the family forgets one piece of her a day, and the twist is a tape recorder that has played her begging voice 1,297 times.",
+  "scenes": [
+    {
+      "id": "s8-01",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 4.4,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.76,
+          2.94,
+          7.86
+        ],
+        "to": [
+          -1.66,
+          2.73,
+          8.3
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "beat": "rule",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+62%",
+      "voice": "In this town, I lost my voice the night my family stopped missing me.",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "I LOST MY VOICE. MY FAMILY STOPPED MISSING ME."
+      },
+      "wideSet": true,
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "19:30",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s8-02",
+      "keyWord": "16th",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+40%",
+      "voice": "I woke up on my 16th birthday. Silent.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "point"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s8-03",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "ots",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "My photo, my key, my name on the fridge.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s8-04",
+      "keyWord": "four",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "Mum set four plates. Not five.",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        }
+      ],
+      "props": {
+        "lit": 8
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s8-05",
+      "keyWord": "waved",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.13,
+          2.89,
+          8.07
+        ],
+        "to": [
+          1.33,
+          2.68,
+          8.25
+        ],
+        "lookFrom": [
+          0,
+          1.9,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          1.9,
+          -0.9
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "I sat down and waved. Nobody looked up.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "from": [
+            -3.5,
+            1.81
+          ],
+          "pose": "walk"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "wideSet": true,
+      "walk": true,
+      "props": {
+        "lit": 8
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s8-06",
+      "keyWord": "through",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Mum passed Dad the salt. Right through me.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s8-07",
+      "keyWord": "quiet",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "snap",
+      "seconds": 3.0,
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "Dad called me 'the quiet one' and laughed.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s8-08",
+      "keyWord": "SCREAMED",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "high",
+      "move": "pull",
+      "seconds": 3.0,
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+60%",
+      "voice": "I SCREAMED at the table. No sound.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "point"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s8-09",
+      "keyWord": "wiped",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "ots",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Mum wiped my plate clean. Like I was never there.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "point"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s8-10",
+      "keyWord": "chair",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "My chair disappeared before dessert.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 4
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s8-11",
+      "keyWord": "trick",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "snap",
+      "seconds": 3.0,
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "trick": true,
+      "voice": "Here is the trick: they forget me piece by piece.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 4
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TRICK",
+          "x": 540,
+          "y": 1192,
+          "rot": -2,
+          "size": 44,
+          "bg": "#FFE14D",
+          "at": 0.1
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s8-12",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+42%",
+      "voice": "First my voice. Then my chair. Then my name.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "scared"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s8-13",
+      "keyWord": "recorder",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "high",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          5.86
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "Then I found a tape recorder in my coat.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s8-14",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+30%",
+      "voice": "I pressed play. [pause 0.12] It was my voice.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s8-15",
+      "keyWord": "forget",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          4.04,
+          3.0,
+          7.88
+        ],
+        "to": [
+          0.65,
+          2.67,
+          8.12
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Mum, please don't forget me. Please.",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "scared"
+        },
+        {
+          "look": "dad",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s8-16",
+      "keyWord": "1,297",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voiceRate": "+94%",
+      "voice": "The counter said 1,297 plays. Every night.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s8-17",
+      "keyWord": "played",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "two",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "beat": "choice",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "I ran to Mum. I played it loud.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s8-18",
+      "keyWord": "fourth",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "ots",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "choice",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "She smiled at Eva. Then a fourth plate.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "touch"
+        },
+        {
+          "look": "dad",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 2
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s8-19",
+      "keyWord": "1,297",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "low",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "beat": "twist",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "twist": true,
+      "voiceRate": "+88%",
+      "voice": "It played 1,297 times. Every night.",
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "from": [
+            2.4,
+            1.68
+          ],
+          "pose": "walk"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "lit": 2
+      },
+      "fx": {
+        "fog": 0.32,
+        "particles": "dust"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s8-20",
+      "keyWord": "miss",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "insert",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "beat": "twist",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "twist": true,
+      "voice": "Mum still didn't miss me.",
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 2
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "embers",
+        "shake": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1,297 PLAYS",
+          "x": 520,
+          "y": 330,
+          "rot": -4,
+          "size": 48,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s8-21",
+      "keyWord": "VOICE",
+      "type": "story3d",
+      "set": "candleDiner",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.6,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          2.45,
+          2.95,
+          8.64
+        ],
+        "to": [
+          -1.98,
+          2.73,
+          8.14
+        ],
+        "lookFrom": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "lookTo": [
+          0,
+          1.95,
+          -0.9
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "beat": "end",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment VOICE if you want the rest"
+      },
+      "voice": "Comment VOICE if you want the rest.",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "lit": 16
+      },
+      "fx": {
+        "fog": 0.46,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

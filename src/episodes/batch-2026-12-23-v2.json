@@ -1,0 +1,54 @@
+{
+  "release": "batch-2026-12-23-v2",
+  "date": "2026-12-23",
+  "format": "In This Town - 5 fresh stories from docs/stories-2026-12-23.md (65 s, storytime voice)",
+  "ctaWords": {
+    "story-lost-voice": "VOICE",
+    "story-wrong-mum": "MUM",
+    "story-old-room": "HOME",
+    "story-black-phone": "RING",
+    "story-last-photo": "DAD"
+  },
+  "episodes": [
+    {
+      "slug": "story-lost-voice",
+      "slot": "2026-12-23T08:00:00-05:00",
+      "rule": "In this town, I lost my voice the night my family stopped missing me.",
+      "title": "In This Town, I Lost My Voice the Night My Family Stopped Missing Me",
+      "experiment": "Copies the 1,297-view elevator story: family forgets the hero, dark dinner image, tape recorder twist, comment word VOICE.",
+      "ctaWord": "VOICE"
+    },
+    {
+      "slug": "story-wrong-mum",
+      "slot": "2026-12-23T11:00:00-05:00",
+      "rule": "In this town, I lost my mum the day I forgot her birthday.",
+      "title": "In This Town, I Lost My Mum the Day I Forgot Her Birthday",
+      "experiment": "Copies the 1,297-view elevator story: a family member taken on the hook, dark figure in an ordinary room, proven 16:00Z slot, comment word MUM.",
+      "ctaWord": "MUM"
+    },
+    {
+      "slug": "story-old-room",
+      "slot": "2026-12-23T14:00:00-05:00",
+      "rule": "In this town, I came home and a stranger was sleeping in my bed.",
+      "title": "In This Town, a Stranger Slept in My Old Room",
+      "experiment": "Copies the 1,297-view elevator story: being erased and replaced at home, dark bedroom image, childhood photo twist, comment word HOME.",
+      "ctaWord": "HOME"
+    },
+    {
+      "slug": "story-black-phone",
+      "slot": "2026-12-23T17:00:00-05:00",
+      "rule": "In this town, the black phone rings when the people you love forget you.",
+      "title": "In This Town, the Black Phone Rings When the People You Love Forget You",
+      "experiment": "Copies the 1,297-view elevator story: one dark object plus a rule about being forgotten (the black phone like the black elevator), comment word RING.",
+      "ctaWord": "RING"
+    },
+    {
+      "slug": "story-last-photo",
+      "slot": "2026-12-23T20:00:00-05:00",
+      "rule": "In this town, I threw away Dad's last photo. Now nobody remembers him.",
+      "title": "In This Town, I Threw Away Dad's Last Photo",
+      "experiment": "Copies the 1,297-view elevator story: a parent erased in first person, dark opening image, fading-photo twist, comment word DAD.",
+      "ctaWord": "DAD"
+    }
+  ]
+}

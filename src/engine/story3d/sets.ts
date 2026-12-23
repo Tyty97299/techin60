@@ -35,6 +35,7 @@ type LookDef = {
   chefHat?: boolean;
   topHat?: boolean;
   apron?: boolean;
+  apronColor?: string;
   sash?: string;
   emblem?: string;
   satchel?: string;
@@ -66,6 +67,10 @@ export const LOOKS: Record<string, LookDef> = {
   mayor: {skin: '#E4BA92', hair: '#BFC3CF', top: '#2B2B3A', trim: '#E8C36A', pants: '#1E1E2A', shoe: '#111118', topHat: true, sash: '#E8C36A'},
   teacher: {skin: '#F1C6A4', hair: '#6A3B24', top: '#4C8A6A', trim: '#F0D58A', pants: '#2E3548', shoe: '#221C2B', bun: true, glasses: true, coat: true},
   teddy: {skin: '#B07A48', hair: '#6E4424', top: '#C08A55', trim: '#E3B37A', pants: '#8A5A32', shoe: '#5E3A1E'},
+  dad: {skin: '#E3B088', hair: '#2B2320', top: '#2F6BB5', trim: '#6FA0E0', pants: '#2B2E3F', shoe: '#161A26'},
+  mumYellow: {skin: '#E8B58E', hair: '#3B2A22', top: '#C99A2E', trim: '#F4C430', pants: '#2C2F42', shoe: '#221C2B', bun: true, apron: true, apronColor: '#FFD23F'},
+  lily: {skin: '#F4CBA9', hair: '#7A4A2A', top: '#E86FA8', trim: '#FFA6CC', pants: '#28304A', shoe: '#F1F2F8', longHair: true},
+  rose: {skin: '#F1C6A4', hair: '#4A2A20', top: '#2E9E8E', trim: '#7FE0D0', pants: '#2E3048', shoe: '#EDEFF7', longHair: true},
 };
 
 /** Optional world-text sign board on the back wall (reads the rule with the sound off). */
@@ -281,8 +286,8 @@ export const addCharacter = (ctx: SceneCtx, def: StoryCastDef, t: number, dur: n
     cbox(0, 1.43, 0.3, 0.19, 0.19, 0.04, '#FFF3B0', {rotZ: Math.PI / 4, emissive: true});
   }
   if (look.apron) {
-    cbox(0, 1.1, 0.265, 0.62, 0.78, 0.05, '#FFFDF7');
-    cbox(0, 1.56, 0.27, 0.3, 0.26, 0.04, '#FFFDF7');
+    cbox(0, 1.1, 0.265, 0.62, 0.78, 0.05, look.apronColor ?? '#FFFDF7');
+    cbox(0, 1.56, 0.27, 0.3, 0.26, 0.04, look.apronColor ?? '#FFFDF7');
   }
   if (look.sash) {
     cbox(0, 1.34, 0.295, 0.16, 0.98, 0.04, look.sash, {rotZ: 0.62, emissive: true});

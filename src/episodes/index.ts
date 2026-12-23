@@ -28,6 +28,16 @@ import explainerEink1221Audio from './generated/explainer-eink.audio.json';
 import explainerEink1221 from './explainer-eink.json';
 import explainerQrCode1221Audio from './generated/explainer-qr-code.audio.json';
 import explainerQrCode1221 from './explainer-qr-code.json';
+import storyLostVoiceV2Audio from './generated/story-lost-voice.audio.json';
+import storyLostVoiceV2 from './story-lost-voice.json';
+import storyWrongMumV2Audio from './generated/story-wrong-mum.audio.json';
+import storyWrongMumV2 from './story-wrong-mum.json';
+import storyOldRoomV2Audio from './generated/story-old-room.audio.json';
+import storyOldRoomV2 from './story-old-room.json';
+import storyBlackPhoneV2Audio from './generated/story-black-phone.audio.json';
+import storyBlackPhoneV2 from './story-black-phone.json';
+import storyLastPhotoV2Audio from './generated/story-last-photo.audio.json';
+import storyLastPhotoV2 from './story-last-photo.json';
 import type {AudioManifest, EpisodeScript} from '../engine/types';
 import pixelsAudio from './generated/how-pixels-make-a-screen.audio.json';
 import pixelsScript from './how-pixels-make-a-screen.json';
@@ -249,6 +259,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-mirror-spare': entry(storyMirrorV6, storyMirrorV6Audio),
   'story-toy-secret': entry(storyToyV6, storyToyV6Audio),
   'story-shadow-lie': entry(storyLiesV6, storyLiesV6Audio),
+  // "In this town..." storytime niche — batch-2026-12-23-v2 (5 fresh stories from docs/stories-2026-12-23.md)
+  'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
+  'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
+  'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),
+  'story-black-phone': entry(storyBlackPhoneV2, storyBlackPhoneV2Audio),
+  'story-last-photo': entry(storyLastPhotoV2, storyLastPhotoV2Audio),
 };
 
 export const EPISODE_SLUGS = Object.keys(EPISODES);

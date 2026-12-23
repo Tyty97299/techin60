@@ -1,0 +1,1190 @@
+{
+  "slug": "story-lost-voice",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "scenes": {
+    "s8-07": {
+      "audio": "audio/story-lost-voice/s8-07.mp3",
+      "voice": "Dad called me 'the quiet one' and laughed.",
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Dad",
+          "start": 0.069,
+          "end": 0.285
+        },
+        {
+          "text": "called",
+          "start": 0.295,
+          "end": 0.551
+        },
+        {
+          "text": "me",
+          "start": 0.561,
+          "end": 0.778
+        },
+        {
+          "text": "the",
+          "start": 0.915,
+          "end": 0.974
+        },
+        {
+          "text": "quiet",
+          "start": 0.984,
+          "end": 1.299
+        },
+        {
+          "text": "one",
+          "start": 1.309,
+          "end": 1.467
+        },
+        {
+          "text": "and",
+          "start": 1.476,
+          "end": 1.575
+        },
+        {
+          "text": "laughed.",
+          "start": 1.585,
+          "end": 1.988
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.112,
+        "summary": [
+          "speak:\"Dad called me 'the quiet one' and laughed.\" rate=+27% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-02": {
+      "audio": "audio/story-lost-voice/s8-02.mp3",
+      "voice": "I woke up on my 16th birthday. Silent.",
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.066,
+          "end": 0.138
+        },
+        {
+          "text": "woke",
+          "start": 0.147,
+          "end": 0.354
+        },
+        {
+          "text": "up",
+          "start": 0.363,
+          "end": 0.453
+        },
+        {
+          "text": "on",
+          "start": 0.453,
+          "end": 0.516
+        },
+        {
+          "text": "my",
+          "start": 0.525,
+          "end": 0.632
+        },
+        {
+          "text": "16th",
+          "start": 0.641,
+          "end": 1.001
+        },
+        {
+          "text": "birthday.",
+          "start": 1.01,
+          "end": 1.37
+        },
+        {
+          "text": "Silent.",
+          "start": 1.678,
+          "end": 2.143
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.28,
+        "summary": [
+          "speak:'I woke up on my 16th birthday.' rate=+39% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Silent.' rate=+37% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-04": {
+      "audio": "audio/story-lost-voice/s8-04.mp3",
+      "voice": "Mum set four plates. Not five.",
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.061,
+          "end": 0.285
+        },
+        {
+          "text": "set",
+          "start": 0.295,
+          "end": 0.61
+        },
+        {
+          "text": "four",
+          "start": 0.62,
+          "end": 0.833
+        },
+        {
+          "text": "plates.",
+          "start": 0.844,
+          "end": 1.291
+        },
+        {
+          "text": "Not",
+          "start": 1.589,
+          "end": 1.841
+        },
+        {
+          "text": "five.",
+          "start": 1.851,
+          "end": 2.282
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.424,
+        "summary": [
+          "speak:'Mum set four plates.' rate=+23% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Not five.' rate=+19% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-01": {
+      "audio": "audio/story-lost-voice/s8-01.mp3",
+      "voice": "In this town, I lost my voice the night my family stopped missing me.",
+      "duration": 3.0,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.038,
+          "end": 0.107
+        },
+        {
+          "text": "this",
+          "start": 0.114,
+          "end": 0.244
+        },
+        {
+          "text": "town,",
+          "start": 0.244,
+          "end": 0.587
+        },
+        {
+          "text": "I",
+          "start": 0.845,
+          "end": 0.899
+        },
+        {
+          "text": "lost",
+          "start": 0.907,
+          "end": 1.169
+        },
+        {
+          "text": "my",
+          "start": 1.177,
+          "end": 1.246
+        },
+        {
+          "text": "voice",
+          "start": 1.254,
+          "end": 1.501
+        },
+        {
+          "text": "the",
+          "start": 1.509,
+          "end": 1.555
+        },
+        {
+          "text": "night",
+          "start": 1.563,
+          "end": 1.748
+        },
+        {
+          "text": "my",
+          "start": 1.756,
+          "end": 1.848
+        },
+        {
+          "text": "family",
+          "start": 1.856,
+          "end": 2.219
+        },
+        {
+          "text": "stopped",
+          "start": 2.327,
+          "end": 2.535
+        },
+        {
+          "text": "missing",
+          "start": 2.543,
+          "end": 2.72
+        },
+        {
+          "text": "me.",
+          "start": 2.728,
+          "end": 2.867
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 3.0,
+        "summary": [
+          "speak:'In this town,' rate=+64% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'I lost my voice the night my family stopped missing me.' rate=+62% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-06": {
+      "audio": "audio/story-lost-voice/s8-06.mp3",
+      "voice": "Mum passed Dad the salt. Right through me.",
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.07,
+          "end": 0.28
+        },
+        {
+          "text": "passed",
+          "start": 0.29,
+          "end": 0.68
+        },
+        {
+          "text": "Dad",
+          "start": 0.68,
+          "end": 0.83
+        },
+        {
+          "text": "the",
+          "start": 0.84,
+          "end": 0.9
+        },
+        {
+          "text": "salt.",
+          "start": 0.91,
+          "end": 1.25
+        },
+        {
+          "text": "Right",
+          "start": 1.557,
+          "end": 1.801
+        },
+        {
+          "text": "through",
+          "start": 1.811,
+          "end": 1.974
+        },
+        {
+          "text": "me.",
+          "start": 1.974,
+          "end": 2.218
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'Mum passed Dad the salt.' rate=+25% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Right through me.' rate=+23% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-03": {
+      "audio": "audio/story-lost-voice/s8-03.mp3",
+      "voice": "My photo, my key, my name on the fridge.",
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.038,
+          "end": 0.161
+        },
+        {
+          "text": "photo,",
+          "start": 0.17,
+          "end": 0.625
+        },
+        {
+          "text": "my",
+          "start": 0.905,
+          "end": 0.989
+        },
+        {
+          "text": "key,",
+          "start": 0.999,
+          "end": 1.334
+        },
+        {
+          "text": "my",
+          "start": 1.474,
+          "end": 1.568
+        },
+        {
+          "text": "name",
+          "start": 1.577,
+          "end": 1.773
+        },
+        {
+          "text": "on",
+          "start": 1.773,
+          "end": 1.838
+        },
+        {
+          "text": "the",
+          "start": 1.838,
+          "end": 1.885
+        },
+        {
+          "text": "fridge.",
+          "start": 1.885,
+          "end": 2.286
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.424,
+        "summary": [
+          "speak:'My photo,' rate=+32% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'my key, my name on the fridge.' rate=+34% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-10": {
+      "audio": "audio/story-lost-voice/s8-10.mp3",
+      "voice": "My chair disappeared before dessert.",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.069,
+          "end": 0.226
+        },
+        {
+          "text": "chair",
+          "start": 0.236,
+          "end": 0.581
+        },
+        {
+          "text": "disappeared",
+          "start": 0.581,
+          "end": 1.102
+        },
+        {
+          "text": "before",
+          "start": 1.102,
+          "end": 1.378
+        },
+        {
+          "text": "dessert.",
+          "start": 1.388,
+          "end": 1.772
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.896,
+        "summary": [
+          "speak:'My chair disappeared before dessert.' rate=+27% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-08": {
+      "audio": "audio/story-lost-voice/s8-08.mp3",
+      "voice": "I SCREAMED at the table. No sound.",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.055,
+          "end": 0.324
+        },
+        {
+          "text": "SCREAMED",
+          "start": 0.608,
+          "end": 1.036
+        },
+        {
+          "text": "at",
+          "start": 1.256,
+          "end": 1.344
+        },
+        {
+          "text": "the",
+          "start": 1.344,
+          "end": 1.4
+        },
+        {
+          "text": "table.",
+          "start": 1.408,
+          "end": 1.777
+        },
+        {
+          "text": "No",
+          "start": 2.144,
+          "end": 2.335
+        },
+        {
+          "text": "sound.",
+          "start": 2.343,
+          "end": 2.709
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 4,
+        "duration": 2.832,
+        "summary": [
+          "speak:'I' rate=+58% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'SCREAMED' rate=+55% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'at the table.' rate=+56% pitch=+2Hz vol=+0% gap=0.16",
+          "speak:'No sound.' rate=+57% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-11": {
+      "audio": "audio/story-lost-voice/s8-11.mp3",
+      "voice": "Here is the trick: they forget me piece by piece.",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.067,
+          "end": 0.261
+        },
+        {
+          "text": "is",
+          "start": 0.271,
+          "end": 0.382
+        },
+        {
+          "text": "the",
+          "start": 0.382,
+          "end": 0.454
+        },
+        {
+          "text": "trick:",
+          "start": 0.464,
+          "end": 0.84
+        },
+        {
+          "text": "they",
+          "start": 1.074,
+          "end": 1.195
+        },
+        {
+          "text": "forget",
+          "start": 1.206,
+          "end": 1.429
+        },
+        {
+          "text": "me",
+          "start": 1.429,
+          "end": 1.511
+        },
+        {
+          "text": "piece",
+          "start": 1.511,
+          "end": 1.754
+        },
+        {
+          "text": "by",
+          "start": 1.765,
+          "end": 1.887
+        },
+        {
+          "text": "piece.",
+          "start": 1.897,
+          "end": 2.354
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.496,
+        "summary": [
+          "speak:'Here is the trick: they forget me piece by piece.' rate=+23% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-13": {
+      "audio": "audio/story-lost-voice/s8-13.mp3",
+      "voice": "Then I found a tape recorder in my coat.",
+      "duration": 1.8,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.072,
+          "end": 0.207
+        },
+        {
+          "text": "I",
+          "start": 0.207,
+          "end": 0.279
+        },
+        {
+          "text": "found",
+          "start": 0.279,
+          "end": 0.486
+        },
+        {
+          "text": "a",
+          "start": 0.496,
+          "end": 0.527
+        },
+        {
+          "text": "tape",
+          "start": 0.537,
+          "end": 0.744
+        },
+        {
+          "text": "recorder",
+          "start": 0.754,
+          "end": 1.095
+        },
+        {
+          "text": "in",
+          "start": 1.105,
+          "end": 1.167
+        },
+        {
+          "text": "my",
+          "start": 1.178,
+          "end": 1.302
+        },
+        {
+          "text": "coat.",
+          "start": 1.312,
+          "end": 1.663
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.8,
+        "summary": [
+          "speak:'Then I found a tape recorder in my coat.' rate=+21% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-05": {
+      "audio": "audio/story-lost-voice/s8-05.mp3",
+      "voice": "I sat down and waved. Nobody looked up.",
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.063,
+          "end": 0.144
+        },
+        {
+          "text": "sat",
+          "start": 0.154,
+          "end": 0.416
+        },
+        {
+          "text": "down",
+          "start": 0.416,
+          "end": 0.718
+        },
+        {
+          "text": "and",
+          "start": 0.809,
+          "end": 0.93
+        },
+        {
+          "text": "waved.",
+          "start": 0.94,
+          "end": 1.343
+        },
+        {
+          "text": "Nobody",
+          "start": 1.656,
+          "end": 1.997
+        },
+        {
+          "text": "looked",
+          "start": 2.008,
+          "end": 2.193
+        },
+        {
+          "text": "up.",
+          "start": 2.204,
+          "end": 2.452
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.592,
+        "summary": [
+          "speak:'I sat down and waved.' rate=+24% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Nobody looked up.' rate=+21% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-09": {
+      "audio": "audio/story-lost-voice/s8-09.mp3",
+      "voice": "Mum wiped my plate clean. Like I was never there.",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.071,
+          "end": 0.254
+        },
+        {
+          "text": "wiped",
+          "start": 0.254,
+          "end": 0.508
+        },
+        {
+          "text": "my",
+          "start": 0.508,
+          "end": 0.64
+        },
+        {
+          "text": "plate",
+          "start": 0.65,
+          "end": 0.904
+        },
+        {
+          "text": "clean.",
+          "start": 0.915,
+          "end": 1.352
+        },
+        {
+          "text": "Like",
+          "start": 1.67,
+          "end": 1.815
+        },
+        {
+          "text": "I",
+          "start": 1.825,
+          "end": 1.897
+        },
+        {
+          "text": "was",
+          "start": 1.908,
+          "end": 2.063
+        },
+        {
+          "text": "never",
+          "start": 2.073,
+          "end": 2.403
+        },
+        {
+          "text": "there.",
+          "start": 2.414,
+          "end": 2.703
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.832,
+        "summary": [
+          "speak:'Mum wiped my plate clean.' rate=+23% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Like I was never there.' rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-20": {
+      "audio": "audio/story-lost-voice/s8-20.mp3",
+      "voice": "Mum still didn't miss me.",
+      "duration": 1.296,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.065,
+          "end": 0.239
+        },
+        {
+          "text": "still",
+          "start": 0.239,
+          "end": 0.511
+        },
+        {
+          "text": "didn't",
+          "start": 0.522,
+          "end": 0.739
+        },
+        {
+          "text": "miss",
+          "start": 0.739,
+          "end": 0.924
+        },
+        {
+          "text": "me.",
+          "start": 0.935,
+          "end": 1.174
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.296,
+        "summary": [
+          "speak:\"Mum still didn't miss me.\" rate=+15% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-14": {
+      "audio": "audio/story-lost-voice/s8-14.mp3",
+      "voice": "I pressed play. [pause 0.12] It was my voice.",
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.052,
+          "end": 0.138
+        },
+        {
+          "text": "pressed",
+          "start": 0.147,
+          "end": 0.443
+        },
+        {
+          "text": "play.",
+          "start": 0.443,
+          "end": 0.71
+        },
+        {
+          "text": "It",
+          "start": 1.139,
+          "end": 1.207
+        },
+        {
+          "text": "was",
+          "start": 1.207,
+          "end": 1.334
+        },
+        {
+          "text": "my",
+          "start": 1.344,
+          "end": 1.51
+        },
+        {
+          "text": "voice.",
+          "start": 1.519,
+          "end": 2.017
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.16,
+        "summary": [
+          "speak:'I pressed play.' rate=+31% pitch=+2Hz vol=+0% gap=0.11",
+          "pause 0.12s",
+          "speak:'It was my voice.' rate=+28% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-16": {
+      "audio": "audio/story-lost-voice/s8-16.mp3",
+      "voice": "The counter said 1,297 plays. Every night.",
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.045,
+          "end": 0.078
+        },
+        {
+          "text": "counter",
+          "start": 0.084,
+          "end": 0.285
+        },
+        {
+          "text": "said",
+          "start": 0.291,
+          "end": 0.453
+        },
+        {
+          "text": "1,297",
+          "start": 0.46,
+          "end": 1.652
+        },
+        {
+          "text": "plays.",
+          "start": 1.658,
+          "end": 1.943
+        },
+        {
+          "text": "Every",
+          "start": 2.237,
+          "end": 2.364
+        },
+        {
+          "text": "night.",
+          "start": 2.371,
+          "end": 2.592
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.736,
+        "summary": [
+          "speak:'The counter said 1,297 plays.' rate=+93% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Every night.' rate=+87% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-15": {
+      "audio": "audio/story-lost-voice/s8-15.mp3",
+      "voice": "Mum, please don't forget me. Please.",
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum,",
+          "start": 0.069,
+          "end": 0.347
+        },
+        {
+          "text": "please",
+          "start": 0.724,
+          "end": 0.933
+        },
+        {
+          "text": "don't",
+          "start": 0.942,
+          "end": 1.081
+        },
+        {
+          "text": "forget",
+          "start": 1.081,
+          "end": 1.3
+        },
+        {
+          "text": "me.",
+          "start": 1.31,
+          "end": 1.498
+        },
+        {
+          "text": "Please.",
+          "start": 1.825,
+          "end": 2.325
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.448,
+        "summary": [
+          "speak:\"Mum, please don't forget me.\" rate=+26% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Please.' rate=+20% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-12": {
+      "audio": "audio/story-lost-voice/s8-12.mp3",
+      "voice": "First my voice. Then my chair. Then my name.",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "First",
+          "start": 0.073,
+          "end": 0.258
+        },
+        {
+          "text": "my",
+          "start": 0.258,
+          "end": 0.346
+        },
+        {
+          "text": "voice.",
+          "start": 0.355,
+          "end": 0.768
+        },
+        {
+          "text": "Then",
+          "start": 1.082,
+          "end": 1.304
+        },
+        {
+          "text": "my",
+          "start": 1.304,
+          "end": 1.419
+        },
+        {
+          "text": "chair.",
+          "start": 1.428,
+          "end": 1.818
+        },
+        {
+          "text": "Then",
+          "start": 2.174,
+          "end": 2.264
+        },
+        {
+          "text": "my",
+          "start": 2.273,
+          "end": 2.353
+        },
+        {
+          "text": "name.",
+          "start": 2.362,
+          "end": 2.719
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.856,
+        "summary": [
+          "speak:'First my voice.' rate=+42% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Then my chair.' rate=+41% pitch=+5Hz vol=+0% gap=0.16",
+          "speak:'Then my name.' rate=+40% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-17": {
+      "audio": "audio/story-lost-voice/s8-17.mp3",
+      "voice": "I ran to Mum. I played it loud.",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.057,
+          "end": 0.169
+        },
+        {
+          "text": "ran",
+          "start": 0.179,
+          "end": 0.454
+        },
+        {
+          "text": "to",
+          "start": 0.464,
+          "end": 0.545
+        },
+        {
+          "text": "Mum.",
+          "start": 0.545,
+          "end": 0.83
+        },
+        {
+          "text": "I",
+          "start": 1.151,
+          "end": 1.255
+        },
+        {
+          "text": "played",
+          "start": 1.255,
+          "end": 1.515
+        },
+        {
+          "text": "it",
+          "start": 1.515,
+          "end": 1.609
+        },
+        {
+          "text": "loud.",
+          "start": 1.619,
+          "end": 2.005
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.136,
+        "summary": [
+          "speak:'I ran to Mum.' rate=+23% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'I played it loud.' rate=+20% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-21": {
+      "audio": "audio/story-lost-voice/s8-21.mp3",
+      "voice": "Comment VOICE if you want the rest.",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "VOICE",
+          "start": 0.716,
+          "end": 1.22
+        },
+        {
+          "text": "if",
+          "start": 1.431,
+          "end": 1.526
+        },
+        {
+          "text": "you",
+          "start": 1.536,
+          "end": 1.61
+        },
+        {
+          "text": "want",
+          "start": 1.62,
+          "end": 1.799
+        },
+        {
+          "text": "the",
+          "start": 1.809,
+          "end": 1.851
+        },
+        {
+          "text": "rest.",
+          "start": 1.862,
+          "end": 2.366
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.496,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'VOICE' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'if you want the rest.' rate=+19% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-19": {
+      "audio": "audio/story-lost-voice/s8-19.mp3",
+      "voice": "It played 1,297 times. Every night.",
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.041,
+          "end": 0.101
+        },
+        {
+          "text": "played",
+          "start": 0.108,
+          "end": 0.297
+        },
+        {
+          "text": "1,297",
+          "start": 0.304,
+          "end": 1.554
+        },
+        {
+          "text": "times.",
+          "start": 1.554,
+          "end": 1.885
+        },
+        {
+          "text": "Every",
+          "start": 2.178,
+          "end": 2.318
+        },
+        {
+          "text": "night.",
+          "start": 2.318,
+          "end": 2.583
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.712,
+        "summary": [
+          "speak:'It played 1,297 times.' rate=+85% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Every night.' rate=+79% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s8-18": {
+      "audio": "audio/story-lost-voice/s8-18.mp3",
+      "voice": "She smiled at Eva. Then a fourth plate.",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.058,
+          "end": 0.222
+        },
+        {
+          "text": "smiled",
+          "start": 0.232,
+          "end": 0.703
+        },
+        {
+          "text": "at",
+          "start": 0.714,
+          "end": 0.867
+        },
+        {
+          "text": "Eva.",
+          "start": 0.97,
+          "end": 1.318
+        },
+        {
+          "text": "Then",
+          "start": 1.61,
+          "end": 1.91
+        },
+        {
+          "text": "a",
+          "start": 1.972,
+          "end": 2.023
+        },
+        {
+          "text": "fourth",
+          "start": 2.023,
+          "end": 2.364
+        },
+        {
+          "text": "plate.",
+          "start": 2.374,
+          "end": 2.726
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.856,
+        "summary": [
+          "speak:'She smiled at Eva.' rate=+22% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Then a fourth plate.' rate=+21% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    }
+  }
+}

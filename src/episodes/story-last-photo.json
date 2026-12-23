@@ -1,0 +1,2463 @@
+{
+  "slug": "story-last-photo",
+  "title": "In This Town, I Threw Away Dad's Last Photo",
+  "topic": "photo studio / torn photo in my pocket / the face that fades",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-23-v2",
+  "experiment": "Copies the 1,297-view elevator story: a parent erased in first person, dark opening image, fading-photo twist, comment word DAD.",
+  "trickShot": "s8-11",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; camera moves with a cut every 1.5 s; zero tight face close-ups; captions 48-54 px; storytime voice + SFX, no music; CTA DAD.",
+  "ctaWord": "DAD",
+  "storyNumber": 5,
+  "rule": "In this town, I threw away Dad's last photo. Now nobody remembers him.",
+  "names": [
+    "Dad",
+    "Mum",
+    "Jess"
+  ],
+  "accent": "#FF7A4A",
+  "accent2": "#6FE3FF",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-23T20:00:00-05:00",
+  "captionLine": "RULE: I threw away Dad's last photo. Now nobody remembers him. PART 1. Made-up story. Comment DAD",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#dad",
+    "#familytwist",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, I threw away Dad's last photo. Now nobody remembers him.",
+    "In this town, tear up a photo and the town erases them.",
+    "In this town, my dad vanished the night I tore his last photo."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, I threw away Dad's last photo. Now nobody remembers him.",
+      "score": 10
+    },
+    {
+      "hook": "In this town, tear up a photo and the town erases them.",
+      "score": 8
+    },
+    {
+      "hook": "In this town, my dad vanished the night I tore his last photo.",
+      "score": 7
+    }
+  ],
+  "chosenHookIndex": 0,
+  "shotSummary": "21 shots in the Photo Studio: Jess fights with Dad at seventeen and tears his last photo, next morning every picture of him is gone and Mum asks 'Who is Dad?', the trick is that the town erases whoever still remembers, and the twist is the torn photo in Jess's pocket where her own face is fading.",
+  "scenes": [
+    {
+      "id": "s8-01",
+      "keyWord": "Dad's",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 4.4,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -6.29,
+          3.35,
+          13.29
+        ],
+        "to": [
+          -2.35,
+          3.03,
+          13.74
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "beat": "rule",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+64%",
+      "voice": "In this town, I threw away Dad's last photo. Now nobody remembers him.",
+      "cast": [
+        {
+          "look": "mum",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "angry",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "I THREW AWAY DAD'S LAST PHOTO. NOW NOBODY KNOWS HIM."
+      },
+      "wideSet": true,
+      "props": {
+        "photos": true
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "11:40",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at photoStudio."
+    },
+    {
+      "id": "s8-02",
+      "keyWord": "fought",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+42%",
+      "voice": "Dad and I fought. I was seventeen.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "angry",
+          "pose": "point"
+        },
+        {
+          "look": "dad",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": true
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at photoStudio."
+    },
+    {
+      "id": "s8-03",
+      "keyWord": "photo",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "I grabbed his last photo. One left.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "angry",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": true
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at photoStudio."
+    },
+    {
+      "id": "s8-04",
+      "keyWord": "tore",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "people",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "I tore it in half. I threw it away.",
+      "cast": [
+        {
+          "look": "mum",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "angry",
+          "pose": "touch"
+        },
+        {
+          "look": "dad",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": true
+      },
+      "fx": {
+        "fog": 0.28,
+        "particles": "sparks",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at photoStudio."
+    },
+    {
+      "id": "s8-05",
+      "keyWord": "gone",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          5.3,
+          3.35,
+          13.51
+        ],
+        "to": [
+          0.93,
+          3.03,
+          13.71
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Next morning, the photos on the wall were gone.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.1,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "from": [
+            -3.5,
+            1.81
+          ],
+          "pose": "walk"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 1.1,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "wideSet": true,
+      "walk": true,
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at photoStudio."
+    },
+    {
+      "id": "s8-06",
+      "keyWord": "frame",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+52%",
+      "voice": "Every frame. Every album. Every picture of Dad.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at photoStudio."
+    },
+    {
+      "id": "s8-07",
+      "keyWord": "Where",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "snap",
+      "seconds": 3.0,
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat1",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "I asked Mum, 'Where are Dad's photos?'",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "point"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at photoStudio."
+    },
+    {
+      "id": "s8-08",
+      "keyWord": "Dad",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "high",
+      "move": "pull",
+      "seconds": 3.0,
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Mum looked up. 'Jess, who is Dad?'",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at photoStudio."
+    },
+    {
+      "id": "s8-09",
+      "keyWord": "joking",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "She wasn't joking. She didn't know his name.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at photoStudio."
+    },
+    {
+      "id": "s8-10",
+      "keyWord": "chair",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat2",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "Dad's chair at breakfast was set for nobody.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at photoStudio."
+    },
+    {
+      "id": "s8-11",
+      "keyWord": "trick",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "snap",
+      "seconds": 3.0,
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "trick": true,
+      "voiceRate": "+48%",
+      "voice": "Here is the trick: the town erases whoever still remembers.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TRICK",
+          "x": 540,
+          "y": 1192,
+          "rot": -2,
+          "size": 44,
+          "bg": "#FFE14D",
+          "at": 0.1
+        }
+      ],
+      "shot": "insert shot at photoStudio."
+    },
+    {
+      "id": "s8-12",
+      "keyWord": "number",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "I checked my phone. Dad's number was gone.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "scared"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at photoStudio."
+    },
+    {
+      "id": "s8-13",
+      "keyWord": "wrong",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "high",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.92,
+          3.4,
+          5.86
+        ],
+        "to": [
+          1.27,
+          3.05,
+          5.69
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          1.6,
+          3.15,
+          5.4
+        ],
+        "to": [
+          1,
+          2.9,
+          4.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "beat": "beat3",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "Even his name felt wrong in my mouth.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at photoStudio."
+    },
+    {
+      "id": "s8-14",
+      "keyWord": "coat",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "I ran back to my room. I checked my coat.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at photoStudio."
+    },
+    {
+      "id": "s8-15",
+      "keyWord": "pocket",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -4.4,
+          3.3,
+          13.2
+        ],
+        "to": [
+          0.2,
+          3.02,
+          13.6
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voice": "Dad's photo was in my pocket. Torn, but there.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "wide shot at photoStudio."
+    },
+    {
+      "id": "s8-16",
+      "keyWord": "face",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.5,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.5,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "beat": "beat4",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "When I looked at it, Dad's face was there.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.3,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "insert shot at photoStudio."
+    },
+    {
+      "id": "s8-17",
+      "keyWord": "fading",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "two",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "beat": "choice",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "voiceRate": "+30%",
+      "voice": "But the child beside Dad was fading.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at photoStudio."
+    },
+    {
+      "id": "s8-18",
+      "keyWord": "mine",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "ots",
+      "move": "push",
+      "seconds": 3.0,
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "beat": "choice",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "voice": "The face going white was mine.",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.15,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "scared"
+        },
+        {
+          "look": "dad",
+          "x": -0.38,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.38,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 1.15,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at photoStudio."
+    },
+    {
+      "id": "s8-19",
+      "keyWord": "fading",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "low",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "beat": "twist",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "twist": true,
+      "voice": "It wasn't Dad's face that was fading.",
+      "cast": [
+        {
+          "look": "dad",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "from": [
+            2.4,
+            1.68
+          ],
+          "pose": "walk"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.26,
+        "particles": "sparks"
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "whoosh",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at photoStudio."
+    },
+    {
+      "id": "s8-20",
+      "keyWord": "erased",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "insert",
+      "move": "orbit",
+      "seconds": 3.0,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.05,
+          1.45,
+          1
+        ],
+        "lookTo": [
+          0.05,
+          1.45,
+          1
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "beat": "twist",
+      "cliffhanger": true,
+      "voiceStart": 0.05,
+      "twist": true,
+      "voice": "It was mine. The town erased me with him.",
+      "cast": [
+        {
+          "look": "photographer",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock",
+          "pose": "touch"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": false
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "embers",
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY FACE",
+          "x": 520,
+          "y": 330,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at photoStudio."
+    },
+    {
+      "id": "s8-21",
+      "keyWord": "DAD",
+      "type": "story3d",
+      "set": "photoStudio",
+      "framing": "wide",
+      "move": "orbit",
+      "seconds": 3.6,
+      "cam": {
+        "move": "orbit",
+        "from": [
+          3.52,
+          3.35,
+          14.51
+        ],
+        "to": [
+          -2.86,
+          3.03,
+          13.85
+        ],
+        "lookFrom": [
+          0,
+          1.85,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.85,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "beat": "end",
+      "cliffhanger": false,
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment DAD if you want the rest"
+      },
+      "voice": "Comment DAD if you want the rest.",
+      "cast": [
+        {
+          "look": "dad",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "shrug"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "shrug"
+        },
+        {
+          "look": "photographer",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        }
+      ],
+      "props": {
+        "photos": true
+      },
+      "fx": {
+        "fog": 0.46,
+        "particles": "embers"
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}
