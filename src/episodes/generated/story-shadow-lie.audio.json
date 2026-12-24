@@ -1,1035 +1,1224 @@
 {
   "slug": "story-shadow-lie",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
   "scenes": {
     "s5-02": {
       "audio": "audio/story-shadow-lie/s5-02.mp3",
       "voice": "Tell one lie and your shadow loses an inch.",
-      "duration": 2.448,
+      "duration": 2.664,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Tell",
-          "start": 0.072,
-          "end": 0.245
+          "start": 0.069,
+          "end": 0.317
         },
         {
           "text": "one",
-          "start": 0.245,
-          "end": 0.426
+          "start": 0.327,
+          "end": 0.516
         },
         {
           "text": "lie",
-          "start": 0.426,
-          "end": 0.725
+          "start": 0.526,
+          "end": 0.853
         },
         {
           "text": "and",
-          "start": 0.815,
-          "end": 0.924
+          "start": 1.171,
+          "end": 1.349
         },
         {
           "text": "your",
-          "start": 0.924,
-          "end": 1.033
+          "start": 1.359,
+          "end": 1.448
         },
         {
           "text": "shadow",
-          "start": 1.033,
-          "end": 1.504
+          "start": 1.458,
+          "end": 1.815
         },
         {
           "text": "loses",
-          "start": 1.513,
-          "end": 1.821
+          "start": 1.825,
+          "end": 2.113
         },
         {
           "text": "an",
-          "start": 1.821,
-          "end": 1.875
+          "start": 2.123,
+          "end": 2.192
         },
         {
           "text": "inch.",
-          "start": 1.875,
-          "end": 2.183
+          "start": 2.202,
+          "end": 2.54
         }
-      ]
-    },
-    "s5-05": {
-      "audio": "audio/story-shadow-lie/s5-05.mp3",
-      "voice": "Mum said, 'Say sorry, Sam. It grows back.'",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mum",
-          "start": 0.072,
-          "end": 0.163
-        },
-        {
-          "text": "said,",
-          "start": 0.163,
-          "end": 0.344
-        },
-        {
-          "text": "Say",
-          "start": 0.344,
-          "end": 0.48
-        },
-        {
-          "text": "sorry,",
-          "start": 0.48,
-          "end": 0.725
-        },
-        {
-          "text": "Sam.",
-          "start": 0.734,
-          "end": 1.005
-        },
-        {
-          "text": "It",
-          "start": 1.295,
-          "end": 1.359
-        },
-        {
-          "text": "grows",
-          "start": 1.359,
-          "end": 1.63
-        },
-        {
-          "text": "back",
-          "start": 1.63,
-          "end": 1.938
-        }
-      ]
-    },
-    "s5-08": {
-      "audio": "audio/story-shadow-lie/s5-08.mp3",
-      "voice": "At school, Mrs. Cole held up a broken trophy.",
-      "duration": 2.52,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "At",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "school,",
-          "start": 0.145,
-          "end": 0.453
-        },
-        {
-          "text": "Mrs.",
-          "start": 0.77,
-          "end": 0.969
-        },
-        {
-          "text": "Cole",
-          "start": 0.978,
-          "end": 1.196
-        },
-        {
-          "text": "held",
-          "start": 1.196,
-          "end": 1.359
-        },
-        {
-          "text": "up",
-          "start": 1.359,
-          "end": 1.467
-        },
-        {
-          "text": "a",
-          "start": 1.513,
-          "end": 1.549
-        },
-        {
-          "text": "broken",
-          "start": 1.549,
-          "end": 1.83
-        },
-        {
-          "text": "trophy.",
-          "start": 1.839,
-          "end": 2.228
-        }
-      ]
-    },
-    "s5-09": {
-      "audio": "audio/story-shadow-lie/s5-09.mp3",
-      "voice": "'Who broke it?' she asked. Nobody spoke.",
-      "duration": 2.112,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Who",
-          "start": 0.136,
-          "end": 0.154
-        },
-        {
-          "text": "broke",
-          "start": 0.154,
-          "end": 0.362
-        },
-        {
-          "text": "it",
-          "start": 0.362,
-          "end": 0.462
-        },
-        {
-          "text": "she",
-          "start": 0.534,
-          "end": 0.679
-        },
-        {
-          "text": "asked.",
-          "start": 0.679,
-          "end": 0.978
-        },
-        {
-          "text": "Nobody",
-          "start": 1.268,
-          "end": 1.504
-        },
-        {
-          "text": "spoke.",
-          "start": 1.504,
-          "end": 1.839
-        }
-      ]
-    },
-    "s5-07": {
-      "audio": "audio/story-shadow-lie/s5-07.mp3",
-      "voice": "So who was telling the bigger lie?",
-      "duration": 1.464,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "So",
-          "start": 0.082,
-          "end": 0.199
-        },
-        {
-          "text": "who",
-          "start": 0.199,
-          "end": 0.272
-        },
-        {
-          "text": "was",
-          "start": 0.281,
-          "end": 0.38
-        },
-        {
-          "text": "telling",
-          "start": 0.38,
-          "end": 0.598
-        },
-        {
-          "text": "the",
-          "start": 0.598,
-          "end": 0.652
-        },
-        {
-          "text": "bigger",
-          "start": 0.652,
-          "end": 0.86
-        },
-        {
-          "text": "lie?",
-          "start": 0.861,
-          "end": 1.168
-        }
-      ]
-    },
-    "s5-10": {
-      "audio": "audio/story-shadow-lie/s5-10.mp3",
-      "voice": "My shadow slid off the wall and ran.",
-      "duration": 1.944,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "My",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "shadow",
-          "start": 0.145,
-          "end": 0.435
-        },
-        {
-          "text": "slid",
-          "start": 0.444,
-          "end": 0.643
-        },
-        {
-          "text": "off",
-          "start": 0.643,
-          "end": 0.779
-        },
-        {
-          "text": "the",
-          "start": 0.788,
-          "end": 0.842
-        },
-        {
-          "text": "wall",
-          "start": 0.842,
-          "end": 1.177
-        },
-        {
-          "text": "and",
-          "start": 1.286,
-          "end": 1.377
-        },
-        {
-          "text": "ran.",
-          "start": 1.377,
-          "end": 1.649
-        }
-      ]
-    },
-    "s5-03": {
-      "audio": "audio/story-shadow-lie/s5-03.mp3",
-      "voice": "My little brother Sam told one lie. Look.",
-      "duration": 2.328,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "My",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "little",
-          "start": 0.127,
-          "end": 0.263
-        },
-        {
-          "text": "brother",
-          "start": 0.263,
-          "end": 0.489
-        },
-        {
-          "text": "Sam",
-          "start": 0.489,
-          "end": 0.833
-        },
-        {
-          "text": "told",
-          "start": 0.978,
-          "end": 1.168
-        },
-        {
-          "text": "one",
-          "start": 1.178,
-          "end": 1.313
-        },
-        {
-          "text": "lie.",
-          "start": 1.313,
-          "end": 1.567
-        },
-        {
-          "text": "Look.",
-          "start": 1.866,
-          "end": 2.047
-        }
-      ]
-    },
-    "s5-04": {
-      "audio": "audio/story-shadow-lie/s5-04.mp3",
-      "voice": "His shadow was missing a hand that night.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "His",
-          "start": 0.072,
-          "end": 0.136
-        },
-        {
-          "text": "shadow",
-          "start": 0.136,
-          "end": 0.435
-        },
-        {
-          "text": "was",
-          "start": 0.444,
-          "end": 0.543
-        },
-        {
-          "text": "missing",
-          "start": 0.553,
-          "end": 0.806
-        },
-        {
-          "text": "a",
-          "start": 0.815,
-          "end": 0.833
-        },
-        {
-          "text": "hand",
-          "start": 0.833,
-          "end": 1.069
-        },
-        {
-          "text": "that",
-          "start": 1.078,
-          "end": 1.196
-        },
-        {
-          "text": "night.",
-          "start": 1.196,
-          "end": 1.449
-        }
-      ]
-    },
-    "s5-06": {
-      "audio": "audio/story-shadow-lie/s5-06.mp3",
-      "voice": "Sam said sorry. His shadow stayed small.",
-      "duration": 2.112,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Sam",
-          "start": 0.072,
-          "end": 0.208
-        },
-        {
-          "text": "said",
-          "start": 0.217,
-          "end": 0.362
-        },
-        {
-          "text": "sorry.",
-          "start": 0.371,
-          "end": 0.652
-        },
-        {
-          "text": "His",
-          "start": 0.951,
-          "end": 0.996
-        },
-        {
-          "text": "shadow",
-          "start": 0.996,
-          "end": 1.304
-        },
-        {
-          "text": "stayed",
-          "start": 1.304,
-          "end": 1.522
-        },
-        {
-          "text": "small.",
-          "start": 1.522,
-          "end": 1.839
-        }
-      ]
-    },
-    "s5-11": {
-      "audio": "audio/story-shadow-lie/s5-11.mp3",
-      "voice": "I ran to the Shadow Hall with Leo.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "ran",
-          "start": 0.127,
-          "end": 0.389
-        },
-        {
-          "text": "to",
-          "start": 0.39,
-          "end": 0.453
-        },
-        {
-          "text": "the",
-          "start": 0.453,
-          "end": 0.498
-        },
-        {
-          "text": "Shadow",
-          "start": 0.498,
-          "end": 0.806
-        },
-        {
-          "text": "Hall",
-          "start": 0.815,
-          "end": 1.042
-        },
-        {
-          "text": "with",
-          "start": 1.132,
-          "end": 1.268
-        },
-        {
-          "text": "Leo.",
-          "start": 1.268,
-          "end": 1.594
-        }
-      ]
-    },
-    "s5-13": {
-      "audio": "audio/story-shadow-lie/s5-13.mp3",
-      "voice": "Mine was gone. A small shadow waved at me.",
-      "duration": 2.208,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mine",
-          "start": 0.072,
-          "end": 0.199
-        },
-        {
-          "text": "was",
-          "start": 0.199,
-          "end": 0.29
-        },
-        {
-          "text": "gone.",
-          "start": 0.299,
-          "end": 0.553
-        },
-        {
-          "text": "A",
-          "start": 0.842,
-          "end": 0.87
-        },
-        {
-          "text": "small",
-          "start": 0.879,
-          "end": 1.096
-        },
-        {
-          "text": "shadow",
-          "start": 1.105,
-          "end": 1.431
-        },
-        {
-          "text": "waved",
-          "start": 1.44,
-          "end": 1.703
-        },
-        {
-          "text": "at",
-          "start": 1.703,
-          "end": 1.748
-        },
-        {
-          "text": "me.",
-          "start": 1.757,
-          "end": 1.92
-        }
-      ]
-    },
-    "s5-15": {
-      "audio": "audio/story-shadow-lie/s5-15.mp3",
-      "voice": "'Tell one truth you never told,' he said.",
-      "duration": 2.16,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Tell",
-          "start": 0.109,
-          "end": 0.19
-        },
-        {
-          "text": "one",
-          "start": 0.226,
-          "end": 0.426
-        },
-        {
-          "text": "truth",
-          "start": 0.426,
-          "end": 0.725
-        },
-        {
-          "text": "you",
-          "start": 0.725,
-          "end": 0.779
-        },
-        {
-          "text": "never",
-          "start": 0.779,
-          "end": 1.033
-        },
-        {
-          "text": "told",
-          "start": 1.033,
-          "end": 1.323
-        },
-        {
-          "text": "he",
-          "start": 1.504,
-          "end": 1.576
-        },
-        {
-          "text": "said.",
-          "start": 1.576,
-          "end": 1.875
-        }
-      ]
-    },
-    "s5-16": {
-      "audio": "audio/story-shadow-lie/s5-16.mp3",
-      "voice": "I took a breath. 'I broke it. Not Sam.'",
-      "duration": 2.28,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "took",
-          "start": 0.109,
-          "end": 0.235
-        },
-        {
-          "text": "a",
-          "start": 0.235,
-          "end": 0.263
-        },
-        {
-          "text": "breath.",
-          "start": 0.263,
-          "end": 0.607
-        },
-        {
-          "text": "I",
-          "start": 0.933,
-          "end": 0.951
-        },
-        {
-          "text": "broke",
-          "start": 0.951,
-          "end": 1.178
-        },
-        {
-          "text": "it.",
-          "start": 1.178,
-          "end": 1.286
-        },
-        {
-          "text": "Not",
-          "start": 1.585,
-          "end": 1.703
-        },
-        {
-          "text": "Sam",
-          "start": 1.712,
-          "end": 2.083
-        }
-      ]
-    },
-    "s5-12": {
-      "audio": "audio/story-shadow-lie/s5-12.mp3",
-      "voice": "Every person in town had a shadow on the wall.",
-      "duration": 2.136,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Every",
-          "start": 0.072,
-          "end": 0.226
-        },
-        {
-          "text": "person",
-          "start": 0.226,
-          "end": 0.471
-        },
-        {
-          "text": "in",
-          "start": 0.471,
-          "end": 0.543
-        },
-        {
-          "text": "town",
-          "start": 0.543,
-          "end": 0.888
-        },
-        {
-          "text": "had",
-          "start": 0.996,
-          "end": 1.114
-        },
-        {
-          "text": "a",
-          "start": 1.114,
-          "end": 1.132
-        },
-        {
-          "text": "shadow",
-          "start": 1.132,
-          "end": 1.495
-        },
-        {
-          "text": "on",
-          "start": 1.495,
-          "end": 1.549
-        },
-        {
-          "text": "the",
-          "start": 1.549,
-          "end": 1.603
-        },
-        {
-          "text": "wall.",
-          "start": 1.603,
-          "end": 1.866
-        }
-      ]
-    },
-    "s5-18": {
-      "audio": "audio/story-shadow-lie/s5-18.mp3",
-      "voice": "Then Sam's shadow stopped waving. It pointed at Leo.",
-      "duration": 2.928,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Then",
-          "start": 0.072,
-          "end": 0.245
-        },
-        {
-          "text": "Sam's",
-          "start": 0.254,
-          "end": 0.471
-        },
-        {
-          "text": "shadow",
-          "start": 0.48,
-          "end": 0.906
-        },
-        {
-          "text": "stopped",
-          "start": 1.096,
-          "end": 1.368
-        },
-        {
-          "text": "waving.",
-          "start": 1.368,
-          "end": 1.703
-        },
-        {
-          "text": "It",
-          "start": 2.002,
-          "end": 2.056
-        },
-        {
-          "text": "pointed",
-          "start": 2.056,
-          "end": 2.283
-        },
-        {
-          "text": "at",
-          "start": 2.283,
-          "end": 2.337
-        },
-        {
-          "text": "Leo.",
-          "start": 2.346,
-          "end": 2.654
-        }
-      ]
-    },
-    "s5-21": {
-      "audio": "audio/story-shadow-lie/s5-21.mp3",
-      "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Comment",
-          "start": 0.072,
-          "end": 0.281
-        },
-        {
-          "text": "PART 2",
-          "start": 0.281,
-          "end": 0.697
-        },
-        {
-          "text": "if",
-          "start": 0.788,
-          "end": 0.86
-        },
-        {
-          "text": "you",
-          "start": 0.861,
-          "end": 0.915
-        },
-        {
-          "text": "want",
-          "start": 0.915,
-          "end": 1.005
-        },
-        {
-          "text": "the",
-          "start": 1.005,
-          "end": 1.042
-        },
-        {
-          "text": "rest.",
-          "start": 1.042,
-          "end": 1.395
-        }
-      ]
-    },
-    "s5-14": {
-      "audio": "audio/story-shadow-lie/s5-14.mp3",
-      "voice": "Mr. Shade said, 'A shadow never leaves.'",
-      "duration": 2.664,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mr.",
-          "start": 0.063,
-          "end": 0.217
-        },
-        {
-          "text": "Shade",
-          "start": 0.217,
-          "end": 0.48
-        },
-        {
-          "text": "said,",
-          "start": 0.489,
-          "end": 0.752
-        },
-        {
-          "text": "A",
-          "start": 1.078,
-          "end": 1.096
-        },
-        {
-          "text": "shadow",
-          "start": 1.096,
-          "end": 1.531
-        },
-        {
-          "text": "never",
-          "start": 1.667,
-          "end": 1.911
-        },
-        {
-          "text": "leaves",
-          "start": 1.92,
-          "end": 2.373
-        }
-      ]
-    },
-    "s5-19": {
-      "audio": "audio/story-shadow-lie/s5-19.mp3",
-      "voice": "Leo had no shadow on the wall at all.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Leo",
-          "start": 0.063,
-          "end": 0.226
-        },
-        {
-          "text": "had",
-          "start": 0.226,
-          "end": 0.353
-        },
-        {
-          "text": "no",
-          "start": 0.353,
-          "end": 0.589
-        },
-        {
-          "text": "shadow",
-          "start": 0.598,
-          "end": 0.96
-        },
-        {
-          "text": "on",
-          "start": 0.96,
-          "end": 1.014
-        },
-        {
-          "text": "the",
-          "start": 1.014,
-          "end": 1.06
-        },
-        {
-          "text": "wall",
-          "start": 1.06,
-          "end": 1.232
-        },
-        {
-          "text": "at",
-          "start": 1.241,
-          "end": 1.286
-        },
-        {
-          "text": "all.",
-          "start": 1.295,
-          "end": 1.495
-        }
-      ]
-    },
-    "s5-20": {
-      "audio": "audio/story-shadow-lie/s5-20.mp3",
-      "voice": "He smiled. 'The real Leo left last year.'",
-      "duration": 2.664,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "He",
-          "start": 0.082,
-          "end": 0.145
-        },
-        {
-          "text": "smiled.",
-          "start": 0.154,
-          "end": 0.543
-        },
-        {
-          "text": "The",
-          "start": 0.879,
-          "end": 0.897
-        },
-        {
-          "text": "real",
-          "start": 0.897,
-          "end": 1.187
-        },
-        {
-          "text": "Leo",
-          "start": 1.187,
-          "end": 1.44
-        },
-        {
-          "text": "left",
-          "start": 1.449,
-          "end": 1.793
-        },
-        {
-          "text": "last",
-          "start": 1.793,
-          "end": 2.074
-        },
-        {
-          "text": "year",
-          "start": 2.074,
-          "end": 2.31
-        }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.664,
+        "summary": [
+          "speak:'Tell one lie and your shadow loses an inch.' rate=+26% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s5-01": {
       "audio": "audio/story-shadow-lie/s5-01.mp3",
       "voice": "In this town, every lie shrinks your shadow.",
-      "duration": 2.352,
+      "duration": 2.616,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "In",
-          "start": 0.054,
-          "end": 0.127
+          "start": 0.06,
+          "end": 0.149
         },
         {
           "text": "this",
-          "start": 0.127,
-          "end": 0.245
+          "start": 0.149,
+          "end": 0.317
         },
         {
           "text": "town,",
-          "start": 0.245,
-          "end": 0.553
+          "start": 0.317,
+          "end": 0.754
         },
         {
           "text": "every",
-          "start": 0.879,
-          "end": 1.069
+          "start": 1.032,
+          "end": 1.27
         },
         {
           "text": "lie",
-          "start": 1.069,
-          "end": 1.241
+          "start": 1.28,
+          "end": 1.549
         },
         {
           "text": "shrinks",
-          "start": 1.241,
-          "end": 1.594
+          "start": 1.559,
+          "end": 1.921
         },
         {
           "text": "your",
-          "start": 1.603,
-          "end": 1.667
+          "start": 1.931,
+          "end": 2.014
         },
         {
           "text": "shadow.",
-          "start": 1.667,
-          "end": 2.083
+          "start": 2.024,
+          "end": 2.479
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'every lie shrinks your shadow.' rate=+21% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s5-17": {
-      "audio": "audio/story-shadow-lie/s5-17.mp3",
-      "voice": "My shadow ran back across the wall to me.",
-      "duration": 2.304,
+    "s5-03": {
+      "audio": "audio/story-shadow-lie/s5-03.mp3",
+      "voice": "My little brother Sam told one lie. Look.",
+      "duration": 2.4,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "My",
-          "start": 0.072,
-          "end": 0.154
+          "start": 0.06,
+          "end": 0.179
+        },
+        {
+          "text": "little",
+          "start": 0.189,
+          "end": 0.387
+        },
+        {
+          "text": "brother",
+          "start": 0.397,
+          "end": 0.675
+        },
+        {
+          "text": "Sam",
+          "start": 0.685,
+          "end": 0.972
+        },
+        {
+          "text": "told",
+          "start": 0.982,
+          "end": 1.19
+        },
+        {
+          "text": "one",
+          "start": 1.19,
+          "end": 1.319
+        },
+        {
+          "text": "lie.",
+          "start": 1.329,
+          "end": 1.597
+        },
+        {
+          "text": "Look.",
+          "start": 1.9,
+          "end": 2.261
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'My little brother Sam told one lie.' rate=+26% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Look.' rate=+21% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-04": {
+      "audio": "audio/story-shadow-lie/s5-04.mp3",
+      "voice": "His shadow was missing a hand that night.",
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "His",
+          "start": 0.065,
+          "end": 0.153
         },
         {
           "text": "shadow",
           "start": 0.163,
-          "end": 0.58
+          "end": 0.576
         },
         {
-          "text": "ran",
-          "start": 0.661,
-          "end": 0.87
+          "text": "was",
+          "start": 0.685,
+          "end": 0.852
         },
         {
-          "text": "back",
-          "start": 0.879,
-          "end": 1.178
+          "text": "missing",
+          "start": 0.862,
+          "end": 1.108
         },
         {
-          "text": "across",
-          "start": 1.178,
-          "end": 1.458
+          "text": "a",
+          "start": 1.118,
+          "end": 1.147
+        },
+        {
+          "text": "hand",
+          "start": 1.147,
+          "end": 1.393
+        },
+        {
+          "text": "that",
+          "start": 1.393,
+          "end": 1.521
+        },
+        {
+          "text": "night.",
+          "start": 1.521,
+          "end": 1.826
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.968,
+        "summary": [
+          "speak:'His shadow was missing a hand that night.' rate=+27% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-07": {
+      "audio": "audio/story-shadow-lie/s5-07.mp3",
+      "voice": "So who was telling the bigger lie?",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.068,
+          "end": 0.427
+        },
+        {
+          "text": "who",
+          "start": 0.662,
+          "end": 0.734
+        },
+        {
+          "text": "was",
+          "start": 0.734,
+          "end": 0.888
+        },
+        {
+          "text": "telling",
+          "start": 0.898,
+          "end": 1.185
         },
         {
           "text": "the",
-          "start": 1.467,
-          "end": 1.531
+          "start": 1.195,
+          "end": 1.257
+        },
+        {
+          "text": "bigger",
+          "start": 1.267,
+          "end": 1.472
+        },
+        {
+          "text": "lie?",
+          "start": 1.482,
+          "end": 1.769
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.896,
+        "summary": [
+          "speak:'So who was telling the bigger lie?' rate=+22% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-05": {
+      "audio": "audio/story-shadow-lie/s5-05.mp3",
+      "voice": "Mum said, 'Say sorry, Sam. It grows back.'",
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mum",
+          "start": 0.039,
+          "end": 0.189
+        },
+        {
+          "text": "said,",
+          "start": 0.197,
+          "end": 0.505
+        },
+        {
+          "text": "Say",
+          "start": 0.62,
+          "end": 0.778
+        },
+        {
+          "text": "sorry,",
+          "start": 0.787,
+          "end": 1.069
+        },
+        {
+          "text": "Sam.",
+          "start": 1.078,
+          "end": 1.386
+        },
+        {
+          "text": "It",
+          "start": 1.697,
+          "end": 1.763
+        },
+        {
+          "text": "grows",
+          "start": 1.772,
+          "end": 2.052
+        },
+        {
+          "text": "back",
+          "start": 2.061,
+          "end": 2.378
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.52,
+        "summary": [
+          "speak:\"Mum said, 'Say sorry, Sam.\" rate=+42% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"It grows back.'\" rate=+34% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-06": {
+      "audio": "audio/story-shadow-lie/s5-06.mp3",
+      "voice": "Sam said sorry. His shadow stayed small.",
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sam",
+          "start": 0.04,
+          "end": 0.327
+        },
+        {
+          "text": "said",
+          "start": 0.327,
+          "end": 0.546
+        },
+        {
+          "text": "sorry.",
+          "start": 0.556,
+          "end": 0.962
+        },
+        {
+          "text": "His",
+          "start": 1.286,
+          "end": 1.358
+        },
+        {
+          "text": "shadow",
+          "start": 1.358,
+          "end": 1.699
+        },
+        {
+          "text": "stayed",
+          "start": 1.71,
+          "end": 2.04
+        },
+        {
+          "text": "small.",
+          "start": 2.05,
+          "end": 2.515
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.64,
+        "summary": [
+          "speak:'Sam said sorry.' rate=+26% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'His shadow stayed small.' rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-10": {
+      "audio": "audio/story-shadow-lie/s5-10.mp3",
+      "voice": "My shadow slid off the wall and ran.",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.069,
+          "end": 0.177
+        },
+        {
+          "text": "shadow",
+          "start": 0.187,
+          "end": 0.571
+        },
+        {
+          "text": "slid",
+          "start": 0.581,
+          "end": 0.797
+        },
+        {
+          "text": "off",
+          "start": 0.807,
+          "end": 0.935
+        },
+        {
+          "text": "the",
+          "start": 0.945,
+          "end": 1.033
         },
         {
           "text": "wall",
-          "start": 1.531,
-          "end": 1.748
+          "start": 1.043,
+          "end": 1.398
+        },
+        {
+          "text": "and",
+          "start": 1.604,
+          "end": 1.742
+        },
+        {
+          "text": "ran.",
+          "start": 1.752,
+          "end": 2.077
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.208,
+        "summary": [
+          "speak:'My shadow slid off the wall and ran.' rate=+27% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-11": {
+      "audio": "audio/story-shadow-lie/s5-11.mp3",
+      "voice": "I ran to the Shadow Hall with Leo.",
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.067,
+          "end": 0.208
+        },
+        {
+          "text": "ran",
+          "start": 0.218,
+          "end": 0.5
         },
         {
           "text": "to",
-          "start": 1.757,
-          "end": 1.839
+          "start": 0.51,
+          "end": 0.581
+        },
+        {
+          "text": "the",
+          "start": 0.591,
+          "end": 0.661
+        },
+        {
+          "text": "Shadow",
+          "start": 0.672,
+          "end": 0.964
+        },
+        {
+          "text": "Hall",
+          "start": 0.974,
+          "end": 1.216
+        },
+        {
+          "text": "with",
+          "start": 1.216,
+          "end": 1.337
+        },
+        {
+          "text": "Leo.",
+          "start": 1.347,
+          "end": 1.71
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.848,
+        "summary": [
+          "speak:'I ran to the Shadow Hall with Leo.' rate=+24% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-08": {
+      "audio": "audio/story-shadow-lie/s5-08.mp3",
+      "voice": "At school, Mrs. Cole held up a broken trophy.",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.054,
+          "end": 0.153
+        },
+        {
+          "text": "school,",
+          "start": 0.162,
+          "end": 0.531
+        },
+        {
+          "text": "Mrs.",
+          "start": 0.54,
+          "end": 0.971
+        },
+        {
+          "text": "Cole",
+          "start": 1.287,
+          "end": 1.514
+        },
+        {
+          "text": "held",
+          "start": 1.523,
+          "end": 1.695
+        },
+        {
+          "text": "up",
+          "start": 1.704,
+          "end": 1.831
+        },
+        {
+          "text": "a",
+          "start": 1.94,
+          "end": 1.994
+        },
+        {
+          "text": "broken",
+          "start": 2.003,
+          "end": 2.229
+        },
+        {
+          "text": "trophy.",
+          "start": 2.238,
+          "end": 2.628
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'At school, Mrs.' rate=+39% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Cole held up a broken trophy.' rate=+38% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-09": {
+      "audio": "audio/story-shadow-lie/s5-09.mp3",
+      "voice": "'Who broke it?' she asked. Nobody spoke.",
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Who",
+          "start": 0.057,
+          "end": 0.097
+        },
+        {
+          "text": "broke",
+          "start": 0.097,
+          "end": 0.323
+        },
+        {
+          "text": "it",
+          "start": 0.333,
+          "end": 0.431
+        },
+        {
+          "text": "she",
+          "start": 0.441,
+          "end": 0.589
+        },
+        {
+          "text": "asked.",
+          "start": 0.599,
+          "end": 0.933
+        },
+        {
+          "text": "Nobody",
+          "start": 1.227,
+          "end": 1.59
+        },
+        {
+          "text": "spoke.",
+          "start": 1.601,
+          "end": 2.049
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.184,
+        "summary": [
+          "speak:\"'Who broke it?' she asked.\" rate=+27% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Nobody spoke.' rate=+17% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-12": {
+      "audio": "audio/story-shadow-lie/s5-12.mp3",
+      "voice": "Every person in town had a shadow on the wall.",
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.071,
+          "end": 0.254
+        },
+        {
+          "text": "person",
+          "start": 0.264,
+          "end": 0.62
+        },
+        {
+          "text": "in",
+          "start": 0.63,
+          "end": 0.752
+        },
+        {
+          "text": "town",
+          "start": 0.762,
+          "end": 1.098
+        },
+        {
+          "text": "had",
+          "start": 1.108,
+          "end": 1.23
+        },
+        {
+          "text": "a",
+          "start": 1.23,
+          "end": 1.25
+        },
+        {
+          "text": "shadow",
+          "start": 1.26,
+          "end": 1.677
+        },
+        {
+          "text": "on",
+          "start": 1.687,
+          "end": 1.768
+        },
+        {
+          "text": "the",
+          "start": 1.778,
+          "end": 1.85
+        },
+        {
+          "text": "wall.",
+          "start": 1.85,
+          "end": 2.185
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.328,
+        "summary": [
+          "speak:'Every person in town had a shadow on the wall.' rate=+23% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-17": {
+      "audio": "audio/story-shadow-lie/s5-17.mp3",
+      "voice": "My shadow ran back across the wall to me.",
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.06,
+          "end": 0.19
+        },
+        {
+          "text": "shadow",
+          "start": 0.2,
+          "end": 0.63
+        },
+        {
+          "text": "ran",
+          "start": 0.64,
+          "end": 0.79
+        },
+        {
+          "text": "back",
+          "start": 0.8,
+          "end": 1.03
+        },
+        {
+          "text": "across",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "the",
+          "start": 1.33,
+          "end": 1.4
+        },
+        {
+          "text": "wall",
+          "start": 1.41,
+          "end": 1.57
+        },
+        {
+          "text": "to",
+          "start": 1.58,
+          "end": 1.68
         },
         {
           "text": "me.",
-          "start": 1.839,
-          "end": 2.029
+          "start": 1.69,
+          "end": 1.91
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.04,
+        "summary": [
+          "speak:'My shadow ran back across the wall to me.' rate=+25% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-14": {
+      "audio": "audio/story-shadow-lie/s5-14.mp3",
+      "voice": "Mr. Shade said, 'A shadow never leaves.'",
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.037,
+          "end": 0.394
+        },
+        {
+          "text": "Shade",
+          "start": 0.689,
+          "end": 0.918
+        },
+        {
+          "text": "said,",
+          "start": 0.918,
+          "end": 1.171
+        },
+        {
+          "text": "A",
+          "start": 1.514,
+          "end": 1.538
+        },
+        {
+          "text": "shadow",
+          "start": 1.547,
+          "end": 1.939
+        },
+        {
+          "text": "never",
+          "start": 2.037,
+          "end": 2.266
+        },
+        {
+          "text": "leaves",
+          "start": 2.274,
+          "end": 2.666
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.808,
+        "summary": [
+          "speak:'Mr.' rate=+54% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"Shade said, 'A shadow never leaves.'\" rate=+53% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-13": {
+      "audio": "audio/story-shadow-lie/s5-13.mp3",
+      "voice": "Mine was gone. A small shadow waved at me.",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mine",
+          "start": 0.05,
+          "end": 0.27
+        },
+        {
+          "text": "was",
+          "start": 0.28,
+          "end": 0.4
+        },
+        {
+          "text": "gone.",
+          "start": 0.41,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.094,
+          "end": 1.156
+        },
+        {
+          "text": "small",
+          "start": 1.156,
+          "end": 1.507
+        },
+        {
+          "text": "shadow",
+          "start": 1.518,
+          "end": 1.9
+        },
+        {
+          "text": "waved",
+          "start": 1.91,
+          "end": 2.179
+        },
+        {
+          "text": "at",
+          "start": 2.189,
+          "end": 2.251
+        },
+        {
+          "text": "me.",
+          "start": 2.261,
+          "end": 2.478
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'Mine was gone.' rate=+25% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'A small shadow waved at me.' rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-15": {
+      "audio": "audio/story-shadow-lie/s5-15.mp3",
+      "voice": "'Tell one truth you never told,' he said.",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tell",
+          "start": 0.07,
+          "end": 0.188
+        },
+        {
+          "text": "one",
+          "start": 0.237,
+          "end": 0.415
+        },
+        {
+          "text": "truth",
+          "start": 0.415,
+          "end": 0.69
+        },
+        {
+          "text": "you",
+          "start": 0.7,
+          "end": 0.779
+        },
+        {
+          "text": "never",
+          "start": 0.789,
+          "end": 1.005
+        },
+        {
+          "text": "told,",
+          "start": 1.015,
+          "end": 1.379
+        },
+        {
+          "text": "he",
+          "start": 1.65,
+          "end": 1.65
+        },
+        {
+          "text": "said.",
+          "start": 1.692,
+          "end": 2.073
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:\"'Tell one truth you never told,\" rate=+27% pitch=+3Hz vol=+0% gap=0.07",
+          "speak:\"' he said.\" rate=+18% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-19": {
+      "audio": "audio/story-shadow-lie/s5-19.mp3",
+      "voice": "Leo had no shadow on the wall at all.",
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.062,
+          "end": 0.32
+        },
+        {
+          "text": "had",
+          "start": 0.331,
+          "end": 0.537
+        },
+        {
+          "text": "no",
+          "start": 0.547,
+          "end": 0.764
+        },
+        {
+          "text": "shadow",
+          "start": 0.775,
+          "end": 1.188
+        },
+        {
+          "text": "on",
+          "start": 1.198,
+          "end": 1.281
+        },
+        {
+          "text": "the",
+          "start": 1.291,
+          "end": 1.343
+        },
+        {
+          "text": "wall",
+          "start": 1.353,
+          "end": 1.539
+        },
+        {
+          "text": "at",
+          "start": 1.55,
+          "end": 1.601
+        },
+        {
+          "text": "all.",
+          "start": 1.612,
+          "end": 1.89
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.016,
+        "summary": [
+          "speak:'Leo had no shadow on the wall at all.' rate=+21% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-18": {
+      "audio": "audio/story-shadow-lie/s5-18.mp3",
+      "voice": "Then Sam's shadow stopped waving. It pointed at Leo.",
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.052,
+          "end": 0.267
+        },
+        {
+          "text": "Sam's",
+          "start": 0.276,
+          "end": 0.534
+        },
+        {
+          "text": "shadow",
+          "start": 0.543,
+          "end": 0.879
+        },
+        {
+          "text": "stopped",
+          "start": 0.888,
+          "end": 1.138
+        },
+        {
+          "text": "waving.",
+          "start": 1.147,
+          "end": 1.457
+        },
+        {
+          "text": "It",
+          "start": 1.768,
+          "end": 1.85
+        },
+        {
+          "text": "pointed",
+          "start": 1.85,
+          "end": 2.142
+        },
+        {
+          "text": "at",
+          "start": 2.151,
+          "end": 2.224
+        },
+        {
+          "text": "Leo.",
+          "start": 2.233,
+          "end": 2.571
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.712,
+        "summary": [
+          "speak:\"Then Sam's shadow stopped waving.\" rate=+45% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'It pointed at Leo.' rate=+37% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-16": {
+      "audio": "audio/story-shadow-lie/s5-16.mp3",
+      "voice": "I took a breath. 'I broke it. Not Sam.'",
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.064,
+          "end": 0.145
+        },
+        {
+          "text": "took",
+          "start": 0.155,
+          "end": 0.318
+        },
+        {
+          "text": "a",
+          "start": 0.328,
+          "end": 0.379
+        },
+        {
+          "text": "breath.",
+          "start": 0.379,
+          "end": 0.745
+        },
+        {
+          "text": "I",
+          "start": 1.074,
+          "end": 1.095
+        },
+        {
+          "text": "broke",
+          "start": 1.137,
+          "end": 1.444
+        },
+        {
+          "text": "it.",
+          "start": 1.444,
+          "end": 1.646
+        },
+        {
+          "text": "Not",
+          "start": 1.989,
+          "end": 2.223
+        },
+        {
+          "text": "Sam",
+          "start": 2.223,
+          "end": 2.66
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.784,
+        "summary": [
+          "speak:'I took a breath.' rate=+23% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'I broke it.\" rate=+18% pitch=+4Hz vol=+0% gap=0.16",
+          "speak:\"Not Sam.'\" rate=+23% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-20": {
+      "audio": "audio/story-shadow-lie/s5-20.mp3",
+      "voice": "He smiled. 'The real Leo left last year.'",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.062,
+          "end": 0.127
+        },
+        {
+          "text": "smiled.",
+          "start": 0.127,
+          "end": 0.644
+        },
+        {
+          "text": "The",
+          "start": 0.962,
+          "end": 0.972
+        },
+        {
+          "text": "real",
+          "start": 0.972,
+          "end": 1.306
+        },
+        {
+          "text": "Leo",
+          "start": 1.316,
+          "end": 1.649
+        },
+        {
+          "text": "left",
+          "start": 1.733,
+          "end": 1.972
+        },
+        {
+          "text": "last",
+          "start": 1.983,
+          "end": 2.253
+        },
+        {
+          "text": "year",
+          "start": 2.264,
+          "end": 2.493
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'He smiled.' rate=+16% pitch=-1Hz vol=+0% gap=0.11",
+          "speak:\"'The real Leo left last year.'\" rate=+20% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s5-21": {
+      "audio": "audio/story-shadow-lie/s5-21.mp3",
+      "voice": "Comment PART 2 if you want the rest.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "PART",
+          "start": 0.746,
+          "end": 1.166
+        },
+        {
+          "text": "2",
+          "start": 1.393,
+          "end": 1.549
+        },
+        {
+          "text": "if",
+          "start": 1.56,
+          "end": 1.643
+        },
+        {
+          "text": "you",
+          "start": 1.653,
+          "end": 1.726
+        },
+        {
+          "text": "want",
+          "start": 1.737,
+          "end": 1.872
+        },
+        {
+          "text": "the",
+          "start": 1.872,
+          "end": 1.924
+        },
+        {
+          "text": "rest.",
+          "start": 1.924,
+          "end": 2.341
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.472,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+20% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

@@ -2,6 +2,14 @@
 
 Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheets, one per TikTok slot on **2026-12-24** (08:00, 11:00, 14:00, 17:00, 20:00 ET). Old releases are not touched. Nothing is posted or scheduled automatically.
 
+## Settings (rebuilt 2026-12-24 with the batch-2026-12-23-v2 settings)
+
+- Storytime voice (`en-US-AvaMultilingualNeural`, base `+24%`), SFX under the voice, no music bed.
+- 21-shot fast rig: 4.4 s hook (camera cuts at 0 / 1.5 / 3.0 s), 19 body shots of 3.0 s (cut at 1.5 s), 3.6 s end lockup (cuts at 1.5 / 2.95 s) = 1950 frames = 65.00 s.
+- Night-shaded opening and dark set shade (`fx.dark`) on every shot; new look `rose` for Rose in `story-train-voice`.
+- 5 hashtags per story, always #inthistown and #storytime; comment prompt "Comment PART 2 if you want the rest."
+- Build: `scripts/build_1224.py`, fit table `scripts/rates_1224.json`, gate `scripts/check-1224.mjs`.
+
 ## What changed from the last review
 
 - **Built on yesterday's winner:** every story is a plain spoken town rule (8 words or fewer, first word at 0.05 s) plus one personal choice inside one place, like `story-elevator-remembers` (1,285 views / 60 likes / 2 saves).
@@ -15,11 +23,11 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 
 | Slot (ET) | Story | Rule | Hashtags | Caption line |
 | --- | --- | --- | --- | --- |
-| 08:00 ET | In This Town, the 9:15 Train Takes Your Voice | In this town, the 9:15 takes your voice. | #inthistown #trainstory #voicestory #storytime #part1 #scarystories #twistending #nighttrain | The 9:15 takes one voice every night. Would you trade yours? PART 1. Made-up story. Comment PART 2 if you want the rest. |
-| 11:00 ET | In This Town, the Well Keeps One Name | In this town, the well keeps one name. | #inthistown #wellstory #wishingwell #storytime #part1 #familytwist #scarystories #twistending | The well keeps one name every year. Whose name would you give it? PART 1. Made-up story. Comment PART 2 if you want the rest. |
-| 14:00 ET | In This Town, Mirrors Swap Faces at Nine | In this town, mirrors swap faces at nine. | #inthistown #mirrorstory #facestory #storytime #part1 #scarystories #twistending #mirrorhall | At nine every night two faces swap. Whose face would you give back? PART 1. Made-up story. Comment PART 2 if you want the rest. |
-| 17:00 ET | In This Town, Old Toys Keep One Secret | In this town, old toys keep one secret. | #inthistown #toystory #atticstory #storytime #part1 #scarystories #twistending #familysecret | Every old toy keeps one secret. Would you ask your old teddy? PART 1. Made-up story. Comment PART 2 if you want the rest. |
-| 20:00 ET | In This Town, Shadows Pay for Every Lie | In this town, every lie shrinks your shadow. | #inthistown #shadowstory #liarstory #storytime #part1 #scarystories #twistending #schoolsecret | Every lie shrinks your shadow. Would you tell the truth to get it back? PART 1. Made-up story. Comment PART 2 if you want the rest. |
+| 08:00 ET | In This Town, the 9:15 Train Takes Your Voice | In this town, the 9:15 takes your voice. | #inthistown #storytime #voicestory #scarystories #twistending | The 9:15 takes one voice every night. Would you trade yours? PART 1. Made-up story. Comment PART 2 if you want the rest. |
+| 11:00 ET | In This Town, the Well Keeps One Name | In this town, the well keeps one name. | #inthistown #storytime #wellstory #familytwist #twistending | The well keeps one name every year. Whose name would you give it? PART 1. Made-up story. Comment PART 2 if you want the rest. |
+| 14:00 ET | In This Town, Mirrors Swap Faces at Nine | In this town, mirrors swap faces at nine. | #inthistown #storytime #mirrorstory #scarystories #twistending | At nine every night two faces swap. Whose face would you give back? PART 1. Made-up story. Comment PART 2 if you want the rest. |
+| 17:00 ET | In This Town, Old Toys Keep One Secret | In this town, old toys keep one secret. | #inthistown #storytime #toystory #scarystories #twistending | Every old toy keeps one secret. Would you ask your old teddy? PART 1. Made-up story. Comment PART 2 if you want the rest. |
+| 20:00 ET | In This Town, Shadows Pay for Every Lie | In this town, every lie shrinks your shadow. | #inthistown #storytime #shadowstory #scarystories #twistending | Every lie shrinks your shadow. Would you tell the truth to get it back? PART 1. Made-up story. Comment PART 2 if you want the rest. |
 
 ## Files in the release
 
@@ -44,7 +52,7 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 - **Chosen hook (scene 1):** "In this town, the 9:15 takes your voice." — score **7.4/10**, 8 words
 - **Named people:** Rose, Leo, Mr. Bell · **Set:** `trainPlatform` (one place) · **Number in first 3 s:** 9:15
 - **Caption line:** The 9:15 takes one voice every night. Would you trade yours? PART 1. Made-up story. Comment PART 2 if you want the rest.
-- **Hashtags (8):** #inthistown #trainstory #voicestory #storytime #part1 #scarystories #twistending #nighttrain
+- **Hashtags (5):** #inthistown #storytime #voicestory #scarystories #twistending
 - **Runtime:** 65.00 s · 21 shots · 156 words · zero tight face close-ups · 2+ people in 20/20 body shots
 - **Shot summary:** 21 shots on the night platform of the 9:15: Rose comes home silent, Mr. Bell rings his bell three times, Rose's voice glows in his lantern, the hero offers her own voice, and Leo opens his mouth to let a train whistle out.
 - **Twist (last 10 s, shots 19–20):** "Mr. Bell smiles. 'Leo gave his last week.'" / "Leo opens his mouth. A train whistle comes out."
@@ -57,7 +65,7 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 - **Chosen hook (scene 1):** "In this town, the well keeps one name." — score **7.1/10**, 8 words
 - **Named people:** Toby, Mum, Nana Ruth, Mr. Pick · **Set:** `wellSquare` (one place) · **Number in first 3 s:** one
 - **Caption line:** The well keeps one name every year. Whose name would you give it? PART 1. Made-up story. Comment PART 2 if you want the rest.
-- **Hashtags (8):** #inthistown #wellstory #wishingwell #storytime #part1 #familytwist #scarystories #twistending
+- **Hashtags (5):** #inthistown #storytime #wellstory #familytwist #twistending
 - **Runtime:** 65.00 s · 21 shots · 162 words · zero tight face close-ups · 2+ people in 20/20 body shots
 - **Shot summary:** 21 shots in the moonlit town square: Toby wishes for Mum to get better, Mum forgets his name, Toby writes his sister's name on a paper coin, and Mr. Pick opens a book that says Toby is not her brother.
 - **Twist (last 10 s, shots 19–20):** "Mr. Pick opened his book. 'Toby is not your brother.'" / "The boy in our photo had no face."
@@ -70,7 +78,7 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 - **Chosen hook (scene 1):** "In this town, mirrors swap faces at nine." — score **8.2/10**, 8 words
 - **Named people:** June, Mum, Mr. Glass · **Set:** `mirrorHall` (one place) · **Number in first 3 s:** one
 - **Caption line:** At nine every night two faces swap. Whose face would you give back? PART 1. Made-up story. Comment PART 2 if you want the rest.
-- **Hashtags (8):** #inthistown #mirrorstory #facestory #storytime #part1 #scarystories #twistending #mirrorhall
+- **Hashtags (5):** #inthistown #storytime #mirrorstory #scarystories #twistending
 - **Runtime:** 65.00 s · 21 shots · 167 words · zero tight face close-ups · 2+ people in 20/20 body shots
 - **Shot summary:** 21 shots in the dark Mirror Hall: Mum covers every mirror, June comes back with a stranger's face, Mr. Glass offers a hand mirror, Mum ends up with June's face, and the reflection shows the real June trapped in the glass.
 - **Twist (last 10 s, shots 19–20):** "Mr. Glass smiled. 'You are not the sister.'" / "The mirror showed the real June trapped inside."
@@ -83,7 +91,7 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 - **Chosen hook (scene 1):** "In this town, old toys keep one secret." — score **8.8/10**, 8 words
 - **Named people:** Mia, Captain, Grandpa Eli, Nana Ruth · **Set:** `attic` (one place) · **Number in first 3 s:** one
 - **Caption line:** Every old toy keeps one secret. Would you ask your old teddy? PART 1. Made-up story. Comment PART 2 if you want the rest.
-- **Hashtags (8):** #inthistown #toystory #atticstory #storytime #part1 #scarystories #twistending #familysecret
+- **Hashtags (5):** #inthistown #storytime #toystory #scarystories #twistending
 - **Runtime:** 65.00 s · 21 shots · 168 words · zero tight face close-ups · 2+ people in 20/20 body shots
 - **Shot summary:** 21 shots in the dusty attic: Mia asks old teddy Captain where Mum went, Captain says she is in the toy chest, Nana Ruth opens it with a gold key, and the last secret is that Grandpa Eli is a toy too.
 - **Twist (last 10 s, shots 19–20):** "He pointed at the chest. 'In there. Still smiling.'" / "Three knocks came from inside the locked chest."
@@ -96,7 +104,7 @@ Release **`batch-2026-12-24`** on `Tyty97299/techin60`: 5 MP4s + 5 contact sheet
 - **Chosen hook (scene 1):** "In this town, every lie shrinks your shadow." — score **8.6/10**, 8 words
 - **Named people:** Sam, Mum, Mrs. Cole, Leo, Mr. Shade · **Set:** `shadowHall` (one place) · **Number in first 3 s:** one
 - **Caption line:** Every lie shrinks your shadow. Would you tell the truth to get it back? PART 1. Made-up story. Comment PART 2 if you want the rest.
-- **Hashtags (8):** #inthistown #shadowstory #liarstory #storytime #part1 #scarystories #twistending #schoolsecret
+- **Hashtags (5):** #inthistown #storytime #shadowstory #scarystories #twistending
 - **Runtime:** 65.00 s · 21 shots · 165 words · zero tight face close-ups · 2+ people in 20/20 body shots
 - **Shot summary:** 21 shots in the violet Shadow Hall: Sam loses a hand off his shadow for one lie, the hero's shadow runs off the school wall, Mr. Shade asks for one truth, the shadow returns and points at Leo, who has no shadow at all.
 - **Twist (last 10 s, shots 19–20):** "Leo had no shadow on the wall at all." / "He smiled. 'The real Leo left last year.'"

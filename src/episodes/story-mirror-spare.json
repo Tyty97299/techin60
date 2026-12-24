@@ -14,8 +14,8 @@
   ],
   "accent": "#FFC44D",
   "accent2": "#8FB4FF",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
   "voiceStart": 0.05,
   "voiceTail": 0.08,
   "captionStyle": "viral",
@@ -23,13 +23,10 @@
   "captionLine": "At nine every night two faces swap. Whose face would you give back? PART 1. Made-up story. Comment PART 2 if you want the rest.",
   "hashtags": [
     "#inthistown",
-    "#mirrorstory",
-    "#facestory",
     "#storytime",
-    "#part1",
+    "#mirrorstory",
     "#scarystories",
-    "#twistending",
-    "#mirrorhall"
+    "#twistending"
   ],
   "altHooks": [
     "In this town, mirrors swap faces at nine.",
@@ -94,9 +91,9 @@
           0.4
         ],
         "fov": 54,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 4.4,
       "cast": [
         {
           "look": "elder",
@@ -146,7 +143,8 @@
       },
       "fx": {
         "fog": 0.42,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.28
       },
       "sfx": [
         {
@@ -160,6 +158,31 @@
       "hook": {
         "big": "IN THIS TOWN...",
         "small": "IN THIS TOWN, MIRRORS SWAP FACES AT NINE."
+      },
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.65,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.65,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
       }
     },
     {
@@ -218,9 +241,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -254,7 +277,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -273,7 +297,8 @@
           "color": "#FFE14D"
         }
       ],
-      "shot": "Two-shot push-in: the hero points at a small clock reading 9:09 while June and Mum stand close."
+      "shot": "Two-shot push-in: the hero points at a small clock reading 9:09 while June and Mum stand close.",
+      "voiceRate": "+63%"
     },
     {
       "id": "s3-03",
@@ -331,9 +356,9 @@
           0.4
         ],
         "fov": 48,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -378,7 +403,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -445,9 +471,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -482,7 +508,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -549,9 +576,9 @@
           0.4
         ],
         "fov": 54,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -590,7 +617,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -657,9 +685,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -694,7 +722,8 @@
       "fx": {
         "fog": 0.4,
         "particles": "sparks",
-        "flashAt": 0.35
+        "flashAt": 0.35,
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -708,7 +737,8 @@
           "volume": 0.2
         }
       ],
-      "shot": "Low angle as a flash lights up the hall: June screams in front of the uncovered mirror while the hero and Mia rush in."
+      "shot": "Low angle as a flash lights up the hall: June screams in front of the uncovered mirror while the hero and Mia rush in.",
+      "voiceRate": "+50%"
     },
     {
       "id": "s3-07",
@@ -768,9 +798,9 @@
         "fov": 48,
         "fovFrom": 56,
         "fovTo": 46,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -805,7 +835,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -883,9 +914,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -920,7 +951,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -987,9 +1019,9 @@
           0.4
         ],
         "fov": 48,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1023,7 +1055,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1090,9 +1123,9 @@
           1
         ],
         "fov": 46,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1130,7 +1163,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "sparks"
+        "particles": "sparks",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1197,9 +1231,9 @@
           0.4
         ],
         "fov": 52,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1235,7 +1269,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "sparks"
+        "particles": "sparks",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1302,9 +1337,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -1338,7 +1373,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1405,9 +1441,9 @@
           0.4
         ],
         "fov": 48,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -1443,7 +1479,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1521,9 +1558,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "hero",
@@ -1557,7 +1594,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1626,9 +1664,9 @@
         "fov": 48,
         "fovFrom": 56,
         "fovTo": 46,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1661,7 +1699,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1670,7 +1709,8 @@
           "volume": 0.18
         }
       ],
-      "shot": "Two-shot: Mr. Glass shrugs with a sly smile; the hero and June turn toward him."
+      "shot": "Two-shot: Mr. Glass shrugs with a sly smile; the hero and June turn toward him.",
+      "voiceRate": "+44%"
     },
     {
       "id": "s3-16",
@@ -1728,9 +1768,9 @@
           0.4
         ],
         "fov": 54,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1774,7 +1814,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "sparks"
+        "particles": "sparks",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1843,9 +1884,9 @@
         "fov": 48,
         "fovFrom": 56,
         "fovTo": 46,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1890,7 +1931,8 @@
       },
       "fx": {
         "fog": 0.4,
-        "particles": "dust"
+        "particles": "dust",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -1957,9 +1999,9 @@
           1
         ],
         "fov": 46,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -1995,7 +2037,8 @@
       },
       "fx": {
         "fog": 0.48,
-        "particles": "embers"
+        "particles": "embers",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -2069,9 +2112,9 @@
         "fov": 50,
         "fovFrom": 56,
         "fovTo": 48,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -2106,7 +2149,8 @@
       },
       "fx": {
         "fog": 0.48,
-        "particles": "embers"
+        "particles": "embers",
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -2116,7 +2160,8 @@
         }
       ],
       "shot": "Low angle on Mr. Glass smiling with his hands out; the hero and June freeze in shock.",
-      "twist": true
+      "twist": true,
+      "voiceRate": "+35%"
     },
     {
       "id": "s3-20",
@@ -2174,9 +2219,9 @@
           0.4
         ],
         "fov": 50,
-        "at": 1.5333
+        "at": 1.5
       },
-      "seconds": 3.0667,
+      "seconds": 3.0,
       "cast": [
         {
           "look": "elder",
@@ -2233,7 +2278,8 @@
         "fog": 0.52,
         "particles": "embers",
         "shake": 0.5,
-        "flashAt": 0.4
+        "flashAt": 0.4,
+        "dark": 0.24
       },
       "sfx": [
         {
@@ -2337,9 +2383,9 @@
           0.6000000000000001
         ],
         "fov": 48,
-        "at": 3
+        "at": 2.95
       },
-      "seconds": 3.6667,
+      "seconds": 3.6,
       "cast": [
         {
           "look": "elder",
@@ -2387,7 +2433,8 @@
       ],
       "fx": {
         "fog": 0.5,
-        "particles": "embers"
+        "particles": "embers",
+        "dark": 0.24
       },
       "end": {
         "label": "PART 1",
@@ -2407,7 +2454,8 @@
           "name": "whoosh",
           "volume": 0.14
         }
-      ]
+      ],
+      "wideSet": true
     }
   ],
   "altHookScores": [
@@ -2446,5 +2494,8 @@
     }
   ],
   "chosenHookIndex": 0,
-  "hookScore": 8.2
+  "hookScore": 8.2,
+  "voiceStyle": "storytime",
+  "trickShot": "",
+  "styleCheck": "Style check: rule on screen from 0.05 s; 21 shots; camera moves with a cut every 1.5 s; zero tight face close-ups; storytime voice + SFX, no music; CTA PART 2."
 }

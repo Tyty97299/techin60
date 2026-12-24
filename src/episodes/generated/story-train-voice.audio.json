@@ -1,990 +1,1184 @@
 {
   "slug": "story-train-voice",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
   "scenes": {
     "s1-06": {
       "audio": "audio/story-train-voice/s1-06.mp3",
       "voice": "The conductor rings his bell three times.",
-      "duration": 2.352,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.082,
-          "end": 0.118
-        },
-        {
-          "text": "conductor",
-          "start": 0.127,
-          "end": 0.471
-        },
-        {
-          "text": "rings",
-          "start": 0.471,
-          "end": 0.707
-        },
-        {
-          "text": "his",
-          "start": 0.707,
-          "end": 0.824
-        },
-        {
-          "text": "bell",
-          "start": 0.833,
-          "end": 1.123
-        },
-        {
-          "text": "three",
-          "start": 1.241,
-          "end": 1.531
-        },
-        {
-          "text": "times.",
-          "start": 1.531,
-          "end": 2.065
-        }
-      ]
-    },
-    "s1-08": {
-      "audio": "audio/story-train-voice/s1-08.mp3",
-      "voice": "He points at Rose's voice in his lantern.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "He",
-          "start": 0.082,
-          "end": 0.118
-        },
-        {
-          "text": "points",
-          "start": 0.118,
-          "end": 0.335
-        },
-        {
-          "text": "at",
-          "start": 0.335,
-          "end": 0.444
-        },
-        {
-          "text": "Rose's",
-          "start": 0.444,
-          "end": 0.761
-        },
-        {
-          "text": "voice",
-          "start": 0.761,
-          "end": 1.123
-        },
-        {
-          "text": "in",
-          "start": 1.132,
-          "end": 1.178
-        },
-        {
-          "text": "his",
-          "start": 1.187,
-          "end": 1.259
-        },
-        {
-          "text": "lantern.",
-          "start": 1.259,
-          "end": 1.558
-        }
-      ]
-    },
-    "s1-07": {
-      "audio": "audio/story-train-voice/s1-07.mp3",
-      "voice": "'One voice off. One voice free,' Mr. Bell says.",
-      "duration": 2.928,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.118,
-          "end": 0.172
-        },
-        {
-          "text": "voice",
-          "start": 0.208,
-          "end": 0.426
-        },
-        {
-          "text": "off",
-          "start": 0.426,
-          "end": 0.661
-        },
-        {
-          "text": "One",
-          "start": 0.951,
-          "end": 1.141
-        },
-        {
-          "text": "voice",
-          "start": 1.141,
-          "end": 1.377
-        },
-        {
-          "text": "free",
-          "start": 1.377,
-          "end": 1.685
-        },
-        {
-          "text": "Mr.",
-          "start": 1.911,
-          "end": 2.092
-        },
-        {
-          "text": "Bell",
-          "start": 2.092,
-          "end": 2.246
-        },
-        {
-          "text": "says.",
-          "start": 2.246,
-          "end": 2.636
-        }
-      ]
-    },
-    "s1-02": {
-      "audio": "audio/story-train-voice/s1-02.mp3",
-      "voice": "Last winter, my sister Rose lost hers.",
-      "duration": 2.352,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Last",
-          "start": 0.072,
-          "end": 0.317
-        },
-        {
-          "text": "winter,",
-          "start": 0.317,
-          "end": 0.67
-        },
-        {
-          "text": "my",
-          "start": 0.861,
-          "end": 0.951
-        },
-        {
-          "text": "sister",
-          "start": 0.951,
-          "end": 1.232
-        },
-        {
-          "text": "Rose",
-          "start": 1.232,
-          "end": 1.449
-        },
-        {
-          "text": "lost",
-          "start": 1.458,
-          "end": 1.73
-        },
-        {
-          "text": "hers.",
-          "start": 1.739,
-          "end": 2.065
-        }
-      ]
-    },
-    "s1-05": {
-      "audio": "audio/story-train-voice/s1-05.mp3",
-      "voice": "Every night, the 9:15 opens its doors.",
-      "duration": 2.448,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Every",
-          "start": 0.063,
-          "end": 0.208
-        },
-        {
-          "text": "night,",
-          "start": 0.208,
-          "end": 0.498
-        },
-        {
-          "text": "the",
-          "start": 0.77,
-          "end": 0.824
-        },
-        {
-          "text": "9:15",
-          "start": 0.824,
-          "end": 1.449
-        },
-        {
-          "text": "opens",
-          "start": 1.449,
-          "end": 1.676
-        },
-        {
-          "text": "its",
-          "start": 1.676,
-          "end": 1.766
-        },
-        {
-          "text": "doors.",
-          "start": 1.775,
-          "end": 2.165
-        }
-      ]
-    },
-    "s1-03": {
-      "audio": "audio/story-train-voice/s1-03.mp3",
-      "voice": "She came home silent. She smiled. Nothing came out.",
-      "duration": 2.784,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.072,
-          "end": 0.181
-        },
-        {
-          "text": "came",
-          "start": 0.181,
-          "end": 0.335
-        },
-        {
-          "text": "home",
-          "start": 0.335,
-          "end": 0.498
-        },
-        {
-          "text": "silent.",
-          "start": 0.498,
-          "end": 0.879
-        },
-        {
-          "text": "She",
-          "start": 1.168,
-          "end": 1.277
-        },
-        {
-          "text": "smiled.",
-          "start": 1.277,
-          "end": 1.667
-        },
-        {
-          "text": "Nothing",
-          "start": 1.957,
-          "end": 2.11
-        },
-        {
-          "text": "came",
-          "start": 2.111,
-          "end": 2.274
-        },
-        {
-          "text": "out.",
-          "start": 2.274,
-          "end": 2.491
-        }
-      ]
-    },
-    "s1-04": {
-      "audio": "audio/story-train-voice/s1-04.mp3",
-      "voice": "Now Rose writes on her notebook: 'Nine fifteen.'",
-      "duration": 2.376,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Now",
-          "start": 0.063,
-          "end": 0.199
-        },
-        {
-          "text": "Rose",
-          "start": 0.208,
-          "end": 0.426
-        },
-        {
-          "text": "writes",
-          "start": 0.426,
-          "end": 0.661
-        },
-        {
-          "text": "on",
-          "start": 0.661,
-          "end": 0.725
-        },
-        {
-          "text": "her",
-          "start": 0.725,
-          "end": 0.779
-        },
-        {
-          "text": "notebook:",
-          "start": 0.779,
-          "end": 1.196
-        },
-        {
-          "text": "Nine",
-          "start": 1.467,
-          "end": 1.676
-        },
-        {
-          "text": "fifteen",
-          "start": 1.676,
-          "end": 2.101
-        }
-      ]
-    },
-    "s1-01": {
-      "audio": "audio/story-train-voice/s1-01.mp3",
-      "voice": "In this town, the 9:15 takes your voice.",
-      "duration": 2.472,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "In",
-          "start": 0.063,
-          "end": 0.145
-        },
-        {
-          "text": "this",
-          "start": 0.145,
-          "end": 0.263
-        },
-        {
-          "text": "town,",
-          "start": 0.263,
-          "end": 0.58
-        },
-        {
-          "text": "the",
-          "start": 0.752,
-          "end": 0.815
-        },
-        {
-          "text": "9:15",
-          "start": 0.815,
-          "end": 1.549
-        },
-        {
-          "text": "takes",
-          "start": 1.549,
-          "end": 1.73
-        },
-        {
-          "text": "your",
-          "start": 1.73,
-          "end": 1.784
-        },
-        {
-          "text": "voice.",
-          "start": 1.784,
-          "end": 2.201
-        }
-      ]
-    },
-    "s1-11": {
-      "audio": "audio/story-train-voice/s1-11.mp3",
-      "voice": "'Choose one voice to trade,' Mr. Bell smiles.",
-      "duration": 2.472,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Choose",
-          "start": 0.127,
-          "end": 0.217
-        },
-        {
-          "text": "one",
-          "start": 0.263,
-          "end": 0.462
-        },
-        {
-          "text": "voice",
-          "start": 0.471,
-          "end": 0.743
-        },
-        {
-          "text": "to",
-          "start": 0.752,
-          "end": 0.806
-        },
-        {
-          "text": "trade",
-          "start": 0.806,
-          "end": 1.114
-        },
-        {
-          "text": "Mr.",
-          "start": 1.313,
-          "end": 1.504
-        },
-        {
-          "text": "Bell",
-          "start": 1.513,
-          "end": 1.694
-        },
-        {
-          "text": "smiles.",
-          "start": 1.694,
-          "end": 2.201
-        }
-      ]
-    },
-    "s1-15": {
-      "audio": "audio/story-train-voice/s1-15.mp3",
-      "voice": "One voice inside shouts: 'Next stop, Rose!'",
-      "duration": 2.4,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.072,
-          "end": 0.199
-        },
-        {
-          "text": "voice",
-          "start": 0.199,
-          "end": 0.435
-        },
-        {
-          "text": "inside",
-          "start": 0.435,
-          "end": 0.761
-        },
-        {
-          "text": "shouts:",
-          "start": 0.761,
-          "end": 1.15
-        },
-        {
-          "text": "Next",
-          "start": 1.35,
-          "end": 1.486
-        },
-        {
-          "text": "stop,",
-          "start": 1.486,
-          "end": 1.703
-        },
-        {
-          "text": "Rose",
-          "start": 1.721,
-          "end": 2.12
-        }
-      ]
-    },
-    "s1-09": {
-      "audio": "audio/story-train-voice/s1-09.mp3",
-      "voice": "It calls my name. It sounds like Rose.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "It",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "calls",
-          "start": 0.118,
-          "end": 0.29
-        },
-        {
-          "text": "my",
-          "start": 0.29,
-          "end": 0.353
-        },
-        {
-          "text": "name.",
-          "start": 0.362,
-          "end": 0.58
-        },
-        {
-          "text": "It",
-          "start": 0.87,
-          "end": 0.915
-        },
-        {
-          "text": "sounds",
-          "start": 0.915,
-          "end": 1.078
-        },
-        {
-          "text": "like",
-          "start": 1.078,
-          "end": 1.178
-        },
-        {
-          "text": "Rose.",
-          "start": 1.178,
-          "end": 1.576
-        }
-      ]
-    },
-    "s1-13": {
-      "audio": "audio/story-train-voice/s1-13.mp3",
-      "voice": "I touch the lantern. It burns warm.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "touch",
-          "start": 0.127,
-          "end": 0.353
-        },
-        {
-          "text": "the",
-          "start": 0.353,
-          "end": 0.417
-        },
-        {
-          "text": "lantern.",
-          "start": 0.426,
-          "end": 0.716
-        },
-        {
-          "text": "It",
-          "start": 1.005,
-          "end": 1.078
-        },
-        {
-          "text": "burns",
-          "start": 1.078,
-          "end": 1.277
-        },
-        {
-          "text": "warm.",
-          "start": 1.277,
-          "end": 1.585
-        }
-      ]
-    },
-    "s1-16": {
-      "audio": "audio/story-train-voice/s1-16.mp3",
-      "voice": "I grab a ticket. 'Take mine instead.'",
-      "duration": 1.752,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.127
-        },
-        {
-          "text": "grab",
-          "start": 0.127,
-          "end": 0.29
-        },
-        {
-          "text": "a",
-          "start": 0.29,
-          "end": 0.317
-        },
-        {
-          "text": "ticket.",
-          "start": 0.317,
-          "end": 0.58
-        },
-        {
-          "text": "Take",
-          "start": 0.924,
-          "end": 0.942
-        },
-        {
-          "text": "mine",
-          "start": 0.987,
-          "end": 1.159
-        },
-        {
-          "text": "instead",
-          "start": 1.159,
-          "end": 1.558
-        }
-      ]
-    },
-    "s1-21": {
-      "audio": "audio/story-train-voice/s1-21.mp3",
-      "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Comment",
-          "start": 0.072,
-          "end": 0.281
-        },
-        {
-          "text": "PART 2",
-          "start": 0.281,
-          "end": 0.697
-        },
-        {
-          "text": "if",
-          "start": 0.788,
-          "end": 0.86
-        },
-        {
-          "text": "you",
-          "start": 0.861,
-          "end": 0.915
-        },
-        {
-          "text": "want",
-          "start": 0.915,
-          "end": 1.005
-        },
-        {
-          "text": "the",
-          "start": 1.005,
-          "end": 1.042
-        },
-        {
-          "text": "rest.",
-          "start": 1.042,
-          "end": 1.395
-        }
-      ]
-    },
-    "s1-19": {
-      "audio": "audio/story-train-voice/s1-19.mp3",
-      "voice": "Mr. Bell smiles. 'Leo gave his last week.'",
-      "duration": 2.664,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mr.",
-          "start": 0.063,
-          "end": 0.245
-        },
-        {
-          "text": "Bell",
-          "start": 0.245,
-          "end": 0.417
-        },
-        {
-          "text": "smiles.",
-          "start": 0.426,
-          "end": 0.915
-        },
-        {
-          "text": "Leo",
-          "start": 1.241,
-          "end": 1.422
-        },
-        {
-          "text": "gave",
-          "start": 1.567,
-          "end": 1.739
-        },
-        {
-          "text": "his",
-          "start": 1.739,
-          "end": 1.83
-        },
-        {
-          "text": "last",
-          "start": 1.83,
-          "end": 2.12
-        },
-        {
-          "text": "week",
-          "start": 2.12,
-          "end": 2.391
-        }
-      ]
-    },
-    "s1-18": {
-      "audio": "audio/story-train-voice/s1-18.mp3",
-      "voice": "So I write one name on the ticket: LEO.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "So",
-          "start": 0.072,
-          "end": 0.154
-        },
-        {
-          "text": "I",
-          "start": 0.154,
-          "end": 0.19
-        },
-        {
-          "text": "write",
-          "start": 0.199,
-          "end": 0.353
-        },
-        {
-          "text": "one",
-          "start": 0.353,
-          "end": 0.489
-        },
-        {
-          "text": "name",
-          "start": 0.489,
-          "end": 0.697
-        },
-        {
-          "text": "on",
-          "start": 0.707,
-          "end": 0.77
-        },
-        {
-          "text": "the",
-          "start": 0.77,
-          "end": 0.824
-        },
-        {
-          "text": "ticket:",
-          "start": 0.833,
-          "end": 1.087
-        },
-        {
-          "text": "LEO.",
-          "start": 1.431,
-          "end": 1.803
-        }
-      ]
-    },
-    "s1-10": {
-      "audio": "audio/story-train-voice/s1-10.mp3",
-      "voice": "Rose grabs my arm. 'Don't answer it.'",
-      "duration": 1.68,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Rose",
-          "start": 0.063,
-          "end": 0.19
-        },
-        {
-          "text": "grabs",
-          "start": 0.19,
-          "end": 0.38
-        },
-        {
-          "text": "my",
-          "start": 0.38,
-          "end": 0.516
-        },
-        {
-          "text": "arm.",
-          "start": 0.516,
-          "end": 0.716
-        },
-        {
-          "text": "Don't",
-          "start": 1.033,
-          "end": 1.078
-        },
-        {
-          "text": "answer",
-          "start": 1.114,
-          "end": 1.368
-        },
-        {
-          "text": "it",
-          "start": 1.377,
-          "end": 1.458
-        }
-      ]
-    },
-    "s1-12": {
-      "audio": "audio/story-train-voice/s1-12.mp3",
-      "voice": "Leo pulls my sleeve. 'Give him your voice.'",
-      "duration": 2.256,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Leo",
-          "start": 0.063,
-          "end": 0.245
-        },
-        {
-          "text": "pulls",
-          "start": 0.254,
-          "end": 0.489
-        },
-        {
-          "text": "my",
-          "start": 0.489,
-          "end": 0.616
-        },
-        {
-          "text": "sleeve.",
-          "start": 0.625,
-          "end": 1.005
-        },
-        {
-          "text": "Give",
-          "start": 1.35,
-          "end": 1.395
-        },
-        {
-          "text": "him",
-          "start": 1.395,
-          "end": 1.449
-        },
-        {
-          "text": "your",
-          "start": 1.449,
-          "end": 1.504
-        },
-        {
-          "text": "voice",
-          "start": 1.513,
-          "end": 1.947
-        }
-      ]
-    },
-    "s1-14": {
-      "audio": "audio/story-train-voice/s1-14.mp3",
-      "voice": "The 9:15 doors open. Voices pour out.",
-      "duration": 2.568,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.1
-        },
-        {
-          "text": "9:15",
-          "start": 0.1,
-          "end": 0.661
-        },
-        {
-          "text": "doors",
-          "start": 0.661,
-          "end": 1.024
-        },
-        {
-          "text": "open.",
-          "start": 1.033,
-          "end": 1.259
-        },
-        {
-          "text": "Voices",
-          "start": 1.558,
-          "end": 1.893
-        },
-        {
-          "text": "pour",
-          "start": 1.893,
-          "end": 2.047
-        },
-        {
-          "text": "out.",
-          "start": 2.047,
-          "end": 2.292
-        }
-      ]
-    },
-    "s1-17": {
-      "audio": "audio/story-train-voice/s1-17.mp3",
-      "voice": "Mr. Bell laughs. 'You gave it at six.'",
       "duration": 2.16,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Mr.",
-          "start": 0.072,
-          "end": 0.235
+          "text": "The",
+          "start": 0.06,
+          "end": 0.109
         },
         {
-          "text": "Bell",
-          "start": 0.235,
-          "end": 0.38
+          "text": "conductor",
+          "start": 0.119,
+          "end": 0.476
         },
         {
-          "text": "laughs.",
-          "start": 0.38,
-          "end": 0.806
+          "text": "rings",
+          "start": 0.476,
+          "end": 0.704
         },
         {
-          "text": "You",
-          "start": 1.132,
-          "end": 1.159
+          "text": "his",
+          "start": 0.704,
+          "end": 0.843
         },
         {
-          "text": "gave",
-          "start": 1.159,
-          "end": 1.277
+          "text": "bell",
+          "start": 0.853,
+          "end": 1.151
         },
         {
-          "text": "it",
-          "start": 1.277,
-          "end": 1.313
+          "text": "three",
+          "start": 1.25,
+          "end": 1.488
+        },
+        {
+          "text": "times.",
+          "start": 1.498,
+          "end": 2.024
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.16,
+        "summary": [
+          "speak:'The conductor rings his bell three times.' rate=+26% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-04": {
+      "audio": "audio/story-train-voice/s1-04.mp3",
+      "voice": "Now Rose writes on her notebook: 'Nine fifteen.'",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.071,
+          "end": 0.315
+        },
+        {
+          "text": "Rose",
+          "start": 0.315,
+          "end": 0.64
+        },
+        {
+          "text": "writes",
+          "start": 0.65,
+          "end": 0.874
+        },
+        {
+          "text": "on",
+          "start": 0.884,
+          "end": 0.935
+        },
+        {
+          "text": "her",
+          "start": 0.945,
+          "end": 1.026
+        },
+        {
+          "text": "notebook:",
+          "start": 1.037,
+          "end": 1.433
+        },
+        {
+          "text": "Nine",
+          "start": 1.799,
+          "end": 2.032
+        },
+        {
+          "text": "fifteen",
+          "start": 2.033,
+          "end": 2.49
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.616,
+        "summary": [
+          "speak:\"Now Rose writes on her notebook: 'Nine fifteen.'\" rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-05": {
+      "audio": "audio/story-train-voice/s1-05.mp3",
+      "voice": "Every night, the 9:15 opens its doors.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "night,",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "the",
+          "start": 0.77,
+          "end": 0.84
+        },
+        {
+          "text": "9:15",
+          "start": 0.85,
+          "end": 1.53
+        },
+        {
+          "text": "opens",
+          "start": 1.54,
+          "end": 1.79
+        },
+        {
+          "text": "its",
+          "start": 1.8,
+          "end": 1.91
+        },
+        {
+          "text": "doors.",
+          "start": 1.91,
+          "end": 2.35
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.472,
+        "summary": [
+          "speak:'Every night, the 9:15 opens its doors.' rate=+25% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-08": {
+      "audio": "audio/story-train-voice/s1-08.mp3",
+      "voice": "He points at Rose's voice in his lantern.",
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.066,
+          "end": 0.159
+        },
+        {
+          "text": "points",
+          "start": 0.169,
+          "end": 0.489
         },
         {
           "text": "at",
-          "start": 1.313,
-          "end": 1.368
+          "start": 0.499,
+          "end": 0.592
+        },
+        {
+          "text": "Rose's",
+          "start": 0.603,
+          "end": 0.882
+        },
+        {
+          "text": "voice",
+          "start": 0.882,
+          "end": 1.192
+        },
+        {
+          "text": "in",
+          "start": 1.202,
+          "end": 1.254
+        },
+        {
+          "text": "his",
+          "start": 1.264,
+          "end": 1.347
+        },
+        {
+          "text": "lantern.",
+          "start": 1.357,
+          "end": 1.77
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.896,
+        "summary": [
+          "speak:\"He points at Rose's voice in his lantern.\" rate=+21% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-02": {
+      "audio": "audio/story-train-voice/s1-02.mp3",
+      "voice": "Last winter, my sister Rose lost hers.",
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "text": "winter,",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "text": "my",
+          "start": 1.0,
+          "end": 1.11
+        },
+        {
+          "text": "sister",
+          "start": 1.12,
+          "end": 1.49
+        },
+        {
+          "text": "Rose",
+          "start": 1.49,
+          "end": 1.8
+        },
+        {
+          "text": "lost",
+          "start": 1.81,
+          "end": 2.12
+        },
+        {
+          "text": "hers.",
+          "start": 2.13,
+          "end": 2.49
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.616,
+        "summary": [
+          "speak:'Last winter, my sister Rose lost hers.' rate=+25% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-01": {
+      "audio": "audio/story-train-voice/s1-01.mp3",
+      "voice": "In this town, the 9:15 takes your voice.",
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.06,
+          "end": 0.149
+        },
+        {
+          "text": "this",
+          "start": 0.149,
+          "end": 0.317
+        },
+        {
+          "text": "town,",
+          "start": 0.317,
+          "end": 0.754
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.08
+        },
+        {
+          "text": "9:15",
+          "start": 1.09,
+          "end": 1.85
+        },
+        {
+          "text": "takes",
+          "start": 1.86,
+          "end": 2.08
+        },
+        {
+          "text": "your",
+          "start": 2.09,
+          "end": 2.16
+        },
+        {
+          "text": "voice.",
+          "start": 2.16,
+          "end": 2.58
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.712,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'the 9:15 takes your voice.' rate=+25% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-11": {
+      "audio": "audio/story-train-voice/s1-11.mp3",
+      "voice": "'Choose one voice to trade,' Mr. Bell smiles.",
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Choose",
+          "start": 0.068,
+          "end": 0.258
+        },
+        {
+          "text": "one",
+          "start": 0.308,
+          "end": 0.507
+        },
+        {
+          "text": "voice",
+          "start": 0.507,
+          "end": 0.705
+        },
+        {
+          "text": "to",
+          "start": 0.705,
+          "end": 0.747
+        },
+        {
+          "text": "trade",
+          "start": 0.755,
+          "end": 1.053
+        },
+        {
+          "text": "Mr.",
+          "start": 1.351,
+          "end": 1.674
+        },
+        {
+          "text": "Bell",
+          "start": 1.973,
+          "end": 2.14
+        },
+        {
+          "text": "smiles.",
+          "start": 2.14,
+          "end": 2.686
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.808,
+        "summary": [
+          "speak:\"'Choose one voice to trade,' Mr.\" rate=+51% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Bell smiles.' rate=+42% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-10": {
+      "audio": "audio/story-train-voice/s1-10.mp3",
+      "voice": "Rose grabs my arm. 'Don't answer it.'",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Rose",
+          "start": 0.045,
+          "end": 0.34
+        },
+        {
+          "text": "grabs",
+          "start": 0.35,
+          "end": 0.616
+        },
+        {
+          "text": "my",
+          "start": 0.625,
+          "end": 0.793
+        },
+        {
+          "text": "arm.",
+          "start": 0.803,
+          "end": 1.147
+        },
+        {
+          "text": "Don't",
+          "start": 1.466,
+          "end": 1.557
+        },
+        {
+          "text": "answer",
+          "start": 1.598,
+          "end": 1.872
+        },
+        {
+          "text": "it",
+          "start": 1.872,
+          "end": 2.005
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.136,
+        "summary": [
+          "speak:'Rose grabs my arm.' rate=+27% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Don't answer it.'\" rate=+23% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-09": {
+      "audio": "audio/story-train-voice/s1-09.mp3",
+      "voice": "It calls my name. It sounds like Rose.",
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.052,
+          "end": 0.124
+        },
+        {
+          "text": "calls",
+          "start": 0.134,
+          "end": 0.403
+        },
+        {
+          "text": "my",
+          "start": 0.413,
+          "end": 0.496
+        },
+        {
+          "text": "name.",
+          "start": 0.506,
+          "end": 0.868
+        },
+        {
+          "text": "It",
+          "start": 1.179,
+          "end": 1.254
+        },
+        {
+          "text": "sounds",
+          "start": 1.254,
+          "end": 1.521
+        },
+        {
+          "text": "like",
+          "start": 1.521,
+          "end": 1.681
+        },
+        {
+          "text": "Rose.",
+          "start": 1.713,
+          "end": 2.258
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.4,
+        "summary": [
+          "speak:'It calls my name.' rate=+21% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'It sounds like Rose.' rate=+17% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-15": {
+      "audio": "audio/story-train-voice/s1-15.mp3",
+      "voice": "One voice inside shouts: 'Next stop, Rose!'",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.057,
+          "end": 0.258
+        },
+        {
+          "text": "voice",
+          "start": 0.268,
+          "end": 0.601
+        },
+        {
+          "text": "inside",
+          "start": 0.611,
+          "end": 0.994
+        },
+        {
+          "text": "shouts:",
+          "start": 0.994,
+          "end": 1.397
+        },
+        {
+          "text": "Next",
+          "start": 1.801,
+          "end": 2.002
+        },
+        {
+          "text": "stop,",
+          "start": 2.002,
+          "end": 2.244
+        },
+        {
+          "text": "Rose",
+          "start": 2.254,
+          "end": 2.688
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.832,
+        "summary": [
+          "speak:\"One voice inside shouts: 'Next stop, Rose!'\" rate=+24% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-14": {
+      "audio": "audio/story-train-voice/s1-14.mp3",
+      "voice": "The 9:15 doors open. Voices pour out.",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.072,
+          "end": 0.133
+        },
+        {
+          "text": "9:15",
+          "start": 0.133,
+          "end": 0.83
+        },
+        {
+          "text": "doors",
+          "start": 0.83,
+          "end": 1.107
+        },
+        {
+          "text": "open.",
+          "start": 1.117,
+          "end": 1.475
+        },
+        {
+          "text": "Voices",
+          "start": 1.773,
+          "end": 2.179
+        },
+        {
+          "text": "pour",
+          "start": 2.189,
+          "end": 2.339
+        },
+        {
+          "text": "out.",
+          "start": 2.339,
+          "end": 2.617
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'The 9:15 doors open.' rate=+22% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Voices pour out.' rate=+17% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-16": {
+      "audio": "audio/story-train-voice/s1-16.mp3",
+      "voice": "I grab a ticket. 'Take mine instead.'",
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.057,
+          "end": 0.178
+        },
+        {
+          "text": "grab",
+          "start": 0.188,
+          "end": 0.409
+        },
+        {
+          "text": "a",
+          "start": 0.409,
+          "end": 0.45
+        },
+        {
+          "text": "ticket.",
+          "start": 0.45,
+          "end": 0.803
+        },
+        {
+          "text": "Take",
+          "start": 1.108,
+          "end": 1.18
+        },
+        {
+          "text": "mine",
+          "start": 1.232,
+          "end": 1.428
+        },
+        {
+          "text": "instead",
+          "start": 1.439,
+          "end": 1.914
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.04,
+        "summary": [
+          "speak:'I grab a ticket.' rate=+24% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'Take mine instead.'\" rate=+21% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-17": {
+      "audio": "audio/story-train-voice/s1-17.mp3",
+      "voice": "Mr. Bell laughs. 'You gave it at six.'",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.045,
+          "end": 0.479
+        },
+        {
+          "text": "Bell",
+          "start": 0.792,
+          "end": 0.935
+        },
+        {
+          "text": "laughs.",
+          "start": 0.935,
+          "end": 1.386
+        },
+        {
+          "text": "You",
+          "start": 1.751,
+          "end": 1.801
+        },
+        {
+          "text": "gave",
+          "start": 1.85,
+          "end": 2.039
+        },
+        {
+          "text": "it",
+          "start": 2.049,
+          "end": 2.108
+        },
+        {
+          "text": "at",
+          "start": 2.118,
+          "end": 2.227
         },
         {
           "text": "six",
-          "start": 1.377,
-          "end": 1.875
+          "start": 2.237,
+          "end": 2.693
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.832,
+        "summary": [
+          "speak:'Mr.' rate=+24% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Bell laughs.' rate=+22% pitch=+2Hz vol=+0% gap=0.16",
+          "speak:\"'You gave it at six.'\" rate=+26% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s1-20": {
-      "audio": "audio/story-train-voice/s1-20.mp3",
-      "voice": "Leo opens his mouth. A train whistle comes out.",
+    "s1-18": {
+      "audio": "audio/story-train-voice/s1-18.mp3",
+      "voice": "So I write one name on the ticket: LEO.",
       "duration": 2.448,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Leo",
-          "start": 0.063,
-          "end": 0.281
+          "text": "So",
+          "start": 0.061,
+          "end": 0.305
         },
         {
-          "text": "opens",
-          "start": 0.281,
-          "end": 0.462
+          "text": "I",
+          "start": 0.315,
+          "end": 0.457
+        },
+        {
+          "text": "write",
+          "start": 0.468,
+          "end": 0.742
+        },
+        {
+          "text": "one",
+          "start": 0.742,
+          "end": 0.935
+        },
+        {
+          "text": "name",
+          "start": 0.935,
+          "end": 1.118
+        },
+        {
+          "text": "on",
+          "start": 1.128,
+          "end": 1.199
+        },
+        {
+          "text": "the",
+          "start": 1.209,
+          "end": 1.26
+        },
+        {
+          "text": "ticket:",
+          "start": 1.26,
+          "end": 1.677
+        },
+        {
+          "text": "LEO.",
+          "start": 1.992,
+          "end": 2.32
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.448,
+        "summary": [
+          "speak:'So I write one name on the ticket:' rate=+23% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'LEO.' rate=+22% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-19": {
+      "audio": "audio/story-train-voice/s1-19.mp3",
+      "voice": "Mr. Bell smiles. 'Leo gave his last week.'",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.042,
+          "end": 0.361
+        },
+        {
+          "text": "Bell",
+          "start": 0.675,
+          "end": 0.821
+        },
+        {
+          "text": "smiles.",
+          "start": 0.829,
+          "end": 1.352
+        },
+        {
+          "text": "Leo",
+          "start": 1.662,
+          "end": 1.875
+        },
+        {
+          "text": "gave",
+          "start": 1.926,
+          "end": 2.096
         },
         {
           "text": "his",
-          "start": 0.462,
-          "end": 0.534
+          "start": 2.104,
+          "end": 2.206
+        },
+        {
+          "text": "last",
+          "start": 2.206,
+          "end": 2.444
+        },
+        {
+          "text": "week",
+          "start": 2.453,
+          "end": 2.717
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.856,
+        "summary": [
+          "speak:'Mr.' rate=+49% pitch=-1Hz vol=+0% gap=0.11",
+          "speak:'Bell smiles.' rate=+46% pitch=-2Hz vol=+0% gap=0.11",
+          "speak:\"'Leo gave his last week.'\" rate=+47% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-20": {
+      "audio": "audio/story-train-voice/s1-20.mp3",
+      "voice": "Leo opens his mouth. A train whistle comes out.",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.067,
+          "end": 0.385
+        },
+        {
+          "text": "opens",
+          "start": 0.394,
+          "end": 0.644
+        },
+        {
+          "text": "his",
+          "start": 0.654,
+          "end": 0.76
         },
         {
           "text": "mouth.",
-          "start": 0.543,
-          "end": 0.897
+          "start": 0.769,
+          "end": 1.115
         },
         {
           "text": "A",
-          "start": 1.178,
-          "end": 1.205
+          "start": 1.42,
+          "end": 1.478
         },
         {
           "text": "train",
-          "start": 1.214,
-          "end": 1.458
+          "start": 1.487,
+          "end": 1.85
         },
         {
           "text": "whistle",
-          "start": 1.467,
-          "end": 1.712
+          "start": 1.859,
+          "end": 2.126
         },
         {
           "text": "comes",
-          "start": 1.721,
-          "end": 1.947
+          "start": 2.136,
+          "end": 2.365
         },
         {
           "text": "out.",
-          "start": 1.947,
-          "end": 2.165
+          "start": 2.375,
+          "end": 2.632
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'Leo opens his mouth.' rate=+30% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'A train whistle comes out.' rate=+31% pitch=-1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-21": {
+      "audio": "audio/story-train-voice/s1-21.mp3",
+      "voice": "Comment PART 2 if you want the rest.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "PART",
+          "start": 0.746,
+          "end": 1.166
+        },
+        {
+          "text": "2",
+          "start": 1.393,
+          "end": 1.549
+        },
+        {
+          "text": "if",
+          "start": 1.56,
+          "end": 1.643
+        },
+        {
+          "text": "you",
+          "start": 1.653,
+          "end": 1.726
+        },
+        {
+          "text": "want",
+          "start": 1.737,
+          "end": 1.872
+        },
+        {
+          "text": "the",
+          "start": 1.872,
+          "end": 1.924
+        },
+        {
+          "text": "rest.",
+          "start": 1.924,
+          "end": 2.341
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.472,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+20% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-03": {
+      "audio": "audio/story-train-voice/s1-03.mp3",
+      "voice": "She came home silent. She smiled. Nothing came out.",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.057,
+          "end": 0.165
+        },
+        {
+          "text": "came",
+          "start": 0.172,
+          "end": 0.338
+        },
+        {
+          "text": "home",
+          "start": 0.345,
+          "end": 0.524
+        },
+        {
+          "text": "silent.",
+          "start": 0.532,
+          "end": 0.898
+        },
+        {
+          "text": "She",
+          "start": 1.212,
+          "end": 1.323
+        },
+        {
+          "text": "smiled.",
+          "start": 1.323,
+          "end": 1.695
+        },
+        {
+          "text": "Nothing",
+          "start": 2.044,
+          "end": 2.251
+        },
+        {
+          "text": "came",
+          "start": 2.258,
+          "end": 2.421
+        },
+        {
+          "text": "out.",
+          "start": 2.428,
+          "end": 2.628
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.76,
+        "summary": [
+          "speak:'She came home silent.' rate=+74% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'She smiled.' rate=+68% pitch=+4Hz vol=+0% gap=0.16",
+          "speak:'Nothing came out.' rate=+69% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-12": {
+      "audio": "audio/story-train-voice/s1-12.mp3",
+      "voice": "Leo pulls my sleeve. 'Give him your voice.'",
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.061,
+          "end": 0.318
+        },
+        {
+          "text": "pulls",
+          "start": 0.328,
+          "end": 0.676
+        },
+        {
+          "text": "my",
+          "start": 0.686,
+          "end": 0.789
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.799,
+          "end": 1.291
+        },
+        {
+          "text": "Give",
+          "start": 1.609,
+          "end": 1.629
+        },
+        {
+          "text": "him",
+          "start": 1.691,
+          "end": 1.815
+        },
+        {
+          "text": "your",
+          "start": 1.815,
+          "end": 1.898
+        },
+        {
+          "text": "voice",
+          "start": 1.908,
+          "end": 2.394
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.52,
+        "summary": [
+          "speak:'Leo pulls my sleeve.' rate=+22% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Give him your voice.'\" rate=+21% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-13": {
+      "audio": "audio/story-train-voice/s1-13.mp3",
+      "voice": "I touch the lantern. It burns warm.",
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.061,
+          "end": 0.225
+        },
+        {
+          "text": "touch",
+          "start": 0.235,
+          "end": 0.563
+        },
+        {
+          "text": "the",
+          "start": 0.563,
+          "end": 0.625
+        },
+        {
+          "text": "lantern.",
+          "start": 0.635,
+          "end": 1.076
+        },
+        {
+          "text": "It",
+          "start": 1.371,
+          "end": 1.478
+        },
+        {
+          "text": "burns",
+          "start": 1.478,
+          "end": 1.734
+        },
+        {
+          "text": "warm.",
+          "start": 1.734,
+          "end": 2.215
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'I touch the lantern.' rate=+22% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'It burns warm.' rate=+17% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s1-07": {
+      "audio": "audio/story-train-voice/s1-07.mp3",
+      "voice": "'One voice off. One voice free,' Mr. Bell says.",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.058,
+          "end": 0.173
+        },
+        {
+          "text": "voice",
+          "start": 0.207,
+          "end": 0.384
+        },
+        {
+          "text": "off.",
+          "start": 0.39,
+          "end": 0.608
+        },
+        {
+          "text": "One",
+          "start": 0.907,
+          "end": 1.085
+        },
+        {
+          "text": "voice",
+          "start": 1.093,
+          "end": 1.3
+        },
+        {
+          "text": "free",
+          "start": 1.307,
+          "end": 1.5
+        },
+        {
+          "text": "Mr.",
+          "start": 1.721,
+          "end": 1.978
+        },
+        {
+          "text": "Bell",
+          "start": 2.322,
+          "end": 2.434
+        },
+        {
+          "text": "says.",
+          "start": 2.434,
+          "end": 2.727
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.856,
+        "summary": [
+          "speak:\"'One voice off.\" rate=+84% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"One voice free,' Mr.\" rate=+75% pitch=+1Hz vol=+0% gap=0.16",
+          "speak:'Bell says.' rate=+79% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }

@@ -1,1020 +1,1216 @@
 {
   "slug": "story-well-name",
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "+38%",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
   "scenes": {
-    "s2-01": {
-      "audio": "audio/story-well-name/s2-01.mp3",
-      "voice": "In this town, the well keeps one name.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "In",
-          "start": 0.063,
-          "end": 0.136
-        },
-        {
-          "text": "this",
-          "start": 0.136,
-          "end": 0.254
-        },
-        {
-          "text": "town,",
-          "start": 0.263,
-          "end": 0.525
-        },
-        {
-          "text": "the",
-          "start": 0.534,
-          "end": 0.607
-        },
-        {
-          "text": "well",
-          "start": 0.616,
-          "end": 0.842
-        },
-        {
-          "text": "keeps",
-          "start": 0.851,
-          "end": 1.087
-        },
-        {
-          "text": "one",
-          "start": 1.087,
-          "end": 1.268
-        },
-        {
-          "text": "name.",
-          "start": 1.268,
-          "end": 1.549
-        }
-      ]
-    },
     "s2-03": {
       "audio": "audio/story-well-name/s2-03.mp3",
       "voice": "My brother Toby wished for Mum to get better.",
-      "duration": 1.992,
+      "duration": 2.016,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "My",
           "start": 0.072,
-          "end": 0.145
+          "end": 0.258
         },
         {
           "text": "brother",
-          "start": 0.145,
-          "end": 0.444
+          "start": 0.269,
+          "end": 0.558
         },
         {
           "text": "Toby",
-          "start": 0.453,
-          "end": 0.743
+          "start": 0.558,
+          "end": 0.847
         },
         {
           "text": "wished",
-          "start": 0.743,
-          "end": 0.969
+          "start": 0.857,
+          "end": 1.105
         },
         {
           "text": "for",
-          "start": 0.969,
-          "end": 1.042
+          "start": 1.116,
+          "end": 1.198
         },
         {
           "text": "Mum",
-          "start": 1.051,
-          "end": 1.232
+          "start": 1.198,
+          "end": 1.384
         },
         {
           "text": "to",
-          "start": 1.241,
-          "end": 1.295
+          "start": 1.395,
+          "end": 1.467
         },
         {
           "text": "get",
-          "start": 1.304,
-          "end": 1.431
+          "start": 1.467,
+          "end": 1.591
         },
         {
           "text": "better.",
-          "start": 1.44,
-          "end": 1.721
+          "start": 1.591,
+          "end": 1.89
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.016,
+        "summary": [
+          "speak:'My brother Toby wished for Mum to get better.' rate=+21% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-04": {
-      "audio": "audio/story-well-name/s2-04.mp3",
-      "voice": "Next morning, Mum called him 'the boy'.",
-      "duration": 1.944,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Next",
-          "start": 0.072,
-          "end": 0.208
-        },
-        {
-          "text": "morning,",
-          "start": 0.208,
-          "end": 0.498
-        },
-        {
-          "text": "Mum",
-          "start": 0.707,
-          "end": 0.851
-        },
-        {
-          "text": "called",
-          "start": 0.851,
-          "end": 1.069
-        },
-        {
-          "text": "him",
-          "start": 1.069,
-          "end": 1.15
-        },
-        {
-          "text": "the",
-          "start": 1.168,
-          "end": 1.223
-        },
-        {
-          "text": "boy",
-          "start": 1.223,
-          "end": 1.485
-        }
-      ]
-    },
-    "s2-06": {
-      "audio": "audio/story-well-name/s2-06.mp3",
-      "voice": "'Write one name,' Mr. Pick said.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Write",
-          "start": 0.109,
-          "end": 0.145
-        },
-        {
-          "text": "one",
-          "start": 0.181,
-          "end": 0.29
-        },
-        {
-          "text": "name",
-          "start": 0.29,
-          "end": 0.507
-        },
-        {
-          "text": "Mr.",
-          "start": 0.707,
-          "end": 0.888
-        },
-        {
-          "text": "Pick",
-          "start": 0.888,
-          "end": 0.996
-        },
-        {
-          "text": "said.",
-          "start": 0.996,
-          "end": 1.259
-        }
-      ]
-    },
-    "s2-02": {
-      "audio": "audio/story-well-name/s2-02.mp3",
-      "voice": "Every autumn, one name goes down the well.",
-      "duration": 2.136,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Every",
-          "start": 0.072,
-          "end": 0.263
-        },
-        {
-          "text": "autumn,",
-          "start": 0.263,
-          "end": 0.562
-        },
-        {
-          "text": "one",
-          "start": 0.87,
-          "end": 0.969
-        },
-        {
-          "text": "name",
-          "start": 0.969,
-          "end": 1.123
-        },
-        {
-          "text": "goes",
-          "start": 1.132,
-          "end": 1.35
-        },
-        {
-          "text": "down",
-          "start": 1.359,
-          "end": 1.522
-        },
-        {
-          "text": "the",
-          "start": 1.522,
-          "end": 1.567
-        },
-        {
-          "text": "well.",
-          "start": 1.576,
-          "end": 1.866
-        }
-      ]
-    },
-    "s2-08": {
-      "audio": "audio/story-well-name/s2-08.mp3",
-      "voice": "He wrote my name in big letters. 'Sorry.'",
-      "duration": 2.544,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "He",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "wrote",
-          "start": 0.109,
-          "end": 0.235
-        },
-        {
-          "text": "my",
-          "start": 0.235,
-          "end": 0.326
-        },
-        {
-          "text": "name",
-          "start": 0.335,
-          "end": 0.562
-        },
-        {
-          "text": "in",
-          "start": 0.571,
-          "end": 0.652
-        },
-        {
-          "text": "big",
-          "start": 0.661,
-          "end": 0.842
-        },
-        {
-          "text": "letters.",
-          "start": 0.851,
-          "end": 1.25
-        },
-        {
-          "text": "Sorry",
-          "start": 1.567,
-          "end": 1.966
-        }
-      ]
-    },
-    "s2-07": {
-      "audio": "audio/story-well-name/s2-07.mp3",
-      "voice": "I reached for the pen. Toby grabbed it first.",
-      "duration": 2.088,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.136
-        },
-        {
-          "text": "reached",
-          "start": 0.145,
-          "end": 0.317
-        },
-        {
-          "text": "for",
-          "start": 0.317,
-          "end": 0.371
-        },
-        {
-          "text": "the",
-          "start": 0.371,
-          "end": 0.426
-        },
-        {
-          "text": "pen.",
-          "start": 0.426,
-          "end": 0.67
-        },
-        {
-          "text": "Toby",
-          "start": 0.96,
-          "end": 1.114
-        },
-        {
-          "text": "grabbed",
-          "start": 1.114,
-          "end": 1.322
-        },
-        {
-          "text": "it",
-          "start": 1.332,
-          "end": 1.368
-        },
-        {
-          "text": "first.",
-          "start": 1.377,
-          "end": 1.793
-        }
-      ]
-    },
-    "s2-13": {
-      "audio": "audio/story-well-name/s2-13.mp3",
-      "voice": "My name was gone from every photo.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "My",
-          "start": 0.063,
-          "end": 0.118
-        },
-        {
-          "text": "name",
-          "start": 0.118,
-          "end": 0.263
-        },
-        {
-          "text": "was",
-          "start": 0.263,
-          "end": 0.371
-        },
-        {
-          "text": "gone",
-          "start": 0.371,
-          "end": 0.589
-        },
-        {
-          "text": "from",
-          "start": 0.598,
-          "end": 0.779
-        },
-        {
-          "text": "every",
-          "start": 0.978,
-          "end": 1.15
-        },
-        {
-          "text": "photo.",
-          "start": 1.159,
-          "end": 1.549
-        }
-      ]
-    },
-    "s2-09": {
-      "audio": "audio/story-well-name/s2-09.mp3",
-      "voice": "I dropped the coin in. The water went cold.",
-      "duration": 2.04,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.109
-        },
-        {
-          "text": "dropped",
-          "start": 0.109,
-          "end": 0.335
-        },
-        {
-          "text": "the",
-          "start": 0.335,
-          "end": 0.371
-        },
-        {
-          "text": "coin",
-          "start": 0.371,
-          "end": 0.553
-        },
-        {
-          "text": "in.",
-          "start": 0.553,
-          "end": 0.679
-        },
-        {
-          "text": "The",
-          "start": 0.987,
-          "end": 1.042
-        },
-        {
-          "text": "water",
-          "start": 1.042,
-          "end": 1.35
-        },
-        {
-          "text": "went",
-          "start": 1.359,
-          "end": 1.476
-        },
-        {
-          "text": "cold.",
-          "start": 1.476,
-          "end": 1.766
-        }
-      ]
-    },
-    "s2-14": {
-      "audio": "audio/story-well-name/s2-14.mp3",
-      "voice": "I ran to the well and grabbed the rope.",
-      "duration": 1.8,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "I",
-          "start": 0.072,
-          "end": 0.118
-        },
-        {
-          "text": "ran",
-          "start": 0.127,
-          "end": 0.299
-        },
-        {
-          "text": "to",
-          "start": 0.308,
-          "end": 0.362
-        },
-        {
-          "text": "the",
-          "start": 0.362,
-          "end": 0.426
-        },
-        {
-          "text": "well",
-          "start": 0.426,
-          "end": 0.706
-        },
-        {
-          "text": "and",
-          "start": 0.888,
-          "end": 0.942
-        },
-        {
-          "text": "grabbed",
-          "start": 0.951,
-          "end": 1.223
-        },
-        {
-          "text": "the",
-          "start": 1.223,
-          "end": 1.268
-        },
-        {
-          "text": "rope.",
-          "start": 1.277,
-          "end": 1.513
-        }
-      ]
-    },
-    "s2-05": {
-      "audio": "audio/story-well-name/s2-05.mp3",
-      "voice": "Nana Ruth said, 'The well took his name.'",
+    "s2-01": {
+      "audio": "audio/story-well-name/s2-01.mp3",
+      "voice": "In this town, the well keeps one name.",
       "duration": 2.208,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Nana",
-          "start": 0.063,
-          "end": 0.235
+          "text": "In",
+          "start": 0.06,
+          "end": 0.149
         },
         {
-          "text": "Ruth",
-          "start": 0.235,
-          "end": 0.471
+          "text": "this",
+          "start": 0.149,
+          "end": 0.317
         },
         {
-          "text": "said,",
-          "start": 0.471,
-          "end": 0.761
+          "text": "town,",
+          "start": 0.317,
+          "end": 0.754
         },
         {
-          "text": "The",
-          "start": 1.078,
-          "end": 1.15
+          "text": "the",
+          "start": 1.011,
+          "end": 1.062
         },
         {
           "text": "well",
-          "start": 1.159,
-          "end": 1.413
+          "start": 1.072,
+          "end": 1.275
         },
         {
-          "text": "took",
-          "start": 1.422,
-          "end": 1.576
+          "text": "keeps",
+          "start": 1.285,
+          "end": 1.529
         },
         {
-          "text": "his",
-          "start": 1.576,
-          "end": 1.667
+          "text": "one",
+          "start": 1.539,
+          "end": 1.722
+        },
+        {
+          "text": "name.",
+          "start": 1.732,
+          "end": 2.078
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'the well keeps one name.' rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-04": {
+      "audio": "audio/story-well-name/s2-04.mp3",
+      "voice": "Next morning, Mum called him 'the boy'.",
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Next",
+          "start": 0.05,
+          "end": 0.292
+        },
+        {
+          "text": "morning,",
+          "start": 0.302,
+          "end": 0.625
+        },
+        {
+          "text": "Mum",
+          "start": 0.746,
+          "end": 0.917
+        },
+        {
+          "text": "called",
+          "start": 0.927,
+          "end": 1.189
+        },
+        {
+          "text": "him",
+          "start": 1.2,
+          "end": 1.351
+        },
+        {
+          "text": "the",
+          "start": 1.351,
+          "end": 1.441
+        },
+        {
+          "text": "boy",
+          "start": 1.452,
+          "end": 1.734
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.872,
+        "summary": [
+          "speak:\"Next morning, Mum called him 'the boy'.\" rate=+24% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-02": {
+      "audio": "audio/story-well-name/s2-02.mp3",
+      "voice": "Every autumn, one name goes down the well.",
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.069,
+          "end": 0.298
+        },
+        {
+          "text": "autumn,",
+          "start": 0.308,
+          "end": 0.714
+        },
+        {
+          "text": "one",
+          "start": 0.955,
+          "end": 1.156
         },
         {
           "text": "name",
-          "start": 1.667,
-          "end": 1.875
+          "start": 1.166,
+          "end": 1.348
+        },
+        {
+          "text": "goes",
+          "start": 1.358,
+          "end": 1.6
+        },
+        {
+          "text": "down",
+          "start": 1.61,
+          "end": 1.791
+        },
+        {
+          "text": "the",
+          "start": 1.801,
+          "end": 1.852
+        },
+        {
+          "text": "well.",
+          "start": 1.852,
+          "end": 2.215
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.352,
+        "summary": [
+          "speak:'Every autumn,' rate=+26% pitch=+2Hz vol=+0% gap=0.07",
+          "speak:'one name goes down the well.' rate=+24% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-12": {
-      "audio": "audio/story-well-name/s2-12.mp3",
-      "voice": "Toby smiled. 'She's nobody, Mum. Just a girl.'",
+    "s2-05": {
+      "audio": "audio/story-well-name/s2-05.mp3",
+      "voice": "Nana Ruth said, 'The well took his name.'",
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.05,
+          "end": 0.253
+        },
+        {
+          "text": "Ruth",
+          "start": 0.263,
+          "end": 0.507
+        },
+        {
+          "text": "said,",
+          "start": 0.517,
+          "end": 0.914
+        },
+        {
+          "text": "The",
+          "start": 1.201,
+          "end": 1.221
+        },
+        {
+          "text": "well",
+          "start": 1.221,
+          "end": 1.5
+        },
+        {
+          "text": "took",
+          "start": 1.511,
+          "end": 1.665
+        },
+        {
+          "text": "his",
+          "start": 1.676,
+          "end": 1.789
+        },
+        {
+          "text": "name",
+          "start": 1.8,
+          "end": 2.099
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.232,
+        "summary": [
+          "speak:'Nana Ruth said,' rate=+23% pitch=+4Hz vol=+0% gap=0.07",
+          "speak:\"'The well took his name.'\" rate=+21% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-06": {
+      "audio": "audio/story-well-name/s2-06.mp3",
+      "voice": "'Write one name,' Mr. Pick said.",
       "duration": 2.496,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "Toby",
-          "start": 0.072,
-          "end": 0.235
+          "text": "Write",
+          "start": 0.061,
+          "end": 0.15
         },
         {
-          "text": "smiled.",
-          "start": 0.235,
-          "end": 0.616
+          "text": "one",
+          "start": 0.19,
+          "end": 0.369
         },
         {
-          "text": "She's",
-          "start": 0.942,
-          "end": 0.996
+          "text": "name",
+          "start": 0.369,
+          "end": 0.686
         },
         {
-          "text": "nobody,",
-          "start": 1.033,
-          "end": 1.304
+          "text": "Mr.",
+          "start": 1.113,
+          "end": 1.5
         },
         {
-          "text": "Mum.",
-          "start": 1.304,
-          "end": 1.54
+          "text": "Pick",
+          "start": 1.813,
+          "end": 1.965
         },
         {
-          "text": "Just",
-          "start": 1.821,
-          "end": 1.92
-        },
-        {
-          "text": "a",
-          "start": 1.929,
-          "end": 1.966
-        },
-        {
-          "text": "girl",
-          "start": 1.975,
-          "end": 2.219
+          "text": "said.",
+          "start": 1.965,
+          "end": 2.362
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.496,
+        "summary": [
+          "speak:\"'Write one name,' Mr.\" rate=+26% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Pick said.' rate=+23% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-07": {
+      "audio": "audio/story-well-name/s2-07.mp3",
+      "voice": "I reached for the pen. Toby grabbed it first.",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.056,
+          "end": 0.176
+        },
+        {
+          "text": "reached",
+          "start": 0.186,
+          "end": 0.526
+        },
+        {
+          "text": "for",
+          "start": 0.536,
+          "end": 0.606
+        },
+        {
+          "text": "the",
+          "start": 0.616,
+          "end": 0.666
+        },
+        {
+          "text": "pen.",
+          "start": 0.666,
+          "end": 1.006
+        },
+        {
+          "text": "Toby",
+          "start": 1.307,
+          "end": 1.599
+        },
+        {
+          "text": "grabbed",
+          "start": 1.609,
+          "end": 1.818
+        },
+        {
+          "text": "it",
+          "start": 1.818,
+          "end": 1.891
+        },
+        {
+          "text": "first.",
+          "start": 1.901,
+          "end": 2.359
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.496,
+        "summary": [
+          "speak:'I reached for the pen.' rate=+25% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'Toby grabbed it first.' rate=+20% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-08": {
+      "audio": "audio/story-well-name/s2-08.mp3",
+      "voice": "He wrote my name in big letters. 'Sorry.'",
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.066,
+          "end": 0.156
+        },
+        {
+          "text": "wrote",
+          "start": 0.166,
+          "end": 0.356
+        },
+        {
+          "text": "my",
+          "start": 0.366,
+          "end": 0.446
+        },
+        {
+          "text": "name",
+          "start": 0.456,
+          "end": 0.776
+        },
+        {
+          "text": "in",
+          "start": 0.786,
+          "end": 0.916
+        },
+        {
+          "text": "big",
+          "start": 0.926,
+          "end": 1.086
+        },
+        {
+          "text": "letters.",
+          "start": 1.096,
+          "end": 1.516
+        },
+        {
+          "text": "Sorry",
+          "start": 1.835,
+          "end": 2.237
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.376,
+        "summary": [
+          "speak:'He wrote my name in big letters.' rate=+25% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Sorry.'\" rate=+21% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-13": {
+      "audio": "audio/story-well-name/s2-13.mp3",
+      "voice": "My name was gone from every photo.",
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.06,
+          "end": 0.161
+        },
+        {
+          "text": "name",
+          "start": 0.171,
+          "end": 0.393
+        },
+        {
+          "text": "was",
+          "start": 0.403,
+          "end": 0.544
+        },
+        {
+          "text": "gone",
+          "start": 0.554,
+          "end": 0.806
+        },
+        {
+          "text": "from",
+          "start": 0.817,
+          "end": 1.048
+        },
+        {
+          "text": "every",
+          "start": 1.29,
+          "end": 1.482
+        },
+        {
+          "text": "photo.",
+          "start": 1.492,
+          "end": 1.935
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.064,
+        "summary": [
+          "speak:'My name was gone from every photo.' rate=+24% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-09": {
+      "audio": "audio/story-well-name/s2-09.mp3",
+      "voice": "I dropped the coin in. The water went cold.",
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.063,
+          "end": 0.133
+        },
+        {
+          "text": "dropped",
+          "start": 0.133,
+          "end": 0.436
+        },
+        {
+          "text": "the",
+          "start": 0.436,
+          "end": 0.486
+        },
+        {
+          "text": "coin",
+          "start": 0.486,
+          "end": 0.738
+        },
+        {
+          "text": "in.",
+          "start": 0.738,
+          "end": 0.95
+        },
+        {
+          "text": "The",
+          "start": 1.272,
+          "end": 1.354
+        },
+        {
+          "text": "water",
+          "start": 1.364,
+          "end": 1.763
+        },
+        {
+          "text": "went",
+          "start": 1.805,
+          "end": 1.989
+        },
+        {
+          "text": "cold.",
+          "start": 1.999,
+          "end": 2.419
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.544,
+        "summary": [
+          "speak:'I dropped the coin in.' rate=+24% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'The water went cold.' rate=+22% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-10": {
       "audio": "audio/story-well-name/s2-10.mp3",
       "voice": "Mum ran over. 'Toby, where is your sister?'",
-      "duration": 2.688,
+      "duration": 2.64,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "Mum",
           "start": 0.072,
-          "end": 0.217
+          "end": 0.372
         },
         {
           "text": "ran",
-          "start": 0.217,
-          "end": 0.408
+          "start": 0.382,
+          "end": 0.568
         },
         {
           "text": "over.",
-          "start": 0.408,
-          "end": 0.67
-        },
-        {
-          "text": "Toby",
-          "start": 1.014,
-          "end": 1.169
-        },
-        {
-          "text": "where",
-          "start": 1.594,
-          "end": 1.685
-        },
-        {
-          "text": "is",
-          "start": 1.685,
-          "end": 1.766
-        },
-        {
-          "text": "your",
-          "start": 1.766,
-          "end": 1.839
-        },
-        {
-          "text": "sister",
-          "start": 1.848,
-          "end": 2.301
-        }
-      ]
-    },
-    "s2-16": {
-      "audio": "audio/story-well-name/s2-16.mp3",
-      "voice": "Under his name, someone wrote: 'ONE BACK.'",
-      "duration": 2.352,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Under",
-          "start": 0.063,
-          "end": 0.199
-        },
-        {
-          "text": "his",
-          "start": 0.199,
-          "end": 0.281
-        },
-        {
-          "text": "name,",
-          "start": 0.281,
-          "end": 0.571
-        },
-        {
-          "text": "someone",
-          "start": 0.761,
-          "end": 1.024
-        },
-        {
-          "text": "wrote:",
-          "start": 1.024,
-          "end": 1.25
-        },
-        {
-          "text": "ONE",
-          "start": 1.585,
-          "end": 1.793
-        },
-        {
-          "text": "BACK",
-          "start": 1.793,
-          "end": 2.138
-        }
-      ]
-    },
-    "s2-11": {
-      "audio": "audio/story-well-name/s2-11.mp3",
-      "voice": "She looked straight at me. 'Who are you?'",
-      "duration": 1.632,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "She",
-          "start": 0.072,
-          "end": 0.145
-        },
-        {
-          "text": "looked",
-          "start": 0.145,
-          "end": 0.226
-        },
-        {
-          "text": "straight",
-          "start": 0.226,
-          "end": 0.489
-        },
-        {
-          "text": "at",
-          "start": 0.489,
-          "end": 0.58
-        },
-        {
-          "text": "me.",
-          "start": 0.589,
-          "end": 0.725
-        },
-        {
-          "text": "Who",
-          "start": 1.06,
-          "end": 1.078
-        },
-        {
-          "text": "are",
-          "start": 1.078,
-          "end": 1.187
-        },
-        {
-          "text": "you",
-          "start": 1.187,
-          "end": 1.341
-        }
-      ]
-    },
-    "s2-21": {
-      "audio": "audio/story-well-name/s2-21.mp3",
-      "voice": "Comment PART 2 if you want the rest.",
-      "duration": 1.872,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Comment",
-          "start": 0.072,
-          "end": 0.281
-        },
-        {
-          "text": "PART 2",
-          "start": 0.281,
-          "end": 0.697
-        },
-        {
-          "text": "if",
-          "start": 0.788,
-          "end": 0.86
-        },
-        {
-          "text": "you",
-          "start": 0.861,
-          "end": 0.915
-        },
-        {
-          "text": "want",
-          "start": 0.915,
-          "end": 1.005
-        },
-        {
-          "text": "the",
-          "start": 1.005,
-          "end": 1.042
-        },
-        {
-          "text": "rest.",
-          "start": 1.042,
-          "end": 1.395
-        }
-      ]
-    },
-    "s2-15": {
-      "audio": "audio/story-well-name/s2-15.mp3",
-      "voice": "One paper coin floated up. It said TOBY.",
-      "duration": 2.232,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "One",
-          "start": 0.072,
-          "end": 0.181
-        },
-        {
-          "text": "paper",
-          "start": 0.181,
-          "end": 0.399
-        },
-        {
-          "text": "coin",
-          "start": 0.399,
-          "end": 0.67
-        },
-        {
-          "text": "floated",
-          "start": 0.679,
-          "end": 0.906
-        },
-        {
-          "text": "up.",
-          "start": 0.915,
-          "end": 1.087
-        },
-        {
-          "text": "It",
-          "start": 1.377,
-          "end": 1.431
-        },
-        {
-          "text": "said",
-          "start": 1.44,
-          "end": 1.63
-        },
-        {
-          "text": "TOBY.",
-          "start": 1.63,
-          "end": 1.966
-        }
-      ]
-    },
-    "s2-19": {
-      "audio": "audio/story-well-name/s2-19.mp3",
-      "voice": "Mr. Pick opened his book. 'Toby is not your brother.'",
-      "duration": 2.4,
-      "voiceStart": 0.05,
-      "words": [
-        {
-          "text": "Mr.",
-          "start": 0.063,
-          "end": 0.226
-        },
-        {
-          "text": "Pick",
-          "start": 0.226,
-          "end": 0.362
-        },
-        {
-          "text": "opened",
-          "start": 0.371,
-          "end": 0.553
-        },
-        {
-          "text": "his",
-          "start": 0.553,
-          "end": 0.643
-        },
-        {
-          "text": "book.",
-          "start": 0.643,
-          "end": 0.915
+          "start": 0.579,
+          "end": 0.93
         },
         {
           "text": "Toby",
           "start": 1.241,
-          "end": 1.386
+          "end": 1.579
+        },
+        {
+          "text": "where",
+          "start": 1.804,
+          "end": 1.927
         },
         {
           "text": "is",
-          "start": 1.431,
-          "end": 1.522
-        },
-        {
-          "text": "not",
-          "start": 1.522,
-          "end": 1.73
+          "start": 1.937,
+          "end": 2.019
         },
         {
           "text": "your",
-          "start": 1.739,
-          "end": 1.812
+          "start": 2.03,
+          "end": 2.132
         },
         {
-          "text": "brother",
-          "start": 1.812,
-          "end": 2.101
+          "text": "sister",
+          "start": 2.142,
+          "end": 2.511
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.64,
+        "summary": [
+          "speak:'Mum ran over.' rate=+21% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:\"'Toby, where is your sister?'\" rate=+22% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     },
-    "s2-20": {
-      "audio": "audio/story-well-name/s2-20.mp3",
-      "voice": "The boy in our photo had no face.",
-      "duration": 1.968,
+    "s2-11": {
+      "audio": "audio/story-well-name/s2-11.mp3",
+      "voice": "She looked straight at me. 'Who are you?'",
+      "duration": 1.824,
       "voiceStart": 0.05,
       "words": [
         {
-          "text": "The",
-          "start": 0.072,
-          "end": 0.109
+          "text": "She",
+          "start": 0.069,
+          "end": 0.224
         },
         {
-          "text": "boy",
-          "start": 0.118,
+          "text": "looked",
+          "start": 0.224,
+          "end": 0.389
+        },
+        {
+          "text": "straight",
+          "start": 0.4,
+          "end": 0.658
+        },
+        {
+          "text": "at",
+          "start": 0.658,
+          "end": 0.751
+        },
+        {
+          "text": "me.",
+          "start": 0.751,
+          "end": 0.978
+        },
+        {
+          "text": "Who",
+          "start": 1.291,
+          "end": 1.331
+        },
+        {
+          "text": "are",
+          "start": 1.331,
+          "end": 1.443
+        },
+        {
+          "text": "you",
+          "start": 1.453,
+          "end": 1.687
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 1.824,
+        "summary": [
+          "speak:'She looked straight at me.' rate=+21% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"'Who are you?'\" rate=+23% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-15": {
+      "audio": "audio/story-well-name/s2-15.mp3",
+      "voice": "One paper coin floated up. It said TOBY.",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.051,
           "end": 0.245
         },
         {
-          "text": "in",
-          "start": 0.245,
-          "end": 0.29
+          "text": "paper",
+          "start": 0.253,
+          "end": 0.557
         },
         {
-          "text": "our",
-          "start": 0.299,
-          "end": 0.38
+          "text": "coin",
+          "start": 0.566,
+          "end": 0.819
         },
         {
-          "text": "photo",
-          "start": 0.39,
-          "end": 0.716
+          "text": "floated",
+          "start": 0.828,
+          "end": 1.064
         },
         {
-          "text": "had",
-          "start": 0.77,
-          "end": 0.933
+          "text": "up.",
+          "start": 1.073,
+          "end": 1.267
         },
         {
-          "text": "no",
-          "start": 0.942,
-          "end": 1.15
+          "text": "It",
+          "start": 1.562,
+          "end": 1.645
         },
         {
-          "text": "face.",
-          "start": 1.15,
-          "end": 1.676
+          "text": "said",
+          "start": 1.654,
+          "end": 2.012
+        },
+        {
+          "text": "TOBY.",
+          "start": 2.364,
+          "end": 2.715
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.856,
+        "summary": [
+          "speak:'One paper coin floated up.' rate=+48% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'It said' rate=+50% pitch=+5Hz vol=+0% gap=0.16",
+          "speak:'TOBY.' rate=+46% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-18": {
       "audio": "audio/story-well-name/s2-18.mp3",
       "voice": "The water glowed gold. Toby started to cry.",
-      "duration": 2.256,
+      "duration": 2.616,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "The",
-          "start": 0.072,
-          "end": 0.118
+          "start": 0.069,
+          "end": 0.159
         },
         {
           "text": "water",
-          "start": 0.127,
-          "end": 0.344
+          "start": 0.169,
+          "end": 0.516
         },
         {
           "text": "glowed",
-          "start": 0.353,
-          "end": 0.616
+          "start": 0.526,
+          "end": 0.804
         },
         {
           "text": "gold.",
-          "start": 0.616,
-          "end": 0.879
+          "start": 0.814,
+          "end": 1.161
         },
         {
           "text": "Toby",
-          "start": 1.159,
-          "end": 1.359
+          "start": 1.488,
+          "end": 1.788
         },
         {
           "text": "started",
-          "start": 1.359,
-          "end": 1.585
+          "start": 1.798,
+          "end": 2.046
         },
         {
           "text": "to",
-          "start": 1.585,
-          "end": 1.621
+          "start": 2.056,
+          "end": 2.108
         },
         {
           "text": "cry.",
-          "start": 1.63,
-          "end": 1.966
+          "start": 2.119,
+          "end": 2.49
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.616,
+        "summary": [
+          "speak:'The water glowed gold.' rate=+26% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'Toby started to cry.' rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
     },
     "s2-17": {
       "audio": "audio/story-well-name/s2-17.mp3",
       "voice": "I grabbed the pen. 'Take my name. Give Toby's.'",
-      "duration": 2.424,
+      "duration": 2.832,
       "voiceStart": 0.05,
       "words": [
         {
           "text": "I",
-          "start": 0.072,
-          "end": 0.136
+          "start": 0.071,
+          "end": 0.171
         },
         {
           "text": "grabbed",
-          "start": 0.136,
-          "end": 0.335
+          "start": 0.18,
+          "end": 0.417
         },
         {
           "text": "the",
-          "start": 0.335,
-          "end": 0.38
+          "start": 0.426,
+          "end": 0.472
         },
         {
           "text": "pen.",
-          "start": 0.38,
-          "end": 0.625
+          "start": 0.481,
+          "end": 0.81
         },
         {
           "text": "Take",
-          "start": 0.969,
-          "end": 1.005
+          "start": 1.118,
+          "end": 1.19
         },
         {
           "text": "my",
-          "start": 1.005,
-          "end": 1.069
+          "start": 1.227,
+          "end": 1.318
         },
         {
           "text": "name.",
-          "start": 1.078,
-          "end": 1.322
+          "start": 1.327,
+          "end": 1.665
         },
         {
           "text": "Give",
-          "start": 1.621,
-          "end": 1.73
+          "start": 2.024,
+          "end": 2.162
         },
         {
           "text": "Toby's",
-          "start": 1.73,
-          "end": 2.219
+          "start": 2.162,
+          "end": 2.69
         }
-      ]
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.832,
+        "summary": [
+          "speak:'I grabbed the pen.' rate=+37% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'Take my name.\" rate=+37% pitch=+4Hz vol=+0% gap=0.16",
+          "speak:\"Give Toby's.'\" rate=+35% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-20": {
+      "audio": "audio/story-well-name/s2-20.mp3",
+      "voice": "The boy in our photo had no face.",
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.052,
+          "end": 0.128
+        },
+        {
+          "text": "boy",
+          "start": 0.139,
+          "end": 0.356
+        },
+        {
+          "text": "in",
+          "start": 0.367,
+          "end": 0.465
+        },
+        {
+          "text": "our",
+          "start": 0.465,
+          "end": 0.574
+        },
+        {
+          "text": "photo",
+          "start": 0.585,
+          "end": 0.943
+        },
+        {
+          "text": "had",
+          "start": 0.954,
+          "end": 1.128
+        },
+        {
+          "text": "no",
+          "start": 1.139,
+          "end": 1.313
+        },
+        {
+          "text": "face.",
+          "start": 1.324,
+          "end": 1.802
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.944,
+        "summary": [
+          "speak:'The boy in our photo had no face.' rate=+15% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-16": {
+      "audio": "audio/story-well-name/s2-16.mp3",
+      "voice": "Under his name, someone wrote: 'ONE BACK.'",
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Under",
+          "start": 0.062,
+          "end": 0.227
+        },
+        {
+          "text": "his",
+          "start": 0.238,
+          "end": 0.382
+        },
+        {
+          "text": "name,",
+          "start": 0.393,
+          "end": 0.64
+        },
+        {
+          "text": "someone",
+          "start": 0.661,
+          "end": 0.981
+        },
+        {
+          "text": "wrote:",
+          "start": 0.992,
+          "end": 1.291
+        },
+        {
+          "text": "ONE",
+          "start": 1.58,
+          "end": 1.927
+        },
+        {
+          "text": "BACK",
+          "start": 2.151,
+          "end": 2.529
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.664,
+        "summary": [
+          "speak:\"Under his name, someone wrote: '\" rate=+21% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'ONE' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:\"BACK.'\" rate=+19% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-19": {
+      "audio": "audio/story-well-name/s2-19.mp3",
+      "voice": "Mr. Pick opened his book. 'Toby is not your brother.'",
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.05,
+          "end": 0.407
+        },
+        {
+          "text": "Pick",
+          "start": 0.704,
+          "end": 0.815
+        },
+        {
+          "text": "opened",
+          "start": 0.855,
+          "end": 1.022
+        },
+        {
+          "text": "his",
+          "start": 1.022,
+          "end": 1.118
+        },
+        {
+          "text": "book.",
+          "start": 1.118,
+          "end": 1.317
+        },
+        {
+          "text": "Toby",
+          "start": 1.627,
+          "end": 1.89
+        },
+        {
+          "text": "is",
+          "start": 1.964,
+          "end": 2.071
+        },
+        {
+          "text": "not",
+          "start": 2.079,
+          "end": 2.227
+        },
+        {
+          "text": "your",
+          "start": 2.236,
+          "end": 2.293
+        },
+        {
+          "text": "brother",
+          "start": 2.301,
+          "end": 2.548
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.688,
+        "summary": [
+          "speak:'Mr.' rate=+54% pitch=-1Hz vol=+0% gap=0.11",
+          "speak:'Pick opened his book.' rate=+57% pitch=-2Hz vol=+0% gap=0.11",
+          "speak:\"'Toby is not your brother.'\" rate=+52% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-21": {
+      "audio": "audio/story-well-name/s2-21.mp3",
+      "voice": "Comment PART 2 if you want the rest.",
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "PART",
+          "start": 0.746,
+          "end": 1.166
+        },
+        {
+          "text": "2",
+          "start": 1.393,
+          "end": 1.549
+        },
+        {
+          "text": "if",
+          "start": 1.56,
+          "end": 1.643
+        },
+        {
+          "text": "you",
+          "start": 1.653,
+          "end": 1.726
+        },
+        {
+          "text": "want",
+          "start": 1.737,
+          "end": 1.872
+        },
+        {
+          "text": "the",
+          "start": 1.872,
+          "end": 1.924
+        },
+        {
+          "text": "rest.",
+          "start": 1.924,
+          "end": 2.341
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.472,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'PART' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'2 if you want the rest.' rate=+20% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-14": {
+      "audio": "audio/story-well-name/s2-14.mp3",
+      "voice": "I ran to the well and grabbed the rope.",
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.057,
+          "end": 0.157
+        },
+        {
+          "text": "ran",
+          "start": 0.168,
+          "end": 0.43
+        },
+        {
+          "text": "to",
+          "start": 0.43,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.5,
+          "end": 0.581
+        },
+        {
+          "text": "well",
+          "start": 0.581,
+          "end": 0.924
+        },
+        {
+          "text": "and",
+          "start": 1.065,
+          "end": 1.145
+        },
+        {
+          "text": "grabbed",
+          "start": 1.155,
+          "end": 1.397
+        },
+        {
+          "text": "the",
+          "start": 1.407,
+          "end": 1.458
+        },
+        {
+          "text": "rope.",
+          "start": 1.458,
+          "end": 1.75
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.872,
+        "summary": [
+          "speak:'I ran to the well and grabbed the rope.' rate=+24% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s2-12": {
+      "audio": "audio/story-well-name/s2-12.mp3",
+      "voice": "Toby smiled. 'She's nobody, Mum. Just a girl.'",
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Toby",
+          "start": 0.058,
+          "end": 0.325
+        },
+        {
+          "text": "smiled.",
+          "start": 0.333,
+          "end": 0.775
+        },
+        {
+          "text": "She's",
+          "start": 1.1,
+          "end": 1.199
+        },
+        {
+          "text": "nobody,",
+          "start": 1.249,
+          "end": 1.539
+        },
+        {
+          "text": "Mum.",
+          "start": 1.555,
+          "end": 1.77
+        },
+        {
+          "text": "Just",
+          "start": 2.122,
+          "end": 2.279
+        },
+        {
+          "text": "a",
+          "start": 2.288,
+          "end": 2.312
+        },
+        {
+          "text": "girl",
+          "start": 2.312,
+          "end": 2.594
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.736,
+        "summary": [
+          "speak:'Toby smiled.' rate=+50% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'She's nobody, Mum.\" rate=+51% pitch=+5Hz vol=+0% gap=0.16",
+          "speak:\"Just a girl.'\" rate=+51% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
     }
   }
 }
