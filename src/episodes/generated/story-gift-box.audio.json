@@ -1,0 +1,1144 @@
+{
+  "slug": "story-gift-box",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-gift-box/s2-01.mp3",
+      "voice": "In this fucking town, one gift stays wrapped. Unless you give it away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.75,
+          "end": 0.87
+        },
+        {
+          "text": "gift",
+          "start": 0.87,
+          "end": 0.99
+        },
+        {
+          "text": "stays",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "wrapped.",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "Unless",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "you",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "give",
+          "start": 1.93,
+          "end": 2.03
+        },
+        {
+          "text": "it",
+          "start": 2.03,
+          "end": 2.13
+        },
+        {
+          "text": "away.",
+          "start": 2.13,
+          "end": 2.31
+        }
+      ],
+      "heard": "In this fucking town, one gift stays wrapped, unless you give it away. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-gift-box/s2-02.mp3",
+      "voice": "My sister Anna is eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.368,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sister",
+          "start": 0.09,
+          "end": 0.37
+        },
+        {
+          "text": "Anna",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "is",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "eight.",
+          "start": 0.85,
+          "end": 1.03
+        }
+      ],
+      "heard": "sister Anna is eight. Hazel",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-gift-box/s2-03.mp3",
+      "voice": "Hazel says the black gift picks a name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Hazel",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "says",
+          "start": 0.15,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "black",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "gift",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "picks",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "a",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "name.",
+          "start": 1.57,
+          "end": 1.73
+        }
+      ],
+      "heard": "says the black gift picks a name. Its",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-gift-box/s2-04.mp3",
+      "voice": "Its tag is blank. One name appears at midnight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Its",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "tag",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "is",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "blank.",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "One",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "text": "name",
+          "start": 1.25,
+          "end": 1.47
+        },
+        {
+          "text": "appears",
+          "start": 1.47,
+          "end": 1.77
+        },
+        {
+          "text": "at",
+          "start": 1.77,
+          "end": 2.05
+        },
+        {
+          "text": "midnight.",
+          "start": 2.05,
+          "end": 2.17
+        }
+      ],
+      "heard": "tag is blank. One name appears at midnight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-gift-box/s2-05.mp3",
+      "voice": "Last year, the name was Voss.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.632,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "year,",
+          "start": 0.07,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "name",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "was",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "Voss.",
+          "start": 1.05,
+          "end": 1.31
+        }
+      ],
+      "heard": "Last year, the name was Voss. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-gift-box/s2-06.mp3",
+      "voice": "Mr. Voss left that night. He never came back.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Voss",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "left",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "that",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "night.",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "He",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "text": "never",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "came",
+          "start": 1.89,
+          "end": 2.17
+        },
+        {
+          "text": "back.",
+          "start": 2.17,
+          "end": 2.43
+        }
+      ],
+      "heard": "Voss left that night. He never came back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-gift-box/s2-07.mp3",
+      "voice": "The black gift stays wrapped. Every year.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "black",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "gift",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "stays",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "wrapped.",
+          "start": 0.83,
+          "end": 1.05
+        },
+        {
+          "text": "Every",
+          "start": 1.05,
+          "end": 1.51
+        },
+        {
+          "text": "year.",
+          "start": 1.51,
+          "end": 1.87
+        }
+      ],
+      "heard": "The black gift stays wrapped every year.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-gift-box/s2-08.mp3",
+      "voice": "Tonight, MAYA was on the tag.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.512,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight,",
+          "start": 0.03,
+          "end": 0.21
+        },
+        {
+          "text": "MAYA",
+          "start": 0.43,
+          "end": 0.57
+        },
+        {
+          "text": "was",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "on",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "the",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "tag.",
+          "start": 0.99,
+          "end": 1.19
+        }
+      ],
+      "heard": "Tonight, Maya was on the tag.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-gift-box/s2-09.mp3",
+      "voice": "Hazel wore her yellow apron. She began to cry.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Hazel",
+          "start": 0.31,
+          "end": 0.37
+        },
+        {
+          "text": "wore",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "her",
+          "start": 0.49,
+          "end": 0.71
+        },
+        {
+          "text": "yellow",
+          "start": 0.71,
+          "end": 0.95
+        },
+        {
+          "text": "apron.",
+          "start": 0.95,
+          "end": 1.37
+        },
+        {
+          "text": "She",
+          "start": 1.71,
+          "end": 1.81
+        },
+        {
+          "text": "began",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "to",
+          "start": 1.95,
+          "end": 2.21
+        },
+        {
+          "text": "cry.",
+          "start": 2.21,
+          "end": 2.39
+        }
+      ],
+      "heard": "Hazel wore her yellow apron. She began to cry. Open",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-gift-box/s2-10.mp3",
+      "voice": "Open it and the gift takes you away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "it",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "and",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.75
+        },
+        {
+          "text": "gift",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "text": "takes",
+          "start": 0.89,
+          "end": 1.25
+        },
+        {
+          "text": "you",
+          "start": 1.25,
+          "end": 1.39
+        },
+        {
+          "text": "away.",
+          "start": 1.39,
+          "end": 1.61
+        }
+      ],
+      "heard": "it and the gift takes you away.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-gift-box/s2-11.mp3",
+      "voice": "I put my hand on the black ribbon.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.752,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "my",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "text": "hand",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "on",
+          "start": 0.65,
+          "end": 0.87
+        },
+        {
+          "text": "the",
+          "start": 0.87,
+          "end": 0.97
+        },
+        {
+          "text": "black",
+          "start": 0.97,
+          "end": 1.21
+        },
+        {
+          "text": "ribbon.",
+          "start": 1.21,
+          "end": 1.41
+        }
+      ],
+      "heard": "I put my hand on the black ribbon. Anna",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-gift-box/s2-12.mp3",
+      "voice": "Anna pulled my sleeve. 'Open it, Maya.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Anna",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "pulled",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "my",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "'Open",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "it,",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "Maya.'",
+          "start": 1.75,
+          "end": 1.91
+        }
+      ],
+      "heard": "pulled my sleeve. Open it, Maya. Midnight",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-gift-box/s2-13.mp3",
+      "voice": "Midnight struck. The tag glowed red.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Midnight",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "struck.",
+          "start": 0.17,
+          "end": 0.55
+        },
+        {
+          "text": "The",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "tag",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "glowed",
+          "start": 1.23,
+          "end": 1.59
+        },
+        {
+          "text": "red.",
+          "start": 1.59,
+          "end": 1.79
+        }
+      ],
+      "heard": "struck. The tag glowed red. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-gift-box/s2-14.mp3",
+      "voice": "One gift. One name. My name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "gift.",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "One",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "name.",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "My",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "text": "name.",
+          "start": 1.67,
+          "end": 1.89
+        }
+      ],
+      "heard": "gift. One name. My name. Open",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-gift-box/s2-15.mp3",
+      "voice": "Open it now, or give it away?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "now,",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "or",
+          "start": 0.85,
+          "end": 0.93
+        },
+        {
+          "text": "give",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "it",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "away?",
+          "start": 1.17,
+          "end": 1.33
+        }
+      ],
+      "heard": "it now. Or give it away. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-gift-box/s2-16.mp3",
+      "voice": "I pushed the box into Anna's hands.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "pushed",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "box",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "into",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "Anna's",
+          "start": 0.91,
+          "end": 1.27
+        },
+        {
+          "text": "hands.",
+          "start": 1.27,
+          "end": 1.47
+        }
+      ],
+      "heard": "pushed the box into Anna's hands. Anna",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-gift-box/s2-17.mp3",
+      "voice": "Anna tore the ribbon. 'Thank you!'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Anna",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "tore",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "ribbon.",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "'Thank",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "you!'",
+          "start": 1.29,
+          "end": 1.65
+        }
+      ],
+      "heard": "tore the ribbon. Thank you. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-gift-box/s2-18.mp3",
+      "voice": "The lid came off. Inside was a bus ticket.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "lid",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "came",
+          "start": 0.21,
+          "end": 0.41
+        },
+        {
+          "text": "off.",
+          "start": 0.41,
+          "end": 0.63
+        },
+        {
+          "text": "Inside",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "was",
+          "start": 1.11,
+          "end": 1.47
+        },
+        {
+          "text": "a",
+          "start": 1.47,
+          "end": 1.57
+        },
+        {
+          "text": "bus",
+          "start": 1.57,
+          "end": 1.73
+        },
+        {
+          "text": "ticket.",
+          "start": 1.73,
+          "end": 1.97
+        }
+      ],
+      "heard": "lid came off. Inside was a bus ticket. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-gift-box/s2-19.mp3",
+      "voice": "One seat. Tonight. The name said ANNA.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "seat.",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "Tonight.",
+          "start": 0.87,
+          "end": 0.99
+        },
+        {
+          "text": "The",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "text": "name",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "said",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "text": "ANNA.",
+          "start": 1.91,
+          "end": 2.09
+        }
+      ],
+      "heard": "seat. Tonight, the name said Anna.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-gift-box/s2-20.mp3",
+      "voice": "I gave it away. The gift took her.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "gave",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "it",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "away.",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "gift",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "took",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "her.",
+          "start": 1.47,
+          "end": 1.69
+        }
+      ],
+      "heard": "I gave it away. The gift took her.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-gift-box/s2-21.mp3",
+      "voice": "Comment TAG if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "TAG",
+          "start": 0.21,
+          "end": 0.65
+        },
+        {
+          "text": "if",
+          "start": 0.65,
+          "end": 1.13
+        },
+        {
+          "text": "you",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "want",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "the",
+          "start": 1.41,
+          "end": 1.53
+        },
+        {
+          "text": "rest.",
+          "start": 1.53,
+          "end": 1.71
+        }
+      ],
+      "heard": "Comment TAG if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

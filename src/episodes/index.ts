@@ -185,6 +185,16 @@ import storyRedDoorV8Audio from './generated/story-red-door.audio.json';
 import storyRedDoorV8 from './story-red-door.json';
 import storyLiftSevenV8Audio from './generated/story-lift-seven.audio.json';
 import storyLiftSevenV8 from './story-lift-seven.json';
+import storySantaListV9Audio from './generated/story-santa-list.audio.json';
+import storySantaListV9 from './story-santa-list.json';
+import storyGiftBoxV9Audio from './generated/story-gift-box.audio.json';
+import storyGiftBoxV9 from './story-gift-box.json';
+import storySnowStreetV9Audio from './generated/story-snow-street.audio.json';
+import storySnowStreetV9 from './story-snow-street.json';
+import storyCarolWrongV9Audio from './generated/story-carol-wrong.audio.json';
+import storyCarolWrongV9 from './story-carol-wrong.json';
+import storyDinnerStayV9Audio from './generated/story-dinner-stay.audio.json';
+import storyDinnerStayV9 from './story-dinner-stay.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -292,6 +302,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-red-door': entry(storyRedDoorV8, storyRedDoorV8Audio),
   'story-lift-seven': entry(storyLiftSevenV8, storyLiftSevenV8Audio),
   // "In this town..." storytime niche — batch-2026-12-23-v2 (5 fresh stories from docs/stories-2026-12-23.md)
+  // "In this fucking town" storytime niche — batch-2026-12-26-christmas (5 Christmas stories, 65 s)
+  'story-santa-list': entry(storySantaListV9, storySantaListV9Audio),
+  'story-gift-box': entry(storyGiftBoxV9, storyGiftBoxV9Audio),
+  'story-snow-street': entry(storySnowStreetV9, storySnowStreetV9Audio),
+  'story-carol-wrong': entry(storyCarolWrongV9, storyCarolWrongV9Audio),
+  'story-dinner-stay': entry(storyDinnerStayV9, storyDinnerStayV9Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

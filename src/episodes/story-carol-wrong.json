@@ -1,0 +1,2633 @@
+{
+  "slug": "story-carol-wrong",
+  "title": "Wrong Carol",
+  "topic": "23:55 carol hall / the carol is always sung wrong / Laura and Lucy in the red scarf hall",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-26-christmas",
+  "channelName": "In this fucking town",
+  "experiment": "Christmas story: shock-statement rule with a clock (23:55) and loophole in line 1; loss named by 6 s (Lucy, nine) with a ONE LINE counter; escalation every beat (Sable in his red scarf says wrong keeps them safe; if sung right the hall takes a voice); gut-punch twist (Laura sings the last line right, the candles go out, the choir mimes, and only her mouth moves: the hall took her voice); loop end lockup THE CAROL; vote RIGHT or WRONG; comment word SING; multi-voice cast; new carolHall set.",
+  "trickShot": "",
+  "styleCheck": "Style check: channel name IN THIS FUCKING TOWN in the title card, first spoken line and end lockup; shock-statement rule with a clock/number and a loophole on screen from 0.05 s; PART 1 sticker in shot 1; 21 shots; camera cut every 1.5 s; zero tight close-ups; night shade; Kokoro multi-voice cast + SFX, no music; loop end lockup repeats the opening noun; comment word SING.",
+  "ctaWord": "SING",
+  "commentWord": "SING",
+  "vote": "RIGHT or WRONG",
+  "warm": false,
+  "storyNumber": 4,
+  "rule": "In this fucking town, one carol is always wrong. Unless you sing it.",
+  "keyNoun": "carol",
+  "endRepeat": "THE CAROL",
+  "names": [
+    "Laura",
+    "Lucy",
+    "Sable",
+    "Owen"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#FF5A4E",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-26T17:00:00-05:00",
+  "captionLine": "The town sings one carol wrong every Christmas. Would you sing the right words? PART 1. Made-up story. Comment SING if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#christmasstory",
+    "#carolstory",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this fucking town, one carol is always wrong. Unless you sing it.",
+    "In this fucking town, the Christmas carol is always sung wrong on purpose.",
+    "In this fucking town, never sing the last line right."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this fucking town, one carol is always wrong. Unless you sing it.",
+      "total": 8.6
+    },
+    {
+      "hook": "In this fucking town, the Christmas carol is always sung wrong on purpose.",
+      "total": 7.4
+    },
+    {
+      "hook": "In this fucking town, never sing the last line right.",
+      "total": 6.8
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6,
+  "shotSummary": "21 shots in the carol hall at 23:55: Sable says one word of the carol is always wrong, last year they sang 'holy fright', Sable in his red scarf says the wrong word keeps everyone safe, Laura votes RIGHT or WRONG and sings the last line right, the candles go out, a voice whispers her name, the choir mimes with no sound, and the twist is that the hall took her voice and she sings every word alone.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this fucking town, one carol is always wrong. Unless you sing it.",
+      "keyWord": "Unless",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 4.4,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "teacher",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "speaker": "narrator",
+      "hook": {
+        "big": "IN THIS FUCKING TOWN",
+        "small": "ONE CAROL IS ALWAYS WRONG. UNLESS YOU SING IT."
+      },
+      "props": {
+        "hum": 0.25,
+        "burst": 0.1,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "23:55",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        },
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 478,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at carolHall.",
+      "voiceSpeed": 1.383
+    },
+    {
+      "id": "s4-02",
+      "voice": "My sister Lucy is nine.",
+      "keyWord": "nine",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "speaker": "narrator",
+      "walk": true,
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 LINE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-03",
+      "voice": "Tonight the hall sings the carol.",
+      "keyWord": "carol",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "teacher",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at carolHall."
+    },
+    {
+      "id": "s4-04",
+      "voice": "Sable says one word is always wrong.",
+      "keyWord": "wrong",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.45,
+        "burst": 0.25,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "WRONG WORD?",
+          "x": 290,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at carolHall."
+    },
+    {
+      "id": "s4-05",
+      "voice": "Last year they sang 'holy fright'.",
+      "keyWord": "fright",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "teacher",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.45,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at carolHall."
+    },
+    {
+      "id": "s4-06",
+      "voice": "He says wrong keeps us safe.",
+      "keyWord": "safe",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.5,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at carolHall."
+    },
+    {
+      "id": "s4-07",
+      "voice": "When it is sung right, the hall takes a voice.",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.6,
+        "burst": 0.35,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TAKES A VOICE?!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-08",
+      "voice": "Sable wore his red scarf. He whispered, 'Never right.'",
+      "keyWord": "red",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "hum": 0.6,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at carolHall.",
+      "voiceSpeed": 1.333
+    },
+    {
+      "id": "s4-09",
+      "voice": "Lucy knows the right words by heart.",
+      "keyWord": "heart",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.6,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-10",
+      "voice": "Lucy tugged my sleeve. 'Sing it right.'",
+      "keyWord": "right",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "props": {
+        "hum": 0.7,
+        "burst": 0.35,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SING IT RIGHT!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at carolHall."
+    },
+    {
+      "id": "s4-11",
+      "voice": "The organ started. Everyone sang wrong.",
+      "keyWord": "wrong",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "teacher",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.7,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at carolHall."
+    },
+    {
+      "id": "s4-12",
+      "voice": "Owen covered Lucy's mouth.",
+      "keyWord": "covered",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "teacher",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "speaker": "narrator",
+      "touch": true,
+      "props": {
+        "hum": 0.75,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-13",
+      "voice": "I stood up and sang the last line.",
+      "keyWord": "last",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "hero",
+      "props": {
+        "hum": 0.8,
+        "burst": 0.35,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at carolHall."
+    },
+    {
+      "id": "s4-14",
+      "voice": "One word right. The hall went cold.",
+      "keyWord": "cold",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "wideSet": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.85,
+        "burst": 0.5,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25,
+        "shake": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE WORD RIGHT!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at carolHall."
+    },
+    {
+      "id": "s4-15",
+      "voice": "Sing it right, or sing it wrong?",
+      "keyWord": "wrong",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "speaker": "hero",
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RIGHT or WRONG?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at carolHall."
+    },
+    {
+      "id": "s4-16",
+      "voice": "Every candle in the hall went out.",
+      "keyWord": "out",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "NO LIGHTS",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at carolHall."
+    },
+    {
+      "id": "s4-17",
+      "voice": "A voice whispered my name. 'Laura.'",
+      "keyWord": "Laura",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "WHO SANG?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-18",
+      "voice": "The choir turned. Their mouths did not move.",
+      "keyWord": "mouths",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "teacher",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "clerk",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 1.0,
+        "burst": 0.55,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NO SOUND!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at carolHall."
+    },
+    {
+      "id": "s4-19",
+      "voice": "My mouth moved alone. Every word came out.",
+      "keyWord": "alone",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "twist": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 1.0,
+        "burst": 0.65,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "bell",
+          "volume": 0.28
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONLY ME!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at carolHall."
+    },
+    {
+      "id": "s4-20",
+      "voice": "The hall took my voice. Now I sing forever.",
+      "keyWord": "forever",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "teacher",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "twist": true,
+      "speaker": "narrator",
+      "props": {
+        "hum": 1.0,
+        "burst": 0.75,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.42
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY VOICE!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at carolHall."
+    },
+    {
+      "id": "s4-21",
+      "voice": "Comment SING if you want the rest.",
+      "keyWord": "SING",
+      "type": "story3d",
+      "set": "carolHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "seconds": 3.6,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "teacher",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "wideSet": true,
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "Comment SING if you want the rest",
+        "repeat": "THE CAROL"
+      },
+      "speaker": "narrator",
+      "props": {
+        "hum": 0.6,
+        "burst": 0.35,
+        "signText": "SING THE CAROL WRONG"
+      },
+      "fx": {
+        "fog": 0.43,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: IN THIS FUCKING TOWN, loop pill (THE CAROL), PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

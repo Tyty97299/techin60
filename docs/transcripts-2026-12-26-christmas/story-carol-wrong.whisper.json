@@ -1,0 +1,1792 @@
+{
+  "slug": "story-carol-wrong",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, one carol is always wrong, unless you sing it. My sister Lucy is nine. Tonight the hall sings the carol. Sable says one word is always wrong. Last year they sang, Holy fright. He says wrong keeps us safe. When it is sung right, the hall takes a voice. Sable wore his red scarf. He whispered, never right. Lucy knows the right words by heart. Lucy tugged my sleeve. Sing it right. The organ started, everyone sang wrong. Owen covered Lucy's mouth. I stood up and sang the last line. One word right, the hall went cold. Sing it right or sing it wrong. Every candle in the hall went out. A voice whispered my name. Laura. The choir turned, their mouths did not move. My mouth moved alone. Every word came out. The hall took my voice, now I sing forever. Comment sing if you want the rest.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "script": "In this fucking town, one carol is always wrong. Unless you sing it.",
+      "heard": "In this fucking town, one carol is always wrong, unless you sing it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "town,",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "one",
+          "start": 0.9,
+          "end": 0.94
+        },
+        {
+          "text": "carol",
+          "start": 0.94,
+          "end": 1.14
+        },
+        {
+          "text": "is",
+          "start": 1.14,
+          "end": 1.24
+        },
+        {
+          "text": "always",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "wrong.",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "text": "Unless",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "text": "you",
+          "start": 1.98,
+          "end": 2.16
+        },
+        {
+          "text": "sing",
+          "start": 2.16,
+          "end": 2.3
+        },
+        {
+          "text": "it.",
+          "start": 2.3,
+          "end": 2.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "carol",
+          "start": 0.89,
+          "end": 1.09
+        },
+        {
+          "text": "is",
+          "start": 1.09,
+          "end": 1.19
+        },
+        {
+          "text": "always",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "wrong.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "Unless",
+          "start": 1.79,
+          "end": 1.93
+        },
+        {
+          "text": "you",
+          "start": 1.93,
+          "end": 2.11
+        },
+        {
+          "text": "sing",
+          "start": 2.11,
+          "end": 2.25
+        },
+        {
+          "text": "it.",
+          "start": 2.25,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s4-02",
+      "script": "My sister Lucy is nine.",
+      "heard": "My sister Lucy is nine. Tonight",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.44,
+          "end": 4.54
+        },
+        {
+          "text": "sister",
+          "start": 4.54,
+          "end": 4.8
+        },
+        {
+          "text": "Lucy",
+          "start": 4.8,
+          "end": 5.02
+        },
+        {
+          "text": "is",
+          "start": 5.02,
+          "end": 5.28
+        },
+        {
+          "text": "nine.",
+          "start": 5.28,
+          "end": 5.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sister",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "Lucy",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "is",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "nine.",
+          "start": 0.83,
+          "end": 1.07
+        }
+      ]
+    },
+    {
+      "id": "s4-03",
+      "script": "Tonight the hall sings the carol.",
+      "heard": "the hall sings the carol. Sable",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 7.36,
+          "end": 7.58
+        },
+        {
+          "text": "the",
+          "start": 7.58,
+          "end": 7.82
+        },
+        {
+          "text": "hall",
+          "start": 7.82,
+          "end": 7.98
+        },
+        {
+          "text": "sings",
+          "start": 7.98,
+          "end": 8.24
+        },
+        {
+          "text": "the",
+          "start": 8.24,
+          "end": 8.52
+        },
+        {
+          "text": "carol.",
+          "start": 8.52,
+          "end": 9.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "hall",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "sings",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "the",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "carol.",
+          "start": 1.07,
+          "end": 1.55
+        }
+      ]
+    },
+    {
+      "id": "s4-04",
+      "script": "Sable says one word is always wrong.",
+      "heard": "says one word is always wrong. Last",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sable",
+          "start": 10.26,
+          "end": 10.7
+        },
+        {
+          "text": "says",
+          "start": 10.7,
+          "end": 10.94
+        },
+        {
+          "text": "one",
+          "start": 10.94,
+          "end": 11.2
+        },
+        {
+          "text": "word",
+          "start": 11.2,
+          "end": 11.44
+        },
+        {
+          "text": "is",
+          "start": 11.44,
+          "end": 11.6
+        },
+        {
+          "text": "always",
+          "start": 11.6,
+          "end": 11.88
+        },
+        {
+          "text": "wrong.",
+          "start": 11.88,
+          "end": 12.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sable",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "says",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "word",
+          "start": 0.75,
+          "end": 0.99
+        },
+        {
+          "text": "is",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "always",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "wrong.",
+          "start": 1.43,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s4-05",
+      "script": "Last year they sang 'holy fright'.",
+      "heard": "year they sang, Holy fright.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 13.36,
+          "end": 13.62
+        },
+        {
+          "text": "year",
+          "start": 13.62,
+          "end": 13.8
+        },
+        {
+          "text": "they",
+          "start": 13.8,
+          "end": 13.94
+        },
+        {
+          "text": "sang",
+          "start": 13.94,
+          "end": 14.14
+        },
+        {
+          "text": "'holy",
+          "start": 14.5,
+          "end": 14.66
+        },
+        {
+          "text": "fright'.",
+          "start": 14.66,
+          "end": 14.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "year",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "they",
+          "start": 0.35,
+          "end": 0.49
+        },
+        {
+          "text": "sang",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "'holy",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "fright'.",
+          "start": 1.21,
+          "end": 1.49
+        }
+      ]
+    },
+    {
+      "id": "s4-06",
+      "script": "He says wrong keeps us safe.",
+      "heard": "He says wrong keeps us safe.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 16.4,
+          "end": 16.5
+        },
+        {
+          "text": "says",
+          "start": 16.5,
+          "end": 16.66
+        },
+        {
+          "text": "wrong",
+          "start": 16.66,
+          "end": 16.9
+        },
+        {
+          "text": "keeps",
+          "start": 16.9,
+          "end": 17.2
+        },
+        {
+          "text": "us",
+          "start": 17.2,
+          "end": 17.36
+        },
+        {
+          "text": "safe.",
+          "start": 17.36,
+          "end": 17.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "says",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "wrong",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "keeps",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "us",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "safe.",
+          "start": 0.91,
+          "end": 1.17
+        }
+      ]
+    },
+    {
+      "id": "s4-07",
+      "script": "When it is sung right, the hall takes a voice.",
+      "heard": "When it is sung right, the hall takes a voice.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "When",
+          "start": 19.48,
+          "end": 19.52
+        },
+        {
+          "text": "it",
+          "start": 19.52,
+          "end": 19.64
+        },
+        {
+          "text": "is",
+          "start": 19.64,
+          "end": 19.74
+        },
+        {
+          "text": "sung",
+          "start": 19.74,
+          "end": 19.92
+        },
+        {
+          "text": "right,",
+          "start": 19.92,
+          "end": 20.18
+        },
+        {
+          "text": "the",
+          "start": 20.46,
+          "end": 20.54
+        },
+        {
+          "text": "hall",
+          "start": 20.54,
+          "end": 20.68
+        },
+        {
+          "text": "takes",
+          "start": 20.68,
+          "end": 20.96
+        },
+        {
+          "text": "a",
+          "start": 20.96,
+          "end": 21.12
+        },
+        {
+          "text": "voice.",
+          "start": 21.12,
+          "end": 21.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "When",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "is",
+          "start": 0.19,
+          "end": 0.29
+        },
+        {
+          "text": "sung",
+          "start": 0.29,
+          "end": 0.47
+        },
+        {
+          "text": "right,",
+          "start": 0.47,
+          "end": 0.73
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "hall",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "takes",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "a",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "voice.",
+          "start": 1.67,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s4-08",
+      "script": "Sable wore his red scarf. He whispered, 'Never right.'",
+      "heard": "Sable wore his red scarf. He whispered, never right. Lucy",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sable",
+          "start": 22.54,
+          "end": 22.6
+        },
+        {
+          "text": "wore",
+          "start": 22.6,
+          "end": 22.78
+        },
+        {
+          "text": "his",
+          "start": 22.78,
+          "end": 22.9
+        },
+        {
+          "text": "red",
+          "start": 22.9,
+          "end": 22.98
+        },
+        {
+          "text": "scarf.",
+          "start": 22.98,
+          "end": 23.14
+        },
+        {
+          "text": "He",
+          "start": 23.6,
+          "end": 23.64
+        },
+        {
+          "text": "whispered,",
+          "start": 23.64,
+          "end": 23.72
+        },
+        {
+          "text": "'Never",
+          "start": 24.44,
+          "end": 24.44
+        },
+        {
+          "text": "right.'",
+          "start": 24.44,
+          "end": 24.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sable",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "wore",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "his",
+          "start": 0.33,
+          "end": 0.45
+        },
+        {
+          "text": "red",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "scarf.",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "He",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "text": "whispered,",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "text": "'Never",
+          "start": 1.99,
+          "end": 2.05
+        },
+        {
+          "text": "right.'",
+          "start": 1.99,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s4-09",
+      "script": "Lucy knows the right words by heart.",
+      "heard": "knows the right words by heart. Lucy",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Lucy",
+          "start": 25.3,
+          "end": 25.56
+        },
+        {
+          "text": "knows",
+          "start": 25.56,
+          "end": 25.9
+        },
+        {
+          "text": "the",
+          "start": 25.9,
+          "end": 26.12
+        },
+        {
+          "text": "right",
+          "start": 26.12,
+          "end": 26.26
+        },
+        {
+          "text": "words",
+          "start": 26.26,
+          "end": 26.5
+        },
+        {
+          "text": "by",
+          "start": 26.5,
+          "end": 26.78
+        },
+        {
+          "text": "heart.",
+          "start": 26.78,
+          "end": 26.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Lucy",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "knows",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "right",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "words",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "by",
+          "start": 1.05,
+          "end": 1.33
+        },
+        {
+          "text": "heart.",
+          "start": 1.33,
+          "end": 1.53
+        }
+      ]
+    },
+    {
+      "id": "s4-10",
+      "script": "Lucy tugged my sleeve. 'Sing it right.'",
+      "heard": "tugged my sleeve. Sing it right. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Lucy",
+          "start": 28.0,
+          "end": 28.52
+        },
+        {
+          "text": "tugged",
+          "start": 28.52,
+          "end": 29.02
+        },
+        {
+          "text": "my",
+          "start": 29.02,
+          "end": 29.12
+        },
+        {
+          "text": "sleeve.",
+          "start": 29.12,
+          "end": 29.4
+        },
+        {
+          "text": "'Sing",
+          "start": 29.84,
+          "end": 29.98
+        },
+        {
+          "text": "it",
+          "start": 29.98,
+          "end": 30.14
+        },
+        {
+          "text": "right.'",
+          "start": 30.14,
+          "end": 30.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Lucy",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "tugged",
+          "start": 0.07,
+          "end": 0.57
+        },
+        {
+          "text": "my",
+          "start": 0.57,
+          "end": 0.67
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.67,
+          "end": 0.95
+        },
+        {
+          "text": "'Sing",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "it",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "right.'",
+          "start": 1.69,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s4-11",
+      "script": "The organ started. Everyone sang wrong.",
+      "heard": "organ started, everyone sang wrong. Owen",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 31.0,
+          "end": 31.52
+        },
+        {
+          "text": "organ",
+          "start": 31.52,
+          "end": 31.72
+        },
+        {
+          "text": "started.",
+          "start": 31.72,
+          "end": 32.1
+        },
+        {
+          "text": "Everyone",
+          "start": 32.52,
+          "end": 32.74
+        },
+        {
+          "text": "sang",
+          "start": 32.74,
+          "end": 33.04
+        },
+        {
+          "text": "wrong.",
+          "start": 33.04,
+          "end": 33.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "organ",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "started.",
+          "start": 0.27,
+          "end": 0.65
+        },
+        {
+          "text": "Everyone",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "sang",
+          "start": 1.29,
+          "end": 1.59
+        },
+        {
+          "text": "wrong.",
+          "start": 1.59,
+          "end": 1.85
+        }
+      ]
+    },
+    {
+      "id": "s4-12",
+      "script": "Owen covered Lucy's mouth.",
+      "heard": "covered Lucy's mouth.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Owen",
+          "start": 34.36,
+          "end": 34.62
+        },
+        {
+          "text": "covered",
+          "start": 34.62,
+          "end": 34.88
+        },
+        {
+          "text": "Lucy's",
+          "start": 34.88,
+          "end": 35.42
+        },
+        {
+          "text": "mouth.",
+          "start": 35.42,
+          "end": 35.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Owen",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "covered",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "Lucy's",
+          "start": 0.43,
+          "end": 0.97
+        },
+        {
+          "text": "mouth.",
+          "start": 0.97,
+          "end": 1.15
+        }
+      ]
+    },
+    {
+      "id": "s4-13",
+      "script": "I stood up and sang the last line.",
+      "heard": "I stood up and sang the last line. One",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 37.44,
+          "end": 37.5
+        },
+        {
+          "text": "stood",
+          "start": 37.5,
+          "end": 37.66
+        },
+        {
+          "text": "up",
+          "start": 37.66,
+          "end": 37.82
+        },
+        {
+          "text": "and",
+          "start": 37.82,
+          "end": 37.94
+        },
+        {
+          "text": "sang",
+          "start": 37.94,
+          "end": 38.1
+        },
+        {
+          "text": "the",
+          "start": 38.1,
+          "end": 38.28
+        },
+        {
+          "text": "last",
+          "start": 38.28,
+          "end": 38.44
+        },
+        {
+          "text": "line.",
+          "start": 38.44,
+          "end": 38.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "stood",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "up",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "and",
+          "start": 0.37,
+          "end": 0.49
+        },
+        {
+          "text": "sang",
+          "start": 0.49,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "last",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "line.",
+          "start": 0.99,
+          "end": 1.37
+        }
+      ]
+    },
+    {
+      "id": "s4-14",
+      "script": "One word right. The hall went cold.",
+      "heard": "word right, the hall went cold. Sing",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 40.36,
+          "end": 40.56
+        },
+        {
+          "text": "word",
+          "start": 40.56,
+          "end": 40.82
+        },
+        {
+          "text": "right.",
+          "start": 40.82,
+          "end": 41.08
+        },
+        {
+          "text": "The",
+          "start": 41.42,
+          "end": 41.52
+        },
+        {
+          "text": "hall",
+          "start": 41.52,
+          "end": 41.68
+        },
+        {
+          "text": "went",
+          "start": 41.68,
+          "end": 41.88
+        },
+        {
+          "text": "cold.",
+          "start": 41.88,
+          "end": 42.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "word",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "right.",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "hall",
+          "start": 1.07,
+          "end": 1.23
+        },
+        {
+          "text": "went",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "cold.",
+          "start": 1.43,
+          "end": 1.71
+        }
+      ]
+    },
+    {
+      "id": "s4-15",
+      "script": "Sing it right, or sing it wrong?",
+      "heard": "it right or sing it wrong. Every",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sing",
+          "start": 43.28,
+          "end": 43.56
+        },
+        {
+          "text": "it",
+          "start": 43.56,
+          "end": 43.68
+        },
+        {
+          "text": "right,",
+          "start": 43.68,
+          "end": 43.86
+        },
+        {
+          "text": "or",
+          "start": 43.86,
+          "end": 44.26
+        },
+        {
+          "text": "sing",
+          "start": 44.26,
+          "end": 44.42
+        },
+        {
+          "text": "it",
+          "start": 44.42,
+          "end": 44.52
+        },
+        {
+          "text": "wrong?",
+          "start": 44.52,
+          "end": 44.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sing",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "right,",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "or",
+          "start": 0.41,
+          "end": 0.81
+        },
+        {
+          "text": "sing",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "it",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "wrong?",
+          "start": 1.07,
+          "end": 1.23
+        }
+      ]
+    },
+    {
+      "id": "s4-16",
+      "script": "Every candle in the hall went out.",
+      "heard": "candle in the hall went out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 46.06,
+          "end": 46.58
+        },
+        {
+          "text": "candle",
+          "start": 46.58,
+          "end": 46.9
+        },
+        {
+          "text": "in",
+          "start": 46.9,
+          "end": 47.16
+        },
+        {
+          "text": "the",
+          "start": 47.16,
+          "end": 47.24
+        },
+        {
+          "text": "hall",
+          "start": 47.24,
+          "end": 47.4
+        },
+        {
+          "text": "went",
+          "start": 47.4,
+          "end": 47.62
+        },
+        {
+          "text": "out.",
+          "start": 47.62,
+          "end": 47.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "candle",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "the",
+          "start": 0.71,
+          "end": 0.79
+        },
+        {
+          "text": "hall",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "went",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "out.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ]
+    },
+    {
+      "id": "s4-17",
+      "script": "A voice whispered my name. 'Laura.'",
+      "heard": "A voice whispered my name. Laura. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "A",
+          "start": 49.46,
+          "end": 49.5
+        },
+        {
+          "text": "voice",
+          "start": 49.5,
+          "end": 49.78
+        },
+        {
+          "text": "whispered",
+          "start": 49.78,
+          "end": 50.1
+        },
+        {
+          "text": "my",
+          "start": 50.1,
+          "end": 50.36
+        },
+        {
+          "text": "name.",
+          "start": 50.36,
+          "end": 50.56
+        },
+        {
+          "text": "'Laura.'",
+          "start": 50.82,
+          "end": 51.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "A",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "voice",
+          "start": 0.05,
+          "end": 0.33
+        },
+        {
+          "text": "whispered",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "my",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "name.",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "'Laura.'",
+          "start": 1.37,
+          "end": 1.65
+        }
+      ]
+    },
+    {
+      "id": "s4-18",
+      "script": "The choir turned. Their mouths did not move.",
+      "heard": "choir turned, their mouths did not move. My",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 52.04,
+          "end": 52.5
+        },
+        {
+          "text": "choir",
+          "start": 52.5,
+          "end": 52.68
+        },
+        {
+          "text": "turned.",
+          "start": 52.68,
+          "end": 53.06
+        },
+        {
+          "text": "Their",
+          "start": 53.46,
+          "end": 53.54
+        },
+        {
+          "text": "mouths",
+          "start": 53.54,
+          "end": 53.76
+        },
+        {
+          "text": "did",
+          "start": 53.76,
+          "end": 54.1
+        },
+        {
+          "text": "not",
+          "start": 54.1,
+          "end": 54.24
+        },
+        {
+          "text": "move.",
+          "start": 54.24,
+          "end": 54.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "choir",
+          "start": 0.05,
+          "end": 0.23
+        },
+        {
+          "text": "turned.",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "Their",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "mouths",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "did",
+          "start": 1.31,
+          "end": 1.65
+        },
+        {
+          "text": "not",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "move.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s4-19",
+      "script": "My mouth moved alone. Every word came out.",
+      "heard": "mouth moved alone. Every word came out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 55.32,
+          "end": 55.54
+        },
+        {
+          "text": "mouth",
+          "start": 55.54,
+          "end": 55.74
+        },
+        {
+          "text": "moved",
+          "start": 55.74,
+          "end": 56.08
+        },
+        {
+          "text": "alone.",
+          "start": 56.08,
+          "end": 56.36
+        },
+        {
+          "text": "Every",
+          "start": 56.36,
+          "end": 56.86
+        },
+        {
+          "text": "word",
+          "start": 56.86,
+          "end": 57.18
+        },
+        {
+          "text": "came",
+          "start": 57.18,
+          "end": 57.4
+        },
+        {
+          "text": "out.",
+          "start": 57.4,
+          "end": 57.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "mouth",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "moved",
+          "start": 0.29,
+          "end": 0.63
+        },
+        {
+          "text": "alone.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "Every",
+          "start": 0.91,
+          "end": 1.41
+        },
+        {
+          "text": "word",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "came",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "out.",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s4-20",
+      "script": "The hall took my voice. Now I sing forever.",
+      "heard": "The hall took my voice, now I sing forever.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 58.5,
+          "end": 58.5
+        },
+        {
+          "text": "hall",
+          "start": 58.5,
+          "end": 58.68
+        },
+        {
+          "text": "took",
+          "start": 58.68,
+          "end": 58.92
+        },
+        {
+          "text": "my",
+          "start": 58.92,
+          "end": 59.12
+        },
+        {
+          "text": "voice.",
+          "start": 59.12,
+          "end": 59.38
+        },
+        {
+          "text": "Now",
+          "start": 59.78,
+          "end": 59.94
+        },
+        {
+          "text": "I",
+          "start": 59.94,
+          "end": 60.14
+        },
+        {
+          "text": "sing",
+          "start": 60.14,
+          "end": 60.32
+        },
+        {
+          "text": "forever.",
+          "start": 60.32,
+          "end": 60.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "hall",
+          "start": 0.05,
+          "end": 0.23
+        },
+        {
+          "text": "took",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "my",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "voice.",
+          "start": 0.67,
+          "end": 0.93
+        },
+        {
+          "text": "Now",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "I",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "sing",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "forever.",
+          "start": 1.87,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s4-21",
+      "script": "Comment SING if you want the rest.",
+      "heard": "Comment sing if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.38,
+          "end": 61.68
+        },
+        {
+          "text": "SING",
+          "start": 61.68,
+          "end": 61.96
+        },
+        {
+          "text": "if",
+          "start": 61.96,
+          "end": 62.22
+        },
+        {
+          "text": "you",
+          "start": 62.22,
+          "end": 62.34
+        },
+        {
+          "text": "want",
+          "start": 62.34,
+          "end": 62.48
+        },
+        {
+          "text": "the",
+          "start": 62.48,
+          "end": 62.6
+        },
+        {
+          "text": "rest.",
+          "start": 62.6,
+          "end": 62.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "SING",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "if",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "you",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "want",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "rest.",
+          "start": 1.15,
+          "end": 1.31
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1170 @@
+{
+  "slug": "story-dinner-stay",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s5-01": {
+      "audio": "audio/story-dinner-stay/s5-01.mp3",
+      "voice": "In this fucking town, nobody leaves before twelve. Unless they take your seat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "town,",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "nobody",
+          "start": 0.73,
+          "end": 0.99
+        },
+        {
+          "text": "leaves",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "before",
+          "start": 1.13,
+          "end": 1.37
+        },
+        {
+          "text": "twelve.",
+          "start": 1.37,
+          "end": 1.63
+        },
+        {
+          "text": "Unless",
+          "start": 1.85,
+          "end": 2.01
+        },
+        {
+          "text": "they",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "take",
+          "start": 2.15,
+          "end": 2.27
+        },
+        {
+          "text": "your",
+          "start": 2.27,
+          "end": 2.39
+        },
+        {
+          "text": "seat.",
+          "start": 2.39,
+          "end": 2.55
+        }
+      ],
+      "heard": "In this fucking town, nobody leaves before 12, unless they take your seat.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-02": {
+      "audio": "audio/story-dinner-stay/s5-02.mp3",
+      "voice": "My brother Gil is seven.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "Gil",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "is",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "seven.",
+          "start": 0.71,
+          "end": 1.03
+        }
+      ],
+      "heard": "My brother Gil is 7.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-03": {
+      "audio": "audio/story-dinner-stay/s5-03.mp3",
+      "voice": "Every Christmas we eat at Mabel's table.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "Christmas",
+          "start": 0.13,
+          "end": 0.49
+        },
+        {
+          "text": "we",
+          "start": 0.49,
+          "end": 0.85
+        },
+        {
+          "text": "eat",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "at",
+          "start": 1.03,
+          "end": 1.27
+        },
+        {
+          "text": "Mabel's",
+          "start": 1.27,
+          "end": 1.57
+        },
+        {
+          "text": "table.",
+          "start": 1.57,
+          "end": 1.73
+        }
+      ],
+      "heard": "Every Christmas we eat at Mabel's table. Nobody",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-04": {
+      "audio": "audio/story-dinner-stay/s5-04.mp3",
+      "voice": "Nobody leaves before the clock strikes twelve.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nobody",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "leaves",
+          "start": 0.15,
+          "end": 0.55
+        },
+        {
+          "text": "before",
+          "start": 0.55,
+          "end": 0.91
+        },
+        {
+          "text": "the",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "clock",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "strikes",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "twelve.",
+          "start": 1.55,
+          "end": 1.97
+        }
+      ],
+      "heard": "leaves before the clock strikes 12.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-05": {
+      "audio": "audio/story-dinner-stay/s5-05.mp3",
+      "voice": "Last year Uncle Quill stood up at nine.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "year",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "Uncle",
+          "start": 0.49,
+          "end": 0.67
+        },
+        {
+          "text": "Quill",
+          "start": 0.67,
+          "end": 0.95
+        },
+        {
+          "text": "stood",
+          "start": 0.95,
+          "end": 1.15
+        },
+        {
+          "text": "up",
+          "start": 1.15,
+          "end": 1.29
+        },
+        {
+          "text": "at",
+          "start": 1.29,
+          "end": 1.39
+        },
+        {
+          "text": "nine.",
+          "start": 1.39,
+          "end": 1.61
+        }
+      ],
+      "heard": "Last year, Uncle Quill stood up at 9.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-06": {
+      "audio": "audio/story-dinner-stay/s5-06.mp3",
+      "voice": "He sat back down. His hair turned gray.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "sat",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "back",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "down.",
+          "start": 0.47,
+          "end": 0.77
+        },
+        {
+          "text": "His",
+          "start": 1.11,
+          "end": 1.21
+        },
+        {
+          "text": "hair",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "turned",
+          "start": 1.39,
+          "end": 1.63
+        },
+        {
+          "text": "gray.",
+          "start": 1.63,
+          "end": 1.91
+        }
+      ],
+      "heard": "He sat back down, his hair turned gray.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-07": {
+      "audio": "audio/story-dinner-stay/s5-07.mp3",
+      "voice": "Mabel says the seat keeps us here.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.752,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mabel",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "says",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.71
+        },
+        {
+          "text": "seat",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "keeps",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "us",
+          "start": 1.11,
+          "end": 1.27
+        },
+        {
+          "text": "here.",
+          "start": 1.27,
+          "end": 1.51
+        }
+      ],
+      "heard": "Mabel says the seat keeps us here.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-08": {
+      "audio": "audio/story-dinner-stay/s5-08.mp3",
+      "voice": "One chair at the table is always empty.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "chair",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "at",
+          "start": 0.35,
+          "end": 0.53
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.59
+        },
+        {
+          "text": "table",
+          "start": 0.59,
+          "end": 0.87
+        },
+        {
+          "text": "is",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "always",
+          "start": 1.19,
+          "end": 1.47
+        },
+        {
+          "text": "empty.",
+          "start": 1.47,
+          "end": 1.85
+        }
+      ],
+      "heard": "One chair at the table is always empty.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-09": {
+      "audio": "audio/story-dinner-stay/s5-09.mp3",
+      "voice": "There is one plate nobody touches.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "There",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "is",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "one",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "plate",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "nobody",
+          "start": 0.69,
+          "end": 1.01
+        },
+        {
+          "text": "touches.",
+          "start": 1.01,
+          "end": 1.45
+        }
+      ],
+      "heard": "There is one plate nobody touches. Quill",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-10": {
+      "audio": "audio/story-dinner-stay/s5-10.mp3",
+      "voice": "Quill wore his gray coat. He stared at it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Quill",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "wore",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "his",
+          "start": 0.35,
+          "end": 0.53
+        },
+        {
+          "text": "gray",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "coat.",
+          "start": 0.71,
+          "end": 1.01
+        },
+        {
+          "text": "He",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "stared",
+          "start": 1.43,
+          "end": 1.63
+        },
+        {
+          "text": "at",
+          "start": 1.63,
+          "end": 1.91
+        },
+        {
+          "text": "it.",
+          "start": 1.91,
+          "end": 2.09
+        }
+      ],
+      "heard": "wore his gray coat. He stared at it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-11": {
+      "audio": "audio/story-dinner-stay/s5-11.mp3",
+      "voice": "At twelve the door opens once.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "twelve",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.59
+        },
+        {
+          "text": "door",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "opens",
+          "start": 0.69,
+          "end": 1.03
+        },
+        {
+          "text": "once.",
+          "start": 1.03,
+          "end": 1.29
+        }
+      ],
+      "heard": "At 12, the door opens once. Whoever",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-12": {
+      "audio": "audio/story-dinner-stay/s5-12.mp3",
+      "voice": "Whoever sits in the empty chair can go.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Whoever",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sits",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "in",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.73
+        },
+        {
+          "text": "empty",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "chair",
+          "start": 0.89,
+          "end": 1.23
+        },
+        {
+          "text": "can",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "go.",
+          "start": 1.47,
+          "end": 1.71
+        }
+      ],
+      "heard": "sits in the empty chair can go. Gil",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-13": {
+      "audio": "audio/story-dinner-stay/s5-13.mp3",
+      "voice": "Gil slid off the bench. 'I want to go.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gil",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "slid",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "off",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "text": "bench.",
+          "start": 0.67,
+          "end": 0.93
+        },
+        {
+          "text": "'I",
+          "start": 1.19,
+          "end": 1.33
+        },
+        {
+          "text": "want",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "to",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "go.'",
+          "start": 1.69,
+          "end": 1.91
+        }
+      ],
+      "heard": "slid off the bench. I want to go. Mabel",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-14": {
+      "audio": "audio/story-dinner-stay/s5-14.mp3",
+      "voice": "Mabel grabbed his arm. 'Not you, Gil.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mabel",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "grabbed",
+          "start": 0.21,
+          "end": 0.49
+        },
+        {
+          "text": "his",
+          "start": 0.49,
+          "end": 0.85
+        },
+        {
+          "text": "arm.",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "text": "'Not",
+          "start": 1.29,
+          "end": 1.53
+        },
+        {
+          "text": "you,",
+          "start": 1.53,
+          "end": 1.73
+        },
+        {
+          "text": "Gil.'",
+          "start": 1.81,
+          "end": 1.97
+        }
+      ],
+      "heard": "grabbed his arm. Not you, Gil. Keep",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-15": {
+      "audio": "audio/story-dinner-stay/s5-15.mp3",
+      "voice": "Keep Gil here, or take the empty chair?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Keep",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "Gil",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "here,",
+          "start": 0.29,
+          "end": 0.65
+        },
+        {
+          "text": "or",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "take",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "the",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "empty",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "chair?",
+          "start": 1.49,
+          "end": 1.85
+        }
+      ],
+      "heard": "Gil here, or take the empty chair.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-16": {
+      "audio": "audio/story-dinner-stay/s5-16.mp3",
+      "voice": "I stood up. 'Gil can go, Mabel. I will sit.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "stood",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "up.",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "'Gil",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "can",
+          "start": 0.87,
+          "end": 1.07
+        },
+        {
+          "text": "go,",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "Mabel.",
+          "start": 1.31,
+          "end": 1.71
+        },
+        {
+          "text": "I",
+          "start": 2.01,
+          "end": 2.07
+        },
+        {
+          "text": "will",
+          "start": 2.07,
+          "end": 2.17
+        },
+        {
+          "text": "sit.'",
+          "start": 2.17,
+          "end": 2.39
+        }
+      ],
+      "heard": "I stood up, Gil can go Mabel. I will sit.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-17": {
+      "audio": "audio/story-dinner-stay/s5-17.mp3",
+      "voice": "Mabel smiled and nodded. 'Sit, Willa.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mabel",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "smiled",
+          "start": 0.17,
+          "end": 0.45
+        },
+        {
+          "text": "and",
+          "start": 0.45,
+          "end": 0.85
+        },
+        {
+          "text": "nodded.",
+          "start": 0.85,
+          "end": 1.09
+        },
+        {
+          "text": "'Sit,",
+          "start": 1.43,
+          "end": 1.63
+        },
+        {
+          "text": "Willa.'",
+          "start": 1.75,
+          "end": 2.01
+        }
+      ],
+      "heard": "Mabel smiled and nodded. Sit, Willa. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-18": {
+      "audio": "audio/story-dinner-stay/s5-18.mp3",
+      "voice": "I sat in the cold empty chair.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "sat",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "in",
+          "start": 0.25,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.51
+        },
+        {
+          "text": "cold",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "empty",
+          "start": 0.67,
+          "end": 0.99
+        },
+        {
+          "text": "chair.",
+          "start": 0.99,
+          "end": 1.39
+        }
+      ],
+      "heard": "sat in the cold empty chair. The chair",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-19": {
+      "audio": "audio/story-dinner-stay/s5-19.mp3",
+      "voice": "The chair went warm. Mabel untied her apron.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "chair",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "went",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "warm.",
+          "start": 0.41,
+          "end": 0.69
+        },
+        {
+          "text": "Mabel",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "untied",
+          "start": 1.31,
+          "end": 1.91
+        },
+        {
+          "text": "her",
+          "start": 1.91,
+          "end": 2.07
+        },
+        {
+          "text": "apron.",
+          "start": 2.07,
+          "end": 2.35
+        }
+      ],
+      "heard": "went warm. Mabel untied her apron.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-20": {
+      "audio": "audio/story-dinner-stay/s5-20.mp3",
+      "voice": "She walked out. I am still at the table.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "walked",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "out.",
+          "start": 0.29,
+          "end": 0.57
+        },
+        {
+          "text": "I",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "am",
+          "start": 1.01,
+          "end": 1.11
+        },
+        {
+          "text": "still",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "at",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "the",
+          "start": 1.51,
+          "end": 1.59
+        },
+        {
+          "text": "table.",
+          "start": 1.59,
+          "end": 1.93
+        }
+      ],
+      "heard": "She walked out. I am still at the table. Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-21": {
+      "audio": "audio/story-dinner-stay/s5-21.mp3",
+      "voice": "Comment PLATE if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "PLATE",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "if",
+          "start": 0.47,
+          "end": 0.75
+        },
+        {
+          "text": "you",
+          "start": 0.75,
+          "end": 0.85
+        },
+        {
+          "text": "want",
+          "start": 0.85,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "rest.",
+          "start": 1.13,
+          "end": 1.33
+        }
+      ],
+      "heard": "plate if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

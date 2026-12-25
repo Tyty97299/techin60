@@ -637,7 +637,7 @@ export const Story3DView: React.FC<{
             data-sanity="1"
             style={{
               fontFamily: theme.fonts.display,
-              fontSize: 122,
+              fontSize: Math.min(122, Math.max(64, Math.floor(928 / (Math.max(1, (scene.hook.big || '').length) * 0.4)))),
               lineHeight: 0.95,
               letterSpacing: 1,
               color: palette.accent,
@@ -717,7 +717,7 @@ export const Story3DView: React.FC<{
             data-sanity="1"
             style={{
               fontFamily: theme.fonts.display,
-              fontSize: 188,
+              fontSize: Math.min(188, Math.max(56, Math.floor(850 / (Math.max(1, (scene.end.label || 'PART 1').length) * 0.4)))),
               lineHeight: 0.92,
               letterSpacing: 2,
               color: palette.accent,

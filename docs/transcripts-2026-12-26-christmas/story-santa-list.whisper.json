@@ -1,0 +1,1682 @@
+{
+  "slug": "story-santa-list",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, Santa takes one child, unless you rename him. My brother Kit is seven. Mr. Kringle keeps the list open. Kit's name is written in red. Every Christmas one name turns red. The list takes the child at midnight. I grabbed the pen, Kit no. The rule says, rename the Santa. Dove whispered, Write someone older. The clock struck twelve. One line was blank. Midnight, the big doors locked. Mr. Kringle smiled. Choose the name. My hand shook. The pen touched paper. I wrote my own name, Vera. Give him Kit, or give him me. Mr. Kringle read it. Vera. Mr. Kringle laughed. His gold cap shook. He took off the cap. The beard fell. Kringle held out the cap. Santa is a giver. The cap fit me. The list said KIT. Comment list if you want the rest.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "In this fucking town, Santa takes one child. Unless you rename him.",
+      "heard": "In this fucking town, Santa takes one child, unless you rename him. My",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "town,",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "Santa",
+          "start": 0.82,
+          "end": 0.94
+        },
+        {
+          "text": "takes",
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "text": "one",
+          "start": 1.18,
+          "end": 1.3
+        },
+        {
+          "text": "child.",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "Unless",
+          "start": 1.74,
+          "end": 1.88
+        },
+        {
+          "text": "you",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "rename",
+          "start": 2.04,
+          "end": 2.14
+        },
+        {
+          "text": "him.",
+          "start": 2.14,
+          "end": 2.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "Santa",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "takes",
+          "start": 0.89,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "child.",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "Unless",
+          "start": 1.69,
+          "end": 1.83
+        },
+        {
+          "text": "you",
+          "start": 1.83,
+          "end": 1.99
+        },
+        {
+          "text": "rename",
+          "start": 1.99,
+          "end": 2.09
+        },
+        {
+          "text": "him.",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "My brother Kit is seven.",
+      "heard": "brother Kit is seven. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.1,
+          "end": 4.56
+        },
+        {
+          "text": "brother",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "text": "Kit",
+          "start": 4.8,
+          "end": 5.0
+        },
+        {
+          "text": "is",
+          "start": 5.0,
+          "end": 5.18
+        },
+        {
+          "text": "seven.",
+          "start": 5.18,
+          "end": 5.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "brother",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "Kit",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "is",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "seven.",
+          "start": 0.73,
+          "end": 1.01
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "Mr. Kringle keeps the list open.",
+      "heard": "Kringle keeps the list open. Kit's",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 7.26,
+          "end": 7.72
+        },
+        {
+          "text": "Kringle",
+          "start": 8.16,
+          "end": 8.36
+        },
+        {
+          "text": "keeps",
+          "start": 8.36,
+          "end": 8.56
+        },
+        {
+          "text": "the",
+          "start": 8.56,
+          "end": 8.8
+        },
+        {
+          "text": "list",
+          "start": 8.8,
+          "end": 8.9
+        },
+        {
+          "text": "open.",
+          "start": 8.9,
+          "end": 9.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Kringle",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "keeps",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "the",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "list",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "open.",
+          "start": 1.45,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "Kit's name is written in red.",
+      "heard": "name is written in red.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Kit's",
+          "start": 10.24,
+          "end": 10.7
+        },
+        {
+          "text": "name",
+          "start": 10.7,
+          "end": 10.86
+        },
+        {
+          "text": "is",
+          "start": 10.86,
+          "end": 11.04
+        },
+        {
+          "text": "written",
+          "start": 11.04,
+          "end": 11.26
+        },
+        {
+          "text": "in",
+          "start": 11.26,
+          "end": 11.44
+        },
+        {
+          "text": "red.",
+          "start": 11.44,
+          "end": 11.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Kit's",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "name",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "is",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "written",
+          "start": 0.59,
+          "end": 0.81
+        },
+        {
+          "text": "in",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "red.",
+          "start": 0.99,
+          "end": 1.21
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "Every Christmas, one name turns red.",
+      "heard": "Every Christmas one name turns red.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 13.52,
+          "end": 13.6
+        },
+        {
+          "text": "Christmas,",
+          "start": 13.6,
+          "end": 13.94
+        },
+        {
+          "text": "one",
+          "start": 13.94,
+          "end": 14.42
+        },
+        {
+          "text": "name",
+          "start": 14.42,
+          "end": 14.62
+        },
+        {
+          "text": "turns",
+          "start": 14.62,
+          "end": 14.92
+        },
+        {
+          "text": "red.",
+          "start": 14.92,
+          "end": 15.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "Christmas,",
+          "start": 0.15,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.97
+        },
+        {
+          "text": "name",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "turns",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "red.",
+          "start": 1.47,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "The list takes the child at midnight.",
+      "heard": "The list takes the child at midnight.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 16.46,
+          "end": 16.52
+        },
+        {
+          "text": "list",
+          "start": 16.52,
+          "end": 16.64
+        },
+        {
+          "text": "takes",
+          "start": 16.64,
+          "end": 16.98
+        },
+        {
+          "text": "the",
+          "start": 16.98,
+          "end": 17.2
+        },
+        {
+          "text": "child",
+          "start": 17.2,
+          "end": 17.48
+        },
+        {
+          "text": "at",
+          "start": 17.48,
+          "end": 17.66
+        },
+        {
+          "text": "midnight.",
+          "start": 17.66,
+          "end": 17.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "list",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "takes",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.75
+        },
+        {
+          "text": "child",
+          "start": 0.75,
+          "end": 1.03
+        },
+        {
+          "text": "at",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "midnight.",
+          "start": 1.21,
+          "end": 1.33
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "I grabbed the pen. 'Kit, no.'",
+      "heard": "I grabbed the pen, Kit no. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 19.48,
+          "end": 19.54
+        },
+        {
+          "text": "grabbed",
+          "start": 19.54,
+          "end": 19.7
+        },
+        {
+          "text": "the",
+          "start": 19.7,
+          "end": 20.0
+        },
+        {
+          "text": "pen.",
+          "start": 20.0,
+          "end": 20.14
+        },
+        {
+          "text": "'Kit,",
+          "start": 20.5,
+          "end": 20.6
+        },
+        {
+          "text": "no.'",
+          "start": 20.6,
+          "end": 20.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "the",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "pen.",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "'Kit,",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "no.'",
+          "start": 1.15,
+          "end": 1.39
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "The rule says: rename the Santa.",
+      "heard": "rule says, rename the Santa.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 22.04,
+          "end": 22.5
+        },
+        {
+          "text": "rule",
+          "start": 22.5,
+          "end": 22.64
+        },
+        {
+          "text": "says:",
+          "start": 22.64,
+          "end": 22.98
+        },
+        {
+          "text": "rename",
+          "start": 23.34,
+          "end": 23.46
+        },
+        {
+          "text": "the",
+          "start": 23.46,
+          "end": 23.72
+        },
+        {
+          "text": "Santa.",
+          "start": 23.72,
+          "end": 23.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "rule",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "says:",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "rename",
+          "start": 0.89,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.27
+        },
+        {
+          "text": "Santa.",
+          "start": 1.27,
+          "end": 1.47
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "Dove whispered, 'Write someone older.'",
+      "heard": "Dove whispered, Write someone older. The clock",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Dove",
+          "start": 25.4,
+          "end": 25.62
+        },
+        {
+          "text": "whispered,",
+          "start": 25.62,
+          "end": 25.8
+        },
+        {
+          "text": "'Write",
+          "start": 26.28,
+          "end": 26.46
+        },
+        {
+          "text": "someone",
+          "start": 26.46,
+          "end": 26.84
+        },
+        {
+          "text": "older.'",
+          "start": 26.84,
+          "end": 27.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Dove",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "whispered,",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "'Write",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "someone",
+          "start": 1.01,
+          "end": 1.39
+        },
+        {
+          "text": "older.'",
+          "start": 1.39,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "The clock struck twelve. One line was blank.",
+      "heard": "struck twelve. One line was blank. Midnight,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 27.14,
+          "end": 27.44
+        },
+        {
+          "text": "clock",
+          "start": 27.44,
+          "end": 28.68
+        },
+        {
+          "text": "struck",
+          "start": 28.68,
+          "end": 28.9
+        },
+        {
+          "text": "twelve.",
+          "start": 28.9,
+          "end": 29.2
+        },
+        {
+          "text": "One",
+          "start": 29.76,
+          "end": 29.78
+        },
+        {
+          "text": "line",
+          "start": 29.78,
+          "end": 30.06
+        },
+        {
+          "text": "was",
+          "start": 30.06,
+          "end": 30.24
+        },
+        {
+          "text": "blank.",
+          "start": 30.24,
+          "end": 30.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "clock",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "struck",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "twelve.",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "One",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "line",
+          "start": 1.33,
+          "end": 1.61
+        },
+        {
+          "text": "was",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "blank.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "Midnight. The big doors locked.",
+      "heard": "the big doors locked. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Midnight.",
+          "start": 31.34,
+          "end": 31.64
+        },
+        {
+          "text": "The",
+          "start": 32.12,
+          "end": 32.24
+        },
+        {
+          "text": "big",
+          "start": 32.24,
+          "end": 32.38
+        },
+        {
+          "text": "doors",
+          "start": 32.38,
+          "end": 32.62
+        },
+        {
+          "text": "locked.",
+          "start": 32.62,
+          "end": 32.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Midnight.",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "The",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "big",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "doors",
+          "start": 0.93,
+          "end": 1.17
+        },
+        {
+          "text": "locked.",
+          "start": 1.17,
+          "end": 1.53
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "Mr. Kringle smiled. 'Choose the name.'",
+      "heard": "Kringle smiled. Choose the name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 34.2,
+          "end": 34.68
+        },
+        {
+          "text": "Kringle",
+          "start": 35.16,
+          "end": 35.36
+        },
+        {
+          "text": "smiled.",
+          "start": 35.36,
+          "end": 35.66
+        },
+        {
+          "text": "'Choose",
+          "start": 36.04,
+          "end": 36.28
+        },
+        {
+          "text": "the",
+          "start": 36.28,
+          "end": 36.52
+        },
+        {
+          "text": "name.'",
+          "start": 36.52,
+          "end": 36.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Kringle",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "smiled.",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "'Choose",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "the",
+          "start": 1.83,
+          "end": 2.07
+        },
+        {
+          "text": "name.'",
+          "start": 2.07,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "My hand shook. The pen touched paper.",
+      "heard": "My hand shook. The pen touched paper.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 37.38,
+          "end": 37.54
+        },
+        {
+          "text": "hand",
+          "start": 37.54,
+          "end": 37.76
+        },
+        {
+          "text": "shook.",
+          "start": 37.76,
+          "end": 38.02
+        },
+        {
+          "text": "The",
+          "start": 38.4,
+          "end": 38.46
+        },
+        {
+          "text": "pen",
+          "start": 38.46,
+          "end": 38.58
+        },
+        {
+          "text": "touched",
+          "start": 38.58,
+          "end": 38.88
+        },
+        {
+          "text": "paper.",
+          "start": 38.88,
+          "end": 39.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "hand",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "shook.",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "The",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "pen",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "touched",
+          "start": 1.13,
+          "end": 1.43
+        },
+        {
+          "text": "paper.",
+          "start": 1.43,
+          "end": 1.71
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "I wrote my own name. Vera.",
+      "heard": "I wrote my own name, Vera. Give",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 40.44,
+          "end": 40.54
+        },
+        {
+          "text": "wrote",
+          "start": 40.54,
+          "end": 40.66
+        },
+        {
+          "text": "my",
+          "start": 40.66,
+          "end": 40.84
+        },
+        {
+          "text": "own",
+          "start": 40.84,
+          "end": 41.04
+        },
+        {
+          "text": "name.",
+          "start": 41.04,
+          "end": 41.4
+        },
+        {
+          "text": "Vera.",
+          "start": 41.6,
+          "end": 41.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wrote",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "own",
+          "start": 0.39,
+          "end": 0.59
+        },
+        {
+          "text": "name.",
+          "start": 0.59,
+          "end": 0.95
+        },
+        {
+          "text": "Vera.",
+          "start": 1.15,
+          "end": 1.25
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Give him Kit, or give him me?",
+      "heard": "him Kit, or give him me. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Give",
+          "start": 43.04,
+          "end": 43.52
+        },
+        {
+          "text": "him",
+          "start": 43.52,
+          "end": 43.66
+        },
+        {
+          "text": "Kit,",
+          "start": 43.66,
+          "end": 43.88
+        },
+        {
+          "text": "or",
+          "start": 44.22,
+          "end": 44.34
+        },
+        {
+          "text": "give",
+          "start": 44.34,
+          "end": 44.48
+        },
+        {
+          "text": "him",
+          "start": 44.48,
+          "end": 44.62
+        },
+        {
+          "text": "me?",
+          "start": 44.62,
+          "end": 44.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Give",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "him",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "Kit,",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "or",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "give",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "him",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "me?",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Mr. Kringle read it. 'Vera.'",
+      "heard": "Kringle read it. Vera. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 46.24,
+          "end": 46.72
+        },
+        {
+          "text": "Kringle",
+          "start": 47.02,
+          "end": 47.4
+        },
+        {
+          "text": "read",
+          "start": 47.4,
+          "end": 47.58
+        },
+        {
+          "text": "it.",
+          "start": 47.58,
+          "end": 47.82
+        },
+        {
+          "text": "'Vera.'",
+          "start": 48.08,
+          "end": 48.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Kringle",
+          "start": 0.57,
+          "end": 0.95
+        },
+        {
+          "text": "read",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "it.",
+          "start": 1.13,
+          "end": 1.37
+        },
+        {
+          "text": "'Vera.'",
+          "start": 1.63,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "Mr. Kringle laughed. His gold cap shook.",
+      "heard": "Kringle laughed. His gold cap shook.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 49.2,
+          "end": 49.68
+        },
+        {
+          "text": "Kringle",
+          "start": 50.0,
+          "end": 50.36
+        },
+        {
+          "text": "laughed.",
+          "start": 50.36,
+          "end": 50.58
+        },
+        {
+          "text": "His",
+          "start": 51.06,
+          "end": 51.12
+        },
+        {
+          "text": "gold",
+          "start": 51.12,
+          "end": 51.3
+        },
+        {
+          "text": "cap",
+          "start": 51.3,
+          "end": 51.54
+        },
+        {
+          "text": "shook.",
+          "start": 51.54,
+          "end": 51.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Kringle",
+          "start": 0.55,
+          "end": 0.91
+        },
+        {
+          "text": "laughed.",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "text": "His",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "text": "gold",
+          "start": 1.67,
+          "end": 1.85
+        },
+        {
+          "text": "cap",
+          "start": 1.85,
+          "end": 2.09
+        },
+        {
+          "text": "shook.",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "He took off the cap. The beard fell.",
+      "heard": "He took off the cap. The beard fell. Kringle",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 52.46,
+          "end": 52.54
+        },
+        {
+          "text": "took",
+          "start": 52.54,
+          "end": 52.68
+        },
+        {
+          "text": "off",
+          "start": 52.68,
+          "end": 52.84
+        },
+        {
+          "text": "the",
+          "start": 52.84,
+          "end": 52.98
+        },
+        {
+          "text": "cap.",
+          "start": 52.98,
+          "end": 53.14
+        },
+        {
+          "text": "The",
+          "start": 53.48,
+          "end": 53.56
+        },
+        {
+          "text": "beard",
+          "start": 53.56,
+          "end": 53.74
+        },
+        {
+          "text": "fell.",
+          "start": 53.74,
+          "end": 53.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "took",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "off",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.53
+        },
+        {
+          "text": "cap.",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "The",
+          "start": 1.03,
+          "end": 1.11
+        },
+        {
+          "text": "beard",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "fell.",
+          "start": 1.29,
+          "end": 1.51
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "Kringle held out the cap. 'Santa is a giver.'",
+      "heard": "held out the cap. Santa is a giver.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Kringle",
+          "start": 55.24,
+          "end": 55.72
+        },
+        {
+          "text": "held",
+          "start": 55.72,
+          "end": 55.92
+        },
+        {
+          "text": "out",
+          "start": 55.92,
+          "end": 56.12
+        },
+        {
+          "text": "the",
+          "start": 56.12,
+          "end": 56.24
+        },
+        {
+          "text": "cap.",
+          "start": 56.24,
+          "end": 56.44
+        },
+        {
+          "text": "'Santa",
+          "start": 56.44,
+          "end": 56.94
+        },
+        {
+          "text": "is",
+          "start": 56.94,
+          "end": 57.38
+        },
+        {
+          "text": "a",
+          "start": 57.38,
+          "end": 57.52
+        },
+        {
+          "text": "giver.'",
+          "start": 57.52,
+          "end": 57.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Kringle",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "held",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "out",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "cap.",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "'Santa",
+          "start": 0.99,
+          "end": 1.49
+        },
+        {
+          "text": "is",
+          "start": 1.49,
+          "end": 1.93
+        },
+        {
+          "text": "a",
+          "start": 1.93,
+          "end": 2.07
+        },
+        {
+          "text": "giver.'",
+          "start": 2.07,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "The cap fit me. The list said KIT.",
+      "heard": "The cap fit me. The list said KIT. Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 58.5,
+          "end": 58.52
+        },
+        {
+          "text": "cap",
+          "start": 58.52,
+          "end": 58.66
+        },
+        {
+          "text": "fit",
+          "start": 58.66,
+          "end": 58.92
+        },
+        {
+          "text": "me.",
+          "start": 58.92,
+          "end": 59.08
+        },
+        {
+          "text": "The",
+          "start": 59.44,
+          "end": 59.44
+        },
+        {
+          "text": "list",
+          "start": 59.44,
+          "end": 59.58
+        },
+        {
+          "text": "said",
+          "start": 59.58,
+          "end": 59.84
+        },
+        {
+          "text": "KIT.",
+          "start": 59.84,
+          "end": 60.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "cap",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "fit",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "me.",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "list",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "said",
+          "start": 1.13,
+          "end": 1.39
+        },
+        {
+          "text": "KIT.",
+          "start": 1.39,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "Comment LIST if you want the rest.",
+      "heard": "list if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.0,
+          "end": 61.56
+        },
+        {
+          "text": "LIST",
+          "start": 61.56,
+          "end": 61.88
+        },
+        {
+          "text": "if",
+          "start": 61.88,
+          "end": 62.24
+        },
+        {
+          "text": "you",
+          "start": 62.24,
+          "end": 62.38
+        },
+        {
+          "text": "want",
+          "start": 62.38,
+          "end": 62.54
+        },
+        {
+          "text": "the",
+          "start": 62.54,
+          "end": 62.66
+        },
+        {
+          "text": "rest.",
+          "start": 62.66,
+          "end": 62.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "LIST",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "if",
+          "start": 0.43,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "want",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "the",
+          "start": 1.09,
+          "end": 1.21
+        },
+        {
+          "text": "rest.",
+          "start": 1.21,
+          "end": 1.39
+        }
+      ]
+    }
+  ]
+}

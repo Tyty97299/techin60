@@ -162,7 +162,7 @@ def limit_for(scene: dict) -> float:
 
 
 def main(slugs):
-    speeds_path = ROOT / "scripts" / "speeds_1226.json"
+    speeds_path = ROOT / "scripts" / (os.environ.get("SPEEDS_FILE") or "speeds_1226.json")
     speeds = json.loads(speeds_path.read_text()) if speeds_path.exists() else {}
     tasks = []
     eps = {}

@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import difflib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -24,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EP = ROOT / "src" / "episodes"
-OUT = ROOT / "docs" / "transcripts-2026-12-26"
+OUT = ROOT / "docs" / (os.environ.get("TRANSCRIPT_DIR") or "transcripts-2026-12-26")
 MIX = ROOT / "out" / "mix"
 FFMPEG = "/opt/freebuff/ffmpeg/bin/ffmpeg"
 SR = 24000

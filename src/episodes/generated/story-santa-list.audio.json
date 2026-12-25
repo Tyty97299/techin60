@@ -1,0 +1,1067 @@
+{
+  "slug": "story-santa-list",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-santa-list/s1-01.mp3",
+      "voice": "In this fucking town, Santa takes one child. Unless you rename him.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "Santa",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "takes",
+          "start": 0.89,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "child.",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "Unless",
+          "start": 1.69,
+          "end": 1.83
+        },
+        {
+          "text": "you",
+          "start": 1.83,
+          "end": 1.99
+        },
+        {
+          "text": "rename",
+          "start": 1.99,
+          "end": 2.09
+        },
+        {
+          "text": "him.",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ],
+      "heard": "In this fucking town, Santa takes one child, unless you rename him. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-santa-list/s1-02.mp3",
+      "voice": "My brother Kit is seven.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "brother",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "Kit",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "is",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "seven.",
+          "start": 0.73,
+          "end": 1.01
+        }
+      ],
+      "heard": "brother Kit is seven. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-santa-list/s1-03.mp3",
+      "voice": "Mr. Kringle keeps the list open.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Kringle",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "keeps",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "the",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "list",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "open.",
+          "start": 1.45,
+          "end": 1.87
+        }
+      ],
+      "heard": "Kringle keeps the list open. Kit's",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-santa-list/s1-04.mp3",
+      "voice": "Kit's name is written in red.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.536,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Kit's",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "name",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "is",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "written",
+          "start": 0.59,
+          "end": 0.81
+        },
+        {
+          "text": "in",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "red.",
+          "start": 0.99,
+          "end": 1.21
+        }
+      ],
+      "heard": "name is written in red.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-santa-list/s1-05.mp3",
+      "voice": "Every Christmas, one name turns red.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "Christmas,",
+          "start": 0.15,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.97
+        },
+        {
+          "text": "name",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "turns",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "red.",
+          "start": 1.47,
+          "end": 1.77
+        }
+      ],
+      "heard": "Every Christmas one name turns red.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-santa-list/s1-06.mp3",
+      "voice": "The list takes the child at midnight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.824,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "list",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "takes",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.75
+        },
+        {
+          "text": "child",
+          "start": 0.75,
+          "end": 1.03
+        },
+        {
+          "text": "at",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "midnight.",
+          "start": 1.21,
+          "end": 1.33
+        }
+      ],
+      "heard": "The list takes the child at midnight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-santa-list/s1-07.mp3",
+      "voice": "I grabbed the pen. 'Kit, no.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "the",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "pen.",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "'Kit,",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "no.'",
+          "start": 1.15,
+          "end": 1.39
+        }
+      ],
+      "heard": "I grabbed the pen, Kit no. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-santa-list/s1-08.mp3",
+      "voice": "The rule says: rename the Santa.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "rule",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "says:",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "rename",
+          "start": 0.89,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.27
+        },
+        {
+          "text": "Santa.",
+          "start": 1.27,
+          "end": 1.47
+        }
+      ],
+      "heard": "rule says, rename the Santa.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-santa-list/s1-09.mp3",
+      "voice": "Dove whispered, 'Write someone older.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Dove",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "whispered,",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "'Write",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "someone",
+          "start": 1.01,
+          "end": 1.39
+        },
+        {
+          "text": "older.'",
+          "start": 1.39,
+          "end": 1.69
+        }
+      ],
+      "heard": "Dove whispered, Write someone older. The clock",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-santa-list/s1-10.mp3",
+      "voice": "The clock struck twelve. One line was blank.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "clock",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "struck",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "twelve.",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "One",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "line",
+          "start": 1.33,
+          "end": 1.61
+        },
+        {
+          "text": "was",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "blank.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ],
+      "heard": "struck twelve. One line was blank. Midnight,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-santa-list/s1-11.mp3",
+      "voice": "Midnight. The big doors locked.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Midnight.",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "The",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "big",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "doors",
+          "start": 0.93,
+          "end": 1.17
+        },
+        {
+          "text": "locked.",
+          "start": 1.17,
+          "end": 1.53
+        }
+      ],
+      "heard": "the big doors locked. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-santa-list/s1-12.mp3",
+      "voice": "Mr. Kringle smiled. 'Choose the name.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Kringle",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "smiled.",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "'Choose",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "the",
+          "start": 1.83,
+          "end": 2.07
+        },
+        {
+          "text": "name.'",
+          "start": 2.07,
+          "end": 2.37
+        }
+      ],
+      "heard": "Kringle smiled. Choose the name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-santa-list/s1-13.mp3",
+      "voice": "My hand shook. The pen touched paper.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "hand",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "shook.",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "The",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "pen",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "touched",
+          "start": 1.13,
+          "end": 1.43
+        },
+        {
+          "text": "paper.",
+          "start": 1.43,
+          "end": 1.71
+        }
+      ],
+      "heard": "My hand shook. The pen touched paper.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-santa-list/s1-14.mp3",
+      "voice": "I wrote my own name. Vera.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.68,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wrote",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "own",
+          "start": 0.39,
+          "end": 0.59
+        },
+        {
+          "text": "name.",
+          "start": 0.59,
+          "end": 0.95
+        },
+        {
+          "text": "Vera.",
+          "start": 1.15,
+          "end": 1.25
+        }
+      ],
+      "heard": "I wrote my own name, Vera. Give",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-santa-list/s1-15.mp3",
+      "voice": "Give him Kit, or give him me?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.56,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Give",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "him",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "Kit,",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "or",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "give",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "him",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "me?",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ],
+      "heard": "him Kit, or give him me. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-santa-list/s1-16.mp3",
+      "voice": "Mr. Kringle read it. 'Vera.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Kringle",
+          "start": 0.57,
+          "end": 0.95
+        },
+        {
+          "text": "read",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "it.",
+          "start": 1.13,
+          "end": 1.37
+        },
+        {
+          "text": "'Vera.'",
+          "start": 1.63,
+          "end": 1.91
+        }
+      ],
+      "heard": "Kringle read it. Vera. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-santa-list/s1-17.mp3",
+      "voice": "Mr. Kringle laughed. His gold cap shook.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Kringle",
+          "start": 0.55,
+          "end": 0.91
+        },
+        {
+          "text": "laughed.",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "text": "His",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "text": "gold",
+          "start": 1.67,
+          "end": 1.85
+        },
+        {
+          "text": "cap",
+          "start": 1.85,
+          "end": 2.09
+        },
+        {
+          "text": "shook.",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ],
+      "heard": "Kringle laughed. His gold cap shook.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-santa-list/s1-18.mp3",
+      "voice": "He took off the cap. The beard fell.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "took",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "off",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.53
+        },
+        {
+          "text": "cap.",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "The",
+          "start": 1.03,
+          "end": 1.11
+        },
+        {
+          "text": "beard",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "fell.",
+          "start": 1.29,
+          "end": 1.51
+        }
+      ],
+      "heard": "He took off the cap. The beard fell. Kringle",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-santa-list/s1-19.mp3",
+      "voice": "Kringle held out the cap. 'Santa is a giver.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Kringle",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "held",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "out",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "cap.",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "'Santa",
+          "start": 0.99,
+          "end": 1.49
+        },
+        {
+          "text": "is",
+          "start": 1.49,
+          "end": 1.93
+        },
+        {
+          "text": "a",
+          "start": 1.93,
+          "end": 2.07
+        },
+        {
+          "text": "giver.'",
+          "start": 2.07,
+          "end": 2.37
+        }
+      ],
+      "heard": "held out the cap. Santa is a giver.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-santa-list/s1-20.mp3",
+      "voice": "The cap fit me. The list said KIT.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "cap",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "fit",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "me.",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "list",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "said",
+          "start": 1.13,
+          "end": 1.39
+        },
+        {
+          "text": "KIT.",
+          "start": 1.39,
+          "end": 1.77
+        }
+      ],
+      "heard": "The cap fit me. The list said KIT. Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-santa-list/s1-21.mp3",
+      "voice": "Comment LIST if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.752,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "LIST",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "if",
+          "start": 0.43,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "want",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "the",
+          "start": 1.09,
+          "end": 1.21
+        },
+        {
+          "text": "rest.",
+          "start": 1.21,
+          "end": 1.39
+        }
+      ],
+      "heard": "list if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

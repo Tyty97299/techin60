@@ -1,0 +1,1842 @@
+{
+  "slug": "story-gift-box",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, one gift stays wrapped, unless you give it away. My sister Anna is eight. Hazel says the black gift picks a name. Its tag is blank. One name appears at midnight. Last year, the name was Voss. Mr. Voss left that night. He never came back. The black gift stays wrapped every year. Tonight, Maya was on the tag. Hazel wore her yellow apron. She began to cry. Open it and the gift takes you away. I put my hand on the black ribbon. Anna pulled my sleeve. Open it, Maya. Midnight struck. The tag glowed red. One gift. One name. My name. Open it now. Or give it away. I pushed the box into Anna's hands. Anna tore the ribbon. Thank you. The lid came off. Inside was a bus ticket. One seat. Tonight, the name said Anna. I gave it away. The gift took her. Comment TAG if you want the rest.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "script": "In this fucking town, one gift stays wrapped. Unless you give it away.",
+      "heard": "In this fucking town, one gift stays wrapped, unless you give it away. My",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "town,",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "one",
+          "start": 0.8,
+          "end": 0.92
+        },
+        {
+          "text": "gift",
+          "start": 0.92,
+          "end": 1.04
+        },
+        {
+          "text": "stays",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "wrapped.",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "Unless",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "text": "you",
+          "start": 1.82,
+          "end": 1.98
+        },
+        {
+          "text": "give",
+          "start": 1.98,
+          "end": 2.08
+        },
+        {
+          "text": "it",
+          "start": 2.08,
+          "end": 2.18
+        },
+        {
+          "text": "away.",
+          "start": 2.18,
+          "end": 2.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.75,
+          "end": 0.87
+        },
+        {
+          "text": "gift",
+          "start": 0.87,
+          "end": 0.99
+        },
+        {
+          "text": "stays",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "wrapped.",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "Unless",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "you",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "give",
+          "start": 1.93,
+          "end": 2.03
+        },
+        {
+          "text": "it",
+          "start": 2.03,
+          "end": 2.13
+        },
+        {
+          "text": "away.",
+          "start": 2.13,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s2-02",
+      "script": "My sister Anna is eight.",
+      "heard": "sister Anna is eight. Hazel",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.1,
+          "end": 4.54
+        },
+        {
+          "text": "sister",
+          "start": 4.54,
+          "end": 4.82
+        },
+        {
+          "text": "Anna",
+          "start": 4.82,
+          "end": 5.02
+        },
+        {
+          "text": "is",
+          "start": 5.02,
+          "end": 5.3
+        },
+        {
+          "text": "eight.",
+          "start": 5.3,
+          "end": 5.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sister",
+          "start": 0.09,
+          "end": 0.37
+        },
+        {
+          "text": "Anna",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "is",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "eight.",
+          "start": 0.85,
+          "end": 1.03
+        }
+      ]
+    },
+    {
+      "id": "s2-03",
+      "script": "Hazel says the black gift picks a name.",
+      "heard": "says the black gift picks a name. Its",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Hazel",
+          "start": 7.38,
+          "end": 7.6
+        },
+        {
+          "text": "says",
+          "start": 7.6,
+          "end": 7.94
+        },
+        {
+          "text": "the",
+          "start": 7.94,
+          "end": 8.14
+        },
+        {
+          "text": "black",
+          "start": 8.14,
+          "end": 8.36
+        },
+        {
+          "text": "gift",
+          "start": 8.36,
+          "end": 8.6
+        },
+        {
+          "text": "picks",
+          "start": 8.6,
+          "end": 8.88
+        },
+        {
+          "text": "a",
+          "start": 8.88,
+          "end": 9.02
+        },
+        {
+          "text": "name.",
+          "start": 9.02,
+          "end": 9.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Hazel",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "says",
+          "start": 0.15,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "black",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "gift",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "picks",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "a",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "name.",
+          "start": 1.57,
+          "end": 1.73
+        }
+      ]
+    },
+    {
+      "id": "s2-04",
+      "script": "Its tag is blank. One name appears at midnight.",
+      "heard": "tag is blank. One name appears at midnight.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Its",
+          "start": 10.32,
+          "end": 10.56
+        },
+        {
+          "text": "tag",
+          "start": 10.56,
+          "end": 10.78
+        },
+        {
+          "text": "is",
+          "start": 10.78,
+          "end": 10.96
+        },
+        {
+          "text": "blank.",
+          "start": 10.96,
+          "end": 11.14
+        },
+        {
+          "text": "One",
+          "start": 11.64,
+          "end": 11.7
+        },
+        {
+          "text": "name",
+          "start": 11.7,
+          "end": 11.92
+        },
+        {
+          "text": "appears",
+          "start": 11.92,
+          "end": 12.22
+        },
+        {
+          "text": "at",
+          "start": 12.22,
+          "end": 12.5
+        },
+        {
+          "text": "midnight.",
+          "start": 12.5,
+          "end": 12.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Its",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "tag",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "is",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "blank.",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "One",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "text": "name",
+          "start": 1.25,
+          "end": 1.47
+        },
+        {
+          "text": "appears",
+          "start": 1.47,
+          "end": 1.77
+        },
+        {
+          "text": "at",
+          "start": 1.77,
+          "end": 2.05
+        },
+        {
+          "text": "midnight.",
+          "start": 2.05,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s2-05",
+      "script": "Last year, the name was Voss.",
+      "heard": "Last year, the name was Voss. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 13.48,
+          "end": 13.52
+        },
+        {
+          "text": "year,",
+          "start": 13.52,
+          "end": 13.86
+        },
+        {
+          "text": "the",
+          "start": 14.0,
+          "end": 14.14
+        },
+        {
+          "text": "name",
+          "start": 14.14,
+          "end": 14.32
+        },
+        {
+          "text": "was",
+          "start": 14.32,
+          "end": 14.5
+        },
+        {
+          "text": "Voss.",
+          "start": 14.5,
+          "end": 14.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "year,",
+          "start": 0.07,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "name",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "was",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "Voss.",
+          "start": 1.05,
+          "end": 1.31
+        }
+      ]
+    },
+    {
+      "id": "s2-06",
+      "script": "Mr. Voss left that night. He never came back.",
+      "heard": "Voss left that night. He never came back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 16.26,
+          "end": 16.7
+        },
+        {
+          "text": "Voss",
+          "start": 16.98,
+          "end": 17.24
+        },
+        {
+          "text": "left",
+          "start": 17.24,
+          "end": 17.4
+        },
+        {
+          "text": "that",
+          "start": 17.4,
+          "end": 17.62
+        },
+        {
+          "text": "night.",
+          "start": 17.62,
+          "end": 17.82
+        },
+        {
+          "text": "He",
+          "start": 18.14,
+          "end": 18.2
+        },
+        {
+          "text": "never",
+          "start": 18.2,
+          "end": 18.34
+        },
+        {
+          "text": "came",
+          "start": 18.34,
+          "end": 18.62
+        },
+        {
+          "text": "back.",
+          "start": 18.62,
+          "end": 18.88
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Voss",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "left",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "that",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "night.",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "He",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "text": "never",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "came",
+          "start": 1.89,
+          "end": 2.17
+        },
+        {
+          "text": "back.",
+          "start": 2.17,
+          "end": 2.43
+        }
+      ]
+    },
+    {
+      "id": "s2-07",
+      "script": "The black gift stays wrapped. Every year.",
+      "heard": "The black gift stays wrapped every year.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 19.48,
+          "end": 19.5
+        },
+        {
+          "text": "black",
+          "start": 19.5,
+          "end": 19.7
+        },
+        {
+          "text": "gift",
+          "start": 19.7,
+          "end": 19.96
+        },
+        {
+          "text": "stays",
+          "start": 19.96,
+          "end": 20.28
+        },
+        {
+          "text": "wrapped.",
+          "start": 20.28,
+          "end": 20.5
+        },
+        {
+          "text": "Every",
+          "start": 20.5,
+          "end": 20.96
+        },
+        {
+          "text": "year.",
+          "start": 20.96,
+          "end": 21.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "black",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "gift",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "stays",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "wrapped.",
+          "start": 0.83,
+          "end": 1.05
+        },
+        {
+          "text": "Every",
+          "start": 1.05,
+          "end": 1.51
+        },
+        {
+          "text": "year.",
+          "start": 1.51,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s2-08",
+      "script": "Tonight, MAYA was on the tag.",
+      "heard": "Tonight, Maya was on the tag.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight,",
+          "start": 22.48,
+          "end": 22.66
+        },
+        {
+          "text": "MAYA",
+          "start": 22.88,
+          "end": 23.02
+        },
+        {
+          "text": "was",
+          "start": 23.02,
+          "end": 23.24
+        },
+        {
+          "text": "on",
+          "start": 23.24,
+          "end": 23.34
+        },
+        {
+          "text": "the",
+          "start": 23.34,
+          "end": 23.44
+        },
+        {
+          "text": "tag.",
+          "start": 23.44,
+          "end": 23.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight,",
+          "start": 0.03,
+          "end": 0.21
+        },
+        {
+          "text": "MAYA",
+          "start": 0.43,
+          "end": 0.57
+        },
+        {
+          "text": "was",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "on",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "the",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "tag.",
+          "start": 0.99,
+          "end": 1.19
+        }
+      ]
+    },
+    {
+      "id": "s2-09",
+      "script": "Hazel wore her yellow apron. She began to cry.",
+      "heard": "Hazel wore her yellow apron. She began to cry. Open",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Hazel",
+          "start": 25.76,
+          "end": 25.76
+        },
+        {
+          "text": "wore",
+          "start": 25.76,
+          "end": 25.94
+        },
+        {
+          "text": "her",
+          "start": 25.94,
+          "end": 26.16
+        },
+        {
+          "text": "yellow",
+          "start": 26.16,
+          "end": 26.4
+        },
+        {
+          "text": "apron.",
+          "start": 26.4,
+          "end": 26.82
+        },
+        {
+          "text": "She",
+          "start": 27.16,
+          "end": 27.26
+        },
+        {
+          "text": "began",
+          "start": 27.26,
+          "end": 27.4
+        },
+        {
+          "text": "to",
+          "start": 27.4,
+          "end": 27.66
+        },
+        {
+          "text": "cry.",
+          "start": 27.66,
+          "end": 27.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Hazel",
+          "start": 0.31,
+          "end": 0.37
+        },
+        {
+          "text": "wore",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "her",
+          "start": 0.49,
+          "end": 0.71
+        },
+        {
+          "text": "yellow",
+          "start": 0.71,
+          "end": 0.95
+        },
+        {
+          "text": "apron.",
+          "start": 0.95,
+          "end": 1.37
+        },
+        {
+          "text": "She",
+          "start": 1.71,
+          "end": 1.81
+        },
+        {
+          "text": "began",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "to",
+          "start": 1.95,
+          "end": 2.21
+        },
+        {
+          "text": "cry.",
+          "start": 2.21,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s2-10",
+      "script": "Open it and the gift takes you away.",
+      "heard": "it and the gift takes you away.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Open",
+          "start": 27.84,
+          "end": 28.7
+        },
+        {
+          "text": "it",
+          "start": 28.7,
+          "end": 28.86
+        },
+        {
+          "text": "and",
+          "start": 28.86,
+          "end": 29.1
+        },
+        {
+          "text": "the",
+          "start": 29.1,
+          "end": 29.2
+        },
+        {
+          "text": "gift",
+          "start": 29.2,
+          "end": 29.34
+        },
+        {
+          "text": "takes",
+          "start": 29.34,
+          "end": 29.7
+        },
+        {
+          "text": "you",
+          "start": 29.7,
+          "end": 29.84
+        },
+        {
+          "text": "away.",
+          "start": 29.84,
+          "end": 30.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "it",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "and",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.75
+        },
+        {
+          "text": "gift",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "text": "takes",
+          "start": 0.89,
+          "end": 1.25
+        },
+        {
+          "text": "you",
+          "start": 1.25,
+          "end": 1.39
+        },
+        {
+          "text": "away.",
+          "start": 1.39,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s2-11",
+      "script": "I put my hand on the black ribbon.",
+      "heard": "I put my hand on the black ribbon. Anna",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 31.38,
+          "end": 31.52
+        },
+        {
+          "text": "put",
+          "start": 31.52,
+          "end": 31.64
+        },
+        {
+          "text": "my",
+          "start": 31.64,
+          "end": 31.78
+        },
+        {
+          "text": "hand",
+          "start": 31.78,
+          "end": 32.1
+        },
+        {
+          "text": "on",
+          "start": 32.1,
+          "end": 32.32
+        },
+        {
+          "text": "the",
+          "start": 32.32,
+          "end": 32.42
+        },
+        {
+          "text": "black",
+          "start": 32.42,
+          "end": 32.66
+        },
+        {
+          "text": "ribbon.",
+          "start": 32.66,
+          "end": 32.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "my",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "text": "hand",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "on",
+          "start": 0.65,
+          "end": 0.87
+        },
+        {
+          "text": "the",
+          "start": 0.87,
+          "end": 0.97
+        },
+        {
+          "text": "black",
+          "start": 0.97,
+          "end": 1.21
+        },
+        {
+          "text": "ribbon.",
+          "start": 1.21,
+          "end": 1.41
+        }
+      ]
+    },
+    {
+      "id": "s2-12",
+      "script": "Anna pulled my sleeve. 'Open it, Maya.'",
+      "heard": "pulled my sleeve. Open it, Maya. Midnight",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Anna",
+          "start": 34.14,
+          "end": 34.58
+        },
+        {
+          "text": "pulled",
+          "start": 34.58,
+          "end": 34.82
+        },
+        {
+          "text": "my",
+          "start": 34.82,
+          "end": 35.02
+        },
+        {
+          "text": "sleeve.",
+          "start": 35.02,
+          "end": 35.32
+        },
+        {
+          "text": "'Open",
+          "start": 35.72,
+          "end": 35.96
+        },
+        {
+          "text": "it,",
+          "start": 35.96,
+          "end": 36.16
+        },
+        {
+          "text": "Maya.'",
+          "start": 36.2,
+          "end": 36.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Anna",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "pulled",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "my",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "'Open",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "it,",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "Maya.'",
+          "start": 1.75,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-13",
+      "script": "Midnight struck. The tag glowed red.",
+      "heard": "struck. The tag glowed red. One",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Midnight",
+          "start": 37.32,
+          "end": 37.62
+        },
+        {
+          "text": "struck.",
+          "start": 37.62,
+          "end": 38.0
+        },
+        {
+          "text": "The",
+          "start": 38.46,
+          "end": 38.48
+        },
+        {
+          "text": "tag",
+          "start": 38.48,
+          "end": 38.68
+        },
+        {
+          "text": "glowed",
+          "start": 38.68,
+          "end": 39.04
+        },
+        {
+          "text": "red.",
+          "start": 39.04,
+          "end": 39.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Midnight",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "struck.",
+          "start": 0.17,
+          "end": 0.55
+        },
+        {
+          "text": "The",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "tag",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "glowed",
+          "start": 1.23,
+          "end": 1.59
+        },
+        {
+          "text": "red.",
+          "start": 1.59,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s2-14",
+      "script": "One gift. One name. My name.",
+      "heard": "gift. One name. My name. Open",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 40.22,
+          "end": 40.56
+        },
+        {
+          "text": "gift.",
+          "start": 40.56,
+          "end": 40.8
+        },
+        {
+          "text": "One",
+          "start": 41.3,
+          "end": 41.36
+        },
+        {
+          "text": "name.",
+          "start": 41.36,
+          "end": 41.66
+        },
+        {
+          "text": "My",
+          "start": 42.08,
+          "end": 42.12
+        },
+        {
+          "text": "name.",
+          "start": 42.12,
+          "end": 42.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "gift.",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "One",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "name.",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "My",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "text": "name.",
+          "start": 1.67,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s2-15",
+      "script": "Open it now, or give it away?",
+      "heard": "it now. Or give it away. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Open",
+          "start": 43.12,
+          "end": 43.56
+        },
+        {
+          "text": "it",
+          "start": 43.56,
+          "end": 43.76
+        },
+        {
+          "text": "now,",
+          "start": 43.76,
+          "end": 43.94
+        },
+        {
+          "text": "or",
+          "start": 44.3,
+          "end": 44.38
+        },
+        {
+          "text": "give",
+          "start": 44.38,
+          "end": 44.5
+        },
+        {
+          "text": "it",
+          "start": 44.5,
+          "end": 44.62
+        },
+        {
+          "text": "away?",
+          "start": 44.62,
+          "end": 44.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "now,",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "or",
+          "start": 0.85,
+          "end": 0.93
+        },
+        {
+          "text": "give",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "it",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "away?",
+          "start": 1.17,
+          "end": 1.33
+        }
+      ]
+    },
+    {
+      "id": "s2-16",
+      "script": "I pushed the box into Anna's hands.",
+      "heard": "pushed the box into Anna's hands. Anna",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 46.22,
+          "end": 46.52
+        },
+        {
+          "text": "pushed",
+          "start": 46.52,
+          "end": 46.72
+        },
+        {
+          "text": "the",
+          "start": 46.72,
+          "end": 46.9
+        },
+        {
+          "text": "box",
+          "start": 46.9,
+          "end": 47.1
+        },
+        {
+          "text": "into",
+          "start": 47.1,
+          "end": 47.36
+        },
+        {
+          "text": "Anna's",
+          "start": 47.36,
+          "end": 47.72
+        },
+        {
+          "text": "hands.",
+          "start": 47.72,
+          "end": 47.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "pushed",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "box",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "into",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "Anna's",
+          "start": 0.91,
+          "end": 1.27
+        },
+        {
+          "text": "hands.",
+          "start": 1.27,
+          "end": 1.47
+        }
+      ]
+    },
+    {
+      "id": "s2-17",
+      "script": "Anna tore the ribbon. 'Thank you!'",
+      "heard": "tore the ribbon. Thank you. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Anna",
+          "start": 49.22,
+          "end": 49.66
+        },
+        {
+          "text": "tore",
+          "start": 49.66,
+          "end": 49.84
+        },
+        {
+          "text": "the",
+          "start": 49.84,
+          "end": 50.02
+        },
+        {
+          "text": "ribbon.",
+          "start": 50.02,
+          "end": 50.24
+        },
+        {
+          "text": "'Thank",
+          "start": 50.56,
+          "end": 50.74
+        },
+        {
+          "text": "you!'",
+          "start": 50.74,
+          "end": 51.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Anna",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "tore",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "ribbon.",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "'Thank",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "you!'",
+          "start": 1.29,
+          "end": 1.65
+        }
+      ]
+    },
+    {
+      "id": "s2-18",
+      "script": "The lid came off. Inside was a bus ticket.",
+      "heard": "lid came off. Inside was a bus ticket. One",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 52.08,
+          "end": 52.52
+        },
+        {
+          "text": "lid",
+          "start": 52.52,
+          "end": 52.66
+        },
+        {
+          "text": "came",
+          "start": 52.66,
+          "end": 52.86
+        },
+        {
+          "text": "off.",
+          "start": 52.86,
+          "end": 53.08
+        },
+        {
+          "text": "Inside",
+          "start": 53.5,
+          "end": 53.56
+        },
+        {
+          "text": "was",
+          "start": 53.56,
+          "end": 53.92
+        },
+        {
+          "text": "a",
+          "start": 53.92,
+          "end": 54.02
+        },
+        {
+          "text": "bus",
+          "start": 54.02,
+          "end": 54.18
+        },
+        {
+          "text": "ticket.",
+          "start": 54.18,
+          "end": 54.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "lid",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "came",
+          "start": 0.21,
+          "end": 0.41
+        },
+        {
+          "text": "off.",
+          "start": 0.41,
+          "end": 0.63
+        },
+        {
+          "text": "Inside",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "was",
+          "start": 1.11,
+          "end": 1.47
+        },
+        {
+          "text": "a",
+          "start": 1.47,
+          "end": 1.57
+        },
+        {
+          "text": "bus",
+          "start": 1.57,
+          "end": 1.73
+        },
+        {
+          "text": "ticket.",
+          "start": 1.73,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s2-19",
+      "script": "One seat. Tonight. The name said ANNA.",
+      "heard": "seat. Tonight, the name said Anna.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 55.16,
+          "end": 55.56
+        },
+        {
+          "text": "seat.",
+          "start": 55.56,
+          "end": 55.88
+        },
+        {
+          "text": "Tonight.",
+          "start": 56.32,
+          "end": 56.44
+        },
+        {
+          "text": "The",
+          "start": 56.88,
+          "end": 56.96
+        },
+        {
+          "text": "name",
+          "start": 56.96,
+          "end": 57.16
+        },
+        {
+          "text": "said",
+          "start": 57.16,
+          "end": 57.36
+        },
+        {
+          "text": "ANNA.",
+          "start": 57.36,
+          "end": 57.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "seat.",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "Tonight.",
+          "start": 0.87,
+          "end": 0.99
+        },
+        {
+          "text": "The",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "text": "name",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "said",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "text": "ANNA.",
+          "start": 1.91,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s2-20",
+      "script": "I gave it away. The gift took her.",
+      "heard": "I gave it away. The gift took her.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 58.48,
+          "end": 58.54
+        },
+        {
+          "text": "gave",
+          "start": 58.54,
+          "end": 58.68
+        },
+        {
+          "text": "it",
+          "start": 58.68,
+          "end": 58.86
+        },
+        {
+          "text": "away.",
+          "start": 58.86,
+          "end": 59.0
+        },
+        {
+          "text": "The",
+          "start": 59.44,
+          "end": 59.46
+        },
+        {
+          "text": "gift",
+          "start": 59.46,
+          "end": 59.62
+        },
+        {
+          "text": "took",
+          "start": 59.62,
+          "end": 59.92
+        },
+        {
+          "text": "her.",
+          "start": 59.92,
+          "end": 60.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "gave",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "it",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "away.",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "gift",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "took",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "her.",
+          "start": 1.47,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s2-21",
+      "script": "Comment TAG if you want the rest.",
+      "heard": "Comment TAG if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.38,
+          "end": 61.66
+        },
+        {
+          "text": "TAG",
+          "start": 61.66,
+          "end": 62.1
+        },
+        {
+          "text": "if",
+          "start": 62.1,
+          "end": 62.58
+        },
+        {
+          "text": "you",
+          "start": 62.58,
+          "end": 62.7
+        },
+        {
+          "text": "want",
+          "start": 62.7,
+          "end": 62.86
+        },
+        {
+          "text": "the",
+          "start": 62.86,
+          "end": 62.98
+        },
+        {
+          "text": "rest.",
+          "start": 62.98,
+          "end": 63.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "TAG",
+          "start": 0.21,
+          "end": 0.65
+        },
+        {
+          "text": "if",
+          "start": 0.65,
+          "end": 1.13
+        },
+        {
+          "text": "you",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "want",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "the",
+          "start": 1.41,
+          "end": 1.53
+        },
+        {
+          "text": "rest.",
+          "start": 1.53,
+          "end": 1.71
+        }
+      ]
+    }
+  ]
+}

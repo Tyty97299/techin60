@@ -399,7 +399,12 @@ export type StorySetName =
   | 'nightBus'
   | 'candleDiner'
   | 'clockLibrary'
-  | 'postOffice';
+  | 'postOffice'
+  | 'santaGrotto'
+  | 'giftRoom'
+  | 'snowStreet'
+  | 'carolHall'
+  | 'feastHall';
 export type StoryFraming = 'wide' | 'two' | 'ots' | 'low' | 'high' | 'insert' | 'tight';
 export type StoryFx = {
   fog?: number;

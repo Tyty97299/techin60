@@ -1,0 +1,1120 @@
+{
+  "slug": "story-carol-wrong",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s4-01": {
+      "audio": "audio/story-carol-wrong/s4-01.mp3",
+      "voice": "In this fucking town, one carol is always wrong. Unless you sing it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "carol",
+          "start": 0.89,
+          "end": 1.09
+        },
+        {
+          "text": "is",
+          "start": 1.09,
+          "end": 1.19
+        },
+        {
+          "text": "always",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "wrong.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "Unless",
+          "start": 1.79,
+          "end": 1.93
+        },
+        {
+          "text": "you",
+          "start": 1.93,
+          "end": 2.11
+        },
+        {
+          "text": "sing",
+          "start": 2.11,
+          "end": 2.25
+        },
+        {
+          "text": "it.",
+          "start": 2.25,
+          "end": 2.37
+        }
+      ],
+      "heard": "In this fucking town, one carol is always wrong, unless you sing it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-02": {
+      "audio": "audio/story-carol-wrong/s4-02.mp3",
+      "voice": "My sister Lucy is nine.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.416,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sister",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "Lucy",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "is",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "nine.",
+          "start": 0.83,
+          "end": 1.07
+        }
+      ],
+      "heard": "My sister Lucy is nine. Tonight",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-03": {
+      "audio": "audio/story-carol-wrong/s4-03.mp3",
+      "voice": "Tonight the hall sings the carol.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.584,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "hall",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "sings",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "the",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "carol.",
+          "start": 1.07,
+          "end": 1.55
+        }
+      ],
+      "heard": "the hall sings the carol. Sable",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-04": {
+      "audio": "audio/story-carol-wrong/s4-04.mp3",
+      "voice": "Sable says one word is always wrong.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sable",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "says",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "word",
+          "start": 0.75,
+          "end": 0.99
+        },
+        {
+          "text": "is",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "always",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "wrong.",
+          "start": 1.43,
+          "end": 1.77
+        }
+      ],
+      "heard": "says one word is always wrong. Last",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-05": {
+      "audio": "audio/story-carol-wrong/s4-05.mp3",
+      "voice": "Last year they sang 'holy fright'.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "year",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "they",
+          "start": 0.35,
+          "end": 0.49
+        },
+        {
+          "text": "sang",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "'holy",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "fright'.",
+          "start": 1.21,
+          "end": 1.49
+        }
+      ],
+      "heard": "year they sang, Holy fright.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-06": {
+      "audio": "audio/story-carol-wrong/s4-06.mp3",
+      "voice": "He says wrong keeps us safe.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "says",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "wrong",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "keeps",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "us",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "safe.",
+          "start": 0.91,
+          "end": 1.17
+        }
+      ],
+      "heard": "He says wrong keeps us safe.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-07": {
+      "audio": "audio/story-carol-wrong/s4-07.mp3",
+      "voice": "When it is sung right, the hall takes a voice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "When",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "is",
+          "start": 0.19,
+          "end": 0.29
+        },
+        {
+          "text": "sung",
+          "start": 0.29,
+          "end": 0.47
+        },
+        {
+          "text": "right,",
+          "start": 0.47,
+          "end": 0.73
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "hall",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "takes",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "a",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "voice.",
+          "start": 1.67,
+          "end": 1.87
+        }
+      ],
+      "heard": "When it is sung right, the hall takes a voice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-08": {
+      "audio": "audio/story-carol-wrong/s4-08.mp3",
+      "voice": "Sable wore his red scarf. He whispered, 'Never right.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sable",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "wore",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "his",
+          "start": 0.33,
+          "end": 0.45
+        },
+        {
+          "text": "red",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "scarf.",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "He",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "text": "whispered,",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "text": "'Never",
+          "start": 1.99,
+          "end": 2.05
+        },
+        {
+          "text": "right.'",
+          "start": 1.99,
+          "end": 2.25
+        }
+      ],
+      "heard": "Sable wore his red scarf. He whispered, never right. Lucy",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-09": {
+      "audio": "audio/story-carol-wrong/s4-09.mp3",
+      "voice": "Lucy knows the right words by heart.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Lucy",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "knows",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "right",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "words",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "by",
+          "start": 1.05,
+          "end": 1.33
+        },
+        {
+          "text": "heart.",
+          "start": 1.33,
+          "end": 1.53
+        }
+      ],
+      "heard": "knows the right words by heart. Lucy",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-10": {
+      "audio": "audio/story-carol-wrong/s4-10.mp3",
+      "voice": "Lucy tugged my sleeve. 'Sing it right.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Lucy",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "tugged",
+          "start": 0.07,
+          "end": 0.57
+        },
+        {
+          "text": "my",
+          "start": 0.57,
+          "end": 0.67
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.67,
+          "end": 0.95
+        },
+        {
+          "text": "'Sing",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "it",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "right.'",
+          "start": 1.69,
+          "end": 1.91
+        }
+      ],
+      "heard": "tugged my sleeve. Sing it right. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-11": {
+      "audio": "audio/story-carol-wrong/s4-11.mp3",
+      "voice": "The organ started. Everyone sang wrong.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "organ",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "started.",
+          "start": 0.27,
+          "end": 0.65
+        },
+        {
+          "text": "Everyone",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "sang",
+          "start": 1.29,
+          "end": 1.59
+        },
+        {
+          "text": "wrong.",
+          "start": 1.59,
+          "end": 1.85
+        }
+      ],
+      "heard": "organ started, everyone sang wrong. Owen",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-12": {
+      "audio": "audio/story-carol-wrong/s4-12.mp3",
+      "voice": "Owen covered Lucy's mouth.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.512,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Owen",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "covered",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "Lucy's",
+          "start": 0.43,
+          "end": 0.97
+        },
+        {
+          "text": "mouth.",
+          "start": 0.97,
+          "end": 1.15
+        }
+      ],
+      "heard": "covered Lucy's mouth.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-13": {
+      "audio": "audio/story-carol-wrong/s4-13.mp3",
+      "voice": "I stood up and sang the last line.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "stood",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "up",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "and",
+          "start": 0.37,
+          "end": 0.49
+        },
+        {
+          "text": "sang",
+          "start": 0.49,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "last",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "line.",
+          "start": 0.99,
+          "end": 1.37
+        }
+      ],
+      "heard": "I stood up and sang the last line. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-14": {
+      "audio": "audio/story-carol-wrong/s4-14.mp3",
+      "voice": "One word right. The hall went cold.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "word",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "right.",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "hall",
+          "start": 1.07,
+          "end": 1.23
+        },
+        {
+          "text": "went",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "cold.",
+          "start": 1.43,
+          "end": 1.71
+        }
+      ],
+      "heard": "word right, the hall went cold. Sing",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-15": {
+      "audio": "audio/story-carol-wrong/s4-15.mp3",
+      "voice": "Sing it right, or sing it wrong?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.584,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sing",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "right,",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "or",
+          "start": 0.41,
+          "end": 0.81
+        },
+        {
+          "text": "sing",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "it",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "wrong?",
+          "start": 1.07,
+          "end": 1.23
+        }
+      ],
+      "heard": "it right or sing it wrong. Every",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-16": {
+      "audio": "audio/story-carol-wrong/s4-16.mp3",
+      "voice": "Every candle in the hall went out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "candle",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "the",
+          "start": 0.71,
+          "end": 0.79
+        },
+        {
+          "text": "hall",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "went",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "out.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ],
+      "heard": "candle in the hall went out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-17": {
+      "audio": "audio/story-carol-wrong/s4-17.mp3",
+      "voice": "A voice whispered my name. 'Laura.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "voice",
+          "start": 0.05,
+          "end": 0.33
+        },
+        {
+          "text": "whispered",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "my",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "name.",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "'Laura.'",
+          "start": 1.37,
+          "end": 1.65
+        }
+      ],
+      "heard": "A voice whispered my name. Laura. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-18": {
+      "audio": "audio/story-carol-wrong/s4-18.mp3",
+      "voice": "The choir turned. Their mouths did not move.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "choir",
+          "start": 0.05,
+          "end": 0.23
+        },
+        {
+          "text": "turned.",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "Their",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "mouths",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "did",
+          "start": 1.31,
+          "end": 1.65
+        },
+        {
+          "text": "not",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "move.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ],
+      "heard": "choir turned, their mouths did not move. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-19": {
+      "audio": "audio/story-carol-wrong/s4-19.mp3",
+      "voice": "My mouth moved alone. Every word came out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "mouth",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "moved",
+          "start": 0.29,
+          "end": 0.63
+        },
+        {
+          "text": "alone.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "Every",
+          "start": 0.91,
+          "end": 1.41
+        },
+        {
+          "text": "word",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "came",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "out.",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ],
+      "heard": "mouth moved alone. Every word came out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-20": {
+      "audio": "audio/story-carol-wrong/s4-20.mp3",
+      "voice": "The hall took my voice. Now I sing forever.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "hall",
+          "start": 0.05,
+          "end": 0.23
+        },
+        {
+          "text": "took",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "my",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "voice.",
+          "start": 0.67,
+          "end": 0.93
+        },
+        {
+          "text": "Now",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "I",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "sing",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "forever.",
+          "start": 1.87,
+          "end": 2.11
+        }
+      ],
+      "heard": "The hall took my voice, now I sing forever.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-21": {
+      "audio": "audio/story-carol-wrong/s4-21.mp3",
+      "voice": "Comment SING if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "SING",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "if",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "you",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "want",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "rest.",
+          "start": 1.15,
+          "end": 1.31
+        }
+      ],
+      "heard": "Comment sing if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

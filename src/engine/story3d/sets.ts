@@ -2637,6 +2637,430 @@ const buildPostOffice = (ctx: SceneCtx, props: Props, pal: Palette, t: number) =
 };
 
 /* ------------------------------------------------------------------ */
+/* Christmas sets (batch 2026-12-26-christmas)                         */
+/* ------------------------------------------------------------------ */
+
+const xmasBulbCols = ['#FF4D4D', '#FFE066', '#4FE08A', '#5FB8FF', '#FF8AD8'];
+
+const xmasString = (ctx: SceneCtx, x0: number, x1: number, y: number, z: number, t: number, n = 11) => {
+  ctx.box({x: (x0 + x1) / 2, y: y + 0.1, z, w: Math.abs(x1 - x0) + 0.2, h: 0.04, d: 0.04, color: '#2A1C14', stroke: null});
+  for (let i = 0; i <= n; i++) {
+    const k = i / n;
+    const x = x0 + (x1 - x0) * k;
+    const yy = y - Math.abs(Math.sin(k * Math.PI * 3)) * 0.24;
+    const tw = 0.6 + 0.4 * Math.abs(Math.sin(t * 5.2 + i * 1.1));
+    ctx.box({x, y: yy, z: z + 0.02, w: 0.13, h: 0.17, d: 0.08, color: xmasBulbCols[i % xmasBulbCols.length], emissive: true, alpha: 0.55 + 0.45 * tw, stroke: null});
+  }
+};
+
+const xmasTree = (ctx: SceneCtx, x: number, z: number, s: number, t: number) => {
+  ctx.box({x, y: 0.18 * s, z, w: 0.7 * s, h: 0.36 * s, d: 0.7 * s, color: '#4A2E1A'});
+  const tiers: [number, number, string][] = [[1.9, 1.3, '#1E6E3C'], [2.7, 1.06, '#238044'], [3.35, 0.82, '#1E6E3C'], [3.9, 0.56, '#238044']];
+  for (const [yy, ww, col] of tiers) ctx.box({x, y: yy * s, z, w: ww * s, h: 0.82 * s, d: ww * s, color: col});
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * Math.PI * 2;
+    const rr = 0.86 - (i % 4) * 0.15;
+    ctx.box({x: x + Math.cos(a) * rr * s, y: (1.55 + (i % 4) * 0.6) * s, z: z + 0.46 * s + Math.sin(a) * 0.2 * s, w: 0.15 * s, h: 0.15 * s, d: 0.1 * s, color: xmasBulbCols[i % xmasBulbCols.length], emissive: true, stroke: null});
+  }
+  ctx.box({x, y: 4.44 * s, z, w: 0.3 * s, h: 0.44 * s, d: 0.24 * s, color: '#FFD23F', emissive: true});
+  ctx.glowAt([x, 4.2 * s, z + 0.3], '#FFE9A0', 2.4 * s, 0.34 + 0.12 * Math.abs(Math.sin(t * 4.2)));
+};
+
+const buildSantaGrotto = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const hum = clamp01(num(props, 'hum', 0));
+  const burst = clamp01(num(props, 'burst', 0));
+  const fl = 0.86 + 0.14 * Math.sin(t * 5.4 + 0.3);
+  ctx.light([0, 4.6, 0.6], '#FFE3A8', 10, 0.5 * fl);
+  ctx.light([-3.4, 2.8, -1.0], pal.accent, 7, 0.44 * fl);
+  ctx.light([3.4, 3.0, -1.4], pal.accent2, 7, 0.46 * fl);
+  ctx.light([0, 6.4, 3.0], '#FFE9C0', 14, 0.26);
+
+  // candy checker floor
+  ctx.quad([-7, 0, 5.6], [7, 0, 5.6], [7, 0, -5.2], [-7, 0, -5.2], '#E9D6B4', {layer: 'bg'});
+  for (let ix = -6; ix < 6; ix++) {
+    for (let iz = -4; iz < 4; iz++) {
+      if ((ix + iz) % 2 === 0) {
+        const x0 = ix * 1.15 + 0.5;
+        const z0 = iz * 1.3 + 0.8;
+        ctx.quad([x0, 0.01, z0], [x0 + 1.1, 0.01, z0], [x0 + 1.1, 0.01, z0 - 1.24], [x0, 0.01, z0 - 1.24], '#B8322C', {layer: 'bg', opacity: 0.88});
+      }
+    }
+  }
+  // deep red walls with green wainscot and a snow ledge
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 6.3, -5.2], [-7, 6.3, -5.2], '#8E2420', {layer: 'bg'});
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 1.7, -5.2], [-7, 1.7, -5.2], '#1F5A34', {layer: 'bg'});
+  ctx.quad([-6.6, 0, 5.2], [-6.6, 0, -5.2], [-6.6, 6.3, -5.2], [-6.6, 6.3, 5.2], '#7A1C1A', {layer: 'bg'});
+  ctx.quad([6.6, 0, -5.2], [6.6, 0, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], '#8E2420', {layer: 'bg'});
+  ctx.quad([-6.6, 6.3, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], [-6.6, 6.3, -5.2], '#3A1418', {layer: 'bg'});
+  ctx.box({x: 0, y: 5.96, z: -4.84, w: 12.6, h: 0.32, d: 0.5, color: '#F2F6FF', emissive: true, alpha: 0.92});
+  ctx.box({x: -4.0, y: 5.82, z: -4.56, w: 2.3, h: 0.28, d: 0.42, color: '#F2F6FF', emissive: true, alpha: 0.9});
+  ctx.box({x: 4.1, y: 5.84, z: -4.56, w: 2.4, h: 0.26, d: 0.42, color: '#F2F6FF', emissive: true, alpha: 0.9});
+  ctx.text([0, 5.36, -4.82], 'IN THIS FUCKING TOWN', {size: 0.24, fill: '#FFE066', weight: 900, family: 'display', anchor: 'middle', depth: 1.0});
+  signBoard(ctx, props, pal, 0, 4.62, -4.72, 4.6);
+  xmasString(ctx, -5.6, 5.6, 5.62, -4.6, t, 13);
+
+  // the town Santa's big chair (left-back), red with white snow trim
+  const sx = -3.3;
+  const sz = -2.9;
+  ctx.box({x: sx, y: 0.35, z: sz, w: 1.9, h: 0.7, d: 1.3, color: '#6A1A1A'});
+  ctx.box({x: sx, y: 1.15, z: sz - 0.5, w: 1.9, h: 2.3, d: 0.32, color: '#B82A2A'});
+  ctx.box({x: sx, y: 2.4, z: sz - 0.5, w: 1.5, h: 0.28, d: 0.36, color: '#F4F0E6', emissive: true});
+  ctx.box({x: sx, y: 0.82, z: sz + 0.62, w: 1.5, h: 0.24, d: 0.28, color: '#F4F0E6', emissive: true});
+  ctx.box({x: sx - 0.98, y: 0.95, z: sz + 0.2, w: 0.3, h: 0.9, d: 1.2, color: '#C83030'});
+  ctx.box({x: sx + 0.98, y: 0.95, z: sz + 0.2, w: 0.3, h: 0.9, d: 1.2, color: '#C83030'});
+  ctx.box({x: sx - 0.98, y: 1.44, z: sz + 0.2, w: 0.36, h: 0.16, d: 1.26, color: '#F4F0E6', emissive: true});
+  ctx.box({x: sx + 0.98, y: 1.44, z: sz + 0.2, w: 0.36, h: 0.16, d: 1.26, color: '#F4F0E6', emissive: true});
+
+  // the naughty list board (right-back): dark board, paper rows, one red line
+  ctx.box({x: 3.0, y: 2.7, z: -4.86, w: 2.9, h: 3.3, d: 0.24, color: '#2A1A12'});
+  ctx.box({x: 3.0, y: 4.36, z: -4.72, w: 3.0, h: 0.16, d: 0.3, color: '#C99A3A', emissive: true});
+  ctx.box({x: 3.0, y: 1.04, z: -4.72, w: 3.0, h: 0.16, d: 0.3, color: '#C99A3A', emissive: true});
+  for (let r = 0; r < 6; r++) {
+    const ry = 1.5 + r * 0.5;
+    const red = r === 4;
+    ctx.box({x: 3.0 - (r % 2) * 0.1, y: ry, z: -4.7, w: 2.3, h: 0.3, d: 0.05, color: red ? '#FF3B3B' : '#F4E3C3', emissive: red, rotZ: red ? 0.03 : ((r % 3) - 1) * 0.015});
+  }
+  ctx.text([3.0, 1.0, -4.6], 'LIST', {size: 0.15, fill: '#FFE066', weight: 900, family: 'body', anchor: 'middle', depth: 0.95});
+  ctx.glowAt([3.0, 3.0, -4.4], '#FF5030', 1.6 + hum * 1.8 + burst * 1.4, 0.24 + hum * 0.34 + burst * 0.25);
+
+  // candy cane poles
+  for (const [cx, cz] of [[-5.1, -1.0], [5.1, -1.0]] as [number, number][]) {
+    for (let k = 0; k < 9; k++) {
+      ctx.box({x: cx, y: 0.25 + k * 0.42, z: cz, w: 0.26, h: 0.42, d: 0.26, color: k % 2 === 0 ? '#F6F2EA' : '#E23A3A'});
+    }
+    ctx.box({x: cx + 0.42, y: 3.95, z: cz, w: 0.9, h: 0.28, d: 0.26, color: '#F6F2EA'});
+    ctx.box({x: cx + 0.86, y: 3.6, z: cz, w: 0.28, h: 0.7, d: 0.26, color: '#E23A3A'});
+  }
+
+  // gift stack (right-front) and tree (left-front)
+  const gift = (gx: number, gy: number, gz: number, w: number, h: number, col: string, rib: string) => {
+    ctx.box({x: gx, y: gy + h / 2, z: gz, w, h, d: w * 0.86, color: col});
+    ctx.box({x: gx, y: gy + h / 2, z: gz + w * 0.43 + 0.01, w: 0.14, h: h * 0.96, d: 0.04, color: rib, stroke: null});
+    ctx.box({x: gx, y: gy + h / 2, z: gz + w * 0.43 + 0.01, w: w * 0.96, h: 0.12, d: 0.04, color: rib, stroke: null});
+  };
+  gift(4.1, 0, 1.6, 1.3, 0.95, '#238044', '#FFD23F');
+  gift(4.0, 0.95, 1.58, 0.95, 0.7, '#C83030', '#F6F2EA');
+  gift(2.9, 0, 2.1, 0.95, 0.72, '#2C57A6', '#FFD23F');
+  xmasTree(ctx, -4.7, 0.9, 0.85, t);
+
+  // present pile behind the chair
+  ctx.box({x: -5.4, y: 0.5, z: -3.4, w: 1.1, h: 1.0, d: 1.0, color: '#2C57A6'});
+  ctx.box({x: -5.4, y: 0.5, z: -2.88, w: 1.12, h: 0.16, d: 0.04, color: '#FFD23F', stroke: null});
+  for (const [lx, lz, ph] of [[-3.4, -0.3, 0.4], [0.2, -0.4, 1.3], [3.2, 0.1, 2.2]] as [number, number, number][]) {
+    const f3 = 0.8 + 0.2 * Math.abs(Math.sin(t * 7.2 + ph));
+    ctx.box({x: lx, y: 4.95, z: lz, w: 0.06, h: 0.9, d: 0.06, color: '#3A2A1E', stroke: null});
+    ctx.box({x: lx, y: 4.42, z: lz, w: 0.44, h: 0.44, d: 0.44, color: '#FFF1C8', emissive: true});
+    ctx.glowAt([lx, 4.4, lz + 0.1], '#FFE9B0', 2.0 * f3, 0.42 * f3);
+  }
+  ctx.reflect(0, -4.6, 2.6, 3.4, pal.accent, 0.14 + burst * 0.1, t);
+};
+
+const buildGiftRoom = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const hum = clamp01(num(props, 'hum', 0));
+  const burst = clamp01(num(props, 'burst', 0));
+  const fire = 0.78 + 0.22 * Math.abs(Math.sin(t * 8.2 + 0.6));
+  ctx.light([0, 4.4, 0.6], '#FFE3B0', 10, 0.46);
+  ctx.light([3.8, 2.4, -3.4], '#FF8A4A', 7, 0.56 * fire);
+  ctx.light([-3.6, 3.4, -1.8], '#FFE066', 7, 0.4);
+  ctx.light([0, 6.4, 3.0], '#FFE9C0', 14, 0.24);
+
+  // wooden floor
+  ctx.quad([-7, 0, 5.6], [7, 0, 5.6], [7, 0, -5.2], [-7, 0, -5.2], '#8A5A34', {layer: 'bg'});
+  for (let i = 0; i < 8; i++) {
+    ctx.quad([-7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.1 - i * 1.36], [-7, 0.012, 5.1 - i * 1.36], '#6A4224', {layer: 'bg', opacity: 0.55});
+  }
+  // deep green walls with cream wainscot
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 6.3, -5.2], [-7, 6.3, -5.2], '#1F4A38', {layer: 'bg'});
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 1.7, -5.2], [-7, 1.7, -5.2], '#E9DCC0', {layer: 'bg'});
+  ctx.quad([-6.6, 0, 5.2], [-6.6, 0, -5.2], [-6.6, 6.3, -5.2], [-6.6, 6.3, 5.2], '#1A4030', {layer: 'bg'});
+  ctx.quad([6.6, 0, -5.2], [6.6, 0, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], '#1F4A38', {layer: 'bg'});
+  ctx.quad([-6.6, 6.3, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], [-6.6, 6.3, -5.2], '#12241C', {layer: 'bg'});
+  ctx.text([0, 5.46, -4.84], 'IN THIS FUCKING TOWN', {size: 0.24, fill: '#FFE066', weight: 900, family: 'display', anchor: 'middle', depth: 1.0});
+  signBoard(ctx, props, pal, 0, 4.72, -4.72, 4.6);
+  xmasString(ctx, -5.2, 2.2, 5.72, -4.62, t, 10);
+
+  // fireplace (right-back) with brick surround and a warm fire
+  const fx0 = 4.0;
+  ctx.box({x: fx0, y: 1.5, z: -4.9, w: 3.0, h: 3.0, d: 0.5, color: '#8A4A3A'});
+  ctx.box({x: fx0, y: 0.95, z: -4.62, w: 1.7, h: 1.5, d: 0.12, color: '#1A0E0A'});
+  ctx.box({x: fx0, y: 1.98, z: -4.62, w: 3.2, h: 0.22, d: 0.7, color: '#5A3424'});
+  ctx.box({x: fx0, y: 0.44, z: -4.56, w: 1.1, h: 0.34, d: 0.2, color: '#FF8A2A', emissive: true, alpha: fire});
+  ctx.box({x: fx0 - 0.28, y: 0.74, z: -4.56, w: 0.3, h: 0.78, d: 0.18, color: '#FFC03A', emissive: true, alpha: 0.84 * fire});
+  ctx.box({x: fx0 + 0.26, y: 0.66, z: -4.56, w: 0.26, h: 0.62, d: 0.18, color: '#FF6A2A', emissive: true, alpha: 0.86 * fire});
+  ctx.glowAt([fx0, 1.1, -4.4], '#FF9A4A', 3.2 * fire, 0.46 * fire);
+  ctx.reflect(fx0, -4.4, 2.8, 3.2, '#FF9A4A', 0.18 * fire, t);
+  // two stockings on the mantel
+  ctx.box({x: fx0 - 0.7, y: 1.82, z: -4.24, w: 0.36, h: 0.5, d: 0.1, color: '#C83030'});
+  ctx.box({x: fx0 - 0.7, y: 2.02, z: -4.24, w: 0.4, h: 0.14, d: 0.12, color: '#F4F0E6', emissive: true});
+  ctx.box({x: fx0 + 0.7, y: 1.82, z: -4.24, w: 0.36, h: 0.5, d: 0.1, color: '#238044'});
+  ctx.box({x: fx0 + 0.7, y: 2.02, z: -4.24, w: 0.4, h: 0.14, d: 0.12, color: '#F4F0E6', emissive: true});
+
+  // Christmas tree (left-back)
+  xmasTree(ctx, -3.8, -2.4, 1.0, t);
+
+  // the black gift (front-right): black wrap, red ribbon, blank tag; hum makes it glow red
+  const gx = 3.1;
+  const gz = 1.7;
+  ctx.box({x: gx, y: 0.6, z: gz, w: 1.35, h: 1.2, d: 1.1, color: '#14141C'});
+  ctx.box({x: gx, y: 1.24, z: gz, w: 1.45, h: 0.14, d: 1.2, color: '#0C0C12'});
+  ctx.box({x: gx, y: 0.6, z: gz + 0.56, w: 0.16, h: 1.2, d: 0.04, color: '#D92A2A', emissive: hum > 0.6, stroke: null});
+  ctx.box({x: gx, y: 0.6, z: gz + 0.56, w: 1.36, h: 0.16, d: 0.04, color: '#D92A2A', emissive: hum > 0.6, stroke: null});
+  ctx.box({x: gx, y: 1.48, z: gz, w: 0.42, h: 0.3, d: 0.42, color: '#D92A2A'});
+  ctx.box({x: gx, y: 1.62, z: gz + 0.2, w: 0.5, h: 0.2, d: 0.1, color: '#A81E1E'});
+  ctx.box({x: gx - 0.68, y: 1.32, z: gz + 0.3, w: 0.46, h: 0.32, d: 0.05, color: '#F4F0E6', emissive: true, rotZ: 0.12});
+  ctx.glowAt([gx, 0.9, gz + 0.4], hum > 0.7 ? '#FF3B3B' : '#FFD98C', 1.5 + hum * 2.0 + burst * 1.8, 0.2 + hum * 0.36 + burst * 0.3);
+  ctx.reflect(gx, gz, 1.8, 2.0, '#FF3B3B', 0.12 + hum * 0.16 + burst * 0.14, t);
+
+  // plate of cookies + glass of milk (floor, back-left of the gift)
+  ctx.box({x: 2.0, y: 0.12, z: 1.2, w: 0.8, h: 0.1, d: 0.8, color: '#F4F0E6'});
+  ctx.box({x: 2.0, y: 0.26, z: 1.2, w: 0.34, h: 0.14, d: 0.34, color: '#C98A4A'});
+  ctx.box({x: 2.0, y: 0.4, z: 1.2, w: 0.32, h: 0.1, d: 0.32, color: '#D9A05A'});
+  ctx.box({x: 1.3, y: 0.34, z: 1.3, w: 0.26, h: 0.5, d: 0.26, color: '#F4F0E6', alpha: 0.8});
+
+  // tiny lights around the room
+  for (const [lx, lz, ph] of [[-4.6, 0.2, 0.5], [-0.4, -0.6, 1.4], [3.4, -0.8, 2.4]] as [number, number, number][]) {
+    const f3 = 0.82 + 0.18 * Math.abs(Math.sin(t * 6.8 + ph));
+    ctx.box({x: lx, y: 4.95, z: lz, w: 0.05, h: 0.9, d: 0.05, color: '#2A1C14', stroke: null});
+    ctx.box({x: lx, y: 4.42, z: lz, w: 0.4, h: 0.4, d: 0.4, color: '#FFE9A8', emissive: true});
+    ctx.glowAt([lx, 4.4, lz + 0.1], '#FFE9B0', 2.0 * f3, 0.4 * f3);
+  }
+};
+
+const buildSnowStreet = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const hum = clamp01(num(props, 'hum', 0));
+  const burst = clamp01(num(props, 'burst', 0));
+  const tw = 0.8 + 0.2 * Math.abs(Math.sin(t * 6.4));
+  ctx.light([0, 5.0, 1.0], '#B8D8FF', 12, 0.44);
+  ctx.light([-4.4, 3.2, 0.6], '#FFE08A', 7, 0.5 * tw);
+  ctx.light([4.4, 3.2, 0.6], '#FFE08A', 7, 0.48 * tw);
+  ctx.light([0, 6.6, 3.0], '#9FC4FF', 14, 0.24);
+
+  // snow ground
+  ctx.quad([-7, 0, 5.6], [7, 0, 5.6], [7, 0, -5.4], [-7, 0, -5.4], '#DCE8FA', {layer: 'bg'});
+  ctx.quad([-2.4, 0.012, 4.6], [5.8, 0.012, 4.2], [5.0, 0.012, -3.8], [-1.8, 0.012, -4.2], '#F4F8FF', {layer: 'bg', opacity: 0.6});
+  ctx.quad([-6.4, 0.014, 1.4], [-3.2, 0.014, 1.6], [-3.0, 0.014, -2.6], [-6.2, 0.014, -2.8], '#C6D8F2', {layer: 'bg', opacity: 0.55});
+  // night sky + stars + moon
+  ctx.quad([-7, 0, -5.4], [7, 0, -5.4], [7, 7.2, -5.4], [-7, 7.2, -5.4], '#0B1430', {layer: 'bg'});
+  for (let i = 0; i < 26; i++) {
+    const sx = -5.8 + ((i * 37) % 116) / 10;
+    const sy = 3.6 + ((i * 53) % 32) / 10;
+    ctx.box({x: sx, y: sy, z: -5.2, w: 0.08, h: 0.08, d: 0.04, color: '#EAF2FF', emissive: true, alpha: 0.5 + 0.5 * Math.abs(Math.sin(t * 2.6 + i)), stroke: null});
+  }
+  ctx.disc([-4.0, 5.6, -5.1], 0.62, '#FFF3C8', {emissive: true});
+  ctx.glowAt([-4.0, 5.6, -4.9], '#FFF3C8', 2.6, 0.36);
+
+  // row of Christmas houses
+  const house = (cx: number, w: number, h: number, body: string, roof: string, door: string) => {
+    const z = -4.0;
+    ctx.box({x: cx, y: h / 2, z, w, h, d: 1.5, color: body});
+    ctx.box({x: cx, y: h + 0.36, z, w: w + 0.4, h: 0.62, d: 1.9, color: roof});
+    ctx.box({x: cx, y: h + 0.76, z, w: w * 0.66, h: 0.32, d: 1.7, color: '#F2F6FF', emissive: true, alpha: 0.92});
+    ctx.box({x: cx, y: 0.72, z: z + 0.78, w: 0.62, h: 1.44, d: 0.12, color: door});
+    ctx.box({x: cx - w * 0.28, y: h * 0.62, z: z + 0.78, w: 0.62, h: 0.66, d: 0.1, color: '#FFE08A', emissive: true});
+    ctx.box({x: cx + w * 0.28, y: h * 0.62, z: z + 0.78, w: 0.62, h: 0.66, d: 0.1, color: '#FFE08A', emissive: true});
+    ctx.glowAt([cx, h * 0.62, z + 1.0], '#FFE08A', 1.8, 0.3);
+  };
+  house(-4.4, 2.6, 3.0, '#7A2A2A', '#3A2028', '#238044');
+  house(0, 2.8, 3.3, '#24406A', '#1A2238', '#B82A2A');
+  house(4.4, 2.6, 3.0, '#3A5A3A', '#22301E', '#C98A3A');
+
+  // town gateway sign with the channel name + rule board
+  for (const px of [-5.3, 5.3]) {
+    ctx.box({x: px, y: 2.4, z: -2.5, w: 0.34, h: 4.8, d: 0.34, color: '#2A1C14'});
+    ctx.box({x: px, y: 4.86, z: -2.5, w: 0.5, h: 0.2, d: 0.5, color: '#F2F6FF', emissive: true});
+  }
+  ctx.box({x: 0, y: 4.4, z: -2.5, w: 10.9, h: 1.0, d: 0.3, color: '#16223E'});
+  ctx.box({x: 0, y: 4.94, z: -2.5, w: 10.9, h: 0.16, d: 0.4, color: '#F2F6FF', emissive: true, alpha: 0.9});
+  ctx.text([0, 4.28, -2.28], 'IN THIS FUCKING TOWN', {size: 0.29, fill: '#FFE066', weight: 900, family: 'display', anchor: 'middle', depth: 1.0});
+  signBoard(ctx, props, pal, 0, 3.34, -2.34, 4.4);
+  for (let i = 0; i < 9; i++) {
+    const k = i / 8;
+    const bx = -4.6 + k * 9.2;
+    const by = 3.86 - Math.abs(Math.sin(k * Math.PI * 3)) * 0.16;
+    ctx.box({x: bx, y: by, z: -2.3, w: 0.13, h: 0.16, d: 0.08, color: xmasBulbCols[i % xmasBulbCols.length], emissive: true, stroke: null});
+  }
+
+  // lamp posts (left and right) with warm lanterns
+  for (const [lx, lz, ph] of [[-4.9, 0.8, 0.4], [4.9, 0.8, 1.6]] as [number, number, number][]) {
+    const f3 = 0.82 + 0.18 * Math.abs(Math.sin(t * 6.0 + ph));
+    ctx.box({x: lx, y: 1.7, z: lz, w: 0.22, h: 3.4, d: 0.22, color: '#1E1A1E'});
+    ctx.box({x: lx, y: 3.52, z: lz, w: 0.52, h: 0.56, d: 0.52, color: '#FFE08A', emissive: true});
+    ctx.box({x: lx, y: 3.84, z: lz, w: 0.68, h: 0.14, d: 0.68, color: '#1E1A1E'});
+    ctx.box({x: lx, y: 3.9, z: lz, w: 0.58, h: 0.12, d: 0.58, color: '#F2F6FF', emissive: true});
+    ctx.glowAt([lx, 3.5, lz + 0.2], '#FFE08A', 2.8 * f3, 0.46 * f3);
+    ctx.reflect(lx, lz + 0.2, 1.6, 2.6, '#FFE08A', 0.16 * f3, t);
+  }
+
+  // snow piles
+  ctx.box({x: -2.9, y: 0.32, z: 2.4, w: 1.6, h: 0.64, d: 1.2, color: '#F2F6FF', emissive: true, alpha: 0.94});
+  ctx.box({x: 3.2, y: 0.28, z: 2.6, w: 1.8, h: 0.56, d: 1.1, color: '#F2F6FF', emissive: true, alpha: 0.94});
+  ctx.box({x: -5.8, y: 0.42, z: -1.8, w: 1.4, h: 0.84, d: 1.4, color: '#E6F0FF', emissive: true, alpha: 0.92});
+  ctx.glowAt([0, 1.2, 0.4], '#BFE0FF', 5.0 + hum * 2.4 + burst * 2.0, 0.14 + hum * 0.14 + burst * 0.12);
+  ctx.reflect(0, 2.0, 3.2, 3.0, '#9FD4FF', 0.14 + burst * 0.1, t);
+};
+
+const buildCarolHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const hum = clamp01(num(props, 'hum', 0));
+  const burst = clamp01(num(props, 'burst', 0));
+  const fl = 0.8 + 0.2 * Math.abs(Math.sin(t * 7.4 + 0.5));
+  ctx.light([0, 4.8, 0.8], '#FFE3B0', 10, 0.48 * fl);
+  ctx.light([-4.0, 3.8, -4.4], '#7FB8FF', 7, 0.42);
+  ctx.light([4.0, 3.8, -4.4], '#FF9A7A', 7, 0.42);
+  ctx.light([0, 6.4, 3.0], '#FFE9C0', 14, 0.24);
+
+  // wooden plank floor
+  ctx.quad([-7, 0, 5.6], [7, 0, 5.6], [7, 0, -5.2], [-7, 0, -5.2], '#7A5232', {layer: 'bg'});
+  for (let i = 0; i < 8; i++) {
+    ctx.quad([-7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.14 - i * 1.36], [-7, 0.012, 5.14 - i * 1.36], '#59391E', {layer: 'bg', opacity: 0.6});
+  }
+  // timber walls
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 6.3, -5.2], [-7, 6.3, -5.2], '#3E2A20', {layer: 'bg'});
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 1.6, -5.2], [-7, 1.6, -5.2], '#2A1B14', {layer: 'bg'});
+  ctx.quad([-6.6, 0, 5.2], [-6.6, 0, -5.2], [-6.6, 6.3, -5.2], [-6.6, 6.3, 5.2], '#33231A', {layer: 'bg'});
+  ctx.quad([6.6, 0, -5.2], [6.6, 0, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], '#3E2A20', {layer: 'bg'});
+  ctx.quad([-6.6, 6.3, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], [-6.6, 6.3, -5.2], '#1E130E', {layer: 'bg'});
+  for (let i = 0; i < 5; i++) ctx.box({x: -5.6 + i * 2.8, y: 6.05, z: -1.2, w: 0.34, h: 0.5, d: 8.6, color: '#2A1A12'});
+
+  // banner with the channel name + rule board on the back wall
+  ctx.box({x: 0, y: 5.5, z: -4.94, w: 8.6, h: 0.86, d: 0.22, color: '#6A1A1E'});
+  ctx.text([0, 5.38, -4.82], 'IN THIS FUCKING TOWN', {size: 0.27, fill: '#FFE066', weight: 900, family: 'display', anchor: 'middle', depth: 1.0});
+  signBoard(ctx, props, pal, 0, 4.12, -4.72, 4.6);
+
+  // stained glass windows left and right (glow falls with hum)
+  const glassCols = ['#FF4D4D', '#FFE066', '#4FE08A', '#5FB8FF', '#FF8AD8', '#FFB347'];
+  for (const wx of [-4.6, 4.6]) {
+    ctx.box({x: wx, y: 3.3, z: -4.96, w: 2.2, h: 3.2, d: 0.2, color: '#1A120E'});
+    for (let r = 0; r < 4; r++) {
+      for (let c = 0; c < 2; c++) {
+        const col = glassCols[(r * 2 + c + (wx > 0 ? 2 : 0)) % glassCols.length];
+        ctx.box({x: wx - 0.5 + c * 1.0, y: 2.1 + r * 0.72, z: -4.82, w: 0.82, h: 0.58, d: 0.06, color: col, emissive: true, alpha: 0.8 + 0.2 * (1 - hum * 0.5)});
+      }
+    }
+    ctx.glowAt([wx, 3.3, -4.6], wx < 0 ? '#7FB8FF' : '#FF9A7A', 3.2 * fl, 0.3 * fl);
+  }
+
+  // organ pipes (left-back)
+  const pipes = [1.9, 2.8, 3.4, 2.5, 1.7];
+  for (let i = 0; i < pipes.length; i++) {
+    const hh = pipes[i];
+    ctx.box({x: -5.4 + i * 0.42, y: 0.9 + hh / 2, z: -4.5, w: 0.34, h: hh, d: 0.34, color: '#C9A23A'});
+    ctx.box({x: -5.4 + i * 0.42, y: 0.9 + hh + 0.08, z: -4.5, w: 0.38, h: 0.16, d: 0.38, color: '#E8C86A', emissive: true});
+  }
+
+  // candelabra left and right (candles driven by hum/burst)
+  for (const [cx, cz, ph] of [[-3.6, -1.4, 0.3], [3.6, -1.4, 1.2]] as [number, number, number][]) {
+    ctx.box({x: cx, y: 0.08, z: cz, w: 0.8, h: 0.16, d: 0.8, color: '#2A1A12'});
+    ctx.box({x: cx, y: 0.9, z: cz, w: 0.2, h: 1.6, d: 0.2, color: '#C99A3A'});
+    ctx.box({x: cx, y: 1.72, z: cz, w: 1.1, h: 0.16, d: 0.26, color: '#E8C36A'});
+    for (const ox of [-0.42, 0, 0.42]) {
+      const cy = 1.85 + (ox === 0 ? 0.34 : 0);
+      ctx.box({x: cx + ox, y: cy + 0.18, z: cz, w: 0.16, h: 0.36, d: 0.16, color: '#F4EBD6', emissive: true});
+      ctx.box({x: cx + ox, y: cy + 0.44, z: cz, w: 0.12, h: 0.16, d: 0.12, color: '#FFD23F', emissive: true, alpha: 0.7 + 0.3 * Math.abs(Math.sin(t * 9 + ph))});
+      ctx.glowAt([cx + ox, cy + 0.44, cz + 0.1], '#FFE08A', 1.4 * fl, 0.34 * fl);
+    }
+  }
+
+  // choir rail behind the cast
+  ctx.box({x: 0, y: 0.42, z: -3.0, w: 6.4, h: 0.84, d: 0.24, color: '#5A3A22'});
+  ctx.box({x: 0, y: 0.9, z: -3.0, w: 6.6, h: 0.16, d: 0.34, color: '#8A5A32'});
+
+  // music stands left and right front
+  for (const [mx, mz] of [[-4.3, 1.5], [4.3, 1.5]] as [number, number][]) {
+    ctx.box({x: mx, y: 0.7, z: mz, w: 0.12, h: 1.4, d: 0.12, color: '#1E1A1E'});
+    ctx.box({x: mx, y: 1.48, z: mz, w: 0.8, h: 0.56, d: 0.1, color: '#2A2420', rotX: -0.4});
+    ctx.box({x: mx, y: 1.5, z: mz + 0.06, w: 0.66, h: 0.4, d: 0.04, color: '#F4EBD6', emissive: true, rotX: -0.4});
+  }
+  ctx.reflect(0, -4.4, 2.8, 3.4, pal.accent, 0.12 + burst * 0.1, t);
+  ctx.glowAt([0, 1.6, 0.4], '#FFE3B0', 4.6 + hum * 2.0 + burst * 1.8, 0.12 + hum * 0.12 + burst * 0.12);
+};
+
+const buildFeastHall = (ctx: SceneCtx, props: Props, pal: Palette, t: number) => {
+  const hum = clamp01(num(props, 'hum', 0));
+  const burst = clamp01(num(props, 'burst', 0));
+  const fl = 0.82 + 0.18 * Math.abs(Math.sin(t * 6.8 + 0.4));
+  ctx.light([0, 4.8, 0.8], '#FFE3B0', 10, 0.5 * fl);
+  ctx.light([-3.8, 2.6, -2.6], '#FFD06A', 7, 0.44 * fl);
+  ctx.light([3.8, 2.6, -2.6], '#FF8A5A', 7, 0.42 * fl);
+  ctx.light([0, 6.4, 3.0], '#FFE9C0', 14, 0.24);
+
+  // wooden floor
+  ctx.quad([-7, 0, 5.6], [7, 0, 5.6], [7, 0, -5.2], [-7, 0, -5.2], '#7A4A2C', {layer: 'bg'});
+  for (let i = 0; i < 8; i++) {
+    ctx.quad([-7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.4 - i * 1.36], [7, 0.012, 5.14 - i * 1.36], [-7, 0.012, 5.14 - i * 1.36], '#5A341C', {layer: 'bg', opacity: 0.6});
+  }
+  // burgundy walls with cream panel
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 6.3, -5.2], [-7, 6.3, -5.2], '#4A1622', {layer: 'bg'});
+  ctx.quad([-7, 0, -5.2], [7, 0, -5.2], [7, 1.5, -5.2], [-7, 1.5, -5.2], '#E2CEAA', {layer: 'bg'});
+  ctx.quad([-6.6, 0, 5.2], [-6.6, 0, -5.2], [-6.6, 6.3, -5.2], [-6.6, 6.3, 5.2], '#3C121C', {layer: 'bg'});
+  ctx.quad([6.6, 0, -5.2], [6.6, 0, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], '#4A1622', {layer: 'bg'});
+  ctx.quad([-6.6, 6.3, 5.2], [6.6, 6.3, 5.2], [6.6, 6.3, -5.2], [-6.6, 6.3, -5.2], '#240B10', {layer: 'bg'});
+
+  // channel name banner + rule board
+  ctx.box({x: 0, y: 5.62, z: -4.96, w: 8.8, h: 0.8, d: 0.2, color: '#2A0E14'});
+  ctx.text([0, 5.5, -4.84], 'IN THIS FUCKING TOWN', {size: 0.26, fill: '#FFE066', weight: 900, family: 'display', anchor: 'middle', depth: 1.0});
+  signBoard(ctx, props, pal, 0, 4.92, -4.74, 4.6);
+
+  // snowy window (centre back)
+  ctx.box({x: 0, y: 3.3, z: -5.04, w: 2.6, h: 2.4, d: 0.2, color: '#2A1A14'});
+  ctx.box({x: 0, y: 3.3, z: -4.92, w: 2.1, h: 1.9, d: 0.06, color: '#12234E', emissive: true, alpha: 0.92});
+  ctx.disc([0.62, 3.94, -4.86], 0.3, '#FFF3C8', {emissive: true});
+  for (let i = 0; i < 10; i++) {
+    const sx = -0.85 + ((i * 29) % 17) / 10;
+    const sy = 2.6 + ((i * 41) % 19) / 10;
+    ctx.box({x: sx, y: sy, z: -4.85, w: 0.09, h: 0.09, d: 0.03, color: '#F2F6FF', emissive: true, alpha: 0.6 + 0.4 * Math.abs(Math.sin(t * 3 + i)), stroke: null});
+  }
+  ctx.box({x: 0, y: 3.3, z: -4.86, w: 0.1, h: 1.9, d: 0.05, color: '#2A1A14'});
+  ctx.box({x: 0, y: 3.3, z: -4.86, w: 2.1, h: 0.1, d: 0.05, color: '#2A1A14'});
+  ctx.glowAt([0, 3.3, -4.6], '#7FB8FF', 2.6, 0.24);
+
+  // long Christmas table behind the cast
+  const tz = -2.7;
+  ctx.box({x: 0, y: 0.82, z: tz, w: 8.4, h: 0.16, d: 1.3, color: '#8A5A34'});
+  ctx.box({x: 0, y: 0.74, z: tz, w: 8.5, h: 0.12, d: 1.42, color: '#F4EBD6'});
+  for (const lx of [-3.7, -1.2, 1.2, 3.7]) {
+    ctx.box({x: lx, y: 0.38, z: tz, w: 0.2, h: 0.76, d: 1.1, color: '#5A3A20'});
+  }
+  // plates, candles, roast and glasses on the table
+  for (const px of [-3.1, -1.85, -0.62, 0.62, 1.85, 3.1]) {
+    ctx.disc([px, 0.95, tz + 0.34], 0.26, '#F4EBD6', {emissive: true});
+    ctx.disc([px, 0.96, tz + 0.34], 0.17, '#E8D6A8', {emissive: true});
+  }
+  for (const cx of [-2.5, 0, 2.5]) {
+    ctx.box({x: cx, y: 1.08, z: tz - 0.1, w: 0.14, h: 0.36, d: 0.14, color: '#F4EBD6', emissive: true});
+    ctx.box({x: cx, y: 1.32, z: tz - 0.1, w: 0.1, h: 0.16, d: 0.1, color: '#FFD23F', emissive: true, alpha: 0.7 + 0.3 * Math.abs(Math.sin(t * 9 + cx))});
+    ctx.glowAt([cx, 1.34, tz + 0.1], '#FFE08A', 1.6 * fl, 0.34 * fl);
+  }
+  ctx.box({x: 0, y: 1.12, z: tz, w: 1.0, h: 0.42, d: 0.6, color: '#B8622A'});
+  ctx.box({x: 0, y: 1.4, z: tz, w: 0.7, h: 0.22, d: 0.44, color: '#D9823A'});
+
+  // the empty chair (left of the table), old dark wood with a pale cushion; hum makes it glow
+  const ex = -4.7;
+  const ez = -1.8;
+  ctx.box({x: ex, y: 0.62, z: ez, w: 1.1, h: 0.2, d: 1.0, color: '#3A2416'});
+  ctx.box({x: ex, y: 0.78, z: ez, w: 0.86, h: 0.14, d: 0.8, color: '#D9CBA8'});
+  ctx.box({x: ex, y: 1.62, z: ez - 0.42, w: 1.0, h: 1.7, d: 0.18, color: '#3A2416'});
+  ctx.box({x: ex - 0.48, y: 0.44, z: ez + 0.3, w: 0.14, h: 0.88, d: 0.14, color: '#2A1A10'});
+  ctx.box({x: ex + 0.48, y: 0.44, z: ez + 0.3, w: 0.14, h: 0.88, d: 0.14, color: '#2A1A10'});
+  ctx.box({x: ex - 0.48, y: 1.02, z: ez, w: 0.18, h: 0.7, d: 0.9, color: '#4A2E1A'});
+  ctx.box({x: ex + 0.48, y: 1.02, z: ez, w: 0.18, h: 0.7, d: 0.9, color: '#4A2E1A'});
+  ctx.glowAt([ex, 1.1, ez + 0.4], hum > 0.8 ? '#FFD23F' : '#8FA8C8', 1.5 + hum * 1.8 + burst * 1.4, 0.2 + hum * 0.3 + burst * 0.24);
+
+  // chandelier over the table
+  ctx.box({x: 0, y: 5.2, z: 0.2, w: 0.06, h: 1.8, d: 0.06, color: '#2A1A14', stroke: null});
+  ctx.box({x: 0, y: 4.3, z: 0.2, w: 2.2, h: 0.14, d: 2.2, color: '#C99A3A'});
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2;
+    const lx = Math.cos(a) * 1.0;
+    const lz = 0.2 + Math.sin(a) * 1.0;
+    const f3 = 0.78 + 0.22 * Math.abs(Math.sin(t * 7.0 + i));
+    ctx.box({x: lx, y: 4.42, z: lz, w: 0.16, h: 0.22, d: 0.16, color: '#FFE08A', emissive: true});
+    ctx.glowAt([lx, 4.46, lz + 0.1], '#FFE08A', 1.3 * f3, 0.32 * f3);
+  }
+  ctx.reflect(0, -4.0, 2.8, 3.4, pal.accent, 0.12 + burst * 0.1, t);
+  ctx.glowAt([0, 1.4, 0.4], '#FFE3B0', 4.8 + hum * 2.0 + burst * 1.6, 0.12 + hum * 0.12 + burst * 0.12);
+};
+
+/* ------------------------------------------------------------------ */
 /* Public entry                                                        */
 /* ------------------------------------------------------------------ */
 
@@ -2657,6 +3081,11 @@ export const BG_STYLES: Record<string, {top: string; mid: string; bottom: string
   candleDiner: {top: '#3A1B52', mid: '#7A2E68', bottom: '#1A0E2A', tint: '#FF5FA2'},
   clockLibrary: {top: '#081A16', mid: '#143A2E', bottom: '#060E0C', tint: '#F4C95D'},
   postOffice: {top: '#4A1E14', mid: '#8A3A20', bottom: '#1E0A08', tint: '#FFD23F'},
+  santaGrotto: {top: '#2A0E12', mid: '#5A1818', bottom: '#120508', tint: '#FFC44D'},
+  giftRoom: {top: '#0E1C16', mid: '#1F3A2A', bottom: '#080E0C', tint: '#FFC44D'},
+  snowStreet: {top: '#0A1230', mid: '#1A2C56', bottom: '#0A1226', tint: '#9FD4FF'},
+  carolHall: {top: '#1A0F0C', mid: '#33201A', bottom: '#0E0806', tint: '#FFC44D'},
+  feastHall: {top: '#1C0A12', mid: '#3A1420', bottom: '#10060A', tint: '#FFC44D'},
 };
 
 export const buildWorld = (ctx: SceneCtx, scene: Story3DScene, t: number, duration: number, pal: Palette) => {
@@ -2706,6 +3135,21 @@ export const buildWorld = (ctx: SceneCtx, scene: Story3DScene, t: number, durati
       break;
     case 'postOffice':
       buildPostOffice(ctx, props, pal, t);
+      break;
+    case 'santaGrotto':
+      buildSantaGrotto(ctx, props, pal, t);
+      break;
+    case 'giftRoom':
+      buildGiftRoom(ctx, props, pal, t);
+      break;
+    case 'snowStreet':
+      buildSnowStreet(ctx, props, pal, t);
+      break;
+    case 'carolHall':
+      buildCarolHall(ctx, props, pal, t);
+      break;
+    case 'feastHall':
+      buildFeastHall(ctx, props, pal, t);
       break;
     default:
       break;

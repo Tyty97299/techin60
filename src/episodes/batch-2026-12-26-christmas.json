@@ -1,0 +1,70 @@
+{
+  "release": "batch-2026-12-26-christmas",
+  "channelName": "In this fucking town",
+  "date": "2026-12-26",
+  "format": "In This Town - 5 stories from docs/stories-2026-12-26.md (65 s, Kokoro multi-voice cast, five viral upgrades)",
+  "ctaWords": {
+    "story-santa-list": "LIST",
+    "story-gift-box": "TAG",
+    "story-snow-street": "SNOW",
+    "story-carol-wrong": "SING",
+    "story-dinner-stay": "PLATE"
+  },
+  "episodes": [
+    {
+      "slug": "story-santa-list",
+      "slot": "2026-12-26T08:00:00-05:00",
+      "rule": "In this fucking town, Santa takes one child. Unless you rename him.",
+      "title": "Naughty",
+      "experiment": "Christmas story: shock-statement rule with a clock (8:58) and loophole in line 1; loss named by 6 s (Kit, seven) with a ONE CHILD counter; escalation every beat with a 'wait, what' line (one blank line on Santa's list); gut-punch twist (Vera writes her own name, the hat fits her, and the list says KIT); loop end lockup SANTA; vote ME or KIT; comment word LIST; multi-voice cast; new santaGrotto set with the channel name in the lettering.",
+      "ctaWord": "LIST",
+      "commentWord": "LIST",
+      "vote": "ME or KIT",
+      "warm": false
+    },
+    {
+      "slug": "story-gift-box",
+      "slot": "2026-12-26T11:00:00-05:00",
+      "rule": "In this fucking town, one gift stays wrapped. Unless you give it away.",
+      "title": "The Box",
+      "experiment": "Christmas story: shock-statement rule with a clock (11:57) and loophole in line 1; loss named by 6 s (Anna, eight) with a ONE GIFT counter; escalation every beat (last year the gift said Voss; tonight it says Maya); gut-punch twist (Maya gives the box to Anna, and the gift takes her instead); loop end lockup THE GIFT; vote OPEN or GIVE; comment word TAG; multi-voice cast; new giftRoom set.",
+      "ctaWord": "TAG",
+      "commentWord": "TAG",
+      "vote": "OPEN or GIVE",
+      "warm": false
+    },
+    {
+      "slug": "story-snow-street",
+      "slot": "2026-12-26T14:00:00-05:00",
+      "rule": "In this fucking town, snow falls on one street. Unless you wait there.",
+      "title": "Snow Street",
+      "experiment": "The warm Christmas story: shock-statement rule with a clock (23:58) and loophole in line 1; loss named by 6 s (Bo, six hours late) with a SIX HOURS counter; escalation every beat (snow falls on Lantern Street only; tonight it falls on Willow Street where Pia waits); kind gut-punch twist (Tilly wishes for Pia, the snow moves to cover Pia's street, and Bo's truck arrives because he followed the snow); loop end lockup SNOW; vote BO or PIA; comment word SNOW; multi-voice cast; new snowStreet set.",
+      "ctaWord": "SNOW",
+      "commentWord": "SNOW",
+      "vote": "BO or PIA",
+      "warm": true
+    },
+    {
+      "slug": "story-carol-wrong",
+      "slot": "2026-12-26T17:00:00-05:00",
+      "rule": "In this fucking town, one carol is always wrong. Unless you sing it.",
+      "title": "Wrong Carol",
+      "experiment": "Christmas story: shock-statement rule with a clock (23:55) and loophole in line 1; loss named by 6 s (Lucy, nine) with a ONE LINE counter; escalation every beat (Sable in his red scarf says wrong keeps them safe; if sung right the hall takes a voice); gut-punch twist (Laura sings the last line right, the candles go out, the choir mimes, and only her mouth moves: the hall took her voice); loop end lockup THE CAROL; vote RIGHT or WRONG; comment word SING; multi-voice cast; new carolHall set.",
+      "ctaWord": "SING",
+      "commentWord": "SING",
+      "vote": "RIGHT or WRONG",
+      "warm": false
+    },
+    {
+      "slug": "story-dinner-stay",
+      "slot": "2026-12-26T20:00:00-05:00",
+      "rule": "In this fucking town, nobody leaves before twelve. Unless they take your seat.",
+      "title": "Supper",
+      "experiment": "Christmas story: shock-statement rule with a clock (23:57) and loophole in line 1; loss named by 6 s (Gil, seven) with a STUCK TILL 12 counter; escalation every beat (Quill stood up at nine and his hair turned gray; one chair is always empty); gut-punch twist (Willa takes the empty chair to let Gil go, and Mabel walks out: Willa is now the one who stays); loop end lockup THE SEAT; vote KEEP or SWAP; comment word PLATE; multi-voice cast; new feastHall set.",
+      "ctaWord": "PLATE",
+      "commentWord": "PLATE",
+      "vote": "KEEP or SWAP",
+      "warm": false
+    }
+  ]
+}
