@@ -348,7 +348,7 @@ STORIES.append({
         ("The snow moved. It covered her whole street.", "moved",
          [("hero", "shock"), ("grandma", "shock"), ("girl", "happy"), ("elder", "shock")],
          {"sfx": [SFX["whoosh"]], "stickers": [burst("IT MOVED!")], "props": {"hum": 0.9, "burst": 0.55}}),
-        ("Pia wore her red coat and laughed. 'Snow!'", "red",
+        ("Pia wore her red coat and laughed. 'Snow is falling!'", "red",
          [("girl", "happy", "wave"), ("hero", "happy"), ("grandma", "happy")],
          {"qsp": "child", "props": {"hum": 0.95, "burst": 0.55}, "fx": {"particles": "snow"}}),
         ("Then a truck came down Willow Street.", "truck",

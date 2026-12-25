@@ -4,7 +4,7 @@
   "scenes_checked": 21,
   "scenes_matched": 21,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street. No snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved. It covered her whole street. Pia wore her red coat and laughed. Snow? Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.",
+  "transcript": "In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street, no snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved, it covered her whole street. Pia wore her red coat and laughed. Snow is falling. Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.",
   "scenes": [
     {
       "id": "s3-01",
@@ -969,7 +969,7 @@
         {
           "text": "outside.'",
           "start": 35.84,
-          "end": 36.1
+          "end": 36.08
         }
       ],
       "words_in_shot": [
@@ -996,7 +996,7 @@
         {
           "text": "outside.'",
           "start": 1.39,
-          "end": 1.65
+          "end": 1.63
         }
       ]
     },
@@ -1075,7 +1075,7 @@
     {
       "id": "s3-14",
       "script": "I looked at my empty street. No snow.",
-      "heard": "I looked at my empty street. No snow. Wait",
+      "heard": "I looked at my empty street, no snow. Wait",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1112,7 +1112,7 @@
         },
         {
           "text": "No",
-          "start": 41.96,
+          "start": 41.88,
           "end": 42.04
         },
         {
@@ -1154,7 +1154,7 @@
         },
         {
           "text": "No",
-          "start": 1.51,
+          "start": 1.43,
           "end": 1.59
         },
         {
@@ -1341,14 +1341,14 @@
     {
       "id": "s3-17",
       "script": "The snow moved. It covered her whole street.",
-      "heard": "The snow moved. It covered her whole street.",
+      "heard": "The snow moved, it covered her whole street.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
           "text": "The",
-          "start": 49.42,
+          "start": 49.44,
           "end": 49.52
         },
         {
@@ -1363,7 +1363,7 @@
         },
         {
           "text": "It",
-          "start": 50.44,
+          "start": 50.36,
           "end": 50.46
         },
         {
@@ -1384,7 +1384,7 @@
         {
           "text": "street.",
           "start": 51.02,
-          "end": 51.34
+          "end": 51.36
         }
       ],
       "words_in_shot": [
@@ -1405,8 +1405,8 @@
         },
         {
           "text": "It",
-          "start": 0.99,
-          "end": 1.05
+          "start": 0.91,
+          "end": 1.01
         },
         {
           "text": "covered",
@@ -1426,14 +1426,14 @@
         {
           "text": "street.",
           "start": 1.57,
-          "end": 1.89
+          "end": 1.91
         }
       ]
     },
     {
       "id": "s3-18",
-      "script": "Pia wore her red coat and laughed. 'Snow!'",
-      "heard": "Pia wore her red coat and laughed. Snow? Then",
+      "script": "Pia wore her red coat and laughed. 'Snow is falling!'",
+      "heard": "Pia wore her red coat and laughed. Snow is falling.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1461,11 +1461,11 @@
         {
           "text": "coat",
           "start": 53.08,
-          "end": 53.32
+          "end": 53.3
         },
         {
           "text": "and",
-          "start": 53.32,
+          "start": 53.3,
           "end": 53.54
         },
         {
@@ -1474,9 +1474,19 @@
           "end": 53.76
         },
         {
-          "text": "'Snow!'",
-          "start": 54.44,
-          "end": 54.46
+          "text": "'Snow",
+          "start": 54.36,
+          "end": 54.36
+        },
+        {
+          "text": "is",
+          "start": 54.36,
+          "end": 54.56
+        },
+        {
+          "text": "falling!'",
+          "start": 54.56,
+          "end": 54.8
         }
       ],
       "words_in_shot": [
@@ -1503,11 +1513,11 @@
         {
           "text": "coat",
           "start": 0.63,
-          "end": 0.87
+          "end": 0.85
         },
         {
           "text": "and",
-          "start": 0.87,
+          "start": 0.85,
           "end": 1.09
         },
         {
@@ -1516,23 +1526,33 @@
           "end": 1.31
         },
         {
-          "text": "'Snow!'",
-          "start": 1.99,
-          "end": 2.05
+          "text": "'Snow",
+          "start": 1.91,
+          "end": 1.97
+        },
+        {
+          "text": "is",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "falling!'",
+          "start": 2.11,
+          "end": 2.35
         }
       ]
     },
     {
       "id": "s3-19",
       "script": "Then a truck came down Willow Street.",
-      "heard": "a truck came down Willow Street. Bo",
+      "heard": "Then a truck came down Willow Street. Bo",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
           "text": "Then",
-          "start": 55.3,
+          "start": 55.52,
           "end": 55.54
         },
         {
@@ -1569,8 +1589,8 @@
       "words_in_shot": [
         {
           "text": "Then",
-          "start": 0.0,
-          "end": 0.09
+          "start": 0.07,
+          "end": 0.13
         },
         {
           "text": "a",

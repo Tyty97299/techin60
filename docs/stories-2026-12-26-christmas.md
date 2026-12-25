@@ -176,14 +176,14 @@ The channel is renamed **In this fucking town** (handle stays `in.this.fucking.t
 | 15 | 43.40 s | beat4 (vote) | ots | "Wait for Bo, or wait for Pia?" | wait | ots shot at snowStreet; stickers: BO or PIA?. |
 | 16 | 46.40 s | beat4 | high | "I closed my eyes and wished for Pia." | wished | high shot at snowStreet; stickers: WISHED FOR PIA. |
 | 17 | 49.40 s | beat4 | two | "The snow moved. It covered her whole street." | moved | two shot at snowStreet; stickers: IT MOVED!. |
-| 18 | 52.40 s | choice | insert | "Pia wore her red coat and laughed. 'Snow!'" | red | insert shot at snowStreet. |
+| 18 | 52.40 s | choice | insert | "Pia wore her red coat and laughed. 'Snow is falling!'" | red | insert shot at snowStreet. |
 | 19 | 55.40 s | twist | low | "Then a truck came down Willow Street." | truck | low shot at snowStreet. |
 | 20 | 58.40 s | twist | two | "Bo wore his blue coat. 'I followed the snow.'" | followed | two shot at snowStreet; stickers: HE CAME HOME!. |
 | 21 | 61.40 s | end | wide | "Comment SNOW if you want the rest." | SNOW | Wide end lockup: IN THIS FUCKING TOWN, loop pill (SNOW), PART 1, MADE-UP STORY and the comment prompt over the whole set. |
 
 **Whisper transcript (final mix):**
 
-> In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street. No snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved. It covered her whole street. Pia wore her red coat and laughed. Snow? Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.
+> In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street, no snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved, it covered her whole street. Pia wore her red coat and laughed. Snow is falling. Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.
 
 ## 4. Wrong Carol
 

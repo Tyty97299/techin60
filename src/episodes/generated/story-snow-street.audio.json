@@ -625,7 +625,7 @@
         {
           "text": "outside.'",
           "start": 1.39,
-          "end": 1.65
+          "end": 1.63
         }
       ],
       "heard": "Maria whispered... Tilly, look outside. Pia's",
@@ -721,7 +721,7 @@
         },
         {
           "text": "No",
-          "start": 1.51,
+          "start": 1.43,
           "end": 1.59
         },
         {
@@ -730,7 +730,7 @@
           "end": 1.83
         }
       ],
-      "heard": "I looked at my empty street. No snow. Wait",
+      "heard": "I looked at my empty street, no snow. Wait",
       "whisperMatch": true,
       "whisperAccuracy": 1.0
     },
@@ -869,8 +869,8 @@
         },
         {
           "text": "It",
-          "start": 0.99,
-          "end": 1.05
+          "start": 0.91,
+          "end": 1.01
         },
         {
           "text": "covered",
@@ -890,23 +890,23 @@
         {
           "text": "street.",
           "start": 1.57,
-          "end": 1.89
+          "end": 1.91
         }
       ],
-      "heard": "The snow moved. It covered her whole street.",
+      "heard": "The snow moved, it covered her whole street.",
       "whisperMatch": true,
       "whisperAccuracy": 1.0
     },
     "s3-18": {
       "audio": "audio/story-snow-street/s3-18.mp3",
-      "voice": "Pia wore her red coat and laughed. 'Snow!'",
+      "voice": "Pia wore her red coat and laughed. 'Snow is falling!'",
       "speaker": "narrator",
       "quoteSpeaker": "child",
       "voiceIds": [
         "narrator",
         "child"
       ],
-      "duration": 2.4,
+      "duration": 2.808,
       "voiceStart": 0.05,
       "words": [
         {
@@ -932,11 +932,11 @@
         {
           "text": "coat",
           "start": 0.63,
-          "end": 0.87
+          "end": 0.85
         },
         {
           "text": "and",
-          "start": 0.87,
+          "start": 0.85,
           "end": 1.09
         },
         {
@@ -945,12 +945,22 @@
           "end": 1.31
         },
         {
-          "text": "'Snow!'",
-          "start": 1.99,
-          "end": 2.05
+          "text": "'Snow",
+          "start": 1.91,
+          "end": 1.97
+        },
+        {
+          "text": "is",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "falling!'",
+          "start": 2.11,
+          "end": 2.35
         }
       ],
-      "heard": "Pia wore her red coat and laughed. Snow? Then",
+      "heard": "Pia wore her red coat and laughed. Snow is falling.",
       "whisperMatch": true,
       "whisperAccuracy": 1.0
     },
@@ -967,8 +977,8 @@
       "words": [
         {
           "text": "Then",
-          "start": 0.0,
-          "end": 0.09
+          "start": 0.07,
+          "end": 0.13
         },
         {
           "text": "a",
@@ -1001,7 +1011,7 @@
           "end": 1.41
         }
       ],
-      "heard": "a truck came down Willow Street. Bo",
+      "heard": "Then a truck came down Willow Street. Bo",
       "whisperMatch": true,
       "whisperAccuracy": 1.0
     },
