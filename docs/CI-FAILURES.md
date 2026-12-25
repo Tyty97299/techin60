@@ -67,3 +67,14 @@ shot back to 4.2 s, JS frame total 1950 = 65.00 s for all five) and those two
 stories were re-rendered. The other 3 stories (photo-face 1952, clock-library,
 letter-next 1953) passed and stay as rendered.
 
+## 2026-12-25 05:50Z - batch-2026-12-25 render / Check duration and format (gate 64.9-65.1 s)
+
+Run 51734761326 (render-1225-v1): prepare and sanity passed, all 5 renders finished
+(1950 frames, 65.00 s in the render log), but the format/duration gate step failed for
+every story. Cause: the new workflow `render-1225-v1.yml` was copied by hand and
+dropped the steps from the approved 12-24 workflow that install `ffmpeg` on the runner
+(so `ffprobe` was missing in the gate step) and the Chrome system libs. Fix: the
+workflow was regenerated directly from `render-1224-v7.yml` with only the batch
+names, slugs, release tag, sync URL and gate script changed, so it keeps the
+`Install ffmpeg` and Chrome libs steps. Re-run in progress. No release assets were
+uploaded by the failed run (the gate stops before the contact sheet and upload).
