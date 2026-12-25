@@ -1,0 +1,2516 @@
+{
+  "slug": "story-bell-five",
+  "title": "In This Town, the Bell Rings Four Times (Unless Someone Came Back)",
+  "topic": "winter bell tower / four rings for the dead / the fifth ring",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-25",
+  "experiment": "Rule with a loophole in line 1 (four bells; five means someone came back); visible counter 3 OF 4 and 4 OF 4; named townspeople incl. Mayor Cole in his gold sash who returns at the twist; vote RING or RUN before the twist; comment word RING.",
+  "trickShot": "",
+  "styleCheck": "Style check: rule with a loophole on screen from 0.05 s; 21 shots; camera moves with a cut every 1.5 s; zero tight close-ups; night shade; storytime voice + SFX, no music; comment word RING.",
+  "ctaWord": "RING",
+  "commentWord": "RING",
+  "vote": "RING or RUN",
+  "warm": false,
+  "storyNumber": 2,
+  "rule": "In this town, the bell rings four times. Unless someone came back.",
+  "names": [
+    "Mr. Wren",
+    "Nora",
+    "Mum",
+    "Mayor Cole"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#8FAEFF",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-25T11:00:00-05:00",
+  "captionLine": "The winter bell rings four times for the dead. Would you ring it five? PART 1. Made-up story. Comment RING if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#belltower",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, the bell rings four times. Unless someone came back.",
+    "In this town, the winter bell rings four times for the dead.",
+    "In this town, never ring the winter bell five times."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, the bell rings four times. Unless someone came back.",
+      "total": 8.6
+    },
+    {
+      "hook": "In this town, the winter bell rings four times for the dead.",
+      "total": 7.4
+    },
+    {
+      "hook": "In this town, never ring the winter bell five times.",
+      "total": 6.8
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6,
+  "shotSummary": "21 shots in the winter bell tower: at 11:58 the bell stops at three, Mr. Wren says four is for the dead, Nora falls on the stairs, the rope pulls for a fifth ring, the hero votes RING or RUN and rings five, Nora wakes, and the twist is Mayor Cole in his gold sash climbing the stairs again.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "voice": "In this town, the bell rings four times. Unless someone came back.",
+      "keyWord": "Unless",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 4.4,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mayor",
+          "x": 1.72,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "FOUR BELLS FOR THE DEAD. UNLESS SOMEONE CAME BACK."
+      },
+      "props": {
+        "swing": 0.2,
+        "ropeDrop": 0.4,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "11:58",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at bellTower."
+    },
+    {
+      "id": "s2-02",
+      "voice": "Two minutes to midnight. The rope was warm.",
+      "keyWord": "Two",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "swing": 0.1,
+        "ropeDrop": 0.6,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "2 MIN LEFT",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at bellTower."
+    },
+    {
+      "id": "s2-03",
+      "voice": "The rope pulled itself. One. Two. Three.",
+      "keyWord": "Three",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "swing": 0.5,
+        "ropeDrop": 0.3,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "bell",
+          "volume": 0.28
+        },
+        {
+          "at": 0.8,
+          "name": "bell",
+          "volume": 0.3
+        },
+        {
+          "at": 1.4,
+          "name": "bell",
+          "volume": 0.3
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "3 OF 4",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at bellTower.",
+      "voiceRate": "+62%"
+    },
+    {
+      "id": "s2-04",
+      "voice": "Then the bell stopped. Nobody knew why.",
+      "keyWord": "stopped",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "swing": 0.1,
+        "ropeDrop": 0.2,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "WHO DIED?",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at bellTower."
+    },
+    {
+      "id": "s2-05",
+      "voice": "Mr. Wren went pale. 'Four for the dead.'",
+      "keyWord": "dead",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "swing": 0.15,
+        "ropeDrop": 0.3,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at bellTower."
+    },
+    {
+      "id": "s2-06",
+      "voice": "'And we only got three,' Mum whispered.",
+      "keyWord": "three",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "shrug"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "swing": 0.2,
+        "ropeDrop": 0.3,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at bellTower."
+    },
+    {
+      "id": "s2-07",
+      "voice": "Nora pointed down the stairs. 'Someone's coming.'",
+      "keyWord": "coming",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "swing": 0.25,
+        "ropeDrop": 0.5,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "two shot at bellTower."
+    },
+    {
+      "id": "s2-08",
+      "voice": "Mr. Wren pointed at the stairs. 'Last spring, Mayor Cole.'",
+      "keyWord": "Cole",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "swing": 0.3,
+        "ropeDrop": 0.4,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "ots shot at bellTower.",
+      "voiceRate": "+79%"
+    },
+    {
+      "id": "s2-09",
+      "voice": "'He fell right here, in his gold sash.'",
+      "keyWord": "gold",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "swing": 0.4,
+        "ropeDrop": 0.3,
+        "calendar": false,
+        "warning": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "two shot at bellTower."
+    },
+    {
+      "id": "s2-10",
+      "voice": "Then I pulled the rope. The bell rang four.",
+      "keyWord": "four",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "swing": 0.9,
+        "ropeDrop": 0.1,
+        "calendar": false,
+        "warning": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "bell",
+          "volume": 0.3
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "4 OF 4",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at bellTower."
+    },
+    {
+      "id": "s2-11",
+      "voice": "'But nobody died tonight,' Mum said.",
+      "keyWord": "nobody",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "swing": 0.2,
+        "ropeDrop": 0.3,
+        "calendar": false,
+        "warning": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at bellTower."
+    },
+    {
+      "id": "s2-12",
+      "voice": "Nora lay still at the bottom of the stairs.",
+      "keyWord": "still",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "swing": 0.1,
+        "ropeDrop": 0.4,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25,
+        "shake": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "two shot at bellTower."
+    },
+    {
+      "id": "s2-13",
+      "voice": "The rope pulled my hand again. Ring five.",
+      "keyWord": "five",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "swing": 0.4,
+        "ropeDrop": 0.1,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "shot": "insert shot at bellTower."
+    },
+    {
+      "id": "s2-14",
+      "voice": "Mum was crying. I looked at the rope.",
+      "keyWord": "rope",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "scared"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "swing": 0.5,
+        "ropeDrop": 0.05,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at bellTower."
+    },
+    {
+      "id": "s2-15",
+      "voice": "Ring five for Nora, or run?",
+      "keyWord": "run",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "swing": 0.6,
+        "ropeDrop": 0.05,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RING or RUN?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at bellTower."
+    },
+    {
+      "id": "s2-16",
+      "voice": "Mr. Wren grabbed my arm. 'Five brings one.'",
+      "keyWord": "Five",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "swing": 0.7,
+        "ropeDrop": 0.05,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at bellTower.",
+      "voiceRate": "+34%"
+    },
+    {
+      "id": "s2-17",
+      "voice": "I grabbed the rope and rang it five.",
+      "keyWord": "five",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "swing": 1,
+        "ropeDrop": 0.0,
+        "calendar": false
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "snow",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "bell",
+          "volume": 0.3
+        },
+        {
+          "at": 0.9,
+          "name": "bell",
+          "volume": 0.34
+        },
+        {
+          "at": 1.6,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "shot": "two shot at bellTower."
+    },
+    {
+      "id": "s2-18",
+      "voice": "The bell cracked. The whole tower shook.",
+      "keyWord": "cracked",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mayor",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "swing": 0.5,
+        "ropeDrop": 0.2,
+        "calendar": false,
+        "townWake": true,
+        "warning": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.5
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.22
+        }
+      ],
+      "shot": "insert shot at bellTower."
+    },
+    {
+      "id": "s2-19",
+      "voice": "Nora sat up. 'Mum,' she said. 'I'm here.'",
+      "keyWord": "here",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "shrug"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "twist": true,
+      "props": {
+        "swing": 0.15,
+        "ropeDrop": 0.2,
+        "calendar": false,
+        "townWake": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "low shot at bellTower.",
+      "voiceRate": "+52%"
+    },
+    {
+      "id": "s2-20",
+      "voice": "Mayor Cole climbed the stairs. He wore his gold sash.",
+      "keyWord": "Cole",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mayor",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "cliffhanger": true,
+      "twist": true,
+      "props": {
+        "swing": 0.1,
+        "ropeDrop": 0.2,
+        "calendar": false,
+        "townWake": true
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "GOLD SASH?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 50,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at bellTower.",
+      "voiceRate": "+42%"
+    },
+    {
+      "id": "s2-21",
+      "voice": "Comment RING if you want the rest.",
+      "keyWord": "RING",
+      "type": "story3d",
+      "set": "bellTower",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "seconds": 3.6,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "mayor",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "lily",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "scared"
+        }
+      ],
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment RING if you want the rest"
+      },
+      "props": {
+        "swing": 0.2,
+        "ropeDrop": 0.2,
+        "calendar": false,
+        "townWake": true
+      },
+      "fx": {
+        "fog": 0.49,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

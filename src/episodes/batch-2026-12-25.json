@@ -1,0 +1,69 @@
+{
+  "release": "batch-2026-12-25",
+  "date": "2026-12-25",
+  "format": "In This Town - 5 stories from docs/stories-2026-12-25.md (65 s, storytime voice, 5 upgrades)",
+  "ctaWords": {
+    "story-bus-fare": "STAY",
+    "story-bell-five": "RING",
+    "story-diner-jar": "GIVE",
+    "story-library-aloud": "READ",
+    "story-door-four": "GOLD"
+  },
+  "episodes": [
+    {
+      "slug": "story-bus-fare",
+      "slot": "2026-12-25T08:00:00-05:00",
+      "rule": "In this town, the last bus takes a year. Unless your fare is exact.",
+      "title": "In This Town, the Last Bus Takes a Year (Unless Your Fare Is Exact)",
+      "experiment": "Tests the five 12-25 upgrades on the approved 12-24 rig: rule with a loophole in line 1, clock + counter by 4.5 s, named people with a colour detail that comes back, two-option vote (GO or STAY) before the twist, comment word STAY.",
+      "ctaWord": "STAY",
+      "commentWord": "STAY",
+      "vote": "GO or STAY",
+      "warm": false
+    },
+    {
+      "slug": "story-bell-five",
+      "slot": "2026-12-25T11:00:00-05:00",
+      "rule": "In this town, the bell rings four times. Unless someone came back.",
+      "title": "In This Town, the Bell Rings Four Times (Unless Someone Came Back)",
+      "experiment": "Rule with a loophole in line 1 (four bells; five means someone came back); visible counter 3 OF 4 and 4 OF 4; named townspeople incl. Mayor Cole in his gold sash who returns at the twist; vote RING or RUN before the twist; comment word RING.",
+      "ctaWord": "RING",
+      "commentWord": "RING",
+      "vote": "RING or RUN",
+      "warm": false
+    },
+    {
+      "slug": "story-diner-jar",
+      "slot": "2026-12-25T14:00:00-05:00",
+      "rule": "In this world, nobody eats alone. Unless the jar runs empty.",
+      "title": "In This World, Nobody Eats Alone (Unless the Jar Runs Empty)",
+      "experiment": "The warm story of the batch: opens 'In this world, ...' with a kind twist. Rule loophole in line 1, a coin jar counter that counts down (6 COINS to 0 COINS) with the clock at 19:55, named people with a colour detail (Nora in the yellow apron, Mayor Cole's gold sash) that comes back, vote GIVE or KEEP, comment word GIVE.",
+      "ctaWord": "GIVE",
+      "commentWord": "GIVE",
+      "vote": "GIVE or KEEP",
+      "warm": true
+    },
+    {
+      "slug": "story-library-aloud",
+      "slot": "2026-12-25T17:00:00-05:00",
+      "rule": "In this town, a late book costs one day. Unless you read it aloud.",
+      "title": "In This Town, a Late Book Costs One Day (Unless You Read It Aloud)",
+      "experiment": "Rule with a loophole in line 1 (late book costs one day; read it aloud); clock 11:59 and 1 MIN LEFT counter; named people with a colour detail (Toby in the green hoodie) that comes back at the twist; vote READ or PAY before the twist; comment word READ.",
+      "ctaWord": "READ",
+      "commentWord": "READ",
+      "vote": "READ or PAY",
+      "warm": false
+    },
+    {
+      "slug": "story-door-four",
+      "slot": "2026-12-25T20:00:00-05:00",
+      "rule": "In this town, every door locks at midnight. Except door number 4.",
+      "title": "In This Town, Every Door Locks at Midnight (Except Number 4)",
+      "experiment": "Rule with a loophole in line 1 (every door locks; door number 4 does not); clock 11:57 and 3 MIN LEFT counter; named people with a colour detail (Leo in the orange hoodie) that comes back at the twist; vote GOLD or BLACK before the twist; comment word GOLD.",
+      "ctaWord": "GOLD",
+      "commentWord": "GOLD",
+      "vote": "GOLD or BLACK",
+      "warm": false
+    }
+  ]
+}

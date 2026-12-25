@@ -1,0 +1,2484 @@
+{
+  "slug": "story-library-aloud",
+  "title": "In This Town, a Late Book Costs One Day (Unless You Read It Aloud)",
+  "topic": "clock library / the 1984 book / Toby in the green hoodie",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-25",
+  "experiment": "Rule with a loophole in line 1 (late book costs one day; read it aloud); clock 11:59 and 1 MIN LEFT counter; named people with a colour detail (Toby in the green hoodie) that comes back at the twist; vote READ or PAY before the twist; comment word READ.",
+  "trickShot": "",
+  "styleCheck": "Style check: rule with a loophole on screen from 0.05 s; 21 shots; camera moves with a cut every 1.5 s; zero tight close-ups; night shade; storytime voice + SFX, no music; comment word READ.",
+  "ctaWord": "READ",
+  "commentWord": "READ",
+  "vote": "READ or PAY",
+  "warm": false,
+  "storyNumber": 4,
+  "rule": "In this town, a late book costs one day. Unless you read it aloud.",
+  "names": [
+    "Miss Wren",
+    "Toby",
+    "Nana Ruth"
+  ],
+  "accent": "#F4C95D",
+  "accent2": "#4FD8A8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-25T17:00:00-05:00",
+  "captionLine": "A late library book costs one day of your life. Would you read it out loud? PART 1. Made-up story. Comment READ if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#librarystory",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, a late book costs one day. Unless you read it aloud.",
+    "In this town, a late library book costs one day of your life.",
+    "In this town, never read a blank library book aloud."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, a late book costs one day. Unless you read it aloud.",
+      "total": 8.6
+    },
+    {
+      "hook": "In this town, a late library book costs one day of your life.",
+      "total": 7.4
+    },
+    {
+      "hook": "In this town, never read a blank library book aloud.",
+      "total": 6.8
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6,
+  "shotSummary": "21 shots in the Clock Library: at 11:59 the hero returns a blank book due in 1984, Miss Wren says it costs one day of life unless it is read aloud, each page written takes a name (Nana Ruth forgets the hero), Toby in the green hoodie helps, the hero votes READ or PAY and reads to the end, and the twist is that the borrower is Toby in the green hoodie, paying since 1984.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this town, a late book costs one day. Unless you read it aloud.",
+      "keyWord": "Unless",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 4.4,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "grandma",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "A LATE BOOK COSTS ONE DAY. UNLESS YOU READ ALOUD."
+      },
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.0,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "11:59",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s4-02",
+      "voice": "The clock said 11:59. My book was late.",
+      "keyWord": "late",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "bookGlow": 0.3,
+        "bookOpen": 0.0,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 MIN LEFT",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceRate": "+29%"
+    },
+    {
+      "id": "s4-03",
+      "voice": "Miss Wren read the date. 'Due in 1984.'",
+      "keyWord": "1984",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank",
+          "pose": "point"
+        },
+        {
+          "look": "grandma",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.3,
+        "bookOpen": 0.2,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "ots shot at clockLibrary.",
+      "voiceRate": "+62%"
+    },
+    {
+      "id": "s4-04",
+      "voice": "The book was blank. Every page was white.",
+      "keyWord": "blank",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "friend",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.4,
+        "bookFloat": 0.2,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "NO WORDS?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s4-05",
+      "voice": "Miss Wren said, 'One day late, one day of life.'",
+      "keyWord": "life",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "grandma",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "friend",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.5,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary.",
+      "voiceRate": "+40%"
+    },
+    {
+      "id": "s4-06",
+      "voice": "I'm fourteen. I need every day I have.",
+      "keyWord": "fourteen",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.3,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s4-07",
+      "voice": "Miss Wren smiled. 'Then read. Read it aloud.'",
+      "keyWord": "aloud",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "friend",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.4,
+        "bookFloat": 0.3,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceRate": "+43%"
+    },
+    {
+      "id": "s4-08",
+      "voice": "I read it aloud. A word appeared: 'Nana.'",
+      "keyWord": "Nana",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "bookGlow": 0.8,
+        "bookOpen": 0.7,
+        "bookFloat": 0.4,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "ots shot at clockLibrary.",
+      "voiceRate": "+37%"
+    },
+    {
+      "id": "s4-09",
+      "voice": "Nana Ruth went pale. 'That's my name.'",
+      "keyWord": "Ruth",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "friend",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "bookOpen": 0.7,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s4-10",
+      "voice": "Nana looked at me. 'Who are you?' she said.",
+      "keyWord": "Who",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "grandma",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "librarian",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 0.7,
+        "bookFloat": 0.4,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s4-11",
+      "voice": "I dropped the book. Miss Wren picked it up.",
+      "keyWord": "picked",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "grandma",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.7,
+        "bookOpen": 0.5,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s4-12",
+      "voice": "'Read on,' Miss Wren said. 'Or pay with days.'",
+      "keyWord": "pay",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "friend",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.8,
+        "bookOpen": 0.6,
+        "bookFloat": 0.5,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceRate": "+34%"
+    },
+    {
+      "id": "s4-13",
+      "voice": "The page wrote: 'Toby in the green hoodie leaves.'",
+      "keyWord": "Toby",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 0.8,
+        "bookFloat": 0.5,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "TOBY?!",
+          "x": 760,
+          "y": 420,
+          "rot": 6,
+          "size": 52,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s4-14",
+      "voice": "Toby in the green hoodie grabbed my hand.",
+      "keyWord": "hoodie",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "friend",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "librarian",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "touch": true,
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.6,
+        "bookFloat": 0.5,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s4-15",
+      "voice": "Read it aloud, or pay the days?",
+      "keyWord": "Read",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.6,
+        "bookFloat": 0.6,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "READ or PAY?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s4-16",
+      "voice": "Miss Wren tapped the clock. 'Tick, tick.'",
+      "keyWord": "clock",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "friend",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 0.5,
+        "bookOpen": 0.6,
+        "bookFloat": 0.6,
+        "ladder": true,
+        "lightsOut": 0.3
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 0.8,
+          "name": "click",
+          "volume": 0.2
+        },
+        {
+          "at": 1.4,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s4-17",
+      "voice": "I turned the page and read it out loud.",
+      "keyWord": "loud",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "grandma",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "touch": true,
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 0.7,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s4-18",
+      "voice": "The book shook. Every blank page filled.",
+      "keyWord": "filled",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 0.9,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.24,
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s4-19",
+      "voice": "The last page said: 'Borrower: Toby in the green hoodie.'",
+      "keyWord": "Borrower",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "twist": true,
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 1,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "ding",
+          "volume": 0.22
+        }
+      ],
+      "shot": "low shot at clockLibrary.",
+      "voiceRate": "+59%"
+    },
+    {
+      "id": "s4-20",
+      "voice": "Toby smiled. 'I've been paying since 1984.'",
+      "keyWord": "1984",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "friend",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "grandma",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "twist": true,
+      "props": {
+        "bookGlow": 1,
+        "bookOpen": 1,
+        "bookFloat": 1,
+        "ladder": true,
+        "lightsOut": 0.4
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "embers",
+        "dark": 0.24,
+        "shake": 0.4
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SINCE 1984!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceRate": "+40%"
+    },
+    {
+      "id": "s4-21",
+      "voice": "Comment READ if you want the rest.",
+      "keyWord": "READ",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "seconds": 3.6,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "friend",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "librarian",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "grandma",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment READ if you want the rest"
+      },
+      "props": {
+        "bookGlow": 0.9,
+        "bookOpen": 0.8,
+        "bookFloat": 0.0,
+        "ladder": true
+      },
+      "fx": {
+        "fog": 0.41,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

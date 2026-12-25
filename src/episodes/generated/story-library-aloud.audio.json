@@ -1,0 +1,1243 @@
+{
+  "slug": "story-library-aloud",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+24%",
+  "voiceStyle": "storytime",
+  "scenes": {
+    "s4-03": {
+      "audio": "audio/story-library-aloud/s4-03.mp3",
+      "voice": "Miss Wren read the date. 'Due in 1984.'",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miss",
+          "start": 0.054,
+          "end": 0.264
+        },
+        {
+          "text": "Wren",
+          "start": 0.272,
+          "end": 0.497
+        },
+        {
+          "text": "read",
+          "start": 0.505,
+          "end": 0.621
+        },
+        {
+          "text": "the",
+          "start": 0.621,
+          "end": 0.668
+        },
+        {
+          "text": "date.",
+          "start": 0.675,
+          "end": 0.932
+        },
+        {
+          "text": "Due",
+          "start": 1.23,
+          "end": 1.379
+        },
+        {
+          "text": "in",
+          "start": 1.418,
+          "end": 1.496
+        },
+        {
+          "text": "1984",
+          "start": 1.504,
+          "end": 2.699
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.832,
+        "summary": [
+          "speak:'Miss Wren read the date.' rate=+61% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Due in 1984.'\" rate=+60% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-02": {
+      "audio": "audio/story-library-aloud/s4-02.mp3",
+      "voice": "The clock said 11:59. My book was late.",
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.053,
+          "end": 0.101
+        },
+        {
+          "text": "clock",
+          "start": 0.111,
+          "end": 0.37
+        },
+        {
+          "text": "said",
+          "start": 0.38,
+          "end": 0.591
+        },
+        {
+          "text": "11:59.",
+          "start": 0.601,
+          "end": 1.505
+        },
+        {
+          "text": "My",
+          "start": 1.822,
+          "end": 1.962
+        },
+        {
+          "text": "book",
+          "start": 1.972,
+          "end": 2.192
+        },
+        {
+          "text": "was",
+          "start": 2.192,
+          "end": 2.332
+        },
+        {
+          "text": "late.",
+          "start": 2.342,
+          "end": 2.662
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.784,
+        "summary": [
+          "speak:'The clock said 11:59.' rate=+30% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:'My book was late.' rate=+25% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-01": {
+      "audio": "audio/story-library-aloud/s4-01.mp3",
+      "voice": "In this town, a late book costs one day. Unless you read it aloud.",
+      "duration": 3.96,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.06,
+          "end": 0.149
+        },
+        {
+          "text": "this",
+          "start": 0.149,
+          "end": 0.317
+        },
+        {
+          "text": "town,",
+          "start": 0.317,
+          "end": 0.754
+        },
+        {
+          "text": "a",
+          "start": 1.02,
+          "end": 1.08
+        },
+        {
+          "text": "late",
+          "start": 1.09,
+          "end": 1.35
+        },
+        {
+          "text": "book",
+          "start": 1.35,
+          "end": 1.5
+        },
+        {
+          "text": "costs",
+          "start": 1.51,
+          "end": 1.86
+        },
+        {
+          "text": "one",
+          "start": 1.87,
+          "end": 2.07
+        },
+        {
+          "text": "day.",
+          "start": 2.08,
+          "end": 2.38
+        },
+        {
+          "text": "Unless",
+          "start": 2.711,
+          "end": 3.046
+        },
+        {
+          "text": "you",
+          "start": 3.057,
+          "end": 3.179
+        },
+        {
+          "text": "read",
+          "start": 3.189,
+          "end": 3.321
+        },
+        {
+          "text": "it",
+          "start": 3.321,
+          "end": 3.372
+        },
+        {
+          "text": "aloud.",
+          "start": 3.382,
+          "end": 3.829
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 3.96,
+        "summary": [
+          "speak:'In this town,' rate=+26% pitch=+1Hz vol=+0% gap=0.07",
+          "speak:'a late book costs one day.' rate=+25% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:'Unless you read it aloud.' rate=+23% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-04": {
+      "audio": "audio/story-library-aloud/s4-04.mp3",
+      "voice": "The book was blank. Every page was white.",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.057,
+          "end": 0.128
+        },
+        {
+          "text": "book",
+          "start": 0.139,
+          "end": 0.332
+        },
+        {
+          "text": "was",
+          "start": 0.332,
+          "end": 0.474
+        },
+        {
+          "text": "blank.",
+          "start": 0.474,
+          "end": 0.83
+        },
+        {
+          "text": "Every",
+          "start": 1.153,
+          "end": 1.392
+        },
+        {
+          "text": "page",
+          "start": 1.403,
+          "end": 1.82
+        },
+        {
+          "text": "was",
+          "start": 1.872,
+          "end": 2.017
+        },
+        {
+          "text": "white.",
+          "start": 2.018,
+          "end": 2.361
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.496,
+        "summary": [
+          "speak:'The book was blank.' rate=+23% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'Every page was white.' rate=+20% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-05": {
+      "audio": "audio/story-library-aloud/s4-05.mp3",
+      "voice": "Miss Wren said, 'One day late, one day of life.'",
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miss",
+          "start": 0.042,
+          "end": 0.225
+        },
+        {
+          "text": "Wren",
+          "start": 0.233,
+          "end": 0.408
+        },
+        {
+          "text": "said,",
+          "start": 0.417,
+          "end": 0.692
+        },
+        {
+          "text": "one",
+          "start": 0.942,
+          "end": 1.053
+        },
+        {
+          "text": "day",
+          "start": 1.095,
+          "end": 1.223
+        },
+        {
+          "text": "late",
+          "start": 1.231,
+          "end": 1.478
+        },
+        {
+          "text": "one",
+          "start": 1.792,
+          "end": 1.962
+        },
+        {
+          "text": "day",
+          "start": 1.971,
+          "end": 2.115
+        },
+        {
+          "text": "of",
+          "start": 2.116,
+          "end": 2.192
+        },
+        {
+          "text": "life",
+          "start": 2.201,
+          "end": 2.515
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.64,
+        "summary": [
+          "speak:'Miss Wren said,' rate=+50% pitch=+5Hz vol=+0% gap=0.07",
+          "speak:\"'One day late, one day of life.'\" rate=+47% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-06": {
+      "audio": "audio/story-library-aloud/s4-06.mp3",
+      "voice": "I'm fourteen. I need every day I have.",
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "fourteen.",
+          "start": 0.26,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.091,
+          "end": 1.163
+        },
+        {
+          "text": "need",
+          "start": 1.173,
+          "end": 1.483
+        },
+        {
+          "text": "every",
+          "start": 1.669,
+          "end": 1.886
+        },
+        {
+          "text": "day",
+          "start": 1.886,
+          "end": 2.082
+        },
+        {
+          "text": "I",
+          "start": 2.093,
+          "end": 2.165
+        },
+        {
+          "text": "have.",
+          "start": 2.175,
+          "end": 2.506
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.64,
+        "summary": [
+          "speak:\"I'm fourteen.\" rate=+25% pitch=+2Hz vol=+0% gap=0.11",
+          "speak:'I need every day I have.' rate=+21% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-09": {
+      "audio": "audio/story-library-aloud/s4-09.mp3",
+      "voice": "Nana Ruth went pale. 'That's my name.'",
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.061,
+          "end": 0.307
+        },
+        {
+          "text": "Ruth",
+          "start": 0.318,
+          "end": 0.656
+        },
+        {
+          "text": "went",
+          "start": 0.758,
+          "end": 0.922
+        },
+        {
+          "text": "pale.",
+          "start": 0.922,
+          "end": 1.332
+        },
+        {
+          "text": "That's",
+          "start": 1.65,
+          "end": 1.798
+        },
+        {
+          "text": "my",
+          "start": 1.851,
+          "end": 1.968
+        },
+        {
+          "text": "name",
+          "start": 1.968,
+          "end": 2.37
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.496,
+        "summary": [
+          "speak:'Nana Ruth went pale.' rate=+22% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:\"'That's my name.'\" rate=+18% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-10": {
+      "audio": "audio/story-library-aloud/s4-10.mp3",
+      "voice": "Nana looked at me. 'Who are you?' she said.",
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.071,
+          "end": 0.323
+        },
+        {
+          "text": "looked",
+          "start": 0.333,
+          "end": 0.534
+        },
+        {
+          "text": "at",
+          "start": 0.544,
+          "end": 0.625
+        },
+        {
+          "text": "me.",
+          "start": 0.635,
+          "end": 0.847
+        },
+        {
+          "text": "Who",
+          "start": 1.173,
+          "end": 1.204
+        },
+        {
+          "text": "are",
+          "start": 1.204,
+          "end": 1.318
+        },
+        {
+          "text": "you",
+          "start": 1.328,
+          "end": 1.535
+        },
+        {
+          "text": "she",
+          "start": 1.555,
+          "end": 1.69
+        },
+        {
+          "text": "said.",
+          "start": 1.7,
+          "end": 2.0
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.136,
+        "summary": [
+          "speak:'Nana looked at me.' rate=+24% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Who are you?' she said.\" rate=+21% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-07": {
+      "audio": "audio/story-library-aloud/s4-07.mp3",
+      "voice": "Miss Wren smiled. 'Then read. Read it aloud.'",
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miss",
+          "start": 0.061,
+          "end": 0.295
+        },
+        {
+          "text": "Wren",
+          "start": 0.304,
+          "end": 0.486
+        },
+        {
+          "text": "smiled.",
+          "start": 0.486,
+          "end": 0.885
+        },
+        {
+          "text": "Then",
+          "start": 1.183,
+          "end": 1.298
+        },
+        {
+          "text": "read.",
+          "start": 1.324,
+          "end": 1.623
+        },
+        {
+          "text": "Read",
+          "start": 1.982,
+          "end": 2.184
+        },
+        {
+          "text": "it",
+          "start": 2.184,
+          "end": 2.228
+        },
+        {
+          "text": "aloud",
+          "start": 2.237,
+          "end": 2.651
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.784,
+        "summary": [
+          "speak:'Miss Wren smiled.' rate=+44% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:\"'Then read.\" rate=+42% pitch=+4Hz vol=+0% gap=0.16",
+          "speak:\"Read it aloud.'\" rate=+42% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-11": {
+      "audio": "audio/story-library-aloud/s4-11.mp3",
+      "voice": "I dropped the book. Miss Wren picked it up.",
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.061,
+          "end": 0.141
+        },
+        {
+          "text": "dropped",
+          "start": 0.141,
+          "end": 0.428
+        },
+        {
+          "text": "the",
+          "start": 0.438,
+          "end": 0.498
+        },
+        {
+          "text": "book.",
+          "start": 0.508,
+          "end": 0.785
+        },
+        {
+          "text": "Miss",
+          "start": 1.092,
+          "end": 1.33
+        },
+        {
+          "text": "Wren",
+          "start": 1.34,
+          "end": 1.568
+        },
+        {
+          "text": "picked",
+          "start": 1.578,
+          "end": 1.766
+        },
+        {
+          "text": "it",
+          "start": 1.776,
+          "end": 1.836
+        },
+        {
+          "text": "up.",
+          "start": 1.836,
+          "end": 2.074
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.208,
+        "summary": [
+          "speak:'I dropped the book.' rate=+26% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:'Miss Wren picked it up.' rate=+26% pitch=+5Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-13": {
+      "audio": "audio/story-library-aloud/s4-13.mp3",
+      "voice": "The page wrote: 'Toby in the green hoodie leaves.'",
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.055,
+          "end": 0.104
+        },
+        {
+          "text": "page",
+          "start": 0.104,
+          "end": 0.37
+        },
+        {
+          "text": "wrote:",
+          "start": 0.38,
+          "end": 0.616
+        },
+        {
+          "text": "Toby",
+          "start": 1.078,
+          "end": 1.492
+        },
+        {
+          "text": "in",
+          "start": 1.502,
+          "end": 1.59
+        },
+        {
+          "text": "the",
+          "start": 1.6,
+          "end": 1.659
+        },
+        {
+          "text": "green",
+          "start": 1.669,
+          "end": 1.954
+        },
+        {
+          "text": "hoodie",
+          "start": 1.964,
+          "end": 2.191
+        },
+        {
+          "text": "leaves",
+          "start": 2.2,
+          "end": 2.653
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.784,
+        "summary": [
+          "speak:\"The page wrote: 'Toby in the green hoodie leaves.'\" rate=+27% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-12": {
+      "audio": "audio/story-library-aloud/s4-12.mp3",
+      "voice": "'Read on,' Miss Wren said. 'Or pay with days.'",
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Read",
+          "start": 0.057,
+          "end": 0.171
+        },
+        {
+          "text": "on",
+          "start": 0.219,
+          "end": 0.496
+        },
+        {
+          "text": "Miss",
+          "start": 0.849,
+          "end": 1.03
+        },
+        {
+          "text": "Wren",
+          "start": 1.03,
+          "end": 1.231
+        },
+        {
+          "text": "said.",
+          "start": 1.24,
+          "end": 1.555
+        },
+        {
+          "text": "Or",
+          "start": 1.87,
+          "end": 1.917
+        },
+        {
+          "text": "pay",
+          "start": 1.955,
+          "end": 2.171
+        },
+        {
+          "text": "with",
+          "start": 2.18,
+          "end": 2.312
+        },
+        {
+          "text": "days",
+          "start": 2.312,
+          "end": 2.735
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.856,
+        "summary": [
+          "speak:\"'Read on,' Miss Wren said.\" rate=+31% pitch=+5Hz vol=+0% gap=0.11",
+          "speak:\"'Or pay with days.'\" rate=+33% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-14": {
+      "audio": "audio/story-library-aloud/s4-14.mp3",
+      "voice": "Toby in the green hoodie grabbed my hand.",
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Toby",
+          "start": 0.057,
+          "end": 0.454
+        },
+        {
+          "text": "in",
+          "start": 0.464,
+          "end": 0.555
+        },
+        {
+          "text": "the",
+          "start": 0.565,
+          "end": 0.647
+        },
+        {
+          "text": "green",
+          "start": 0.657,
+          "end": 0.962
+        },
+        {
+          "text": "hoodie",
+          "start": 0.972,
+          "end": 1.216
+        },
+        {
+          "text": "grabbed",
+          "start": 1.226,
+          "end": 1.47
+        },
+        {
+          "text": "my",
+          "start": 1.47,
+          "end": 1.582
+        },
+        {
+          "text": "hand.",
+          "start": 1.592,
+          "end": 1.968
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.112,
+        "summary": [
+          "speak:'Toby in the green hoodie grabbed my hand.' rate=+23% pitch=+4Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-15": {
+      "audio": "audio/story-library-aloud/s4-15.mp3",
+      "voice": "Read it aloud, or pay the days?",
+      "duration": 1.8,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Read",
+          "start": 0.05,
+          "end": 0.231
+        },
+        {
+          "text": "it",
+          "start": 0.242,
+          "end": 0.292
+        },
+        {
+          "text": "aloud,",
+          "start": 0.302,
+          "end": 0.735
+        },
+        {
+          "text": "or",
+          "start": 0.887,
+          "end": 0.998
+        },
+        {
+          "text": "pay",
+          "start": 1.008,
+          "end": 1.149
+        },
+        {
+          "text": "the",
+          "start": 1.159,
+          "end": 1.229
+        },
+        {
+          "text": "days?",
+          "start": 1.24,
+          "end": 1.673
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.8,
+        "summary": [
+          "speak:'Read it aloud, or pay the days?' rate=+24% pitch=+3Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-17": {
+      "audio": "audio/story-library-aloud/s4-17.mp3",
+      "voice": "I turned the page and read it out loud.",
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.057,
+          "end": 0.137
+        },
+        {
+          "text": "turned",
+          "start": 0.147,
+          "end": 0.379
+        },
+        {
+          "text": "the",
+          "start": 0.389,
+          "end": 0.45
+        },
+        {
+          "text": "page",
+          "start": 0.45,
+          "end": 0.863
+        },
+        {
+          "text": "and",
+          "start": 0.944,
+          "end": 1.085
+        },
+        {
+          "text": "read",
+          "start": 1.095,
+          "end": 1.236
+        },
+        {
+          "text": "it",
+          "start": 1.246,
+          "end": 1.297
+        },
+        {
+          "text": "out",
+          "start": 1.307,
+          "end": 1.458
+        },
+        {
+          "text": "loud.",
+          "start": 1.468,
+          "end": 1.811
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 1.944,
+        "summary": [
+          "speak:'I turned the page and read it out loud.' rate=+24% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-19": {
+      "audio": "audio/story-library-aloud/s4-19.mp3",
+      "voice": "The last page said: 'Borrower: Toby in the green hoodie.'",
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.074,
+          "end": 0.114
+        },
+        {
+          "text": "last",
+          "start": 0.123,
+          "end": 0.384
+        },
+        {
+          "text": "page",
+          "start": 0.384,
+          "end": 0.556
+        },
+        {
+          "text": "said:",
+          "start": 0.564,
+          "end": 0.784
+        },
+        {
+          "text": "Borrower",
+          "start": 1.185,
+          "end": 1.479
+        },
+        {
+          "text": "Toby",
+          "start": 1.765,
+          "end": 2.042
+        },
+        {
+          "text": "in",
+          "start": 2.051,
+          "end": 2.124
+        },
+        {
+          "text": "the",
+          "start": 2.124,
+          "end": 2.173
+        },
+        {
+          "text": "green",
+          "start": 2.181,
+          "end": 2.386
+        },
+        {
+          "text": "hoodie",
+          "start": 2.386,
+          "end": 2.672
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 1,
+        "duration": 2.808,
+        "summary": [
+          "speak:\"The last page said: 'Borrower: Toby in the green hoodie.'\" rate=+53% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-16": {
+      "audio": "audio/story-library-aloud/s4-16.mp3",
+      "voice": "Miss Wren tapped the clock. 'Tick, tick.'",
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miss",
+          "start": 0.059,
+          "end": 0.305
+        },
+        {
+          "text": "Wren",
+          "start": 0.305,
+          "end": 0.591
+        },
+        {
+          "text": "tapped",
+          "start": 0.6,
+          "end": 0.807
+        },
+        {
+          "text": "the",
+          "start": 0.807,
+          "end": 0.856
+        },
+        {
+          "text": "clock.",
+          "start": 0.866,
+          "end": 1.201
+        },
+        {
+          "text": "Tick",
+          "start": 1.538,
+          "end": 1.64
+        },
+        {
+          "text": "tick",
+          "start": 1.711,
+          "end": 2.026
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.16,
+        "summary": [
+          "speak:'Miss Wren tapped the clock.' rate=+27% pitch=+4Hz vol=+0% gap=0.11",
+          "speak:\"'Tick, tick.'\" rate=+23% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-18": {
+      "audio": "audio/story-library-aloud/s4-18.mp3",
+      "voice": "The book shook. Every blank page filled.",
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.06,
+          "end": 0.131
+        },
+        {
+          "text": "book",
+          "start": 0.131,
+          "end": 0.312
+        },
+        {
+          "text": "shook.",
+          "start": 0.312,
+          "end": 0.655
+        },
+        {
+          "text": "Every",
+          "start": 0.971,
+          "end": 1.177
+        },
+        {
+          "text": "blank",
+          "start": 1.188,
+          "end": 1.487
+        },
+        {
+          "text": "page",
+          "start": 1.498,
+          "end": 1.838
+        },
+        {
+          "text": "filled.",
+          "start": 1.849,
+          "end": 2.19
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.328,
+        "summary": [
+          "speak:'The book shook.' rate=+24% pitch=+3Hz vol=+0% gap=0.11",
+          "speak:'Every blank page filled.' rate=+21% pitch=+2Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-20": {
+      "audio": "audio/story-library-aloud/s4-20.mp3",
+      "voice": "Toby smiled. 'I've been paying since 1984.'",
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Toby",
+          "start": 0.066,
+          "end": 0.35
+        },
+        {
+          "text": "smiled.",
+          "start": 0.36,
+          "end": 0.814
+        },
+        {
+          "text": "I've",
+          "start": 1.119,
+          "end": 1.175
+        },
+        {
+          "text": "been",
+          "start": 1.212,
+          "end": 1.314
+        },
+        {
+          "text": "paying",
+          "start": 1.323,
+          "end": 1.61
+        },
+        {
+          "text": "since 1984",
+          "start": 1.619,
+          "end": 2.628
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.76,
+        "summary": [
+          "speak:'Toby smiled.' rate=+32% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:\"'I've been paying since 1984.'\" rate=+35% pitch=+0Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-21": {
+      "audio": "audio/story-library-aloud/s4-21.mp3",
+      "voice": "Comment READ if you want the rest.",
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.042,
+          "end": 0.424
+        },
+        {
+          "text": "READ",
+          "start": 0.714,
+          "end": 1.145
+        },
+        {
+          "text": "if",
+          "start": 1.359,
+          "end": 1.454
+        },
+        {
+          "text": "you",
+          "start": 1.464,
+          "end": 1.538
+        },
+        {
+          "text": "want",
+          "start": 1.548,
+          "end": 1.727
+        },
+        {
+          "text": "the",
+          "start": 1.737,
+          "end": 1.779
+        },
+        {
+          "text": "rest.",
+          "start": 1.79,
+          "end": 2.294
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 3,
+        "duration": 2.424,
+        "summary": [
+          "speak:'Comment' rate=+18% pitch=+0Hz vol=+0% gap=0.11",
+          "speak:'READ' rate=+19% pitch=+17Hz vol=+12% gap=0.04",
+          "speak:'if you want the rest.' rate=+19% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    },
+    "s4-08": {
+      "audio": "audio/story-library-aloud/s4-08.mp3",
+      "voice": "I read it aloud. A word appeared: 'Nana.'",
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.073,
+          "end": 0.182
+        },
+        {
+          "text": "read",
+          "start": 0.182,
+          "end": 0.42
+        },
+        {
+          "text": "it",
+          "start": 0.429,
+          "end": 0.484
+        },
+        {
+          "text": "aloud.",
+          "start": 0.493,
+          "end": 0.931
+        },
+        {
+          "text": "A",
+          "start": 1.227,
+          "end": 1.293
+        },
+        {
+          "text": "word",
+          "start": 1.293,
+          "end": 1.5
+        },
+        {
+          "text": "appeared:",
+          "start": 1.509,
+          "end": 1.941
+        },
+        {
+          "text": "Nana",
+          "start": 2.336,
+          "end": 2.693
+        }
+      ],
+      "perf": {
+        "mode": "storytime",
+        "chunks": 2,
+        "duration": 2.832,
+        "summary": [
+          "speak:'I read it aloud.' rate=+37% pitch=+1Hz vol=+0% gap=0.11",
+          "speak:\"A word appeared: 'Nana.'\" rate=+33% pitch=+1Hz vol=+0% gap=0.00"
+        ]
+      }
+    }
+  }
+}

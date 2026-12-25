@@ -164,6 +164,17 @@ import storyToyV6Audio from './generated/story-toy-secret.audio.json';
 import storyToyV6 from './story-toy-secret.json';
 import storyLiesV6Audio from './generated/story-shadow-lie.audio.json';
 import storyLiesV6 from './story-shadow-lie.json';
+// "In this town..." storytime niche — batch-2026-12-25 (5 stories, five viral upgrades, 65 s)
+import storyBusFareV7Audio from './generated/story-bus-fare.audio.json';
+import storyBusFareV7 from './story-bus-fare.json';
+import storyBellFiveV7Audio from './generated/story-bell-five.audio.json';
+import storyBellFiveV7 from './story-bell-five.json';
+import storyDinerJarV7Audio from './generated/story-diner-jar.audio.json';
+import storyDinerJarV7 from './story-diner-jar.json';
+import storyLibraryAloudV7Audio from './generated/story-library-aloud.audio.json';
+import storyLibraryAloudV7 from './story-library-aloud.json';
+import storyDoorFourV7Audio from './generated/story-door-four.audio.json';
+import storyDoorFourV7 from './story-door-four.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -259,6 +270,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-mirror-spare': entry(storyMirrorV6, storyMirrorV6Audio),
   'story-toy-secret': entry(storyToyV6, storyToyV6Audio),
   'story-shadow-lie': entry(storyLiesV6, storyLiesV6Audio),
+  // "In this town..." storytime niche — batch-2026-12-25 (5 stories, five viral upgrades, 65 s)
+  'story-bus-fare': entry(storyBusFareV7, storyBusFareV7Audio),
+  'story-bell-five': entry(storyBellFiveV7, storyBellFiveV7Audio),
+  'story-diner-jar': entry(storyDinerJarV7, storyDinerJarV7Audio),
+  'story-library-aloud': entry(storyLibraryAloudV7, storyLibraryAloudV7Audio),
+  'story-door-four': entry(storyDoorFourV7, storyDoorFourV7Audio),
   // "In this town..." storytime niche — batch-2026-12-23-v2 (5 fresh stories from docs/stories-2026-12-23.md)
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
