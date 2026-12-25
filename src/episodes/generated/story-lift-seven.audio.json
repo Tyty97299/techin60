@@ -1,0 +1,1268 @@
+{
+  "slug": "story-lift-seven",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "man": "bm_george"
+  },
+  "scenes": {
+    "s5-01": {
+      "audio": "audio/story-lift-seven/s5-01.mp3",
+      "voice": "In this town, the lift costs ten years. Unless you bring someone.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.928,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "lift",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "text": "costs",
+          "start": 0.85,
+          "end": 1.09
+        },
+        {
+          "text": "ten",
+          "start": 1.09,
+          "end": 1.41
+        },
+        {
+          "text": "years.",
+          "start": 1.41,
+          "end": 1.63
+        },
+        {
+          "text": "Unless",
+          "start": 1.89,
+          "end": 2.07
+        },
+        {
+          "text": "you",
+          "start": 2.07,
+          "end": 2.27
+        },
+        {
+          "text": "bring",
+          "start": 2.27,
+          "end": 2.41
+        },
+        {
+          "text": "someone.",
+          "start": 2.41,
+          "end": 2.61
+        }
+      ],
+      "heard": "In this town, the lift costs 10 years, unless you bring someone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-02": {
+      "audio": "audio/story-lift-seven/s5-02.mp3",
+      "voice": "My brother Quinn is seven.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "Quinn",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "is",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "seven.",
+          "start": 0.73,
+          "end": 1.03
+        }
+      ],
+      "heard": "My brother Quinn is 7. Papa",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-03": {
+      "audio": "audio/story-lift-seven/s5-03.mp3",
+      "voice": "Papa died in winter. I want one minute back.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Papa",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "died",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "winter.",
+          "start": 0.65,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "want",
+          "start": 1.31,
+          "end": 1.51
+        },
+        {
+          "text": "one",
+          "start": 1.51,
+          "end": 1.73
+        },
+        {
+          "text": "minute",
+          "start": 1.73,
+          "end": 1.99
+        },
+        {
+          "text": "back.",
+          "start": 1.99,
+          "end": 2.23
+        }
+      ],
+      "heard": "died in winter. I want one minute back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-04": {
+      "audio": "audio/story-lift-seven/s5-04.mp3",
+      "voice": "Mr. Hal runs the night lift at the town hall.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.01,
+          "end": 0.27
+        },
+        {
+          "text": "Hal",
+          "start": 0.75,
+          "end": 0.81
+        },
+        {
+          "text": "runs",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.25
+        },
+        {
+          "text": "night",
+          "start": 1.25,
+          "end": 1.43
+        },
+        {
+          "text": "lift",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "at",
+          "start": 1.65,
+          "end": 1.87
+        },
+        {
+          "text": "the",
+          "start": 1.87,
+          "end": 1.95
+        },
+        {
+          "text": "town",
+          "start": 1.95,
+          "end": 2.15
+        },
+        {
+          "text": "hall.",
+          "start": 2.15,
+          "end": 2.37
+        }
+      ],
+      "heard": "Mr. Hal runs the night lift at the town hall.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-05": {
+      "audio": "audio/story-lift-seven/s5-05.mp3",
+      "voice": "He held up ten fingers. 'Ten years, Cass.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "held",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "up",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "ten",
+          "start": 0.41,
+          "end": 0.63
+        },
+        {
+          "text": "fingers.",
+          "start": 0.63,
+          "end": 0.97
+        },
+        {
+          "text": "'Ten",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "years,",
+          "start": 1.43,
+          "end": 1.75
+        },
+        {
+          "text": "Cass.'",
+          "start": 1.99,
+          "end": 2.11
+        }
+      ],
+      "heard": "He held up 10 fingers. Ten years, Cass. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-06": {
+      "audio": "audio/story-lift-seven/s5-06.mp3",
+      "voice": "I am fifteen. I have no ten years.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "fifteen.",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "I",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "have",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "no",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "ten",
+          "start": 1.33,
+          "end": 1.57
+        },
+        {
+          "text": "years.",
+          "start": 1.57,
+          "end": 1.85
+        }
+      ],
+      "heard": "am 15. I have no 10 years. Quinn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-07": {
+      "audio": "audio/story-lift-seven/s5-07.mp3",
+      "voice": "Quinn pulled my sleeve. 'Take me with you!'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Quinn",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "pulled",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "my",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "'Take",
+          "start": 1.31,
+          "end": 1.41
+        },
+        {
+          "text": "me",
+          "start": 1.41,
+          "end": 1.63
+        },
+        {
+          "text": "with",
+          "start": 1.63,
+          "end": 1.79
+        },
+        {
+          "text": "you!'",
+          "start": 1.79,
+          "end": 1.99
+        }
+      ],
+      "heard": "pulled my sleeve. Take me with you. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-08": {
+      "audio": "audio/story-lift-seven/s5-08.mp3",
+      "voice": "Mr. Hal wore his white cap and grinned. 'Just one.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Hal",
+          "start": 0.49,
+          "end": 0.67
+        },
+        {
+          "text": "wore",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "his",
+          "start": 0.81,
+          "end": 0.93
+        },
+        {
+          "text": "white",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "cap",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "and",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "grinned.",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "text": "'Just",
+          "start": 1.89,
+          "end": 2.07
+        },
+        {
+          "text": "one.'",
+          "start": 2.07,
+          "end": 2.29
+        }
+      ],
+      "heard": "Hal wore his white cap and grinned. Just one. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-09": {
+      "audio": "audio/story-lift-seven/s5-09.mp3",
+      "voice": "He pointed at Quinn. 'The guest pays.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "pointed",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "at",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "Quinn.",
+          "start": 0.57,
+          "end": 0.73
+        },
+        {
+          "text": "'The",
+          "start": 1.13,
+          "end": 1.21
+        },
+        {
+          "text": "guest",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "pays.'",
+          "start": 1.39,
+          "end": 1.85
+        }
+      ],
+      "heard": "pointed at Quinn. The guest pays. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-10": {
+      "audio": "audio/story-lift-seven/s5-10.mp3",
+      "voice": "I laughed. 'He is seven. He has no ten years.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "laughed.",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "'He",
+          "start": 0.71,
+          "end": 0.77
+        },
+        {
+          "text": "is",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "seven.",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "He",
+          "start": 1.49,
+          "end": 1.59
+        },
+        {
+          "text": "has",
+          "start": 1.59,
+          "end": 1.67
+        },
+        {
+          "text": "no",
+          "start": 1.67,
+          "end": 1.87
+        },
+        {
+          "text": "ten",
+          "start": 1.87,
+          "end": 2.13
+        },
+        {
+          "text": "years.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ],
+      "heard": "laughed. He is 7. He has no 10 years.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-11": {
+      "audio": "audio/story-lift-seven/s5-11.mp3",
+      "voice": "Mr. Hal shrugged. 'Then it takes seven.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Hal",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "shrugged.",
+          "start": 0.77,
+          "end": 1.01
+        },
+        {
+          "text": "'Then",
+          "start": 1.39,
+          "end": 1.59
+        },
+        {
+          "text": "it",
+          "start": 1.59,
+          "end": 1.73
+        },
+        {
+          "text": "takes",
+          "start": 1.73,
+          "end": 1.91
+        },
+        {
+          "text": "seven.'",
+          "start": 1.91,
+          "end": 2.39
+        }
+      ],
+      "heard": "Mr. Hal shrugged. Then it takes 7. It",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-12": {
+      "audio": "audio/story-lift-seven/s5-12.mp3",
+      "voice": "'It is fine, Cass,' Quinn said. 'I want to go.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "child",
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "'It",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "is",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "fine,",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "Cass,'",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "Quinn",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "said.",
+          "start": 1.27,
+          "end": 1.55
+        },
+        {
+          "text": "'I",
+          "start": 1.89,
+          "end": 1.95
+        },
+        {
+          "text": "want",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "to",
+          "start": 2.13,
+          "end": 2.29
+        },
+        {
+          "text": "go.'",
+          "start": 2.29,
+          "end": 2.51
+        }
+      ],
+      "heard": "is fine, Cass. Quinn said, I want to go.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-13": {
+      "audio": "audio/story-lift-seven/s5-13.mp3",
+      "voice": "The gold doors swung open on our old kitchen.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "gold",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "doors",
+          "start": 0.21,
+          "end": 0.53
+        },
+        {
+          "text": "swung",
+          "start": 0.53,
+          "end": 0.91
+        },
+        {
+          "text": "open",
+          "start": 0.91,
+          "end": 1.29
+        },
+        {
+          "text": "on",
+          "start": 1.29,
+          "end": 1.49
+        },
+        {
+          "text": "our",
+          "start": 1.49,
+          "end": 1.61
+        },
+        {
+          "text": "old",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "kitchen.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ],
+      "heard": "The gold doors swung open on our old kitchen. Papa",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-14": {
+      "audio": "audio/story-lift-seven/s5-14.mp3",
+      "voice": "Papa sat at the table in his blue coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Papa",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "sat",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "at",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "the",
+          "start": 0.59,
+          "end": 0.65
+        },
+        {
+          "text": "table",
+          "start": 0.65,
+          "end": 0.95
+        },
+        {
+          "text": "in",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "his",
+          "start": 1.17,
+          "end": 1.29
+        },
+        {
+          "text": "blue",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "coat.",
+          "start": 1.47,
+          "end": 1.75
+        }
+      ],
+      "heard": "sat at the table in his blue coat. Ride",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-15": {
+      "audio": "audio/story-lift-seven/s5-15.mp3",
+      "voice": "Ride back home, or stay here with Papa?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ride",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "back",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "home,",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "or",
+          "start": 0.61,
+          "end": 1.07
+        },
+        {
+          "text": "stay",
+          "start": 1.07,
+          "end": 1.27
+        },
+        {
+          "text": "here",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "with",
+          "start": 1.51,
+          "end": 1.61
+        },
+        {
+          "text": "Papa?",
+          "start": 1.61,
+          "end": 1.79
+        }
+      ],
+      "heard": "back home or stay here with Papa. Papa",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-16": {
+      "audio": "audio/story-lift-seven/s5-16.mp3",
+      "voice": "Papa looked up. 'Cass? Who is the boy?'",
+      "speaker": "narrator",
+      "quoteSpeaker": "man",
+      "voiceIds": [
+        "narrator",
+        "man"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Papa",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "looked",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "up.",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "'Cass?",
+          "start": 0.89,
+          "end": 1.09
+        },
+        {
+          "text": "Who",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "is",
+          "start": 1.73,
+          "end": 1.93
+        },
+        {
+          "text": "the",
+          "start": 1.93,
+          "end": 2.11
+        },
+        {
+          "text": "boy?'",
+          "start": 2.11,
+          "end": 2.39
+        }
+      ],
+      "heard": "looked up. Cass, who is the boy? I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-17": {
+      "audio": "audio/story-lift-seven/s5-17.mp3",
+      "voice": "I took Quinn by the hand. 'We are going home.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "took",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "Quinn",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "by",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "hand.",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "'We",
+          "start": 1.31,
+          "end": 1.39
+        },
+        {
+          "text": "are",
+          "start": 1.39,
+          "end": 1.47
+        },
+        {
+          "text": "going",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "home.'",
+          "start": 1.65,
+          "end": 1.89
+        }
+      ],
+      "heard": "took Quinn by the hand. We are going home. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-18": {
+      "audio": "audio/story-lift-seven/s5-18.mp3",
+      "voice": "Mr. Hal blocked the doors. 'He pays now.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Hal",
+          "start": 0.67,
+          "end": 0.75
+        },
+        {
+          "text": "blocked",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "the",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "doors.",
+          "start": 1.21,
+          "end": 1.37
+        },
+        {
+          "text": "'He",
+          "start": 1.69,
+          "end": 1.81
+        },
+        {
+          "text": "pays",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "now.'",
+          "start": 2.01,
+          "end": 2.45
+        }
+      ],
+      "heard": "Hal blocked the doors. He pays now. Quinn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-19": {
+      "audio": "audio/story-lift-seven/s5-19.mp3",
+      "voice": "Quinn smiled in his orange coat. 'Take my seven.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Quinn",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "smiled",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "in",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "his",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "orange",
+          "start": 0.79,
+          "end": 1.01
+        },
+        {
+          "text": "coat.",
+          "start": 1.01,
+          "end": 1.33
+        },
+        {
+          "text": "'Take",
+          "start": 1.33,
+          "end": 1.81
+        },
+        {
+          "text": "my",
+          "start": 1.81,
+          "end": 2.03
+        },
+        {
+          "text": "seven.'",
+          "start": 2.03,
+          "end": 2.45
+        }
+      ],
+      "heard": "smiled in his orange coat. Take my 7. 7",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-20": {
+      "audio": "audio/story-lift-seven/s5-20.mp3",
+      "voice": "Seven years gone. In my hand: his orange coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Seven",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "years",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "gone.",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "In",
+          "start": 1.03,
+          "end": 1.09
+        },
+        {
+          "text": "my",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "hand:",
+          "start": 1.15,
+          "end": 1.49
+        },
+        {
+          "text": "his",
+          "start": 1.79,
+          "end": 1.85
+        },
+        {
+          "text": "orange",
+          "start": 1.85,
+          "end": 2.11
+        },
+        {
+          "text": "coat.",
+          "start": 2.11,
+          "end": 2.41
+        }
+      ],
+      "heard": "years gone. In my hand, his orange coat.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-21": {
+      "audio": "audio/story-lift-seven/s5-21.mp3",
+      "voice": "Comment RIDE if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.68,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.23,
+          "end": 0.29
+        },
+        {
+          "text": "RIDE",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "if",
+          "start": 0.47,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.87
+        },
+        {
+          "text": "want",
+          "start": 0.87,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "rest.",
+          "start": 1.13,
+          "end": 1.31
+        }
+      ],
+      "heard": "Comment ride if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

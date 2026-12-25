@@ -78,3 +78,7 @@ workflow was regenerated directly from `render-1224-v7.yml` with only the batch
 names, slugs, release tag, sync URL and gate script changed, so it keeps the
 `Install ffmpeg` and Chrome libs steps. Re-run in progress. No release assets were
 uploaded by the failed run (the gate stops before the contact sheet and upload).
+
+### Resolution (2026-12-25, batch-2026-12-25 re-run)
+- Re-run 51735789812 (workflow regenerated from render-1224-v7) passed: prepare, sanity, all 5 renders (format + 64.9-65.1 s gate) and publish succeeded. Release batch-2026-12-25 holds 10 assets (5 MP4 + 5 contact sheets).
+- No open CI failure at the start of the 2026-12-26 batch.

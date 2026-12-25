@@ -1,0 +1,1153 @@
+{
+  "slug": "story-bed-name",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-bed-name/s2-01.mp3",
+      "voice": "In this town, the dark takes ten years. Unless you say its name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.61
+        },
+        {
+          "text": "dark",
+          "start": 0.61,
+          "end": 0.71
+        },
+        {
+          "text": "takes",
+          "start": 0.71,
+          "end": 0.93
+        },
+        {
+          "text": "ten",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "years.",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "Unless",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "you",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "say",
+          "start": 1.79,
+          "end": 1.91
+        },
+        {
+          "text": "its",
+          "start": 1.91,
+          "end": 2.01
+        },
+        {
+          "text": "name.",
+          "start": 2.01,
+          "end": 2.17
+        }
+      ],
+      "heard": "In this town, the dark takes ten years, unless you say its name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-bed-name/s2-02.mp3",
+      "voice": "My brother Finn is eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.224,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "Finn",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "is",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "eight.",
+          "start": 0.71,
+          "end": 0.91
+        }
+      ],
+      "heard": "My brother Finn is eight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-bed-name/s2-03.mp3",
+      "voice": "Our mother Lena works nights. I tuck Finn in.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Our",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "mother",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "Lena",
+          "start": 0.35,
+          "end": 0.45
+        },
+        {
+          "text": "works",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "nights.",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "I",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "tuck",
+          "start": 1.47,
+          "end": 1.69
+        },
+        {
+          "text": "Finn",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "in.",
+          "start": 1.91,
+          "end": 2.17
+        }
+      ],
+      "heard": "Our mother, Lena, works nights. I tuck Finn in at",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-bed-name/s2-04.mp3",
+      "voice": "At two a.m., something under his bed counts.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "two",
+          "start": 0.03,
+          "end": 0.23
+        },
+        {
+          "text": "a.m.,",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "something",
+          "start": 0.85,
+          "end": 1.15
+        },
+        {
+          "text": "under",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "his",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "bed",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "counts.",
+          "start": 1.69,
+          "end": 1.95
+        }
+      ],
+      "heard": "2 AM, something under his bed counts.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-bed-name/s2-05.mp3",
+      "voice": "It whispers, 'One, two, three.'",
+      "speaker": "oldman",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "oldman"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "whispers,",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "'One,",
+          "start": 0.41,
+          "end": 1.07
+        },
+        {
+          "text": "two,",
+          "start": 1.21,
+          "end": 1.37
+        },
+        {
+          "text": "three.'",
+          "start": 1.83,
+          "end": 1.89
+        }
+      ],
+      "heard": "It whispers one, two, three. Lena",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-bed-name/s2-06.mp3",
+      "voice": "Lena wore purple. She warned us: 'Never look.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Lena",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "wore",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "purple.",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "She",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "warned",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "us:",
+          "start": 1.37,
+          "end": 1.69
+        },
+        {
+          "text": "'Never",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "look.'",
+          "start": 2.13,
+          "end": 2.45
+        }
+      ],
+      "heard": "wore purple. She warned us. Never look.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-bed-name/s2-07.mp3",
+      "voice": "Every night it counts one number higher.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "night",
+          "start": 0.09,
+          "end": 0.39
+        },
+        {
+          "text": "it",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "counts",
+          "start": 0.55,
+          "end": 0.77
+        },
+        {
+          "text": "one",
+          "start": 0.77,
+          "end": 1.05
+        },
+        {
+          "text": "number",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "higher.",
+          "start": 1.29,
+          "end": 1.57
+        }
+      ],
+      "heard": "Every night it counts one number higher.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-bed-name/s2-08.mp3",
+      "voice": "Finn's hair turned white at eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Finn's",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "hair",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "turned",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "white",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "at",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "eight.",
+          "start": 1.11,
+          "end": 1.31
+        }
+      ],
+      "heard": "Finn's hair turned white at eight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-bed-name/s2-09.mp3",
+      "voice": "I lay on the floor. 'Count me instead.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "lay",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "on",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.51
+        },
+        {
+          "text": "floor.",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "'Count",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "me",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "instead.'",
+          "start": 1.39,
+          "end": 1.67
+        }
+      ],
+      "heard": "I lay on the floor, count me instead. The counting",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-bed-name/s2-10.mp3",
+      "voice": "The counting stopped. The floor went cold.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "counting",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "stopped.",
+          "start": 0.25,
+          "end": 0.67
+        },
+        {
+          "text": "The",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "floor",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "went",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "cold.",
+          "start": 1.57,
+          "end": 1.81
+        }
+      ],
+      "heard": "stopped. The floor went cold.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-bed-name/s2-11.mp3",
+      "voice": "A voice under the bed said, 'Clara.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "voice",
+          "start": 0.05,
+          "end": 0.31
+        },
+        {
+          "text": "under",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.65
+        },
+        {
+          "text": "bed",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "said,",
+          "start": 0.83,
+          "end": 1.09
+        },
+        {
+          "text": "'Clara.'",
+          "start": 1.39,
+          "end": 1.61
+        }
+      ],
+      "heard": "A voice under the bed said. Clara. The rule",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-bed-name/s2-12.mp3",
+      "voice": "The rule says: say its name. Nobody knows it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "rule",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "says:",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "say",
+          "start": 0.85,
+          "end": 1.01
+        },
+        {
+          "text": "its",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "name.",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "Nobody",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "knows",
+          "start": 1.95,
+          "end": 2.29
+        },
+        {
+          "text": "it.",
+          "start": 2.29,
+          "end": 2.53
+        }
+      ],
+      "heard": "says, say its name. Nobody knows it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-bed-name/s2-13.mp3",
+      "voice": "I lifted the blanket. A drawing lay there.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "lifted",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "blanket.",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "drawing",
+          "start": 1.33,
+          "end": 1.57
+        },
+        {
+          "text": "lay",
+          "start": 1.57,
+          "end": 1.87
+        },
+        {
+          "text": "there.",
+          "start": 1.87,
+          "end": 2.11
+        }
+      ],
+      "heard": "I lifted the blanket, a drawing lay there.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-bed-name/s2-14.mp3",
+      "voice": "It was Finn at eighteen, gray and smiling.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "was",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "Finn",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "at",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "eighteen,",
+          "start": 0.51,
+          "end": 0.73
+        },
+        {
+          "text": "gray",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "text": "and",
+          "start": 1.31,
+          "end": 1.55
+        },
+        {
+          "text": "smiling.",
+          "start": 1.55,
+          "end": 1.79
+        }
+      ],
+      "heard": "It was Finn at 18, gray and smiling. Trust",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-bed-name/s2-15.mp3",
+      "voice": "Trust the drawing, or run?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Trust",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "drawing,",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "or",
+          "start": 0.59,
+          "end": 0.85
+        },
+        {
+          "text": "run?",
+          "start": 0.85,
+          "end": 1.03
+        }
+      ],
+      "heard": "the drawing or run. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-bed-name/s2-16.mp3",
+      "voice": "The word was FINN.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.96,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "word",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "was",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "FINN.",
+          "start": 0.41,
+          "end": 0.61
+        }
+      ],
+      "heard": "word was Finn. Old",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-bed-name/s2-17.mp3",
+      "voice": "Old Finn smiled from the bed. 'Say it, Clara.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Old",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "Finn",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "smiled",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "from",
+          "start": 0.65,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "bed.",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "'Say",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "it,",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "Clara.'",
+          "start": 1.95,
+          "end": 2.17
+        }
+      ],
+      "heard": "Finn smiled from the bed. Say it Clara. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-bed-name/s2-18.mp3",
+      "voice": "I whispered, 'Finn.' Something moved under us.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "whispered,",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "'Finn.'",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "text": "Something",
+          "start": 1.21,
+          "end": 1.53
+        },
+        {
+          "text": "moved",
+          "start": 1.53,
+          "end": 1.79
+        },
+        {
+          "text": "under",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "us.",
+          "start": 2.03,
+          "end": 2.29
+        }
+      ],
+      "heard": "whispered, Finn, something moved under us. Old",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-bed-name/s2-19.mp3",
+      "voice": "Old Finn crawled out. He wore Finn's orange coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Old",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "Finn",
+          "start": 0.07,
+          "end": 0.39
+        },
+        {
+          "text": "crawled",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "out.",
+          "start": 0.61,
+          "end": 0.99
+        },
+        {
+          "text": "He",
+          "start": 0.99,
+          "end": 1.35
+        },
+        {
+          "text": "wore",
+          "start": 1.35,
+          "end": 1.49
+        },
+        {
+          "text": "Finn's",
+          "start": 1.49,
+          "end": 1.87
+        },
+        {
+          "text": "orange",
+          "start": 1.87,
+          "end": 2.11
+        },
+        {
+          "text": "coat.",
+          "start": 2.11,
+          "end": 2.41
+        }
+      ],
+      "heard": "Finn crawled out. He wore Finn's orange coat.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-bed-name/s2-20.mp3",
+      "voice": "He smiled. 'You named me. Now I take my ten.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "smiled.",
+          "start": 0.05,
+          "end": 0.29
+        },
+        {
+          "text": "'You",
+          "start": 0.63,
+          "end": 0.71
+        },
+        {
+          "text": "named",
+          "start": 0.71,
+          "end": 0.81
+        },
+        {
+          "text": "me.",
+          "start": 0.81,
+          "end": 1.11
+        },
+        {
+          "text": "Now",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "I",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "take",
+          "start": 1.69,
+          "end": 1.81
+        },
+        {
+          "text": "my",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "ten.'",
+          "start": 1.95,
+          "end": 2.25
+        }
+      ],
+      "heard": "He smiled. You named me. Now I take my ten. Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-bed-name/s2-21.mp3",
+      "voice": "Comment WAKE if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "WAKE",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "if",
+          "start": 0.43,
+          "end": 0.77
+        },
+        {
+          "text": "you",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "want",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "rest.",
+          "start": 1.15,
+          "end": 1.33
+        }
+      ],
+      "heard": "wake if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

@@ -1,0 +1,1191 @@
+{
+  "slug": "story-parcel-ten",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-parcel-ten/s1-01.mp3",
+      "voice": "In this town, one parcel costs ten years. Unless you carry it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.63
+        },
+        {
+          "text": "parcel",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "costs",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "ten",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "years.",
+          "start": 1.21,
+          "end": 1.35
+        },
+        {
+          "text": "Unless",
+          "start": 1.63,
+          "end": 1.79
+        },
+        {
+          "text": "you",
+          "start": 1.79,
+          "end": 1.97
+        },
+        {
+          "text": "carry",
+          "start": 1.97,
+          "end": 2.11
+        },
+        {
+          "text": "it.",
+          "start": 2.11,
+          "end": 2.29
+        }
+      ],
+      "heard": "In this town, one parcel costs 10 years, unless you carry it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-parcel-ten/s1-02.mp3",
+      "voice": "My brother Milo is ten.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.32,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Milo",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "is",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "ten.",
+          "start": 0.81,
+          "end": 1.01
+        }
+      ],
+      "heard": "My brother Milo is 10.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-parcel-ten/s1-03.mp3",
+      "voice": "Our mother died in spring. Milo writes to her.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "mother",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "died",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "spring.",
+          "start": 0.65,
+          "end": 0.89
+        },
+        {
+          "text": "Milo",
+          "start": 1.33,
+          "end": 1.45
+        },
+        {
+          "text": "writes",
+          "start": 1.45,
+          "end": 1.81
+        },
+        {
+          "text": "to",
+          "start": 1.81,
+          "end": 2.09
+        },
+        {
+          "text": "her.",
+          "start": 2.09,
+          "end": 2.23
+        }
+      ],
+      "heard": "Our mother died in spring. Milo writes to her.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-parcel-ten/s1-04.mp3",
+      "voice": "Tessa in the green coat says, 'Nobody leaves town.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tessa",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "in",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "the",
+          "start": 0.35,
+          "end": 0.43
+        },
+        {
+          "text": "green",
+          "start": 0.43,
+          "end": 0.57
+        },
+        {
+          "text": "coat",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "says,",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "'Nobody",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "leaves",
+          "start": 1.65,
+          "end": 2.09
+        },
+        {
+          "text": "town.'",
+          "start": 2.09,
+          "end": 2.41
+        }
+      ],
+      "heard": "Tessa in the green coat says, nobody leaves town.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-parcel-ten/s1-05.mp3",
+      "voice": "Every Sunday Milo posts a drawing at 8:58.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "Sunday",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "Milo",
+          "start": 0.37,
+          "end": 0.75
+        },
+        {
+          "text": "posts",
+          "start": 0.75,
+          "end": 1.05
+        },
+        {
+          "text": "a",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "drawing",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "at",
+          "start": 1.43,
+          "end": 1.63
+        },
+        {
+          "text": "8:58.",
+          "start": 1.63,
+          "end": 2.47
+        }
+      ],
+      "heard": "Every Sunday Milo posts a drawing at 858. Tonight,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-parcel-ten/s1-06.mp3",
+      "voice": "Tonight Mr. Otis weighed the envelope. 'Ten years.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "Mr.",
+          "start": 0.09,
+          "end": 0.43
+        },
+        {
+          "text": "Otis",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "weighed",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "the",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "envelope.",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "'Ten",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "years.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ],
+      "heard": "Mr. Otis weighed the envelope. Ten years. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-parcel-ten/s1-07.mp3",
+      "voice": "I pushed my arm out. 'Take mine.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "pushed",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "my",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "arm",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "out.",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "'Take",
+          "start": 1.19,
+          "end": 1.29
+        },
+        {
+          "text": "mine.'",
+          "start": 1.29,
+          "end": 1.51
+        }
+      ],
+      "heard": "pushed my arm out. Take mine. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-parcel-ten/s1-08.mp3",
+      "voice": "Mr. Otis shook his head. 'It is already paid.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Otis",
+          "start": 0.47,
+          "end": 0.83
+        },
+        {
+          "text": "shook",
+          "start": 0.83,
+          "end": 0.95
+        },
+        {
+          "text": "his",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "head.",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "'It",
+          "start": 1.53,
+          "end": 1.65
+        },
+        {
+          "text": "is",
+          "start": 1.65,
+          "end": 1.77
+        },
+        {
+          "text": "already",
+          "start": 1.77,
+          "end": 2.07
+        },
+        {
+          "text": "paid.'",
+          "start": 2.07,
+          "end": 2.43
+        }
+      ],
+      "heard": "Otis shook his head. It is already paid. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-parcel-ten/s1-09.mp3",
+      "voice": "He turned the stamp around. Milo was the sender.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "turned",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "the",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "stamp",
+          "start": 0.41,
+          "end": 0.57
+        },
+        {
+          "text": "around.",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "Milo",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "was",
+          "start": 1.49,
+          "end": 1.77
+        },
+        {
+          "text": "the",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "sender.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ],
+      "heard": "turned the stamp around. Milo was the sender. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-parcel-ten/s1-10.mp3",
+      "voice": "I grabbed Milo. 'You are ten! How?'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "grabbed",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "Milo.",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "'You",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "are",
+          "start": 1.13,
+          "end": 1.21
+        },
+        {
+          "text": "ten!",
+          "start": 1.21,
+          "end": 1.43
+        },
+        {
+          "text": "How?'",
+          "start": 1.85,
+          "end": 1.97
+        }
+      ],
+      "heard": "grabbed Milo. You are 10. How? Milo",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-parcel-ten/s1-11.mp3",
+      "voice": "Milo smiled in his orange coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Milo",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "smiled",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "in",
+          "start": 0.51,
+          "end": 0.89
+        },
+        {
+          "text": "his",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "orange",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "coat.",
+          "start": 1.21,
+          "end": 1.55
+        }
+      ],
+      "heard": "smiled in his orange coat. Tessa",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-parcel-ten/s1-12.mp3",
+      "voice": "Tessa in green gasped. 'He is mailing you away.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tessa",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "in",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "green",
+          "start": 0.37,
+          "end": 0.51
+        },
+        {
+          "text": "gasped.",
+          "start": 0.51,
+          "end": 0.87
+        },
+        {
+          "text": "'He",
+          "start": 1.27,
+          "end": 1.41
+        },
+        {
+          "text": "is",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "text": "mailing",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 2.05
+        },
+        {
+          "text": "away.'",
+          "start": 2.05,
+          "end": 2.31
+        }
+      ],
+      "heard": "in green gasped. He is mailing you away. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-parcel-ten/s1-13.mp3",
+      "voice": "The envelope bulged. Something inside knocked.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "envelope",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "bulged.",
+          "start": 0.31,
+          "end": 0.95
+        },
+        {
+          "text": "Something",
+          "start": 1.29,
+          "end": 1.49
+        },
+        {
+          "text": "inside",
+          "start": 1.49,
+          "end": 1.73
+        },
+        {
+          "text": "knocked.",
+          "start": 1.73,
+          "end": 2.21
+        }
+      ],
+      "heard": "envelope bulged. Something inside knocked.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-parcel-ten/s1-14.mp3",
+      "voice": "Milo climbed onto the counter. 'I am ready.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Milo",
+          "start": 0.03,
+          "end": 0.19
+        },
+        {
+          "text": "climbed",
+          "start": 0.19,
+          "end": 0.49
+        },
+        {
+          "text": "onto",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "the",
+          "start": 0.81,
+          "end": 0.95
+        },
+        {
+          "text": "counter.",
+          "start": 0.95,
+          "end": 1.15
+        },
+        {
+          "text": "'I",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "am",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "ready.'",
+          "start": 1.85,
+          "end": 2.15
+        }
+      ],
+      "heard": "Milo climbed onto the counter. I am ready. Mail",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-parcel-ten/s1-15.mp3",
+      "voice": "Mail me away, or carry him home?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mail",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "me",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "away,",
+          "start": 0.27,
+          "end": 0.61
+        },
+        {
+          "text": "or",
+          "start": 0.61,
+          "end": 0.95
+        },
+        {
+          "text": "carry",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "him",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "home?",
+          "start": 1.35,
+          "end": 1.57
+        }
+      ],
+      "heard": "me away or carry him home. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-parcel-ten/s1-16.mp3",
+      "voice": "Mr. Otis held out the stamp. 'Choose, Nina.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Otis",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "held",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "out",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "the",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "stamp.",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "'Choose,",
+          "start": 1.73,
+          "end": 2.03
+        },
+        {
+          "text": "Nina.'",
+          "start": 2.03,
+          "end": 2.41
+        }
+      ],
+      "heard": "Otis held out the stamp. Choose Nina.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-parcel-ten/s1-17.mp3",
+      "voice": "I scooped Milo up in his orange coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "scooped",
+          "start": 0.07,
+          "end": 0.41
+        },
+        {
+          "text": "Milo",
+          "start": 0.41,
+          "end": 0.53
+        },
+        {
+          "text": "up",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "in",
+          "start": 0.81,
+          "end": 0.93
+        },
+        {
+          "text": "his",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "orange",
+          "start": 1.03,
+          "end": 1.27
+        },
+        {
+          "text": "coat.",
+          "start": 1.27,
+          "end": 1.61
+        }
+      ],
+      "heard": "I scooped Milo up in his orange coat. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-parcel-ten/s1-18.mp3",
+      "voice": "Mr. Otis laughed. 'Too late. It is done.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Otis",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "laughed.",
+          "start": 0.69,
+          "end": 0.83
+        },
+        {
+          "text": "'Too",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "late.",
+          "start": 1.27,
+          "end": 1.47
+        },
+        {
+          "text": "It",
+          "start": 1.85,
+          "end": 1.95
+        },
+        {
+          "text": "is",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "done.'",
+          "start": 2.13,
+          "end": 2.39
+        }
+      ],
+      "heard": "Otis laughed. Too late. It is done.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-parcel-ten/s1-19.mp3",
+      "voice": "At 8:58 the stamp turned red. Milo smiled.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "8:58",
+          "start": 0.09,
+          "end": 0.55
+        },
+        {
+          "text": "the",
+          "start": 0.87,
+          "end": 0.93
+        },
+        {
+          "text": "stamp",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "turned",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "red.",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "Milo",
+          "start": 1.53,
+          "end": 2.01
+        },
+        {
+          "text": "smiled.",
+          "start": 2.01,
+          "end": 2.31
+        }
+      ],
+      "heard": "At 858, the stamp turned red. Milo smiled.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-parcel-ten/s1-20.mp3",
+      "voice": "The stamp read: PARCEL ONE. SEND NINA AWAY.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "stamp",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "read:",
+          "start": 0.23,
+          "end": 0.49
+        },
+        {
+          "text": "PARCEL",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "ONE.",
+          "start": 1.03,
+          "end": 1.45
+        },
+        {
+          "text": "SEND",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "NINA",
+          "start": 1.89,
+          "end": 2.13
+        },
+        {
+          "text": "AWAY.",
+          "start": 2.13,
+          "end": 2.47
+        }
+      ],
+      "heard": "The stamp read, parcel one. Send Nina away.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-parcel-ten/s1-21.mp3",
+      "voice": "Comment POST if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.728,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.01,
+          "end": 0.23
+        },
+        {
+          "text": "POST",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "if",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "want",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "the",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "rest.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ],
+      "heard": "Comment post if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

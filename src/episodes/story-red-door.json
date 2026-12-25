@@ -1,0 +1,2648 @@
+{
+  "slug": "story-red-door",
+  "title": "Red Door",
+  "topic": "winter paint town / one red door costs a year / Opal in her pink coat",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-26",
+  "experiment": "Shock-statement rule with a clock (6:58) and loophole in line 1; loss named by 6 s (Opal, eight) with a 1 YEAR counter; escalation every beat and a 'wait, what' line (the loophole is a trap: the door takes whoever paints it); gut-punch twist (the door spells JUNO and the painter's hand goes grey); loop end lockup RED DOOR; vote RED or WHITE; comment word PAINT; multi-voice cast.",
+  "trickShot": "",
+  "styleCheck": "Style check: shock-statement rule with a clock/number and a loophole on screen from 0.05 s; PART 1 sticker in shot 1; 21 shots; camera cut every 1.5 s; zero tight close-ups; night shade; Kokoro multi-voice cast + SFX, no music; loop end lockup repeats the opening noun; comment word PAINT.",
+  "ctaWord": "PAINT",
+  "commentWord": "PAINT",
+  "vote": "RED or WHITE",
+  "warm": false,
+  "storyNumber": 4,
+  "rule": "In this town, one red door costs a year. Unless you paint it.",
+  "keyNoun": "red door",
+  "endRepeat": "RED DOOR",
+  "names": [
+    "Juno",
+    "Opal",
+    "Crane"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#FF4D4D",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "bm_george"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-26T17:00:00-05:00",
+  "captionLine": "One red door costs a year. Would you paint it white? PART 1. Made-up story. Comment PAINT if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#painttown",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, one red door costs a year. Unless you paint it.",
+    "In this town, the red door takes one person every winter.",
+    "In this town, never paint your own front door red."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, one red door costs a year. Unless you paint it.",
+      "total": 8.6
+    },
+    {
+      "hook": "In this town, the red door takes one person every winter.",
+      "total": 7.4
+    },
+    {
+      "hook": "In this town, never paint your own front door red.",
+      "total": 6.8
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6,
+  "shotSummary": "21 shots in the winter paint town: Juno and Opal, eight, watch Mr. Crane paint their door red, their mother was taken by it last winter, Juno grabs a brush at 6:58 and votes RED or WHITE, paints it white, the white dries red, and the twist is that the door spells JUNO and takes the one who painted it.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this town, one red door costs a year. Unless you paint it.",
+      "keyWord": "year",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 4.4,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "teacher",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "speaker": "narrator",
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "ONE RED DOOR COSTS A YEAR. UNLESS YOU PAINT IT."
+      },
+      "props": {
+        "houseDoor": 0.1,
+        "splash": 0.1,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "6:58",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        },
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 478,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at paintTown.",
+      "voiceSpeed": 1.343
+    },
+    {
+      "id": "s4-02",
+      "voice": "My sister Opal is eight.",
+      "keyWord": "eight",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "walk": true,
+      "props": {
+        "houseDoor": 0.1,
+        "splash": 0.2,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 YEAR",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at paintTown."
+    },
+    {
+      "id": "s4-03",
+      "voice": "Every winter this town paints one door red.",
+      "keyWord": "red",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.1,
+        "splash": 0.25,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.3,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at paintTown."
+    },
+    {
+      "id": "s4-04",
+      "voice": "This year Mr. Crane painted ours.",
+      "keyWord": "Crane",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.35,
+        "splash": 0.45,
+        "scarf": false,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "OUR DOOR?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 50,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at paintTown."
+    },
+    {
+      "id": "s4-05",
+      "voice": "Opal's pink coat glowed as the red dried.",
+      "keyWord": "pink",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.4,
+        "splash": 0.5,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at paintTown."
+    },
+    {
+      "id": "s4-06",
+      "voice": "At night the paint hummed. It knew her name.",
+      "keyWord": "hummed",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.45,
+        "splash": 0.6,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.14
+        }
+      ],
+      "shot": "low shot at paintTown."
+    },
+    {
+      "id": "s4-07",
+      "voice": "Mr. Crane tipped his gold cap. 'One year.'",
+      "keyWord": "gold",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "houseDoor": 0.5,
+        "splash": 0.65,
+        "scarf": false,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at paintTown.",
+      "voiceSpeed": 1.227
+    },
+    {
+      "id": "s4-08",
+      "voice": "Last winter the red door took our mother.",
+      "keyWord": "mother",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.55,
+        "splash": 0.5,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at paintTown."
+    },
+    {
+      "id": "s4-09",
+      "voice": "I read the rule again. 'Unless you paint it.'",
+      "keyWord": "Unless",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 0.55,
+        "splash": 0.5,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at paintTown."
+    },
+    {
+      "id": "s4-10",
+      "voice": "I grabbed a brush. 'Then I will paint it white.'",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "lily",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "clerk",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "touch": true,
+      "props": {
+        "houseDoor": 0.7,
+        "splash": 0.8,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at paintTown."
+    },
+    {
+      "id": "s4-11",
+      "voice": "Mr. Crane grabbed my wrist. 'You paint, you pay.'",
+      "keyWord": "wrist",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "touch": true,
+      "props": {
+        "houseDoor": 0.7,
+        "splash": 0.85,
+        "scarf": false,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "low shot at paintTown.",
+      "voiceSpeed": 1.41
+    },
+    {
+      "id": "s4-12",
+      "voice": "He smiled. 'Then the door takes the painter.'",
+      "keyWord": "painter",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "houseDoor": 0.8,
+        "splash": 0.8,
+        "scarf": false,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "THE PAINTER?!",
+          "x": 760,
+          "y": 420,
+          "rot": 6,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at paintTown."
+    },
+    {
+      "id": "s4-13",
+      "voice": "Opal touched the wet paint. Her pink sleeve went grey.",
+      "keyWord": "grey",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "touch": true,
+      "props": {
+        "houseDoor": 0.85,
+        "splash": 1,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.15
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "GREY?!",
+          "x": 760,
+          "y": 420,
+          "rot": 6,
+          "size": 52,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at paintTown."
+    },
+    {
+      "id": "s4-14",
+      "voice": "At one minute to seven, the red door swung open.",
+      "keyWord": "open",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 1,
+        "splash": 0.7,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "knock",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "6:58",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at paintTown."
+    },
+    {
+      "id": "s4-15",
+      "voice": "Paint it red, or paint it white?",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "speaker": "hero",
+      "props": {
+        "houseDoor": 1,
+        "splash": 0.6,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RED or WHITE?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at paintTown."
+    },
+    {
+      "id": "s4-16",
+      "voice": "Mr. Crane held out the brush. 'Choose, Juno.'",
+      "keyWord": "Choose",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "clerk",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "houseDoor": 1,
+        "splash": 0.5,
+        "scarf": false,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "high shot at paintTown.",
+      "voiceSpeed": 1.342
+    },
+    {
+      "id": "s4-17",
+      "voice": "I dipped the brush and painted it white.",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "touch": true,
+      "props": {
+        "houseDoor": 1,
+        "splash": 0.35,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at paintTown."
+    },
+    {
+      "id": "s4-18",
+      "voice": "The white dried red. A new name appeared.",
+      "keyWord": "new",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 1,
+        "splash": 0.9,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "A NEW NAME?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 48,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at paintTown."
+    },
+    {
+      "id": "s4-19",
+      "voice": "On the door, red letters spelled: JUNO.",
+      "keyWord": "JUNO",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "twist": true,
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 1,
+        "splash": 1,
+        "scarf": true,
+        "redBox": false,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "embers",
+        "dark": 0.24,
+        "shake": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "JUNO?!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at paintTown."
+    },
+    {
+      "id": "s4-20",
+      "voice": "My brush hand was grey. 'It takes the painter.'",
+      "keyWord": "grey",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        }
+      ],
+      "cliffhanger": true,
+      "twist": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "houseDoor": 1,
+        "splash": 1,
+        "scarf": false,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "embers",
+        "dark": 0.24,
+        "shake": 0.42
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE PAINTER!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at paintTown."
+    },
+    {
+      "id": "s4-21",
+      "voice": "Comment PAINT if you want the rest.",
+      "keyWord": "PAINT",
+      "type": "story3d",
+      "set": "paintTown",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "seconds": 3.6,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "lily",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "clerk",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "teacher",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment PAINT if you want the rest",
+        "repeat": "RED DOOR"
+      },
+      "speaker": "narrator",
+      "props": {
+        "houseDoor": 1,
+        "splash": 1,
+        "scarf": true,
+        "redBox": true,
+        "flower": 0.2,
+        "circle": 0.0,
+        "contest": false,
+        "medal": false,
+        "signText": "PAINT DAY"
+      },
+      "fx": {
+        "fog": 0.41,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: loop card (RED DOOR), PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

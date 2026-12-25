@@ -1,0 +1,1922 @@
+{
+  "slug": "story-parcel-ten",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, one parcel costs 10 years, unless you carry it. My brother Milo is 10. Our mother died in spring. Milo writes to her. Tessa in the green coat says, nobody leaves town. Every Sunday Milo posts a drawing at 858. Tonight, Mr. Otis weighed the envelope. Ten years. I pushed my arm out. Take mine. Mr. Otis shook his head. It is already paid. He turned the stamp around. Milo was the sender. I grabbed Milo. You are 10. How? Milo smiled in his orange coat. Tessa in green gasped. He is mailing you away. The envelope bulged. Something inside knocked. Milo climbed onto the counter. I am ready. Mail me away or carry him home. Mr. Otis held out the stamp. Choose Nina. I scooped Milo up in his orange coat. Mr. Otis laughed. Too late. It is done. At 858, the stamp turned red. Milo smiled. The stamp read, parcel one. Send Nina away. Comment post if you want the rest.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "In this town, one parcel costs ten years. Unless you carry it.",
+      "heard": "In this town, one parcel costs 10 years, unless you carry it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "this",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "town,",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "text": "one",
+          "start": 0.54,
+          "end": 0.68
+        },
+        {
+          "text": "parcel",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "costs",
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "text": "ten",
+          "start": 1.04,
+          "end": 1.26
+        },
+        {
+          "text": "years.",
+          "start": 1.26,
+          "end": 1.4
+        },
+        {
+          "text": "Unless",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "text": "you",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "text": "carry",
+          "start": 2.02,
+          "end": 2.16
+        },
+        {
+          "text": "it.",
+          "start": 2.16,
+          "end": 2.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.63
+        },
+        {
+          "text": "parcel",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "costs",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "ten",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "years.",
+          "start": 1.21,
+          "end": 1.35
+        },
+        {
+          "text": "Unless",
+          "start": 1.63,
+          "end": 1.79
+        },
+        {
+          "text": "you",
+          "start": 1.79,
+          "end": 1.97
+        },
+        {
+          "text": "carry",
+          "start": 1.97,
+          "end": 2.11
+        },
+        {
+          "text": "it.",
+          "start": 2.11,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "My brother Milo is ten.",
+      "heard": "My brother Milo is 10.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.44,
+          "end": 4.54
+        },
+        {
+          "text": "brother",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "text": "Milo",
+          "start": 4.76,
+          "end": 4.94
+        },
+        {
+          "text": "is",
+          "start": 4.94,
+          "end": 5.26
+        },
+        {
+          "text": "ten.",
+          "start": 5.26,
+          "end": 5.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Milo",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "is",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "ten.",
+          "start": 0.81,
+          "end": 1.01
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "Our mother died in spring. Milo writes to her.",
+      "heard": "Our mother died in spring. Milo writes to her.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Our",
+          "start": 7.44,
+          "end": 7.52
+        },
+        {
+          "text": "mother",
+          "start": 7.52,
+          "end": 7.66
+        },
+        {
+          "text": "died",
+          "start": 7.66,
+          "end": 7.9
+        },
+        {
+          "text": "in",
+          "start": 7.9,
+          "end": 8.1
+        },
+        {
+          "text": "spring.",
+          "start": 8.1,
+          "end": 8.34
+        },
+        {
+          "text": "Milo",
+          "start": 8.78,
+          "end": 8.9
+        },
+        {
+          "text": "writes",
+          "start": 8.9,
+          "end": 9.26
+        },
+        {
+          "text": "to",
+          "start": 9.26,
+          "end": 9.54
+        },
+        {
+          "text": "her.",
+          "start": 9.54,
+          "end": 9.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "mother",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "died",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "spring.",
+          "start": 0.65,
+          "end": 0.89
+        },
+        {
+          "text": "Milo",
+          "start": 1.33,
+          "end": 1.45
+        },
+        {
+          "text": "writes",
+          "start": 1.45,
+          "end": 1.81
+        },
+        {
+          "text": "to",
+          "start": 1.81,
+          "end": 2.09
+        },
+        {
+          "text": "her.",
+          "start": 2.09,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "Tessa in the green coat says, 'Nobody leaves town.'",
+      "heard": "Tessa in the green coat says, nobody leaves town.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tessa",
+          "start": 10.52,
+          "end": 10.62
+        },
+        {
+          "text": "in",
+          "start": 10.62,
+          "end": 10.8
+        },
+        {
+          "text": "the",
+          "start": 10.8,
+          "end": 10.88
+        },
+        {
+          "text": "green",
+          "start": 10.88,
+          "end": 11.02
+        },
+        {
+          "text": "coat",
+          "start": 11.02,
+          "end": 11.32
+        },
+        {
+          "text": "says,",
+          "start": 11.32,
+          "end": 11.6
+        },
+        {
+          "text": "'Nobody",
+          "start": 11.9,
+          "end": 12.1
+        },
+        {
+          "text": "leaves",
+          "start": 12.1,
+          "end": 12.54
+        },
+        {
+          "text": "town.'",
+          "start": 12.54,
+          "end": 12.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tessa",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "in",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "the",
+          "start": 0.35,
+          "end": 0.43
+        },
+        {
+          "text": "green",
+          "start": 0.43,
+          "end": 0.57
+        },
+        {
+          "text": "coat",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "says,",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "'Nobody",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "leaves",
+          "start": 1.65,
+          "end": 2.09
+        },
+        {
+          "text": "town.'",
+          "start": 2.09,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "Every Sunday Milo posts a drawing at 8:58.",
+      "heard": "Every Sunday Milo posts a drawing at 858. Tonight,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 13.48,
+          "end": 13.56
+        },
+        {
+          "text": "Sunday",
+          "start": 13.56,
+          "end": 13.82
+        },
+        {
+          "text": "Milo",
+          "start": 13.82,
+          "end": 14.2
+        },
+        {
+          "text": "posts",
+          "start": 14.2,
+          "end": 14.5
+        },
+        {
+          "text": "a",
+          "start": 14.5,
+          "end": 14.68
+        },
+        {
+          "text": "drawing",
+          "start": 14.68,
+          "end": 14.88
+        },
+        {
+          "text": "at",
+          "start": 14.88,
+          "end": 15.08
+        },
+        {
+          "text": "8:58.",
+          "start": 15.08,
+          "end": 15.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "Sunday",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "Milo",
+          "start": 0.37,
+          "end": 0.75
+        },
+        {
+          "text": "posts",
+          "start": 0.75,
+          "end": 1.05
+        },
+        {
+          "text": "a",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "drawing",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "at",
+          "start": 1.43,
+          "end": 1.63
+        },
+        {
+          "text": "8:58.",
+          "start": 1.63,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "Tonight Mr. Otis weighed the envelope. 'Ten years.'",
+      "heard": "Mr. Otis weighed the envelope. Ten years. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 16.36,
+          "end": 16.54
+        },
+        {
+          "text": "Mr.",
+          "start": 16.54,
+          "end": 16.88
+        },
+        {
+          "text": "Otis",
+          "start": 17.26,
+          "end": 17.42
+        },
+        {
+          "text": "weighed",
+          "start": 17.42,
+          "end": 17.58
+        },
+        {
+          "text": "the",
+          "start": 17.58,
+          "end": 17.78
+        },
+        {
+          "text": "envelope.",
+          "start": 17.78,
+          "end": 17.98
+        },
+        {
+          "text": "'Ten",
+          "start": 18.4,
+          "end": 18.58
+        },
+        {
+          "text": "years.'",
+          "start": 18.58,
+          "end": 18.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "Mr.",
+          "start": 0.09,
+          "end": 0.43
+        },
+        {
+          "text": "Otis",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "weighed",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "the",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "envelope.",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "'Ten",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "years.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "I pushed my arm out. 'Take mine.'",
+      "heard": "pushed my arm out. Take mine. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 19.34,
+          "end": 19.52
+        },
+        {
+          "text": "pushed",
+          "start": 19.52,
+          "end": 19.7
+        },
+        {
+          "text": "my",
+          "start": 19.7,
+          "end": 19.92
+        },
+        {
+          "text": "arm",
+          "start": 19.92,
+          "end": 20.14
+        },
+        {
+          "text": "out.",
+          "start": 20.14,
+          "end": 20.32
+        },
+        {
+          "text": "'Take",
+          "start": 20.64,
+          "end": 20.74
+        },
+        {
+          "text": "mine.'",
+          "start": 20.74,
+          "end": 20.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "pushed",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "my",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "arm",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "out.",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "'Take",
+          "start": 1.19,
+          "end": 1.29
+        },
+        {
+          "text": "mine.'",
+          "start": 1.29,
+          "end": 1.51
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "Mr. Otis shook his head. 'It is already paid.'",
+      "heard": "Otis shook his head. It is already paid. He",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 22.28,
+          "end": 22.68
+        },
+        {
+          "text": "Otis",
+          "start": 22.92,
+          "end": 23.28
+        },
+        {
+          "text": "shook",
+          "start": 23.28,
+          "end": 23.4
+        },
+        {
+          "text": "his",
+          "start": 23.4,
+          "end": 23.58
+        },
+        {
+          "text": "head.",
+          "start": 23.58,
+          "end": 23.76
+        },
+        {
+          "text": "'It",
+          "start": 23.98,
+          "end": 24.1
+        },
+        {
+          "text": "is",
+          "start": 24.1,
+          "end": 24.22
+        },
+        {
+          "text": "already",
+          "start": 24.22,
+          "end": 24.52
+        },
+        {
+          "text": "paid.'",
+          "start": 24.52,
+          "end": 24.88
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Otis",
+          "start": 0.47,
+          "end": 0.83
+        },
+        {
+          "text": "shook",
+          "start": 0.83,
+          "end": 0.95
+        },
+        {
+          "text": "his",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "head.",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "'It",
+          "start": 1.53,
+          "end": 1.65
+        },
+        {
+          "text": "is",
+          "start": 1.65,
+          "end": 1.77
+        },
+        {
+          "text": "already",
+          "start": 1.77,
+          "end": 2.07
+        },
+        {
+          "text": "paid.'",
+          "start": 2.07,
+          "end": 2.43
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "He turned the stamp around. Milo was the sender.",
+      "heard": "turned the stamp around. Milo was the sender. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 25.34,
+          "end": 25.54
+        },
+        {
+          "text": "turned",
+          "start": 25.54,
+          "end": 25.7
+        },
+        {
+          "text": "the",
+          "start": 25.7,
+          "end": 25.86
+        },
+        {
+          "text": "stamp",
+          "start": 25.86,
+          "end": 26.02
+        },
+        {
+          "text": "around.",
+          "start": 26.02,
+          "end": 26.32
+        },
+        {
+          "text": "Milo",
+          "start": 26.84,
+          "end": 26.94
+        },
+        {
+          "text": "was",
+          "start": 26.94,
+          "end": 27.22
+        },
+        {
+          "text": "the",
+          "start": 27.22,
+          "end": 27.32
+        },
+        {
+          "text": "sender.",
+          "start": 27.32,
+          "end": 27.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "turned",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "the",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "stamp",
+          "start": 0.41,
+          "end": 0.57
+        },
+        {
+          "text": "around.",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "Milo",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "was",
+          "start": 1.49,
+          "end": 1.77
+        },
+        {
+          "text": "the",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "sender.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "I grabbed Milo. 'You are ten! How?'",
+      "heard": "grabbed Milo. You are 10. How? Milo",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 28.04,
+          "end": 28.52
+        },
+        {
+          "text": "grabbed",
+          "start": 28.52,
+          "end": 28.76
+        },
+        {
+          "text": "Milo.",
+          "start": 28.76,
+          "end": 29.06
+        },
+        {
+          "text": "'You",
+          "start": 29.5,
+          "end": 29.58
+        },
+        {
+          "text": "are",
+          "start": 29.58,
+          "end": 29.66
+        },
+        {
+          "text": "ten!",
+          "start": 29.66,
+          "end": 29.88
+        },
+        {
+          "text": "How?'",
+          "start": 30.3,
+          "end": 30.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "grabbed",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "Milo.",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "'You",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "are",
+          "start": 1.13,
+          "end": 1.21
+        },
+        {
+          "text": "ten!",
+          "start": 1.21,
+          "end": 1.43
+        },
+        {
+          "text": "How?'",
+          "start": 1.85,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "Milo smiled in his orange coat.",
+      "heard": "smiled in his orange coat. Tessa",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Milo",
+          "start": 31.32,
+          "end": 31.7
+        },
+        {
+          "text": "smiled",
+          "start": 31.7,
+          "end": 31.96
+        },
+        {
+          "text": "in",
+          "start": 31.96,
+          "end": 32.34
+        },
+        {
+          "text": "his",
+          "start": 32.34,
+          "end": 32.44
+        },
+        {
+          "text": "orange",
+          "start": 32.44,
+          "end": 32.66
+        },
+        {
+          "text": "coat.",
+          "start": 32.66,
+          "end": 33.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Milo",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "smiled",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "in",
+          "start": 0.51,
+          "end": 0.89
+        },
+        {
+          "text": "his",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "orange",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "coat.",
+          "start": 1.21,
+          "end": 1.55
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "Tessa in green gasped. 'He is mailing you away.'",
+      "heard": "in green gasped. He is mailing you away. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tessa",
+          "start": 34.18,
+          "end": 34.66
+        },
+        {
+          "text": "in",
+          "start": 34.66,
+          "end": 34.82
+        },
+        {
+          "text": "green",
+          "start": 34.82,
+          "end": 34.96
+        },
+        {
+          "text": "gasped.",
+          "start": 34.96,
+          "end": 35.32
+        },
+        {
+          "text": "'He",
+          "start": 35.72,
+          "end": 35.86
+        },
+        {
+          "text": "is",
+          "start": 35.86,
+          "end": 36.0
+        },
+        {
+          "text": "mailing",
+          "start": 36.0,
+          "end": 36.2
+        },
+        {
+          "text": "you",
+          "start": 36.2,
+          "end": 36.5
+        },
+        {
+          "text": "away.'",
+          "start": 36.5,
+          "end": 36.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tessa",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "in",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "green",
+          "start": 0.37,
+          "end": 0.51
+        },
+        {
+          "text": "gasped.",
+          "start": 0.51,
+          "end": 0.87
+        },
+        {
+          "text": "'He",
+          "start": 1.27,
+          "end": 1.41
+        },
+        {
+          "text": "is",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "text": "mailing",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 2.05
+        },
+        {
+          "text": "away.'",
+          "start": 2.05,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "The envelope bulged. Something inside knocked.",
+      "heard": "envelope bulged. Something inside knocked.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 37.28,
+          "end": 37.52
+        },
+        {
+          "text": "envelope",
+          "start": 37.52,
+          "end": 37.76
+        },
+        {
+          "text": "bulged.",
+          "start": 37.76,
+          "end": 38.4
+        },
+        {
+          "text": "Something",
+          "start": 38.74,
+          "end": 38.94
+        },
+        {
+          "text": "inside",
+          "start": 38.94,
+          "end": 39.18
+        },
+        {
+          "text": "knocked.",
+          "start": 39.18,
+          "end": 39.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "envelope",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "bulged.",
+          "start": 0.31,
+          "end": 0.95
+        },
+        {
+          "text": "Something",
+          "start": 1.29,
+          "end": 1.49
+        },
+        {
+          "text": "inside",
+          "start": 1.49,
+          "end": 1.73
+        },
+        {
+          "text": "knocked.",
+          "start": 1.73,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "Milo climbed onto the counter. 'I am ready.'",
+      "heard": "Milo climbed onto the counter. I am ready. Mail",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Milo",
+          "start": 40.48,
+          "end": 40.64
+        },
+        {
+          "text": "climbed",
+          "start": 40.64,
+          "end": 40.94
+        },
+        {
+          "text": "onto",
+          "start": 40.94,
+          "end": 41.26
+        },
+        {
+          "text": "the",
+          "start": 41.26,
+          "end": 41.4
+        },
+        {
+          "text": "counter.",
+          "start": 41.4,
+          "end": 41.6
+        },
+        {
+          "text": "'I",
+          "start": 41.98,
+          "end": 42.14
+        },
+        {
+          "text": "am",
+          "start": 42.14,
+          "end": 42.3
+        },
+        {
+          "text": "ready.'",
+          "start": 42.3,
+          "end": 42.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Milo",
+          "start": 0.03,
+          "end": 0.19
+        },
+        {
+          "text": "climbed",
+          "start": 0.19,
+          "end": 0.49
+        },
+        {
+          "text": "onto",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "the",
+          "start": 0.81,
+          "end": 0.95
+        },
+        {
+          "text": "counter.",
+          "start": 0.95,
+          "end": 1.15
+        },
+        {
+          "text": "'I",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "am",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "ready.'",
+          "start": 1.85,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Mail me away, or carry him home?",
+      "heard": "me away or carry him home. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mail",
+          "start": 43.32,
+          "end": 43.56
+        },
+        {
+          "text": "me",
+          "start": 43.56,
+          "end": 43.72
+        },
+        {
+          "text": "away,",
+          "start": 43.72,
+          "end": 44.06
+        },
+        {
+          "text": "or",
+          "start": 44.06,
+          "end": 44.4
+        },
+        {
+          "text": "carry",
+          "start": 44.4,
+          "end": 44.56
+        },
+        {
+          "text": "him",
+          "start": 44.56,
+          "end": 44.8
+        },
+        {
+          "text": "home?",
+          "start": 44.8,
+          "end": 45.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mail",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "me",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "away,",
+          "start": 0.27,
+          "end": 0.61
+        },
+        {
+          "text": "or",
+          "start": 0.61,
+          "end": 0.95
+        },
+        {
+          "text": "carry",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "him",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "home?",
+          "start": 1.35,
+          "end": 1.57
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Mr. Otis held out the stamp. 'Choose, Nina.'",
+      "heard": "Otis held out the stamp. Choose Nina.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 46.22,
+          "end": 46.7
+        },
+        {
+          "text": "Otis",
+          "start": 47.02,
+          "end": 47.3
+        },
+        {
+          "text": "held",
+          "start": 47.3,
+          "end": 47.44
+        },
+        {
+          "text": "out",
+          "start": 47.44,
+          "end": 47.62
+        },
+        {
+          "text": "the",
+          "start": 47.62,
+          "end": 47.76
+        },
+        {
+          "text": "stamp.",
+          "start": 47.76,
+          "end": 47.98
+        },
+        {
+          "text": "'Choose,",
+          "start": 48.18,
+          "end": 48.48
+        },
+        {
+          "text": "Nina.'",
+          "start": 48.48,
+          "end": 48.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Otis",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "held",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "out",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "the",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "stamp.",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "'Choose,",
+          "start": 1.73,
+          "end": 2.03
+        },
+        {
+          "text": "Nina.'",
+          "start": 2.03,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "I scooped Milo up in his orange coat.",
+      "heard": "I scooped Milo up in his orange coat. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 49.42,
+          "end": 49.52
+        },
+        {
+          "text": "scooped",
+          "start": 49.52,
+          "end": 49.86
+        },
+        {
+          "text": "Milo",
+          "start": 49.86,
+          "end": 49.98
+        },
+        {
+          "text": "up",
+          "start": 49.98,
+          "end": 50.26
+        },
+        {
+          "text": "in",
+          "start": 50.26,
+          "end": 50.38
+        },
+        {
+          "text": "his",
+          "start": 50.38,
+          "end": 50.48
+        },
+        {
+          "text": "orange",
+          "start": 50.48,
+          "end": 50.72
+        },
+        {
+          "text": "coat.",
+          "start": 50.72,
+          "end": 51.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "scooped",
+          "start": 0.07,
+          "end": 0.41
+        },
+        {
+          "text": "Milo",
+          "start": 0.41,
+          "end": 0.53
+        },
+        {
+          "text": "up",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "in",
+          "start": 0.81,
+          "end": 0.93
+        },
+        {
+          "text": "his",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "orange",
+          "start": 1.03,
+          "end": 1.27
+        },
+        {
+          "text": "coat.",
+          "start": 1.27,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "Mr. Otis laughed. 'Too late. It is done.'",
+      "heard": "Otis laughed. Too late. It is done.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 52.18,
+          "end": 52.66
+        },
+        {
+          "text": "Otis",
+          "start": 52.9,
+          "end": 53.14
+        },
+        {
+          "text": "laughed.",
+          "start": 53.14,
+          "end": 53.28
+        },
+        {
+          "text": "'Too",
+          "start": 53.58,
+          "end": 53.72
+        },
+        {
+          "text": "late.",
+          "start": 53.72,
+          "end": 53.92
+        },
+        {
+          "text": "It",
+          "start": 54.3,
+          "end": 54.4
+        },
+        {
+          "text": "is",
+          "start": 54.4,
+          "end": 54.58
+        },
+        {
+          "text": "done.'",
+          "start": 54.58,
+          "end": 54.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Otis",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "laughed.",
+          "start": 0.69,
+          "end": 0.83
+        },
+        {
+          "text": "'Too",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "late.",
+          "start": 1.27,
+          "end": 1.47
+        },
+        {
+          "text": "It",
+          "start": 1.85,
+          "end": 1.95
+        },
+        {
+          "text": "is",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "done.'",
+          "start": 2.13,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "At 8:58 the stamp turned red. Milo smiled.",
+      "heard": "At 858, the stamp turned red. Milo smiled.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "At",
+          "start": 55.38,
+          "end": 55.54
+        },
+        {
+          "text": "8:58",
+          "start": 55.54,
+          "end": 56.0
+        },
+        {
+          "text": "the",
+          "start": 56.32,
+          "end": 56.36
+        },
+        {
+          "text": "stamp",
+          "start": 56.36,
+          "end": 56.52
+        },
+        {
+          "text": "turned",
+          "start": 56.52,
+          "end": 56.76
+        },
+        {
+          "text": "red.",
+          "start": 56.76,
+          "end": 56.98
+        },
+        {
+          "text": "Milo",
+          "start": 56.98,
+          "end": 57.46
+        },
+        {
+          "text": "smiled.",
+          "start": 57.46,
+          "end": 57.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "8:58",
+          "start": 0.09,
+          "end": 0.55
+        },
+        {
+          "text": "the",
+          "start": 0.87,
+          "end": 0.93
+        },
+        {
+          "text": "stamp",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "turned",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "red.",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "Milo",
+          "start": 1.53,
+          "end": 2.01
+        },
+        {
+          "text": "smiled.",
+          "start": 2.01,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "The stamp read: PARCEL ONE. SEND NINA AWAY.",
+      "heard": "The stamp read, parcel one. Send Nina away.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 58.5,
+          "end": 58.52
+        },
+        {
+          "text": "stamp",
+          "start": 58.52,
+          "end": 58.68
+        },
+        {
+          "text": "read:",
+          "start": 58.68,
+          "end": 58.94
+        },
+        {
+          "text": "PARCEL",
+          "start": 59.28,
+          "end": 59.48
+        },
+        {
+          "text": "ONE.",
+          "start": 59.48,
+          "end": 59.9
+        },
+        {
+          "text": "SEND",
+          "start": 60.3,
+          "end": 60.34
+        },
+        {
+          "text": "NINA",
+          "start": 60.34,
+          "end": 60.58
+        },
+        {
+          "text": "AWAY.",
+          "start": 60.58,
+          "end": 60.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "stamp",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "read:",
+          "start": 0.23,
+          "end": 0.49
+        },
+        {
+          "text": "PARCEL",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "ONE.",
+          "start": 1.03,
+          "end": 1.45
+        },
+        {
+          "text": "SEND",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "NINA",
+          "start": 1.89,
+          "end": 2.13
+        },
+        {
+          "text": "AWAY.",
+          "start": 2.13,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "Comment POST if you want the rest.",
+      "heard": "Comment post if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.46,
+          "end": 61.68
+        },
+        {
+          "text": "POST",
+          "start": 61.68,
+          "end": 61.9
+        },
+        {
+          "text": "if",
+          "start": 61.9,
+          "end": 62.24
+        },
+        {
+          "text": "you",
+          "start": 62.24,
+          "end": 62.34
+        },
+        {
+          "text": "want",
+          "start": 62.34,
+          "end": 62.5
+        },
+        {
+          "text": "the",
+          "start": 62.5,
+          "end": 62.62
+        },
+        {
+          "text": "rest.",
+          "start": 62.62,
+          "end": 62.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.01,
+          "end": 0.23
+        },
+        {
+          "text": "POST",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "if",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "want",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "the",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "rest.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ]
+    }
+  ]
+}

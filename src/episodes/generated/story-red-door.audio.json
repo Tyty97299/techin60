@@ -1,0 +1,1232 @@
+{
+  "slug": "story-red-door",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "bm_george"
+  },
+  "scenes": {
+    "s4-01": {
+      "audio": "audio/story-red-door/s4-01.mp3",
+      "voice": "In this town, one red door costs a year. Unless you paint it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "one",
+          "start": 0.65,
+          "end": 0.77
+        },
+        {
+          "text": "red",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "door",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "costs",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "a",
+          "start": 1.21,
+          "end": 1.35
+        },
+        {
+          "text": "year.",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "Unless",
+          "start": 1.77,
+          "end": 1.89
+        },
+        {
+          "text": "you",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "paint",
+          "start": 2.05,
+          "end": 2.19
+        },
+        {
+          "text": "it.",
+          "start": 2.19,
+          "end": 2.33
+        }
+      ],
+      "heard": "In this town, one red door costs a year, unless you paint it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-02": {
+      "audio": "audio/story-red-door/s4-02.mp3",
+      "voice": "My sister Opal is eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sister",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "Opal",
+          "start": 0.35,
+          "end": 0.67
+        },
+        {
+          "text": "is",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "eight.",
+          "start": 0.85,
+          "end": 1.03
+        }
+      ],
+      "heard": "My sister Opal is eight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-03": {
+      "audio": "audio/story-red-door/s4-03.mp3",
+      "voice": "Every winter this town paints one door red.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "winter",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "text": "this",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "town",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "paints",
+          "start": 0.91,
+          "end": 1.21
+        },
+        {
+          "text": "one",
+          "start": 1.21,
+          "end": 1.45
+        },
+        {
+          "text": "door",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "red.",
+          "start": 1.65,
+          "end": 1.91
+        }
+      ],
+      "heard": "Every winter, this town paints one door red. This",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-04": {
+      "audio": "audio/story-red-door/s4-04.mp3",
+      "voice": "This year Mr. Crane painted ours.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "This",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "year",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Mr.",
+          "start": 0.33,
+          "end": 0.45
+        },
+        {
+          "text": "Crane",
+          "start": 1.09,
+          "end": 1.15
+        },
+        {
+          "text": "painted",
+          "start": 1.09,
+          "end": 1.47
+        },
+        {
+          "text": "ours.",
+          "start": 1.47,
+          "end": 1.73
+        }
+      ],
+      "heard": "year, Mr. Crane painted ours. Opal's",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-05": {
+      "audio": "audio/story-red-door/s4-05.mp3",
+      "voice": "Opal's pink coat glowed as the red dried.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Opal's",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "pink",
+          "start": 0.31,
+          "end": 0.43
+        },
+        {
+          "text": "coat",
+          "start": 0.43,
+          "end": 0.77
+        },
+        {
+          "text": "glowed",
+          "start": 0.77,
+          "end": 1.17
+        },
+        {
+          "text": "as",
+          "start": 1.17,
+          "end": 1.39
+        },
+        {
+          "text": "the",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "red",
+          "start": 1.49,
+          "end": 1.63
+        },
+        {
+          "text": "dried.",
+          "start": 1.63,
+          "end": 1.83
+        }
+      ],
+      "heard": "pink coat glowed as the red dried.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-06": {
+      "audio": "audio/story-red-door/s4-06.mp3",
+      "voice": "At night the paint hummed. It knew her name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "night",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "the",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "paint",
+          "start": 0.45,
+          "end": 0.57
+        },
+        {
+          "text": "hummed.",
+          "start": 0.57,
+          "end": 1.07
+        },
+        {
+          "text": "It",
+          "start": 1.23,
+          "end": 1.33
+        },
+        {
+          "text": "knew",
+          "start": 1.33,
+          "end": 1.43
+        },
+        {
+          "text": "her",
+          "start": 1.43,
+          "end": 1.59
+        },
+        {
+          "text": "name.",
+          "start": 1.59,
+          "end": 1.81
+        }
+      ],
+      "heard": "At night, the paint hummed, it knew her name. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-07": {
+      "audio": "audio/story-red-door/s4-07.mp3",
+      "voice": "Mr. Crane tipped his gold cap. 'One year.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Crane",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "tipped",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "his",
+          "start": 0.97,
+          "end": 1.23
+        },
+        {
+          "text": "gold",
+          "start": 1.23,
+          "end": 1.37
+        },
+        {
+          "text": "cap.",
+          "start": 1.37,
+          "end": 1.61
+        },
+        {
+          "text": "'One",
+          "start": 1.91,
+          "end": 2.03
+        },
+        {
+          "text": "year.'",
+          "start": 2.03,
+          "end": 2.35
+        }
+      ],
+      "heard": "Crane tipped his gold cap. One year.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-08": {
+      "audio": "audio/story-red-door/s4-08.mp3",
+      "voice": "Last winter the red door took our mother.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "winter",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.81
+        },
+        {
+          "text": "red",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "door",
+          "start": 0.97,
+          "end": 1.23
+        },
+        {
+          "text": "took",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "our",
+          "start": 1.47,
+          "end": 1.63
+        },
+        {
+          "text": "mother.",
+          "start": 1.63,
+          "end": 1.81
+        }
+      ],
+      "heard": "Last winter, the red door took our mother. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-09": {
+      "audio": "audio/story-red-door/s4-09.mp3",
+      "voice": "I read the rule again. 'Unless you paint it.'",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "read",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "the",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "rule",
+          "start": 0.39,
+          "end": 0.53
+        },
+        {
+          "text": "again.",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "'Unless",
+          "start": 1.05,
+          "end": 1.27
+        },
+        {
+          "text": "you",
+          "start": 1.27,
+          "end": 1.55
+        },
+        {
+          "text": "paint",
+          "start": 1.55,
+          "end": 1.73
+        },
+        {
+          "text": "it.'",
+          "start": 1.73,
+          "end": 1.93
+        }
+      ],
+      "heard": "read the rule again, unless you paint it. I grabbed",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-10": {
+      "audio": "audio/story-red-door/s4-10.mp3",
+      "voice": "I grabbed a brush. 'Then I will paint it white.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "grabbed",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "a",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "brush.",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "'Then",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "I",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "text": "will",
+          "start": 1.27,
+          "end": 1.37
+        },
+        {
+          "text": "paint",
+          "start": 1.37,
+          "end": 1.55
+        },
+        {
+          "text": "it",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "white.'",
+          "start": 1.69,
+          "end": 1.89
+        }
+      ],
+      "heard": "a brush, then I will paint it white. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-11": {
+      "audio": "audio/story-red-door/s4-11.mp3",
+      "voice": "Mr. Crane grabbed my wrist. 'You paint, you pay.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Crane",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "text": "grabbed",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "my",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "wrist.",
+          "start": 0.97,
+          "end": 1.19
+        },
+        {
+          "text": "'You",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "paint,",
+          "start": 1.49,
+          "end": 1.67
+        },
+        {
+          "text": "you",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "text": "pay.'",
+          "start": 2.01,
+          "end": 2.23
+        }
+      ],
+      "heard": "Crane grabbed my wrist. You paint, you pay. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-12": {
+      "audio": "audio/story-red-door/s4-12.mp3",
+      "voice": "He smiled. 'Then the door takes the painter.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "smiled.",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "'Then",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "text": "the",
+          "start": 0.89,
+          "end": 1.11
+        },
+        {
+          "text": "door",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "takes",
+          "start": 1.35,
+          "end": 1.73
+        },
+        {
+          "text": "the",
+          "start": 1.73,
+          "end": 2.03
+        },
+        {
+          "text": "painter.'",
+          "start": 2.03,
+          "end": 2.25
+        }
+      ],
+      "heard": "smiled. Then the door takes the painter. Opal",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-13": {
+      "audio": "audio/story-red-door/s4-13.mp3",
+      "voice": "Opal touched the wet paint. Her pink sleeve went grey.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Opal",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "touched",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.69
+        },
+        {
+          "text": "wet",
+          "start": 0.69,
+          "end": 0.81
+        },
+        {
+          "text": "paint.",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "Her",
+          "start": 1.49,
+          "end": 1.55
+        },
+        {
+          "text": "pink",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "sleeve",
+          "start": 1.69,
+          "end": 1.97
+        },
+        {
+          "text": "went",
+          "start": 1.97,
+          "end": 2.21
+        },
+        {
+          "text": "grey.",
+          "start": 2.21,
+          "end": 2.43
+        }
+      ],
+      "heard": "touched the wet paint. Her pink sleeve went grey.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-14": {
+      "audio": "audio/story-red-door/s4-14.mp3",
+      "voice": "At one minute to seven, the red door swung open.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "one",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "minute",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "to",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "seven,",
+          "start": 0.55,
+          "end": 0.81
+        },
+        {
+          "text": "the",
+          "start": 1.17,
+          "end": 1.29
+        },
+        {
+          "text": "red",
+          "start": 1.29,
+          "end": 1.43
+        },
+        {
+          "text": "door",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "swung",
+          "start": 1.65,
+          "end": 1.91
+        },
+        {
+          "text": "open.",
+          "start": 1.91,
+          "end": 2.29
+        }
+      ],
+      "heard": "At one minute to seven, the red door swung open. Paint",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-15": {
+      "audio": "audio/story-red-door/s4-15.mp3",
+      "voice": "Paint it red, or paint it white?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Paint",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "red,",
+          "start": 0.23,
+          "end": 0.43
+        },
+        {
+          "text": "or",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "paint",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "it",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "white?",
+          "start": 1.13,
+          "end": 1.31
+        }
+      ],
+      "heard": "it red, or paint it white. Mr.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-16": {
+      "audio": "audio/story-red-door/s4-16.mp3",
+      "voice": "Mr. Crane held out the brush. 'Choose, Juno.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Crane",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "held",
+          "start": 0.67,
+          "end": 0.93
+        },
+        {
+          "text": "out",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "the",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "brush.",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "'Choose,",
+          "start": 1.59,
+          "end": 1.89
+        },
+        {
+          "text": "Juno.'",
+          "start": 1.89,
+          "end": 2.25
+        }
+      ],
+      "heard": "Crane held out the brush. Choose Juno.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-17": {
+      "audio": "audio/story-red-door/s4-17.mp3",
+      "voice": "I dipped the brush and painted it white.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.824,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "dipped",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.39
+        },
+        {
+          "text": "brush",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "and",
+          "start": 0.61,
+          "end": 0.89
+        },
+        {
+          "text": "painted",
+          "start": 0.89,
+          "end": 1.17
+        },
+        {
+          "text": "it",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "white.",
+          "start": 1.33,
+          "end": 1.51
+        }
+      ],
+      "heard": "I dipped the brush and painted it white. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-18": {
+      "audio": "audio/story-red-door/s4-18.mp3",
+      "voice": "The white dried red. A new name appeared.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "white",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "dried",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "red.",
+          "start": 0.47,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "new",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "name",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "appeared.",
+          "start": 1.53,
+          "end": 1.79
+        }
+      ],
+      "heard": "white dried red. A new name appeared. On",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-19": {
+      "audio": "audio/story-red-door/s4-19.mp3",
+      "voice": "On the door, red letters spelled: JUNO.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "the",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "door,",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "text": "red",
+          "start": 0.59,
+          "end": 0.67
+        },
+        {
+          "text": "letters",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "spelled:",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "JUNO.",
+          "start": 1.17,
+          "end": 1.85
+        }
+      ],
+      "heard": "the door, red letters spelled Juno. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-20": {
+      "audio": "audio/story-red-door/s4-20.mp3",
+      "voice": "My brush hand was grey. 'It takes the painter.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "brush",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "hand",
+          "start": 0.27,
+          "end": 0.59
+        },
+        {
+          "text": "was",
+          "start": 0.59,
+          "end": 0.73
+        },
+        {
+          "text": "grey.",
+          "start": 0.73,
+          "end": 0.97
+        },
+        {
+          "text": "'It",
+          "start": 1.27,
+          "end": 1.37
+        },
+        {
+          "text": "takes",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "the",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "painter.'",
+          "start": 1.85,
+          "end": 2.13
+        }
+      ],
+      "heard": "brush hand was grey. It takes the painter. Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-21": {
+      "audio": "audio/story-red-door/s4-21.mp3",
+      "voice": "Comment PAINT if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.752,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "PAINT",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "if",
+          "start": 0.45,
+          "end": 0.81
+        },
+        {
+          "text": "you",
+          "start": 0.81,
+          "end": 0.91
+        },
+        {
+          "text": "want",
+          "start": 0.91,
+          "end": 1.09
+        },
+        {
+          "text": "the",
+          "start": 1.09,
+          "end": 1.21
+        },
+        {
+          "text": "rest.",
+          "start": 1.21,
+          "end": 1.39
+        }
+      ],
+      "heard": "paint if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

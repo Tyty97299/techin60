@@ -691,6 +691,28 @@ export const Story3DView: React.FC<{
             gap: 18,
           }}
         >
+          {scene.end.repeat ? (
+            <div
+              data-sanity="1"
+              style={{
+                padding: '10px 30px 12px',
+                borderRadius: 999,
+                background: '#FFFDF7',
+                border: `5px solid ${palette.accent}`,
+                fontFamily: theme.fonts.display,
+                color: '#081020',
+                fontSize: 56,
+                letterSpacing: 2,
+                lineHeight: 1.0,
+                textTransform: 'uppercase',
+                textAlign: 'center',
+                whiteSpace: 'nowrap',
+                boxShadow: '0 8px 0 rgba(2,6,16,0.4)',
+              }}
+            >
+              {scene.end.repeat}
+            </div>
+          ) : null}
           <div
             data-sanity="1"
             style={{

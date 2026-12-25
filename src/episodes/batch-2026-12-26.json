@@ -1,0 +1,69 @@
+{
+  "release": "batch-2026-12-26",
+  "date": "2026-12-26",
+  "format": "In This Town - 5 stories from docs/stories-2026-12-26.md (65 s, Kokoro multi-voice cast, five viral upgrades)",
+  "ctaWords": {
+    "story-parcel-ten": "POST",
+    "story-bed-name": "WAKE",
+    "story-one-minute": "SMILE",
+    "story-red-door": "PAINT",
+    "story-lift-seven": "RIDE"
+  },
+  "episodes": [
+    {
+      "slug": "story-parcel-ten",
+      "slot": "2026-12-26T08:00:00-05:00",
+      "rule": "In this town, one parcel costs ten years. Unless you carry it.",
+      "title": "Parcel",
+      "experiment": "Shock-statement rule with a clock (8:58) and loophole in line 1; loss named by 6 s (Milo, ten) with a 10 YEARS counter; escalation every beat with a 'wait, what' line; gut-punch twist (Milo paid ten years to post Nina away); loop end lockup PARCEL; vote MAIL or CARRY; comment word POST; multi-voice cast.",
+      "ctaWord": "POST",
+      "commentWord": "POST",
+      "vote": "MAIL or CARRY",
+      "warm": false
+    },
+    {
+      "slug": "story-bed-name",
+      "slot": "2026-12-26T11:00:00-05:00",
+      "rule": "In this town, the dark takes ten years. Unless you say its name.",
+      "title": "Bedtime",
+      "experiment": "Shock-statement rule with a clock (2:00) and loophole in line 1; loss named by 6 s (Finn, eight) with a 10 YEARS counter; escalation every beat and a 'wait, what' line (Finn's hair white at eight; a drawing of old Finn); gut-punch twist (old Finn takes his ten years back); loop end lockup THE DARK; vote TRUST or RUN; comment word WAKE; multi-voice cast.",
+      "ctaWord": "WAKE",
+      "commentWord": "WAKE",
+      "vote": "TRUST or RUN",
+      "warm": false
+    },
+    {
+      "slug": "story-one-minute",
+      "slot": "2026-12-26T14:00:00-05:00",
+      "rule": "In this world, a photo buys one minute back. Unless you share it.",
+      "title": "One Minute",
+      "experiment": "The warm story of the batch: opens 'In this world, ...' with a clock (14:55) and loophole (unless you share it); loss named by 6 s (Bram, Ada's father) with a 1 MINUTE counter; escalation every beat; kind gut-punch twist (sharing the frame brings back both Bram and Gus's mum); loop end lockup ONE PHOTO; vote BRAM or GUS; comment word SMILE; feeling question in the caption; multi-voice cast.",
+      "ctaWord": "SMILE",
+      "commentWord": "SMILE",
+      "vote": "BRAM or GUS",
+      "warm": true
+    },
+    {
+      "slug": "story-red-door",
+      "slot": "2026-12-26T17:00:00-05:00",
+      "rule": "In this town, one red door costs a year. Unless you paint it.",
+      "title": "Red Door",
+      "experiment": "Shock-statement rule with a clock (6:58) and loophole in line 1; loss named by 6 s (Opal, eight) with a 1 YEAR counter; escalation every beat and a 'wait, what' line (the loophole is a trap: the door takes whoever paints it); gut-punch twist (the door spells JUNO and the painter's hand goes grey); loop end lockup RED DOOR; vote RED or WHITE; comment word PAINT; multi-voice cast.",
+      "ctaWord": "PAINT",
+      "commentWord": "PAINT",
+      "vote": "RED or WHITE",
+      "warm": false
+    },
+    {
+      "slug": "story-lift-seven",
+      "slot": "2026-12-26T20:00:00-05:00",
+      "rule": "In this town, the lift costs ten years. Unless you bring someone.",
+      "title": "Lift",
+      "experiment": "Shock-statement rule with a clock (11:57) and loophole in line 1; loss named by 6 s (Quinn, seven) with a 10 YEARS counter; escalation every beat and a 'wait, what' line (the guest pays: the lift takes seven from Quinn); gut-punch twist (Quinn offers his seven years to let Cass go home, and the lift takes them); loop end lockup THE LIFT; vote HOME or PAPA; comment word RIDE; multi-voice cast.",
+      "ctaWord": "RIDE",
+      "commentWord": "RIDE",
+      "vote": "HOME or PAPA",
+      "warm": false
+    }
+  ]
+}

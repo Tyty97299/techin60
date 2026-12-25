@@ -1,0 +1,1852 @@
+{
+  "slug": "story-bed-name",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, the dark takes ten years, unless you say its name. My brother Finn is eight. Our mother, Lena, works nights. I tuck Finn in at 2 AM, something under his bed counts. It whispers one, two, three. Lena wore purple. She warned us. Never look. Every night it counts one number higher. Finn's hair turned white at eight. I lay on the floor, count me instead. The counting stopped. The floor went cold. A voice under the bed said. Clara. The rule says, say its name. Nobody knows it. I lifted the blanket, a drawing lay there. It was Finn at 18, gray and smiling. Trust the drawing or run. The word was Finn. Old Finn smiled from the bed. Say it Clara. I whispered, Finn, something moved under us. Old Finn crawled out. He wore Finn's orange coat. He smiled. You named me. Now I take my ten. Comment wake if you want the rest.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "script": "In this town, the dark takes ten years. Unless you say its name.",
+      "heard": "In this town, the dark takes ten years, unless you say its name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "town,",
+          "start": 0.2,
+          "end": 0.38
+        },
+        {
+          "text": "the",
+          "start": 0.56,
+          "end": 0.66
+        },
+        {
+          "text": "dark",
+          "start": 0.66,
+          "end": 0.76
+        },
+        {
+          "text": "takes",
+          "start": 0.76,
+          "end": 0.98
+        },
+        {
+          "text": "ten",
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "text": "years.",
+          "start": 1.1,
+          "end": 1.26
+        },
+        {
+          "text": "Unless",
+          "start": 1.54,
+          "end": 1.7
+        },
+        {
+          "text": "you",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "text": "say",
+          "start": 1.84,
+          "end": 1.96
+        },
+        {
+          "text": "its",
+          "start": 1.96,
+          "end": 2.06
+        },
+        {
+          "text": "name.",
+          "start": 2.06,
+          "end": 2.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.61
+        },
+        {
+          "text": "dark",
+          "start": 0.61,
+          "end": 0.71
+        },
+        {
+          "text": "takes",
+          "start": 0.71,
+          "end": 0.93
+        },
+        {
+          "text": "ten",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "years.",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "Unless",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "you",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "say",
+          "start": 1.79,
+          "end": 1.91
+        },
+        {
+          "text": "its",
+          "start": 1.91,
+          "end": 2.01
+        },
+        {
+          "text": "name.",
+          "start": 2.01,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s2-02",
+      "script": "My brother Finn is eight.",
+      "heard": "My brother Finn is eight.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.44,
+          "end": 4.54
+        },
+        {
+          "text": "brother",
+          "start": 4.54,
+          "end": 4.78
+        },
+        {
+          "text": "Finn",
+          "start": 4.78,
+          "end": 4.98
+        },
+        {
+          "text": "is",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "text": "eight.",
+          "start": 5.16,
+          "end": 5.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "Finn",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "is",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "eight.",
+          "start": 0.71,
+          "end": 0.91
+        }
+      ]
+    },
+    {
+      "id": "s2-03",
+      "script": "Our mother Lena works nights. I tuck Finn in.",
+      "heard": "Our mother, Lena, works nights. I tuck Finn in at",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Our",
+          "start": 7.46,
+          "end": 7.52
+        },
+        {
+          "text": "mother",
+          "start": 7.52,
+          "end": 7.68
+        },
+        {
+          "text": "Lena",
+          "start": 7.8,
+          "end": 7.9
+        },
+        {
+          "text": "works",
+          "start": 7.9,
+          "end": 8.14
+        },
+        {
+          "text": "nights.",
+          "start": 8.14,
+          "end": 8.38
+        },
+        {
+          "text": "I",
+          "start": 8.9,
+          "end": 8.92
+        },
+        {
+          "text": "tuck",
+          "start": 8.92,
+          "end": 9.14
+        },
+        {
+          "text": "Finn",
+          "start": 9.14,
+          "end": 9.36
+        },
+        {
+          "text": "in.",
+          "start": 9.36,
+          "end": 9.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Our",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "mother",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "Lena",
+          "start": 0.35,
+          "end": 0.45
+        },
+        {
+          "text": "works",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "nights.",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "I",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "tuck",
+          "start": 1.47,
+          "end": 1.69
+        },
+        {
+          "text": "Finn",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "in.",
+          "start": 1.91,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s2-04",
+      "script": "At two a.m., something under his bed counts.",
+      "heard": "2 AM, something under his bed counts.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "At",
+          "start": 9.62,
+          "end": 10.48
+        },
+        {
+          "text": "two",
+          "start": 10.48,
+          "end": 10.68
+        },
+        {
+          "text": "a.m.,",
+          "start": 10.68,
+          "end": 10.9
+        },
+        {
+          "text": "something",
+          "start": 11.3,
+          "end": 11.6
+        },
+        {
+          "text": "under",
+          "start": 11.6,
+          "end": 11.8
+        },
+        {
+          "text": "his",
+          "start": 11.8,
+          "end": 11.96
+        },
+        {
+          "text": "bed",
+          "start": 11.96,
+          "end": 12.14
+        },
+        {
+          "text": "counts.",
+          "start": 12.14,
+          "end": 12.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "two",
+          "start": 0.03,
+          "end": 0.23
+        },
+        {
+          "text": "a.m.,",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "something",
+          "start": 0.85,
+          "end": 1.15
+        },
+        {
+          "text": "under",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "his",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "bed",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "counts.",
+          "start": 1.69,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s2-05",
+      "script": "It whispers, 'One, two, three.'",
+      "heard": "It whispers one, two, three. Lena",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "It",
+          "start": 13.46,
+          "end": 13.54
+        },
+        {
+          "text": "whispers,",
+          "start": 13.54,
+          "end": 13.86
+        },
+        {
+          "text": "'One,",
+          "start": 13.86,
+          "end": 14.52
+        },
+        {
+          "text": "two,",
+          "start": 14.66,
+          "end": 14.82
+        },
+        {
+          "text": "three.'",
+          "start": 15.28,
+          "end": 15.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "It",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "whispers,",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "'One,",
+          "start": 0.41,
+          "end": 1.07
+        },
+        {
+          "text": "two,",
+          "start": 1.21,
+          "end": 1.37
+        },
+        {
+          "text": "three.'",
+          "start": 1.83,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s2-06",
+      "script": "Lena wore purple. She warned us: 'Never look.'",
+      "heard": "wore purple. She warned us. Never look.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Lena",
+          "start": 16.22,
+          "end": 16.64
+        },
+        {
+          "text": "wore",
+          "start": 16.64,
+          "end": 16.86
+        },
+        {
+          "text": "purple.",
+          "start": 16.86,
+          "end": 17.1
+        },
+        {
+          "text": "She",
+          "start": 17.58,
+          "end": 17.62
+        },
+        {
+          "text": "warned",
+          "start": 17.62,
+          "end": 17.82
+        },
+        {
+          "text": "us:",
+          "start": 17.82,
+          "end": 18.14
+        },
+        {
+          "text": "'Never",
+          "start": 18.38,
+          "end": 18.58
+        },
+        {
+          "text": "look.'",
+          "start": 18.58,
+          "end": 18.9
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Lena",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "wore",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "purple.",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "She",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "warned",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "us:",
+          "start": 1.37,
+          "end": 1.69
+        },
+        {
+          "text": "'Never",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "look.'",
+          "start": 2.13,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s2-07",
+      "script": "Every night it counts one number higher.",
+      "heard": "Every night it counts one number higher.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 19.44,
+          "end": 19.54
+        },
+        {
+          "text": "night",
+          "start": 19.54,
+          "end": 19.84
+        },
+        {
+          "text": "it",
+          "start": 19.84,
+          "end": 20.0
+        },
+        {
+          "text": "counts",
+          "start": 20.0,
+          "end": 20.22
+        },
+        {
+          "text": "one",
+          "start": 20.22,
+          "end": 20.5
+        },
+        {
+          "text": "number",
+          "start": 20.5,
+          "end": 20.74
+        },
+        {
+          "text": "higher.",
+          "start": 20.74,
+          "end": 21.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "night",
+          "start": 0.09,
+          "end": 0.39
+        },
+        {
+          "text": "it",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "counts",
+          "start": 0.55,
+          "end": 0.77
+        },
+        {
+          "text": "one",
+          "start": 0.77,
+          "end": 1.05
+        },
+        {
+          "text": "number",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "higher.",
+          "start": 1.29,
+          "end": 1.57
+        }
+      ]
+    },
+    {
+      "id": "s2-08",
+      "script": "Finn's hair turned white at eight.",
+      "heard": "Finn's hair turned white at eight.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Finn's",
+          "start": 22.44,
+          "end": 22.68
+        },
+        {
+          "text": "hair",
+          "start": 22.68,
+          "end": 22.82
+        },
+        {
+          "text": "turned",
+          "start": 22.82,
+          "end": 23.1
+        },
+        {
+          "text": "white",
+          "start": 23.1,
+          "end": 23.36
+        },
+        {
+          "text": "at",
+          "start": 23.36,
+          "end": 23.56
+        },
+        {
+          "text": "eight.",
+          "start": 23.56,
+          "end": 23.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Finn's",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "hair",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "turned",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "white",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "at",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "eight.",
+          "start": 1.11,
+          "end": 1.31
+        }
+      ]
+    },
+    {
+      "id": "s2-09",
+      "script": "I lay on the floor. 'Count me instead.'",
+      "heard": "I lay on the floor, count me instead. The counting",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 25.48,
+          "end": 25.54
+        },
+        {
+          "text": "lay",
+          "start": 25.54,
+          "end": 25.66
+        },
+        {
+          "text": "on",
+          "start": 25.66,
+          "end": 25.88
+        },
+        {
+          "text": "the",
+          "start": 25.88,
+          "end": 25.96
+        },
+        {
+          "text": "floor.",
+          "start": 25.96,
+          "end": 26.22
+        },
+        {
+          "text": "'Count",
+          "start": 26.54,
+          "end": 26.68
+        },
+        {
+          "text": "me",
+          "start": 26.68,
+          "end": 26.84
+        },
+        {
+          "text": "instead.'",
+          "start": 26.84,
+          "end": 27.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "lay",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "on",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.51
+        },
+        {
+          "text": "floor.",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "'Count",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "me",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "instead.'",
+          "start": 1.39,
+          "end": 1.67
+        }
+      ]
+    },
+    {
+      "id": "s2-10",
+      "script": "The counting stopped. The floor went cold.",
+      "heard": "stopped. The floor went cold.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 27.12,
+          "end": 27.6
+        },
+        {
+          "text": "counting",
+          "start": 27.6,
+          "end": 28.7
+        },
+        {
+          "text": "stopped.",
+          "start": 28.7,
+          "end": 29.12
+        },
+        {
+          "text": "The",
+          "start": 29.62,
+          "end": 29.64
+        },
+        {
+          "text": "floor",
+          "start": 29.64,
+          "end": 29.88
+        },
+        {
+          "text": "went",
+          "start": 29.88,
+          "end": 30.02
+        },
+        {
+          "text": "cold.",
+          "start": 30.02,
+          "end": 30.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "counting",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "stopped.",
+          "start": 0.25,
+          "end": 0.67
+        },
+        {
+          "text": "The",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "floor",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "went",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "cold.",
+          "start": 1.57,
+          "end": 1.81
+        }
+      ]
+    },
+    {
+      "id": "s2-11",
+      "script": "A voice under the bed said, 'Clara.'",
+      "heard": "A voice under the bed said. Clara. The rule",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "A",
+          "start": 31.44,
+          "end": 31.5
+        },
+        {
+          "text": "voice",
+          "start": 31.5,
+          "end": 31.76
+        },
+        {
+          "text": "under",
+          "start": 31.76,
+          "end": 31.96
+        },
+        {
+          "text": "the",
+          "start": 31.96,
+          "end": 32.1
+        },
+        {
+          "text": "bed",
+          "start": 32.1,
+          "end": 32.28
+        },
+        {
+          "text": "said,",
+          "start": 32.28,
+          "end": 32.54
+        },
+        {
+          "text": "'Clara.'",
+          "start": 32.84,
+          "end": 33.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "voice",
+          "start": 0.05,
+          "end": 0.31
+        },
+        {
+          "text": "under",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.65
+        },
+        {
+          "text": "bed",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "said,",
+          "start": 0.83,
+          "end": 1.09
+        },
+        {
+          "text": "'Clara.'",
+          "start": 1.39,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s2-12",
+      "script": "The rule says: say its name. Nobody knows it.",
+      "heard": "says, say its name. Nobody knows it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 33.72,
+          "end": 34.2
+        },
+        {
+          "text": "rule",
+          "start": 34.2,
+          "end": 34.68
+        },
+        {
+          "text": "says:",
+          "start": 34.68,
+          "end": 34.98
+        },
+        {
+          "text": "say",
+          "start": 35.3,
+          "end": 35.46
+        },
+        {
+          "text": "its",
+          "start": 35.46,
+          "end": 35.58
+        },
+        {
+          "text": "name.",
+          "start": 35.58,
+          "end": 35.8
+        },
+        {
+          "text": "Nobody",
+          "start": 36.2,
+          "end": 36.4
+        },
+        {
+          "text": "knows",
+          "start": 36.4,
+          "end": 36.74
+        },
+        {
+          "text": "it.",
+          "start": 36.74,
+          "end": 36.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "rule",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "says:",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "say",
+          "start": 0.85,
+          "end": 1.01
+        },
+        {
+          "text": "its",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "name.",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "Nobody",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "knows",
+          "start": 1.95,
+          "end": 2.29
+        },
+        {
+          "text": "it.",
+          "start": 2.29,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s2-13",
+      "script": "I lifted the blanket. A drawing lay there.",
+      "heard": "I lifted the blanket, a drawing lay there.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 37.48,
+          "end": 37.54
+        },
+        {
+          "text": "lifted",
+          "start": 37.54,
+          "end": 37.74
+        },
+        {
+          "text": "the",
+          "start": 37.74,
+          "end": 37.98
+        },
+        {
+          "text": "blanket.",
+          "start": 37.98,
+          "end": 38.24
+        },
+        {
+          "text": "A",
+          "start": 38.72,
+          "end": 38.78
+        },
+        {
+          "text": "drawing",
+          "start": 38.78,
+          "end": 39.02
+        },
+        {
+          "text": "lay",
+          "start": 39.02,
+          "end": 39.32
+        },
+        {
+          "text": "there.",
+          "start": 39.32,
+          "end": 39.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "lifted",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "blanket.",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "drawing",
+          "start": 1.33,
+          "end": 1.57
+        },
+        {
+          "text": "lay",
+          "start": 1.57,
+          "end": 1.87
+        },
+        {
+          "text": "there.",
+          "start": 1.87,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s2-14",
+      "script": "It was Finn at eighteen, gray and smiling.",
+      "heard": "It was Finn at 18, gray and smiling. Trust",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "It",
+          "start": 40.42,
+          "end": 40.5
+        },
+        {
+          "text": "was",
+          "start": 40.5,
+          "end": 40.6
+        },
+        {
+          "text": "Finn",
+          "start": 40.6,
+          "end": 40.76
+        },
+        {
+          "text": "at",
+          "start": 40.76,
+          "end": 40.96
+        },
+        {
+          "text": "eighteen,",
+          "start": 40.96,
+          "end": 41.18
+        },
+        {
+          "text": "gray",
+          "start": 41.74,
+          "end": 41.76
+        },
+        {
+          "text": "and",
+          "start": 41.76,
+          "end": 42.0
+        },
+        {
+          "text": "smiling.",
+          "start": 42.0,
+          "end": 42.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "It",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "was",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "Finn",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "at",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "eighteen,",
+          "start": 0.51,
+          "end": 0.73
+        },
+        {
+          "text": "gray",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "text": "and",
+          "start": 1.31,
+          "end": 1.55
+        },
+        {
+          "text": "smiling.",
+          "start": 1.55,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s2-15",
+      "script": "Trust the drawing, or run?",
+      "heard": "the drawing or run. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Trust",
+          "start": 43.32,
+          "end": 43.58
+        },
+        {
+          "text": "the",
+          "start": 43.58,
+          "end": 43.78
+        },
+        {
+          "text": "drawing,",
+          "start": 43.78,
+          "end": 44.04
+        },
+        {
+          "text": "or",
+          "start": 44.04,
+          "end": 44.3
+        },
+        {
+          "text": "run?",
+          "start": 44.3,
+          "end": 44.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Trust",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "drawing,",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "or",
+          "start": 0.59,
+          "end": 0.85
+        },
+        {
+          "text": "run?",
+          "start": 0.85,
+          "end": 1.03
+        }
+      ]
+    },
+    {
+      "id": "s2-16",
+      "script": "The word was FINN.",
+      "heard": "word was Finn. Old",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 46.04,
+          "end": 46.52
+        },
+        {
+          "text": "word",
+          "start": 46.52,
+          "end": 46.68
+        },
+        {
+          "text": "was",
+          "start": 46.68,
+          "end": 46.86
+        },
+        {
+          "text": "FINN.",
+          "start": 46.86,
+          "end": 47.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "word",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "was",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "FINN.",
+          "start": 0.41,
+          "end": 0.61
+        }
+      ]
+    },
+    {
+      "id": "s2-17",
+      "script": "Old Finn smiled from the bed. 'Say it, Clara.'",
+      "heard": "Finn smiled from the bed. Say it Clara. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Old",
+          "start": 49.18,
+          "end": 49.56
+        },
+        {
+          "text": "Finn",
+          "start": 49.56,
+          "end": 49.82
+        },
+        {
+          "text": "smiled",
+          "start": 49.82,
+          "end": 50.1
+        },
+        {
+          "text": "from",
+          "start": 50.1,
+          "end": 50.48
+        },
+        {
+          "text": "the",
+          "start": 50.48,
+          "end": 50.6
+        },
+        {
+          "text": "bed.",
+          "start": 50.6,
+          "end": 50.78
+        },
+        {
+          "text": "'Say",
+          "start": 51.06,
+          "end": 51.24
+        },
+        {
+          "text": "it,",
+          "start": 51.24,
+          "end": 51.4
+        },
+        {
+          "text": "Clara.'",
+          "start": 51.4,
+          "end": 51.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Old",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "Finn",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "smiled",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "from",
+          "start": 0.65,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "bed.",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "'Say",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "it,",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "Clara.'",
+          "start": 1.95,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s2-18",
+      "script": "I whispered, 'Finn.' Something moved under us.",
+      "heard": "whispered, Finn, something moved under us. Old",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 52.34,
+          "end": 52.54
+        },
+        {
+          "text": "whispered,",
+          "start": 52.54,
+          "end": 52.74
+        },
+        {
+          "text": "'Finn.'",
+          "start": 53.18,
+          "end": 53.36
+        },
+        {
+          "text": "Something",
+          "start": 53.66,
+          "end": 53.98
+        },
+        {
+          "text": "moved",
+          "start": 53.98,
+          "end": 54.24
+        },
+        {
+          "text": "under",
+          "start": 54.24,
+          "end": 54.48
+        },
+        {
+          "text": "us.",
+          "start": 54.48,
+          "end": 54.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "whispered,",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "'Finn.'",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "text": "Something",
+          "start": 1.21,
+          "end": 1.53
+        },
+        {
+          "text": "moved",
+          "start": 1.53,
+          "end": 1.79
+        },
+        {
+          "text": "under",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "us.",
+          "start": 2.03,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s2-19",
+      "script": "Old Finn crawled out. He wore Finn's orange coat.",
+      "heard": "Finn crawled out. He wore Finn's orange coat.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Old",
+          "start": 55.34,
+          "end": 55.52
+        },
+        {
+          "text": "Finn",
+          "start": 55.52,
+          "end": 55.84
+        },
+        {
+          "text": "crawled",
+          "start": 55.84,
+          "end": 56.06
+        },
+        {
+          "text": "out.",
+          "start": 56.06,
+          "end": 56.44
+        },
+        {
+          "text": "He",
+          "start": 56.44,
+          "end": 56.8
+        },
+        {
+          "text": "wore",
+          "start": 56.8,
+          "end": 56.94
+        },
+        {
+          "text": "Finn's",
+          "start": 56.94,
+          "end": 57.32
+        },
+        {
+          "text": "orange",
+          "start": 57.32,
+          "end": 57.56
+        },
+        {
+          "text": "coat.",
+          "start": 57.56,
+          "end": 57.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Old",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "Finn",
+          "start": 0.07,
+          "end": 0.39
+        },
+        {
+          "text": "crawled",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "out.",
+          "start": 0.61,
+          "end": 0.99
+        },
+        {
+          "text": "He",
+          "start": 0.99,
+          "end": 1.35
+        },
+        {
+          "text": "wore",
+          "start": 1.35,
+          "end": 1.49
+        },
+        {
+          "text": "Finn's",
+          "start": 1.49,
+          "end": 1.87
+        },
+        {
+          "text": "orange",
+          "start": 1.87,
+          "end": 2.11
+        },
+        {
+          "text": "coat.",
+          "start": 2.11,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s2-20",
+      "script": "He smiled. 'You named me. Now I take my ten.'",
+      "heard": "He smiled. You named me. Now I take my ten. Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 58.48,
+          "end": 58.5
+        },
+        {
+          "text": "smiled.",
+          "start": 58.5,
+          "end": 58.74
+        },
+        {
+          "text": "'You",
+          "start": 59.08,
+          "end": 59.16
+        },
+        {
+          "text": "named",
+          "start": 59.16,
+          "end": 59.26
+        },
+        {
+          "text": "me.",
+          "start": 59.26,
+          "end": 59.56
+        },
+        {
+          "text": "Now",
+          "start": 59.9,
+          "end": 59.94
+        },
+        {
+          "text": "I",
+          "start": 59.94,
+          "end": 60.14
+        },
+        {
+          "text": "take",
+          "start": 60.14,
+          "end": 60.26
+        },
+        {
+          "text": "my",
+          "start": 60.26,
+          "end": 60.4
+        },
+        {
+          "text": "ten.'",
+          "start": 60.4,
+          "end": 60.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "smiled.",
+          "start": 0.05,
+          "end": 0.29
+        },
+        {
+          "text": "'You",
+          "start": 0.63,
+          "end": 0.71
+        },
+        {
+          "text": "named",
+          "start": 0.71,
+          "end": 0.81
+        },
+        {
+          "text": "me.",
+          "start": 0.81,
+          "end": 1.11
+        },
+        {
+          "text": "Now",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "I",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "take",
+          "start": 1.69,
+          "end": 1.81
+        },
+        {
+          "text": "my",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "ten.'",
+          "start": 1.95,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s2-21",
+      "script": "Comment WAKE if you want the rest.",
+      "heard": "wake if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.2,
+          "end": 61.62
+        },
+        {
+          "text": "WAKE",
+          "start": 61.62,
+          "end": 61.88
+        },
+        {
+          "text": "if",
+          "start": 61.88,
+          "end": 62.22
+        },
+        {
+          "text": "you",
+          "start": 62.22,
+          "end": 62.32
+        },
+        {
+          "text": "want",
+          "start": 62.32,
+          "end": 62.48
+        },
+        {
+          "text": "the",
+          "start": 62.48,
+          "end": 62.6
+        },
+        {
+          "text": "rest.",
+          "start": 62.6,
+          "end": 62.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "WAKE",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "if",
+          "start": 0.43,
+          "end": 0.77
+        },
+        {
+          "text": "you",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "want",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "rest.",
+          "start": 1.15,
+          "end": 1.33
+        }
+      ]
+    }
+  ]
+}

@@ -430,7 +430,7 @@ export type Story3DScene = SceneBase & {
   /** Big top-of-frame hook lockup shown for the whole scene (first 2 s hook). */
   hook?: {big: string; small?: string};
   /** End-of-part lockup: PART 1, made-up story, comment prompt. */
-  end?: {label?: string; note?: string; prompt?: string};
+  end?: {label?: string; note?: string; prompt?: string; repeat?: string};
   /** Small comic stickers drawn in screen space (speed lines, ZZZ, ???, clock, 1 HOUR LATER). */
   stickers?: StorySticker[];
 };

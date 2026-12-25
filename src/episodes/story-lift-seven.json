@@ -1,0 +1,2638 @@
+{
+  "slug": "story-lift-seven",
+  "title": "Lift",
+  "topic": "11:57 night lift / one ride costs ten years / Quinn in his orange coat",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-26",
+  "experiment": "Shock-statement rule with a clock (11:57) and loophole in line 1; loss named by 6 s (Quinn, seven) with a 10 YEARS counter; escalation every beat and a 'wait, what' line (the guest pays: the lift takes seven from Quinn); gut-punch twist (Quinn offers his seven years to let Cass go home, and the lift takes them); loop end lockup THE LIFT; vote HOME or PAPA; comment word RIDE; multi-voice cast.",
+  "trickShot": "",
+  "styleCheck": "Style check: shock-statement rule with a clock/number and a loophole on screen from 0.05 s; PART 1 sticker in shot 1; 21 shots; camera cut every 1.5 s; zero tight close-ups; night shade; Kokoro multi-voice cast + SFX, no music; loop end lockup repeats the opening noun; comment word RIDE.",
+  "ctaWord": "RIDE",
+  "commentWord": "RIDE",
+  "vote": "HOME or PAPA",
+  "warm": false,
+  "storyNumber": 5,
+  "rule": "In this town, the lift costs ten years. Unless you bring someone.",
+  "keyNoun": "lift",
+  "endRepeat": "THE LIFT",
+  "names": [
+    "Cass",
+    "Quinn",
+    "Hal",
+    "Papa"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#8FB4FF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "man": "bm_george"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-26T20:00:00-05:00",
+  "captionLine": "One lift ride costs ten years. Would you take your little brother? PART 1. Made-up story. Comment RIDE if you want the rest.",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#lifestory",
+    "#scarystories",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this town, the lift costs ten years. Unless you bring someone.",
+    "In this town, the night lift takes ten years off your life.",
+    "In this town, never take the night lift alone after eleven."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this town, the lift costs ten years. Unless you bring someone.",
+      "total": 8.6
+    },
+    {
+      "hook": "In this town, the night lift takes ten years off your life.",
+      "total": 7.4
+    },
+    {
+      "hook": "In this town, never take the night lift alone after eleven.",
+      "total": 6.8
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.6,
+  "shotSummary": "21 shots in the 11:57 night lift: Cass wants one minute with Papa, Mr. Hal in his white cap says ten years, Cass brings Quinn, seven, and the 'guest pays' rule means the lift takes seven years from Quinn, Papa asks who the boy is, Cass votes HOME or PAPA, and the twist is that Quinn in his orange coat offers his seven years and the lift opens on an empty coat.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this town, the lift costs ten years. Unless you bring someone.",
+      "keyWord": "ride",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "rule",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 4.4,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mover",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "orbit",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 3.0
+      },
+      "voiceStart": 0.05,
+      "wideSet": true,
+      "speaker": "narrator",
+      "hook": {
+        "big": "IN THIS TOWN...",
+        "small": "ONE LIFT RIDE COSTS TEN YEARS. UNLESS YOU BRING SOMEONE."
+      },
+      "props": {
+        "goldOpen": 0.0,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "10 YEARS",
+        "indicator2": "NIGHT LIFT"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "clock",
+          "text": "11:57",
+          "x": 800,
+          "y": 1205,
+          "size": 54,
+          "color": "#FFE14D"
+        },
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 478,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at elevatorHall.",
+      "voiceSpeed": 1.316
+    },
+    {
+      "id": "s5-02",
+      "voice": "My brother Quinn is seven.",
+      "keyWord": "seven",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "people",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "guard",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "walk": true,
+      "props": {
+        "goldOpen": 0.0,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "10",
+        "indicator2": "QUINN, 7"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "10 YEARS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at elevatorHall."
+    },
+    {
+      "id": "s5-03",
+      "voice": "Papa died in winter. I want one minute back.",
+      "keyWord": "Papa",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 0.0,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "11:57",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at elevatorHall."
+    },
+    {
+      "id": "s5-04",
+      "voice": "Mr. Hal runs the night lift at the town hall.",
+      "keyWord": "lift",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "people",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 0.15,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "NIGHT",
+        "indicator2": "LIFT"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at elevatorHall."
+    },
+    {
+      "id": "s5-05",
+      "voice": "He held up ten fingers. 'Ten years, Cass.'",
+      "keyWord": "Ten",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "goldOpen": 0.25,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "10 YEARS",
+        "indicator2": "FEE"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "TEN YEARS",
+          "x": 760,
+          "y": 420,
+          "rot": 6,
+          "size": 48,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at elevatorHall."
+    },
+    {
+      "id": "s5-06",
+      "voice": "I am fifteen. I have no ten years.",
+      "keyWord": "fifteen",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "low",
+      "move": "push",
+      "beat": "beat1",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 0.25,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "15",
+        "indicator2": "CASS"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at elevatorHall."
+    },
+    {
+      "id": "s5-07",
+      "voice": "Quinn pulled my sleeve. 'Take me with you!'",
+      "keyWord": "sleeve",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat1",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "touch": true,
+      "props": {
+        "goldOpen": 0.35,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7",
+        "indicator2": "TWO RIDERS"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at elevatorHall."
+    },
+    {
+      "id": "s5-08",
+      "voice": "Mr. Hal wore his white cap and grinned. 'Just one.'",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "ots",
+      "move": "push",
+      "beat": "beat2",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "goldOpen": 0.4,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7",
+        "indicator2": "ONE FEE"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at elevatorHall.",
+      "voiceSpeed": 1.333
+    },
+    {
+      "id": "s5-09",
+      "voice": "He pointed at Quinn. 'The guest pays.'",
+      "keyWord": "guest",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat2",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "goldOpen": 0.45,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7",
+        "indicator2": "GUEST PAYS"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "THE GUEST?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 50,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at elevatorHall."
+    },
+    {
+      "id": "s5-10",
+      "voice": "I laughed. 'He is seven. He has no ten years.'",
+      "keyWord": "seven",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat2",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "guard",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "props": {
+        "goldOpen": 0.45,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7",
+        "indicator2": "FEE DUE"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at elevatorHall."
+    },
+    {
+      "id": "s5-11",
+      "voice": "Mr. Hal shrugged. 'Then it takes seven.'",
+      "keyWord": "takes",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "beat3",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "goldOpen": 0.5,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7 YEARS",
+        "indicator2": "DUE"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.15
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "7 YEARS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at elevatorHall."
+    },
+    {
+      "id": "s5-12",
+      "voice": "'It is fine, Cass,' Quinn said. 'I want to go.'",
+      "keyWord": "fine",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "beat3",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "props": {
+        "goldOpen": 0.55,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "7",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at elevatorHall.",
+      "voiceSpeed": 1.243
+    },
+    {
+      "id": "s5-13",
+      "voice": "The gold doors swung open on our old kitchen.",
+      "keyWord": "kitchen",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "insert",
+      "move": "snap",
+      "beat": "beat3",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 1,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "PAPA",
+        "indicator2": "10 YEARS BACK"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "whoosh",
+          "volume": 0.18
+        },
+        {
+          "at": 0.5,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "shot": "insert shot at elevatorHall."
+    },
+    {
+      "id": "s5-14",
+      "voice": "Papa sat at the table in his blue coat.",
+      "keyWord": "blue",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "wide",
+      "move": "push",
+      "beat": "beat4",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "dad",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "guard",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "wideSet": true,
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 1,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "PAPA",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at elevatorHall."
+    },
+    {
+      "id": "s5-15",
+      "voice": "Ride back home, or stay here with Papa?",
+      "keyWord": "stay",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "ots",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "dad",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "speaker": "hero",
+      "props": {
+        "goldOpen": 1,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "HOME?",
+        "indicator2": "PAPA?"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HOME or PAPA?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at elevatorHall."
+    },
+    {
+      "id": "s5-16",
+      "voice": "Papa looked up. 'Cass? Who is the boy?'",
+      "keyWord": "boy",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "high",
+      "move": "pull",
+      "beat": "beat4",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "dad",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "man",
+      "props": {
+        "goldOpen": 1,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "WHO?",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "WHO'S THE BOY?!",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at elevatorHall.",
+      "voiceSpeed": 1.186
+    },
+    {
+      "id": "s5-17",
+      "voice": "I took Quinn by the hand. 'We are going home.'",
+      "keyWord": "home",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "orbit",
+      "beat": "beat4",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "touch": true,
+      "props": {
+        "goldOpen": 0.8,
+        "blackOpen": 0.0,
+        "redAlert": false,
+        "indicator": "HOME",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at elevatorHall."
+    },
+    {
+      "id": "s5-18",
+      "voice": "Mr. Hal blocked the doors. 'He pays now.'",
+      "keyWord": "pays",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "insert",
+      "move": "orbit",
+      "beat": "choice",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "guard",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "point"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "cliffhanger": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "props": {
+        "goldOpen": 0.45,
+        "blackOpen": 0.0,
+        "redAlert": true,
+        "indicator": "FEE DUE",
+        "indicator2": "QUINN, 7"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "shot": "insert shot at elevatorHall.",
+      "voiceSpeed": 1.227
+    },
+    {
+      "id": "s5-19",
+      "voice": "Quinn smiled in his orange coat. 'Take my seven.'",
+      "keyWord": "orange",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "low",
+      "move": "orbit",
+      "beat": "twist",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "guard",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "twist": true,
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "props": {
+        "goldOpen": 0.15,
+        "blackOpen": 0.0,
+        "redAlert": true,
+        "indicator": "7 YEARS",
+        "indicator2": "PAID"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.35
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TAKE SEVEN!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at elevatorHall.",
+      "voiceSpeed": 1.186
+    },
+    {
+      "id": "s5-20",
+      "voice": "Seven years gone. In my hand: his orange coat.",
+      "keyWord": "gone",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "two",
+      "move": "push",
+      "beat": "twist",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "seconds": 3.0,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "guard",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "shrug"
+        },
+        {
+          "look": "dad",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cliffhanger": true,
+      "twist": true,
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 0.1,
+        "blackOpen": 0.4,
+        "redAlert": true,
+        "indicator": "0",
+        "indicator2": "PAID IN FULL"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.42
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "boom",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "7 YEARS GONE!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at elevatorHall.",
+      "voiceSpeed": 1.235
+    },
+    {
+      "id": "s5-21",
+      "voice": "Comment RIDE if you want the rest.",
+      "keyWord": "RIDE",
+      "type": "story3d",
+      "set": "elevatorHall",
+      "framing": "wide",
+      "move": "orbit",
+      "beat": "end",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.64,
+          1.7,
+          5.54
+        ],
+        "to": [
+          -1.04,
+          1.6,
+          5.39
+        ],
+        "lookFrom": [
+          0,
+          1.5,
+          0.5
+        ],
+        "lookTo": [
+          0,
+          1.5,
+          0.5
+        ],
+        "fov": 52,
+        "at": 1.5
+      },
+      "seconds": 3.6,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "scared"
+        },
+        {
+          "look": "guard",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "dad",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "cam3": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.7,
+          5.7
+        ],
+        "to": [
+          0.1,
+          1.58,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.6000000000000001
+        ],
+        "fov": 48,
+        "at": 2.95
+      },
+      "wideSet": true,
+      "end": {
+        "label": "PART 1",
+        "note": "MADE-UP STORY",
+        "prompt": "Comment RIDE if you want the rest",
+        "repeat": "THE LIFT"
+      },
+      "speaker": "narrator",
+      "props": {
+        "goldOpen": 0.3,
+        "blackOpen": 0.3,
+        "redAlert": true,
+        "indicator": "7",
+        "indicator2": ""
+      },
+      "fx": {
+        "fog": 0.47,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "whoosh",
+          "volume": 0.14
+        }
+      ],
+      "shot": "Wide end lockup: loop card (THE LIFT), PART 1, MADE-UP STORY and the comment prompt over the whole set."
+    }
+  ]
+}

@@ -1,0 +1,1912 @@
+{
+  "slug": "story-one-minute",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this world, a photo buys one minute back, unless you share it. Bram died three years ago. Odell keeps the last photo studio open. She held out one ticket. One minute Ada. One photo brings back the lost for a minute. I saw my father Bram wearing blue. Then the bell rang. Little Gus ran in. Gus held a torn photo of his mother. He had no ticket. Odell shook her head. One ticket. One minute. Who gets it? Odell tapped the clock. Three minutes left. I looked at my ticket. Bram's name on it. Gus cried. I just want to see her smile. Odell smiled. The rule says share it. Bram for me. Or Gus for his mother. Odell held the curtain open. Choose Ada. I picked Gus up. We share the photo. We stood together. The flash went white. The photo came out. Bram stood beside her mother. Bram glowed blue. We waited for you. Comment smile if you want the rest.",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "script": "In this world, a photo buys one minute back. Unless you share it.",
+      "heard": "In this world, a photo buys one minute back, unless you share it. Bram",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "world,",
+          "start": 0.2,
+          "end": 0.42
+        },
+        {
+          "text": "a",
+          "start": 0.64,
+          "end": 0.7
+        },
+        {
+          "text": "photo",
+          "start": 0.7,
+          "end": 0.88
+        },
+        {
+          "text": "buys",
+          "start": 0.88,
+          "end": 1.1
+        },
+        {
+          "text": "one",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "text": "minute",
+          "start": 1.28,
+          "end": 1.44
+        },
+        {
+          "text": "back.",
+          "start": 1.44,
+          "end": 1.66
+        },
+        {
+          "text": "Unless",
+          "start": 1.94,
+          "end": 2.08
+        },
+        {
+          "text": "you",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "text": "share",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "text": "it.",
+          "start": 2.4,
+          "end": 2.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "world,",
+          "start": 0.15,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.59,
+          "end": 0.65
+        },
+        {
+          "text": "photo",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "buys",
+          "start": 0.83,
+          "end": 1.05
+        },
+        {
+          "text": "one",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "minute",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "back.",
+          "start": 1.39,
+          "end": 1.61
+        },
+        {
+          "text": "Unless",
+          "start": 1.89,
+          "end": 2.03
+        },
+        {
+          "text": "you",
+          "start": 2.03,
+          "end": 2.19
+        },
+        {
+          "text": "share",
+          "start": 2.19,
+          "end": 2.35
+        },
+        {
+          "text": "it.",
+          "start": 2.35,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s3-02",
+      "script": "Bram died three years ago.",
+      "heard": "died three years ago. Odell",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Bram",
+          "start": 4.1,
+          "end": 4.54
+        },
+        {
+          "text": "died",
+          "start": 4.54,
+          "end": 4.86
+        },
+        {
+          "text": "three",
+          "start": 4.86,
+          "end": 5.18
+        },
+        {
+          "text": "years",
+          "start": 5.18,
+          "end": 5.38
+        },
+        {
+          "text": "ago.",
+          "start": 5.38,
+          "end": 7.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "died",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "three",
+          "start": 0.41,
+          "end": 0.73
+        },
+        {
+          "text": "years",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "ago.",
+          "start": 0.93,
+          "end": 2.83
+        }
+      ]
+    },
+    {
+      "id": "s3-03",
+      "script": "Odell keeps the last photo studio open.",
+      "heard": "keeps the last photo studio open. She",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Odell",
+          "start": 7.28,
+          "end": 7.72
+        },
+        {
+          "text": "keeps",
+          "start": 7.72,
+          "end": 7.92
+        },
+        {
+          "text": "the",
+          "start": 7.92,
+          "end": 8.16
+        },
+        {
+          "text": "last",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "text": "photo",
+          "start": 8.32,
+          "end": 8.64
+        },
+        {
+          "text": "studio",
+          "start": 8.64,
+          "end": 8.98
+        },
+        {
+          "text": "open.",
+          "start": 8.98,
+          "end": 9.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "keeps",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "the",
+          "start": 0.47,
+          "end": 0.71
+        },
+        {
+          "text": "last",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "photo",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "studio",
+          "start": 1.19,
+          "end": 1.53
+        },
+        {
+          "text": "open.",
+          "start": 1.53,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s3-04",
+      "script": "She held out one ticket. 'One minute, Ada.'",
+      "heard": "held out one ticket. One minute Ada.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 10.24,
+          "end": 10.56
+        },
+        {
+          "text": "held",
+          "start": 10.56,
+          "end": 10.76
+        },
+        {
+          "text": "out",
+          "start": 10.76,
+          "end": 10.94
+        },
+        {
+          "text": "one",
+          "start": 10.94,
+          "end": 11.14
+        },
+        {
+          "text": "ticket.",
+          "start": 11.14,
+          "end": 11.4
+        },
+        {
+          "text": "'One",
+          "start": 11.76,
+          "end": 11.92
+        },
+        {
+          "text": "minute,",
+          "start": 11.92,
+          "end": 12.16
+        },
+        {
+          "text": "Ada.'",
+          "start": 12.16,
+          "end": 12.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "out",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "ticket.",
+          "start": 0.69,
+          "end": 0.95
+        },
+        {
+          "text": "'One",
+          "start": 1.31,
+          "end": 1.47
+        },
+        {
+          "text": "minute,",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "Ada.'",
+          "start": 1.71,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s3-05",
+      "script": "One photo brings back the lost for a minute.",
+      "heard": "One photo brings back the lost for a minute.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 13.4,
+          "end": 13.56
+        },
+        {
+          "text": "photo",
+          "start": 13.56,
+          "end": 13.84
+        },
+        {
+          "text": "brings",
+          "start": 13.84,
+          "end": 14.18
+        },
+        {
+          "text": "back",
+          "start": 14.18,
+          "end": 14.48
+        },
+        {
+          "text": "the",
+          "start": 14.48,
+          "end": 14.68
+        },
+        {
+          "text": "lost",
+          "start": 14.68,
+          "end": 14.86
+        },
+        {
+          "text": "for",
+          "start": 14.86,
+          "end": 15.12
+        },
+        {
+          "text": "a",
+          "start": 15.12,
+          "end": 15.12
+        },
+        {
+          "text": "minute.",
+          "start": 15.12,
+          "end": 15.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "photo",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "brings",
+          "start": 0.39,
+          "end": 0.73
+        },
+        {
+          "text": "back",
+          "start": 0.73,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "lost",
+          "start": 1.23,
+          "end": 1.41
+        },
+        {
+          "text": "for",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "a",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "minute.",
+          "start": 1.67,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s3-06",
+      "script": "I saw my father Bram, wearing blue.",
+      "heard": "I saw my father Bram wearing blue.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 16.44,
+          "end": 16.52
+        },
+        {
+          "text": "saw",
+          "start": 16.52,
+          "end": 16.66
+        },
+        {
+          "text": "my",
+          "start": 16.66,
+          "end": 16.8
+        },
+        {
+          "text": "father",
+          "start": 16.8,
+          "end": 17.12
+        },
+        {
+          "text": "Bram,",
+          "start": 17.12,
+          "end": 17.28
+        },
+        {
+          "text": "wearing",
+          "start": 17.28,
+          "end": 17.92
+        },
+        {
+          "text": "blue.",
+          "start": 17.92,
+          "end": 18.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "saw",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.35
+        },
+        {
+          "text": "father",
+          "start": 0.35,
+          "end": 0.67
+        },
+        {
+          "text": "Bram,",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "wearing",
+          "start": 0.83,
+          "end": 1.47
+        },
+        {
+          "text": "blue.",
+          "start": 1.47,
+          "end": 1.71
+        }
+      ]
+    },
+    {
+      "id": "s3-07",
+      "script": "Then the bell rang. Little Gus ran in.",
+      "heard": "Then the bell rang. Little Gus ran in. Gus",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Then",
+          "start": 19.48,
+          "end": 19.54
+        },
+        {
+          "text": "the",
+          "start": 19.54,
+          "end": 19.66
+        },
+        {
+          "text": "bell",
+          "start": 19.66,
+          "end": 19.8
+        },
+        {
+          "text": "rang.",
+          "start": 19.8,
+          "end": 20.06
+        },
+        {
+          "text": "Little",
+          "start": 20.5,
+          "end": 20.58
+        },
+        {
+          "text": "Gus",
+          "start": 20.58,
+          "end": 20.78
+        },
+        {
+          "text": "ran",
+          "start": 20.78,
+          "end": 21.04
+        },
+        {
+          "text": "in.",
+          "start": 21.04,
+          "end": 21.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Then",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "the",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "bell",
+          "start": 0.21,
+          "end": 0.35
+        },
+        {
+          "text": "rang.",
+          "start": 0.35,
+          "end": 0.61
+        },
+        {
+          "text": "Little",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "Gus",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "ran",
+          "start": 1.33,
+          "end": 1.59
+        },
+        {
+          "text": "in.",
+          "start": 1.59,
+          "end": 1.81
+        }
+      ]
+    },
+    {
+      "id": "s3-08",
+      "script": "Gus held a torn photo of his mother.",
+      "heard": "held a torn photo of his mother. He",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Gus",
+          "start": 22.22,
+          "end": 22.56
+        },
+        {
+          "text": "held",
+          "start": 22.56,
+          "end": 22.84
+        },
+        {
+          "text": "a",
+          "start": 22.84,
+          "end": 22.96
+        },
+        {
+          "text": "torn",
+          "start": 22.96,
+          "end": 23.2
+        },
+        {
+          "text": "photo",
+          "start": 23.2,
+          "end": 23.52
+        },
+        {
+          "text": "of",
+          "start": 23.52,
+          "end": 23.8
+        },
+        {
+          "text": "his",
+          "start": 23.8,
+          "end": 23.9
+        },
+        {
+          "text": "mother.",
+          "start": 23.9,
+          "end": 24.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Gus",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "a",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "torn",
+          "start": 0.51,
+          "end": 0.75
+        },
+        {
+          "text": "photo",
+          "start": 0.75,
+          "end": 1.07
+        },
+        {
+          "text": "of",
+          "start": 1.07,
+          "end": 1.35
+        },
+        {
+          "text": "his",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "mother.",
+          "start": 1.45,
+          "end": 1.67
+        }
+      ]
+    },
+    {
+      "id": "s3-09",
+      "script": "He had no ticket. Odell shook her head.",
+      "heard": "had no ticket. Odell shook her head. One",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 25.14,
+          "end": 25.5
+        },
+        {
+          "text": "had",
+          "start": 25.5,
+          "end": 25.64
+        },
+        {
+          "text": "no",
+          "start": 25.64,
+          "end": 25.82
+        },
+        {
+          "text": "ticket.",
+          "start": 25.82,
+          "end": 26.1
+        },
+        {
+          "text": "Odell",
+          "start": 26.56,
+          "end": 26.82
+        },
+        {
+          "text": "shook",
+          "start": 26.82,
+          "end": 26.98
+        },
+        {
+          "text": "her",
+          "start": 26.98,
+          "end": 27.14
+        },
+        {
+          "text": "head.",
+          "start": 27.14,
+          "end": 27.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "had",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "no",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "ticket.",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "Odell",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "shook",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "her",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "head.",
+          "start": 1.69,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s3-10",
+      "script": "One ticket. One minute. Who gets it?",
+      "heard": "ticket. One minute. Who gets it? Odell",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 28.08,
+          "end": 28.56
+        },
+        {
+          "text": "ticket.",
+          "start": 28.56,
+          "end": 28.86
+        },
+        {
+          "text": "One",
+          "start": 29.38,
+          "end": 29.42
+        },
+        {
+          "text": "minute.",
+          "start": 29.42,
+          "end": 29.7
+        },
+        {
+          "text": "Who",
+          "start": 30.1,
+          "end": 30.14
+        },
+        {
+          "text": "gets",
+          "start": 30.14,
+          "end": 30.32
+        },
+        {
+          "text": "it?",
+          "start": 30.32,
+          "end": 30.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "ticket.",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "One",
+          "start": 0.93,
+          "end": 0.99
+        },
+        {
+          "text": "minute.",
+          "start": 0.97,
+          "end": 1.25
+        },
+        {
+          "text": "Who",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "gets",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "it?",
+          "start": 1.87,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s3-11",
+      "script": "Odell tapped the clock. 'Three minutes left.'",
+      "heard": "tapped the clock. Three minutes left. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Odell",
+          "start": 31.3,
+          "end": 31.72
+        },
+        {
+          "text": "tapped",
+          "start": 31.72,
+          "end": 31.88
+        },
+        {
+          "text": "the",
+          "start": 31.88,
+          "end": 32.14
+        },
+        {
+          "text": "clock.",
+          "start": 32.14,
+          "end": 32.36
+        },
+        {
+          "text": "'Three",
+          "start": 32.64,
+          "end": 32.88
+        },
+        {
+          "text": "minutes",
+          "start": 32.88,
+          "end": 33.1
+        },
+        {
+          "text": "left.'",
+          "start": 33.1,
+          "end": 33.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "tapped",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "clock.",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "'Three",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "minutes",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "left.'",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s3-12",
+      "script": "I looked at my ticket. Bram's name on it.",
+      "heard": "looked at my ticket. Bram's name on it. Gus",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 34.08,
+          "end": 34.54
+        },
+        {
+          "text": "looked",
+          "start": 34.54,
+          "end": 34.7
+        },
+        {
+          "text": "at",
+          "start": 34.7,
+          "end": 34.86
+        },
+        {
+          "text": "my",
+          "start": 34.86,
+          "end": 34.96
+        },
+        {
+          "text": "ticket.",
+          "start": 34.96,
+          "end": 35.22
+        },
+        {
+          "text": "Bram's",
+          "start": 35.66,
+          "end": 36.0
+        },
+        {
+          "text": "name",
+          "start": 36.0,
+          "end": 36.12
+        },
+        {
+          "text": "on",
+          "start": 36.12,
+          "end": 36.32
+        },
+        {
+          "text": "it.",
+          "start": 36.32,
+          "end": 36.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "at",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "my",
+          "start": 0.41,
+          "end": 0.51
+        },
+        {
+          "text": "ticket.",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "Bram's",
+          "start": 1.21,
+          "end": 1.55
+        },
+        {
+          "text": "name",
+          "start": 1.55,
+          "end": 1.67
+        },
+        {
+          "text": "on",
+          "start": 1.67,
+          "end": 1.87
+        },
+        {
+          "text": "it.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s3-13",
+      "script": "Gus cried. 'I just want to see her smile.'",
+      "heard": "cried. I just want to see her smile. Odell",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Gus",
+          "start": 37.28,
+          "end": 37.6
+        },
+        {
+          "text": "cried.",
+          "start": 37.6,
+          "end": 37.84
+        },
+        {
+          "text": "'I",
+          "start": 38.22,
+          "end": 38.32
+        },
+        {
+          "text": "just",
+          "start": 38.32,
+          "end": 38.56
+        },
+        {
+          "text": "want",
+          "start": 38.56,
+          "end": 38.82
+        },
+        {
+          "text": "to",
+          "start": 38.82,
+          "end": 38.96
+        },
+        {
+          "text": "see",
+          "start": 38.96,
+          "end": 39.12
+        },
+        {
+          "text": "her",
+          "start": 39.12,
+          "end": 39.22
+        },
+        {
+          "text": "smile.'",
+          "start": 39.22,
+          "end": 39.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Gus",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "cried.",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "'I",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "just",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "want",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "to",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "see",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "her",
+          "start": 1.67,
+          "end": 1.77
+        },
+        {
+          "text": "smile.'",
+          "start": 1.77,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s3-14",
+      "script": "Odell smiled. 'The rule says share it.'",
+      "heard": "smiled. The rule says share it. Bram",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Odell",
+          "start": 40.32,
+          "end": 40.72
+        },
+        {
+          "text": "smiled.",
+          "start": 40.72,
+          "end": 40.94
+        },
+        {
+          "text": "'The",
+          "start": 41.42,
+          "end": 41.48
+        },
+        {
+          "text": "rule",
+          "start": 41.48,
+          "end": 41.66
+        },
+        {
+          "text": "says",
+          "start": 41.66,
+          "end": 42.0
+        },
+        {
+          "text": "share",
+          "start": 42.0,
+          "end": 42.28
+        },
+        {
+          "text": "it.'",
+          "start": 42.28,
+          "end": 42.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "smiled.",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "'The",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "rule",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "says",
+          "start": 1.21,
+          "end": 1.55
+        },
+        {
+          "text": "share",
+          "start": 1.55,
+          "end": 1.83
+        },
+        {
+          "text": "it.'",
+          "start": 1.83,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s3-15",
+      "script": "Bram for me, or Gus for his mother?",
+      "heard": "for me. Or Gus for his mother. Odell",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Bram",
+          "start": 43.22,
+          "end": 43.58
+        },
+        {
+          "text": "for",
+          "start": 43.58,
+          "end": 43.82
+        },
+        {
+          "text": "me,",
+          "start": 43.82,
+          "end": 43.98
+        },
+        {
+          "text": "or",
+          "start": 44.36,
+          "end": 44.42
+        },
+        {
+          "text": "Gus",
+          "start": 44.42,
+          "end": 44.6
+        },
+        {
+          "text": "for",
+          "start": 44.6,
+          "end": 44.84
+        },
+        {
+          "text": "his",
+          "start": 44.84,
+          "end": 44.98
+        },
+        {
+          "text": "mother?",
+          "start": 44.98,
+          "end": 45.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "for",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "me,",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 0.97
+        },
+        {
+          "text": "Gus",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "for",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "his",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "mother?",
+          "start": 1.53,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s3-16",
+      "script": "Odell held the curtain open. 'Choose, Ada.'",
+      "heard": "held the curtain open. Choose Ada.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Odell",
+          "start": 46.32,
+          "end": 46.74
+        },
+        {
+          "text": "held",
+          "start": 46.74,
+          "end": 46.96
+        },
+        {
+          "text": "the",
+          "start": 46.96,
+          "end": 47.12
+        },
+        {
+          "text": "curtain",
+          "start": 47.12,
+          "end": 47.32
+        },
+        {
+          "text": "open.",
+          "start": 47.32,
+          "end": 47.66
+        },
+        {
+          "text": "'Choose,",
+          "start": 48.0,
+          "end": 48.32
+        },
+        {
+          "text": "Ada.'",
+          "start": 48.32,
+          "end": 48.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "held",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "curtain",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "open.",
+          "start": 0.87,
+          "end": 1.21
+        },
+        {
+          "text": "'Choose,",
+          "start": 1.55,
+          "end": 1.87
+        },
+        {
+          "text": "Ada.'",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s3-17",
+      "script": "I picked Gus up. 'We share the photo.'",
+      "heard": "I picked Gus up. We share the photo. We",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 49.46,
+          "end": 49.54
+        },
+        {
+          "text": "picked",
+          "start": 49.54,
+          "end": 49.74
+        },
+        {
+          "text": "Gus",
+          "start": 49.74,
+          "end": 49.98
+        },
+        {
+          "text": "up.",
+          "start": 49.98,
+          "end": 50.22
+        },
+        {
+          "text": "'We",
+          "start": 50.5,
+          "end": 50.56
+        },
+        {
+          "text": "share",
+          "start": 50.56,
+          "end": 50.72
+        },
+        {
+          "text": "the",
+          "start": 50.72,
+          "end": 50.88
+        },
+        {
+          "text": "photo.'",
+          "start": 50.88,
+          "end": 51.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "picked",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Gus",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "up.",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "'We",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "share",
+          "start": 1.11,
+          "end": 1.27
+        },
+        {
+          "text": "the",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "photo.'",
+          "start": 1.43,
+          "end": 1.63
+        }
+      ]
+    },
+    {
+      "id": "s3-18",
+      "script": "We stood together. The flash went white.",
+      "heard": "stood together. The flash went white. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "We",
+          "start": 52.04,
+          "end": 52.52
+        },
+        {
+          "text": "stood",
+          "start": 52.52,
+          "end": 52.7
+        },
+        {
+          "text": "together.",
+          "start": 52.7,
+          "end": 53.02
+        },
+        {
+          "text": "The",
+          "start": 53.46,
+          "end": 53.52
+        },
+        {
+          "text": "flash",
+          "start": 53.52,
+          "end": 53.74
+        },
+        {
+          "text": "went",
+          "start": 53.74,
+          "end": 53.98
+        },
+        {
+          "text": "white.",
+          "start": 53.98,
+          "end": 54.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "We",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "stood",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "together.",
+          "start": 0.25,
+          "end": 0.57
+        },
+        {
+          "text": "The",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "flash",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "went",
+          "start": 1.29,
+          "end": 1.53
+        },
+        {
+          "text": "white.",
+          "start": 1.53,
+          "end": 1.73
+        }
+      ]
+    },
+    {
+      "id": "s3-19",
+      "script": "The photo came out. Bram stood beside her mother.",
+      "heard": "photo came out. Bram stood beside her mother.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 54.94,
+          "end": 55.5
+        },
+        {
+          "text": "photo",
+          "start": 55.5,
+          "end": 55.76
+        },
+        {
+          "text": "came",
+          "start": 55.76,
+          "end": 56.1
+        },
+        {
+          "text": "out.",
+          "start": 56.1,
+          "end": 56.36
+        },
+        {
+          "text": "Bram",
+          "start": 56.76,
+          "end": 56.78
+        },
+        {
+          "text": "stood",
+          "start": 56.78,
+          "end": 57.08
+        },
+        {
+          "text": "beside",
+          "start": 57.08,
+          "end": 57.32
+        },
+        {
+          "text": "her",
+          "start": 57.32,
+          "end": 57.58
+        },
+        {
+          "text": "mother.",
+          "start": 57.58,
+          "end": 57.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "photo",
+          "start": 0.05,
+          "end": 0.31
+        },
+        {
+          "text": "came",
+          "start": 0.31,
+          "end": 0.65
+        },
+        {
+          "text": "out.",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "Bram",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "stood",
+          "start": 1.33,
+          "end": 1.63
+        },
+        {
+          "text": "beside",
+          "start": 1.63,
+          "end": 1.87
+        },
+        {
+          "text": "her",
+          "start": 1.87,
+          "end": 2.13
+        },
+        {
+          "text": "mother.",
+          "start": 2.13,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s3-20",
+      "script": "Bram glowed blue. 'We waited for you.'",
+      "heard": "Bram glowed blue. We waited for you. Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Bram",
+          "start": 58.38,
+          "end": 58.56
+        },
+        {
+          "text": "glowed",
+          "start": 58.56,
+          "end": 58.94
+        },
+        {
+          "text": "blue.",
+          "start": 58.94,
+          "end": 59.18
+        },
+        {
+          "text": "'We",
+          "start": 59.5,
+          "end": 59.62
+        },
+        {
+          "text": "waited",
+          "start": 59.62,
+          "end": 59.86
+        },
+        {
+          "text": "for",
+          "start": 59.86,
+          "end": 60.2
+        },
+        {
+          "text": "you.'",
+          "start": 60.2,
+          "end": 60.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "glowed",
+          "start": 0.11,
+          "end": 0.49
+        },
+        {
+          "text": "blue.",
+          "start": 0.49,
+          "end": 0.73
+        },
+        {
+          "text": "'We",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "waited",
+          "start": 1.17,
+          "end": 1.41
+        },
+        {
+          "text": "for",
+          "start": 1.41,
+          "end": 1.75
+        },
+        {
+          "text": "you.'",
+          "start": 1.75,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s3-21",
+      "script": "Comment SMILE if you want the rest.",
+      "heard": "smile if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.16,
+          "end": 61.58
+        },
+        {
+          "text": "SMILE",
+          "start": 61.58,
+          "end": 61.9
+        },
+        {
+          "text": "if",
+          "start": 61.9,
+          "end": 62.24
+        },
+        {
+          "text": "you",
+          "start": 62.24,
+          "end": 62.36
+        },
+        {
+          "text": "want",
+          "start": 62.36,
+          "end": 62.52
+        },
+        {
+          "text": "the",
+          "start": 62.52,
+          "end": 62.62
+        },
+        {
+          "text": "rest.",
+          "start": 62.62,
+          "end": 62.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "SMILE",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "if",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "text": "want",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "the",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "text": "rest.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ]
+    }
+  ]
+}

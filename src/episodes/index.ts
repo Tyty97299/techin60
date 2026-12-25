@@ -175,6 +175,16 @@ import storyLibraryAloudV7Audio from './generated/story-library-aloud.audio.json
 import storyLibraryAloudV7 from './story-library-aloud.json';
 import storyDoorFourV7Audio from './generated/story-door-four.audio.json';
 import storyDoorFourV7 from './story-door-four.json';
+import storyParcelTenV8Audio from './generated/story-parcel-ten.audio.json';
+import storyParcelTenV8 from './story-parcel-ten.json';
+import storyBedNameV8Audio from './generated/story-bed-name.audio.json';
+import storyBedNameV8 from './story-bed-name.json';
+import storyOneMinuteV8Audio from './generated/story-one-minute.audio.json';
+import storyOneMinuteV8 from './story-one-minute.json';
+import storyRedDoorV8Audio from './generated/story-red-door.audio.json';
+import storyRedDoorV8 from './story-red-door.json';
+import storyLiftSevenV8Audio from './generated/story-lift-seven.audio.json';
+import storyLiftSevenV8 from './story-lift-seven.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -276,6 +286,11 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-diner-jar': entry(storyDinerJarV7, storyDinerJarV7Audio),
   'story-library-aloud': entry(storyLibraryAloudV7, storyLibraryAloudV7Audio),
   'story-door-four': entry(storyDoorFourV7, storyDoorFourV7Audio),
+  'story-parcel-ten': entry(storyParcelTenV8, storyParcelTenV8Audio),
+  'story-bed-name': entry(storyBedNameV8, storyBedNameV8Audio),
+  'story-one-minute': entry(storyOneMinuteV8, storyOneMinuteV8Audio),
+  'story-red-door': entry(storyRedDoorV8, storyRedDoorV8Audio),
+  'story-lift-seven': entry(storyLiftSevenV8, storyLiftSevenV8Audio),
   // "In this town..." storytime niche — batch-2026-12-23-v2 (5 fresh stories from docs/stories-2026-12-23.md)
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),

@@ -1,0 +1,1184 @@
+{
+  "slug": "story-one-minute",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma",
+    "man": "bm_george"
+  },
+  "scenes": {
+    "s3-01": {
+      "audio": "audio/story-one-minute/s3-01.mp3",
+      "voice": "In this world, a photo buys one minute back. Unless you share it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "world,",
+          "start": 0.15,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.59,
+          "end": 0.65
+        },
+        {
+          "text": "photo",
+          "start": 0.65,
+          "end": 0.83
+        },
+        {
+          "text": "buys",
+          "start": 0.83,
+          "end": 1.05
+        },
+        {
+          "text": "one",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "minute",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "back.",
+          "start": 1.39,
+          "end": 1.61
+        },
+        {
+          "text": "Unless",
+          "start": 1.89,
+          "end": 2.03
+        },
+        {
+          "text": "you",
+          "start": 2.03,
+          "end": 2.19
+        },
+        {
+          "text": "share",
+          "start": 2.19,
+          "end": 2.35
+        },
+        {
+          "text": "it.",
+          "start": 2.35,
+          "end": 2.51
+        }
+      ],
+      "heard": "In this world, a photo buys one minute back, unless you share it. Bram",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-02": {
+      "audio": "audio/story-one-minute/s3-02.mp3",
+      "voice": "Bram died three years ago.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "died",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "three",
+          "start": 0.41,
+          "end": 0.73
+        },
+        {
+          "text": "years",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "ago.",
+          "start": 0.93,
+          "end": 2.83
+        }
+      ],
+      "heard": "died three years ago. Odell",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-03": {
+      "audio": "audio/story-one-minute/s3-03.mp3",
+      "voice": "Odell keeps the last photo studio open.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "keeps",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "the",
+          "start": 0.47,
+          "end": 0.71
+        },
+        {
+          "text": "last",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "photo",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "studio",
+          "start": 1.19,
+          "end": 1.53
+        },
+        {
+          "text": "open.",
+          "start": 1.53,
+          "end": 1.97
+        }
+      ],
+      "heard": "keeps the last photo studio open. She",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-04": {
+      "audio": "audio/story-one-minute/s3-04.mp3",
+      "voice": "She held out one ticket. 'One minute, Ada.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "out",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "ticket.",
+          "start": 0.69,
+          "end": 0.95
+        },
+        {
+          "text": "'One",
+          "start": 1.31,
+          "end": 1.47
+        },
+        {
+          "text": "minute,",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "Ada.'",
+          "start": 1.71,
+          "end": 1.97
+        }
+      ],
+      "heard": "held out one ticket. One minute Ada.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-05": {
+      "audio": "audio/story-one-minute/s3-05.mp3",
+      "voice": "One photo brings back the lost for a minute.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "photo",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "brings",
+          "start": 0.39,
+          "end": 0.73
+        },
+        {
+          "text": "back",
+          "start": 0.73,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "lost",
+          "start": 1.23,
+          "end": 1.41
+        },
+        {
+          "text": "for",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "a",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "minute.",
+          "start": 1.67,
+          "end": 1.87
+        }
+      ],
+      "heard": "One photo brings back the lost for a minute.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-06": {
+      "audio": "audio/story-one-minute/s3-06.mp3",
+      "voice": "I saw my father Bram, wearing blue.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "saw",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.35
+        },
+        {
+          "text": "father",
+          "start": 0.35,
+          "end": 0.67
+        },
+        {
+          "text": "Bram,",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "wearing",
+          "start": 0.83,
+          "end": 1.47
+        },
+        {
+          "text": "blue.",
+          "start": 1.47,
+          "end": 1.71
+        }
+      ],
+      "heard": "I saw my father Bram wearing blue.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-07": {
+      "audio": "audio/story-one-minute/s3-07.mp3",
+      "voice": "Then the bell rang. Little Gus ran in.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "the",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "bell",
+          "start": 0.21,
+          "end": 0.35
+        },
+        {
+          "text": "rang.",
+          "start": 0.35,
+          "end": 0.61
+        },
+        {
+          "text": "Little",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "Gus",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "ran",
+          "start": 1.33,
+          "end": 1.59
+        },
+        {
+          "text": "in.",
+          "start": 1.59,
+          "end": 1.81
+        }
+      ],
+      "heard": "Then the bell rang. Little Gus ran in. Gus",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-08": {
+      "audio": "audio/story-one-minute/s3-08.mp3",
+      "voice": "Gus held a torn photo of his mother.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gus",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "a",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "torn",
+          "start": 0.51,
+          "end": 0.75
+        },
+        {
+          "text": "photo",
+          "start": 0.75,
+          "end": 1.07
+        },
+        {
+          "text": "of",
+          "start": 1.07,
+          "end": 1.35
+        },
+        {
+          "text": "his",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "mother.",
+          "start": 1.45,
+          "end": 1.67
+        }
+      ],
+      "heard": "held a torn photo of his mother. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-09": {
+      "audio": "audio/story-one-minute/s3-09.mp3",
+      "voice": "He had no ticket. Odell shook her head.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "had",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "no",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "ticket.",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "Odell",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "shook",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "her",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "head.",
+          "start": 1.69,
+          "end": 1.87
+        }
+      ],
+      "heard": "had no ticket. Odell shook her head. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-10": {
+      "audio": "audio/story-one-minute/s3-10.mp3",
+      "voice": "One ticket. One minute. Who gets it?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "ticket.",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "One",
+          "start": 0.93,
+          "end": 0.99
+        },
+        {
+          "text": "minute.",
+          "start": 0.97,
+          "end": 1.25
+        },
+        {
+          "text": "Who",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "gets",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "it?",
+          "start": 1.87,
+          "end": 2.13
+        }
+      ],
+      "heard": "ticket. One minute. Who gets it? Odell",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-11": {
+      "audio": "audio/story-one-minute/s3-11.mp3",
+      "voice": "Odell tapped the clock. 'Three minutes left.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "tapped",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "clock.",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "'Three",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "minutes",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "left.'",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ],
+      "heard": "tapped the clock. Three minutes left. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-12": {
+      "audio": "audio/story-one-minute/s3-12.mp3",
+      "voice": "I looked at my ticket. Bram's name on it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "at",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "my",
+          "start": 0.41,
+          "end": 0.51
+        },
+        {
+          "text": "ticket.",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "Bram's",
+          "start": 1.21,
+          "end": 1.55
+        },
+        {
+          "text": "name",
+          "start": 1.55,
+          "end": 1.67
+        },
+        {
+          "text": "on",
+          "start": 1.67,
+          "end": 1.87
+        },
+        {
+          "text": "it.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ],
+      "heard": "looked at my ticket. Bram's name on it. Gus",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-13": {
+      "audio": "audio/story-one-minute/s3-13.mp3",
+      "voice": "Gus cried. 'I just want to see her smile.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gus",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "cried.",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "'I",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "just",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "want",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "to",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "see",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "her",
+          "start": 1.67,
+          "end": 1.77
+        },
+        {
+          "text": "smile.'",
+          "start": 1.77,
+          "end": 2.05
+        }
+      ],
+      "heard": "cried. I just want to see her smile. Odell",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-14": {
+      "audio": "audio/story-one-minute/s3-14.mp3",
+      "voice": "Odell smiled. 'The rule says share it.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "smiled.",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "'The",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "rule",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "says",
+          "start": 1.21,
+          "end": 1.55
+        },
+        {
+          "text": "share",
+          "start": 1.55,
+          "end": 1.83
+        },
+        {
+          "text": "it.'",
+          "start": 1.83,
+          "end": 2.09
+        }
+      ],
+      "heard": "smiled. The rule says share it. Bram",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-15": {
+      "audio": "audio/story-one-minute/s3-15.mp3",
+      "voice": "Bram for me, or Gus for his mother?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "for",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "me,",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 0.97
+        },
+        {
+          "text": "Gus",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "for",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "his",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "mother?",
+          "start": 1.53,
+          "end": 1.77
+        }
+      ],
+      "heard": "for me. Or Gus for his mother. Odell",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-16": {
+      "audio": "audio/story-one-minute/s3-16.mp3",
+      "voice": "Odell held the curtain open. 'Choose, Ada.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Odell",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "held",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "the",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "curtain",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "open.",
+          "start": 0.87,
+          "end": 1.21
+        },
+        {
+          "text": "'Choose,",
+          "start": 1.55,
+          "end": 1.87
+        },
+        {
+          "text": "Ada.'",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ],
+      "heard": "held the curtain open. Choose Ada.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-17": {
+      "audio": "audio/story-one-minute/s3-17.mp3",
+      "voice": "I picked Gus up. 'We share the photo.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "picked",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Gus",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "up.",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "'We",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "share",
+          "start": 1.11,
+          "end": 1.27
+        },
+        {
+          "text": "the",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "photo.'",
+          "start": 1.43,
+          "end": 1.63
+        }
+      ],
+      "heard": "I picked Gus up. We share the photo. We",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-18": {
+      "audio": "audio/story-one-minute/s3-18.mp3",
+      "voice": "We stood together. The flash went white.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "We",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "stood",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "together.",
+          "start": 0.25,
+          "end": 0.57
+        },
+        {
+          "text": "The",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "flash",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "went",
+          "start": 1.29,
+          "end": 1.53
+        },
+        {
+          "text": "white.",
+          "start": 1.53,
+          "end": 1.73
+        }
+      ],
+      "heard": "stood together. The flash went white. The",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-19": {
+      "audio": "audio/story-one-minute/s3-19.mp3",
+      "voice": "The photo came out. Bram stood beside her mother.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "photo",
+          "start": 0.05,
+          "end": 0.31
+        },
+        {
+          "text": "came",
+          "start": 0.31,
+          "end": 0.65
+        },
+        {
+          "text": "out.",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "Bram",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "stood",
+          "start": 1.33,
+          "end": 1.63
+        },
+        {
+          "text": "beside",
+          "start": 1.63,
+          "end": 1.87
+        },
+        {
+          "text": "her",
+          "start": 1.87,
+          "end": 2.13
+        },
+        {
+          "text": "mother.",
+          "start": 2.13,
+          "end": 2.33
+        }
+      ],
+      "heard": "photo came out. Bram stood beside her mother.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-20": {
+      "audio": "audio/story-one-minute/s3-20.mp3",
+      "voice": "Bram glowed blue. 'We waited for you.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "man",
+      "voiceIds": [
+        "narrator",
+        "man"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Bram",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "glowed",
+          "start": 0.11,
+          "end": 0.49
+        },
+        {
+          "text": "blue.",
+          "start": 0.49,
+          "end": 0.73
+        },
+        {
+          "text": "'We",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "waited",
+          "start": 1.17,
+          "end": 1.41
+        },
+        {
+          "text": "for",
+          "start": 1.41,
+          "end": 1.75
+        },
+        {
+          "text": "you.'",
+          "start": 1.75,
+          "end": 2.09
+        }
+      ],
+      "heard": "Bram glowed blue. We waited for you. Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-21": {
+      "audio": "audio/story-one-minute/s3-21.mp3",
+      "voice": "Comment SMILE if you want the rest.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.728,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "SMILE",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "if",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "you",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "text": "want",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "the",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "text": "rest.",
+          "start": 1.17,
+          "end": 1.35
+        }
+      ],
+      "heard": "smile if you want the rest.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}
