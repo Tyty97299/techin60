@@ -14,7 +14,7 @@ env:
   GH_REPO: Tyty97299/techin60
   BATCH_SLUGS: story-bus-fare story-bell-five story-diner-jar story-library-aloud story-door-four
   RELEASE_TAG: batch-2026-12-25
-  SYNC_URL: https://pomf2.lain.la/f/jht1h2os.tar.gz
+  SYNC_URL: https://pomf2.lain.la/f/3txdg4u9.tar.gz
 
 jobs:
   prepare:
@@ -134,13 +134,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - run: npm install --no-audit --no-fund
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Chrome headless shell and system libs for it
+        run: |
+          npx remotion browser ensure
+          sudo apt-get install -y -qq libnss3 libnspr4 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
       - name: Sync tarball
         run: |
           curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
           tar xzf /tmp/sync.tar.gz -C .
-      - run: npm install --no-audit --no-fund
-      - run: npx remotion browser ensure
-      - name: Render ${{ matrix.slug }}
+      - name: Render ${{ matrix.slug }} (65 s, 1080x1920, 30 fps, H.264 + AAC)
         run: |
           node scripts/render.mjs ${{ matrix.slug }} out/${{ matrix.slug }}.mp4 2>&1 | tee /tmp/render.log
           exit ${PIPESTATUS[0]}
@@ -190,6 +195,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          fail=0
           for try in 1 2 3 4 5 6; do
             gh release view "$RELEASE_TAG" --json assets --jq '.assets[].name' | sort > /tmp/assets.txt
             fail=0
