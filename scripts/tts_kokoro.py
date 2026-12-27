@@ -151,14 +151,17 @@ def _work(args):
     return synth_scene(slug, ep, scene, speeds)
 
 
-def limit_for(scene: dict) -> float:
+def limit_for(scene: dict, start: float = 0.0) -> float:
     """Latest time (from shot start) the voice may end."""
     secs = float(scene["seconds"])
-    if scene["id"].endswith("-01"):
-        return 3.00  # shock rule fully spoken by 3.0 s
-    if scene["id"].endswith("-02"):
-        return 6.00 - 4.40  # loss named by 6.0 s
-    return secs - 0.10
+    lim = secs - 0.10
+    sid = scene["id"]
+    if sid.endswith("-01") and len(sid) >= 3:
+        # shock rule fully spoken before the first cut (shot ends at secs; 1226 batch: 2.9 s)
+        return secs - 0.10
+    if sid.endswith("-02"):
+        return min(lim, 6.00 - start)  # loss named by 6.0 s
+    return lim
 
 
 def main(slugs):
@@ -200,11 +203,12 @@ def main(slugs):
         lead = float(ep.get("voiceStart", 0.05))
         total = 0.0
         over = []
+        start = 0.0
         for sc in ep["scenes"]:
             sid, mp3, dur, used = results[(slug, sc["id"])]
             dur = round(_mp3_seconds(mp3), 3)
             total += dur
-            lim = limit_for(sc)
+            lim = limit_for(sc, start)
             need = round(lead + dur, 2)
             if need > lim + 1e-6:
                 over.append((sc["id"], need, round(lim, 2), round(need - lim, 2), sc["voice"]))
@@ -224,6 +228,7 @@ def main(slugs):
                 man["scenes"][sc["id"]]["heard"] = _o["heard"]
                 man["scenes"][sc["id"]]["whisperMatch"] = _o.get("whisperMatch")
                 man["scenes"][sc["id"]]["whisperAccuracy"] = _o.get("whisperAccuracy")
+            start += float(sc["seconds"])
         out = EP / "generated" / f"{slug}.audio.json"
         out.write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8")
         print(f"{slug}: lines={len(man['scenes'])}/{len(ep['scenes'])} speech={total:.1f}s overflow={len(over)}")

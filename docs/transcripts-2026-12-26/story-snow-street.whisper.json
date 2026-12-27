@@ -2,9 +2,9 @@
   "slug": "story-snow-street",
   "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
   "scenes_checked": 21,
-  "scenes_matched": 20,
-  "avg_word_accuracy": 0.994,
-  "transcript": "In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street, no snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved, it covered her whole street. Pia wore her red coat and laughed... Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.",
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, Snow falls on one street, unless you wait there. Bo is six hours late. My dad, Bo, drives a truck for Otto. He promised to be home by six. At midnight, the snow comes, one street. It falls on Lantern Street only. Otto says the snow follows people. Otto in blue says... It falls where someone waits. Tonight, Snow fell on Willow Street. Pia waits there for her mom. Maria lit a candle in the window. Maria whispered... Tilly, look outside. Pia's mom was three streets away. I looked at my empty street, no snow. Wait for Bo, or wait for Pia. I closed my eyes and wished for Pia. The snow moved, it covered her whole street. Pia wore her red coat and laughed. Snow is falling. Then a truck came down Willow Street. Bo wore his blue coat. I followed the snow. Comment Snow if you want the rest.",
   "scenes": [
     {
       "id": "s3-01",
@@ -948,55 +948,55 @@
       "words_global": [
         {
           "text": "Maria",
-          "start": 34.42,
-          "end": 34.9
+          "start": 34.4,
+          "end": 34.88
         },
         {
           "text": "whispered,",
-          "start": 34.9,
-          "end": 35.38
+          "start": 34.88,
+          "end": 35.36
         },
         {
           "text": "'Tilly,",
-          "start": 35.38,
+          "start": 35.36,
           "end": 35.62
         },
         {
           "text": "look",
-          "start": 35.74,
+          "start": 35.76,
           "end": 35.86
         },
         {
           "text": "outside.'",
           "start": 35.86,
-          "end": 36.12
+          "end": 36.1
         }
       ],
       "words_in_shot": [
         {
           "text": "Maria",
           "start": 0.0,
-          "end": 0.45
+          "end": 0.43
         },
         {
           "text": "whispered,",
-          "start": 0.45,
-          "end": 0.93
+          "start": 0.43,
+          "end": 0.91
         },
         {
           "text": "'Tilly,",
-          "start": 0.93,
+          "start": 0.91,
           "end": 1.17
         },
         {
           "text": "look",
-          "start": 1.29,
+          "start": 1.31,
           "end": 1.41
         },
         {
           "text": "outside.'",
           "start": 1.41,
-          "end": 1.67
+          "end": 1.65
         }
       ]
     },
@@ -1016,11 +1016,11 @@
         {
           "text": "mom",
           "start": 37.78,
-          "end": 37.96
+          "end": 37.94
         },
         {
           "text": "was",
-          "start": 37.96,
+          "start": 37.94,
           "end": 38.2
         },
         {
@@ -1048,11 +1048,11 @@
         {
           "text": "mom",
           "start": 0.33,
-          "end": 0.51
+          "end": 0.49
         },
         {
           "text": "was",
-          "start": 0.51,
+          "start": 0.49,
           "end": 0.75
         },
         {
@@ -1103,16 +1103,16 @@
         {
           "text": "empty",
           "start": 40.98,
-          "end": 41.18
+          "end": 41.16
         },
         {
           "text": "street.",
-          "start": 41.18,
+          "start": 41.16,
           "end": 41.56
         },
         {
           "text": "No",
-          "start": 41.9,
+          "start": 41.88,
           "end": 42.06
         },
         {
@@ -1145,16 +1145,16 @@
         {
           "text": "empty",
           "start": 0.53,
-          "end": 0.73
+          "end": 0.71
         },
         {
           "text": "street.",
-          "start": 0.73,
+          "start": 0.71,
           "end": 1.11
         },
         {
           "text": "No",
-          "start": 1.45,
+          "start": 1.43,
           "end": 1.61
         },
         {
@@ -1167,7 +1167,7 @@
     {
       "id": "s3-15",
       "script": "Wait for Bo, or wait for Pia?",
-      "heard": "for Bo, or wait for Pia. I",
+      "heard": "for Bo, or wait for Pia.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1249,14 +1249,14 @@
     {
       "id": "s3-16",
       "script": "I closed my eyes and wished for Pia.",
-      "heard": "closed my eyes and wished for Pia.",
+      "heard": "I closed my eyes and wished for Pia.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
           "text": "I",
-          "start": 46.3,
+          "start": 46.4,
           "end": 46.54
         },
         {
@@ -1432,25 +1432,20 @@
     },
     {
       "id": "s3-18",
-      "script": "Pia wore her red coat and laughed. 'Snow!'",
-      "heard": "Pia wore her red coat and laughed...",
-      "match": false,
-      "accuracy": 0.875,
-      "mismatches": [
-        {
-          "script": "'Snow!'",
-          "heard": null
-        }
-      ],
+      "script": "Pia wore her red coat and laughed. 'Snow is falling!'",
+      "heard": "Pia wore her red coat and laughed. Snow is falling.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
       "words_global": [
         {
           "text": "Pia",
-          "start": 52.5,
-          "end": 52.66
+          "start": 52.48,
+          "end": 52.64
         },
         {
           "text": "wore",
-          "start": 52.66,
+          "start": 52.64,
           "end": 52.8
         },
         {
@@ -1476,23 +1471,33 @@
         {
           "text": "laughed.",
           "start": 53.56,
-          "end": 54.48
+          "end": 53.76
         },
         {
-          "text": "'Snow!'",
-          "start": 54.48,
-          "end": 55.38
+          "text": "'Snow",
+          "start": 54.38,
+          "end": 54.38
+        },
+        {
+          "text": "is",
+          "start": 54.38,
+          "end": 54.58
+        },
+        {
+          "text": "falling!'",
+          "start": 54.58,
+          "end": 54.82
         }
       ],
       "words_in_shot": [
         {
           "text": "Pia",
-          "start": 0.05,
-          "end": 0.21
+          "start": 0.03,
+          "end": 0.19
         },
         {
           "text": "wore",
-          "start": 0.21,
+          "start": 0.19,
           "end": 0.35
         },
         {
@@ -1518,12 +1523,22 @@
         {
           "text": "laughed.",
           "start": 1.11,
-          "end": 2.03
+          "end": 1.31
         },
         {
-          "text": "'Snow!'",
-          "start": 2.03,
-          "end": 2.93
+          "text": "'Snow",
+          "start": 1.93,
+          "end": 1.99
+        },
+        {
+          "text": "is",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "falling!'",
+          "start": 2.13,
+          "end": 2.37
         }
       ]
     },
@@ -1537,7 +1552,7 @@
       "words_global": [
         {
           "text": "Then",
-          "start": 55.38,
+          "start": 55.54,
           "end": 55.56
         },
         {
@@ -1548,11 +1563,11 @@
         {
           "text": "truck",
           "start": 55.68,
-          "end": 55.9
+          "end": 55.88
         },
         {
           "text": "came",
-          "start": 55.9,
+          "start": 55.88,
           "end": 56.14
         },
         {
@@ -1574,8 +1589,8 @@
       "words_in_shot": [
         {
           "text": "Then",
-          "start": 0.0,
-          "end": 0.11
+          "start": 0.09,
+          "end": 0.15
         },
         {
           "text": "a",
@@ -1585,11 +1600,11 @@
         {
           "text": "truck",
           "start": 0.23,
-          "end": 0.45
+          "end": 0.43
         },
         {
           "text": "came",
-          "start": 0.45,
+          "start": 0.43,
           "end": 0.69
         },
         {

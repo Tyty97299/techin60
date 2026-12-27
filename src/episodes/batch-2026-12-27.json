@@ -1,0 +1,70 @@
+{
+  "release": "batch-2026-12-27",
+  "channelName": "In this fucking town",
+  "date": "2026-12-27",
+  "format": "In This Town - 5 stories (65 s, Kokoro multi-voice cast, 2026-12-27 upgrades 44-52)",
+  "ctaWords": {
+    "story-diner-tab": "HATTIE",
+    "story-town-gate": "CAL",
+    "story-noon-song": "WALTER",
+    "story-lost-names": "AGNES",
+    "story-library-word": "JUDE"
+  },
+  "episodes": [
+    {
+      "slug": "story-diner-tab",
+      "slot": "2026-12-27T08:00:00-05:00",
+      "rule": "In this fucking town, you pay nine dollars unless you clean.",
+      "title": "The Tab",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + $9 shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Hattie (nine) and the counter by 6 s; three escalations (nine dollars, eighteen dollars, fifty plates); vote PAY or WASH at shot 15; twist at 45 s (the plate says HATTIE, one wipe and Gail forgets her); story resolves (Hattie walks out free); colour callback (Doris in her blue apron); callback line loops to line 1; silent sting; two-word ask card COMMENT HATTIE on the cut at 63.1 s.",
+      "ctaWord": "HATTIE",
+      "commentWord": "HATTIE",
+      "vote": "PAY or WASH",
+      "warm": false
+    },
+    {
+      "slug": "story-town-gate",
+      "slot": "2026-12-27T11:00:00-05:00",
+      "rule": "In this fucking town, the gate costs one name. Unless you swap.",
+      "title": "The Gate",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 NAME shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Cal (seven) named by 6 s; three escalations (nine dollars... no: Dale is refused, the boy waits, write the name); vote CAL or SWAP at shot 15; twist at 45 s (Jonas writes CAL, the gate opens, and Cal calls him 'mister'); resolve (Jonas walks out); colour callback (Marcel in his green coat); callback line loops to line 1; silent sting; two-word ask card COMMENT CAL at 63.1 s.",
+      "ctaWord": "CAL",
+      "commentWord": "CAL",
+      "vote": "CAL or SWAP",
+      "warm": false
+    },
+    {
+      "slug": "story-noon-song",
+      "slot": "2026-12-27T14:00:00-05:00",
+      "rule": "In this fucking town, one song plays at noon unless you dance.",
+      "title": "One Song",
+      "experiment": "The warm story: new opener (2.6 s, no cut, 7-word text hook + 1 SONG shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Wendy gone one year named by 6 s; three emotional escalations (Ivy stops dancing, the song plays alone, the speaker goes quiet); vote DANCE or STOP at shot 15; kind twist at 45 s (Ivy dances with Walter and Mom is standing by the well); resolve (Walter in his blue coat says 'I danced for you'); callback line loops to line 1; warm sting; two-word ask card COMMENT WALTER at 63.1 s.",
+      "ctaWord": "WALTER",
+      "commentWord": "WALTER",
+      "vote": "DANCE or STOP",
+      "warm": true
+    },
+    {
+      "slug": "story-lost-names",
+      "slot": "2026-12-27T17:00:00-05:00",
+      "rule": "In this fucking town, letters take one name. Unless you sign.",
+      "title": "Lost Names",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 LETTER shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Edith (twelve) named by 6 s; three escalations (one signature costs the name you carry, your sister will not know you, sign the form); vote AGNES or TOBIN at shot 15; twist at 45 s (Tobin signs, his name becomes AGNES, his hands are old); resolve (he walks home); colour callback (Mr. Finch in his brown cap); callback line loops to line 1; silent sting; two-word ask card COMMENT AGNES at 63.1 s.",
+      "ctaWord": "AGNES",
+      "commentWord": "AGNES",
+      "vote": "AGNES or TOBIN",
+      "warm": false
+    },
+    {
+      "slug": "story-library-word",
+      "slot": "2026-12-27T20:00:00-05:00",
+      "rule": "In this fucking town, libraries take one word. But say it.",
+      "title": "One Word",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 WORD shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Percy (seven) named by 6 s; three escalations (a boy paid sorry, Percy owes one word, the fine slip); vote JUDE or PERCY at shot 15; twist at 45 s (the slip already says JUDE, Percy called his name in May and Jude did not answer); resolve (Jude says 'Percy, I am here'); colour callback (Edna in her purple cardigan); callback line loops to line 1; silent sting; two-word ask card COMMENT JUDE at 63.1 s.",
+      "ctaWord": "JUDE",
+      "commentWord": "JUDE",
+      "vote": "JUDE or PERCY",
+      "warm": false
+    }
+  ]
+}

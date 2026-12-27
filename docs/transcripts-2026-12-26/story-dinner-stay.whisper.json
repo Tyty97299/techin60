@@ -1,0 +1,1892 @@
+{
+  "slug": "story-dinner-stay",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 21,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, nobody leaves before 12, unless they take your seat. My brother Gil is 7. Every Christmas we eat at Mabel's table. Nobody leaves before the clock strikes 12. Last year, Uncle Quill stood up at 9. He sat back down, his hair turned gray. Mabel says the seat keeps us here. One chair at the table is always empty. There is one plate nobody touches. Quill wore his gray coat. He stared at it. At 12, the door opens once. Whoever sits in the empty chair can go. Gil slid off the bench. I want to go. Mabel grabbed his arm. Not you, Gil. Keep Gil here, or take the empty chair. I stood up, Gil can go Mabel. I will sit. Mabel smiled and nodded. Sit, Willa. I sat in the cold empty chair. The chair went warm. Mabel untied her apron. She walked out. I am still at the table. Comment plate if you want the rest.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "script": "In this fucking town, nobody leaves before twelve. Unless they take your seat.",
+      "heard": "In this fucking town, nobody leaves before 12, unless they take your seat.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.2
+        },
+        {
+          "text": "fucking",
+          "start": 0.2,
+          "end": 0.38
+        },
+        {
+          "text": "town,",
+          "start": 0.38,
+          "end": 0.56
+        },
+        {
+          "text": "nobody",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "text": "leaves",
+          "start": 1.06,
+          "end": 1.2
+        },
+        {
+          "text": "before",
+          "start": 1.2,
+          "end": 1.42
+        },
+        {
+          "text": "twelve.",
+          "start": 1.42,
+          "end": 1.7
+        },
+        {
+          "text": "Unless",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "they",
+          "start": 2.08,
+          "end": 2.22
+        },
+        {
+          "text": "take",
+          "start": 2.22,
+          "end": 2.34
+        },
+        {
+          "text": "your",
+          "start": 2.34,
+          "end": 2.46
+        },
+        {
+          "text": "seat.",
+          "start": 2.46,
+          "end": 2.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "fucking",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "town,",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "nobody",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "leaves",
+          "start": 1.01,
+          "end": 1.15
+        },
+        {
+          "text": "before",
+          "start": 1.15,
+          "end": 1.37
+        },
+        {
+          "text": "twelve.",
+          "start": 1.37,
+          "end": 1.65
+        },
+        {
+          "text": "Unless",
+          "start": 1.87,
+          "end": 2.03
+        },
+        {
+          "text": "they",
+          "start": 2.03,
+          "end": 2.17
+        },
+        {
+          "text": "take",
+          "start": 2.17,
+          "end": 2.29
+        },
+        {
+          "text": "your",
+          "start": 2.29,
+          "end": 2.41
+        },
+        {
+          "text": "seat.",
+          "start": 2.41,
+          "end": 2.57
+        }
+      ]
+    },
+    {
+      "id": "s5-02",
+      "script": "My brother Gil is seven.",
+      "heard": "My brother Gil is 7.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 4.48,
+          "end": 4.56
+        },
+        {
+          "text": "brother",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "text": "Gil",
+          "start": 4.8,
+          "end": 5.0
+        },
+        {
+          "text": "is",
+          "start": 5.0,
+          "end": 5.18
+        },
+        {
+          "text": "seven.",
+          "start": 5.18,
+          "end": 5.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "brother",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "Gil",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "is",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "seven.",
+          "start": 0.73,
+          "end": 1.03
+        }
+      ]
+    },
+    {
+      "id": "s5-03",
+      "script": "Every Christmas we eat at Mabel's table.",
+      "heard": "Every Christmas we eat at Mabel's table. Nobody",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 7.4,
+          "end": 7.62
+        },
+        {
+          "text": "Christmas",
+          "start": 7.62,
+          "end": 7.96
+        },
+        {
+          "text": "we",
+          "start": 7.96,
+          "end": 8.32
+        },
+        {
+          "text": "eat",
+          "start": 8.32,
+          "end": 8.5
+        },
+        {
+          "text": "at",
+          "start": 8.5,
+          "end": 8.74
+        },
+        {
+          "text": "Mabel's",
+          "start": 8.74,
+          "end": 9.04
+        },
+        {
+          "text": "table.",
+          "start": 9.04,
+          "end": 9.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "Christmas",
+          "start": 0.17,
+          "end": 0.51
+        },
+        {
+          "text": "we",
+          "start": 0.51,
+          "end": 0.87
+        },
+        {
+          "text": "eat",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "at",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "Mabel's",
+          "start": 1.29,
+          "end": 1.59
+        },
+        {
+          "text": "table.",
+          "start": 1.59,
+          "end": 1.73
+        }
+      ]
+    },
+    {
+      "id": "s5-04",
+      "script": "Nobody leaves before the clock strikes twelve.",
+      "heard": "leaves before the clock strikes 12.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nobody",
+          "start": 10.18,
+          "end": 10.62
+        },
+        {
+          "text": "leaves",
+          "start": 10.62,
+          "end": 11.02
+        },
+        {
+          "text": "before",
+          "start": 11.02,
+          "end": 11.36
+        },
+        {
+          "text": "the",
+          "start": 11.36,
+          "end": 11.52
+        },
+        {
+          "text": "clock",
+          "start": 11.52,
+          "end": 11.7
+        },
+        {
+          "text": "strikes",
+          "start": 11.7,
+          "end": 12.02
+        },
+        {
+          "text": "twelve.",
+          "start": 12.02,
+          "end": 12.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nobody",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "leaves",
+          "start": 0.17,
+          "end": 0.57
+        },
+        {
+          "text": "before",
+          "start": 0.57,
+          "end": 0.91
+        },
+        {
+          "text": "the",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "clock",
+          "start": 1.07,
+          "end": 1.25
+        },
+        {
+          "text": "strikes",
+          "start": 1.25,
+          "end": 1.57
+        },
+        {
+          "text": "twelve.",
+          "start": 1.57,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "s5-05",
+      "script": "Last year Uncle Quill stood up at nine.",
+      "heard": "Last year, Uncle Quill stood up at 9.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 13.62,
+          "end": 13.62
+        },
+        {
+          "text": "year",
+          "start": 13.62,
+          "end": 13.82
+        },
+        {
+          "text": "Uncle",
+          "start": 13.96,
+          "end": 14.14
+        },
+        {
+          "text": "Quill",
+          "start": 14.14,
+          "end": 14.42
+        },
+        {
+          "text": "stood",
+          "start": 14.42,
+          "end": 14.62
+        },
+        {
+          "text": "up",
+          "start": 14.62,
+          "end": 14.76
+        },
+        {
+          "text": "at",
+          "start": 14.76,
+          "end": 14.86
+        },
+        {
+          "text": "nine.",
+          "start": 14.86,
+          "end": 15.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.17,
+          "end": 0.23
+        },
+        {
+          "text": "year",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "text": "Uncle",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "Quill",
+          "start": 0.69,
+          "end": 0.97
+        },
+        {
+          "text": "stood",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "up",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "at",
+          "start": 1.31,
+          "end": 1.41
+        },
+        {
+          "text": "nine.",
+          "start": 1.41,
+          "end": 1.63
+        }
+      ]
+    },
+    {
+      "id": "s5-06",
+      "script": "He sat back down. His hair turned gray.",
+      "heard": "He sat back down, his hair turned gray.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 16.42,
+          "end": 16.54
+        },
+        {
+          "text": "sat",
+          "start": 16.54,
+          "end": 16.68
+        },
+        {
+          "text": "back",
+          "start": 16.68,
+          "end": 16.92
+        },
+        {
+          "text": "down.",
+          "start": 16.92,
+          "end": 17.24
+        },
+        {
+          "text": "His",
+          "start": 17.58,
+          "end": 17.68
+        },
+        {
+          "text": "hair",
+          "start": 17.68,
+          "end": 17.86
+        },
+        {
+          "text": "turned",
+          "start": 17.86,
+          "end": 18.1
+        },
+        {
+          "text": "gray.",
+          "start": 18.1,
+          "end": 18.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sat",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "back",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "down.",
+          "start": 0.47,
+          "end": 0.79
+        },
+        {
+          "text": "His",
+          "start": 1.13,
+          "end": 1.23
+        },
+        {
+          "text": "hair",
+          "start": 1.23,
+          "end": 1.41
+        },
+        {
+          "text": "turned",
+          "start": 1.41,
+          "end": 1.65
+        },
+        {
+          "text": "gray.",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s5-07",
+      "script": "Mabel says the seat keeps us here.",
+      "heard": "Mabel says the seat keeps us here.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mabel",
+          "start": 19.48,
+          "end": 19.7
+        },
+        {
+          "text": "says",
+          "start": 19.7,
+          "end": 19.98
+        },
+        {
+          "text": "the",
+          "start": 19.98,
+          "end": 20.18
+        },
+        {
+          "text": "seat",
+          "start": 20.18,
+          "end": 20.34
+        },
+        {
+          "text": "keeps",
+          "start": 20.34,
+          "end": 20.58
+        },
+        {
+          "text": "us",
+          "start": 20.58,
+          "end": 20.74
+        },
+        {
+          "text": "here.",
+          "start": 20.74,
+          "end": 20.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mabel",
+          "start": 0.03,
+          "end": 0.25
+        },
+        {
+          "text": "says",
+          "start": 0.25,
+          "end": 0.53
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "seat",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "keeps",
+          "start": 0.89,
+          "end": 1.13
+        },
+        {
+          "text": "us",
+          "start": 1.13,
+          "end": 1.29
+        },
+        {
+          "text": "here.",
+          "start": 1.29,
+          "end": 1.51
+        }
+      ]
+    },
+    {
+      "id": "s5-08",
+      "script": "One chair at the table is always empty.",
+      "heard": "One chair at the table is always empty.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 22.5,
+          "end": 22.58
+        },
+        {
+          "text": "chair",
+          "start": 22.58,
+          "end": 22.82
+        },
+        {
+          "text": "at",
+          "start": 22.82,
+          "end": 23.0
+        },
+        {
+          "text": "the",
+          "start": 23.0,
+          "end": 23.06
+        },
+        {
+          "text": "table",
+          "start": 23.06,
+          "end": 23.34
+        },
+        {
+          "text": "is",
+          "start": 23.34,
+          "end": 23.66
+        },
+        {
+          "text": "always",
+          "start": 23.66,
+          "end": 23.94
+        },
+        {
+          "text": "empty.",
+          "start": 23.94,
+          "end": 24.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "chair",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "at",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.61
+        },
+        {
+          "text": "table",
+          "start": 0.61,
+          "end": 0.89
+        },
+        {
+          "text": "is",
+          "start": 0.89,
+          "end": 1.21
+        },
+        {
+          "text": "always",
+          "start": 1.21,
+          "end": 1.49
+        },
+        {
+          "text": "empty.",
+          "start": 1.49,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s5-09",
+      "script": "There is one plate nobody touches.",
+      "heard": "There is one plate nobody touches. Quill",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "There",
+          "start": 25.4,
+          "end": 25.54
+        },
+        {
+          "text": "is",
+          "start": 25.54,
+          "end": 25.68
+        },
+        {
+          "text": "one",
+          "start": 25.68,
+          "end": 25.9
+        },
+        {
+          "text": "plate",
+          "start": 25.9,
+          "end": 26.16
+        },
+        {
+          "text": "nobody",
+          "start": 26.16,
+          "end": 26.46
+        },
+        {
+          "text": "touches.",
+          "start": 26.46,
+          "end": 26.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "There",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "is",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "one",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "plate",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "nobody",
+          "start": 0.71,
+          "end": 1.01
+        },
+        {
+          "text": "touches.",
+          "start": 1.01,
+          "end": 1.47
+        }
+      ]
+    },
+    {
+      "id": "s5-10",
+      "script": "Quill wore his gray coat. He stared at it.",
+      "heard": "wore his gray coat. He stared at it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Quill",
+          "start": 28.18,
+          "end": 28.66
+        },
+        {
+          "text": "wore",
+          "start": 28.66,
+          "end": 28.82
+        },
+        {
+          "text": "his",
+          "start": 28.82,
+          "end": 29.0
+        },
+        {
+          "text": "gray",
+          "start": 29.0,
+          "end": 29.18
+        },
+        {
+          "text": "coat.",
+          "start": 29.18,
+          "end": 29.48
+        },
+        {
+          "text": "He",
+          "start": 29.88,
+          "end": 29.9
+        },
+        {
+          "text": "stared",
+          "start": 29.9,
+          "end": 30.1
+        },
+        {
+          "text": "at",
+          "start": 30.1,
+          "end": 30.38
+        },
+        {
+          "text": "it.",
+          "start": 30.38,
+          "end": 30.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Quill",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "wore",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "his",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "text": "gray",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "coat.",
+          "start": 0.73,
+          "end": 1.03
+        },
+        {
+          "text": "He",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "stared",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "at",
+          "start": 1.65,
+          "end": 1.93
+        },
+        {
+          "text": "it.",
+          "start": 1.93,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s5-11",
+      "script": "At twelve the door opens once.",
+      "heard": "At 12, the door opens once. Whoever",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "At",
+          "start": 31.38,
+          "end": 31.54
+        },
+        {
+          "text": "twelve",
+          "start": 31.54,
+          "end": 31.76
+        },
+        {
+          "text": "the",
+          "start": 32.0,
+          "end": 32.02
+        },
+        {
+          "text": "door",
+          "start": 32.02,
+          "end": 32.16
+        },
+        {
+          "text": "opens",
+          "start": 32.16,
+          "end": 32.48
+        },
+        {
+          "text": "once.",
+          "start": 32.48,
+          "end": 32.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "At",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "twelve",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.61
+        },
+        {
+          "text": "door",
+          "start": 0.57,
+          "end": 0.71
+        },
+        {
+          "text": "opens",
+          "start": 0.71,
+          "end": 1.03
+        },
+        {
+          "text": "once.",
+          "start": 1.03,
+          "end": 1.31
+        }
+      ]
+    },
+    {
+      "id": "s5-12",
+      "script": "Whoever sits in the empty chair can go.",
+      "heard": "sits in the empty chair can go. Gil",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Whoever",
+          "start": 34.3,
+          "end": 34.56
+        },
+        {
+          "text": "sits",
+          "start": 34.56,
+          "end": 34.88
+        },
+        {
+          "text": "in",
+          "start": 34.88,
+          "end": 35.12
+        },
+        {
+          "text": "the",
+          "start": 35.12,
+          "end": 35.2
+        },
+        {
+          "text": "empty",
+          "start": 35.2,
+          "end": 35.36
+        },
+        {
+          "text": "chair",
+          "start": 35.36,
+          "end": 35.7
+        },
+        {
+          "text": "can",
+          "start": 35.7,
+          "end": 35.94
+        },
+        {
+          "text": "go.",
+          "start": 35.94,
+          "end": 36.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Whoever",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "sits",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "in",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.75
+        },
+        {
+          "text": "empty",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "chair",
+          "start": 0.91,
+          "end": 1.25
+        },
+        {
+          "text": "can",
+          "start": 1.25,
+          "end": 1.49
+        },
+        {
+          "text": "go.",
+          "start": 1.49,
+          "end": 1.73
+        }
+      ]
+    },
+    {
+      "id": "s5-13",
+      "script": "Gil slid off the bench. 'I want to go.'",
+      "heard": "slid off the bench. I want to go. Mabel",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Gil",
+          "start": 37.12,
+          "end": 37.56
+        },
+        {
+          "text": "slid",
+          "start": 37.56,
+          "end": 37.82
+        },
+        {
+          "text": "off",
+          "start": 37.82,
+          "end": 38.02
+        },
+        {
+          "text": "the",
+          "start": 38.02,
+          "end": 38.14
+        },
+        {
+          "text": "bench.",
+          "start": 38.14,
+          "end": 38.4
+        },
+        {
+          "text": "'I",
+          "start": 38.66,
+          "end": 38.8
+        },
+        {
+          "text": "want",
+          "start": 38.8,
+          "end": 39.0
+        },
+        {
+          "text": "to",
+          "start": 39.0,
+          "end": 39.16
+        },
+        {
+          "text": "go.'",
+          "start": 39.16,
+          "end": 39.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Gil",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "slid",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "off",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "the",
+          "start": 0.57,
+          "end": 0.69
+        },
+        {
+          "text": "bench.",
+          "start": 0.69,
+          "end": 0.95
+        },
+        {
+          "text": "'I",
+          "start": 1.21,
+          "end": 1.35
+        },
+        {
+          "text": "want",
+          "start": 1.35,
+          "end": 1.55
+        },
+        {
+          "text": "to",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "go.'",
+          "start": 1.71,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s5-14",
+      "script": "Mabel grabbed his arm. 'Not you, Gil.'",
+      "heard": "grabbed his arm. Not you, Gil. Keep",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mabel",
+          "start": 40.18,
+          "end": 40.66
+        },
+        {
+          "text": "grabbed",
+          "start": 40.66,
+          "end": 40.96
+        },
+        {
+          "text": "his",
+          "start": 40.96,
+          "end": 41.3
+        },
+        {
+          "text": "arm.",
+          "start": 41.3,
+          "end": 41.52
+        },
+        {
+          "text": "'Not",
+          "start": 41.76,
+          "end": 42.0
+        },
+        {
+          "text": "you,",
+          "start": 42.0,
+          "end": 42.18
+        },
+        {
+          "text": "Gil.'",
+          "start": 42.3,
+          "end": 42.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mabel",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "grabbed",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "his",
+          "start": 0.51,
+          "end": 0.85
+        },
+        {
+          "text": "arm.",
+          "start": 0.85,
+          "end": 1.07
+        },
+        {
+          "text": "'Not",
+          "start": 1.31,
+          "end": 1.55
+        },
+        {
+          "text": "you,",
+          "start": 1.55,
+          "end": 1.73
+        },
+        {
+          "text": "Gil.'",
+          "start": 1.85,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "s5-15",
+      "script": "Keep Gil here, or take the empty chair?",
+      "heard": "Gil here, or take the empty chair.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Keep",
+          "start": 43.1,
+          "end": 43.58
+        },
+        {
+          "text": "Gil",
+          "start": 43.58,
+          "end": 43.76
+        },
+        {
+          "text": "here,",
+          "start": 43.76,
+          "end": 44.1
+        },
+        {
+          "text": "or",
+          "start": 44.28,
+          "end": 44.46
+        },
+        {
+          "text": "take",
+          "start": 44.46,
+          "end": 44.64
+        },
+        {
+          "text": "the",
+          "start": 44.64,
+          "end": 44.8
+        },
+        {
+          "text": "empty",
+          "start": 44.8,
+          "end": 44.96
+        },
+        {
+          "text": "chair?",
+          "start": 44.96,
+          "end": 45.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Keep",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "Gil",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "here,",
+          "start": 0.31,
+          "end": 0.65
+        },
+        {
+          "text": "or",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "take",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "the",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "empty",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "chair?",
+          "start": 1.51,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s5-16",
+      "script": "I stood up. 'Gil can go, Mabel. I will sit.'",
+      "heard": "I stood up, Gil can go Mabel. I will sit.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 46.5,
+          "end": 46.54
+        },
+        {
+          "text": "stood",
+          "start": 46.54,
+          "end": 46.72
+        },
+        {
+          "text": "up.",
+          "start": 46.72,
+          "end": 46.94
+        },
+        {
+          "text": "'Gil",
+          "start": 47.22,
+          "end": 47.34
+        },
+        {
+          "text": "can",
+          "start": 47.34,
+          "end": 47.54
+        },
+        {
+          "text": "go,",
+          "start": 47.54,
+          "end": 47.78
+        },
+        {
+          "text": "Mabel.",
+          "start": 47.78,
+          "end": 48.18
+        },
+        {
+          "text": "I",
+          "start": 48.48,
+          "end": 48.54
+        },
+        {
+          "text": "will",
+          "start": 48.54,
+          "end": 48.64
+        },
+        {
+          "text": "sit.'",
+          "start": 48.64,
+          "end": 48.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "stood",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "up.",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "'Gil",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "can",
+          "start": 0.89,
+          "end": 1.09
+        },
+        {
+          "text": "go,",
+          "start": 1.09,
+          "end": 1.33
+        },
+        {
+          "text": "Mabel.",
+          "start": 1.33,
+          "end": 1.73
+        },
+        {
+          "text": "I",
+          "start": 2.03,
+          "end": 2.09
+        },
+        {
+          "text": "will",
+          "start": 2.09,
+          "end": 2.19
+        },
+        {
+          "text": "sit.'",
+          "start": 2.19,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s5-17",
+      "script": "Mabel smiled and nodded. 'Sit, Willa.'",
+      "heard": "Mabel smiled and nodded. Sit, Willa. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mabel",
+          "start": 49.42,
+          "end": 49.64
+        },
+        {
+          "text": "smiled",
+          "start": 49.64,
+          "end": 49.92
+        },
+        {
+          "text": "and",
+          "start": 49.92,
+          "end": 50.3
+        },
+        {
+          "text": "nodded.",
+          "start": 50.3,
+          "end": 50.56
+        },
+        {
+          "text": "'Sit,",
+          "start": 50.9,
+          "end": 51.1
+        },
+        {
+          "text": "Willa.'",
+          "start": 51.22,
+          "end": 51.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mabel",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "smiled",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "and",
+          "start": 0.47,
+          "end": 0.85
+        },
+        {
+          "text": "nodded.",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "'Sit,",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "Willa.'",
+          "start": 1.77,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s5-18",
+      "script": "I sat in the cold empty chair.",
+      "heard": "sat in the cold empty chair. The chair",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 52.06,
+          "end": 52.54
+        },
+        {
+          "text": "sat",
+          "start": 52.54,
+          "end": 52.72
+        },
+        {
+          "text": "in",
+          "start": 52.72,
+          "end": 52.9
+        },
+        {
+          "text": "the",
+          "start": 52.9,
+          "end": 52.98
+        },
+        {
+          "text": "cold",
+          "start": 52.98,
+          "end": 53.14
+        },
+        {
+          "text": "empty",
+          "start": 53.14,
+          "end": 53.46
+        },
+        {
+          "text": "chair.",
+          "start": 53.46,
+          "end": 53.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "sat",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "in",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "cold",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "empty",
+          "start": 0.69,
+          "end": 1.01
+        },
+        {
+          "text": "chair.",
+          "start": 1.01,
+          "end": 1.41
+        }
+      ]
+    },
+    {
+      "id": "s5-19",
+      "script": "The chair went warm. Mabel untied her apron.",
+      "heard": "went warm. Mabel untied her apron.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 54.7,
+          "end": 55.22
+        },
+        {
+          "text": "chair",
+          "start": 55.22,
+          "end": 55.74
+        },
+        {
+          "text": "went",
+          "start": 55.74,
+          "end": 55.88
+        },
+        {
+          "text": "warm.",
+          "start": 55.88,
+          "end": 56.16
+        },
+        {
+          "text": "Mabel",
+          "start": 56.6,
+          "end": 56.76
+        },
+        {
+          "text": "untied",
+          "start": 56.76,
+          "end": 57.38
+        },
+        {
+          "text": "her",
+          "start": 57.38,
+          "end": 57.54
+        },
+        {
+          "text": "apron.",
+          "start": 57.54,
+          "end": 57.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "chair",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "went",
+          "start": 0.29,
+          "end": 0.43
+        },
+        {
+          "text": "warm.",
+          "start": 0.43,
+          "end": 0.71
+        },
+        {
+          "text": "Mabel",
+          "start": 1.15,
+          "end": 1.31
+        },
+        {
+          "text": "untied",
+          "start": 1.31,
+          "end": 1.93
+        },
+        {
+          "text": "her",
+          "start": 1.93,
+          "end": 2.09
+        },
+        {
+          "text": "apron.",
+          "start": 2.09,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s5-20",
+      "script": "She walked out. I am still at the table.",
+      "heard": "She walked out. I am still at the table. Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 58.52,
+          "end": 58.58
+        },
+        {
+          "text": "walked",
+          "start": 58.58,
+          "end": 58.74
+        },
+        {
+          "text": "out.",
+          "start": 58.74,
+          "end": 59.04
+        },
+        {
+          "text": "I",
+          "start": 59.42,
+          "end": 59.48
+        },
+        {
+          "text": "am",
+          "start": 59.48,
+          "end": 59.58
+        },
+        {
+          "text": "still",
+          "start": 59.58,
+          "end": 59.82
+        },
+        {
+          "text": "at",
+          "start": 59.82,
+          "end": 59.98
+        },
+        {
+          "text": "the",
+          "start": 59.98,
+          "end": 60.04
+        },
+        {
+          "text": "table.",
+          "start": 60.04,
+          "end": 60.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "walked",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "out.",
+          "start": 0.29,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "am",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "still",
+          "start": 1.13,
+          "end": 1.37
+        },
+        {
+          "text": "at",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "the",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "table.",
+          "start": 1.59,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s5-21",
+      "script": "Comment PLATE if you want the rest.",
+      "heard": "plate if you want the rest.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.28,
+          "end": 61.66
+        },
+        {
+          "text": "PLATE",
+          "start": 61.66,
+          "end": 61.92
+        },
+        {
+          "text": "if",
+          "start": 61.92,
+          "end": 62.22
+        },
+        {
+          "text": "you",
+          "start": 62.22,
+          "end": 62.32
+        },
+        {
+          "text": "want",
+          "start": 62.32,
+          "end": 62.48
+        },
+        {
+          "text": "the",
+          "start": 62.48,
+          "end": 62.6
+        },
+        {
+          "text": "rest.",
+          "start": 62.6,
+          "end": 62.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "PLATE",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "if",
+          "start": 0.47,
+          "end": 0.77
+        },
+        {
+          "text": "you",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "want",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "the",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "rest.",
+          "start": 1.15,
+          "end": 1.33
+        }
+      ]
+    }
+  ]
+}

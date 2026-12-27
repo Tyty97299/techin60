@@ -195,6 +195,16 @@ import storyCarolWrongV9Audio from './generated/story-carol-wrong.audio.json';
 import storyCarolWrongV9 from './story-carol-wrong.json';
 import storyDinnerStayV9Audio from './generated/story-dinner-stay.audio.json';
 import storyDinnerStayV9 from './story-dinner-stay.json';
+import storyDinerTabV10Audio from './generated/story-diner-tab.audio.json';
+import storyDinerTabV10 from './story-diner-tab.json';
+import storyTownGateV10Audio from './generated/story-town-gate.audio.json';
+import storyTownGateV10 from './story-town-gate.json';
+import storyNoonSongV10Audio from './generated/story-noon-song.audio.json';
+import storyNoonSongV10 from './story-noon-song.json';
+import storyLostNamesV10Audio from './generated/story-lost-names.audio.json';
+import storyLostNamesV10 from './story-lost-names.json';
+import storyLibraryWordV10Audio from './generated/story-library-word.audio.json';
+import storyLibraryWordV10 from './story-library-word.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -308,6 +318,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-snow-street': entry(storySnowStreetV9, storySnowStreetV9Audio),
   'story-carol-wrong': entry(storyCarolWrongV9, storyCarolWrongV9Audio),
   'story-dinner-stay': entry(storyDinnerStayV9, storyDinnerStayV9Audio),
+  // "In this fucking town" storytime niche - batch-2026-12-27 (5 new stories, 65 s, 22 shots)
+  'story-diner-tab': entry(storyDinerTabV10, storyDinerTabV10Audio),
+  'story-town-gate': entry(storyTownGateV10, storyTownGateV10Audio),
+  'story-noon-song': entry(storyNoonSongV10, storyNoonSongV10Audio),
+  'story-lost-names': entry(storyLostNamesV10, storyLostNamesV10Audio),
+  'story-library-word': entry(storyLibraryWordV10, storyLibraryWordV10Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

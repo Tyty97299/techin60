@@ -1,0 +1,1870 @@
+{
+  "slug": "story-library-word",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, libraries take one word, but say it. My brother Percy is seven. He has not spoken since our mom left. Edna runs the library in a purple cardigan. Every book costs one word at the desk. Say a true word, or the library keeps it. Last month, one boy paid sorry. Now he cannot say it. I brought Percy in for a library card. Edna said he owes one word. She pointed at Percy. Ask him which. Percy pulled my sleeve. He shook his head. Edna wore her purple cardigan and pushed a slip. The fine was one word, written small. She held out the pen. Sign your name. Pay with Jude or Percy. I looked at the slip. It already said Jude. Percy called my name in May. I did not answer. I stood up and said, Percy, I am here. Percy looked at me and said, Jude. Libraries take one word, but say it.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "script": "In this fucking town, libraries take one word. But say it.",
+      "heard": "In this fucking town, libraries take one word, but say it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.32
+        },
+        {
+          "text": "town,",
+          "start": 0.32,
+          "end": 0.54
+        },
+        {
+          "text": "libraries",
+          "start": 0.84,
+          "end": 0.94
+        },
+        {
+          "text": "take",
+          "start": 0.94,
+          "end": 1.28
+        },
+        {
+          "text": "one",
+          "start": 1.28,
+          "end": 1.4
+        },
+        {
+          "text": "word.",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "text": "But",
+          "start": 1.82,
+          "end": 1.9
+        },
+        {
+          "text": "say",
+          "start": 1.9,
+          "end": 2.04
+        },
+        {
+          "text": "it.",
+          "start": 2.04,
+          "end": 2.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.27
+        },
+        {
+          "text": "town,",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "libraries",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "take",
+          "start": 0.89,
+          "end": 1.23
+        },
+        {
+          "text": "one",
+          "start": 1.23,
+          "end": 1.35
+        },
+        {
+          "text": "word.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "But",
+          "start": 1.77,
+          "end": 1.85
+        },
+        {
+          "text": "say",
+          "start": 1.85,
+          "end": 1.99
+        },
+        {
+          "text": "it.",
+          "start": 1.99,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s5-02",
+      "script": "My brother Percy is seven.",
+      "heard": "My brother Percy is seven.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 2.7,
+          "end": 2.74
+        },
+        {
+          "text": "brother",
+          "start": 2.74,
+          "end": 3.0
+        },
+        {
+          "text": "Percy",
+          "start": 3.0,
+          "end": 3.2
+        },
+        {
+          "text": "is",
+          "start": 3.2,
+          "end": 3.46
+        },
+        {
+          "text": "seven.",
+          "start": 3.46,
+          "end": 3.72
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "brother",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "Percy",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "is",
+          "start": 0.55,
+          "end": 0.81
+        },
+        {
+          "text": "seven.",
+          "start": 0.81,
+          "end": 1.07
+        }
+      ]
+    },
+    {
+      "id": "s5-03",
+      "script": "He has not spoken since our mom left.",
+      "heard": "He has not spoken since our mom left. Edna",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 5.98,
+          "end": 6.1
+        },
+        {
+          "text": "has",
+          "start": 6.1,
+          "end": 6.2
+        },
+        {
+          "text": "not",
+          "start": 6.2,
+          "end": 6.36
+        },
+        {
+          "text": "spoken",
+          "start": 6.36,
+          "end": 6.62
+        },
+        {
+          "text": "since",
+          "start": 6.62,
+          "end": 6.94
+        },
+        {
+          "text": "our",
+          "start": 6.94,
+          "end": 7.1
+        },
+        {
+          "text": "mom",
+          "start": 7.1,
+          "end": 7.26
+        },
+        {
+          "text": "left.",
+          "start": 7.26,
+          "end": 7.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "has",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "not",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "spoken",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "since",
+          "start": 0.57,
+          "end": 0.89
+        },
+        {
+          "text": "our",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "mom",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "left.",
+          "start": 1.21,
+          "end": 1.55
+        }
+      ]
+    },
+    {
+      "id": "s5-04",
+      "script": "Edna runs the library in a purple cardigan.",
+      "heard": "runs the library in a purple cardigan.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Edna",
+          "start": 8.84,
+          "end": 9.24
+        },
+        {
+          "text": "runs",
+          "start": 9.24,
+          "end": 9.54
+        },
+        {
+          "text": "the",
+          "start": 9.54,
+          "end": 9.74
+        },
+        {
+          "text": "library",
+          "start": 9.74,
+          "end": 9.96
+        },
+        {
+          "text": "in",
+          "start": 9.96,
+          "end": 10.4
+        },
+        {
+          "text": "a",
+          "start": 10.4,
+          "end": 10.48
+        },
+        {
+          "text": "purple",
+          "start": 10.48,
+          "end": 10.66
+        },
+        {
+          "text": "cardigan.",
+          "start": 10.66,
+          "end": 11.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Edna",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "runs",
+          "start": 0.19,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "library",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "in",
+          "start": 0.91,
+          "end": 1.35
+        },
+        {
+          "text": "a",
+          "start": 1.35,
+          "end": 1.43
+        },
+        {
+          "text": "purple",
+          "start": 1.43,
+          "end": 1.61
+        },
+        {
+          "text": "cardigan.",
+          "start": 1.61,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s5-05",
+      "script": "Every book costs one word at the desk.",
+      "heard": "Every book costs one word at the desk.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 12.0,
+          "end": 12.2
+        },
+        {
+          "text": "book",
+          "start": 12.2,
+          "end": 12.44
+        },
+        {
+          "text": "costs",
+          "start": 12.44,
+          "end": 12.72
+        },
+        {
+          "text": "one",
+          "start": 12.72,
+          "end": 13.0
+        },
+        {
+          "text": "word",
+          "start": 13.0,
+          "end": 13.24
+        },
+        {
+          "text": "at",
+          "start": 13.24,
+          "end": 13.36
+        },
+        {
+          "text": "the",
+          "start": 13.36,
+          "end": 13.44
+        },
+        {
+          "text": "desk.",
+          "start": 13.44,
+          "end": 13.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "book",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "costs",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "one",
+          "start": 0.67,
+          "end": 0.95
+        },
+        {
+          "text": "word",
+          "start": 0.95,
+          "end": 1.19
+        },
+        {
+          "text": "at",
+          "start": 1.19,
+          "end": 1.31
+        },
+        {
+          "text": "the",
+          "start": 1.31,
+          "end": 1.39
+        },
+        {
+          "text": "desk.",
+          "start": 1.39,
+          "end": 1.63
+        }
+      ]
+    },
+    {
+      "id": "s5-06",
+      "script": "Say a true word, or the library keeps it.",
+      "heard": "Say a true word, or the library keeps it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Say",
+          "start": 15.16,
+          "end": 15.18
+        },
+        {
+          "text": "a",
+          "start": 15.18,
+          "end": 15.26
+        },
+        {
+          "text": "true",
+          "start": 15.26,
+          "end": 15.38
+        },
+        {
+          "text": "word,",
+          "start": 15.38,
+          "end": 15.68
+        },
+        {
+          "text": "or",
+          "start": 15.98,
+          "end": 16.06
+        },
+        {
+          "text": "the",
+          "start": 16.06,
+          "end": 16.16
+        },
+        {
+          "text": "library",
+          "start": 16.16,
+          "end": 16.4
+        },
+        {
+          "text": "keeps",
+          "start": 16.4,
+          "end": 16.82
+        },
+        {
+          "text": "it.",
+          "start": 16.82,
+          "end": 17.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Say",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "a",
+          "start": 0.13,
+          "end": 0.21
+        },
+        {
+          "text": "true",
+          "start": 0.21,
+          "end": 0.33
+        },
+        {
+          "text": "word,",
+          "start": 0.33,
+          "end": 0.63
+        },
+        {
+          "text": "or",
+          "start": 0.93,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.11
+        },
+        {
+          "text": "library",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "keeps",
+          "start": 1.35,
+          "end": 1.77
+        },
+        {
+          "text": "it.",
+          "start": 1.77,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "id": "s5-07",
+      "script": "Last month, one boy paid sorry. Now he cannot say it.",
+      "heard": "Last month, one boy paid sorry. Now he cannot say it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 18.02,
+          "end": 18.14
+        },
+        {
+          "text": "month,",
+          "start": 18.14,
+          "end": 18.36
+        },
+        {
+          "text": "one",
+          "start": 18.5,
+          "end": 18.66
+        },
+        {
+          "text": "boy",
+          "start": 18.66,
+          "end": 18.82
+        },
+        {
+          "text": "paid",
+          "start": 18.82,
+          "end": 19.04
+        },
+        {
+          "text": "sorry.",
+          "start": 19.04,
+          "end": 19.26
+        },
+        {
+          "text": "Now",
+          "start": 19.66,
+          "end": 19.72
+        },
+        {
+          "text": "he",
+          "start": 19.72,
+          "end": 19.88
+        },
+        {
+          "text": "cannot",
+          "start": 19.88,
+          "end": 20.02
+        },
+        {
+          "text": "say",
+          "start": 20.02,
+          "end": 20.36
+        },
+        {
+          "text": "it.",
+          "start": 20.36,
+          "end": 20.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "month,",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "one",
+          "start": 0.45,
+          "end": 0.61
+        },
+        {
+          "text": "boy",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "paid",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "sorry.",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "Now",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "text": "he",
+          "start": 1.67,
+          "end": 1.83
+        },
+        {
+          "text": "cannot",
+          "start": 1.83,
+          "end": 1.97
+        },
+        {
+          "text": "say",
+          "start": 1.97,
+          "end": 2.31
+        },
+        {
+          "text": "it.",
+          "start": 2.31,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s5-08",
+      "script": "I brought Percy in for a library card.",
+      "heard": "I brought Percy in for a library card.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 21.08,
+          "end": 21.12
+        },
+        {
+          "text": "brought",
+          "start": 21.12,
+          "end": 21.28
+        },
+        {
+          "text": "Percy",
+          "start": 21.28,
+          "end": 21.54
+        },
+        {
+          "text": "in",
+          "start": 21.54,
+          "end": 21.8
+        },
+        {
+          "text": "for",
+          "start": 21.8,
+          "end": 21.96
+        },
+        {
+          "text": "a",
+          "start": 21.96,
+          "end": 22.06
+        },
+        {
+          "text": "library",
+          "start": 22.06,
+          "end": 22.26
+        },
+        {
+          "text": "card.",
+          "start": 22.26,
+          "end": 22.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "brought",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "Percy",
+          "start": 0.23,
+          "end": 0.49
+        },
+        {
+          "text": "in",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "for",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "a",
+          "start": 0.91,
+          "end": 1.01
+        },
+        {
+          "text": "library",
+          "start": 1.01,
+          "end": 1.21
+        },
+        {
+          "text": "card.",
+          "start": 1.21,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s5-09",
+      "script": "Edna said, 'He owes one word.'",
+      "heard": "Edna said he owes one word. She",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Edna",
+          "start": 24.0,
+          "end": 24.24
+        },
+        {
+          "text": "said,",
+          "start": 24.24,
+          "end": 24.52
+        },
+        {
+          "text": "'He",
+          "start": 24.52,
+          "end": 24.9
+        },
+        {
+          "text": "owes",
+          "start": 24.9,
+          "end": 25.08
+        },
+        {
+          "text": "one",
+          "start": 25.08,
+          "end": 25.34
+        },
+        {
+          "text": "word.'",
+          "start": 25.34,
+          "end": 25.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Edna",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "said,",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "'He",
+          "start": 0.47,
+          "end": 0.85
+        },
+        {
+          "text": "owes",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "one",
+          "start": 1.03,
+          "end": 1.29
+        },
+        {
+          "text": "word.'",
+          "start": 1.29,
+          "end": 1.65
+        }
+      ]
+    },
+    {
+      "id": "s5-10",
+      "script": "She pointed at Percy. 'Ask him which.'",
+      "heard": "pointed at Percy. Ask him which. Percy",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 26.74,
+          "end": 27.16
+        },
+        {
+          "text": "pointed",
+          "start": 27.16,
+          "end": 27.38
+        },
+        {
+          "text": "at",
+          "start": 27.38,
+          "end": 27.64
+        },
+        {
+          "text": "Percy.",
+          "start": 27.64,
+          "end": 27.78
+        },
+        {
+          "text": "'Ask",
+          "start": 28.24,
+          "end": 28.48
+        },
+        {
+          "text": "him",
+          "start": 28.48,
+          "end": 28.62
+        },
+        {
+          "text": "which.'",
+          "start": 28.62,
+          "end": 28.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "pointed",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "at",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "Percy.",
+          "start": 0.59,
+          "end": 0.73
+        },
+        {
+          "text": "'Ask",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "him",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "which.'",
+          "start": 1.57,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s5-11",
+      "script": "Percy pulled my sleeve. He shook his head.",
+      "heard": "pulled my sleeve. He shook his head.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Percy",
+          "start": 29.68,
+          "end": 30.18
+        },
+        {
+          "text": "pulled",
+          "start": 30.18,
+          "end": 30.48
+        },
+        {
+          "text": "my",
+          "start": 30.48,
+          "end": 30.68
+        },
+        {
+          "text": "sleeve.",
+          "start": 30.68,
+          "end": 30.96
+        },
+        {
+          "text": "He",
+          "start": 31.42,
+          "end": 31.46
+        },
+        {
+          "text": "shook",
+          "start": 31.46,
+          "end": 31.6
+        },
+        {
+          "text": "his",
+          "start": 31.6,
+          "end": 31.84
+        },
+        {
+          "text": "head.",
+          "start": 31.84,
+          "end": 32.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Percy",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "pulled",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.63
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "He",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "shook",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "text": "his",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "head.",
+          "start": 1.79,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "id": "s5-12",
+      "script": "Edna wore her purple cardigan and pushed a slip.",
+      "heard": "Edna wore her purple cardigan and pushed a slip.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Edna",
+          "start": 32.98,
+          "end": 33.22
+        },
+        {
+          "text": "wore",
+          "start": 33.22,
+          "end": 33.46
+        },
+        {
+          "text": "her",
+          "start": 33.46,
+          "end": 33.6
+        },
+        {
+          "text": "purple",
+          "start": 33.6,
+          "end": 33.88
+        },
+        {
+          "text": "cardigan",
+          "start": 33.88,
+          "end": 34.34
+        },
+        {
+          "text": "and",
+          "start": 34.34,
+          "end": 34.74
+        },
+        {
+          "text": "pushed",
+          "start": 34.74,
+          "end": 34.9
+        },
+        {
+          "text": "a",
+          "start": 34.9,
+          "end": 35.1
+        },
+        {
+          "text": "slip.",
+          "start": 35.1,
+          "end": 35.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Edna",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "wore",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "her",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "purple",
+          "start": 0.55,
+          "end": 0.83
+        },
+        {
+          "text": "cardigan",
+          "start": 0.83,
+          "end": 1.29
+        },
+        {
+          "text": "and",
+          "start": 1.29,
+          "end": 1.69
+        },
+        {
+          "text": "pushed",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "a",
+          "start": 1.85,
+          "end": 2.05
+        },
+        {
+          "text": "slip.",
+          "start": 2.05,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s5-13",
+      "script": "The fine was one word, written small.",
+      "heard": "The fine was one word, written small.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 36.0,
+          "end": 36.12
+        },
+        {
+          "text": "fine",
+          "start": 36.12,
+          "end": 36.3
+        },
+        {
+          "text": "was",
+          "start": 36.3,
+          "end": 36.5
+        },
+        {
+          "text": "one",
+          "start": 36.5,
+          "end": 36.68
+        },
+        {
+          "text": "word,",
+          "start": 36.68,
+          "end": 36.92
+        },
+        {
+          "text": "written",
+          "start": 37.14,
+          "end": 37.26
+        },
+        {
+          "text": "small.",
+          "start": 37.26,
+          "end": 37.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "fine",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "was",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "text": "one",
+          "start": 0.45,
+          "end": 0.63
+        },
+        {
+          "text": "word,",
+          "start": 0.63,
+          "end": 0.87
+        },
+        {
+          "text": "written",
+          "start": 1.09,
+          "end": 1.21
+        },
+        {
+          "text": "small.",
+          "start": 1.21,
+          "end": 1.57
+        }
+      ]
+    },
+    {
+      "id": "s5-14",
+      "script": "She held out the pen. 'Sign your name.'",
+      "heard": "She held out the pen. Sign your name. Pay",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 39.04,
+          "end": 39.16
+        },
+        {
+          "text": "held",
+          "start": 39.16,
+          "end": 39.34
+        },
+        {
+          "text": "out",
+          "start": 39.34,
+          "end": 39.54
+        },
+        {
+          "text": "the",
+          "start": 39.54,
+          "end": 39.68
+        },
+        {
+          "text": "pen.",
+          "start": 39.68,
+          "end": 39.84
+        },
+        {
+          "text": "'Sign",
+          "start": 40.36,
+          "end": 40.36
+        },
+        {
+          "text": "your",
+          "start": 40.36,
+          "end": 40.52
+        },
+        {
+          "text": "name.'",
+          "start": 40.52,
+          "end": 40.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "out",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.63
+        },
+        {
+          "text": "pen.",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "'Sign",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "your",
+          "start": 1.31,
+          "end": 1.47
+        },
+        {
+          "text": "name.'",
+          "start": 1.47,
+          "end": 1.75
+        }
+      ]
+    },
+    {
+      "id": "s5-15",
+      "script": "Pay with JUDE, or PERCY?",
+      "heard": "with Jude or Percy.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Pay",
+          "start": 41.8,
+          "end": 42.16
+        },
+        {
+          "text": "with",
+          "start": 42.16,
+          "end": 42.3
+        },
+        {
+          "text": "JUDE,",
+          "start": 42.3,
+          "end": 42.48
+        },
+        {
+          "text": "or",
+          "start": 42.48,
+          "end": 42.82
+        },
+        {
+          "text": "PERCY?",
+          "start": 42.82,
+          "end": 42.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Pay",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "with",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "JUDE,",
+          "start": 0.25,
+          "end": 0.43
+        },
+        {
+          "text": "or",
+          "start": 0.43,
+          "end": 0.77
+        },
+        {
+          "text": "PERCY?",
+          "start": 0.77,
+          "end": 0.91
+        }
+      ]
+    },
+    {
+      "id": "s5-16",
+      "script": "I looked at the slip. It already said JUDE.",
+      "heard": "I looked at the slip. It already said Jude.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 44.98,
+          "end": 45.14
+        },
+        {
+          "text": "looked",
+          "start": 45.14,
+          "end": 45.3
+        },
+        {
+          "text": "at",
+          "start": 45.3,
+          "end": 45.46
+        },
+        {
+          "text": "the",
+          "start": 45.46,
+          "end": 45.56
+        },
+        {
+          "text": "slip.",
+          "start": 45.56,
+          "end": 45.8
+        },
+        {
+          "text": "It",
+          "start": 46.18,
+          "end": 46.24
+        },
+        {
+          "text": "already",
+          "start": 46.24,
+          "end": 46.38
+        },
+        {
+          "text": "said",
+          "start": 46.38,
+          "end": 46.76
+        },
+        {
+          "text": "JUDE.",
+          "start": 46.76,
+          "end": 47.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "at",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.41,
+          "end": 0.51
+        },
+        {
+          "text": "slip.",
+          "start": 0.51,
+          "end": 0.75
+        },
+        {
+          "text": "It",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "already",
+          "start": 1.19,
+          "end": 1.33
+        },
+        {
+          "text": "said",
+          "start": 1.33,
+          "end": 1.71
+        },
+        {
+          "text": "JUDE.",
+          "start": 1.71,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s5-17",
+      "script": "Percy called my name in May. I did not answer.",
+      "heard": "Percy called my name in May. I did not answer.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Percy",
+          "start": 48.0,
+          "end": 48.2
+        },
+        {
+          "text": "called",
+          "start": 48.2,
+          "end": 48.52
+        },
+        {
+          "text": "my",
+          "start": 48.52,
+          "end": 48.72
+        },
+        {
+          "text": "name",
+          "start": 48.72,
+          "end": 48.88
+        },
+        {
+          "text": "in",
+          "start": 48.88,
+          "end": 49.04
+        },
+        {
+          "text": "May.",
+          "start": 49.04,
+          "end": 49.18
+        },
+        {
+          "text": "I",
+          "start": 49.56,
+          "end": 49.58
+        },
+        {
+          "text": "did",
+          "start": 49.58,
+          "end": 49.72
+        },
+        {
+          "text": "not",
+          "start": 49.72,
+          "end": 49.88
+        },
+        {
+          "text": "answer.",
+          "start": 49.88,
+          "end": 50.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Percy",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "called",
+          "start": 0.15,
+          "end": 0.47
+        },
+        {
+          "text": "my",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "name",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "in",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "May.",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "I",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "did",
+          "start": 1.53,
+          "end": 1.67
+        },
+        {
+          "text": "not",
+          "start": 1.67,
+          "end": 1.83
+        },
+        {
+          "text": "answer.",
+          "start": 1.83,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s5-18",
+      "script": "I stood up and said, 'Percy, I am here.'",
+      "heard": "I stood up and said, Percy, I am here.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.1,
+          "end": 51.12
+        },
+        {
+          "text": "stood",
+          "start": 51.12,
+          "end": 51.3
+        },
+        {
+          "text": "up",
+          "start": 51.3,
+          "end": 51.44
+        },
+        {
+          "text": "and",
+          "start": 51.44,
+          "end": 51.54
+        },
+        {
+          "text": "said,",
+          "start": 51.54,
+          "end": 51.76
+        },
+        {
+          "text": "'Percy,",
+          "start": 52.04,
+          "end": 52.12
+        },
+        {
+          "text": "I",
+          "start": 52.52,
+          "end": 52.66
+        },
+        {
+          "text": "am",
+          "start": 52.66,
+          "end": 52.78
+        },
+        {
+          "text": "here.'",
+          "start": 52.78,
+          "end": 52.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "stood",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "up",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "text": "and",
+          "start": 0.39,
+          "end": 0.49
+        },
+        {
+          "text": "said,",
+          "start": 0.49,
+          "end": 0.71
+        },
+        {
+          "text": "'Percy,",
+          "start": 0.99,
+          "end": 1.07
+        },
+        {
+          "text": "I",
+          "start": 1.47,
+          "end": 1.61
+        },
+        {
+          "text": "am",
+          "start": 1.61,
+          "end": 1.73
+        },
+        {
+          "text": "here.'",
+          "start": 1.73,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s5-19",
+      "script": "Percy looked at me and said, 'Jude?'",
+      "heard": "Percy looked at me and said, Jude. Libraries",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Percy",
+          "start": 54.02,
+          "end": 54.26
+        },
+        {
+          "text": "looked",
+          "start": 54.26,
+          "end": 54.48
+        },
+        {
+          "text": "at",
+          "start": 54.48,
+          "end": 54.68
+        },
+        {
+          "text": "me",
+          "start": 54.68,
+          "end": 54.78
+        },
+        {
+          "text": "and",
+          "start": 54.78,
+          "end": 54.86
+        },
+        {
+          "text": "said,",
+          "start": 54.86,
+          "end": 55.08
+        },
+        {
+          "text": "'Jude?'",
+          "start": 55.6,
+          "end": 55.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Percy",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "looked",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "at",
+          "start": 0.43,
+          "end": 0.63
+        },
+        {
+          "text": "me",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "and",
+          "start": 0.73,
+          "end": 0.81
+        },
+        {
+          "text": "said,",
+          "start": 0.81,
+          "end": 1.03
+        },
+        {
+          "text": "'Jude?'",
+          "start": 1.55,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s5-20",
+      "script": "Libraries take one word. But say it.",
+      "heard": "take one word, but say it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Libraries",
+          "start": 56.94,
+          "end": 57.34
+        },
+        {
+          "text": "take",
+          "start": 57.34,
+          "end": 57.74
+        },
+        {
+          "text": "one",
+          "start": 57.74,
+          "end": 57.94
+        },
+        {
+          "text": "word.",
+          "start": 57.94,
+          "end": 58.2
+        },
+        {
+          "text": "But",
+          "start": 58.48,
+          "end": 58.54
+        },
+        {
+          "text": "say",
+          "start": 58.54,
+          "end": 58.7
+        },
+        {
+          "text": "it.",
+          "start": 58.7,
+          "end": 58.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Libraries",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "take",
+          "start": 0.29,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.89
+        },
+        {
+          "text": "word.",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "But",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "say",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "it.",
+          "start": 1.65,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s5-21",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s5-22",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    }
+  ]
+}

@@ -82,3 +82,11 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 ### Resolution (2026-12-25, batch-2026-12-25 re-run)
 - Re-run 51735789812 (workflow regenerated from render-1224-v7) passed: prepare, sanity, all 5 renders (format + 64.9-65.1 s gate) and publish succeeded. Release batch-2026-12-25 holds 10 assets (5 MP4 + 5 contact sheets).
 - No open CI failure at the start of the 2026-12-26 batch.
+
+## 2026-12-26 (batch-2026-12-26-christmas) - closed, no open failure
+- Run 51805124549 (render-1226-christmas-v1) passed: prepare, sanity, all 5 renders and publish succeeded; release batch-2026-12-26-christmas holds 10 assets.
+- Run 51807418138 (render-1226-christmas-snowfix-v1, story-snow-street re-render) passed and the release still holds 10 assets. The snow MP4 Whisper check passed 21/21 after that run.
+- No row in this log is open (no row without a fix, no re-run marked in progress) at the start of the 2026-12-27 batch.
+
+## 2026-12-27 05:35Z - batch-2026-12-27 pre-flight CI check
+- Opened `docs/CI-FAILURES.md` on main and checked the latest GitHub Actions runs in Tyty97299/techin60: the two latest runs are 51807418138 (snowfix, success) and 51805124549 (render-1226-christmas-v1, success). Nothing is open and nothing is in progress. No fix was needed before building batch-2026-12-27.

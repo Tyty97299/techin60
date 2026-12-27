@@ -37,6 +37,7 @@ _NUM = {
     "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven",
     "8": "eight", "9": "nine", "10": "ten", "11": "eleven", "12": "twelve", "13": "thirteen", "14": "fourteen",
     "15": "fifteen", "16": "sixteen", "17": "seventeen", "18": "eighteen", "19": "nineteen", "20": "twenty",
+    "30": "thirty", "40": "forty", "50": "fifty", "60": "sixty", "70": "seventy", "80": "eighty", "90": "ninety", "100": "hundred",
 }
 
 
@@ -84,15 +85,43 @@ def build_mix(slug: str) -> tuple[Path, list[float]]:
     return wav, starts
 
 
-def transcribe(path: Path, model):
-    r = model.transcribe(str(path), word_timestamps=True, fp16=False, language="en", condition_on_previous_text=True)
-    heard = []
-    for seg in r["segments"]:
-        for w in seg.get("words", []):
-            t = w["word"].strip()
-            if t:
-                heard.append({"text": t, "start": round(float(w["start"]), 3), "end": round(float(w["end"]), 3)})
-    return heard, r["text"].strip()
+def transcribe(path: Path, model, starts=None, scenes=None):
+    if not starts or not scenes:
+        r = model.transcribe(str(path), word_timestamps=True, fp16=False, language="en", condition_on_previous_text=False)
+        heard = []
+        for seg in r["segments"]:
+            for w in seg.get("words", []):
+                t = w["word"].strip()
+                if t:
+                    heard.append({"text": t, "start": round(float(w["start"]), 3), "end": round(float(w["end"]), 3)})
+        return heard, r["text"].strip()
+    # Chunked transcription (12 s windows): whole-file decoding with word
+    # timestamps can drop whole blocks of fast, close-mic speech.
+    audio = decode(path)
+    heard, texts = [], []
+    tmp = MIX / "_chunk.wav"
+    total = len(audio) / SR
+    a0 = 0.0
+    while a0 < total - 0.05:
+        b0 = min(total, a0 + 12.0)
+        spoken = any(
+            sc["voice"].split() and starts[i] < b0 - 0.02 and (starts[i + 1] if i + 1 < len(starts) else total) > a0 + 0.02
+            for i, sc in enumerate(scenes)
+        )
+        if not spoken:
+            a0 = b0
+            continue
+        seg = audio[int(a0 * SR):int(b0 * SR)]
+        sf.write(str(tmp), seg, SR)
+        r = model.transcribe(str(tmp), word_timestamps=True, fp16=False, language="en", condition_on_previous_text=False)
+        for sg in r["segments"]:
+            for w in sg.get("words", []):
+                t = w["word"].strip()
+                if t:
+                    heard.append({"text": t, "start": round(float(w["start"]) + a0, 3), "end": round(float(w["end"]) + a0, 3)})
+        texts.append(r["text"].strip())
+        a0 = b0
+    return heard, " ".join(t for t in texts if t).strip()
 
 
 def align_tokens(tokens: list[str], heard: list[dict], dur: float):
@@ -175,9 +204,15 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
             else:
                 if a - 0.02 <= m["start"] < b - 0.02:
                     scene_mism.append({"script": m["script"], "heard": m["heard"]})
-        edits = len(scene_mism)
-        acc = round(1.0 - edits / max(1, len(toks)), 3)
-        match = not scene_mism
+        if not toks:
+            # silent shot (sting / ask card): nothing to match; ignore Whisper hallucination on silence
+            scene_mism = []
+            acc = 1.0
+            match = True
+        else:
+            edits = len(scene_mism)
+            acc = round(1.0 - edits / max(1, len(toks)), 3)
+            match = not scene_mism
         rows.append({"id": sc["id"], "script": sc["voice"], "heard": lines_heard, "match": match, "accuracy": acc, "mismatches": scene_mism, "words_global": [{"text": tokens[i], "start": times[i][0], "end": times[i][1]} for i in idx], "words_in_shot": words})
         if not match:
             bad_scenes[sc["id"]] = scene_mism
@@ -228,7 +263,7 @@ def main(argv):
         for slug in rest:
             ep = json.loads((EP / f"{slug}.json").read_text())
             wav, starts = build_mix(slug)
-            heard, text = transcribe(wav, model)
+            heard, text = transcribe(wav, model, starts, ep["scenes"])
             bad += check(slug, ep, heard, text, starts, True, model_name)
     elif mode == "mp4":
         for item in rest:
@@ -241,7 +276,7 @@ def main(argv):
             for sc in ep["scenes"]:
                 starts.append(frame / 30.0)
                 frame += int(round(sc["seconds"] * 30))
-            heard, text = transcribe(wav, model)
+            heard, text = transcribe(wav, model, starts, ep["scenes"])
             n = check(slug, ep, heard, text, starts, False, model_name)
             bad += n
             print(f"   MP4 check {slug}: {'PASS' if n == 0 else 'FAIL'}", flush=True)
