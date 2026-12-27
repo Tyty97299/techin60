@@ -14,7 +14,7 @@ env:
   GH_REPO: Tyty97299/techin60
   BATCH_SLUGS: story-diner-tab story-town-gate story-noon-song story-lost-names story-library-word
   RELEASE_TAG: batch-2026-12-27
-  SYNC_URL: https://pomf2.lain.la/f/o6tbnlk1.tar.gz
+  SYNC_URL: https://pomf2.lain.la/f/piyg6lvm.tar.gz
 
 jobs:
   prepare:
@@ -121,12 +121,8 @@ jobs:
       max-parallel: 2
       matrix:
         slug:
-          # order = posting order: 08:00, 11:00, 14:00, 17:00, 20:00 ET (2026-12-27)
-          - story-diner-tab
+          # re-render of story-town-gate only (line s2-08 clearer: wanted to leave); the other 4 MP4s on the release are unchanged
           - story-town-gate
-          - story-noon-song
-          - story-lost-names
-          - story-library-word
     steps:
       - uses: actions/checkout@v4
         with:
