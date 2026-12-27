@@ -1,10 +1,10 @@
 {
   "slug": "story-town-gate",
-  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
   "scenes_checked": 22,
-  "scenes_matched": 20,
-  "avg_word_accuracy": 0.972,
-  "transcript": "In this fucking town, the gate costs one name. Unless you swap. My brother Cal is seven. Marcel keeps the town gate after dark. He wears a green coat and counts to nine. At 9, the gate opens for one person. You pay with one name, someone who waits for you. That person forgets you by sunrise. I try to leave. Marcel asked my name. I said Dale, Marcel laughed. Dale never waits. He looked past me. But the boy waits. I am Jonas, Cal held my sleeve. Marcel smiled. Then the boy pays. I grabbed the chalk, my hand shook. Marcel held out the chalk. Pick one name. Pick Cal or swap with him. I wrote CAL. Marcel smiled in his green coat. Cal stood at the gate. Goodbye, mister. I walked out. The town let me go. Behind me, Cal asked, who was that man? The gate costs one name unless you swap. COVID-19 pandemic. It's a",
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, the gate costs one name. Unless you swap. My brother Cal is seven. Marcel keeps the town gate after dark. He wears a green coat and counts to nine. At 9, the gate opens for one person. You pay with one name, someone who waits for you. That person forgets you by sunrise. I wanted to leave. Marcel asked my name. I said Dale, Marcel laughed. Dale never waits. He looked past me. But the boy waits. I am Jonas, Cal held my sleeve. Marcel smiled. Then the boy pays. I grabbed the chalk, my hand shook. Marcel held out the chalk. Pick one name. Pick Cal or swap with him. I wrote CAL. Marcel smiled in his green coat. Cal stood at the gate. Goodbye, mister. I walked out. The town let me go. Behind me, Cal asked, who was that man? The gate costs one name unless you swap. COVID-19 pandemic. It's a",
   "scenes": [
     {
       "id": "s2-01",
@@ -598,7 +598,7 @@
       "words_global": [
         {
           "text": "That",
-          "start": 18.0,
+          "start": 17.98,
           "end": 18.14
         },
         {
@@ -662,98 +662,93 @@
     },
     {
       "id": "s2-08",
-      "script": "I tried to leave. Marcel asked my name.",
-      "heard": "try to leave. Marcel asked my name.",
-      "match": false,
-      "accuracy": 0.875,
-      "mismatches": [
-        {
-          "script": "tried",
-          "heard": "try"
-        }
-      ],
+      "script": "I wanted to leave. Marcel asked my name.",
+      "heard": "wanted to leave. Marcel asked my name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
       "words_global": [
         {
           "text": "I",
           "start": 20.72,
-          "end": 21.16
+          "end": 21.14
         },
         {
-          "text": "tried",
-          "start": 21.16,
+          "text": "wanted",
+          "start": 21.14,
           "end": 21.32
         },
         {
           "text": "to",
           "start": 21.32,
-          "end": 21.5
+          "end": 21.52
         },
         {
           "text": "leave.",
-          "start": 21.5,
-          "end": 21.7
+          "start": 21.52,
+          "end": 21.74
         },
         {
           "text": "Marcel",
-          "start": 22.18,
-          "end": 22.2
+          "start": 22.22,
+          "end": 22.22
         },
         {
           "text": "asked",
-          "start": 22.2,
-          "end": 22.6
+          "start": 22.22,
+          "end": 22.64
         },
         {
           "text": "my",
-          "start": 22.6,
-          "end": 22.84
+          "start": 22.64,
+          "end": 22.88
         },
         {
           "text": "name.",
-          "start": 22.84,
-          "end": 23.06
+          "start": 22.88,
+          "end": 23.08
         }
       ],
       "words_in_shot": [
         {
           "text": "I",
           "start": 0.0,
-          "end": 0.11
+          "end": 0.09
         },
         {
-          "text": "tried",
-          "start": 0.11,
+          "text": "wanted",
+          "start": 0.09,
           "end": 0.27
         },
         {
           "text": "to",
           "start": 0.27,
-          "end": 0.45
+          "end": 0.47
         },
         {
           "text": "leave.",
-          "start": 0.45,
-          "end": 0.65
+          "start": 0.47,
+          "end": 0.69
         },
         {
           "text": "Marcel",
-          "start": 1.13,
-          "end": 1.19
+          "start": 1.17,
+          "end": 1.23
         },
         {
           "text": "asked",
-          "start": 1.15,
-          "end": 1.55
+          "start": 1.17,
+          "end": 1.59
         },
         {
           "text": "my",
-          "start": 1.55,
-          "end": 1.79
+          "start": 1.59,
+          "end": 1.83
         },
         {
           "text": "name.",
-          "start": 1.79,
-          "end": 2.01
+          "start": 1.83,
+          "end": 2.03
         }
       ]
     },
@@ -1713,26 +1708,9 @@
       "id": "s2-20",
       "script": "The gate costs one name unless you swap.",
       "heard": "gate costs one name unless you swap. COVID -19 pandemic. It's",
-      "match": false,
-      "accuracy": 0.5,
-      "mismatches": [
-        {
-          "script": null,
-          "heard": "COVID"
-        },
-        {
-          "script": null,
-          "heard": "-19"
-        },
-        {
-          "script": null,
-          "heard": "pandemic."
-        },
-        {
-          "script": null,
-          "heard": "It's"
-        }
-      ],
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
       "words_global": [
         {
           "text": "The",

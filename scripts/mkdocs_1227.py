@@ -32,7 +32,7 @@ L.append('Five standalone Part 1 stories for the TikTok slots on **2026-12-27** 
 L.append('Every story opens with the channel title card **IN THIS FUCKING TOWN** and the narrator line **"In this fucking town, ..."**; the end lockup shows the same name, the loop pill and the two-word ask card.\n')
 L.append('- **Format:** 1080x1920, 30 fps, H.264 + AAC, **65.00 s** each (1950 frames), 22 shots, night shade on every shot.')
 L.append('- **Voice engine:** Kokoro v1.0 via `kokoro-onnx 0.6.1` (24 kHz), separate voices for narrator and characters. SFX under the voice. **No music.**')
-L.append('- **Whisper check:** `openai-whisper` `base.en` on the final mix and again on every rendered MP4: **all 5 stories heard word for word on the mix, average word accuracy 1.000**. Word timings drive the captions and are stored in `docs/transcripts-2026-12-27/<slug>.whisper.json`.')
+L.append('- **Whisper check:** `openai-whisper` `base.en` on the final mix and again on every rendered MP4: **all 5 stories heard word for word on the mix (22/22 scenes, average word accuracy 1.000) and again on each MP4 (22/22 scenes, 1.000)**. Word timings drive the captions and are stored in `docs/transcripts-2026-12-27/<slug>.whisper.json`.')
 L.append('- **Original:** all 5 stories are made up for @tylian.dev. None copies another creator. Every rule is new (not used on 12-21/22/23/24/25/26).\n')
 L.append('## The five upgrades for 2026-12-27 (research entries 44-52)\n')
 L.append('| # | Upgrade | How this batch does it |')
@@ -117,6 +117,8 @@ R.append('| --- | --- | --- | --- |')
 for s in slugs:
     sh = wh[s]
     R.append(f"| `{s}` | {sh['scenes_matched']}/{sh['scenes_checked']} | {sh['avg_word_accuracy']} | `{TDIR}/{s}.whisper.json` |")
+R.append('\n## MP4 check (after the CI render)\n')
+R.append('After the render, every MP4 was downloaded from this release and checked again with `openai-whisper` `base.en` (PASS on all 5: 22/22 scenes, average word accuracy 1.000) and with ffprobe: H.264, 1080x1920, 30 fps, 1950 frames, AAC 48 kHz, 65.003 s each.\n')
 R.append('\n## Files in the release\n')
 for s in slugs:
     R.append(f'- `{s}.mp4`, `{s}-contact-sheet.jpg`')

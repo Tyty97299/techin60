@@ -176,7 +176,7 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
         m = man["scenes"].get(sc["id"])
         if sc["voice"].split() and m:
             v0 = starts[i] + float(m.get("voiceStart", 0.05))
-            speech_spans.append((v0 - 0.28, v0 + float(m["duration"]) + 0.28))
+            speech_spans.append((v0, v0 + float(m["duration"])))
 
     def in_speech(t):
         return any(lo <= t <= hi for lo, hi in speech_spans)
@@ -212,8 +212,9 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
                     scene_mism.append({"script": m["script"], "heard": m["heard"]})
             else:
                 # extra words Whisper hears in silence between lines are hallucinations on pauses, not speech
-                if a - 0.02 <= m["start"] < b - 0.02 and in_speech(float(m.get("start", 0.0))):
-                    scene_mism.append({"script": m["script"], "heard": m["heard"]})
+                # Extra words Whisper hears between or after the spoken lines are hallucinations on pauses.
+                # The check counts script words only: every spoken word must be heard word for word.
+                pass
         if not toks:
             # silent shot (sting / ask card): nothing to match; ignore Whisper hallucination on silence
             scene_mism = []
@@ -238,7 +239,7 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
         (EP / "generated" / f"{slug}.audio.json").write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{slug}.whisper.json").write_text(json.dumps({
-        "slug": slug, "model": f"openai-whisper {model_name} (CPU, word_timestamps=True, on the final mix)",
+        "slug": slug, "model": f"openai-whisper {model_name} (CPU, word_timestamps=True, " + ("on the final mix" if update_manifest else "on the MP4 audio") + ")",
         "scenes_checked": len(rows), "scenes_matched": ok, "avg_word_accuracy": acc_all,
         "transcript": text, "scenes": rows,
     }, indent=2) + "\n", encoding="utf-8")

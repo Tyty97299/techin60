@@ -54,6 +54,11 @@ Five new Part 1 stories for 2026-12-27 under **In this fucking town** (handle `i
 | `story-lost-names` | 22/22 | 1.0 | `docs/transcripts-2026-12-27/story-lost-names.whisper.json` |
 | `story-library-word` | 22/22 | 1.0 | `docs/transcripts-2026-12-27/story-library-word.whisper.json` |
 
+## MP4 check (after the CI render)
+
+After the render, every MP4 was downloaded from this release and checked again with `openai-whisper` `base.en` (PASS on all 5: 22/22 scenes, average word accuracy 1.000) and with ffprobe: H.264, 1080x1920, 30 fps, 1950 frames, AAC 48 kHz, 65.003 s each.
+
+
 ## Files in the release
 
 - `story-diner-tab.mp4`, `story-diner-tab-contact-sheet.jpg`

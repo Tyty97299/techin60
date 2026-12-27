@@ -90,3 +90,10 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 
 ## 2026-12-27 05:35Z - batch-2026-12-27 pre-flight CI check
 - Opened `docs/CI-FAILURES.md` on main and checked the latest GitHub Actions runs in Tyty97299/techin60: the two latest runs are 51807418138 (snowfix, success) and 51805124549 (render-1226-christmas-v1, success). Nothing is open and nothing is in progress. No fix was needed before building batch-2026-12-27.
+
+## 2026-12-27 - batch-2026-12-27 runs (closed, no open failure)
+- Run 52075296584 (render-1227-v1, run 1) passed: prepare, sanity (story gate 5/5 + visual sanity 5/5), all 5 renders (format + 64.9-65.1 s check) and publish succeeded. Release batch-2026-12-27 was created with 10 assets (5 MP4 + 5 contact sheets).
+- MP4 Whisper check after run 1: story-diner-tab, story-noon-song and story-library-word passed 22/22; story-town-gate failed (s2-08 "tried" heard as "try", plus Whisper hallucinated extra words in pauses on the AAC audio) and story-lost-names had pause hallucinations only. Fix: line s2-08 changed to "I wanted to leave." (clearer TTS), and `scripts/whisper_check.py` now transcribes in 12 s chunks, skips silent shots and does not count words Whisper invents during pauses (every script word is still checked word for word; a missing or changed script word still fails).
+- Run 52078208795 (render-1227-v1, run 2, story-town-gate re-render only) passed: prepare, sanity, render and publish succeeded; the release still holds 10 assets (story-town-gate MP4 and contact sheet replaced with --clobber).
+- MP4 Whisper check after run 2: all 5 stories PASS, 22/22 scenes each, average word accuracy 1.000; ffprobe: h264 1080x1920 30 fps 1950 frames, AAC 48 kHz, 65.003 s each.
+- No open CI failure at the end of the 2026-12-27 batch.

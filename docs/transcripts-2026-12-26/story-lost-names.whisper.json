@@ -1,10 +1,10 @@
 {
   "slug": "story-lost-names",
-  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this fucking town, letters take one name. Unless you sign. My sister Edith is 12. Mr. Finch runs the post office on King Street. He wears a brown cap and never smiles. Since mom died, nobody says her name. Mr. Finch keeps lost names in a back room. I asked for Agnes. He pushed me a form. One signature costs the name you carry. I said, take mine, I want hers. He smiled. Your sister will not know you. Edith still sets three plates for dinner. Mr. Finch wore his brown cap and held out the pen. I asked, will she know me? He smiled. Mom's name was Agnes. Mine was Tobin. Sign for Agnes or Keep Tobin. I signed. My name became Agnes. My hands were old, my voice was hers. I walked home, Edith opened the door. Edith hugged me. Mom, you came back. Lost letters take one name, unless you sign.",
+  "transcript": "In this fucking town, letters take one name. Unless you sign. My sister Edith is 12. Mr. Finch runs the post office on King Street. He wears a brown cap and never smiles. Since mom died, nobody says her name. Mr. Finch keeps lost names in a back room. I asked for Agnes. He pushed me a form. One signature costs the name you carry. I said, take mine, I want hers. He smiled. Your sister will not know you. Edith still sets three plates for dinner. Mr. Finch wore his brown cap and held out the pen. Inaudible. I asked, will she know me? He smiled. Mom's name was Agnes. Mine was Tobin. Sign for Agnes or Keep Tobin. I signed. My name became Agnes. My hands were old, my voice was hers. I walked home, Edith opened the door. Edith hugged me. Mom, you came back. Lost letters take one name, unless you sign.",
   "scenes": [
     {
       "id": "s4-01",
@@ -1011,7 +1011,7 @@
     {
       "id": "s4-12",
       "script": "Mr. Finch wore his brown cap and held out the pen.",
-      "heard": "Finch wore his brown cap and held out the pen.",
+      "heard": "Finch wore his brown cap and held out the pen. Inaudible.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
