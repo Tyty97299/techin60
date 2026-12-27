@@ -259,7 +259,7 @@ STORIES.append({
         ("That person forgets you by sunrise.", "forgets",
          "mover:sly,hero:shock,kid:fear,friend:fear",
          {"stickers": [burst("FORGETS YOU")], "props": {"hum": 0.6, "burst": 0.3}, "cliffhanger": True}),
-        ("I tried to leave. Marcel asked my name.", "asked",
+        ("I wanted to leave. Marcel asked my name.", "asked",
          "hero:fear,mover:sly,kid:sad",
          {"props": {"hum": 0.65, "burst": 0.25}}),
         ("I said Dale. Marcel laughed. 'Dale never waits.'", "Dale",

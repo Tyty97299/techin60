@@ -4,7 +4,7 @@
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this fucking town, the gate costs one name. Unless you swap. My brother Cal is seven. Marcel keeps the town gate after dark. He wears a green coat and counts to nine. At 9, the gate opens for one person. You pay with one name, someone who waits for you. That person forgets you by sunrise. I tried to leave. Marcel asked my name. I said Dale, Marcel laughed. Dale never waits. He looked past me. But the boy waits. I am Jonas, Cal held my sleeve. Marcel smiled. Then the boy pays. I grabbed the chalk, my hand shook. Marcel held out the chalk. Pick one name. Pick Cal or swap with him. I wrote CAL. Marcel smiled in his green coat. Cal stood at the gate. Goodbye, mister. I walked out. The town let me go. Behind me, Cal asked, who was that man? The gate costs one name unless you swap.",
+  "transcript": "In this fucking town, the gate costs one name. Unless you swap. My brother Cal is seven. Marcel keeps the town gate after dark. He wears a green coat and counts to nine. At 9, the gate opens for one person. You pay with one name, someone who waits for you. That person forgets you by sunrise. I wanted to leave. Marcel asked my name. I said Dale, Marcel laughed. Dale never waits. He looked past me. But the boy waits. I am Jonas, Cal held my sleeve. Marcel smiled. Then the boy pays. I grabbed the chalk, my hand shook. Marcel held out the chalk. Pick one name. Pick Cal or swap with him. I wrote CAL. Marcel smiled in his green coat. Cal stood at the gate. Goodbye, mister. I walked out. The town let me go. Behind me, Cal asked, who was that man? The gate costs one name unless you swap.",
   "scenes": [
     {
       "id": "s2-01",
@@ -662,8 +662,8 @@
     },
     {
       "id": "s2-08",
-      "script": "I tried to leave. Marcel asked my name.",
-      "heard": "tried to leave. Marcel asked my name.",
+      "script": "I wanted to leave. Marcel asked my name.",
+      "heard": "wanted to leave. Marcel asked my name.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -674,39 +674,39 @@
           "end": 21.14
         },
         {
-          "text": "tried",
+          "text": "wanted",
           "start": 21.14,
-          "end": 21.32
+          "end": 21.3
         },
         {
           "text": "to",
-          "start": 21.32,
+          "start": 21.3,
           "end": 21.5
         },
         {
           "text": "leave.",
           "start": 21.5,
-          "end": 21.7
+          "end": 21.72
         },
         {
           "text": "Marcel",
-          "start": 22.18,
-          "end": 22.18
+          "start": 22.2,
+          "end": 22.2
         },
         {
           "text": "asked",
-          "start": 22.18,
-          "end": 22.6
+          "start": 22.2,
+          "end": 22.62
         },
         {
           "text": "my",
-          "start": 22.6,
-          "end": 22.82
+          "start": 22.62,
+          "end": 22.86
         },
         {
           "text": "name.",
-          "start": 22.82,
-          "end": 23.04
+          "start": 22.86,
+          "end": 23.06
         }
       ],
       "words_in_shot": [
@@ -716,39 +716,39 @@
           "end": 0.09
         },
         {
-          "text": "tried",
+          "text": "wanted",
           "start": 0.09,
-          "end": 0.27
+          "end": 0.25
         },
         {
           "text": "to",
-          "start": 0.27,
+          "start": 0.25,
           "end": 0.45
         },
         {
           "text": "leave.",
           "start": 0.45,
-          "end": 0.65
+          "end": 0.67
         },
         {
           "text": "Marcel",
-          "start": 1.13,
-          "end": 1.19
+          "start": 1.15,
+          "end": 1.21
         },
         {
           "text": "asked",
-          "start": 1.13,
-          "end": 1.55
+          "start": 1.15,
+          "end": 1.57
         },
         {
           "text": "my",
-          "start": 1.55,
-          "end": 1.77
+          "start": 1.57,
+          "end": 1.81
         },
         {
           "text": "name.",
-          "start": 1.77,
-          "end": 1.99
+          "start": 1.81,
+          "end": 2.01
         }
       ]
     },

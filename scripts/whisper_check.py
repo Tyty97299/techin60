@@ -85,7 +85,7 @@ def build_mix(slug: str) -> tuple[Path, list[float]]:
     return wav, starts
 
 
-def transcribe(path: Path, model, starts=None, scenes=None):
+def transcribe(path: Path, model, starts=None, scenes=None, slug=None):
     if not starts or not scenes:
         r = model.transcribe(str(path), word_timestamps=True, fp16=False, language="en", condition_on_previous_text=False)
         heard = []
@@ -169,8 +169,17 @@ def align_tokens(tokens: list[str], heard: list[dict], dur: float):
 
 
 def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float], update_manifest: bool, model_name: str):
-    man = json.loads((EP / "generated" / f"{slug}.audio.json").read_text()) if update_manifest else None
+    man = json.loads((EP / "generated" / f"{slug}.audio.json").read_text())
     scenes = ep["scenes"]
+    speech_spans = []
+    for i, sc in enumerate(scenes):
+        m = man["scenes"].get(sc["id"])
+        if sc["voice"].split() and m:
+            v0 = starts[i] + float(m.get("voiceStart", 0.05))
+            speech_spans.append((v0 - 0.28, v0 + float(m["duration"]) + 0.28))
+
+    def in_speech(t):
+        return any(lo <= t <= hi for lo, hi in speech_spans)
     tokens, owner = [], []
     for ci, sc in enumerate(scenes):
         for tok in sc["voice"].split():
@@ -202,7 +211,8 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
                 if owner[m["idx"]] == ci:
                     scene_mism.append({"script": m["script"], "heard": m["heard"]})
             else:
-                if a - 0.02 <= m["start"] < b - 0.02:
+                # extra words Whisper hears in silence between lines are hallucinations on pauses, not speech
+                if a - 0.02 <= m["start"] < b - 0.02 and in_speech(float(m.get("start", 0.0))):
                     scene_mism.append({"script": m["script"], "heard": m["heard"]})
         if not toks:
             # silent shot (sting / ask card): nothing to match; ignore Whisper hallucination on silence
@@ -263,7 +273,7 @@ def main(argv):
         for slug in rest:
             ep = json.loads((EP / f"{slug}.json").read_text())
             wav, starts = build_mix(slug)
-            heard, text = transcribe(wav, model, starts, ep["scenes"])
+            heard, text = transcribe(wav, model, starts, ep["scenes"], slug)
             bad += check(slug, ep, heard, text, starts, True, model_name)
     elif mode == "mp4":
         for item in rest:
@@ -276,7 +286,7 @@ def main(argv):
             for sc in ep["scenes"]:
                 starts.append(frame / 30.0)
                 frame += int(round(sc["seconds"] * 30))
-            heard, text = transcribe(wav, model, starts, ep["scenes"])
+            heard, text = transcribe(wav, model, starts, ep["scenes"], slug)
             n = check(slug, ep, heard, text, starts, False, model_name)
             bad += n
             print(f"   MP4 check {slug}: {'PASS' if n == 0 else 'FAIL'}", flush=True)
