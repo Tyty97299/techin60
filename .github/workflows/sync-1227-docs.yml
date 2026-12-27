@@ -1,0 +1,46 @@
+name: Sync final batch 2026-12-27 docs and release notes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-1227-docs
+  cancel-in-progress: false
+
+env:
+  GH_REPO: Tyty97299/techin60
+  RELEASE_TAG: batch-2026-12-27
+  SYNC_URL: https://pomf2.lain.la/f/ccdabsje.tar.gz
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync final source, docs and transcripts to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/sync.tar.gz "$SYNC_URL"
+          tar xzf /tmp/sync.tar.gz -C .
+          git add -A src scripts docs public/audio || true
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "docs: batch 2026-12-27 final docs, transcripts, MP4 check results and CI log [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main || { echo "ERROR: push failed"; exit 1; }
+          fi
+      - name: Refresh release notes on batch-2026-12-27
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release edit "$RELEASE_TAG" --notes-file docs/release-notes-batch-2026-12-27.md
