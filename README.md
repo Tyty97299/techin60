@@ -11,6 +11,17 @@ Remotion (React + TypeScript) engine for Tylian's daily TikTok series **"In this
 > (for example `batch-2026-12-22`) stay untouched as an archive. Every new video is one
 > standalone, made-up **Part 1** story built on a new absurd town rule.
 
+## Next batch — `batch-2026-12-29` template (question hook + one-word comment gate, 65 s)
+
+Two format changes for the next batch, taken from the @speedy_explainer reel (1.1K likes, 814 comments in one day) — notes in [`docs/inspiration/2026-12-28-speedy-explainer.md`](docs/inspiration/2026-12-28-speedy-explainer.md). Earlier batches are untouched.
+
+1. **Question hook in the first second.** The first frame and the first spoken line are the story's central question (for example "Whose name was written inside the last book?"), then the story answers it. The rule moves to shot 2 (person at risk by 6 s). Keep 65.0 s, Kokoro voices, the 3D glow look and the twist at 45 s.
+2. **One-word comment gate.** Every story ends with ONE word in capitals — the twist character's name (for example `MAEVE`) — spoken in the last 2.1 s (`Comment MAEVE.`), shown big on screen at the end (`COMMENT MAEVE`), and written in the caption as `COMMENT MAEVE`. At most 5 hashtags, inline.
+
+- **Template:** [`scripts/stories_1229.py`](scripts/stories_1229.py) (`apply_template`), voice fit [`scripts/fit_1229.py`](scripts/fit_1229.py), gate [`scripts/check-1229.mjs`](scripts/check-1229.mjs).
+- **Sample (not scheduled or posted):** [`out/sample-library-promise.mp4`](out/sample-library-promise.mp4), a re-cut of `story-library-promise`; script, timings and caption in [`docs/stories-2026-12-29-template.md`](docs/stories-2026-12-29-template.md).
+- **Rules:** [`docs/STYLE-SHEET.md`](docs/STYLE-SHEET.md) sections 2, 7 and 12; [`docs/in-this-town-format.md`](docs/in-this-town-format.md) section 11; [`docs/hooks.md`](docs/hooks.md) formula 27.
+
 ## Current pass — `batch-2026-12-22-v4` (experiment remake of today's 5 stories, 65 s)
 
 Remake of today's 5 stories for the swapped TikTok slots (16:00Z, 19:00Z, 22:00Z, 2026-12-23 01:00Z) plus the live 13:00Z story as a backup. Release: **`batch-2026-12-22-v4`**. Each story tests one clear idea: rule-first hook, a labelled **THE TRICK** beat at shot 11 (about 31 s), and one capitalised comment word at the end of the caption.

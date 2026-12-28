@@ -215,6 +215,8 @@ import storyKeptLetterV11Audio from './generated/story-kept-letter.audio.json';
 import storyKeptLetterV11 from './story-kept-letter.json';
 import storyLibraryPromiseV11Audio from './generated/story-library-promise.audio.json';
 import storyLibraryPromiseV11 from './story-library-promise.json';
+import sampleLibraryPromiseV12Audio from './generated/sample-library-promise.audio.json';
+import sampleLibraryPromiseV12 from './sample-library-promise.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -340,6 +342,8 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-well-wish': entry(storyWellWishV11, storyWellWishV11Audio),
   'story-kept-letter': entry(storyKeptLetterV11, storyKeptLetterV11Audio),
   'story-library-promise': entry(storyLibraryPromiseV11, storyLibraryPromiseV11Audio),
+  // 2026-12-29 story template - SAMPLE ONLY (question hook + one-word comment gate; not scheduled or posted)
+  'sample-library-promise': entry(sampleLibraryPromiseV12, sampleLibraryPromiseV12Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

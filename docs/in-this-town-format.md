@@ -446,3 +446,57 @@ ending, SFX in every shot, 65.0 s runtime (1950 frames).
 
 Docs: [`docs/stories-2026-12-24.md`](stories-2026-12-24.md) and
 [`docs/release-notes-batch-2026-12-24.md`](release-notes-batch-2026-12-24.md).
+
+---
+
+## 11. Next batch 2026-12-29: question hook + one-word comment gate
+
+Source: [`docs/inspiration/2026-12-28-speedy-explainer.md`](inspiration/2026-12-28-speedy-explainer.md)
+(@speedy_explainer reel `Dhc9ZJYBtUy`, 1.1K likes and 814 comments in one day).
+
+Only these two changes apply to the 2026-12-29 batch. Everything else stays:
+65.0 s, 22 shots / 1950 frames, Kokoro voices, the 3D glow look, the twist at
+45.0 s, at most 5 hashtags.
+
+### 11.1 Question hook in the first second
+
+- **Shot 1** speaks the story's central question from **0.05 s** (13 words or
+  fewer, ends with `?`, no `In this town` rule in line 1).
+- **Frame 1** shows the question big on screen:
+  `hook.style = "question"`, `hook.big` = the question in capitals,
+  `hook.small = "IN THIS FUCKING TOWN"`. This is drawn by `Story3DScene.tsx`
+  (wrapped, up to 3 lines, inside the safe zone).
+- Shot 1 is one wide frame with **no cut inside it** (2.6 s). The story then
+  answers the question and keeps the twist in the last 10 s (45.0 s).
+- The **rule** moves to **shot 2**: `In this town, <rule>, unless ...` with a
+  number, and the person at risk is named by **6.0 s** (shot 3 holds the
+  counter).
+
+### 11.2 One-word comment gate
+
+- Every story ends with **ONE word to comment, in capitals**: the **twist
+  character's name** (for example `MAEVE`). New story = fresh name.
+- **Spoken** in the last seconds: shot 22 (last 2.1 s, cut in at 62.9 s) says
+  `Her name was Maeve. Comment MAEVE.` — the gate words are `Comment <WORD>`.
+  (Shots 21-22 trade 0.2 s: sting 2.9 s, ask 2.1 s; total stays 65.00 s.)
+- **On screen big at the end**: `end.word = "<WORD>"` is drawn large inside the
+  `COMMENT` box (`end.prompt = "COMMENT <WORD>"`), together with the loop pill,
+  `IN THIS FUCKING TOWN`, and `PART 1 • MADE-UP STORY`.
+- **Caption**: ends with `COMMENT <WORD>` in capitals, then **at most 5
+  hashtags inline**:
+  `<rule or bridge>. <central question> PART 1. Made-up story. COMMENT <WORD> #inthistown #storytime ...`
+  The old `Comment <WORD> if you want the rest` line is retired.
+
+### 11.3 Template, gate and sample
+
+- `scripts/stories_1229.py` — template (`apply_template`) with both changes,
+  built on the 22-shot rig. The sample is `sample-library-promise` (re-cut of
+  `story-library-promise`; `publishAt` is null, never scheduled or posted).
+- `scripts/fit_1229.py` + `scripts/speeds_1229.json` — voice fit loop.
+- `scripts/check-1229.mjs [slug ...]` — gate: question hook on frame 1 and line
+  1, rule + person by 6 s, twist at 45 s, spoken `Comment <WORD>.` and big
+  `end.word` in the last 2.1 s, caption `COMMENT <WORD>`, <= 5 inline hashtags,
+  1950 frames.
+- Engine fields (`src/engine/types.ts`, `src/engine/story3d/Story3DScene.tsx`):
+  `hook.style = "question"`, `end.word`.
+- Sample docs: `docs/stories-2026-12-29-template.md`.

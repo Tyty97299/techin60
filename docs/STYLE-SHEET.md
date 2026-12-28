@@ -20,10 +20,21 @@ Pipeline: story JSON -> voice (`scripts/tts.py`) -> timing (`alloc_*.py`) -> gat
 
 ## 2. Hook (first 1.5 s)
 
+**From batch 2026-12-29 (question hook, template `scripts/stories_1229.py`):**
+
+- The first frame is the story's **central question** as the first spoken line (for example "Whose name was written inside the last book?").
+- Question on screen from frame 0 (`hook.style = "question"`, `hook.big` = the question in capitals, `hook.small` = `IN THIS FUCKING TOWN`) and readable with the sound off.
+- First spoken word at **0.05 s**, **13 words or fewer**, ends with `?`, no `In this town` rule in line 1.
+- Shot 1 is one wide frame, **no cut inside it** (2.6 s). The story answers the question; the twist stays at 45.0 s.
+- The **rule** moves to shot 2 (`In this town, <rule>, unless ...`), with a number and the person at risk spoken by **6.0 s**.
+- The first frame is the **cover photo**: wide, lit, 3-5 people, the question lockup, no empty dark frame.
+- One number in the first 3 s (a clock, a count, an age).
+
+**Until batch 2026-12-28 (rule hook, kept in older batches only):**
+
 - First spoken words at **0.05 s**: `In this town, ...` and **8 words or fewer**.
 - The **rule** is on screen from frame 0 as a hook lockup (`IN THIS TOWN...` + the rule tag) and readable with the sound off.
 - The first frame is the **cover photo**: wide, lit, 3-5 people, the rule lockup, no empty dark frame.
-- One number in the first 3 s (a clock, a count, an age).
 - 3 alternate hooks scored 1-10 (`scripts/score-story-hooks.mjs`); the best one renders.
 
 ## 3. Shot length and camera motion
@@ -57,12 +68,20 @@ Pipeline: story JSON -> voice (`scripts/tts.py`) -> timing (`alloc_*.py`) -> gat
 
 ## 7. CTA and comment word
 
+**From batch 2026-12-29 (one-word comment gate, template `scripts/stories_1229.py`):**
+
 - One ask per caption, never "follow for follow".
-- Caption template: `RULE: <rule in capitals>. <one question or bridge>. PART 1. Made-up story. Comment <WORD>`
-- The last token of the caption is **one capitalised comment word**, varied across the batch and logged in the batch file:
-  `PART 2`, `TOWN`, `RULE`, `TOMORROW`, `SHADOW` (batch-2026-12-22-v4).
-- The spoken end line and the end lockup use the same word: `Comment <WORD> if you want the rest.`
+- End every story with **ONE word to comment**, in capitals: the **twist character's name** (for example `MAEVE`), fresh for each new story.
+- The word is **spoken in the last seconds**: shot 22 (last 2.1 s) says `Comment <WORD>.` (the last 2 words are `Comment <WORD>`).
+- The word is **shown big on screen at the end**: `end.word = <WORD>` drawn large inside the `COMMENT` box; `end.prompt = "COMMENT <WORD>"`.
+- Caption ends with `COMMENT <WORD>` in capitals (not `if you want the rest`), then **at most 5 hashtags**, inline (always `#inthistown` and `#storytime`).
+- Caption template: `<one-line rule or bridge>. <the central question> PART 1. Made-up story. COMMENT <WORD> #inthistown #storytime <3 more max>`
 - Reply to every comment word fast with a small extra clue, and pin the best one.
+
+**Until batch 2026-12-28 (kept in older batches only):**
+
+- Caption template: `RULE: <rule in capitals>. <one question or bridge>. PART 1. Made-up story. Comment <WORD>`
+- The spoken end line and the end lockup used the same word: `Comment <WORD> if you want the rest.`
 
 ## 8. The labelled trick (mid-video payoff)
 
@@ -93,6 +112,31 @@ Pipeline: story JSON -> voice (`scripts/tts.py`) -> timing (`alloc_*.py`) -> gat
 | --- | --- | --- |
 | batch-2026-12-22-v4 | story-mirror-midnight, story-last-train, story-wish-costs, story-last-call, story-pick-your-shadow | PART 2, TOWN, RULE, TOMORROW, SHADOW |
 | batch-2026-12-24 | story-train-voice, story-well-name, story-mirror-spare, story-toy-secret, story-shadow-lie | PART 2 (all five) |
+| batch-2026-12-28 | story-coffee-refill, story-hall-years, story-well-wish, story-kept-letter, story-library-promise | TRUDY, SADIE, BRENDA, IRIS, MAEVE |
+| sample 2026-12-28 (for 2026-12-29 template) | sample-library-promise | MAEVE (re-cut; next batch uses fresh names) |
+
+## 12. Next batch 2026-12-29: question hook + one-word comment gate
+
+Only these two format changes apply to the 2026-12-29 batch (inspiration:
+[`inspiration/2026-12-28-speedy-explainer.md`](inspiration/2026-12-28-speedy-explainer.md)):
+
+1. **Question hook in the first second.** Frame 1 and the first spoken line are the
+   story's central question. Keep 65.0 s, Kokoro voices, the 3D glow look and the
+   twist ending.
+2. **One-word comment gate.** End every story with ONE word (the twist character's
+   name, in capitals), spoken in the last seconds, shown big on screen at the end,
+   and written in the caption as `COMMENT <WORD>`. At most 5 hashtags.
+
+Template and gate:
+
+- `scripts/stories_1229.py` — builds an episode with both changes
+  (`apply_template`), from a 22-shot base. The sample is `sample-library-promise`.
+- `scripts/fit_1229.py` — voice fit loop (`scripts/speeds_1229.json`).
+- `scripts/check-1229.mjs` — gate: question hook on frame 1 and line 1, rule and
+  person by 6 s, twist at 45 s, spoken `Comment <WORD>.` + big `end.word` in the
+  last 2.1 s, caption `COMMENT <WORD>`, <= 5 inline hashtags, 1950 frames.
+- `docs/stories-2026-12-29-template.md` — sample script, timings, Whisper check
+  and the exact caption.
 
 ## Voice
 

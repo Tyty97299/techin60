@@ -432,10 +432,13 @@ export type Story3DScene = SceneBase & {
   cast?: StoryCastDef[];
   props?: Record<string, number | string | boolean>;
   fx?: StoryFx;
-  /** Big top-of-frame hook lockup shown for the whole scene (first 2 s hook). */
-  hook?: {big: string; small?: string};
-  /** End-of-part lockup: PART 1, made-up story, comment prompt. */
-  end?: {label?: string; note?: string; prompt?: string; repeat?: string};
+  /** Big top-of-frame hook lockup shown for the whole scene (first 2 s hook).
+   *  style "question" (batch 2026-12-29+): small = channel tag on a pill above,
+   *  big = the story's central question, wrapped on up to 3 lines from frame 0. */
+  hook?: {big: string; small?: string; style?: 'rule' | 'question'};
+  /** End-of-part lockup: PART 1, made-up story, comment prompt.
+   *  word (batch 2026-12-29+): one-word comment gate shown big (COMMENT + WORD). */
+  end?: {label?: string; note?: string; prompt?: string; repeat?: string; word?: string};
   /** Small comic stickers drawn in screen space (speed lines, ZZZ, ???, clock, 1 HOUR LATER). */
   stickers?: StorySticker[];
 };

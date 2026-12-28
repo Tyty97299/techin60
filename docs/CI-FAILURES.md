@@ -106,3 +106,11 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 - Local pre-CI checks: scripts/check-1228.mjs passed 5/5 (842 spoken words, 1 warm, 5 sets, 5 voices); scripts/sanity.mjs passed 5/5 (1420 sample frames, 0 overlaps, 0 safe-zone exits). Whisper base.en on the final mix: all 5 stories PASS, 22/22 scenes each, average word accuracy 1.000.
 - MP4 Whisper check on all 5 release MP4s: all 5 PASS, 22/22 scenes each, average word accuracy 1.000. ffprobe: h264 1080x1920 30 fps 1950 frames, AAC 48 kHz, 65.003 s each. Transcripts: docs/transcripts-2026-12-28 (final mix) and docs/transcripts-2026-12-28-mp4 (MP4 audio).
 - No open CI failure at the end of the 2026-12-28 batch.
+
+## 2026-12-28 story template sample (for batch 2026-12-29)
+
+- No CI failure is open. The 2026-12-28 batch (`batch-2026-12-28`) is untouched.
+- Built one template sample only: `sample-library-promise` (re-cut of `story-library-promise`, `publishAt: null`, no release, no TikTok post, no schedule).
+- Checks run locally: template build 1950 frames (65.00 s); voice fit 0 overflow; Whisper `base.en` on the final mix 22/22 scenes, avg word accuracy 1.000; Whisper on the rendered MP4 22/22, 1.000; `node scripts/check-1229.mjs sample-library-promise` OK; `node scripts/sanity.mjs sample-library-promise` PASS (284 frames, 0 overlaps, 0 safe-zone exits); `npx tsc --noEmit` OK.
+- MP4: h264 1080x1920 30 fps, 1950 frames, AAC 48 kHz, 65.003 s, 32.55 MB, at `out/sample-library-promise.mp4`.
+- No open CI failure at the end of this work.

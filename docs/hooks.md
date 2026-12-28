@@ -45,6 +45,14 @@ Use the formula id as the `hookType` value in episode JSON and `batch.json`. Eac
 | 25 | `forbidden` | Forbidden | Forbid the weird action | "Never cool a hot phone in an ice shelf. Here is why." |
 | 26 | `question` | Question | Ask one clean question | "Where is the cloud? It is not in the sky." |
 
+### "In this town" story lane (from batch 2026-12-29)
+
+| # | id | Name | Pattern | Filled example |
+|---|----|------|---------|----------------|
+| 27 | `question-hook` | Central question hook | Frame 1 and the first spoken line (0.05 s) are the exact question the story answers; the twist character's name is the one-word comment gate | "Whose name was written inside the last book?" then the library story answers it; end: `COMMENT MAEVE` |
+
+Use the story's central question as both the first on-screen text and the first spoken line. Keep it 13 words or fewer, end with `?`, and do not put the town rule in line 1 (the rule moves to shot 2, with the person at risk by 6.0 s). The first frame shows the question big (`hook.style = "question"`, `hook.big` in capitals, `hook.small` = `IN THIS FUCKING TOWN`).
+
 What-if lane note: `what-if` is the default for the lane, but vary it. Mix `question`, `number-shock`, `nobody-knows`, `before-after`, and `stakes` so the batch does not repeat one shape.
 
 Explainer lane note: `question`, `secret`, `insider`, and `myth-bust` fit best. A plain "How does X work?" scores low on curiosity, so add a surprise or a number.

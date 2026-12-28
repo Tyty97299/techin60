@@ -621,6 +621,70 @@ export const Story3DView: React.FC<{
       {body}
       {scene.stickers?.length ? <Stickers items={scene.stickers} t={t} duration={duration} /> : null}
       {scene.hook ? (
+        scene.hook.style === 'question' ? (
+          <div
+            style={{
+              position: 'absolute',
+              left: 48,
+              right: 48,
+              top: 190,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 16,
+            }}
+          >
+            {scene.hook.small ? (
+              <div
+                data-sanity="1"
+                style={{
+                  padding: '10px 26px 12px',
+                  borderRadius: 999,
+                  background: '#081020',
+                  border: `5px solid ${palette.accent}`,
+                  fontFamily: theme.fonts.body,
+                  color: '#FFFFFF',
+                  fontWeight: 900,
+                  fontSize: 32,
+                  letterSpacing: 2,
+                  lineHeight: 1.1,
+                  textTransform: 'uppercase',
+                  textAlign: 'center',
+                  whiteSpace: 'nowrap',
+                  boxShadow: '0 8px 0 rgba(2,6,16,0.45)',
+                }}
+              >
+                {scene.hook.small}
+              </div>
+            ) : null}
+            <div
+              data-sanity="1"
+              style={{
+                fontFamily: theme.fonts.display,
+                fontSize: (() => {
+                  const L = (scene.hook!.big || '').length;
+                  if (L <= 24) return 100;
+                  if (L <= 40) return 82;
+                  if (L <= 62) return 68;
+                  return 58;
+                })(),
+                lineHeight: 1.0,
+                letterSpacing: 1,
+                color: '#FFFDF7',
+                WebkitTextStroke: '10px #081020',
+                paintOrder: 'stroke fill',
+                textShadow: '0 12px 0 rgba(2,6,16,0.55)',
+                textAlign: 'center',
+                whiteSpace: 'normal',
+                overflowWrap: 'break-word',
+                maxWidth: 928,
+                boxSizing: 'border-box',
+              }}
+            >
+              {scene.hook.big}
+            </div>
+          </div>
+        ) : (
         <div
           style={{
             position: 'absolute',
@@ -676,6 +740,7 @@ export const Story3DView: React.FC<{
             </div>
           ) : null}
         </div>
+        )
       ) : null}
 
       {scene.end ? (
@@ -751,6 +816,52 @@ export const Story3DView: React.FC<{
           >
             {scene.end.note ?? 'MADE-UP STORY'}
           </div>
+          {scene.end.word ? (
+            <div
+              data-sanity="1"
+              style={{
+                marginTop: 4,
+                maxWidth: 928,
+                boxSizing: 'border-box',
+                padding: '14px 40px 18px',
+                borderRadius: 34,
+                background: palette.accent,
+                border: '6px solid #081020',
+                boxShadow: '0 10px 0 rgba(2,6,16,0.45)',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: 2,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: theme.fonts.body,
+                  color: '#081020',
+                  fontWeight: 900,
+                  fontSize: 40,
+                  lineHeight: 1.05,
+                  letterSpacing: 4,
+                  textAlign: 'center',
+                }}
+              >
+                COMMENT
+              </div>
+              <div
+                style={{
+                  fontFamily: theme.fonts.display,
+                  color: '#081020',
+                  fontSize: Math.min(172, Math.max(96, Math.floor(820 / (Math.max(1, (scene.end.word || '').length) * 0.62)))),
+                  lineHeight: 0.98,
+                  letterSpacing: 2,
+                  textAlign: 'center',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {scene.end.word}
+              </div>
+            </div>
+          ) : (
           <div
             data-sanity="1"
             style={{
@@ -773,6 +884,7 @@ export const Story3DView: React.FC<{
           >
             {scene.end.prompt ?? 'Comment PART 2 if you want the rest'}
           </div>
+          )}
         </div>
       ) : null}
     </AbsoluteFill>
