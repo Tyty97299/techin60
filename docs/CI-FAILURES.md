@@ -97,3 +97,12 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 - Run 52078208795 (render-1227-v1, run 2, story-town-gate re-render only) passed: prepare, sanity, render and publish succeeded; the release still holds 10 assets (story-town-gate MP4 and contact sheet replaced with --clobber).
 - MP4 Whisper check after run 2: all 5 stories PASS, 22/22 scenes each, average word accuracy 1.000; ffprobe: h264 1080x1920 30 fps 1950 frames, AAC 48 kHz, 65.003 s each.
 - No open CI failure at the end of the 2026-12-27 batch.
+
+## 2026-12-28 06:00Z - batch-2026-12-28 pre-flight CI check
+- Opened `docs/CI-FAILURES.md` on main and checked the latest GitHub Actions runs in Tyty97299/techin60: the three latest runs are 52082558387 (docs sync, success), 52078208795 and 52075296584 (render-1227-v1, success). Nothing is open and nothing is in progress. No fix was needed before building batch-2026-12-28.
+
+## 2026-12-28 - batch-2026-12-28 run (closed, no open failure)
+- Run 52237921355 (render-1228-v1, run 1) passed: prepare, sanity (story gate 5/5 + visual sanity 5/5), all 5 renders (format + 64.9-65.1 s check) and publish succeeded. Release batch-2026-12-28 was created with 16 assets (5 MP4, 5 contact sheets, 5 caption txt files, 1 captions markdown).
+- Local pre-CI checks: scripts/check-1228.mjs passed 5/5 (842 spoken words, 1 warm, 5 sets, 5 voices); scripts/sanity.mjs passed 5/5 (1420 sample frames, 0 overlaps, 0 safe-zone exits). Whisper base.en on the final mix: all 5 stories PASS, 22/22 scenes each, average word accuracy 1.000.
+- MP4 Whisper check on all 5 release MP4s: all 5 PASS, 22/22 scenes each, average word accuracy 1.000. ffprobe: h264 1080x1920 30 fps 1950 frames, AAC 48 kHz, 65.003 s each. Transcripts: docs/transcripts-2026-12-28 (final mix) and docs/transcripts-2026-12-28-mp4 (MP4 audio).
+- No open CI failure at the end of the 2026-12-28 batch.

@@ -38,11 +38,11 @@ Five new Part 1 stories for 2026-12-28 under **In this fucking town** (handle `i
 
 | Story | Mix lines word for word | Avg word accuracy | MP4 lines word for word | MP4 avg word accuracy | Transcript |
 | --- | --- | --- | --- | --- | --- |
-| `story-coffee-refill` | 22/22 | 1.0 | see log/see log | see log | `docs/transcripts-2026-12-28/story-coffee-refill.whisper.json` |
-| `story-hall-years` | 22/22 | 1.0 | see log/see log | see log | `docs/transcripts-2026-12-28/story-hall-years.whisper.json` |
-| `story-well-wish` | 22/22 | 1.0 | see log/see log | see log | `docs/transcripts-2026-12-28/story-well-wish.whisper.json` |
-| `story-kept-letter` | 22/22 | 1.0 | see log/see log | see log | `docs/transcripts-2026-12-28/story-kept-letter.whisper.json` |
-| `story-library-promise` | 22/22 | 1.0 | see log/see log | see log | `docs/transcripts-2026-12-28/story-library-promise.whisper.json` |
+| `story-coffee-refill` | 22/22 | 1.0 | 22/22 | 1.0 | `docs/transcripts-2026-12-28/story-coffee-refill.whisper.json` |
+| `story-hall-years` | 22/22 | 1.0 | 22/22 | 1.0 | `docs/transcripts-2026-12-28/story-hall-years.whisper.json` |
+| `story-well-wish` | 22/22 | 1.0 | 22/22 | 1.0 | `docs/transcripts-2026-12-28/story-well-wish.whisper.json` |
+| `story-kept-letter` | 22/22 | 1.0 | 22/22 | 1.0 | `docs/transcripts-2026-12-28/story-kept-letter.whisper.json` |
+| `story-library-promise` | 22/22 | 1.0 | 22/22 | 1.0 | `docs/transcripts-2026-12-28/story-library-promise.whisper.json` |
 
 ## MP4 check (after the CI render)
 

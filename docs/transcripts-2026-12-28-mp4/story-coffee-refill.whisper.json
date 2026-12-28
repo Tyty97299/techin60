@@ -1,0 +1,1970 @@
+{
+  "slug": "story-coffee-refill",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, refills cost one memory unless you leave. I am Greta, my sister Trudy is nine. Marla keeps the diner on Oak Street. She wears a red apron and pours without asking. One refill costs one memory, Marla smiled. I took one refill, I forgot my birthday. Two refills later, I forgot my own name. Trudy slept in the corner booth in her yellow coat. I asked my sister her name. She said, Trudy. Marla smiled. Three refills and you forget her. Marla wore her red apron and poured a third. I drank it to stay awake for Trudy. I looked at Trudy. I forgot who she was. Trudy pushed her cup toward me. It was full. Drink for Trudy or leave her behind. Marla wore her red apron. She paid first. Trudy paid with every memory she had of me. I took her hand. Trudy, I am your sister. Trudy wore her yellow coat and asked, Who are you? Refills cost one memory, unless you leave.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "In this fucking town, refills cost one memory, unless you leave.",
+      "heard": "In this fucking town, refills cost one memory unless you leave.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "this",
+          "start": 0.12,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "town,",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "refills",
+          "start": 0.92,
+          "end": 1.06
+        },
+        {
+          "text": "cost",
+          "start": 1.06,
+          "end": 1.22
+        },
+        {
+          "text": "one",
+          "start": 1.22,
+          "end": 1.4
+        },
+        {
+          "text": "memory,",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "text": "unless",
+          "start": 1.56,
+          "end": 1.84
+        },
+        {
+          "text": "you",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "text": "leave.",
+          "start": 1.98,
+          "end": 2.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "refills",
+          "start": 0.87,
+          "end": 1.01
+        },
+        {
+          "text": "cost",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "one",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "memory,",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "unless",
+          "start": 1.51,
+          "end": 1.79
+        },
+        {
+          "text": "you",
+          "start": 1.79,
+          "end": 1.93
+        },
+        {
+          "text": "leave.",
+          "start": 1.93,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "I am Greta. My sister Trudy is nine.",
+      "heard": "I am Greta, my sister Trudy is nine.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 2.76,
+          "end": 2.76
+        },
+        {
+          "text": "am",
+          "start": 2.76,
+          "end": 2.88
+        },
+        {
+          "text": "Greta.",
+          "start": 2.88,
+          "end": 3.28
+        },
+        {
+          "text": "My",
+          "start": 3.56,
+          "end": 3.58
+        },
+        {
+          "text": "sister",
+          "start": 3.58,
+          "end": 3.88
+        },
+        {
+          "text": "Trudy",
+          "start": 3.88,
+          "end": 4.2
+        },
+        {
+          "text": "is",
+          "start": 4.2,
+          "end": 4.36
+        },
+        {
+          "text": "nine.",
+          "start": 4.36,
+          "end": 4.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "am",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "Greta.",
+          "start": 0.23,
+          "end": 0.63
+        },
+        {
+          "text": "My",
+          "start": 0.91,
+          "end": 0.97
+        },
+        {
+          "text": "sister",
+          "start": 0.93,
+          "end": 1.23
+        },
+        {
+          "text": "Trudy",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "is",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "nine.",
+          "start": 1.71,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "Marla keeps the diner on Oak Street.",
+      "heard": "Marla keeps the diner on Oak Street.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Marla",
+          "start": 6.0,
+          "end": 6.32
+        },
+        {
+          "text": "keeps",
+          "start": 6.32,
+          "end": 6.52
+        },
+        {
+          "text": "the",
+          "start": 6.52,
+          "end": 6.76
+        },
+        {
+          "text": "diner",
+          "start": 6.76,
+          "end": 6.92
+        },
+        {
+          "text": "on",
+          "start": 6.92,
+          "end": 7.18
+        },
+        {
+          "text": "Oak",
+          "start": 7.18,
+          "end": 7.34
+        },
+        {
+          "text": "Street.",
+          "start": 7.34,
+          "end": 7.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Marla",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "keeps",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "the",
+          "start": 0.47,
+          "end": 0.71
+        },
+        {
+          "text": "diner",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "on",
+          "start": 0.87,
+          "end": 1.13
+        },
+        {
+          "text": "Oak",
+          "start": 1.13,
+          "end": 1.29
+        },
+        {
+          "text": "Street.",
+          "start": 1.29,
+          "end": 1.59
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "She wears a red apron and pours without asking.",
+      "heard": "She wears a red apron and pours without asking.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 9.02,
+          "end": 9.18
+        },
+        {
+          "text": "wears",
+          "start": 9.18,
+          "end": 9.34
+        },
+        {
+          "text": "a",
+          "start": 9.34,
+          "end": 9.54
+        },
+        {
+          "text": "red",
+          "start": 9.54,
+          "end": 9.72
+        },
+        {
+          "text": "apron",
+          "start": 9.72,
+          "end": 10.12
+        },
+        {
+          "text": "and",
+          "start": 10.12,
+          "end": 10.56
+        },
+        {
+          "text": "pours",
+          "start": 10.56,
+          "end": 10.86
+        },
+        {
+          "text": "without",
+          "start": 10.86,
+          "end": 11.12
+        },
+        {
+          "text": "asking.",
+          "start": 11.12,
+          "end": 11.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "wears",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "a",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "red",
+          "start": 0.49,
+          "end": 0.67
+        },
+        {
+          "text": "apron",
+          "start": 0.67,
+          "end": 1.07
+        },
+        {
+          "text": "and",
+          "start": 1.07,
+          "end": 1.51
+        },
+        {
+          "text": "pours",
+          "start": 1.51,
+          "end": 1.81
+        },
+        {
+          "text": "without",
+          "start": 1.81,
+          "end": 2.07
+        },
+        {
+          "text": "asking.",
+          "start": 2.07,
+          "end": 2.43
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "One refill costs one memory. Marla smiled.",
+      "heard": "One refill costs one memory, Marla smiled.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 12.0,
+          "end": 12.22
+        },
+        {
+          "text": "refill",
+          "start": 12.22,
+          "end": 12.42
+        },
+        {
+          "text": "costs",
+          "start": 12.42,
+          "end": 12.9
+        },
+        {
+          "text": "one",
+          "start": 12.9,
+          "end": 13.16
+        },
+        {
+          "text": "memory.",
+          "start": 13.16,
+          "end": 13.48
+        },
+        {
+          "text": "Marla",
+          "start": 13.86,
+          "end": 14.06
+        },
+        {
+          "text": "smiled.",
+          "start": 14.06,
+          "end": 14.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "refill",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "text": "costs",
+          "start": 0.37,
+          "end": 0.85
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "memory.",
+          "start": 1.11,
+          "end": 1.43
+        },
+        {
+          "text": "Marla",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "smiled.",
+          "start": 2.01,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "I took one refill. I forgot my birthday.",
+      "heard": "I took one refill, I forgot my birthday. Two",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 15.14,
+          "end": 15.14
+        },
+        {
+          "text": "took",
+          "start": 15.14,
+          "end": 15.3
+        },
+        {
+          "text": "one",
+          "start": 15.3,
+          "end": 15.52
+        },
+        {
+          "text": "refill.",
+          "start": 15.52,
+          "end": 15.72
+        },
+        {
+          "text": "I",
+          "start": 16.22,
+          "end": 16.26
+        },
+        {
+          "text": "forgot",
+          "start": 16.26,
+          "end": 16.48
+        },
+        {
+          "text": "my",
+          "start": 16.48,
+          "end": 16.72
+        },
+        {
+          "text": "birthday.",
+          "start": 16.72,
+          "end": 16.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "took",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "one",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "refill.",
+          "start": 0.47,
+          "end": 0.67
+        },
+        {
+          "text": "I",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "forgot",
+          "start": 1.21,
+          "end": 1.43
+        },
+        {
+          "text": "my",
+          "start": 1.43,
+          "end": 1.67
+        },
+        {
+          "text": "birthday.",
+          "start": 1.67,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "Two refills later, I forgot my own name.",
+      "heard": "refills later, I forgot my own name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Two",
+          "start": 17.92,
+          "end": 18.18
+        },
+        {
+          "text": "refills",
+          "start": 18.18,
+          "end": 18.54
+        },
+        {
+          "text": "later,",
+          "start": 18.54,
+          "end": 18.78
+        },
+        {
+          "text": "I",
+          "start": 19.16,
+          "end": 19.22
+        },
+        {
+          "text": "forgot",
+          "start": 19.22,
+          "end": 19.4
+        },
+        {
+          "text": "my",
+          "start": 19.4,
+          "end": 19.68
+        },
+        {
+          "text": "own",
+          "start": 19.68,
+          "end": 19.86
+        },
+        {
+          "text": "name.",
+          "start": 19.86,
+          "end": 20.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Two",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "refills",
+          "start": 0.13,
+          "end": 0.49
+        },
+        {
+          "text": "later,",
+          "start": 0.49,
+          "end": 0.73
+        },
+        {
+          "text": "I",
+          "start": 1.11,
+          "end": 1.17
+        },
+        {
+          "text": "forgot",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "my",
+          "start": 1.35,
+          "end": 1.63
+        },
+        {
+          "text": "own",
+          "start": 1.63,
+          "end": 1.81
+        },
+        {
+          "text": "name.",
+          "start": 1.81,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "Trudy slept in the corner booth in her yellow coat.",
+      "heard": "Trudy slept in the corner booth in her yellow coat.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Trudy",
+          "start": 21.04,
+          "end": 21.32
+        },
+        {
+          "text": "slept",
+          "start": 21.32,
+          "end": 21.5
+        },
+        {
+          "text": "in",
+          "start": 21.5,
+          "end": 21.74
+        },
+        {
+          "text": "the",
+          "start": 21.74,
+          "end": 21.8
+        },
+        {
+          "text": "corner",
+          "start": 21.8,
+          "end": 21.98
+        },
+        {
+          "text": "booth",
+          "start": 21.98,
+          "end": 22.24
+        },
+        {
+          "text": "in",
+          "start": 22.24,
+          "end": 22.56
+        },
+        {
+          "text": "her",
+          "start": 22.56,
+          "end": 22.64
+        },
+        {
+          "text": "yellow",
+          "start": 22.64,
+          "end": 22.82
+        },
+        {
+          "text": "coat.",
+          "start": 22.82,
+          "end": 23.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Trudy",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "slept",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "in",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "text": "corner",
+          "start": 0.75,
+          "end": 0.93
+        },
+        {
+          "text": "booth",
+          "start": 0.93,
+          "end": 1.19
+        },
+        {
+          "text": "in",
+          "start": 1.19,
+          "end": 1.51
+        },
+        {
+          "text": "her",
+          "start": 1.51,
+          "end": 1.59
+        },
+        {
+          "text": "yellow",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "coat.",
+          "start": 1.77,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "I asked my sister her name. She said, 'Trudy.'",
+      "heard": "I asked my sister her name. She said, Trudy.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 24.0,
+          "end": 24.14
+        },
+        {
+          "text": "asked",
+          "start": 24.14,
+          "end": 24.36
+        },
+        {
+          "text": "my",
+          "start": 24.36,
+          "end": 24.58
+        },
+        {
+          "text": "sister",
+          "start": 24.58,
+          "end": 24.84
+        },
+        {
+          "text": "her",
+          "start": 24.84,
+          "end": 25.04
+        },
+        {
+          "text": "name.",
+          "start": 25.04,
+          "end": 25.26
+        },
+        {
+          "text": "She",
+          "start": 25.56,
+          "end": 25.62
+        },
+        {
+          "text": "said,",
+          "start": 25.62,
+          "end": 25.86
+        },
+        {
+          "text": "'Trudy.'",
+          "start": 26.18,
+          "end": 26.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "asked",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "my",
+          "start": 0.31,
+          "end": 0.53
+        },
+        {
+          "text": "sister",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "her",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "name.",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "She",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "said,",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "'Trudy.'",
+          "start": 2.13,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "Marla smiled. 'Three refills and you forget her.'",
+      "heard": "Marla smiled. Three refills and you forget her.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Marla",
+          "start": 27.12,
+          "end": 27.34
+        },
+        {
+          "text": "smiled.",
+          "start": 27.34,
+          "end": 27.58
+        },
+        {
+          "text": "'Three",
+          "start": 28.16,
+          "end": 28.2
+        },
+        {
+          "text": "refills",
+          "start": 28.2,
+          "end": 28.68
+        },
+        {
+          "text": "and",
+          "start": 28.68,
+          "end": 28.92
+        },
+        {
+          "text": "you",
+          "start": 28.92,
+          "end": 29.02
+        },
+        {
+          "text": "forget",
+          "start": 29.02,
+          "end": 29.28
+        },
+        {
+          "text": "her.'",
+          "start": 29.28,
+          "end": 29.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Marla",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "smiled.",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "'Three",
+          "start": 1.11,
+          "end": 1.17
+        },
+        {
+          "text": "refills",
+          "start": 1.15,
+          "end": 1.63
+        },
+        {
+          "text": "and",
+          "start": 1.63,
+          "end": 1.87
+        },
+        {
+          "text": "you",
+          "start": 1.87,
+          "end": 1.97
+        },
+        {
+          "text": "forget",
+          "start": 1.97,
+          "end": 2.23
+        },
+        {
+          "text": "her.'",
+          "start": 2.23,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "Marla wore her red apron and poured a third.",
+      "heard": "Marla wore her red apron and poured a third.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Marla",
+          "start": 30.04,
+          "end": 30.34
+        },
+        {
+          "text": "wore",
+          "start": 30.34,
+          "end": 30.5
+        },
+        {
+          "text": "her",
+          "start": 30.5,
+          "end": 30.66
+        },
+        {
+          "text": "red",
+          "start": 30.66,
+          "end": 30.84
+        },
+        {
+          "text": "apron",
+          "start": 30.84,
+          "end": 31.16
+        },
+        {
+          "text": "and",
+          "start": 31.16,
+          "end": 31.58
+        },
+        {
+          "text": "poured",
+          "start": 31.58,
+          "end": 31.78
+        },
+        {
+          "text": "a",
+          "start": 31.78,
+          "end": 31.92
+        },
+        {
+          "text": "third.",
+          "start": 31.92,
+          "end": 32.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Marla",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "wore",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "her",
+          "start": 0.45,
+          "end": 0.61
+        },
+        {
+          "text": "red",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "apron",
+          "start": 0.79,
+          "end": 1.11
+        },
+        {
+          "text": "and",
+          "start": 1.11,
+          "end": 1.53
+        },
+        {
+          "text": "poured",
+          "start": 1.53,
+          "end": 1.73
+        },
+        {
+          "text": "a",
+          "start": 1.73,
+          "end": 1.87
+        },
+        {
+          "text": "third.",
+          "start": 1.87,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "I drank it to stay awake for Trudy.",
+      "heard": "I drank it to stay awake for Trudy.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 33.06,
+          "end": 33.14
+        },
+        {
+          "text": "drank",
+          "start": 33.14,
+          "end": 33.3
+        },
+        {
+          "text": "it",
+          "start": 33.3,
+          "end": 33.56
+        },
+        {
+          "text": "to",
+          "start": 33.56,
+          "end": 33.68
+        },
+        {
+          "text": "stay",
+          "start": 33.68,
+          "end": 33.84
+        },
+        {
+          "text": "awake",
+          "start": 33.84,
+          "end": 34.14
+        },
+        {
+          "text": "for",
+          "start": 34.14,
+          "end": 34.38
+        },
+        {
+          "text": "Trudy.",
+          "start": 34.38,
+          "end": 34.72
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "drank",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "it",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "to",
+          "start": 0.51,
+          "end": 0.63
+        },
+        {
+          "text": "stay",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "awake",
+          "start": 0.79,
+          "end": 1.09
+        },
+        {
+          "text": "for",
+          "start": 1.09,
+          "end": 1.33
+        },
+        {
+          "text": "Trudy.",
+          "start": 1.33,
+          "end": 1.67
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "I looked at Trudy. I forgot who she was.",
+      "heard": "I looked at Trudy. I forgot who she was.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.16
+        },
+        {
+          "text": "looked",
+          "start": 36.16,
+          "end": 36.34
+        },
+        {
+          "text": "at",
+          "start": 36.34,
+          "end": 36.48
+        },
+        {
+          "text": "Trudy.",
+          "start": 36.48,
+          "end": 36.76
+        },
+        {
+          "text": "I",
+          "start": 37.1,
+          "end": 37.14
+        },
+        {
+          "text": "forgot",
+          "start": 37.14,
+          "end": 37.36
+        },
+        {
+          "text": "who",
+          "start": 37.36,
+          "end": 37.64
+        },
+        {
+          "text": "she",
+          "start": 37.64,
+          "end": 37.76
+        },
+        {
+          "text": "was.",
+          "start": 37.76,
+          "end": 38.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "looked",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "at",
+          "start": 0.29,
+          "end": 0.43
+        },
+        {
+          "text": "Trudy.",
+          "start": 0.43,
+          "end": 0.71
+        },
+        {
+          "text": "I",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "forgot",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "who",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "she",
+          "start": 1.59,
+          "end": 1.71
+        },
+        {
+          "text": "was.",
+          "start": 1.71,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "Trudy pushed her cup toward me. It was full.",
+      "heard": "Trudy pushed her cup toward me. It was full. Drink",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Trudy",
+          "start": 39.02,
+          "end": 39.28
+        },
+        {
+          "text": "pushed",
+          "start": 39.28,
+          "end": 39.54
+        },
+        {
+          "text": "her",
+          "start": 39.54,
+          "end": 39.74
+        },
+        {
+          "text": "cup",
+          "start": 39.74,
+          "end": 39.9
+        },
+        {
+          "text": "toward",
+          "start": 39.9,
+          "end": 40.2
+        },
+        {
+          "text": "me.",
+          "start": 40.2,
+          "end": 40.38
+        },
+        {
+          "text": "It",
+          "start": 40.64,
+          "end": 40.68
+        },
+        {
+          "text": "was",
+          "start": 40.68,
+          "end": 40.78
+        },
+        {
+          "text": "full.",
+          "start": 40.78,
+          "end": 41.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Trudy",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "pushed",
+          "start": 0.23,
+          "end": 0.49
+        },
+        {
+          "text": "her",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "cup",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "toward",
+          "start": 0.85,
+          "end": 1.15
+        },
+        {
+          "text": "me.",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "It",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "was",
+          "start": 1.63,
+          "end": 1.73
+        },
+        {
+          "text": "full.",
+          "start": 1.73,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Drink for Trudy, or leave her behind?",
+      "heard": "for Trudy or leave her behind. Marla",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Drink",
+          "start": 41.76,
+          "end": 42.16
+        },
+        {
+          "text": "for",
+          "start": 42.16,
+          "end": 42.4
+        },
+        {
+          "text": "Trudy,",
+          "start": 42.4,
+          "end": 42.78
+        },
+        {
+          "text": "or",
+          "start": 42.78,
+          "end": 43.12
+        },
+        {
+          "text": "leave",
+          "start": 43.12,
+          "end": 43.3
+        },
+        {
+          "text": "her",
+          "start": 43.3,
+          "end": 43.42
+        },
+        {
+          "text": "behind?",
+          "start": 43.42,
+          "end": 43.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Drink",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "for",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "Trudy,",
+          "start": 0.35,
+          "end": 0.73
+        },
+        {
+          "text": "or",
+          "start": 0.73,
+          "end": 1.07
+        },
+        {
+          "text": "leave",
+          "start": 1.07,
+          "end": 1.25
+        },
+        {
+          "text": "her",
+          "start": 1.25,
+          "end": 1.37
+        },
+        {
+          "text": "behind?",
+          "start": 1.37,
+          "end": 1.73
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Marla wore her red apron. 'She paid first.'",
+      "heard": "wore her red apron. She paid first.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Marla",
+          "start": 44.84,
+          "end": 45.34
+        },
+        {
+          "text": "wore",
+          "start": 45.34,
+          "end": 45.52
+        },
+        {
+          "text": "her",
+          "start": 45.52,
+          "end": 45.68
+        },
+        {
+          "text": "red",
+          "start": 45.68,
+          "end": 45.86
+        },
+        {
+          "text": "apron.",
+          "start": 45.86,
+          "end": 46.26
+        },
+        {
+          "text": "'She",
+          "start": 46.54,
+          "end": 46.72
+        },
+        {
+          "text": "paid",
+          "start": 46.72,
+          "end": 46.88
+        },
+        {
+          "text": "first.'",
+          "start": 46.88,
+          "end": 47.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Marla",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "wore",
+          "start": 0.29,
+          "end": 0.47
+        },
+        {
+          "text": "her",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "red",
+          "start": 0.63,
+          "end": 0.81
+        },
+        {
+          "text": "apron.",
+          "start": 0.81,
+          "end": 1.21
+        },
+        {
+          "text": "'She",
+          "start": 1.49,
+          "end": 1.67
+        },
+        {
+          "text": "paid",
+          "start": 1.67,
+          "end": 1.83
+        },
+        {
+          "text": "first.'",
+          "start": 1.83,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "Trudy paid with every memory she had of me.",
+      "heard": "Trudy paid with every memory she had of me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Trudy",
+          "start": 48.0,
+          "end": 48.28
+        },
+        {
+          "text": "paid",
+          "start": 48.28,
+          "end": 48.52
+        },
+        {
+          "text": "with",
+          "start": 48.52,
+          "end": 48.74
+        },
+        {
+          "text": "every",
+          "start": 48.74,
+          "end": 48.98
+        },
+        {
+          "text": "memory",
+          "start": 48.98,
+          "end": 49.32
+        },
+        {
+          "text": "she",
+          "start": 49.32,
+          "end": 49.66
+        },
+        {
+          "text": "had",
+          "start": 49.66,
+          "end": 49.86
+        },
+        {
+          "text": "of",
+          "start": 49.86,
+          "end": 49.98
+        },
+        {
+          "text": "me.",
+          "start": 49.98,
+          "end": 50.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Trudy",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "paid",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "with",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "every",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "memory",
+          "start": 0.93,
+          "end": 1.27
+        },
+        {
+          "text": "she",
+          "start": 1.27,
+          "end": 1.61
+        },
+        {
+          "text": "had",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "of",
+          "start": 1.81,
+          "end": 1.93
+        },
+        {
+          "text": "me.",
+          "start": 1.93,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "I took her hand. 'Trudy, I am your sister.'",
+      "heard": "I took her hand. Trudy, I am your sister.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.06,
+          "end": 51.14
+        },
+        {
+          "text": "took",
+          "start": 51.14,
+          "end": 51.28
+        },
+        {
+          "text": "her",
+          "start": 51.28,
+          "end": 51.4
+        },
+        {
+          "text": "hand.",
+          "start": 51.4,
+          "end": 51.66
+        },
+        {
+          "text": "'Trudy,",
+          "start": 52.02,
+          "end": 52.26
+        },
+        {
+          "text": "I",
+          "start": 52.42,
+          "end": 52.58
+        },
+        {
+          "text": "am",
+          "start": 52.58,
+          "end": 52.66
+        },
+        {
+          "text": "your",
+          "start": 52.66,
+          "end": 52.74
+        },
+        {
+          "text": "sister.'",
+          "start": 52.74,
+          "end": 52.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "took",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "her",
+          "start": 0.23,
+          "end": 0.35
+        },
+        {
+          "text": "hand.",
+          "start": 0.35,
+          "end": 0.61
+        },
+        {
+          "text": "'Trudy,",
+          "start": 0.97,
+          "end": 1.21
+        },
+        {
+          "text": "I",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "am",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "your",
+          "start": 1.61,
+          "end": 1.69
+        },
+        {
+          "text": "sister.'",
+          "start": 1.69,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "Trudy wore her yellow coat and asked, 'Who are you?'",
+      "heard": "Trudy wore her yellow coat and asked, Who are you?",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Trudy",
+          "start": 53.98,
+          "end": 54.28
+        },
+        {
+          "text": "wore",
+          "start": 54.28,
+          "end": 54.46
+        },
+        {
+          "text": "her",
+          "start": 54.46,
+          "end": 54.6
+        },
+        {
+          "text": "yellow",
+          "start": 54.6,
+          "end": 54.76
+        },
+        {
+          "text": "coat",
+          "start": 54.76,
+          "end": 55.08
+        },
+        {
+          "text": "and",
+          "start": 55.08,
+          "end": 55.3
+        },
+        {
+          "text": "asked,",
+          "start": 55.3,
+          "end": 55.52
+        },
+        {
+          "text": "'Who",
+          "start": 56.04,
+          "end": 56.08
+        },
+        {
+          "text": "are",
+          "start": 56.08,
+          "end": 56.3
+        },
+        {
+          "text": "you?'",
+          "start": 56.3,
+          "end": 56.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Trudy",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "wore",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "her",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "yellow",
+          "start": 0.55,
+          "end": 0.71
+        },
+        {
+          "text": "coat",
+          "start": 0.71,
+          "end": 1.03
+        },
+        {
+          "text": "and",
+          "start": 1.03,
+          "end": 1.25
+        },
+        {
+          "text": "asked,",
+          "start": 1.25,
+          "end": 1.47
+        },
+        {
+          "text": "'Who",
+          "start": 1.99,
+          "end": 2.05
+        },
+        {
+          "text": "are",
+          "start": 2.03,
+          "end": 2.25
+        },
+        {
+          "text": "you?'",
+          "start": 2.25,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "Refills cost one memory unless you leave.",
+      "heard": "Refills cost one memory, unless you leave.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Refills",
+          "start": 57.16,
+          "end": 57.36
+        },
+        {
+          "text": "cost",
+          "start": 57.36,
+          "end": 57.64
+        },
+        {
+          "text": "one",
+          "start": 57.64,
+          "end": 57.92
+        },
+        {
+          "text": "memory",
+          "start": 57.92,
+          "end": 58.28
+        },
+        {
+          "text": "unless",
+          "start": 58.6,
+          "end": 58.66
+        },
+        {
+          "text": "you",
+          "start": 58.66,
+          "end": 58.94
+        },
+        {
+          "text": "leave.",
+          "start": 58.94,
+          "end": 59.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Refills",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "cost",
+          "start": 0.31,
+          "end": 0.59
+        },
+        {
+          "text": "one",
+          "start": 0.59,
+          "end": 0.87
+        },
+        {
+          "text": "memory",
+          "start": 0.87,
+          "end": 1.23
+        },
+        {
+          "text": "unless",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "you",
+          "start": 1.61,
+          "end": 1.89
+        },
+        {
+          "text": "leave.",
+          "start": 1.89,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s1-22",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    }
+  ]
+}
