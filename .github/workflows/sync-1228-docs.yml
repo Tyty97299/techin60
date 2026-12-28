@@ -1,0 +1,31 @@
+name: Sync final batch 2026-12-28 docs and release notes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Pull final docs tarball and push to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/docs.tar.gz "https://pomf2.lain.la/f/gcc5vrx2.tar.gz"
+          tar xzf /tmp/docs.tar.gz -C .
+          git add -A docs scripts
+          if git diff --cached --quiet; then
+            echo "no docs changes to commit"
+          else
+            git commit -m "docs: batch 2026-12-28 final docs, transcripts, MP4 check results and CI log [skip ci]" || true
+            git pull --rebase --autostash origin main || true
+            git push origin main
+          fi
