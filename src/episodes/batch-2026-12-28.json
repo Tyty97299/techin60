@@ -1,0 +1,70 @@
+{
+  "release": "batch-2026-12-28",
+  "channelName": "In this fucking town",
+  "date": "2026-12-28",
+  "format": "In This Town - 5 stories (65 s, Kokoro multi-voice cast, 2026-12-28 upgrades)",
+  "ctaWords": {
+    "story-coffee-refill": "TRUDY",
+    "story-hall-years": "SADIE",
+    "story-well-wish": "BRENDA",
+    "story-kept-letter": "IRIS",
+    "story-library-promise": "MAEVE"
+  },
+  "episodes": [
+    {
+      "slug": "story-coffee-refill",
+      "slot": "2026-12-28T08:00:00-05:00",
+      "rule": "In this fucking town, refills cost one memory, unless you leave.",
+      "title": "The Refill",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 MEMORY shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Trudy (nine) named by 6 s; three escalations (one refill costs Greta her birthday, two cost her name, three cost her sister); vote DRINK or LEAVE at shot 15; twist at 45 s (Marla in her red apron says Trudy paid first, and Trudy paid with every memory of Greta); resolve (Greta takes Trudy's hand); consequence (Trudy in her yellow coat asks 'Who are you?'); colour callback (Marla in her red apron, Trudy in her yellow coat); callback line loops to line 1; silent sting; two-word ask card COMMENT TRUDY on the cut at 63.1 s.",
+      "ctaWord": "TRUDY",
+      "commentWord": "TRUDY",
+      "vote": "DRINK or LEAVE",
+      "warm": false
+    },
+    {
+      "slug": "story-hall-years",
+      "slot": "2026-12-28T11:00:00-05:00",
+      "rule": "In this fucking town, doors cost one year, unless you knock.",
+      "title": "The Hall",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 YEAR shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Sadie (eight) named by 6 s; three escalations (Amos ages opening doors, thirty doors left, Rufus in his gray cap yells knock); vote OPEN or STAY at shot 15; twist at 45 s (the doors did not take Amos's years, every door Amos opened stole one year from Sadie and she is an old woman behind the last door); resolve (Amos sits and holds her hand); consequence (Sadie waited thirty years); colour callback (Rufus in his gray cap); callback line loops to line 1; silent sting; two-word ask card COMMENT SADIE on the cut at 63.1 s.",
+      "ctaWord": "SADIE",
+      "commentWord": "SADIE",
+      "vote": "OPEN or STAY",
+      "warm": false
+    },
+    {
+      "slug": "story-well-wish",
+      "slot": "2026-12-28T14:00:00-05:00",
+      "rule": "In this fucking town, wells give one wish, unless you share it.",
+      "title": "One Wish",
+      "experiment": "The warm story: new opener (2.6 s, no cut, 7-word text hook + 1 WISH shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Wilbur gone one year named by 6 s; three emotional escalations (Elsie wishes alone and nothing happens, gives every coin, Brenda in her blue coat says a wish alone is too small); vote WISH or SHARE at shot 15; kind twist at 45 s (Elsie shares her coin with Brenda, the water glows, Dad stands there in his red scarf, and Brenda used her one wish); resolve (Elsie runs to Dad); callback line loops to line 1; warm sting; two-word ask card COMMENT CORINNE at 63.1 s.",
+      "ctaWord": "BRENDA",
+      "commentWord": "BRENDA",
+      "vote": "WISH or SHARE",
+      "warm": true
+    },
+    {
+      "slug": "story-kept-letter",
+      "slot": "2026-12-28T17:00:00-05:00",
+      "rule": "In this fucking town, letters wait one year, unless you claim them.",
+      "title": "Kept Letters",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 LETTER shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Sarah (twelve) named by 6 s; three escalations (Mom left eight years ago, Sarah writes every spring, a letter with Vince's name at nine); vote OPEN or WAIT at shot 15; twist at 45 s (Mr. Phelps in his green visor says Mom wrote back, eight letters from Iris sat on the desk); resolve (Vince reads it aloud); consequence (Sarah hugs him, Mom never forgot); colour callback (Mr. Phelps in his green visor); callback line loops to line 1; silent sting; two-word ask card COMMENT IRIS on the cut at 63.1 s.",
+      "ctaWord": "IRIS",
+      "commentWord": "IRIS",
+      "vote": "OPEN or WAIT",
+      "warm": false
+    },
+    {
+      "slug": "story-library-promise",
+      "slot": "2026-12-28T20:00:00-05:00",
+      "rule": "In this fucking town, books cost one promise, unless you return them.",
+      "title": "The Promise",
+      "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 PROMISE shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Oscar (seven) named by 6 s; three escalations (Ella promises to stay, promises to keep him safe, the books are late and the library takes both promises); vote RETURN or RUN at shot 15; twist at 45 s (Mrs. Turner holds out one more book with Mom's name, Maeve, who never came back because the library kept her promise); resolve (Ella returns every book); consequence (Mom walks in calling Ella); colour callback (Mrs. Turner in her green shawl); callback line loops to line 1; silent sting; two-word ask card COMMENT MAEVE on the cut at 63.1 s.",
+      "ctaWord": "MAEVE",
+      "commentWord": "MAEVE",
+      "vote": "RETURN or RUN",
+      "warm": false
+    }
+  ]
+}

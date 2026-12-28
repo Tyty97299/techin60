@@ -1,0 +1,2572 @@
+{
+  "slug": "story-library-promise",
+  "title": "The Promise",
+  "topic": "In this fucking town, books cost one promise, unless you return them.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-28",
+  "channelName": "In this fucking town",
+  "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 PROMISE shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Oscar (seven) named by 6 s; three escalations (Ella promises to stay, promises to keep him safe, the books are late and the library takes both promises); vote RETURN or RUN at shot 15; twist at 45 s (Mrs. Turner holds out one more book with Mom's name, Maeve, who never came back because the library kept her promise); resolve (Ella returns every book); consequence (Mom walks in calling Ella); colour callback (Mrs. Turner in her green shawl); callback line loops to line 1; silent sting; two-word ask card COMMENT MAEVE on the cut at 63.1 s.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-28: new opener shot 1 (2.6 s, no cut, 7-word text hook + shock number, PART 1 from frame one, first word at 0.05 s), first cut at 2.6 s, stake by 6.0 s, 22 shots, camera cut every 1.5 s, zero tight close-ups, night shade, Kokoro multi-voice cast + SFX, no music, twist at 45.0 s, callback line loops to line 1, silent sting, two-word ask card COMMENT MAEVE cut at 63.1 s.",
+  "ctaWord": "MAEVE",
+  "commentWord": "MAEVE",
+  "vote": "RETURN or RUN",
+  "warm": false,
+  "storyNumber": 5,
+  "rule": "In this fucking town, books cost one promise, unless you return them.",
+  "keyNoun": "promise",
+  "endRepeat": "ONE PROMISE",
+  "names": [
+    "Ella",
+    "Oscar",
+    "Mrs. Turner",
+    "Maeve"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#9C7BFF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-28T20:00:00-05:00",
+  "captionLine": "Library books cost one promise unless you return them. Whose name was written inside the last book? PART 1. Made-up story. Comment MAEVE if you want the rest. #inthistown #storytime #librarypromise #familytwist #twistending",
+  "captionQuestion": "Whose name was written inside the last book?",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#librarypromise",
+    "#familytwist",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this fucking town, books cost one promise, unless you return them.",
+    "In this fucking town, every library book costs one promise you must keep.",
+    "In this fucking town, never keep a library book past Friday."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this fucking town, books cost one promise, unless you return them.",
+      "total": 8.8
+    },
+    {
+      "hook": "In this fucking town, every library book costs one promise you must keep.",
+      "total": 7.5
+    },
+    {
+      "hook": "In this fucking town, never keep a library book past Friday.",
+      "total": 6.9
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.8,
+  "shotSummary": "22 shots in the town library: Mrs. Turner in her green shawl takes one promise for every book; Ella (hero) borrows books for her little brother Oscar (seven), promising to stay and to keep him safe; Oscar falls on Friday and the library takes both promises; Ella votes RETURN or RUN, and Mrs. Turner holds out one more book with Mom's name, Maeve, who never came back; Ella returns every book and Mom walks in calling Ella.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this fucking town, books cost one promise, unless you return them.",
+      "keyWord": "promise",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "open",
+      "seconds": 2.6,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS FUCKING TOWN",
+        "small": "EVERY BOOK COSTS 1 PROMISE AT 7"
+      },
+      "wideSet": true,
+      "props": {
+        "hum": 0.25,
+        "burst": 0.1,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 2.05,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 PROMISE",
+          "x": 760,
+          "y": 1210,
+          "rot": -4,
+          "size": 62,
+          "bg": "#FF4B3E",
+          "at": -0.2
+        },
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 478,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "wide shot at clockLibrary.",
+      "voiceSpeed": 1.52
+    },
+    {
+      "id": "s5-02",
+      "voice": "I am Ella. My brother Oscar is seven.",
+      "keyWord": "seven",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "stake",
+      "seconds": 3.4,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.7
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "OSCAR, 7",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s5-03",
+      "voice": "Mrs. Turner runs the town library on Elm Street.",
+      "keyWord": "Alder",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.4,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary.",
+      "voiceSpeed": 1.27
+    },
+    {
+      "id": "s5-04",
+      "voice": "She wears a green shawl and guards the front desk.",
+      "keyWord": "green",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.45,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s5-05",
+      "voice": "Every book costs one promise. She writes it inside.",
+      "keyWord": "promise",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.5,
+        "burst": 0.2,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s5-06",
+      "voice": "Return the book on time. You get it back.",
+      "keyWord": "Return",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.55,
+        "burst": 0.2,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s5-07",
+      "voice": "I borrowed one for Oscar. I promised to stay.",
+      "keyWord": "stay",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.6,
+        "burst": 0.3,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "I WILL STAY",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s5-08",
+      "voice": "Oscar asked where Mom went. I looked away.",
+      "keyWord": "Mom",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.65,
+        "burst": 0.25,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s5-09",
+      "voice": "I borrowed a second book for his birthday.",
+      "keyWord": "birthday",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.65,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s5-10",
+      "voice": "Mrs. Turner wore her green shawl. 'Friday, Ella.'",
+      "keyWord": "green",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.7,
+        "burst": 0.35,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FRIDAY",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at clockLibrary.",
+      "voiceSpeed": 1.342
+    },
+    {
+      "id": "s5-11",
+      "voice": "I promised, 'I will keep him safe.'",
+      "keyWord": "safe",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.75,
+        "burst": 0.3,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s5-12",
+      "voice": "On Friday, Oscar fell down the stairs.",
+      "keyWord": "fell",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.8,
+        "burst": 0.3,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "OSCAR FELL",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s5-13",
+      "voice": "The books were late. The library took both promises.",
+      "keyWord": "promises",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.4,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "BOTH GONE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s5-14",
+      "voice": "I could not stay. I could not keep him safe.",
+      "keyWord": "stay",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s5-15",
+      "voice": "Return the books, or run away?",
+      "keyWord": "run",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RETURN or RUN?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s5-16",
+      "voice": "She held out one more book. It was old.",
+      "keyWord": "book",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "librarian",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "ONE MORE BOOK",
+          "x": 280,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s5-17",
+      "voice": "Inside, Mom's name: Maeve. She never came back.",
+      "keyWord": "Maeve",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.6,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MAEVE?!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceSpeed": 1.292
+    },
+    {
+      "id": "s5-18",
+      "voice": "I put every book on Mrs. Turner's desk.",
+      "keyWord": "desk",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.9,
+        "burst": 0.0,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s5-19",
+      "voice": "The door opened. Mom walked in, calling, 'Ella?'",
+      "keyWord": "Ella",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "cliffhanger": true,
+      "consequence": true,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "librarian",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.98,
+        "burst": 0.55,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MOM!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at clockLibrary.",
+      "voiceSpeed": 1.276
+    },
+    {
+      "id": "s5-20",
+      "voice": "Books cost one promise unless you return them.",
+      "keyWord": "promise",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "callback",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "librarian",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.5,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s5-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "sting",
+      "seconds": 3.1,
+      "framing": "low",
+      "move": "whip",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "librarian",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.26,
+        "flashAt": 0.0,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MAEVE CAME BACK",
+          "x": 540,
+          "y": 1180,
+          "rot": -4,
+          "size": 56,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, hard whip cut, flash, boom/bell and a burst sticker over the whole set."
+    },
+    {
+      "id": "s5-22",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "ask",
+      "seconds": 1.9,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT MAEVE",
+        "repeat": "ONE PROMISE"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "librarian",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "mum",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "ONE PROMISE PER BOOK"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.26
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two-word ask card: IN THIS FUCKING TOWN, loop pill (ONE PROMISE), PART 1, MADE-UP STORY and the two-word ask COMMENT MAEVE. Silent, cut in the last 2 s."
+    }
+  ]
+}

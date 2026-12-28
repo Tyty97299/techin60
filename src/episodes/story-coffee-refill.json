@@ -1,0 +1,2598 @@
+{
+  "slug": "story-coffee-refill",
+  "title": "The Refill",
+  "topic": "In this fucking town, refills cost one memory, unless you leave.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-28",
+  "channelName": "In this fucking town",
+  "experiment": "New opener (2.6 s, no cut, 7-word text hook + 1 MEMORY shock number, first word at 0.05 s) then 22 shots. Flat-claim rule with loophole; Trudy (nine) named by 6 s; three escalations (one refill costs Greta her birthday, two cost her name, three cost her sister); vote DRINK or LEAVE at shot 15; twist at 45 s (Marla in her red apron says Trudy paid first, and Trudy paid with every memory of Greta); resolve (Greta takes Trudy's hand); consequence (Trudy in her yellow coat asks 'Who are you?'); colour callback (Marla in her red apron, Trudy in her yellow coat); callback line loops to line 1; silent sting; two-word ask card COMMENT TRUDY on the cut at 63.1 s.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-28: new opener shot 1 (2.6 s, no cut, 7-word text hook + shock number, PART 1 from frame one, first word at 0.05 s), first cut at 2.6 s, stake by 6.0 s, 22 shots, camera cut every 1.5 s, zero tight close-ups, night shade, Kokoro multi-voice cast + SFX, no music, twist at 45.0 s, callback line loops to line 1, silent sting, two-word ask card COMMENT TRUDY cut at 63.1 s.",
+  "ctaWord": "TRUDY",
+  "commentWord": "TRUDY",
+  "vote": "DRINK or LEAVE",
+  "warm": false,
+  "storyNumber": 1,
+  "rule": "In this fucking town, refills cost one memory, unless you leave.",
+  "keyNoun": "memory",
+  "endRepeat": "ONE MEMORY",
+  "names": [
+    "Greta",
+    "Trudy",
+    "Marla"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#FF4B3E",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": "2026-12-28T08:00:00-05:00",
+  "captionLine": "Refills cost one memory at Marla's diner, unless you leave. Who paid for Greta's refills? PART 1. Made-up story. Comment TRUDY if you want the rest. #inthistown #storytime #dinerstory #familytwist #twistending",
+  "captionQuestion": "Who paid for Greta's refills?",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#dinerstory",
+    "#familytwist",
+    "#twistending"
+  ],
+  "altHooks": [
+    "In this fucking town, refills cost one memory, unless you leave.",
+    "In this fucking town, one coffee refill costs you a memory you love.",
+    "In this fucking town, never finish the cup at Marla's diner."
+  ],
+  "altHookScores": [
+    {
+      "hook": "In this fucking town, refills cost one memory, unless you leave.",
+      "total": 8.8
+    },
+    {
+      "hook": "In this fucking town, one coffee refill costs you a memory you love.",
+      "total": 7.5
+    },
+    {
+      "hook": "In this fucking town, never finish the cup at Marla's diner.",
+      "total": 6.9
+    }
+  ],
+  "chosenHookIndex": 0,
+  "hookScore": 8.8,
+  "shotSummary": "22 shots in the all-night diner: Greta (hero) and her little sister Trudy (nine) sit at Marla's diner, where Marla in her red apron pours coffee that costs one memory per refill unless you leave; Greta loses her birthday, then her own name, then forgets who Trudy is; Trudy pushes her full cup away; Greta votes DRINK or LEAVE; Marla reveals Trudy paid for every refill with her memories of Greta, so Trudy in her yellow coat asks 'Who are you?' while Greta takes her hand.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this fucking town, refills cost one memory, unless you leave.",
+      "keyWord": "memory",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "open",
+      "seconds": 2.6,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "hook": {
+        "big": "IN THIS FUCKING TOWN",
+        "small": "1 REFILL COSTS 1 MEMORY AT 2"
+      },
+      "wideSet": true,
+      "props": {
+        "hum": 0.25,
+        "burst": 0.1,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 2.05,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 MEMORY",
+          "x": 760,
+          "y": 1210,
+          "rot": -4,
+          "size": 62,
+          "bg": "#FF4B3E",
+          "at": -0.2
+        },
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 478,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "wide shot at candleDiner.",
+      "voiceSpeed": 1.5
+    },
+    {
+      "id": "s1-02",
+      "voice": "I am Greta. My sister Trudy is nine.",
+      "keyWord": "nine",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "stake",
+      "seconds": 3.4,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.7
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TRUDY, 9",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-03",
+      "voice": "Marla keeps the diner on Oak Street.",
+      "keyWord": "Marla",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.4,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s1-04",
+      "voice": "She wears a red apron and pours without asking.",
+      "keyWord": "red",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.45,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s1-05",
+      "voice": "One refill costs one memory. Marla smiled.",
+      "keyWord": "refill",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 0.5,
+        "burst": 0.2,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s1-06",
+      "voice": "I took one refill. I forgot my birthday.",
+      "keyWord": "birthday",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.55,
+        "burst": 0.2,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s1-07",
+      "voice": "Two refills later, I forgot my own name.",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "waitress",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 0.6,
+        "burst": 0.3,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY NAME?!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-08",
+      "voice": "Trudy slept in the corner booth in her yellow coat.",
+      "keyWord": "yellow",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.65,
+        "burst": 0.25,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s1-09",
+      "voice": "I asked my sister her name. She said, 'Trudy.'",
+      "keyWord": "Trudy",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.68,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-10",
+      "voice": "Marla smiled. 'Three refills and you forget her.'",
+      "keyWord": "forget",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 0.72,
+        "burst": 0.35,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FORGETS HER",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s1-11",
+      "voice": "Marla wore her red apron and poured a third.",
+      "keyWord": "red",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 0.76,
+        "burst": 0.3,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s1-12",
+      "voice": "I drank it to stay awake for Trudy.",
+      "keyWord": "drank",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.8,
+        "burst": 0.25,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-13",
+      "voice": "I looked at Trudy. I forgot who she was.",
+      "keyWord": "forgot",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.4,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FORGOT TRUDY",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s1-14",
+      "voice": "Trudy pushed her cup toward me. It was full.",
+      "keyWord": "full",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s1-15",
+      "voice": "Drink for Trudy, or leave her behind?",
+      "keyWord": "leave",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "DRINK or LEAVE?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s1-16",
+      "voice": "Marla wore her red apron. 'She paid first.'",
+      "keyWord": "paid",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "twist": true,
+      "cast": [
+        {
+          "look": "waitress",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "SHE PAID?",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 50,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s1-17",
+      "voice": "Trudy paid with every memory she had of me.",
+      "keyWord": "memory",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.6,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SHE FORGOT ME",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-18",
+      "voice": "I took her hand. 'Trudy, I am your sister.'",
+      "keyWord": "sister",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.9,
+        "burst": 0.0,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s1-19",
+      "voice": "Trudy wore her yellow coat and asked, 'Who are you?'",
+      "keyWord": "yellow",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cliffhanger": true,
+      "consequence": true,
+      "cast": [
+        {
+          "look": "kid",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "waitress",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "WHO?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s1-20",
+      "voice": "Refills cost one memory unless you leave.",
+      "keyWord": "memory",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "callback",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "waitress",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.5,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s1-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "sting",
+      "seconds": 3.1,
+      "framing": "low",
+      "move": "whip",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "waitress",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.24,
+        "flashAt": 0.0,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SHE FORGOT ME",
+          "x": 540,
+          "y": 1180,
+          "rot": -4,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, hard whip cut, flash, boom/bell and a burst sticker over the whole set."
+    },
+    {
+      "id": "s1-22",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "ask",
+      "seconds": 1.9,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT TRUDY",
+        "repeat": "ONE MEMORY"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "waitress",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "REFILLS COST 1 MEMORY"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "Two-word ask card: IN THIS FUCKING TOWN, loop pill (ONE MEMORY), PART 1, MADE-UP STORY and the two-word ask COMMENT TRUDY. Silent, cut in the last 2 s."
+    }
+  ]
+}

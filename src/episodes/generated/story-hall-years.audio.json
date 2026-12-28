@@ -1,0 +1,1181 @@
+{
+  "slug": "story-hall-years",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-hall-years/s2-01.mp3",
+      "voice": "In this fucking town, doors cost one year, unless you knock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "fucking",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "town,",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "doors",
+          "start": 0.77,
+          "end": 0.91
+        },
+        {
+          "text": "cost",
+          "start": 0.91,
+          "end": 1.09
+        },
+        {
+          "text": "one",
+          "start": 1.09,
+          "end": 1.29
+        },
+        {
+          "text": "year,",
+          "start": 1.29,
+          "end": 1.41
+        },
+        {
+          "text": "unless",
+          "start": 1.41,
+          "end": 1.61
+        },
+        {
+          "text": "you",
+          "start": 1.61,
+          "end": 1.77
+        },
+        {
+          "text": "knock.",
+          "start": 1.77,
+          "end": 1.87
+        }
+      ],
+      "heard": "In this fucking town, doors cost one year unless you knock.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-hall-years/s2-02.mp3",
+      "voice": "I am Amos. My daughter Sadie is eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "Amos.",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "daughter",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "Sadie",
+          "start": 1.25,
+          "end": 1.59
+        },
+        {
+          "text": "is",
+          "start": 1.59,
+          "end": 1.75
+        },
+        {
+          "text": "eight.",
+          "start": 1.75,
+          "end": 1.95
+        }
+      ],
+      "heard": "I am Amos, my daughter Sadie is eight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-hall-years/s2-03.mp3",
+      "voice": "Rufus keeps the hall on Cedar Street.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "keeps",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.71
+        },
+        {
+          "text": "hall",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "on",
+          "start": 0.87,
+          "end": 1.09
+        },
+        {
+          "text": "Cedar",
+          "start": 1.09,
+          "end": 1.27
+        },
+        {
+          "text": "Street.",
+          "start": 1.27,
+          "end": 1.67
+        }
+      ],
+      "heard": "Rufus keeps the hall on Cedar Street. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-hall-years/s2-04.mp3",
+      "voice": "He wears a gray cap and counts every door.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "wears",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "a",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "gray",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "cap",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "and",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "counts",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "every",
+          "start": 1.37,
+          "end": 1.67
+        },
+        {
+          "text": "door.",
+          "start": 1.67,
+          "end": 1.97
+        }
+      ],
+      "heard": "wears a gray cap and counts every door.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-hall-years/s2-05.mp3",
+      "voice": "I opened one door. My watch jumped a year.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "opened",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "one",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "door.",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "My",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "watch",
+          "start": 1.31,
+          "end": 1.51
+        },
+        {
+          "text": "jumped",
+          "start": 1.51,
+          "end": 1.89
+        },
+        {
+          "text": "a",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "year.",
+          "start": 2.05,
+          "end": 2.23
+        }
+      ],
+      "heard": "I opened one door, my watch jumped a year.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-hall-years/s2-06.mp3",
+      "voice": "My hair turned gray. I opened another.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "hair",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "turned",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "gray.",
+          "start": 0.49,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "opened",
+          "start": 1.21,
+          "end": 1.49
+        },
+        {
+          "text": "another.",
+          "start": 1.49,
+          "end": 1.81
+        }
+      ],
+      "heard": "My hair turned gray, I opened another.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-hall-years/s2-07.mp3",
+      "voice": "I had thirty doors left to find Sadie.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "had",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "thirty",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "doors",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "left",
+          "start": 0.75,
+          "end": 0.99
+        },
+        {
+          "text": "to",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "find",
+          "start": 1.19,
+          "end": 1.39
+        },
+        {
+          "text": "Sadie.",
+          "start": 1.39,
+          "end": 1.85
+        }
+      ],
+      "heard": "I had 30 doors left to find Sadie.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-hall-years/s2-08.mp3",
+      "voice": "I ran. Each handle cost me a year.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "ran.",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Each",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "handle",
+          "start": 0.83,
+          "end": 1.13
+        },
+        {
+          "text": "cost",
+          "start": 1.13,
+          "end": 1.43
+        },
+        {
+          "text": "me",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "a",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "text": "year.",
+          "start": 1.73,
+          "end": 1.91
+        }
+      ],
+      "heard": "I ran, each handle cost me a year.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-hall-years/s2-09.mp3",
+      "voice": "My back bent. I was eighty years old.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "back",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "bent.",
+          "start": 0.33,
+          "end": 0.55
+        },
+        {
+          "text": "I",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "was",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "eighty",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "years",
+          "start": 1.33,
+          "end": 1.61
+        },
+        {
+          "text": "old.",
+          "start": 1.61,
+          "end": 1.99
+        }
+      ],
+      "heard": "My back bent, I was 80 years old.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-hall-years/s2-10.mp3",
+      "voice": "Rufus wore his gray cap and yelled, 'Please knock!'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "wore",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.57
+        },
+        {
+          "text": "gray",
+          "start": 0.57,
+          "end": 0.77
+        },
+        {
+          "text": "cap",
+          "start": 0.77,
+          "end": 1.09
+        },
+        {
+          "text": "and",
+          "start": 1.09,
+          "end": 1.39
+        },
+        {
+          "text": "yelled,",
+          "start": 1.39,
+          "end": 1.57
+        },
+        {
+          "text": "'Please",
+          "start": 1.95,
+          "end": 2.11
+        },
+        {
+          "text": "knock!'",
+          "start": 2.11,
+          "end": 2.47
+        }
+      ],
+      "heard": "Rufus wore his gray cap and yelled, Please knock.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-hall-years/s2-11.mp3",
+      "voice": "I reached the last door. I knocked.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "reached",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "last",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "door.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "I",
+          "start": 1.25,
+          "end": 1.33
+        },
+        {
+          "text": "knocked.",
+          "start": 1.33,
+          "end": 1.53
+        }
+      ],
+      "heard": "I reached the last door, I knocked. Nobody",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-hall-years/s2-12.mp3",
+      "voice": "Nobody answered. I opened it anyway.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nobody",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "answered.",
+          "start": 0.15,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.99,
+          "end": 1.11
+        },
+        {
+          "text": "opened",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "it",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "anyway.",
+          "start": 1.61,
+          "end": 1.87
+        }
+      ],
+      "heard": "answered, I opened it anyway.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-hall-years/s2-13.mp3",
+      "voice": "An old woman looked up and said, 'Dad?'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "An",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "old",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "woman",
+          "start": 0.23,
+          "end": 0.57
+        },
+        {
+          "text": "looked",
+          "start": 0.57,
+          "end": 0.77
+        },
+        {
+          "text": "up",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "and",
+          "start": 0.95,
+          "end": 1.09
+        },
+        {
+          "text": "said,",
+          "start": 1.09,
+          "end": 1.29
+        },
+        {
+          "text": "'Dad?'",
+          "start": 1.59,
+          "end": 1.77
+        }
+      ],
+      "heard": "An old woman looked up and said, Dad, 30",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-hall-years/s2-14.mp3",
+      "voice": "Thirty years had passed behind that last door.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Thirty",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "years",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "had",
+          "start": 0.47,
+          "end": 0.77
+        },
+        {
+          "text": "passed",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "behind",
+          "start": 0.95,
+          "end": 1.33
+        },
+        {
+          "text": "that",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "last",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "door.",
+          "start": 1.69,
+          "end": 2.03
+        }
+      ],
+      "heard": "years had passed behind that last door. Open",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-hall-years/s2-15.mp3",
+      "voice": "Open another door, or stay with her?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.8,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "another",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "door,",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "or",
+          "start": 0.65,
+          "end": 1.03
+        },
+        {
+          "text": "stay",
+          "start": 1.03,
+          "end": 1.25
+        },
+        {
+          "text": "with",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "her?",
+          "start": 1.45,
+          "end": 1.61
+        }
+      ],
+      "heard": "another door or stay with her. Rufus",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-hall-years/s2-16.mp3",
+      "voice": "Rufus wore his gray cap. 'The doors took her years.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "wore",
+          "start": 0.29,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "gray",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "cap.",
+          "start": 0.79,
+          "end": 1.13
+        },
+        {
+          "text": "'The",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "doors",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "took",
+          "start": 1.65,
+          "end": 1.93
+        },
+        {
+          "text": "her",
+          "start": 1.93,
+          "end": 2.07
+        },
+        {
+          "text": "years.'",
+          "start": 2.07,
+          "end": 2.31
+        }
+      ],
+      "heard": "wore his gray cap. The doors took her years.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-hall-years/s2-17.mp3",
+      "voice": "Every door stole one year from Sadie.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "door",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "stole",
+          "start": 0.39,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.99
+        },
+        {
+          "text": "year",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "from",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "Sadie.",
+          "start": 1.37,
+          "end": 1.75
+        }
+      ],
+      "heard": "Every door stole one year from Sadie. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-hall-years/s2-18.mp3",
+      "voice": "I sat down and held her hand. 'Sadie, I came back.'",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "sat",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "down",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "and",
+          "start": 0.53,
+          "end": 0.67
+        },
+        {
+          "text": "held",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "her",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "hand.",
+          "start": 0.99,
+          "end": 1.27
+        },
+        {
+          "text": "'Sadie,",
+          "start": 1.57,
+          "end": 1.89
+        },
+        {
+          "text": "I",
+          "start": 2.07,
+          "end": 2.13
+        },
+        {
+          "text": "came",
+          "start": 2.11,
+          "end": 2.29
+        },
+        {
+          "text": "back.'",
+          "start": 2.29,
+          "end": 2.51
+        }
+      ],
+      "heard": "sat down and held her hand. Sadie, I came back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-hall-years/s2-19.mp3",
+      "voice": "Sadie said, 'I waited thirty years for you.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sadie",
+          "start": 0.03,
+          "end": 0.25
+        },
+        {
+          "text": "said,",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "'I",
+          "start": 0.75,
+          "end": 0.85
+        },
+        {
+          "text": "waited",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "thirty",
+          "start": 1.03,
+          "end": 1.43
+        },
+        {
+          "text": "years",
+          "start": 1.43,
+          "end": 1.73
+        },
+        {
+          "text": "for",
+          "start": 1.73,
+          "end": 1.97
+        },
+        {
+          "text": "you.'",
+          "start": 1.97,
+          "end": 2.15
+        }
+      ],
+      "heard": "Sadie said, I waited 30 years for you.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-hall-years/s2-20.mp3",
+      "voice": "Doors cost one year unless you knock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Doors",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "cost",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "year",
+          "start": 0.79,
+          "end": 1.01
+        },
+        {
+          "text": "unless",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "you",
+          "start": 1.23,
+          "end": 1.45
+        },
+        {
+          "text": "knock.",
+          "start": 1.45,
+          "end": 1.61
+        }
+      ],
+      "heard": "Doors cost one year unless you knock.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-hall-years/s2-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-22": {
+      "audio": "audio/story-hall-years/s2-22.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

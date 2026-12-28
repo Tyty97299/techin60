@@ -1,0 +1,1940 @@
+{
+  "slug": "story-kept-letter",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, letters wait one year unless you claim them. I am Vince. My sister Sarah is 12. Mr. Phelps runs the post office on Queen Street. He wears a green visor and counts the years. One letter waits one year behind his desk. Claim it at nine, or it stays forever. Mom left eight years ago. Sarah still writes to her. She never sends them. Mr. Phelps keeps one. you This year, he set a letter on the desk. My name was on it in Mom's handwriting. I held it up, Sarah squeezed my hand. Mr. Phelps wore his green visor and waited. I broke the seal, the ink was faded. Sarah was at home, the clock struck nine. Open it now, or wait for Sarah. Mr. Phelps said... She wrote back. Eight letters sat there, all of them from Iris. I read it aloud, my Vince, I miss you. Sarah hugged me, she never forgot us. Letters wait one year unless you claim them.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "script": "In this fucking town, letters wait one year, unless you claim them.",
+      "heard": "In this fucking town, letters wait one year unless you claim them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "fucking",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "town,",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "letters",
+          "start": 0.86,
+          "end": 1.06
+        },
+        {
+          "text": "wait",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "text": "one",
+          "start": 1.26,
+          "end": 1.38
+        },
+        {
+          "text": "year,",
+          "start": 1.38,
+          "end": 1.54
+        },
+        {
+          "text": "unless",
+          "start": 1.54,
+          "end": 1.74
+        },
+        {
+          "text": "you",
+          "start": 1.74,
+          "end": 1.92
+        },
+        {
+          "text": "claim",
+          "start": 1.92,
+          "end": 2.04
+        },
+        {
+          "text": "them.",
+          "start": 2.04,
+          "end": 2.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "fucking",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "town,",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "letters",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "wait",
+          "start": 1.01,
+          "end": 1.21
+        },
+        {
+          "text": "one",
+          "start": 1.21,
+          "end": 1.33
+        },
+        {
+          "text": "year,",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "unless",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "you",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "claim",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "them.",
+          "start": 1.99,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s4-02",
+      "script": "I am Vince. My sister Sarah is twelve.",
+      "heard": "I am Vince. My sister Sarah is 12. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 2.7,
+          "end": 2.74
+        },
+        {
+          "text": "am",
+          "start": 2.74,
+          "end": 2.86
+        },
+        {
+          "text": "Vince.",
+          "start": 2.86,
+          "end": 3.04
+        },
+        {
+          "text": "My",
+          "start": 3.56,
+          "end": 3.58
+        },
+        {
+          "text": "sister",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "text": "Sarah",
+          "start": 3.82,
+          "end": 4.08
+        },
+        {
+          "text": "is",
+          "start": 4.08,
+          "end": 4.34
+        },
+        {
+          "text": "twelve.",
+          "start": 4.34,
+          "end": 4.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "Vince.",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.91,
+          "end": 0.97
+        },
+        {
+          "text": "sister",
+          "start": 0.93,
+          "end": 1.17
+        },
+        {
+          "text": "Sarah",
+          "start": 1.17,
+          "end": 1.43
+        },
+        {
+          "text": "is",
+          "start": 1.43,
+          "end": 1.69
+        },
+        {
+          "text": "twelve.",
+          "start": 1.69,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s4-03",
+      "script": "Mr. Phelps runs the post office on Queen Street.",
+      "heard": "Phelps runs the post office on Queen Street.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 5.9,
+          "end": 6.3
+        },
+        {
+          "text": "Phelps",
+          "start": 6.84,
+          "end": 6.84
+        },
+        {
+          "text": "runs",
+          "start": 6.84,
+          "end": 7.1
+        },
+        {
+          "text": "the",
+          "start": 7.1,
+          "end": 7.34
+        },
+        {
+          "text": "post",
+          "start": 7.34,
+          "end": 7.48
+        },
+        {
+          "text": "office",
+          "start": 7.48,
+          "end": 7.78
+        },
+        {
+          "text": "on",
+          "start": 7.78,
+          "end": 8.04
+        },
+        {
+          "text": "Queen",
+          "start": 8.04,
+          "end": 8.18
+        },
+        {
+          "text": "Street.",
+          "start": 8.18,
+          "end": 8.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Phelps",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "runs",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "the",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "post",
+          "start": 1.29,
+          "end": 1.43
+        },
+        {
+          "text": "office",
+          "start": 1.43,
+          "end": 1.73
+        },
+        {
+          "text": "on",
+          "start": 1.73,
+          "end": 1.99
+        },
+        {
+          "text": "Queen",
+          "start": 1.99,
+          "end": 2.13
+        },
+        {
+          "text": "Street.",
+          "start": 2.13,
+          "end": 2.43
+        }
+      ]
+    },
+    {
+      "id": "s4-04",
+      "script": "He wears a green visor and counts the years.",
+      "heard": "He wears a green visor and counts the years.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 9.06,
+          "end": 9.12
+        },
+        {
+          "text": "wears",
+          "start": 9.12,
+          "end": 9.28
+        },
+        {
+          "text": "a",
+          "start": 9.28,
+          "end": 9.44
+        },
+        {
+          "text": "green",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "text": "visor",
+          "start": 9.6,
+          "end": 10.06
+        },
+        {
+          "text": "and",
+          "start": 10.06,
+          "end": 10.32
+        },
+        {
+          "text": "counts",
+          "start": 10.32,
+          "end": 10.52
+        },
+        {
+          "text": "the",
+          "start": 10.52,
+          "end": 10.76
+        },
+        {
+          "text": "years.",
+          "start": 10.76,
+          "end": 10.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "wears",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "a",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "green",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "visor",
+          "start": 0.55,
+          "end": 1.01
+        },
+        {
+          "text": "and",
+          "start": 1.01,
+          "end": 1.27
+        },
+        {
+          "text": "counts",
+          "start": 1.27,
+          "end": 1.47
+        },
+        {
+          "text": "the",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "years.",
+          "start": 1.71,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s4-05",
+      "script": "One letter waits one year behind his desk.",
+      "heard": "One letter waits one year behind his desk. Claim",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 12.0,
+          "end": 12.18
+        },
+        {
+          "text": "letter",
+          "start": 12.18,
+          "end": 12.42
+        },
+        {
+          "text": "waits",
+          "start": 12.42,
+          "end": 12.72
+        },
+        {
+          "text": "one",
+          "start": 12.72,
+          "end": 13.04
+        },
+        {
+          "text": "year",
+          "start": 13.04,
+          "end": 13.28
+        },
+        {
+          "text": "behind",
+          "start": 13.28,
+          "end": 13.54
+        },
+        {
+          "text": "his",
+          "start": 13.54,
+          "end": 13.74
+        },
+        {
+          "text": "desk.",
+          "start": 13.74,
+          "end": 13.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "letter",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "waits",
+          "start": 0.37,
+          "end": 0.67
+        },
+        {
+          "text": "one",
+          "start": 0.67,
+          "end": 0.99
+        },
+        {
+          "text": "year",
+          "start": 0.99,
+          "end": 1.23
+        },
+        {
+          "text": "behind",
+          "start": 1.23,
+          "end": 1.49
+        },
+        {
+          "text": "his",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "desk.",
+          "start": 1.69,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s4-06",
+      "script": "Claim it at nine, or it stays forever.",
+      "heard": "it at nine, or it stays forever.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Claim",
+          "start": 14.96,
+          "end": 15.14
+        },
+        {
+          "text": "it",
+          "start": 15.14,
+          "end": 15.32
+        },
+        {
+          "text": "at",
+          "start": 15.32,
+          "end": 15.38
+        },
+        {
+          "text": "nine,",
+          "start": 15.38,
+          "end": 15.58
+        },
+        {
+          "text": "or",
+          "start": 15.96,
+          "end": 16.02
+        },
+        {
+          "text": "it",
+          "start": 16.02,
+          "end": 16.1
+        },
+        {
+          "text": "stays",
+          "start": 16.1,
+          "end": 16.28
+        },
+        {
+          "text": "forever.",
+          "start": 16.28,
+          "end": 16.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Claim",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "at",
+          "start": 0.27,
+          "end": 0.33
+        },
+        {
+          "text": "nine,",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 0.97
+        },
+        {
+          "text": "it",
+          "start": 0.97,
+          "end": 1.05
+        },
+        {
+          "text": "stays",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "forever.",
+          "start": 1.23,
+          "end": 1.53
+        }
+      ]
+    },
+    {
+      "id": "s4-07",
+      "script": "Mom left eight years ago. Sarah still writes to her.",
+      "heard": "Mom left eight years ago. Sarah still writes to her.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mom",
+          "start": 18.0,
+          "end": 18.16
+        },
+        {
+          "text": "left",
+          "start": 18.16,
+          "end": 18.46
+        },
+        {
+          "text": "eight",
+          "start": 18.46,
+          "end": 18.76
+        },
+        {
+          "text": "years",
+          "start": 18.76,
+          "end": 18.96
+        },
+        {
+          "text": "ago.",
+          "start": 18.96,
+          "end": 19.24
+        },
+        {
+          "text": "Sarah",
+          "start": 19.6,
+          "end": 19.68
+        },
+        {
+          "text": "still",
+          "start": 19.68,
+          "end": 20.02
+        },
+        {
+          "text": "writes",
+          "start": 20.02,
+          "end": 20.22
+        },
+        {
+          "text": "to",
+          "start": 20.22,
+          "end": 20.5
+        },
+        {
+          "text": "her.",
+          "start": 20.5,
+          "end": 20.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mom",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "left",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "eight",
+          "start": 0.41,
+          "end": 0.71
+        },
+        {
+          "text": "years",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "ago.",
+          "start": 0.91,
+          "end": 1.19
+        },
+        {
+          "text": "Sarah",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "text": "still",
+          "start": 1.63,
+          "end": 1.97
+        },
+        {
+          "text": "writes",
+          "start": 1.97,
+          "end": 2.17
+        },
+        {
+          "text": "to",
+          "start": 2.17,
+          "end": 2.45
+        },
+        {
+          "text": "her.",
+          "start": 2.45,
+          "end": 2.61
+        }
+      ]
+    },
+    {
+      "id": "s4-08",
+      "script": "She never sends them. Mr. Phelps keeps one.",
+      "heard": "She never sends them. Mr. Phelps keeps one. you",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 21.06,
+          "end": 21.16
+        },
+        {
+          "text": "never",
+          "start": 21.16,
+          "end": 21.34
+        },
+        {
+          "text": "sends",
+          "start": 21.34,
+          "end": 21.66
+        },
+        {
+          "text": "them.",
+          "start": 21.66,
+          "end": 21.96
+        },
+        {
+          "text": "Mr.",
+          "start": 22.28,
+          "end": 22.38
+        },
+        {
+          "text": "Phelps",
+          "start": 23.04,
+          "end": 23.04
+        },
+        {
+          "text": "keeps",
+          "start": 23.04,
+          "end": 23.32
+        },
+        {
+          "text": "one.",
+          "start": 23.32,
+          "end": 23.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "never",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "sends",
+          "start": 0.29,
+          "end": 0.61
+        },
+        {
+          "text": "them.",
+          "start": 0.61,
+          "end": 0.91
+        },
+        {
+          "text": "Mr.",
+          "start": 1.23,
+          "end": 1.33
+        },
+        {
+          "text": "Phelps",
+          "start": 1.99,
+          "end": 2.05
+        },
+        {
+          "text": "keeps",
+          "start": 1.99,
+          "end": 2.27
+        },
+        {
+          "text": "one.",
+          "start": 2.27,
+          "end": 2.55
+        }
+      ]
+    },
+    {
+      "id": "s4-09",
+      "script": "This year he set a letter on the desk.",
+      "heard": "This year, he set a letter on the desk. My",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "This",
+          "start": 24.0,
+          "end": 24.18
+        },
+        {
+          "text": "year",
+          "start": 24.18,
+          "end": 24.4
+        },
+        {
+          "text": "he",
+          "start": 24.62,
+          "end": 24.68
+        },
+        {
+          "text": "set",
+          "start": 24.68,
+          "end": 24.82
+        },
+        {
+          "text": "a",
+          "start": 24.82,
+          "end": 24.88
+        },
+        {
+          "text": "letter",
+          "start": 24.88,
+          "end": 25.08
+        },
+        {
+          "text": "on",
+          "start": 25.08,
+          "end": 25.3
+        },
+        {
+          "text": "the",
+          "start": 25.3,
+          "end": 25.38
+        },
+        {
+          "text": "desk.",
+          "start": 25.38,
+          "end": 25.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "This",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "year",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "he",
+          "start": 0.57,
+          "end": 0.63
+        },
+        {
+          "text": "set",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "a",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "letter",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "on",
+          "start": 1.03,
+          "end": 1.25
+        },
+        {
+          "text": "the",
+          "start": 1.25,
+          "end": 1.33
+        },
+        {
+          "text": "desk.",
+          "start": 1.33,
+          "end": 1.53
+        }
+      ]
+    },
+    {
+      "id": "s4-10",
+      "script": "My name was on it in Mom's handwriting.",
+      "heard": "name was on it in Mom's handwriting.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 26.96,
+          "end": 27.14
+        },
+        {
+          "text": "name",
+          "start": 27.14,
+          "end": 27.34
+        },
+        {
+          "text": "was",
+          "start": 27.34,
+          "end": 27.54
+        },
+        {
+          "text": "on",
+          "start": 27.54,
+          "end": 27.72
+        },
+        {
+          "text": "it",
+          "start": 27.72,
+          "end": 27.86
+        },
+        {
+          "text": "in",
+          "start": 27.86,
+          "end": 28.06
+        },
+        {
+          "text": "Mom's",
+          "start": 28.06,
+          "end": 28.42
+        },
+        {
+          "text": "handwriting.",
+          "start": 28.42,
+          "end": 28.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "name",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "was",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "on",
+          "start": 0.49,
+          "end": 0.67
+        },
+        {
+          "text": "it",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "in",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "Mom's",
+          "start": 1.01,
+          "end": 1.37
+        },
+        {
+          "text": "handwriting.",
+          "start": 1.37,
+          "end": 1.49
+        }
+      ]
+    },
+    {
+      "id": "s4-11",
+      "script": "I held it up. Sarah squeezed my hand.",
+      "heard": "I held it up, Sarah squeezed my hand.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 30.02,
+          "end": 30.14
+        },
+        {
+          "text": "held",
+          "start": 30.14,
+          "end": 30.32
+        },
+        {
+          "text": "it",
+          "start": 30.32,
+          "end": 30.5
+        },
+        {
+          "text": "up.",
+          "start": 30.5,
+          "end": 30.64
+        },
+        {
+          "text": "Sarah",
+          "start": 30.94,
+          "end": 31.1
+        },
+        {
+          "text": "squeezed",
+          "start": 31.1,
+          "end": 31.44
+        },
+        {
+          "text": "my",
+          "start": 31.44,
+          "end": 31.7
+        },
+        {
+          "text": "hand.",
+          "start": 31.7,
+          "end": 32.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "held",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "it",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "up.",
+          "start": 0.45,
+          "end": 0.59
+        },
+        {
+          "text": "Sarah",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "squeezed",
+          "start": 1.05,
+          "end": 1.39
+        },
+        {
+          "text": "my",
+          "start": 1.39,
+          "end": 1.65
+        },
+        {
+          "text": "hand.",
+          "start": 1.65,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s4-12",
+      "script": "Mr. Phelps wore his green visor and waited.",
+      "heard": "Mr. Phelps wore his green visor and waited.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 33.04,
+          "end": 33.28
+        },
+        {
+          "text": "Phelps",
+          "start": 33.62,
+          "end": 33.82
+        },
+        {
+          "text": "wore",
+          "start": 33.82,
+          "end": 34.06
+        },
+        {
+          "text": "his",
+          "start": 34.06,
+          "end": 34.22
+        },
+        {
+          "text": "green",
+          "start": 34.22,
+          "end": 34.42
+        },
+        {
+          "text": "visor",
+          "start": 34.42,
+          "end": 34.98
+        },
+        {
+          "text": "and",
+          "start": 34.98,
+          "end": 35.22
+        },
+        {
+          "text": "waited.",
+          "start": 35.22,
+          "end": 35.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Phelps",
+          "start": 0.57,
+          "end": 0.77
+        },
+        {
+          "text": "wore",
+          "start": 0.77,
+          "end": 1.01
+        },
+        {
+          "text": "his",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "green",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "visor",
+          "start": 1.37,
+          "end": 1.93
+        },
+        {
+          "text": "and",
+          "start": 1.93,
+          "end": 2.17
+        },
+        {
+          "text": "waited.",
+          "start": 2.17,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s4-13",
+      "script": "I broke the seal. The ink was faded.",
+      "heard": "I broke the seal, the ink was faded.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.14
+        },
+        {
+          "text": "broke",
+          "start": 36.14,
+          "end": 36.32
+        },
+        {
+          "text": "the",
+          "start": 36.32,
+          "end": 36.52
+        },
+        {
+          "text": "seal.",
+          "start": 36.52,
+          "end": 36.78
+        },
+        {
+          "text": "The",
+          "start": 37.12,
+          "end": 37.2
+        },
+        {
+          "text": "ink",
+          "start": 37.2,
+          "end": 37.36
+        },
+        {
+          "text": "was",
+          "start": 37.36,
+          "end": 37.6
+        },
+        {
+          "text": "faded.",
+          "start": 37.6,
+          "end": 37.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "broke",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "seal.",
+          "start": 0.47,
+          "end": 0.73
+        },
+        {
+          "text": "The",
+          "start": 1.07,
+          "end": 1.15
+        },
+        {
+          "text": "ink",
+          "start": 1.15,
+          "end": 1.31
+        },
+        {
+          "text": "was",
+          "start": 1.31,
+          "end": 1.55
+        },
+        {
+          "text": "faded.",
+          "start": 1.55,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s4-14",
+      "script": "Sarah was at home. The clock struck nine.",
+      "heard": "Sarah was at home, the clock struck nine. Open",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sarah",
+          "start": 39.06,
+          "end": 39.24
+        },
+        {
+          "text": "was",
+          "start": 39.24,
+          "end": 39.46
+        },
+        {
+          "text": "at",
+          "start": 39.46,
+          "end": 39.56
+        },
+        {
+          "text": "home.",
+          "start": 39.56,
+          "end": 39.74
+        },
+        {
+          "text": "The",
+          "start": 40.08,
+          "end": 40.16
+        },
+        {
+          "text": "clock",
+          "start": 40.16,
+          "end": 40.26
+        },
+        {
+          "text": "struck",
+          "start": 40.26,
+          "end": 40.56
+        },
+        {
+          "text": "nine.",
+          "start": 40.56,
+          "end": 40.9
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sarah",
+          "start": 0.01,
+          "end": 0.19
+        },
+        {
+          "text": "was",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "at",
+          "start": 0.41,
+          "end": 0.51
+        },
+        {
+          "text": "home.",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "The",
+          "start": 1.03,
+          "end": 1.11
+        },
+        {
+          "text": "clock",
+          "start": 1.11,
+          "end": 1.21
+        },
+        {
+          "text": "struck",
+          "start": 1.21,
+          "end": 1.51
+        },
+        {
+          "text": "nine.",
+          "start": 1.51,
+          "end": 1.85
+        }
+      ]
+    },
+    {
+      "id": "s4-15",
+      "script": "Open it now, or wait for Sarah?",
+      "heard": "it now, or wait for Sarah. Mr.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Open",
+          "start": 41.74,
+          "end": 42.16
+        },
+        {
+          "text": "it",
+          "start": 42.16,
+          "end": 42.34
+        },
+        {
+          "text": "now,",
+          "start": 42.34,
+          "end": 42.52
+        },
+        {
+          "text": "or",
+          "start": 42.8,
+          "end": 42.94
+        },
+        {
+          "text": "wait",
+          "start": 42.94,
+          "end": 43.08
+        },
+        {
+          "text": "for",
+          "start": 43.08,
+          "end": 43.28
+        },
+        {
+          "text": "Sarah?",
+          "start": 43.28,
+          "end": 43.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "now,",
+          "start": 0.29,
+          "end": 0.47
+        },
+        {
+          "text": "or",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "text": "wait",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "for",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "Sarah?",
+          "start": 1.23,
+          "end": 1.45
+        }
+      ]
+    },
+    {
+      "id": "s4-16",
+      "script": "Mr. Phelps said, 'She wrote back.'",
+      "heard": "Phelps said... She wrote back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mr.",
+          "start": 44.88,
+          "end": 45.32
+        },
+        {
+          "text": "Phelps",
+          "start": 45.84,
+          "end": 45.84
+        },
+        {
+          "text": "said,",
+          "start": 45.84,
+          "end": 46.5
+        },
+        {
+          "text": "'She",
+          "start": 46.5,
+          "end": 46.6
+        },
+        {
+          "text": "wrote",
+          "start": 46.6,
+          "end": 46.78
+        },
+        {
+          "text": "back.'",
+          "start": 46.78,
+          "end": 47.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mr.",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Phelps",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "said,",
+          "start": 0.79,
+          "end": 1.45
+        },
+        {
+          "text": "'She",
+          "start": 1.45,
+          "end": 1.55
+        },
+        {
+          "text": "wrote",
+          "start": 1.55,
+          "end": 1.73
+        },
+        {
+          "text": "back.'",
+          "start": 1.73,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s4-17",
+      "script": "Eight letters sat there. All of them from Iris.",
+      "heard": "Eight letters sat there, all of them from Iris.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Eight",
+          "start": 48.0,
+          "end": 48.2
+        },
+        {
+          "text": "letters",
+          "start": 48.2,
+          "end": 48.38
+        },
+        {
+          "text": "sat",
+          "start": 48.38,
+          "end": 48.66
+        },
+        {
+          "text": "there.",
+          "start": 48.66,
+          "end": 48.9
+        },
+        {
+          "text": "All",
+          "start": 49.14,
+          "end": 49.3
+        },
+        {
+          "text": "of",
+          "start": 49.3,
+          "end": 49.4
+        },
+        {
+          "text": "them",
+          "start": 49.4,
+          "end": 49.54
+        },
+        {
+          "text": "from",
+          "start": 49.54,
+          "end": 49.76
+        },
+        {
+          "text": "Iris.",
+          "start": 49.76,
+          "end": 49.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Eight",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "letters",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "sat",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "there.",
+          "start": 0.61,
+          "end": 0.85
+        },
+        {
+          "text": "All",
+          "start": 1.09,
+          "end": 1.25
+        },
+        {
+          "text": "of",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "them",
+          "start": 1.35,
+          "end": 1.49
+        },
+        {
+          "text": "from",
+          "start": 1.49,
+          "end": 1.71
+        },
+        {
+          "text": "Iris.",
+          "start": 1.71,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s4-18",
+      "script": "I read it aloud. 'My Vince, I miss you.'",
+      "heard": "I read it aloud, my Vince, I miss you.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.06,
+          "end": 51.14
+        },
+        {
+          "text": "read",
+          "start": 51.14,
+          "end": 51.28
+        },
+        {
+          "text": "it",
+          "start": 51.28,
+          "end": 51.38
+        },
+        {
+          "text": "aloud.",
+          "start": 51.38,
+          "end": 51.56
+        },
+        {
+          "text": "'My",
+          "start": 51.96,
+          "end": 52.06
+        },
+        {
+          "text": "Vince,",
+          "start": 52.06,
+          "end": 52.24
+        },
+        {
+          "text": "I",
+          "start": 52.5,
+          "end": 52.58
+        },
+        {
+          "text": "miss",
+          "start": 52.58,
+          "end": 52.7
+        },
+        {
+          "text": "you.'",
+          "start": 52.7,
+          "end": 52.9
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "read",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "it",
+          "start": 0.23,
+          "end": 0.33
+        },
+        {
+          "text": "aloud.",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "'My",
+          "start": 0.91,
+          "end": 1.01
+        },
+        {
+          "text": "Vince,",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "text": "miss",
+          "start": 1.53,
+          "end": 1.65
+        },
+        {
+          "text": "you.'",
+          "start": 1.65,
+          "end": 1.85
+        }
+      ]
+    },
+    {
+      "id": "s4-19",
+      "script": "Sarah hugged me. 'She never forgot us.'",
+      "heard": "Sarah hugged me, she never forgot us. Letters",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sarah",
+          "start": 54.04,
+          "end": 54.24
+        },
+        {
+          "text": "hugged",
+          "start": 54.24,
+          "end": 54.5
+        },
+        {
+          "text": "me.",
+          "start": 54.5,
+          "end": 54.76
+        },
+        {
+          "text": "'She",
+          "start": 54.98,
+          "end": 55.1
+        },
+        {
+          "text": "never",
+          "start": 55.1,
+          "end": 55.3
+        },
+        {
+          "text": "forgot",
+          "start": 55.3,
+          "end": 55.64
+        },
+        {
+          "text": "us.'",
+          "start": 55.64,
+          "end": 55.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sarah",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "hugged",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "me.",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "'She",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "never",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "forgot",
+          "start": 1.25,
+          "end": 1.59
+        },
+        {
+          "text": "us.'",
+          "start": 1.59,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s4-20",
+      "script": "Letters wait one year unless you claim them.",
+      "heard": "wait one year unless you claim them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Letters",
+          "start": 56.94,
+          "end": 57.2
+        },
+        {
+          "text": "wait",
+          "start": 57.2,
+          "end": 57.54
+        },
+        {
+          "text": "one",
+          "start": 57.54,
+          "end": 57.82
+        },
+        {
+          "text": "year",
+          "start": 57.82,
+          "end": 58.08
+        },
+        {
+          "text": "unless",
+          "start": 58.08,
+          "end": 58.46
+        },
+        {
+          "text": "you",
+          "start": 58.46,
+          "end": 58.7
+        },
+        {
+          "text": "claim",
+          "start": 58.7,
+          "end": 58.88
+        },
+        {
+          "text": "them.",
+          "start": 58.88,
+          "end": 59.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Letters",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "wait",
+          "start": 0.15,
+          "end": 0.49
+        },
+        {
+          "text": "one",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "year",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "unless",
+          "start": 1.03,
+          "end": 1.41
+        },
+        {
+          "text": "you",
+          "start": 1.41,
+          "end": 1.65
+        },
+        {
+          "text": "claim",
+          "start": 1.65,
+          "end": 1.83
+        },
+        {
+          "text": "them.",
+          "start": 1.83,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s4-21",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s4-22",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    }
+  ]
+}

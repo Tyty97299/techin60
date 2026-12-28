@@ -1,0 +1,1900 @@
+{
+  "slug": "story-hall-years",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this fucking town, doors cost one year unless you knock. I am Amos, my daughter Sadie is eight. Rufus keeps the hall on Cedar Street. He wears a gray cap and counts every door. I opened one door, my watch jumped a year. My hair turned gray, I opened another. I had 30 doors left to find Sadie. I ran, each handle cost me a year. My back bent, I was 80 years old. Rufus wore his gray cap and yelled, Please knock. I reached the last door, I knocked. Nobody answered, I opened it anyway. An old woman looked up and said, Dad, 30 years had passed behind that last door. Open another door or stay with her. Rufus wore his gray cap. The doors took her years. Every door stole one year from Sadie. I sat down and held her hand. Sadie, I came back. Sadie said, I waited 30 years for you. Doors cost one year unless you knock.",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "script": "In this fucking town, doors cost one year, unless you knock.",
+      "heard": "In this fucking town, doors cost one year unless you knock.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "this",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "fucking",
+          "start": 0.16,
+          "end": 0.32
+        },
+        {
+          "text": "town,",
+          "start": 0.32,
+          "end": 0.54
+        },
+        {
+          "text": "doors",
+          "start": 0.82,
+          "end": 0.96
+        },
+        {
+          "text": "cost",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "text": "one",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "text": "year,",
+          "start": 1.34,
+          "end": 1.46
+        },
+        {
+          "text": "unless",
+          "start": 1.46,
+          "end": 1.66
+        },
+        {
+          "text": "you",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "text": "knock.",
+          "start": 1.82,
+          "end": 1.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "fucking",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "town,",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "doors",
+          "start": 0.77,
+          "end": 0.91
+        },
+        {
+          "text": "cost",
+          "start": 0.91,
+          "end": 1.09
+        },
+        {
+          "text": "one",
+          "start": 1.09,
+          "end": 1.29
+        },
+        {
+          "text": "year,",
+          "start": 1.29,
+          "end": 1.41
+        },
+        {
+          "text": "unless",
+          "start": 1.41,
+          "end": 1.61
+        },
+        {
+          "text": "you",
+          "start": 1.61,
+          "end": 1.77
+        },
+        {
+          "text": "knock.",
+          "start": 1.77,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s2-02",
+      "script": "I am Amos. My daughter Sadie is eight.",
+      "heard": "I am Amos, my daughter Sadie is eight.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 2.72,
+          "end": 2.76
+        },
+        {
+          "text": "am",
+          "start": 2.76,
+          "end": 2.88
+        },
+        {
+          "text": "Amos.",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "text": "My",
+          "start": 3.5,
+          "end": 3.64
+        },
+        {
+          "text": "daughter",
+          "start": 3.64,
+          "end": 3.9
+        },
+        {
+          "text": "Sadie",
+          "start": 3.9,
+          "end": 4.24
+        },
+        {
+          "text": "is",
+          "start": 4.24,
+          "end": 4.4
+        },
+        {
+          "text": "eight.",
+          "start": 4.4,
+          "end": 4.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.11,
+          "end": 0.23
+        },
+        {
+          "text": "Amos.",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "daughter",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "Sadie",
+          "start": 1.25,
+          "end": 1.59
+        },
+        {
+          "text": "is",
+          "start": 1.59,
+          "end": 1.75
+        },
+        {
+          "text": "eight.",
+          "start": 1.75,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s2-03",
+      "script": "Rufus keeps the hall on Cedar Street.",
+      "heard": "Rufus keeps the hall on Cedar Street. He",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Rufus",
+          "start": 6.02,
+          "end": 6.34
+        },
+        {
+          "text": "keeps",
+          "start": 6.34,
+          "end": 6.54
+        },
+        {
+          "text": "the",
+          "start": 6.54,
+          "end": 6.76
+        },
+        {
+          "text": "hall",
+          "start": 6.76,
+          "end": 6.92
+        },
+        {
+          "text": "on",
+          "start": 6.92,
+          "end": 7.14
+        },
+        {
+          "text": "Cedar",
+          "start": 7.14,
+          "end": 7.32
+        },
+        {
+          "text": "Street.",
+          "start": 7.32,
+          "end": 7.72
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "keeps",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.71
+        },
+        {
+          "text": "hall",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "on",
+          "start": 0.87,
+          "end": 1.09
+        },
+        {
+          "text": "Cedar",
+          "start": 1.09,
+          "end": 1.27
+        },
+        {
+          "text": "Street.",
+          "start": 1.27,
+          "end": 1.67
+        }
+      ]
+    },
+    {
+      "id": "s2-04",
+      "script": "He wears a gray cap and counts every door.",
+      "heard": "wears a gray cap and counts every door.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 8.82,
+          "end": 9.1
+        },
+        {
+          "text": "wears",
+          "start": 9.1,
+          "end": 9.26
+        },
+        {
+          "text": "a",
+          "start": 9.26,
+          "end": 9.44
+        },
+        {
+          "text": "gray",
+          "start": 9.44,
+          "end": 9.56
+        },
+        {
+          "text": "cap",
+          "start": 9.56,
+          "end": 9.88
+        },
+        {
+          "text": "and",
+          "start": 9.88,
+          "end": 10.22
+        },
+        {
+          "text": "counts",
+          "start": 10.22,
+          "end": 10.42
+        },
+        {
+          "text": "every",
+          "start": 10.42,
+          "end": 10.72
+        },
+        {
+          "text": "door.",
+          "start": 10.72,
+          "end": 11.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "wears",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "text": "a",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "gray",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "cap",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "and",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "counts",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "every",
+          "start": 1.37,
+          "end": 1.67
+        },
+        {
+          "text": "door.",
+          "start": 1.67,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s2-05",
+      "script": "I opened one door. My watch jumped a year.",
+      "heard": "I opened one door, my watch jumped a year.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 12.0,
+          "end": 12.14
+        },
+        {
+          "text": "opened",
+          "start": 12.14,
+          "end": 12.4
+        },
+        {
+          "text": "one",
+          "start": 12.4,
+          "end": 12.62
+        },
+        {
+          "text": "door.",
+          "start": 12.62,
+          "end": 12.9
+        },
+        {
+          "text": "My",
+          "start": 13.22,
+          "end": 13.36
+        },
+        {
+          "text": "watch",
+          "start": 13.36,
+          "end": 13.56
+        },
+        {
+          "text": "jumped",
+          "start": 13.56,
+          "end": 13.94
+        },
+        {
+          "text": "a",
+          "start": 13.94,
+          "end": 14.1
+        },
+        {
+          "text": "year.",
+          "start": 14.1,
+          "end": 14.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "opened",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "one",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "door.",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "My",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "watch",
+          "start": 1.31,
+          "end": 1.51
+        },
+        {
+          "text": "jumped",
+          "start": 1.51,
+          "end": 1.89
+        },
+        {
+          "text": "a",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "year.",
+          "start": 2.05,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s2-06",
+      "script": "My hair turned gray. I opened another.",
+      "heard": "My hair turned gray, I opened another.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 15.08,
+          "end": 15.14
+        },
+        {
+          "text": "hair",
+          "start": 15.14,
+          "end": 15.32
+        },
+        {
+          "text": "turned",
+          "start": 15.32,
+          "end": 15.54
+        },
+        {
+          "text": "gray.",
+          "start": 15.54,
+          "end": 15.84
+        },
+        {
+          "text": "I",
+          "start": 16.1,
+          "end": 16.26
+        },
+        {
+          "text": "opened",
+          "start": 16.26,
+          "end": 16.54
+        },
+        {
+          "text": "another.",
+          "start": 16.54,
+          "end": 16.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "hair",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "turned",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "gray.",
+          "start": 0.49,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "opened",
+          "start": 1.21,
+          "end": 1.49
+        },
+        {
+          "text": "another.",
+          "start": 1.49,
+          "end": 1.81
+        }
+      ]
+    },
+    {
+      "id": "s2-07",
+      "script": "I had thirty doors left to find Sadie.",
+      "heard": "I had 30 doors left to find Sadie.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 17.98,
+          "end": 18.12
+        },
+        {
+          "text": "had",
+          "start": 18.12,
+          "end": 18.26
+        },
+        {
+          "text": "thirty",
+          "start": 18.26,
+          "end": 18.5
+        },
+        {
+          "text": "doors",
+          "start": 18.5,
+          "end": 18.8
+        },
+        {
+          "text": "left",
+          "start": 18.8,
+          "end": 19.04
+        },
+        {
+          "text": "to",
+          "start": 19.04,
+          "end": 19.24
+        },
+        {
+          "text": "find",
+          "start": 19.24,
+          "end": 19.44
+        },
+        {
+          "text": "Sadie.",
+          "start": 19.44,
+          "end": 19.9
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "had",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "thirty",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "doors",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "left",
+          "start": 0.75,
+          "end": 0.99
+        },
+        {
+          "text": "to",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "find",
+          "start": 1.19,
+          "end": 1.39
+        },
+        {
+          "text": "Sadie.",
+          "start": 1.39,
+          "end": 1.85
+        }
+      ]
+    },
+    {
+      "id": "s2-08",
+      "script": "I ran. Each handle cost me a year.",
+      "heard": "I ran, each handle cost me a year.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 21.02,
+          "end": 21.14
+        },
+        {
+          "text": "ran.",
+          "start": 21.14,
+          "end": 21.34
+        },
+        {
+          "text": "Each",
+          "start": 21.72,
+          "end": 21.88
+        },
+        {
+          "text": "handle",
+          "start": 21.88,
+          "end": 22.18
+        },
+        {
+          "text": "cost",
+          "start": 22.18,
+          "end": 22.48
+        },
+        {
+          "text": "me",
+          "start": 22.48,
+          "end": 22.7
+        },
+        {
+          "text": "a",
+          "start": 22.7,
+          "end": 22.78
+        },
+        {
+          "text": "year.",
+          "start": 22.78,
+          "end": 22.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "ran.",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Each",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "handle",
+          "start": 0.83,
+          "end": 1.13
+        },
+        {
+          "text": "cost",
+          "start": 1.13,
+          "end": 1.43
+        },
+        {
+          "text": "me",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "a",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "text": "year.",
+          "start": 1.73,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-09",
+      "script": "My back bent. I was eighty years old.",
+      "heard": "My back bent, I was 80 years old.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 24.0,
+          "end": 24.14
+        },
+        {
+          "text": "back",
+          "start": 24.14,
+          "end": 24.38
+        },
+        {
+          "text": "bent.",
+          "start": 24.38,
+          "end": 24.6
+        },
+        {
+          "text": "I",
+          "start": 24.94,
+          "end": 25.08
+        },
+        {
+          "text": "was",
+          "start": 25.08,
+          "end": 25.18
+        },
+        {
+          "text": "eighty",
+          "start": 25.18,
+          "end": 25.38
+        },
+        {
+          "text": "years",
+          "start": 25.38,
+          "end": 25.66
+        },
+        {
+          "text": "old.",
+          "start": 25.66,
+          "end": 26.04
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "back",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "bent.",
+          "start": 0.33,
+          "end": 0.55
+        },
+        {
+          "text": "I",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "was",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "eighty",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "years",
+          "start": 1.33,
+          "end": 1.61
+        },
+        {
+          "text": "old.",
+          "start": 1.61,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "s2-10",
+      "script": "Rufus wore his gray cap and yelled, 'Please knock!'",
+      "heard": "Rufus wore his gray cap and yelled, Please knock.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Rufus",
+          "start": 27.0,
+          "end": 27.32
+        },
+        {
+          "text": "wore",
+          "start": 27.32,
+          "end": 27.46
+        },
+        {
+          "text": "his",
+          "start": 27.46,
+          "end": 27.62
+        },
+        {
+          "text": "gray",
+          "start": 27.62,
+          "end": 27.82
+        },
+        {
+          "text": "cap",
+          "start": 27.82,
+          "end": 28.14
+        },
+        {
+          "text": "and",
+          "start": 28.14,
+          "end": 28.44
+        },
+        {
+          "text": "yelled,",
+          "start": 28.44,
+          "end": 28.62
+        },
+        {
+          "text": "'Please",
+          "start": 29.0,
+          "end": 29.16
+        },
+        {
+          "text": "knock!'",
+          "start": 29.16,
+          "end": 29.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "wore",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.57
+        },
+        {
+          "text": "gray",
+          "start": 0.57,
+          "end": 0.77
+        },
+        {
+          "text": "cap",
+          "start": 0.77,
+          "end": 1.09
+        },
+        {
+          "text": "and",
+          "start": 1.09,
+          "end": 1.39
+        },
+        {
+          "text": "yelled,",
+          "start": 1.39,
+          "end": 1.57
+        },
+        {
+          "text": "'Please",
+          "start": 1.95,
+          "end": 2.11
+        },
+        {
+          "text": "knock!'",
+          "start": 2.11,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "id": "s2-11",
+      "script": "I reached the last door. I knocked.",
+      "heard": "I reached the last door, I knocked. Nobody",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 30.1,
+          "end": 30.14
+        },
+        {
+          "text": "reached",
+          "start": 30.14,
+          "end": 30.32
+        },
+        {
+          "text": "the",
+          "start": 30.32,
+          "end": 30.52
+        },
+        {
+          "text": "last",
+          "start": 30.52,
+          "end": 30.68
+        },
+        {
+          "text": "door.",
+          "start": 30.68,
+          "end": 30.96
+        },
+        {
+          "text": "I",
+          "start": 31.3,
+          "end": 31.38
+        },
+        {
+          "text": "knocked.",
+          "start": 31.38,
+          "end": 31.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "reached",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "last",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "door.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "I",
+          "start": 1.25,
+          "end": 1.33
+        },
+        {
+          "text": "knocked.",
+          "start": 1.33,
+          "end": 1.53
+        }
+      ]
+    },
+    {
+      "id": "s2-12",
+      "script": "Nobody answered. I opened it anyway.",
+      "heard": "answered, I opened it anyway.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nobody",
+          "start": 32.7,
+          "end": 33.2
+        },
+        {
+          "text": "answered.",
+          "start": 33.2,
+          "end": 33.64
+        },
+        {
+          "text": "I",
+          "start": 34.04,
+          "end": 34.16
+        },
+        {
+          "text": "opened",
+          "start": 34.16,
+          "end": 34.4
+        },
+        {
+          "text": "it",
+          "start": 34.4,
+          "end": 34.66
+        },
+        {
+          "text": "anyway.",
+          "start": 34.66,
+          "end": 34.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nobody",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "answered.",
+          "start": 0.15,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.99,
+          "end": 1.11
+        },
+        {
+          "text": "opened",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "it",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "anyway.",
+          "start": 1.61,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s2-13",
+      "script": "An old woman looked up and said, 'Dad?'",
+      "heard": "An old woman looked up and said, Dad, 30",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "An",
+          "start": 36.0,
+          "end": 36.12
+        },
+        {
+          "text": "old",
+          "start": 36.12,
+          "end": 36.28
+        },
+        {
+          "text": "woman",
+          "start": 36.28,
+          "end": 36.62
+        },
+        {
+          "text": "looked",
+          "start": 36.62,
+          "end": 36.82
+        },
+        {
+          "text": "up",
+          "start": 36.82,
+          "end": 37.0
+        },
+        {
+          "text": "and",
+          "start": 37.0,
+          "end": 37.14
+        },
+        {
+          "text": "said,",
+          "start": 37.14,
+          "end": 37.34
+        },
+        {
+          "text": "'Dad?'",
+          "start": 37.64,
+          "end": 37.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "An",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "old",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "woman",
+          "start": 0.23,
+          "end": 0.57
+        },
+        {
+          "text": "looked",
+          "start": 0.57,
+          "end": 0.77
+        },
+        {
+          "text": "up",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "and",
+          "start": 0.95,
+          "end": 1.09
+        },
+        {
+          "text": "said,",
+          "start": 1.09,
+          "end": 1.29
+        },
+        {
+          "text": "'Dad?'",
+          "start": 1.59,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s2-14",
+      "script": "Thirty years had passed behind that last door.",
+      "heard": "years had passed behind that last door. Open",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Thirty",
+          "start": 38.74,
+          "end": 39.18
+        },
+        {
+          "text": "years",
+          "start": 39.18,
+          "end": 39.52
+        },
+        {
+          "text": "had",
+          "start": 39.52,
+          "end": 39.82
+        },
+        {
+          "text": "passed",
+          "start": 39.82,
+          "end": 40.0
+        },
+        {
+          "text": "behind",
+          "start": 40.0,
+          "end": 40.38
+        },
+        {
+          "text": "that",
+          "start": 40.38,
+          "end": 40.58
+        },
+        {
+          "text": "last",
+          "start": 40.58,
+          "end": 40.74
+        },
+        {
+          "text": "door.",
+          "start": 40.74,
+          "end": 41.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Thirty",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "years",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "had",
+          "start": 0.47,
+          "end": 0.77
+        },
+        {
+          "text": "passed",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "behind",
+          "start": 0.95,
+          "end": 1.33
+        },
+        {
+          "text": "that",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "last",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "door.",
+          "start": 1.69,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s2-15",
+      "script": "Open another door, or stay with her?",
+      "heard": "another door or stay with her. Rufus",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Open",
+          "start": 41.86,
+          "end": 42.16
+        },
+        {
+          "text": "another",
+          "start": 42.16,
+          "end": 42.38
+        },
+        {
+          "text": "door,",
+          "start": 42.38,
+          "end": 42.7
+        },
+        {
+          "text": "or",
+          "start": 42.7,
+          "end": 43.08
+        },
+        {
+          "text": "stay",
+          "start": 43.08,
+          "end": 43.3
+        },
+        {
+          "text": "with",
+          "start": 43.3,
+          "end": 43.5
+        },
+        {
+          "text": "her?",
+          "start": 43.5,
+          "end": 43.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "another",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "door,",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "or",
+          "start": 0.65,
+          "end": 1.03
+        },
+        {
+          "text": "stay",
+          "start": 1.03,
+          "end": 1.25
+        },
+        {
+          "text": "with",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "her?",
+          "start": 1.45,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s2-16",
+      "script": "Rufus wore his gray cap. 'The doors took her years.'",
+      "heard": "wore his gray cap. The doors took her years.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Rufus",
+          "start": 44.9,
+          "end": 45.34
+        },
+        {
+          "text": "wore",
+          "start": 45.34,
+          "end": 45.46
+        },
+        {
+          "text": "his",
+          "start": 45.46,
+          "end": 45.66
+        },
+        {
+          "text": "gray",
+          "start": 45.66,
+          "end": 45.84
+        },
+        {
+          "text": "cap.",
+          "start": 45.84,
+          "end": 46.18
+        },
+        {
+          "text": "'The",
+          "start": 46.42,
+          "end": 46.5
+        },
+        {
+          "text": "doors",
+          "start": 46.5,
+          "end": 46.7
+        },
+        {
+          "text": "took",
+          "start": 46.7,
+          "end": 46.98
+        },
+        {
+          "text": "her",
+          "start": 46.98,
+          "end": 47.12
+        },
+        {
+          "text": "years.'",
+          "start": 47.12,
+          "end": 47.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Rufus",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "wore",
+          "start": 0.29,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "gray",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "cap.",
+          "start": 0.79,
+          "end": 1.13
+        },
+        {
+          "text": "'The",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "doors",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "took",
+          "start": 1.65,
+          "end": 1.93
+        },
+        {
+          "text": "her",
+          "start": 1.93,
+          "end": 2.07
+        },
+        {
+          "text": "years.'",
+          "start": 2.07,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s2-17",
+      "script": "Every door stole one year from Sadie.",
+      "heard": "Every door stole one year from Sadie. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 48.0,
+          "end": 48.22
+        },
+        {
+          "text": "door",
+          "start": 48.22,
+          "end": 48.44
+        },
+        {
+          "text": "stole",
+          "start": 48.44,
+          "end": 48.74
+        },
+        {
+          "text": "one",
+          "start": 48.74,
+          "end": 49.04
+        },
+        {
+          "text": "year",
+          "start": 49.04,
+          "end": 49.22
+        },
+        {
+          "text": "from",
+          "start": 49.22,
+          "end": 49.42
+        },
+        {
+          "text": "Sadie.",
+          "start": 49.42,
+          "end": 49.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "door",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "stole",
+          "start": 0.39,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.99
+        },
+        {
+          "text": "year",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "from",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "Sadie.",
+          "start": 1.37,
+          "end": 1.75
+        }
+      ]
+    },
+    {
+      "id": "s2-18",
+      "script": "I sat down and held her hand. 'Sadie, I came back.'",
+      "heard": "sat down and held her hand. Sadie, I came back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 50.7,
+          "end": 51.12
+        },
+        {
+          "text": "sat",
+          "start": 51.12,
+          "end": 51.28
+        },
+        {
+          "text": "down",
+          "start": 51.28,
+          "end": 51.58
+        },
+        {
+          "text": "and",
+          "start": 51.58,
+          "end": 51.72
+        },
+        {
+          "text": "held",
+          "start": 51.72,
+          "end": 51.88
+        },
+        {
+          "text": "her",
+          "start": 51.88,
+          "end": 52.04
+        },
+        {
+          "text": "hand.",
+          "start": 52.04,
+          "end": 52.32
+        },
+        {
+          "text": "'Sadie,",
+          "start": 52.62,
+          "end": 52.94
+        },
+        {
+          "text": "I",
+          "start": 53.12,
+          "end": 53.16
+        },
+        {
+          "text": "came",
+          "start": 53.16,
+          "end": 53.34
+        },
+        {
+          "text": "back.'",
+          "start": 53.34,
+          "end": 53.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "sat",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "down",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "and",
+          "start": 0.53,
+          "end": 0.67
+        },
+        {
+          "text": "held",
+          "start": 0.67,
+          "end": 0.83
+        },
+        {
+          "text": "her",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "hand.",
+          "start": 0.99,
+          "end": 1.27
+        },
+        {
+          "text": "'Sadie,",
+          "start": 1.57,
+          "end": 1.89
+        },
+        {
+          "text": "I",
+          "start": 2.07,
+          "end": 2.13
+        },
+        {
+          "text": "came",
+          "start": 2.11,
+          "end": 2.29
+        },
+        {
+          "text": "back.'",
+          "start": 2.29,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s2-19",
+      "script": "Sadie said, 'I waited thirty years for you.'",
+      "heard": "Sadie said, I waited 30 years for you.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sadie",
+          "start": 54.08,
+          "end": 54.3
+        },
+        {
+          "text": "said,",
+          "start": 54.3,
+          "end": 54.54
+        },
+        {
+          "text": "'I",
+          "start": 54.8,
+          "end": 54.9
+        },
+        {
+          "text": "waited",
+          "start": 54.9,
+          "end": 55.08
+        },
+        {
+          "text": "thirty",
+          "start": 55.08,
+          "end": 55.48
+        },
+        {
+          "text": "years",
+          "start": 55.48,
+          "end": 55.78
+        },
+        {
+          "text": "for",
+          "start": 55.78,
+          "end": 56.02
+        },
+        {
+          "text": "you.'",
+          "start": 56.02,
+          "end": 56.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sadie",
+          "start": 0.03,
+          "end": 0.25
+        },
+        {
+          "text": "said,",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "'I",
+          "start": 0.75,
+          "end": 0.85
+        },
+        {
+          "text": "waited",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "thirty",
+          "start": 1.03,
+          "end": 1.43
+        },
+        {
+          "text": "years",
+          "start": 1.43,
+          "end": 1.73
+        },
+        {
+          "text": "for",
+          "start": 1.73,
+          "end": 1.97
+        },
+        {
+          "text": "you.'",
+          "start": 1.97,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s2-20",
+      "script": "Doors cost one year unless you knock.",
+      "heard": "Doors cost one year unless you knock.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Doors",
+          "start": 57.0,
+          "end": 57.26
+        },
+        {
+          "text": "cost",
+          "start": 57.26,
+          "end": 57.56
+        },
+        {
+          "text": "one",
+          "start": 57.56,
+          "end": 57.84
+        },
+        {
+          "text": "year",
+          "start": 57.84,
+          "end": 58.06
+        },
+        {
+          "text": "unless",
+          "start": 58.06,
+          "end": 58.28
+        },
+        {
+          "text": "you",
+          "start": 58.28,
+          "end": 58.5
+        },
+        {
+          "text": "knock.",
+          "start": 58.5,
+          "end": 58.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Doors",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "cost",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "one",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "year",
+          "start": 0.79,
+          "end": 1.01
+        },
+        {
+          "text": "unless",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "you",
+          "start": 1.23,
+          "end": 1.45
+        },
+        {
+          "text": "knock.",
+          "start": 1.45,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s2-21",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s2-22",
+      "script": "",
+      "heard": "",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    }
+  ]
+}

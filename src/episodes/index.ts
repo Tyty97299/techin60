@@ -205,6 +205,16 @@ import storyLostNamesV10Audio from './generated/story-lost-names.audio.json';
 import storyLostNamesV10 from './story-lost-names.json';
 import storyLibraryWordV10Audio from './generated/story-library-word.audio.json';
 import storyLibraryWordV10 from './story-library-word.json';
+import storyCoffeeRefillV11Audio from './generated/story-coffee-refill.audio.json';
+import storyCoffeeRefillV11 from './story-coffee-refill.json';
+import storyHallYearsV11Audio from './generated/story-hall-years.audio.json';
+import storyHallYearsV11 from './story-hall-years.json';
+import storyWellWishV11Audio from './generated/story-well-wish.audio.json';
+import storyWellWishV11 from './story-well-wish.json';
+import storyKeptLetterV11Audio from './generated/story-kept-letter.audio.json';
+import storyKeptLetterV11 from './story-kept-letter.json';
+import storyLibraryPromiseV11Audio from './generated/story-library-promise.audio.json';
+import storyLibraryPromiseV11 from './story-library-promise.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -324,6 +334,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-noon-song': entry(storyNoonSongV10, storyNoonSongV10Audio),
   'story-lost-names': entry(storyLostNamesV10, storyLostNamesV10Audio),
   'story-library-word': entry(storyLibraryWordV10, storyLibraryWordV10Audio),
+  // "In this fucking town" storytime niche - batch-2026-12-28 (5 new stories, 65 s, 22 shots)
+  'story-coffee-refill': entry(storyCoffeeRefillV11, storyCoffeeRefillV11Audio),
+  'story-hall-years': entry(storyHallYearsV11, storyHallYearsV11Audio),
+  'story-well-wish': entry(storyWellWishV11, storyWellWishV11Audio),
+  'story-kept-letter': entry(storyKeptLetterV11, storyKeptLetterV11Audio),
+  'story-library-promise': entry(storyLibraryPromiseV11, storyLibraryPromiseV11Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),
