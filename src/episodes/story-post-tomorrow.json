@@ -1,0 +1,2523 @@
+{
+  "slug": "story-post-tomorrow",
+  "title": "The Postcard",
+  "topic": "In this town, postcards cost one tomorrow, unless you burn them.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-29",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2026-12-29",
+  "experiment": "Question hook on frame 1 and line 1 ('Can Emma stop tomorrow from taking her brother?'), rule + loophole in shot 2, Nathan (six) by 6 s; three escalations (a white coffin, the river and his red shoe, his name on a stone; each burn costs Emma one year); vote BURN or READ at shot 15; twist at 45 s (the last card shows Nathan at eighty, and Cyrus says burning it keeps him six forever); resolve (Emma puts the match down); consequence (the card was his whole life and she burned her own); callback line; silent sting; one-word comment gate COMMENT NATHAN spoken in the last 2.1 s.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-29: question hook on frame 1 and line 1 (2.6 s, no cut, 0.05 s, PART 1 from frame one), rule + person named by 6.0 s, 22 shots, camera cut every 1.5 s, zero tight close-ups, night shade, Kokoro multi-voice cast + SFX, no music, twist at 45.0 s, callback line, silent sting, one-word comment gate spoken + big on screen in the last 2.1 s COMMENT NATHAN.",
+  "hookType": "question",
+  "hookScore": 8.8,
+  "altHooks": [
+    "Can Emma stop tomorrow from taking her brother?",
+    "In this town, postcards cost one tomorrow, unless you burn them."
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "NATHAN",
+  "commentWord": "NATHAN",
+  "captionQuestion": "Can Emma stop tomorrow from taking her brother?",
+  "vote": "BURN or READ",
+  "warm": false,
+  "storyNumber": 4,
+  "rule": "In this town, postcards cost one tomorrow, unless you burn them.",
+  "keyNoun": "postcards",
+  "endRepeat": "ONE TOMORROW",
+  "names": [
+    "Emma",
+    "Nathan",
+    "Cyrus"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#FF5A4E",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "oldman": "am_onyx",
+    "child": "af_sky"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "Postcards cost one tomorrow unless you burn them. Can Emma stop tomorrow from taking her brother? PART 1. Made-up story. Comment NATHAN if you want the rest. #inthistown #storytime #postoffice #brotherstory #twistending",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#postoffice",
+    "#brotherstory",
+    "#twistending"
+  ],
+  "shotSummary": "22 shots in the post office on Bay Street: Emma (hero) raises her little brother Nathan (six); Cyrus in his blue cap sells one postcard a day that shows one tomorrow, and burning it stops that tomorrow from coming; Nathan is sick in March and the card shows a white coffin, in June it shows the river and his red shoe, in August it shows his name on a stone; Emma burns them all, and her hair turns gray because each burn costs her one year; Cyrus shows the last card, Nathan at eighty, and says burning it keeps him six forever; Emma puts the match down, Nathan grows up, and she has burned her own tomorrows.",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "Can Emma stop tomorrow from taking her brother?",
+      "keyWord": "tomorrow",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "open",
+      "seconds": 2.6,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.25,
+      "hook": {
+        "style": "question",
+        "big": "CAN EMMA STOP TOMORROW FROM TAKING HER BROTHER?",
+        "small": "IN THIS FUCKING TOWN"
+      },
+      "wideSet": true,
+      "props": {
+        "hum": 0.25,
+        "burst": 0.1,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 2.05,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 560,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-02",
+      "voice": "In this town, postcards cost one tomorrow, unless you burn them.",
+      "keyWord": "postcards",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "stake",
+      "seconds": 3.4,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.7
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.35,
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 TOMORROW",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-03",
+      "voice": "I am Emma. My brother Nathan is six.",
+      "keyWord": "six",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.3,
+      "props": {
+        "hum": 0.38,
+        "burst": 0.0,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NATHAN, 6",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-04",
+      "voice": "Cyrus runs the post office on Bay Street.",
+      "keyWord": "Cyrus",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.4,
+        "burst": 0.0,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at postOffice."
+    },
+    {
+      "id": "s4-05",
+      "voice": "He wears a blue cap and sells one card each morning.",
+      "keyWord": "blue",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.45,
+        "burst": 0.0,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-06",
+      "voice": "Each card shows one tomorrow before it happens.",
+      "keyWord": "tomorrow",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.5,
+        "burst": 0.2,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at postOffice."
+    },
+    {
+      "id": "s4-07",
+      "voice": "Burn it, and that tomorrow never comes.",
+      "keyWord": "Burn",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.55,
+        "burst": 0.2,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-08",
+      "voice": "Nathan was sick in March. The doctor shook his head.",
+      "keyWord": "sick",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.6,
+        "burst": 0.25,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-09",
+      "voice": "My first card showed a small white coffin.",
+      "keyWord": "coffin",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.65,
+        "burst": 0.3,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "A WHITE COFFIN",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-10",
+      "voice": "I burned it. Nathan woke up the next morning.",
+      "keyWord": "woke",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mailman",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.7,
+        "burst": 0.3,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at postOffice."
+    },
+    {
+      "id": "s4-11",
+      "voice": "In June a card showed the river and his red shoe.",
+      "keyWord": "river",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.74,
+        "burst": 0.35,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE RIVER",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at postOffice."
+    },
+    {
+      "id": "s4-12",
+      "voice": "I burned it. My hair turned gray that night.",
+      "keyWord": "gray",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.78,
+        "burst": 0.3,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-13",
+      "voice": "In August the card showed his name on a stone.",
+      "keyWord": "stone",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.8,
+        "burst": 0.35,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HIS NAME",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at postOffice."
+    },
+    {
+      "id": "s4-14",
+      "voice": "Cyrus smiled. 'Each burn costs one year.'",
+      "keyWord": "year",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.82,
+        "burst": 0.3,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-15",
+      "voice": "Burn the last card, or read it?",
+      "keyWord": "read",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "BURN or READ?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-16",
+      "voice": "The last card showed Nathan at eighty, smiling.",
+      "keyWord": "eighty",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "NATHAN AT 80",
+          "x": 300,
+          "y": 400,
+          "rot": -5,
+          "size": 52,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at postOffice."
+    },
+    {
+      "id": "s4-17",
+      "voice": "Cyrus said, 'Burn it and he stays six.'",
+      "keyWord": "stays",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "mailman",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.6,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.24,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "STAYS SIX",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-18",
+      "voice": "I put the match down. Nathan grew up fast.",
+      "keyWord": "grew",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.9,
+        "burst": 0.4,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at postOffice."
+    },
+    {
+      "id": "s4-19",
+      "voice": "The card was his whole life. I lost my own.",
+      "keyWord": "lost",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "consequence": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mailman",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.95,
+        "burst": 0.5,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HIS WHOLE LIFE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at postOffice."
+    },
+    {
+      "id": "s4-20",
+      "voice": "Postcards show one tomorrow unless you burn them.",
+      "keyWord": "postcards",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "callback",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mailman",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.5,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "embers",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "whip",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mailman",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25,
+        "flashAt": 0.0,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.2
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SHE BURNED HER YEARS",
+          "x": 540,
+          "y": 1180,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, hard whip cut, flash, boom/bell and a burst sticker over the whole set."
+    },
+    {
+      "id": "s4-22",
+      "voice": "Remember Nathan. Comment NATHAN.",
+      "keyWord": "NATHAN",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT NATHAN",
+        "word": "NATHAN",
+        "repeat": "ONE TOMORROW"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "mailman",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "kid",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceSpeed": 1.17,
+      "wideSet": true,
+      "props": {
+        "hum": 0.8,
+        "burst": 0.4,
+        "signText": "ONE TOMORROW PER CARD"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "One-word comment gate: IN THIS FUCKING TOWN, loop pill (ONE TOMORROW), PART 1, MADE-UP STORY and COMMENT NATHAN big on screen; spoken \"Comment NATHAN.\" in the last 2.1 s."
+    }
+  ]
+}

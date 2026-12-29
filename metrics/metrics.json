@@ -287,5 +287,30 @@
       }
     },
     "decision": "All five stories in batch-2026-12-24 use a plain 8-word-or-shorter spoken rule plus a personal choice in one place, with a cover-ready first frame."
+  },
+  "learning_2026_12_29": {
+    "date": "2026-12-29",
+    "source": "analytics/metrics.json Zernio pull already on file (TikTok @tylian.dev, account 6b24597852be72d711755661, last real numbers 2026-12-21). Zernio MCP was switched off at build time, so no new pull was possible; no numbers were invented.",
+    "winner": "story-elevator-remembers",
+    "winningPattern": "In this town rule story with one choice inside one place: plain spoken town rule + one personal choice in one place (1,285 views, 60 likes, 2 saves; 7.55x account average in the 2026-12-29 ranking run).",
+    "kept": [
+      "In this town story format only",
+      "one story in one place",
+      "plain rule + one personal choice + named person at risk",
+      "65 s (1950 frames), never 86 s",
+      "question hook in the first second (2026-12-29 template)",
+      "one fresh comment word per video, the twist character's name",
+      "5 hashtags max inline, include #inthistown",
+      "twist near the end at 45.0 s"
+    ],
+    "dropped": [
+      "exaggerated tech videos (36-115 views, 0 comments)",
+      "what-if videos (0-1 views)",
+      "explainer videos (0 views)",
+      "rule-only hooks with no person",
+      "type your name comment bait",
+      "86 s videos (2.6% completion)"
+    ],
+    "decision": "Batch-2026-12-29 builds 5 new 'In this fucking town' rule stories (4 dark + 1 warm), each in one place with one choice, a named person at risk by 6 s, a yes/no question hook on frame 1 and line 1, a gut-punch twist at 45.0 s and a one-word comment gate. Ranking output: docs/rank-2026-12-29.txt."
   }
 }

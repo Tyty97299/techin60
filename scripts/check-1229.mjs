@@ -18,7 +18,7 @@
  *     - Caption contains "COMMENT <WORD>" in capitals (not "if you want the
  *       rest") and at most 5 hashtags, inline.
  *
- * Usage: node scripts/check-1229.mjs [slug ...]   (default: sample-library-promise)
+ * Usage: node scripts/check-1229.mjs [slug ...]   (default: the 5 batch-2026-12-29 stories)
  * Keeps the structural checks of the 22-shot rig: 1950 frames, framing and
  * camera rules, whisper heard, SFX, night shade, one set, 3+ voices.
  */
@@ -27,7 +27,8 @@ import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const EP = path.join(ROOT, 'src', 'episodes');
-const slugs = process.argv.slice(2).length ? process.argv.slice(2) : ['sample-library-promise'];
+const BATCH_DEFAULT = ['story-diner-candle', 'story-hall-voice', 'story-square-lantern', 'story-post-tomorrow', 'story-library-hour'];
+const slugs = process.argv.slice(2).length ? process.argv.slice(2) : BATCH_DEFAULT;
 const wc = (t) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
 const FRAMINGS = ['wide', 'two', 'ots', 'low', 'high', 'insert', 'tight'];
 const MOVES = ['push', 'pull', 'orbit', 'snap', 'whip'];
@@ -35,7 +36,9 @@ const DIGIT_RE = /\d/;
 const NUM_RE = /\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|twenty|thirty|forty|first|second|third|fourth|fifty|hundred|thousand|\d[\d:,]*)\b/i;
 const LOOPHOLE_RE = /\b(unless|except|until|but)\b/i;
 // Fresh comment words for the 2026-12-29 batch. (MAEVE is allowed for the sample only: it is a re-cut of story-library-promise.)
-const OLD_COMMENT_WORDS = new Set(['STAY', 'RING', 'GIVE', 'READ', 'GOLD', 'PART', 'NAME', 'POST', 'WAKE', 'SMILE', 'PAINT', 'RIDE', 'LIST', 'TAG', 'SNOW', 'SING', 'PLATE', 'HATTIE', 'CAL', 'WALTER', 'AGNES', 'JUDE', 'TRUDY', 'SADIE', 'BRENDA', 'IRIS']);
+const OLD_COMMENT_WORDS = new Set(['STAY', 'RING', 'GIVE', 'READ', 'GOLD', 'PART', 'NAME', 'POST', 'WAKE', 'SMILE', 'PAINT', 'RIDE', 'LIST', 'TAG', 'SNOW', 'SING', 'PLATE', 'HATTIE', 'CAL', 'WALTER', 'AGNES', 'JUDE', 'TRUDY', 'SADIE', 'BRENDA', 'IRIS', 'CORINNE']);
+const OLD_NAMES = new Set(['MAEVE', 'ELLA', 'OSCAR', 'TURNER', 'GRETA', 'MARLA', 'AMOS', 'RUFUS', 'ELSIE', 'WILBUR', 'VINCE', 'SARAH', 'PHELPS', 'GAIL', 'DORIS', 'CARTER', 'JONAS', 'MARCEL', 'DALE', 'IVY', 'WENDY', 'CORA', 'TOBIN', 'EDITH', 'FINCH', 'PERCY', 'EDNA', 'JUDE', 'JONAH']);
+const YES_NO_RE = /^(Will|Would|Can|Could|Does|Do|Did|Is|Are|Was|Were|Has|Have|Had|Should)\b/i;
 let bad = 0;
 const err = (slug, msg) => { bad++; console.log(`FAIL ${slug}: ${msg}`); };
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
@@ -63,7 +66,8 @@ for (const slug of slugs) {
   const man = JSON.parse(fs.readFileSync(manPath, 'utf8'));
   const sc = ep.scenes || [];
   if (ep.template !== 'in-this-town-2026-12-29') err(slug, `template is ${ep.template}, expected in-this-town-2026-12-29`);
-  if (ep.publishAt) err(slug, `sample/next-batch story must not have publishAt (found ${ep.publishAt})`);
+  if (ep.release !== 'batch-2026-12-29' && ep.publishAt) err(slug, `sample/next-batch story must not have publishAt (found ${ep.publishAt})`);
+  if (ep.release === 'batch-2026-12-29' && ep.publishAt) err(slug, `batch-2026-12-29 must not be scheduled (publishAt ${ep.publishAt})`);
   if (ep.niche !== 'in-this-town') err(slug, 'niche is not in-this-town');
   if (ep.voiceStyle !== 'kokoro-storytime') err(slug, `voiceStyle ${ep.voiceStyle}`);
   if (ep.captionStyle !== 'viral') err(slug, 'captionStyle must be viral');
@@ -146,6 +150,7 @@ for (const slug of slugs) {
   const word = ep.commentWord || '';
   if (!/^[A-Z]+$/.test(word)) err(slug, `comment word "${word}" must be capitals only`);
   if (OLD_COMMENT_WORDS.has(word)) err(slug, `comment word ${word} repeats an old batch`);
+  if (!ep.sample && OLD_NAMES.has(word)) err(slug, `comment word ${word} repeats an old batch name`);
   if (ep.ctaWord !== word) err(slug, `ctaWord ${ep.ctaWord} != commentWord ${word}`);
   if (!ep.names || !ep.names.map((n) => n.toUpperCase()).includes(word)) err(slug, `comment word ${word} is not the twist character's name in names [${(ep.names || []).join(', ')}]`);
   if (!ask.ask) err(slug, 'shot 22 must be the ask shot');
@@ -172,10 +177,16 @@ for (const slug of slugs) {
     if (lastTok !== word || !/^[A-Z]+$/.test(lastTok)) err(slug, `comment word in the ask line must be ${word} in capitals`);
   }
 
-  // ---- caption: "COMMENT <WORD>", question, <= 5 hashtags inline ----
+  // ---- caption: hook line with a yes/no question, PART 1 line, one-word gate, <= 5 hashtags inline ----
   const cap = ep.captionLine || '';
-  if (!cap.includes(`COMMENT ${word}`)) err(slug, `caption must contain "COMMENT ${word}" in capitals`);
-  if (new RegExp(`Comment\\s+${word}\\s+if you want the rest`, 'i').test(cap)) err(slug, 'caption must not use the old "if you want the rest" line');
+  const isBatch = ep.release === 'batch-2026-12-29';
+  if (!isBatch && !cap.includes(`COMMENT ${word}`)) err(slug, `caption must contain "COMMENT ${word}" in capitals`);
+  if (isBatch) {
+    if (!cap.includes(`PART 1. Made-up story. Comment ${word} if you want the rest.`)) err(slug, `caption must contain "PART 1. Made-up story. Comment ${word} if you want the rest."`);
+    if (!YES_NO_RE.test(ep.captionQuestion || '')) err(slug, `caption question "${ep.captionQuestion}" must be a yes/no question`);
+  } else {
+    if (new RegExp(`Comment\\s+${word}\\s+if you want the rest`, 'i').test(cap)) err(slug, 'caption must not use the old "if you want the rest" line');
+  }
   if (!cap.includes('PART 1. Made-up story.')) err(slug, 'caption missing PART 1 / Made-up story');
   if (!cap.includes(ep.captionQuestion)) err(slug, 'caption must include the central question');
   if ((cap.match(/\?/g) || []).length !== 1) err(slug, 'caption must have exactly one question');
@@ -242,7 +253,13 @@ for (const slug of slugs) {
   const vmap = ep.voices || {};
   if (!vmap.narrator || !vmap.hero || vmap.narrator === vmap.hero) err(slug, 'episode voices need a narrator and a separate hero voice');
 
-  console.log(`${bad ? '----' : 'OK  '} ${slug}: "${ep.title}" | 22 shots, ${(frames / 30).toFixed(2)} s, ${words} words | hook=question (${wc(q)} words, 0.05 s) | comment gate: spoken "Comment ${word}." + big ${word} @${askStart.toFixed(1)}s | twist@${tw.toFixed(1)}s | ${capTags.length} hashtags`);
+  console.log(`${bad ? '----' : 'OK  '} ${slug}: "${ep.title}" | 22 shots, ${(frames / 30).toFixed(2)} s, ${words} words | hook=question (${wc(q)} words, 0.05 s) | comment gate: spoken "Comment ${word}." + big ${word} @${askStart.toFixed(1)}s | twist@${tw.toFixed(1)}s | ${capTags.length} hashtags${ep.warm ? ' | WARM' : ''}`);
+}
+if (!process.argv.slice(2).length) {
+  const warmFlags = slugs.map((s) => JSON.parse(fs.readFileSync(path.join(EP, `${s}.json`), 'utf8')).warm === true);
+  const warmCount = warmFlags.filter(Boolean).length;
+  if (warmCount !== 1) { bad++; console.log(`FAIL batch: warm stories ${warmCount} != 1 (need 4 dark + 1 warm)`); }
+  if (slugs.length !== 5) { bad++; console.log(`FAIL batch: ${slugs.length} stories != 5`); }
 }
 console.log(`\n2026-12-29 template gate: ${bad ? bad + ' problem(s)' : 'all pass'} (${slugs.length} story/s).`);
 process.exit(bad ? 1 : 0);

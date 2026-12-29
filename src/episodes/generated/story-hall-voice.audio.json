@@ -1,0 +1,1243 @@
+{
+  "slug": "story-hall-voice",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-hall-voice/s2-01.mp3",
+      "voice": "Will Elias ever hear his brother speak again?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "Elias",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "ever",
+          "start": 0.29,
+          "end": 0.77
+        },
+        {
+          "text": "hear",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "his",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "brother",
+          "start": 1.23,
+          "end": 1.41
+        },
+        {
+          "text": "speak",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "again?",
+          "start": 1.67,
+          "end": 1.95
+        }
+      ],
+      "heard": "will Elias ever hear his brother speak again.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-hall-voice/s2-02.mp3",
+      "voice": "In this town, hall doors cost one voice, unless you whisper.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "town,",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "hall",
+          "start": 0.61,
+          "end": 0.67
+        },
+        {
+          "text": "doors",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "cost",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "one",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "voice,",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "unless",
+          "start": 1.39,
+          "end": 1.71
+        },
+        {
+          "text": "you",
+          "start": 1.71,
+          "end": 1.85
+        },
+        {
+          "text": "whisper.",
+          "start": 1.85,
+          "end": 1.99
+        }
+      ],
+      "heard": "In this town, Hall doors cost one voice unless you whisper.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-hall-voice/s2-03.mp3",
+      "voice": "I am Elias. My little brother Noah is eight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "Elias.",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "little",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "brother",
+          "start": 1.03,
+          "end": 1.19
+        },
+        {
+          "text": "Noah",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "is",
+          "start": 1.43,
+          "end": 1.69
+        },
+        {
+          "text": "eight.",
+          "start": 1.69,
+          "end": 1.87
+        }
+      ],
+      "heard": "I am Elias. My little brother Noah is eight.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-hall-voice/s2-04.mp3",
+      "voice": "Gideon keeps the hall on Ash Street.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.776,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gideon",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "text": "keeps",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.41,
+          "end": 0.63
+        },
+        {
+          "text": "hall",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "on",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "Ash",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "Street.",
+          "start": 1.15,
+          "end": 1.47
+        }
+      ],
+      "heard": "Gideon keeps the hall on Ash Street.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-hall-voice/s2-05.mp3",
+      "voice": "He wears a long coat and carries many keys.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "wears",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "a",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "long",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "coat",
+          "start": 0.55,
+          "end": 0.85
+        },
+        {
+          "text": "and",
+          "start": 0.85,
+          "end": 1.23
+        },
+        {
+          "text": "carries",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "many",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "keys.",
+          "start": 1.71,
+          "end": 2.01
+        }
+      ],
+      "heard": "He wears a long coat and carries many keys.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-hall-voice/s2-06.mp3",
+      "voice": "Every door takes one voice to open.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "door",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "takes",
+          "start": 0.41,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.93
+        },
+        {
+          "text": "voice",
+          "start": 0.93,
+          "end": 1.21
+        },
+        {
+          "text": "to",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "open.",
+          "start": 1.39,
+          "end": 1.63
+        }
+      ],
+      "heard": "Every door takes one voice to open. Speak",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-hall-voice/s2-07.mp3",
+      "voice": "Speak to it. It keeps your voice forever.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Speak",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "to",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "it.",
+          "start": 0.43,
+          "end": 0.59
+        },
+        {
+          "text": "It",
+          "start": 0.85,
+          "end": 0.93
+        },
+        {
+          "text": "keeps",
+          "start": 0.93,
+          "end": 1.07
+        },
+        {
+          "text": "your",
+          "start": 1.07,
+          "end": 1.25
+        },
+        {
+          "text": "voice",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "forever.",
+          "start": 1.45,
+          "end": 1.73
+        }
+      ],
+      "heard": "to it. It keeps your voice forever.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-hall-voice/s2-08.mp3",
+      "voice": "Noah has not spoken since our mom died.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Noah",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "has",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "not",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "spoken",
+          "start": 0.61,
+          "end": 0.87
+        },
+        {
+          "text": "since",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "our",
+          "start": 1.19,
+          "end": 1.33
+        },
+        {
+          "text": "mom",
+          "start": 1.33,
+          "end": 1.55
+        },
+        {
+          "text": "died.",
+          "start": 1.55,
+          "end": 1.85
+        }
+      ],
+      "heard": "Noah has not spoken since our mom died.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-hall-voice/s2-09.mp3",
+      "voice": "He ran inside. Gideon counted forty doors.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "ran",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "inside.",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "Gideon",
+          "start": 1.09,
+          "end": 1.15
+        },
+        {
+          "text": "counted",
+          "start": 1.15,
+          "end": 1.65
+        },
+        {
+          "text": "forty",
+          "start": 1.65,
+          "end": 1.95
+        },
+        {
+          "text": "doors.",
+          "start": 1.95,
+          "end": 2.29
+        }
+      ],
+      "heard": "He ran inside, Gideon counted 40 doors.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-hall-voice/s2-10.mp3",
+      "voice": "I opened one. 'Let me in.' My laugh was gone.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "opened",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "one.",
+          "start": 0.35,
+          "end": 0.63
+        },
+        {
+          "text": "'Let",
+          "start": 0.93,
+          "end": 1.01
+        },
+        {
+          "text": "me",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "in.'",
+          "start": 1.13,
+          "end": 1.33
+        },
+        {
+          "text": "My",
+          "start": 1.59,
+          "end": 1.67
+        },
+        {
+          "text": "laugh",
+          "start": 1.67,
+          "end": 1.89
+        },
+        {
+          "text": "was",
+          "start": 1.89,
+          "end": 2.13
+        },
+        {
+          "text": "gone.",
+          "start": 2.13,
+          "end": 2.35
+        }
+      ],
+      "heard": "I opened one, let me in, my laugh was gone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-hall-voice/s2-11.mp3",
+      "voice": "The second door took how I say Noah's name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "second",
+          "start": 0.05,
+          "end": 0.33
+        },
+        {
+          "text": "door",
+          "start": 0.33,
+          "end": 0.57
+        },
+        {
+          "text": "took",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "how",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "I",
+          "start": 1.07,
+          "end": 1.21
+        },
+        {
+          "text": "say",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "Noah's",
+          "start": 1.39,
+          "end": 1.81
+        },
+        {
+          "text": "name.",
+          "start": 1.81,
+          "end": 1.99
+        }
+      ],
+      "heard": "The second door took how I say Noah's name. Gideon",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-hall-voice/s2-12.mp3",
+      "voice": "Gideon said, 'One more door. It is on the left.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gideon",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "'One",
+          "start": 0.73,
+          "end": 0.81
+        },
+        {
+          "text": "more",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "door.",
+          "start": 1.05,
+          "end": 1.39
+        },
+        {
+          "text": "It",
+          "start": 1.75,
+          "end": 1.83
+        },
+        {
+          "text": "is",
+          "start": 1.83,
+          "end": 1.97
+        },
+        {
+          "text": "on",
+          "start": 1.97,
+          "end": 2.15
+        },
+        {
+          "text": "the",
+          "start": 2.15,
+          "end": 2.33
+        },
+        {
+          "text": "left.'",
+          "start": 2.33,
+          "end": 2.51
+        }
+      ],
+      "heard": "said, one more door, it is on the left.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-hall-voice/s2-13.mp3",
+      "voice": "I had one word left to say.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "had",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "one",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "word",
+          "start": 0.41,
+          "end": 0.67
+        },
+        {
+          "text": "left",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "to",
+          "start": 0.87,
+          "end": 1.07
+        },
+        {
+          "text": "say.",
+          "start": 1.07,
+          "end": 1.27
+        }
+      ],
+      "heard": "I had one word left to say. Gideon",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-hall-voice/s2-14.mp3",
+      "voice": "Gideon held out the key. 'Whisper, boy.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gideon",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "held",
+          "start": 0.15,
+          "end": 0.45
+        },
+        {
+          "text": "out",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "key.",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "'Whisper,",
+          "start": 1.29,
+          "end": 1.65
+        },
+        {
+          "text": "boy.'",
+          "start": 1.65,
+          "end": 1.95
+        }
+      ],
+      "heard": "held out the key. Whisper boy. Open",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-hall-voice/s2-15.mp3",
+      "voice": "Open the last door, or keep your voice?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Open",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "last",
+          "start": 0.29,
+          "end": 0.43
+        },
+        {
+          "text": "door,",
+          "start": 0.43,
+          "end": 0.75
+        },
+        {
+          "text": "or",
+          "start": 0.75,
+          "end": 1.17
+        },
+        {
+          "text": "keep",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "your",
+          "start": 1.35,
+          "end": 1.49
+        },
+        {
+          "text": "voice?",
+          "start": 1.49,
+          "end": 1.73
+        }
+      ],
+      "heard": "the last door or keep your voice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-hall-voice/s2-16.mp3",
+      "voice": "The last door opened. Noah stood in the dark.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "last",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "door",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "opened.",
+          "start": 0.53,
+          "end": 0.95
+        },
+        {
+          "text": "Noah",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "stood",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "in",
+          "start": 1.73,
+          "end": 1.89
+        },
+        {
+          "text": "the",
+          "start": 1.89,
+          "end": 1.99
+        },
+        {
+          "text": "dark.",
+          "start": 1.99,
+          "end": 2.19
+        }
+      ],
+      "heard": "The last door opened. Noah stood in the dark.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-hall-voice/s2-17.mp3",
+      "voice": "He spoke with my voice. 'Elias, I am here.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "spoke",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "with",
+          "start": 0.33,
+          "end": 0.57
+        },
+        {
+          "text": "my",
+          "start": 0.57,
+          "end": 0.73
+        },
+        {
+          "text": "voice.",
+          "start": 0.73,
+          "end": 0.99
+        },
+        {
+          "text": "'Elias,",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "I",
+          "start": 1.57,
+          "end": 2.03
+        },
+        {
+          "text": "am",
+          "start": 2.03,
+          "end": 2.19
+        },
+        {
+          "text": "here.'",
+          "start": 2.19,
+          "end": 2.37
+        }
+      ],
+      "heard": "He spoke with my voice. Elias, I am here.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-hall-voice/s2-18.mp3",
+      "voice": "I hugged him. He was safe and warm.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "hugged",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "him.",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "He",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "was",
+          "start": 0.79,
+          "end": 0.87
+        },
+        {
+          "text": "safe",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "and",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "warm.",
+          "start": 1.29,
+          "end": 1.57
+        }
+      ],
+      "heard": "I hugged him. He was safe and warm.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-hall-voice/s2-19.mp3",
+      "voice": "Noah called me Elias. I had no voice to answer.",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Noah",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "called",
+          "start": 0.15,
+          "end": 0.47
+        },
+        {
+          "text": "me",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "text": "Elias.",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "had",
+          "start": 1.45,
+          "end": 1.57
+        },
+        {
+          "text": "no",
+          "start": 1.57,
+          "end": 1.75
+        },
+        {
+          "text": "voice",
+          "start": 1.75,
+          "end": 1.97
+        },
+        {
+          "text": "to",
+          "start": 1.97,
+          "end": 2.17
+        },
+        {
+          "text": "answer.",
+          "start": 2.17,
+          "end": 2.47
+        }
+      ],
+      "heard": "Noah called me Elias. I had no voice to answer.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-hall-voice/s2-20.mp3",
+      "voice": "Hall doors cost one voice unless you whisper.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Hall",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "doors",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "cost",
+          "start": 0.35,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.99
+        },
+        {
+          "text": "voice",
+          "start": 0.99,
+          "end": 1.31
+        },
+        {
+          "text": "unless",
+          "start": 1.31,
+          "end": 1.61
+        },
+        {
+          "text": "you",
+          "start": 1.61,
+          "end": 1.89
+        },
+        {
+          "text": "whisper.",
+          "start": 1.89,
+          "end": 2.07
+        }
+      ],
+      "heard": "Hall doors cost one voice unless you whisper.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-hall-voice/s2-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "His",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-22": {
+      "audio": "audio/story-hall-voice/s2-22.mp3",
+      "voice": "His name was Noah. Comment NOAH.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "name",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "was",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "Noah.",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "Comment",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "NOAH.",
+          "start": 1.25,
+          "end": 1.65
+        }
+      ],
+      "heard": "name was Noah. Comment Noah.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

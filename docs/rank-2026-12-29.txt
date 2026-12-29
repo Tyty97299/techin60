@@ -1,0 +1,62 @@
+Ranked 16 episode(s) from analytics/metrics.json
+Account average: 135 views, 1.6% engagement, watch-through n/a (not in metrics)
+
+rank  virality  views x  eng x   views    eng%   watch%  comments  hookType          category      slug
+   1     7.55x    9.52x   2.97x     1285    4.7%     n/a         0  unknown           -             story-elevator-remembers
+   2     1.89x    1.37x   3.09x      185    4.9%     n/a         0  unknown           -             story-door-future
+   3     1.15x    0.56x   2.54x       75    4.0%     n/a         0  unknown           -             story-bell-chooses
+   4     1.09x    0.85x   1.66x      115    2.6%     n/a         0  absurd-pairing    exaggerated   exag-lightning-phone
+   5     1.09x    0.79x   1.78x      107    2.8%     n/a         0  unknown           -             story-last-call
+   6     0.72x    0.27x   1.76x       36    2.8%     n/a         0  absurd-pairing    exaggerated   exag-hurricane-hands
+   7     0.67x    0.65x   0.72x       88    1.1%     n/a         0  absurd-pairing    exaggerated   exag-nuclear-earbuds
+   8     0.67x    0.64x   0.73x       87    1.1%     n/a         0  pov               exaggerated   exag-cheap-charger
+   9     0.66x    0.63x   0.75x       85    1.2%     n/a         0  absurd-pairing    exaggerated   exag-liquid-nitrogen-soda
+  10     0.46x    0.66x   0.00x       89    0.0%     n/a         0  absurd-pairing    exaggerated   exag-combine-lawn
+  11     0.04x    0.05x   0.00x        7    0.0%     n/a         0  unknown           -             old-tech-video-0800
+  12     0.01x    0.01x   0.00x        1    0.0%     n/a         0  what-if           whatIf        whatif-computers-never-existed
+  13     0.00x    0.00x   0.00x        0    0.0%     n/a         0  what-if           whatIf        whatif-internet-day
+  14     0.00x    0.00x   0.00x        0    0.0%     n/a         0  what-if           whatIf        whatif-no-battery-phone
+  15     0.00x    0.00x   0.00x        0    0.0%     n/a         0  secret            explainer     explainer-wifi-radio
+  16     0.00x    0.00x   0.00x        0    0.0%     n/a         0  insider           explainer     explainer-touchscreen
+
+By hook type (average multiple of account average):
+  unknown            n=5  2.34x  beat avg  80%  avg views 332
+  absurd-pairing     n=5  0.72x  beat avg  20%  avg views 83
+  pov                n=1  0.67x  beat avg   0%  avg views 87
+  what-if            n=3  0.00x  beat avg   0%  avg views 0
+  secret             n=1  0.00x  beat avg   0%  avg views 0
+  insider            n=1  0.00x  beat avg   0%  avg views 0
+
+By lane (average multiple of account average):
+  unknown            n=5  2.34x  beat avg  80%  avg views 332
+  exaggerated        n=6  0.71x  beat avg  17%  avg views 83
+  whatIf             n=3  0.00x  beat avg   0%  avg views 0
+  explainer          n=2  0.00x  beat avg   0%  avg views 0
+
+By posting time (average multiple of account average):
+  unknown            n=2  4.72x  avg views 735
+  2026-12-21T20:15:00-05:00 n=1  1.15x  avg views 75
+  11:00              n=1  1.09x  avg views 115
+  2026-12-22T20:00:00-05:00 n=1  1.09x  avg views 107
+  15:30              n=1  0.72x  avg views 36
+  09:30              n=1  0.67x  avg views 88
+  14:00              n=1  0.66x  avg views 85
+  12:30              n=1  0.46x  avg views 89
+  08:00              n=2  0.36x  avg views 47
+  20:00              n=1  0.01x  avg views 1
+  17:00              n=1  0.00x  avg views 0
+  18:30              n=1  0.00x  avg views 0
+  21:30              n=1  0.00x  avg views 0
+  23:00              n=1  0.00x  avg views 0
+
+By captions (average multiple of account average):
+  lowerThird         n=12  1.14x  avg views 164
+  viral              n=2  1.12x  avg views 91
+  unknown            n=1  0.04x  avg views 7
+  pop                n=1  0.00x  avg views 0
+Retention: account average watch time is 17.2 to 32.1 s per view. Only two posts had watch time in this pull (both from 2026-12-19): 32.1 s and 17.2 s. Per-video watch time for the other posts was not in this pull, so watchPct is left empty (not zero).
+
+Next-batch guidance:
+  - Model the cold open on the #1 reel: story-elevator-remembers (unknown, 7.55x account average).
+  - Strongest hook type: unknown (2.34x). Strongest lane: unknown.
+  - Run `npm run plan` for next week's topics and hooks, and `npm run review` for the written profile review.

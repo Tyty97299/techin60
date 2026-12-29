@@ -1,0 +1,2547 @@
+{
+  "slug": "story-square-lantern",
+  "title": "Two Lanterns",
+  "topic": "In this town, lanterns hold one goodbye, unless you light two.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-29",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2026-12-29",
+  "experiment": "The warm story: question hook on frame 1 and line 1 ('Can Maggie hear her grandmother's voice again?'), rule + loophole in shot 2, Faye (died in May) named by 6 s; three escalations (one lantern holds one goodbye, Maggie lights one every night and hears nothing, Arthur says a goodbye needs two lanterns); vote ONE or TWO at shot 15; kind twist at 45 s (Maggie lights the second lantern, Grandma Faye stands by the well); resolve (Faye says she heard every letter); consequence (Arthur in his blue cap wipes his eyes); callback line; warm sting; one-word comment gate COMMENT FAYE spoken in the last 2.1 s.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-29: question hook on frame 1 and line 1 (2.6 s, no cut, 0.05 s, PART 1 from frame one), rule + person named by 6.0 s, 22 shots, camera cut every 1.5 s, zero tight close-ups, night shade, Kokoro multi-voice cast + SFX, no music, twist at 45.0 s, callback line, silent sting, one-word comment gate spoken + big on screen in the last 2.1 s COMMENT FAYE.",
+  "hookType": "question",
+  "hookScore": 8.8,
+  "altHooks": [
+    "Can Maggie hear her grandmother's voice again?",
+    "In this town, lanterns hold one goodbye, unless you light two."
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "FAYE",
+  "commentWord": "FAYE",
+  "captionQuestion": "Can Maggie hear her grandmother's voice again?",
+  "vote": "ONE or TWO",
+  "warm": true,
+  "storyNumber": 3,
+  "rule": "In this town, lanterns hold one goodbye, unless you light two.",
+  "keyNoun": "lanterns",
+  "endRepeat": "ONE GOODBYE",
+  "names": [
+    "Maggie",
+    "Faye",
+    "Arthur",
+    "Daisy"
+  ],
+  "accent": "#FFD75A",
+  "accent2": "#7FC8FF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "woman": "bf_emma",
+    "oldman": "am_onyx",
+    "child": "af_sky"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "Square lanterns hold one goodbye unless you light two. Can Maggie hear her grandmother's voice again? PART 1. Made-up story. Comment FAYE if you want the rest. #inthistown #storytime #lanternstory #warmstory #heartwarming",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#lanternstory",
+    "#warmstory",
+    "#heartwarming"
+  ],
+  "shotSummary": "22 shots in the town square: Maggie (seven) misses her grandma Faye, who died in May; Arthur in his blue cap lights the square lanterns at dusk, and each lantern holds one goodbye; Maggie lights one every night and hears nothing back; her friend Daisy says one is not enough and Arthur says a goodbye needs two lanterns; Maggie votes ONE or TWO, lights the second lantern, and Grandma Faye stands by the well smiling; Faye whispers that she heard every letter, and Arthur wipes his eyes.",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "voice": "Can Maggie hear her grandmother's voice again?",
+      "keyWord": "hear",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "open",
+      "seconds": 2.6,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.86,
+          "z": 0.78,
+          "rot": -7,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.25,
+      "hook": {
+        "style": "question",
+        "big": "CAN MAGGIE HEAR HER GRANDMOTHER'S VOICE AGAIN?",
+        "small": "IN THIS FUCKING TOWN"
+      },
+      "wideSet": true,
+      "props": {
+        "hum": 0.25,
+        "burst": 0.1,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 2.05,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 200,
+          "y": 560,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s3-02",
+      "voice": "In this town, lanterns hold one goodbye, unless you light two.",
+      "keyWord": "lanterns",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "stake",
+      "seconds": 3.4,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.7
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.35,
+      "props": {
+        "hum": 0.35,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "1 GOODBYE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s3-03",
+      "voice": "I am Maggie. I am seven. My grandma Faye is gone.",
+      "keyWord": "seven",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.3,
+      "props": {
+        "hum": 0.38,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "pop",
+          "volume": 0.16
+        },
+        {
+          "at": 0.3,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MAGGIE, 7",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s3-04",
+      "voice": "Arthur lights the square lanterns every night.",
+      "keyWord": "Arthur",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.4,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s3-05",
+      "voice": "He wears a blue cap and carries many matches.",
+      "keyWord": "blue",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.45,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s3-06",
+      "voice": "Each lantern holds one goodbye for someone you lost.",
+      "keyWord": "goodbye",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.5,
+        "burst": 0.2,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s3-07",
+      "voice": "Light it at dusk. Say goodbye. The lantern rises.",
+      "keyWord": "rises",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.55,
+        "burst": 0.2,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at wellSquare.",
+      "voiceSpeed": 1.264
+    },
+    {
+      "id": "s3-08",
+      "voice": "In May I made a lantern for Grandma.",
+      "keyWord": "grandma",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.6,
+        "burst": 0.25,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s3-09",
+      "voice": "The lantern rose. I heard nothing back.",
+      "keyWord": "nothing",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.65,
+        "burst": 0.25,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s3-10",
+      "voice": "Every night I wrote her another letter.",
+      "keyWord": "letter",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "grandma",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.68,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at wellSquare."
+    },
+    {
+      "id": "s3-11",
+      "voice": "Daisy said, 'One lantern is not enough.'",
+      "keyWord": "Daisy",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "lily",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "props": {
+        "hum": 0.72,
+        "burst": 0.35,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NOT ENOUGH",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s3-12",
+      "voice": "Arthur smiled. 'One goodbye needs two lanterns.'",
+      "keyWord": "two",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.75,
+        "burst": 0.35,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NEEDS TWO",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare.",
+      "voiceSpeed": 1.267
+    },
+    {
+      "id": "s3-13",
+      "voice": "He put a second lantern in my hand.",
+      "keyWord": "second",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.78,
+        "burst": 0.3,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s3-14",
+      "voice": "The match was shaking in my fingers.",
+      "keyWord": "match",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          -1.77,
+          1.95,
+          6.81
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.8,
+        "burst": 0.25,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s3-15",
+      "voice": "Light one lantern, or light two?",
+      "keyWord": "two",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          1.5,
+          1.58,
+          4.45
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.0,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE or TWO?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s3-16",
+      "voice": "I lit the second lantern beside the first.",
+      "keyWord": "second",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.92,
+        "burst": 0.5,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "bell",
+          "volume": 0.22
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "TWO LANTERNS",
+          "x": 260,
+          "y": 400,
+          "rot": -5,
+          "size": 46,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at wellSquare."
+    },
+    {
+      "id": "s3-17",
+      "voice": "The light rose. Faye was smiling at me.",
+      "keyWord": "smiled",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "grandma",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "hum": 0.98,
+        "burst": 0.6,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.25,
+        "shake": 0.2
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NANA!",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s3-18",
+      "voice": "She whispered, 'Maggie, I heard every letter.'",
+      "keyWord": "heard",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -1.1,
+          1.62,
+          4.5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "touch": true,
+      "props": {
+        "hum": 0.95,
+        "burst": 0.55,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s3-19",
+      "voice": "Arthur wore his blue cap and wiped his eyes.",
+      "keyWord": "wiped",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "consequence": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "hum": 0.98,
+        "burst": 0.6,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SHE ANSWERED",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s3-20",
+      "voice": "Lanterns hold one goodbye unless you light two.",
+      "keyWord": "lanterns",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "callback",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "grandma",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "wave"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "lily",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "props": {
+        "hum": 1.0,
+        "burst": 0.6,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.36,
+        "particles": "sparks",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s3-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "whip",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "whip",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "grandma",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "wave"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "lily",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "wideSet": true,
+      "props": {
+        "hum": 0.85,
+        "burst": 0.5,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "sparks",
+        "dark": 0.27,
+        "flashAt": 0.0,
+        "shake": 0.32
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "bell",
+          "volume": 0.3
+        },
+        {
+          "at": 0.08,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "NANA ANSWERED",
+          "x": 540,
+          "y": 1180,
+          "rot": -4,
+          "size": 58,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, hard whip cut, flash, boom/bell and a burst sticker over the whole set."
+    },
+    {
+      "id": "s3-22",
+      "voice": "Her name was Faye. Comment FAYE.",
+      "keyWord": "FAYE",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.7,
+          2.05,
+          6.78
+        ],
+        "to": [
+          1.62,
+          1.8,
+          6.6
+        ],
+        "lookFrom": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "lookTo": [
+          0,
+          1.7,
+          0.10000000000000003
+        ],
+        "fov": 60
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT FAYE",
+        "word": "FAYE",
+        "repeat": "ONE GOODBYE"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "grandma",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "wave"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "lily",
+          "x": 1.5,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "voiceSpeed": 1.17,
+      "wideSet": true,
+      "props": {
+        "hum": 0.85,
+        "burst": 0.5,
+        "signText": "ONE GOODBYE OR TWO"
+      },
+      "fx": {
+        "fog": 0.42,
+        "particles": "sparks",
+        "dark": 0.27
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        }
+      ],
+      "shot": "One-word comment gate: IN THIS FUCKING TOWN, loop pill (ONE GOODBYE), PART 1, MADE-UP STORY and COMMENT FAYE big on screen; spoken \"Comment FAYE.\" in the last 2.1 s."
+    }
+  ]
+}

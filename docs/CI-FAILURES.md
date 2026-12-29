@@ -114,3 +114,6 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 - Checks run locally: template build 1950 frames (65.00 s); voice fit 0 overflow; Whisper `base.en` on the final mix 22/22 scenes, avg word accuracy 1.000; Whisper on the rendered MP4 22/22, 1.000; `node scripts/check-1229.mjs sample-library-promise` OK; `node scripts/sanity.mjs sample-library-promise` PASS (284 frames, 0 overlaps, 0 safe-zone exits); `npx tsc --noEmit` OK.
 - MP4: h264 1080x1920 30 fps, 1950 frames, AAC 48 kHz, 65.003 s, 32.55 MB, at `out/sample-library-promise.mp4`.
 - No open CI failure at the end of this work.
+
+## 2026-12-29 05:40Z - batch-2026-12-29 pre-flight CI check
+- Opened `docs/CI-FAILURES.md` and checked the latest GitHub Actions runs in Tyty97299/techin60: the latest runs are 52328923204 (sync 2026-12-29 story template, success) and 52240070456 (sync 2026-12-28 docs, success). Nothing is open and nothing says "re-run in progress". No fix was needed before building batch-2026-12-29.

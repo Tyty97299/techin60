@@ -1,0 +1,1263 @@
+{
+  "slug": "story-diner-candle",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-diner-candle/s1-01.mp3",
+      "voice": "Will Sam remember his daughter's face?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "Sam",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "remember",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "his",
+          "start": 0.53,
+          "end": 0.87
+        },
+        {
+          "text": "daughter's",
+          "start": 0.87,
+          "end": 1.21
+        },
+        {
+          "text": "face?",
+          "start": 1.21,
+          "end": 1.37
+        }
+      ],
+      "heard": "Will Sam remember his daughter's face?",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-diner-candle/s1-02.mp3",
+      "voice": "In this town, one candle takes one memory, unless you blow it out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.976,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "one",
+          "start": 0.43,
+          "end": 0.77
+        },
+        {
+          "text": "candle",
+          "start": 0.77,
+          "end": 1.01
+        },
+        {
+          "text": "takes",
+          "start": 1.01,
+          "end": 1.35
+        },
+        {
+          "text": "one",
+          "start": 1.35,
+          "end": 1.49
+        },
+        {
+          "text": "memory,",
+          "start": 1.49,
+          "end": 1.77
+        },
+        {
+          "text": "unless",
+          "start": 2.07,
+          "end": 2.23
+        },
+        {
+          "text": "you",
+          "start": 2.23,
+          "end": 2.39
+        },
+        {
+          "text": "blow",
+          "start": 2.39,
+          "end": 2.53
+        },
+        {
+          "text": "it",
+          "start": 2.53,
+          "end": 2.67
+        },
+        {
+          "text": "out.",
+          "start": 2.67,
+          "end": 2.79
+        }
+      ],
+      "heard": "In this town, one candle takes one memory, unless you blow it out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-diner-candle/s1-03.mp3",
+      "voice": "I am Sam. My daughter Ruby is seven.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Sam.",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "daughter",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "Ruby",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "is",
+          "start": 1.21,
+          "end": 1.37
+        },
+        {
+          "text": "seven.",
+          "start": 1.37,
+          "end": 1.63
+        }
+      ],
+      "heard": "I am Sam, my daughter Ruby is seven.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-diner-candle/s1-04.mp3",
+      "voice": "Martha runs the all night diner on Pine Street.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "runs",
+          "start": 0.15,
+          "end": 0.59
+        },
+        {
+          "text": "the",
+          "start": 0.59,
+          "end": 0.83
+        },
+        {
+          "text": "all",
+          "start": 0.83,
+          "end": 0.97
+        },
+        {
+          "text": "night",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "diner",
+          "start": 1.17,
+          "end": 1.45
+        },
+        {
+          "text": "on",
+          "start": 1.45,
+          "end": 1.67
+        },
+        {
+          "text": "Pine",
+          "start": 1.67,
+          "end": 1.81
+        },
+        {
+          "text": "Street.",
+          "start": 1.81,
+          "end": 2.15
+        }
+      ],
+      "heard": "Martha runs the All Night Diner on Pine Street.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-diner-candle/s1-05.mp3",
+      "voice": "She wears a yellow apron and lights the candles.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "wears",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "yellow",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "apron",
+          "start": 0.65,
+          "end": 1.05
+        },
+        {
+          "text": "and",
+          "start": 1.05,
+          "end": 1.43
+        },
+        {
+          "text": "lights",
+          "start": 1.43,
+          "end": 1.63
+        },
+        {
+          "text": "the",
+          "start": 1.63,
+          "end": 1.85
+        },
+        {
+          "text": "candles.",
+          "start": 1.85,
+          "end": 2.05
+        }
+      ],
+      "heard": "She wears a yellow apron and lights the candles.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-diner-candle/s1-06.mp3",
+      "voice": "Every candle costs one memory. Yours, or someone's.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "candle",
+          "start": 0.09,
+          "end": 0.47
+        },
+        {
+          "text": "costs",
+          "start": 0.47,
+          "end": 0.89
+        },
+        {
+          "text": "one",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "memory.",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "Yours,",
+          "start": 1.79,
+          "end": 1.89
+        },
+        {
+          "text": "or",
+          "start": 1.89,
+          "end": 2.17
+        },
+        {
+          "text": "someone's.",
+          "start": 2.17,
+          "end": 2.63
+        }
+      ],
+      "heard": "Every candle costs one memory, yours or someone's.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-diner-candle/s1-07.mp3",
+      "voice": "Blow it out, and the bill is paid.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.656,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Blow",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "out,",
+          "start": 0.31,
+          "end": 0.47
+        },
+        {
+          "text": "and",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "text": "bill",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "text": "is",
+          "start": 0.89,
+          "end": 1.07
+        },
+        {
+          "text": "paid.",
+          "start": 1.07,
+          "end": 1.33
+        }
+      ],
+      "heard": "Blow it out and the bill is paid.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-diner-candle/s1-08.mp3",
+      "voice": "Mom died in spring. Ruby keeps her photo close.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mom",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "died",
+          "start": 0.13,
+          "end": 0.39
+        },
+        {
+          "text": "in",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "spring.",
+          "start": 0.61,
+          "end": 0.83
+        },
+        {
+          "text": "Ruby",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "keeps",
+          "start": 1.35,
+          "end": 1.67
+        },
+        {
+          "text": "her",
+          "start": 1.67,
+          "end": 1.85
+        },
+        {
+          "text": "photo",
+          "start": 1.85,
+          "end": 2.03
+        },
+        {
+          "text": "close.",
+          "start": 2.03,
+          "end": 2.37
+        }
+      ],
+      "heard": "Mom died in spring. Ruby keeps her photo close. the streets",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-diner-candle/s1-09.mp3",
+      "voice": "I had no money. Martha lit my first candle.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "had",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "no",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "money.",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "Martha",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "text": "lit",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "my",
+          "start": 1.41,
+          "end": 1.59
+        },
+        {
+          "text": "first",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "candle.",
+          "start": 1.85,
+          "end": 2.13
+        }
+      ],
+      "heard": ".ado I had no money. Martha lit my first candle.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-diner-candle/s1-10.mp3",
+      "voice": "I blew it out. I forgot Mom's funeral.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "blew",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "it",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "text": "out.",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "I",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "forgot",
+          "start": 0.97,
+          "end": 1.21
+        },
+        {
+          "text": "Mom's",
+          "start": 1.21,
+          "end": 1.69
+        },
+        {
+          "text": "funeral.",
+          "start": 1.69,
+          "end": 1.87
+        }
+      ],
+      "heard": "I blew it out. I forgot mom's funeral.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-diner-candle/s1-11.mp3",
+      "voice": "The second candle took our wedding day.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.824,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "second",
+          "start": 0.05,
+          "end": 0.35
+        },
+        {
+          "text": "candle",
+          "start": 0.35,
+          "end": 0.71
+        },
+        {
+          "text": "took",
+          "start": 0.71,
+          "end": 0.95
+        },
+        {
+          "text": "our",
+          "start": 0.95,
+          "end": 1.09
+        },
+        {
+          "text": "wedding",
+          "start": 1.09,
+          "end": 1.27
+        },
+        {
+          "text": "day.",
+          "start": 1.27,
+          "end": 1.59
+        }
+      ],
+      "heard": "The second candle took our wedding day. Martha",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-diner-candle/s1-12.mp3",
+      "voice": "Martha smiled. 'One more, Sam. The big bill.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "smiled.",
+          "start": 0.11,
+          "end": 0.47
+        },
+        {
+          "text": "'One",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "more,",
+          "start": 0.97,
+          "end": 1.23
+        },
+        {
+          "text": "Sam.",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "The",
+          "start": 1.93,
+          "end": 1.99
+        },
+        {
+          "text": "big",
+          "start": 1.99,
+          "end": 2.13
+        },
+        {
+          "text": "bill.'",
+          "start": 2.13,
+          "end": 2.37
+        }
+      ],
+      "heard": "smiled. One more, Sam. The big bill.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-diner-candle/s1-13.mp3",
+      "voice": "I stared at the last candle. It was small and blue.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "stared",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "at",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "the",
+          "start": 0.47,
+          "end": 0.55
+        },
+        {
+          "text": "last",
+          "start": 0.55,
+          "end": 0.71
+        },
+        {
+          "text": "candle.",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "It",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "was",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "small",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "and",
+          "start": 1.85,
+          "end": 2.07
+        },
+        {
+          "text": "blue.",
+          "start": 2.07,
+          "end": 2.31
+        }
+      ],
+      "heard": "I stared at the last candle. It was small and blue.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-diner-candle/s1-14.mp3",
+      "voice": "Ruby pulled my sleeve. 'Dad, please stop.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ruby",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "pulled",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.61
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.61,
+          "end": 0.93
+        },
+        {
+          "text": "'Dad,",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "please",
+          "start": 1.53,
+          "end": 1.89
+        },
+        {
+          "text": "stop.'",
+          "start": 1.89,
+          "end": 2.27
+        }
+      ],
+      "heard": "Ruby pulled my sleeve. Dad, please stop. Blow",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-diner-candle/s1-15.mp3",
+      "voice": "Blow it out, or pay the bill?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.56,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Blow",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "out,",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "or",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "pay",
+          "start": 0.77,
+          "end": 0.93
+        },
+        {
+          "text": "the",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "bill?",
+          "start": 1.09,
+          "end": 1.29
+        }
+      ],
+      "heard": "it out or pay the bill. Martha",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-diner-candle/s1-16.mp3",
+      "voice": "Martha wore her yellow apron. 'Blow it out, Sam.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "wore",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "her",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "yellow",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "apron.",
+          "start": 0.93,
+          "end": 1.35
+        },
+        {
+          "text": "'Blow",
+          "start": 1.57,
+          "end": 1.71
+        },
+        {
+          "text": "it",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "text": "out,",
+          "start": 1.91,
+          "end": 2.07
+        },
+        {
+          "text": "Sam.'",
+          "start": 2.07,
+          "end": 2.33
+        }
+      ],
+      "heard": "wore her yellow apron. Blow it out, Sam.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-diner-candle/s1-17.mp3",
+      "voice": "The name on that candle was RUBY. I blew it out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "name",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "on",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "text": "that",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "candle",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "was",
+          "start": 0.77,
+          "end": 1.27
+        },
+        {
+          "text": "RUBY.",
+          "start": 1.27,
+          "end": 1.47
+        },
+        {
+          "text": "I",
+          "start": 1.99,
+          "end": 2.05
+        },
+        {
+          "text": "blew",
+          "start": 2.01,
+          "end": 2.17
+        },
+        {
+          "text": "it",
+          "start": 2.17,
+          "end": 2.33
+        },
+        {
+          "text": "out.",
+          "start": 2.33,
+          "end": 2.47
+        }
+      ],
+      "heard": "The name on that candle was Ruby. I blew it out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-diner-candle/s1-18.mp3",
+      "voice": "I put the match down. Ruby took my hand.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "put",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.25
+        },
+        {
+          "text": "match",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "text": "down.",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "Ruby",
+          "start": 1.23,
+          "end": 1.29
+        },
+        {
+          "text": "took",
+          "start": 1.27,
+          "end": 1.49
+        },
+        {
+          "text": "my",
+          "start": 1.49,
+          "end": 1.63
+        },
+        {
+          "text": "hand.",
+          "start": 1.63,
+          "end": 1.93
+        }
+      ],
+      "heard": "I put the match down. Ruby took my hand.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-diner-candle/s1-19.mp3",
+      "voice": "Ruby looked at me. 'Who are you, mister?'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ruby",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "looked",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "at",
+          "start": 0.43,
+          "end": 0.63
+        },
+        {
+          "text": "me.",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "text": "'Who",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "are",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "you,",
+          "start": 1.33,
+          "end": 1.59
+        },
+        {
+          "text": "mister?'",
+          "start": 1.59,
+          "end": 1.87
+        }
+      ],
+      "heard": "Ruby looked at me. Who are you, mister?",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-diner-candle/s1-20.mp3",
+      "voice": "Candles cost one memory unless you blow them out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Candles",
+          "start": 0.01,
+          "end": 0.37
+        },
+        {
+          "text": "cost",
+          "start": 0.37,
+          "end": 0.59
+        },
+        {
+          "text": "one",
+          "start": 0.59,
+          "end": 0.89
+        },
+        {
+          "text": "memory",
+          "start": 0.89,
+          "end": 1.29
+        },
+        {
+          "text": "unless",
+          "start": 1.29,
+          "end": 1.69
+        },
+        {
+          "text": "you",
+          "start": 1.69,
+          "end": 1.99
+        },
+        {
+          "text": "blow",
+          "start": 1.99,
+          "end": 2.13
+        },
+        {
+          "text": "them",
+          "start": 2.13,
+          "end": 2.29
+        },
+        {
+          "text": "out.",
+          "start": 2.29,
+          "end": 2.49
+        }
+      ],
+      "heard": "Candles cost one memory unless you blow them out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-diner-candle/s1-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Her name",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-22": {
+      "audio": "audio/story-diner-candle/s1-22.mp3",
+      "voice": "Her name was Ruby. Comment RUBY.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "name",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "was",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "Ruby.",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "Comment",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "RUBY.",
+          "start": 1.25,
+          "end": 1.61
+        }
+      ],
+      "heard": "was Ruby. Comment Ruby.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

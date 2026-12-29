@@ -217,6 +217,17 @@ import storyLibraryPromiseV11Audio from './generated/story-library-promise.audio
 import storyLibraryPromiseV11 from './story-library-promise.json';
 import sampleLibraryPromiseV12Audio from './generated/sample-library-promise.audio.json';
 import sampleLibraryPromiseV12 from './sample-library-promise.json';
+// "In this fucking town" storytime niche - batch-2026-12-29 (question hook + one-word comment gate, 5 stories, 65 s)
+import storyDinerCandleV12Audio from './generated/story-diner-candle.audio.json';
+import storyDinerCandleV12 from './story-diner-candle.json';
+import storyHallVoiceV12Audio from './generated/story-hall-voice.audio.json';
+import storyHallVoiceV12 from './story-hall-voice.json';
+import storySquareLanternV12Audio from './generated/story-square-lantern.audio.json';
+import storySquareLanternV12 from './story-square-lantern.json';
+import storyPostTomorrowV12Audio from './generated/story-post-tomorrow.audio.json';
+import storyPostTomorrowV12 from './story-post-tomorrow.json';
+import storyLibraryHourV12Audio from './generated/story-library-hour.audio.json';
+import storyLibraryHourV12 from './story-library-hour.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -344,6 +355,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-library-promise': entry(storyLibraryPromiseV11, storyLibraryPromiseV11Audio),
   // 2026-12-29 story template - SAMPLE ONLY (question hook + one-word comment gate; not scheduled or posted)
   'sample-library-promise': entry(sampleLibraryPromiseV12, sampleLibraryPromiseV12Audio),
+  // "In this fucking town" storytime niche - batch-2026-12-29 (5 new stories, question hook + one-word comment gate, 65 s)
+  'story-diner-candle': entry(storyDinerCandleV12, storyDinerCandleV12Audio),
+  'story-hall-voice': entry(storyHallVoiceV12, storyHallVoiceV12Audio),
+  'story-square-lantern': entry(storySquareLanternV12, storySquareLanternV12Audio),
+  'story-post-tomorrow': entry(storyPostTomorrowV12, storyPostTomorrowV12Audio),
+  'story-library-hour': entry(storyLibraryHourV12, storyLibraryHourV12Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

@@ -1,0 +1,76 @@
+{
+  "release": "batch-2026-12-29",
+  "channelName": "In this fucking town",
+  "date": "2026-12-29",
+  "format": "In This Town - 5 stories (65 s, Kokoro multi-voice cast, question hook + one-word comment gate, 2026-12-29)",
+  "ctaWords": {
+    "story-diner-candle": "RUBY",
+    "story-hall-voice": "NOAH",
+    "story-square-lantern": "FAYE",
+    "story-post-tomorrow": "NATHAN",
+    "story-library-hour": "EFFIE"
+  },
+  "mix": "4 dark + 1 warm",
+  "episodes": [
+    {
+      "slug": "story-diner-candle",
+      "slot": null,
+      "rule": "In this town, one candle takes one memory, unless you blow it out.",
+      "question": "Will Sam remember his daughter's face?",
+      "title": "The Candle",
+      "experiment": "Question hook on frame 1 and line 1 ('Will Sam remember his daughter's face?'), rule + loophole in shot 2, Ruby (seven) by 6 s; three escalations (one candle costs one memory, blowing it out pays the bill, the name on the last candle is Ruby's); vote BLOW or PAY at shot 15; twist at 45 s (blowing out a candle takes the memory from the person named on it, and Sam blows out Ruby's candle); resolve (Ruby takes his hand); consequence (Ruby asks 'Who are you, mister?'); callback line; silent sting; one-word comment gate COMMENT RUBY spoken in the last 2.1 s.",
+      "ctaWord": "RUBY",
+      "commentWord": "RUBY",
+      "vote": "BLOW or PAY",
+      "warm": false
+    },
+    {
+      "slug": "story-hall-voice",
+      "slot": null,
+      "rule": "In this town, hall doors cost one voice, unless you whisper.",
+      "question": "Will Elias ever hear his brother speak again?",
+      "title": "The Voice",
+      "experiment": "Question hook on frame 1 and line 1 ('Will Elias ever hear his brother speak again?'), rule + loophole in shot 2, Noah (eight) by 6 s; three escalations (speaking to a door gives it your voice forever, opening two doors costs Elias his laugh and how he says Noah's name, one word left); vote OPEN or KEEP at shot 15; twist at 45 s (the last door opens on Noah, who speaks with Elias's stolen voice); resolve (Elias hugs him); consequence (Noah calls him Elias and he has no voice to answer); callback line; silent sting; one-word comment gate COMMENT NOAH spoken in the last 2.1 s.",
+      "ctaWord": "NOAH",
+      "commentWord": "NOAH",
+      "vote": "OPEN or KEEP",
+      "warm": false
+    },
+    {
+      "slug": "story-square-lantern",
+      "slot": null,
+      "rule": "In this town, lanterns hold one goodbye, unless you light two.",
+      "question": "Can Maggie hear her grandmother's voice again?",
+      "title": "Two Lanterns",
+      "experiment": "The warm story: question hook on frame 1 and line 1 ('Can Maggie hear her grandmother's voice again?'), rule + loophole in shot 2, Faye (died in May) named by 6 s; three escalations (one lantern holds one goodbye, Maggie lights one every night and hears nothing, Arthur says a goodbye needs two lanterns); vote ONE or TWO at shot 15; kind twist at 45 s (Maggie lights the second lantern, Grandma Faye stands by the well); resolve (Faye says she heard every letter); consequence (Arthur in his blue cap wipes his eyes); callback line; warm sting; one-word comment gate COMMENT FAYE spoken in the last 2.1 s.",
+      "ctaWord": "FAYE",
+      "commentWord": "FAYE",
+      "vote": "ONE or TWO",
+      "warm": true
+    },
+    {
+      "slug": "story-post-tomorrow",
+      "slot": null,
+      "rule": "In this town, postcards cost one tomorrow, unless you burn them.",
+      "question": "Can Emma stop tomorrow from taking her brother?",
+      "title": "The Postcard",
+      "experiment": "Question hook on frame 1 and line 1 ('Can Emma stop tomorrow from taking her brother?'), rule + loophole in shot 2, Nathan (six) by 6 s; three escalations (a white coffin, the river and his red shoe, his name on a stone; each burn costs Emma one year); vote BURN or READ at shot 15; twist at 45 s (the last card shows Nathan at eighty, and Cyrus says burning it keeps him six forever); resolve (Emma puts the match down); consequence (the card was his whole life and she burned her own); callback line; silent sting; one-word comment gate COMMENT NATHAN spoken in the last 2.1 s.",
+      "ctaWord": "NATHAN",
+      "commentWord": "NATHAN",
+      "vote": "BURN or READ",
+      "warm": false
+    },
+    {
+      "slug": "story-library-hour",
+      "slot": null,
+      "rule": "In this town, stories cost one hour, unless you read aloud.",
+      "question": "Can Dorian finish the story before midnight?",
+      "title": "The Hour",
+      "experiment": "Question hook on frame 1 and line 1 ('Can Dorian finish the story before midnight?'), rule + loophole in shot 2, Effie (six) by 6 s; three escalations (Effie sick all winter and not seeing spring, Dorian's hair turns white in March, Mrs. Ashby tells him to read faster and Effie's eyes close); vote FINISH or WAKE at shot 15; twist at 45 s (the clock strikes twelve and Mrs. Ashby says Effie has been gone since December); resolve (Dorian looks up at the empty chair); consequence (he paid one year a night for that hour); callback line; silent sting; one-word comment gate COMMENT EFFIE spoken in the last 2.1 s.",
+      "ctaWord": "EFFIE",
+      "commentWord": "EFFIE",
+      "vote": "FINISH or WAKE",
+      "warm": false
+    }
+  ]
+}

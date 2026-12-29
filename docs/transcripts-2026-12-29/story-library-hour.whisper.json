@@ -1,0 +1,2002 @@
+{
+  "slug": "story-library-hour",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "Can Dorian finish the story before midnight? In this town, stories cost one hour unless you read aloud. I am Dorian, my daughter, Effie, is six. Mrs. Ashby keeps the clock library on Reed Street. 3 3 3 3 She wears a purple shawl and turns the great clock. Every story costs one hour from the reader. Read it aloud and the hour is free. Effie was sick all winter. She asked for one story. The doctor said she might not see spring. I read to her every night, the clock ticked. In March my hair went white. I kept reading. Mrs. Ashby said, Read faster Dorian. Effie's eyes closed. I kept reading aloud. The great clock showed one minute to midnight. Finish the story or wake her. I finished the story. The great clock struck 12. Mrs. Ashby said she has been gone since December. I looked up. Effie's chair was empty. I had paid one year a night for that hour. Stories cost one hour unless you read aloud. Her name was Effie. Comment Effie.",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "script": "Can Dorian finish the story before midnight?",
+      "heard": "Can Dorian finish the story before midnight?",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "Dorian",
+          "start": 0.16,
+          "end": 0.5
+        },
+        {
+          "text": "finish",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "text": "the",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "story",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "text": "before",
+          "start": 1.2,
+          "end": 1.54
+        },
+        {
+          "text": "midnight?",
+          "start": 1.54,
+          "end": 1.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "Dorian",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "finish",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.91
+        },
+        {
+          "text": "story",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "before",
+          "start": 1.15,
+          "end": 1.49
+        },
+        {
+          "text": "midnight?",
+          "start": 1.49,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s5-02",
+      "script": "In this town, stories cost one hour, unless you read aloud.",
+      "heard": "In this town, stories cost one hour unless you read aloud.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 2.68,
+          "end": 2.7
+        },
+        {
+          "text": "this",
+          "start": 2.7,
+          "end": 2.8
+        },
+        {
+          "text": "town,",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "text": "stories",
+          "start": 3.18,
+          "end": 3.38
+        },
+        {
+          "text": "cost",
+          "start": 3.38,
+          "end": 3.6
+        },
+        {
+          "text": "one",
+          "start": 3.6,
+          "end": 3.76
+        },
+        {
+          "text": "hour,",
+          "start": 3.76,
+          "end": 3.96
+        },
+        {
+          "text": "unless",
+          "start": 3.96,
+          "end": 4.28
+        },
+        {
+          "text": "you",
+          "start": 4.28,
+          "end": 4.42
+        },
+        {
+          "text": "read",
+          "start": 4.42,
+          "end": 4.52
+        },
+        {
+          "text": "aloud.",
+          "start": 4.52,
+          "end": 4.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "stories",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "cost",
+          "start": 0.73,
+          "end": 0.95
+        },
+        {
+          "text": "one",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "hour,",
+          "start": 1.11,
+          "end": 1.31
+        },
+        {
+          "text": "unless",
+          "start": 1.31,
+          "end": 1.63
+        },
+        {
+          "text": "you",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "read",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "aloud.",
+          "start": 1.87,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s5-03",
+      "script": "I am Dorian. My daughter Effie is six.",
+      "heard": "I am Dorian, my daughter, Effie, is six. Mrs.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 6.06,
+          "end": 6.14
+        },
+        {
+          "text": "am",
+          "start": 6.14,
+          "end": 6.22
+        },
+        {
+          "text": "Dorian.",
+          "start": 6.22,
+          "end": 6.58
+        },
+        {
+          "text": "My",
+          "start": 6.78,
+          "end": 6.92
+        },
+        {
+          "text": "daughter",
+          "start": 6.92,
+          "end": 7.2
+        },
+        {
+          "text": "Effie",
+          "start": 7.3,
+          "end": 7.46
+        },
+        {
+          "text": "is",
+          "start": 7.5,
+          "end": 7.54
+        },
+        {
+          "text": "six.",
+          "start": 7.54,
+          "end": 7.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Dorian.",
+          "start": 0.17,
+          "end": 0.53
+        },
+        {
+          "text": "My",
+          "start": 0.73,
+          "end": 0.87
+        },
+        {
+          "text": "daughter",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "Effie",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "is",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "six.",
+          "start": 1.49,
+          "end": 1.65
+        }
+      ]
+    },
+    {
+      "id": "s5-04",
+      "script": "Mrs. Ashby keeps the clock library on Reed Street.",
+      "heard": "Ashby keeps the clock library on Reed Street. 3 3 3 3",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mrs.",
+          "start": 8.86,
+          "end": 9.26
+        },
+        {
+          "text": "Ashby",
+          "start": 9.74,
+          "end": 9.98
+        },
+        {
+          "text": "keeps",
+          "start": 9.98,
+          "end": 10.14
+        },
+        {
+          "text": "the",
+          "start": 10.14,
+          "end": 10.36
+        },
+        {
+          "text": "clock",
+          "start": 10.36,
+          "end": 10.46
+        },
+        {
+          "text": "library",
+          "start": 10.46,
+          "end": 10.82
+        },
+        {
+          "text": "on",
+          "start": 10.82,
+          "end": 11.16
+        },
+        {
+          "text": "Reed",
+          "start": 11.16,
+          "end": 11.28
+        },
+        {
+          "text": "Street.",
+          "start": 11.28,
+          "end": 11.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mrs.",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Ashby",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "keeps",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "the",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "clock",
+          "start": 1.31,
+          "end": 1.41
+        },
+        {
+          "text": "library",
+          "start": 1.41,
+          "end": 1.77
+        },
+        {
+          "text": "on",
+          "start": 1.77,
+          "end": 2.11
+        },
+        {
+          "text": "Reed",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "Street.",
+          "start": 2.23,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s5-05",
+      "script": "She wears a purple shawl and turns the great clock.",
+      "heard": "She wears a purple shawl and turns the great clock.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "text": "wears",
+          "start": 12.16,
+          "end": 12.3
+        },
+        {
+          "text": "a",
+          "start": 12.3,
+          "end": 12.46
+        },
+        {
+          "text": "purple",
+          "start": 12.46,
+          "end": 12.64
+        },
+        {
+          "text": "shawl",
+          "start": 12.64,
+          "end": 13.2
+        },
+        {
+          "text": "and",
+          "start": 13.2,
+          "end": 13.4
+        },
+        {
+          "text": "turns",
+          "start": 13.4,
+          "end": 13.66
+        },
+        {
+          "text": "the",
+          "start": 13.66,
+          "end": 13.86
+        },
+        {
+          "text": "great",
+          "start": 13.86,
+          "end": 14.02
+        },
+        {
+          "text": "clock.",
+          "start": 14.02,
+          "end": 14.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "wears",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "purple",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "shawl",
+          "start": 0.59,
+          "end": 1.15
+        },
+        {
+          "text": "and",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "turns",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "the",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "great",
+          "start": 1.81,
+          "end": 1.97
+        },
+        {
+          "text": "clock.",
+          "start": 1.97,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s5-06",
+      "script": "Every story costs one hour from the reader.",
+      "heard": "Every story costs one hour from the reader.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 15.12,
+          "end": 15.14
+        },
+        {
+          "text": "story",
+          "start": 15.14,
+          "end": 15.56
+        },
+        {
+          "text": "costs",
+          "start": 15.56,
+          "end": 15.9
+        },
+        {
+          "text": "one",
+          "start": 15.9,
+          "end": 16.28
+        },
+        {
+          "text": "hour",
+          "start": 16.28,
+          "end": 16.6
+        },
+        {
+          "text": "from",
+          "start": 16.6,
+          "end": 16.8
+        },
+        {
+          "text": "the",
+          "start": 16.8,
+          "end": 16.9
+        },
+        {
+          "text": "reader.",
+          "start": 16.9,
+          "end": 17.04
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "story",
+          "start": 0.09,
+          "end": 0.51
+        },
+        {
+          "text": "costs",
+          "start": 0.51,
+          "end": 0.85
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 1.23
+        },
+        {
+          "text": "hour",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "from",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "the",
+          "start": 1.75,
+          "end": 1.85
+        },
+        {
+          "text": "reader.",
+          "start": 1.85,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "s5-07",
+      "script": "Read it aloud, and the hour is free.",
+      "heard": "Read it aloud and the hour is free.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Read",
+          "start": 18.02,
+          "end": 18.14
+        },
+        {
+          "text": "it",
+          "start": 18.14,
+          "end": 18.28
+        },
+        {
+          "text": "aloud,",
+          "start": 18.28,
+          "end": 18.44
+        },
+        {
+          "text": "and",
+          "start": 18.44,
+          "end": 18.96
+        },
+        {
+          "text": "the",
+          "start": 18.96,
+          "end": 19.04
+        },
+        {
+          "text": "hour",
+          "start": 19.04,
+          "end": 19.26
+        },
+        {
+          "text": "is",
+          "start": 19.26,
+          "end": 19.46
+        },
+        {
+          "text": "free.",
+          "start": 19.46,
+          "end": 19.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Read",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "aloud,",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "and",
+          "start": 0.39,
+          "end": 0.91
+        },
+        {
+          "text": "the",
+          "start": 0.91,
+          "end": 0.99
+        },
+        {
+          "text": "hour",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "is",
+          "start": 1.21,
+          "end": 1.41
+        },
+        {
+          "text": "free.",
+          "start": 1.41,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s5-08",
+      "script": "Effie was sick all winter. She asked for one story.",
+      "heard": "Effie was sick all winter. She asked for one story.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Effie",
+          "start": 21.08,
+          "end": 21.28
+        },
+        {
+          "text": "was",
+          "start": 21.28,
+          "end": 21.38
+        },
+        {
+          "text": "sick",
+          "start": 21.38,
+          "end": 21.58
+        },
+        {
+          "text": "all",
+          "start": 21.58,
+          "end": 21.78
+        },
+        {
+          "text": "winter.",
+          "start": 21.78,
+          "end": 22.02
+        },
+        {
+          "text": "She",
+          "start": 22.46,
+          "end": 22.48
+        },
+        {
+          "text": "asked",
+          "start": 22.48,
+          "end": 22.64
+        },
+        {
+          "text": "for",
+          "start": 22.64,
+          "end": 22.88
+        },
+        {
+          "text": "one",
+          "start": 22.88,
+          "end": 23.04
+        },
+        {
+          "text": "story.",
+          "start": 23.04,
+          "end": 23.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Effie",
+          "start": 0.03,
+          "end": 0.23
+        },
+        {
+          "text": "was",
+          "start": 0.23,
+          "end": 0.33
+        },
+        {
+          "text": "sick",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "all",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "winter.",
+          "start": 0.73,
+          "end": 0.97
+        },
+        {
+          "text": "She",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "asked",
+          "start": 1.43,
+          "end": 1.59
+        },
+        {
+          "text": "for",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "one",
+          "start": 1.83,
+          "end": 1.99
+        },
+        {
+          "text": "story.",
+          "start": 1.99,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s5-09",
+      "script": "The doctor said she might not see spring.",
+      "heard": "The doctor said she might not see spring.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 24.0,
+          "end": 24.1
+        },
+        {
+          "text": "doctor",
+          "start": 24.1,
+          "end": 24.32
+        },
+        {
+          "text": "said",
+          "start": 24.32,
+          "end": 24.72
+        },
+        {
+          "text": "she",
+          "start": 24.72,
+          "end": 24.84
+        },
+        {
+          "text": "might",
+          "start": 24.84,
+          "end": 25.0
+        },
+        {
+          "text": "not",
+          "start": 25.0,
+          "end": 25.12
+        },
+        {
+          "text": "see",
+          "start": 25.12,
+          "end": 25.32
+        },
+        {
+          "text": "spring.",
+          "start": 25.32,
+          "end": 25.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "doctor",
+          "start": 0.05,
+          "end": 0.27
+        },
+        {
+          "text": "said",
+          "start": 0.27,
+          "end": 0.67
+        },
+        {
+          "text": "she",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "might",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "not",
+          "start": 0.95,
+          "end": 1.07
+        },
+        {
+          "text": "see",
+          "start": 1.07,
+          "end": 1.27
+        },
+        {
+          "text": "spring.",
+          "start": 1.27,
+          "end": 1.51
+        }
+      ]
+    },
+    {
+      "id": "s5-10",
+      "script": "I read to her every night. The clock ticked.",
+      "heard": "I read to her every night, the clock ticked.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 26.98,
+          "end": 27.14
+        },
+        {
+          "text": "read",
+          "start": 27.14,
+          "end": 27.28
+        },
+        {
+          "text": "to",
+          "start": 27.28,
+          "end": 27.44
+        },
+        {
+          "text": "her",
+          "start": 27.44,
+          "end": 27.62
+        },
+        {
+          "text": "every",
+          "start": 27.62,
+          "end": 27.84
+        },
+        {
+          "text": "night.",
+          "start": 27.84,
+          "end": 28.14
+        },
+        {
+          "text": "The",
+          "start": 28.46,
+          "end": 28.54
+        },
+        {
+          "text": "clock",
+          "start": 28.54,
+          "end": 28.68
+        },
+        {
+          "text": "ticked.",
+          "start": 28.68,
+          "end": 29.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "read",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "to",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "her",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "every",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "night.",
+          "start": 0.79,
+          "end": 1.09
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.49
+        },
+        {
+          "text": "clock",
+          "start": 1.49,
+          "end": 1.63
+        },
+        {
+          "text": "ticked.",
+          "start": 1.63,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s5-11",
+      "script": "In March my hair went white. I kept reading.",
+      "heard": "In March my hair went white. I kept reading.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 30.06,
+          "end": 30.14
+        },
+        {
+          "text": "March",
+          "start": 30.14,
+          "end": 30.34
+        },
+        {
+          "text": "my",
+          "start": 30.34,
+          "end": 30.64
+        },
+        {
+          "text": "hair",
+          "start": 30.64,
+          "end": 30.88
+        },
+        {
+          "text": "went",
+          "start": 30.88,
+          "end": 31.06
+        },
+        {
+          "text": "white.",
+          "start": 31.06,
+          "end": 31.24
+        },
+        {
+          "text": "I",
+          "start": 31.64,
+          "end": 31.66
+        },
+        {
+          "text": "kept",
+          "start": 31.66,
+          "end": 31.84
+        },
+        {
+          "text": "reading.",
+          "start": 31.84,
+          "end": 32.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "March",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "my",
+          "start": 0.29,
+          "end": 0.59
+        },
+        {
+          "text": "hair",
+          "start": 0.59,
+          "end": 0.83
+        },
+        {
+          "text": "went",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "white.",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "kept",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "reading.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s5-12",
+      "script": "Mrs. Ashby said, 'Read faster, Dorian.'",
+      "heard": "Mrs. Ashby said, Read faster Dorian.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mrs.",
+          "start": 33.28,
+          "end": 33.28
+        },
+        {
+          "text": "Ashby",
+          "start": 33.7,
+          "end": 33.94
+        },
+        {
+          "text": "said,",
+          "start": 33.94,
+          "end": 34.2
+        },
+        {
+          "text": "'Read",
+          "start": 34.42,
+          "end": 34.56
+        },
+        {
+          "text": "faster,",
+          "start": 34.56,
+          "end": 34.94
+        },
+        {
+          "text": "Dorian.'",
+          "start": 34.94,
+          "end": 35.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mrs.",
+          "start": 0.23,
+          "end": 0.29
+        },
+        {
+          "text": "Ashby",
+          "start": 0.65,
+          "end": 0.89
+        },
+        {
+          "text": "said,",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "'Read",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "faster,",
+          "start": 1.51,
+          "end": 1.89
+        },
+        {
+          "text": "Dorian.'",
+          "start": 1.89,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s5-13",
+      "script": "Effie's eyes closed. I kept reading aloud.",
+      "heard": "Effie's eyes closed. I kept reading aloud.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Effie's",
+          "start": 36.0,
+          "end": 36.36
+        },
+        {
+          "text": "eyes",
+          "start": 36.36,
+          "end": 36.5
+        },
+        {
+          "text": "closed.",
+          "start": 36.5,
+          "end": 36.8
+        },
+        {
+          "text": "I",
+          "start": 37.32,
+          "end": 37.34
+        },
+        {
+          "text": "kept",
+          "start": 37.34,
+          "end": 37.52
+        },
+        {
+          "text": "reading",
+          "start": 37.52,
+          "end": 37.78
+        },
+        {
+          "text": "aloud.",
+          "start": 37.78,
+          "end": 38.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Effie's",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "eyes",
+          "start": 0.31,
+          "end": 0.45
+        },
+        {
+          "text": "closed.",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "I",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "kept",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "reading",
+          "start": 1.47,
+          "end": 1.73
+        },
+        {
+          "text": "aloud.",
+          "start": 1.73,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s5-14",
+      "script": "The great clock showed one minute to midnight.",
+      "heard": "The great clock showed one minute to midnight. Finish",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 39.1,
+          "end": 39.1
+        },
+        {
+          "text": "great",
+          "start": 39.1,
+          "end": 39.3
+        },
+        {
+          "text": "clock",
+          "start": 39.3,
+          "end": 39.56
+        },
+        {
+          "text": "showed",
+          "start": 39.56,
+          "end": 39.88
+        },
+        {
+          "text": "one",
+          "start": 39.88,
+          "end": 40.12
+        },
+        {
+          "text": "minute",
+          "start": 40.12,
+          "end": 40.34
+        },
+        {
+          "text": "to",
+          "start": 40.34,
+          "end": 40.48
+        },
+        {
+          "text": "midnight.",
+          "start": 40.48,
+          "end": 40.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "great",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "clock",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "showed",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "one",
+          "start": 0.83,
+          "end": 1.07
+        },
+        {
+          "text": "minute",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "to",
+          "start": 1.29,
+          "end": 1.43
+        },
+        {
+          "text": "midnight.",
+          "start": 1.43,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s5-15",
+      "script": "Finish the story, or wake her?",
+      "heard": "the story or wake her. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Finish",
+          "start": 41.8,
+          "end": 42.18
+        },
+        {
+          "text": "the",
+          "start": 42.18,
+          "end": 42.36
+        },
+        {
+          "text": "story,",
+          "start": 42.36,
+          "end": 42.66
+        },
+        {
+          "text": "or",
+          "start": 42.66,
+          "end": 43.08
+        },
+        {
+          "text": "wake",
+          "start": 43.08,
+          "end": 43.22
+        },
+        {
+          "text": "her?",
+          "start": 43.22,
+          "end": 43.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Finish",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "story,",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "or",
+          "start": 0.61,
+          "end": 1.03
+        },
+        {
+          "text": "wake",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "her?",
+          "start": 1.17,
+          "end": 1.37
+        }
+      ]
+    },
+    {
+      "id": "s5-16",
+      "script": "I finished the story. The great clock struck twelve.",
+      "heard": "finished the story. The great clock struck 12.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 44.74,
+          "end": 45.12
+        },
+        {
+          "text": "finished",
+          "start": 45.12,
+          "end": 45.34
+        },
+        {
+          "text": "the",
+          "start": 45.34,
+          "end": 45.54
+        },
+        {
+          "text": "story.",
+          "start": 45.54,
+          "end": 45.84
+        },
+        {
+          "text": "The",
+          "start": 46.18,
+          "end": 46.24
+        },
+        {
+          "text": "great",
+          "start": 46.24,
+          "end": 46.4
+        },
+        {
+          "text": "clock",
+          "start": 46.4,
+          "end": 46.66
+        },
+        {
+          "text": "struck",
+          "start": 46.66,
+          "end": 46.86
+        },
+        {
+          "text": "twelve.",
+          "start": 46.86,
+          "end": 47.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "finished",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "story.",
+          "start": 0.49,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "great",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "clock",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "struck",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "twelve.",
+          "start": 1.81,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s5-17",
+      "script": "Mrs. Ashby said, 'She has been gone since December.'",
+      "heard": "Mrs. Ashby said she has been gone since December.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mrs.",
+          "start": 48.0,
+          "end": 48.22
+        },
+        {
+          "text": "Ashby",
+          "start": 48.66,
+          "end": 48.84
+        },
+        {
+          "text": "said,",
+          "start": 48.84,
+          "end": 49.04
+        },
+        {
+          "text": "'She",
+          "start": 49.04,
+          "end": 49.38
+        },
+        {
+          "text": "has",
+          "start": 49.38,
+          "end": 49.48
+        },
+        {
+          "text": "been",
+          "start": 49.48,
+          "end": 49.6
+        },
+        {
+          "text": "gone",
+          "start": 49.6,
+          "end": 49.74
+        },
+        {
+          "text": "since",
+          "start": 49.74,
+          "end": 49.96
+        },
+        {
+          "text": "December.'",
+          "start": 49.96,
+          "end": 50.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mrs.",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "Ashby",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "said,",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "'She",
+          "start": 0.99,
+          "end": 1.33
+        },
+        {
+          "text": "has",
+          "start": 1.33,
+          "end": 1.43
+        },
+        {
+          "text": "been",
+          "start": 1.43,
+          "end": 1.55
+        },
+        {
+          "text": "gone",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "since",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "December.'",
+          "start": 1.91,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s5-18",
+      "script": "I looked up. Effie's chair was empty.",
+      "heard": "I looked up. Effie's chair was empty. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.12,
+          "end": 51.14
+        },
+        {
+          "text": "looked",
+          "start": 51.14,
+          "end": 51.28
+        },
+        {
+          "text": "up.",
+          "start": 51.28,
+          "end": 51.52
+        },
+        {
+          "text": "Effie's",
+          "start": 51.86,
+          "end": 52.08
+        },
+        {
+          "text": "chair",
+          "start": 52.08,
+          "end": 52.28
+        },
+        {
+          "text": "was",
+          "start": 52.28,
+          "end": 52.42
+        },
+        {
+          "text": "empty.",
+          "start": 52.42,
+          "end": 52.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "up.",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "Effie's",
+          "start": 0.81,
+          "end": 1.03
+        },
+        {
+          "text": "chair",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "was",
+          "start": 1.23,
+          "end": 1.37
+        },
+        {
+          "text": "empty.",
+          "start": 1.37,
+          "end": 1.71
+        }
+      ]
+    },
+    {
+      "id": "s5-19",
+      "script": "I had paid one year a night for that hour.",
+      "heard": "had paid one year a night for that hour. Stories",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 53.94,
+          "end": 54.12
+        },
+        {
+          "text": "had",
+          "start": 54.12,
+          "end": 54.2
+        },
+        {
+          "text": "paid",
+          "start": 54.2,
+          "end": 54.38
+        },
+        {
+          "text": "one",
+          "start": 54.38,
+          "end": 54.66
+        },
+        {
+          "text": "year",
+          "start": 54.66,
+          "end": 54.88
+        },
+        {
+          "text": "a",
+          "start": 54.88,
+          "end": 55.02
+        },
+        {
+          "text": "night",
+          "start": 55.02,
+          "end": 55.2
+        },
+        {
+          "text": "for",
+          "start": 55.2,
+          "end": 55.38
+        },
+        {
+          "text": "that",
+          "start": 55.38,
+          "end": 55.54
+        },
+        {
+          "text": "hour.",
+          "start": 55.54,
+          "end": 55.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "had",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "paid",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "one",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "year",
+          "start": 0.61,
+          "end": 0.83
+        },
+        {
+          "text": "a",
+          "start": 0.83,
+          "end": 0.97
+        },
+        {
+          "text": "night",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "for",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "that",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "hour.",
+          "start": 1.49,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s5-20",
+      "script": "Stories cost one hour unless you read aloud.",
+      "heard": "cost one hour unless you read aloud.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Stories",
+          "start": 56.86,
+          "end": 57.24
+        },
+        {
+          "text": "cost",
+          "start": 57.24,
+          "end": 57.62
+        },
+        {
+          "text": "one",
+          "start": 57.62,
+          "end": 57.9
+        },
+        {
+          "text": "hour",
+          "start": 57.9,
+          "end": 58.16
+        },
+        {
+          "text": "unless",
+          "start": 58.16,
+          "end": 58.42
+        },
+        {
+          "text": "you",
+          "start": 58.42,
+          "end": 58.68
+        },
+        {
+          "text": "read",
+          "start": 58.68,
+          "end": 58.82
+        },
+        {
+          "text": "aloud.",
+          "start": 58.82,
+          "end": 59.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Stories",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "cost",
+          "start": 0.19,
+          "end": 0.57
+        },
+        {
+          "text": "one",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "hour",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "unless",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "you",
+          "start": 1.37,
+          "end": 1.63
+        },
+        {
+          "text": "read",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "aloud.",
+          "start": 1.77,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s5-21",
+      "script": "",
+      "heard": "Her",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s5-22",
+      "script": "Her name was Effie. Comment EFFIE.",
+      "heard": "name was Effie. Comment Effie.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Her",
+          "start": 62.54,
+          "end": 63.02
+        },
+        {
+          "text": "name",
+          "start": 63.02,
+          "end": 63.22
+        },
+        {
+          "text": "was",
+          "start": 63.22,
+          "end": 63.42
+        },
+        {
+          "text": "Effie.",
+          "start": 63.42,
+          "end": 63.78
+        },
+        {
+          "text": "Comment",
+          "start": 64.06,
+          "end": 64.16
+        },
+        {
+          "text": "EFFIE.",
+          "start": 64.16,
+          "end": 64.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "name",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "was",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "Effie.",
+          "start": 0.47,
+          "end": 0.83
+        },
+        {
+          "text": "Comment",
+          "start": 1.11,
+          "end": 1.21
+        },
+        {
+          "text": "EFFIE.",
+          "start": 1.21,
+          "end": 1.73
+        }
+      ]
+    }
+  ]
+}

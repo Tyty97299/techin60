@@ -1,0 +1,1231 @@
+{
+  "slug": "story-library-hour",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "woman": "bf_emma",
+    "child": "af_sky"
+  },
+  "scenes": {
+    "s5-01": {
+      "audio": "audio/story-library-hour/s5-01.mp3",
+      "voice": "Can Dorian finish the story before midnight?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "Dorian",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "finish",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.91
+        },
+        {
+          "text": "story",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "before",
+          "start": 1.15,
+          "end": 1.49
+        },
+        {
+          "text": "midnight?",
+          "start": 1.49,
+          "end": 1.69
+        }
+      ],
+      "heard": "Can Dorian finish the story before midnight?",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-02": {
+      "audio": "audio/story-library-hour/s5-02.mp3",
+      "voice": "In this town, stories cost one hour, unless you read aloud.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.05,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.31
+        },
+        {
+          "text": "stories",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "cost",
+          "start": 0.73,
+          "end": 0.95
+        },
+        {
+          "text": "one",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "hour,",
+          "start": 1.11,
+          "end": 1.31
+        },
+        {
+          "text": "unless",
+          "start": 1.31,
+          "end": 1.63
+        },
+        {
+          "text": "you",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "read",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "aloud.",
+          "start": 1.87,
+          "end": 2.05
+        }
+      ],
+      "heard": "In this town, stories cost one hour unless you read aloud.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-03": {
+      "audio": "audio/story-library-hour/s5-03.mp3",
+      "voice": "I am Dorian. My daughter Effie is six.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Dorian.",
+          "start": 0.17,
+          "end": 0.53
+        },
+        {
+          "text": "My",
+          "start": 0.73,
+          "end": 0.87
+        },
+        {
+          "text": "daughter",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "Effie",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "is",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "six.",
+          "start": 1.49,
+          "end": 1.65
+        }
+      ],
+      "heard": "I am Dorian, my daughter, Effie, is six. Mrs.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-04": {
+      "audio": "audio/story-library-hour/s5-04.mp3",
+      "voice": "Mrs. Ashby keeps the clock library on Reed Street.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mrs.",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Ashby",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "keeps",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "the",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "clock",
+          "start": 1.31,
+          "end": 1.41
+        },
+        {
+          "text": "library",
+          "start": 1.41,
+          "end": 1.77
+        },
+        {
+          "text": "on",
+          "start": 1.77,
+          "end": 2.11
+        },
+        {
+          "text": "Reed",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "Street.",
+          "start": 2.23,
+          "end": 2.53
+        }
+      ],
+      "heard": "Ashby keeps the clock library on Reed Street. 3 3 3 3",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-05": {
+      "audio": "audio/story-library-hour/s5-05.mp3",
+      "voice": "She wears a purple shawl and turns the great clock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "wears",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "purple",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "shawl",
+          "start": 0.59,
+          "end": 1.15
+        },
+        {
+          "text": "and",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "turns",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "the",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "great",
+          "start": 1.81,
+          "end": 1.97
+        },
+        {
+          "text": "clock.",
+          "start": 1.97,
+          "end": 2.21
+        }
+      ],
+      "heard": "She wears a purple shawl and turns the great clock.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-06": {
+      "audio": "audio/story-library-hour/s5-06.mp3",
+      "voice": "Every story costs one hour from the reader.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "story",
+          "start": 0.09,
+          "end": 0.51
+        },
+        {
+          "text": "costs",
+          "start": 0.51,
+          "end": 0.85
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 1.23
+        },
+        {
+          "text": "hour",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "from",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "the",
+          "start": 1.75,
+          "end": 1.85
+        },
+        {
+          "text": "reader.",
+          "start": 1.85,
+          "end": 1.99
+        }
+      ],
+      "heard": "Every story costs one hour from the reader.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-07": {
+      "audio": "audio/story-library-hour/s5-07.mp3",
+      "voice": "Read it aloud, and the hour is free.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Read",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "it",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "aloud,",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "and",
+          "start": 0.39,
+          "end": 0.91
+        },
+        {
+          "text": "the",
+          "start": 0.91,
+          "end": 0.99
+        },
+        {
+          "text": "hour",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "is",
+          "start": 1.21,
+          "end": 1.41
+        },
+        {
+          "text": "free.",
+          "start": 1.41,
+          "end": 1.61
+        }
+      ],
+      "heard": "Read it aloud and the hour is free.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-08": {
+      "audio": "audio/story-library-hour/s5-08.mp3",
+      "voice": "Effie was sick all winter. She asked for one story.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Effie",
+          "start": 0.03,
+          "end": 0.23
+        },
+        {
+          "text": "was",
+          "start": 0.23,
+          "end": 0.33
+        },
+        {
+          "text": "sick",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "all",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "winter.",
+          "start": 0.73,
+          "end": 0.97
+        },
+        {
+          "text": "She",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "asked",
+          "start": 1.43,
+          "end": 1.59
+        },
+        {
+          "text": "for",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "one",
+          "start": 1.83,
+          "end": 1.99
+        },
+        {
+          "text": "story.",
+          "start": 1.99,
+          "end": 2.31
+        }
+      ],
+      "heard": "Effie was sick all winter. She asked for one story.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-09": {
+      "audio": "audio/story-library-hour/s5-09.mp3",
+      "voice": "The doctor said she might not see spring.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "doctor",
+          "start": 0.05,
+          "end": 0.27
+        },
+        {
+          "text": "said",
+          "start": 0.27,
+          "end": 0.67
+        },
+        {
+          "text": "she",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "might",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "not",
+          "start": 0.95,
+          "end": 1.07
+        },
+        {
+          "text": "see",
+          "start": 1.07,
+          "end": 1.27
+        },
+        {
+          "text": "spring.",
+          "start": 1.27,
+          "end": 1.51
+        }
+      ],
+      "heard": "The doctor said she might not see spring.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-10": {
+      "audio": "audio/story-library-hour/s5-10.mp3",
+      "voice": "I read to her every night. The clock ticked.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "read",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "to",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "her",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "every",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "night.",
+          "start": 0.79,
+          "end": 1.09
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.49
+        },
+        {
+          "text": "clock",
+          "start": 1.49,
+          "end": 1.63
+        },
+        {
+          "text": "ticked.",
+          "start": 1.63,
+          "end": 2.17
+        }
+      ],
+      "heard": "I read to her every night, the clock ticked.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-11": {
+      "audio": "audio/story-library-hour/s5-11.mp3",
+      "voice": "In March my hair went white. I kept reading.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "March",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "my",
+          "start": 0.29,
+          "end": 0.59
+        },
+        {
+          "text": "hair",
+          "start": 0.59,
+          "end": 0.83
+        },
+        {
+          "text": "went",
+          "start": 0.83,
+          "end": 1.01
+        },
+        {
+          "text": "white.",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "kept",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "reading.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ],
+      "heard": "In March my hair went white. I kept reading.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-12": {
+      "audio": "audio/story-library-hour/s5-12.mp3",
+      "voice": "Mrs. Ashby said, 'Read faster, Dorian.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mrs.",
+          "start": 0.23,
+          "end": 0.29
+        },
+        {
+          "text": "Ashby",
+          "start": 0.65,
+          "end": 0.89
+        },
+        {
+          "text": "said,",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "'Read",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "faster,",
+          "start": 1.51,
+          "end": 1.89
+        },
+        {
+          "text": "Dorian.'",
+          "start": 1.89,
+          "end": 2.53
+        }
+      ],
+      "heard": "Mrs. Ashby said, Read faster Dorian.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-13": {
+      "audio": "audio/story-library-hour/s5-13.mp3",
+      "voice": "Effie's eyes closed. I kept reading aloud.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Effie's",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "eyes",
+          "start": 0.31,
+          "end": 0.45
+        },
+        {
+          "text": "closed.",
+          "start": 0.45,
+          "end": 0.75
+        },
+        {
+          "text": "I",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "kept",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "reading",
+          "start": 1.47,
+          "end": 1.73
+        },
+        {
+          "text": "aloud.",
+          "start": 1.73,
+          "end": 2.09
+        }
+      ],
+      "heard": "Effie's eyes closed. I kept reading aloud.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-14": {
+      "audio": "audio/story-library-hour/s5-14.mp3",
+      "voice": "The great clock showed one minute to midnight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "great",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "clock",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "showed",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "one",
+          "start": 0.83,
+          "end": 1.07
+        },
+        {
+          "text": "minute",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "to",
+          "start": 1.29,
+          "end": 1.43
+        },
+        {
+          "text": "midnight.",
+          "start": 1.43,
+          "end": 1.61
+        }
+      ],
+      "heard": "The great clock showed one minute to midnight. Finish",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-15": {
+      "audio": "audio/story-library-hour/s5-15.mp3",
+      "voice": "Finish the story, or wake her?",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.584,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Finish",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "story,",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "or",
+          "start": 0.61,
+          "end": 1.03
+        },
+        {
+          "text": "wake",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "her?",
+          "start": 1.17,
+          "end": 1.37
+        }
+      ],
+      "heard": "the story or wake her. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-16": {
+      "audio": "audio/story-library-hour/s5-16.mp3",
+      "voice": "I finished the story. The great clock struck twelve.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "finished",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "story.",
+          "start": 0.49,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "great",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "clock",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "struck",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "twelve.",
+          "start": 1.81,
+          "end": 2.13
+        }
+      ],
+      "heard": "finished the story. The great clock struck 12.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-17": {
+      "audio": "audio/story-library-hour/s5-17.mp3",
+      "voice": "Mrs. Ashby said, 'She has been gone since December.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mrs.",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "Ashby",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "said,",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "'She",
+          "start": 0.99,
+          "end": 1.33
+        },
+        {
+          "text": "has",
+          "start": 1.33,
+          "end": 1.43
+        },
+        {
+          "text": "been",
+          "start": 1.43,
+          "end": 1.55
+        },
+        {
+          "text": "gone",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "since",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "December.'",
+          "start": 1.91,
+          "end": 2.35
+        }
+      ],
+      "heard": "Mrs. Ashby said she has been gone since December.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-18": {
+      "audio": "audio/story-library-hour/s5-18.mp3",
+      "voice": "I looked up. Effie's chair was empty.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "up.",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "Effie's",
+          "start": 0.81,
+          "end": 1.03
+        },
+        {
+          "text": "chair",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "was",
+          "start": 1.23,
+          "end": 1.37
+        },
+        {
+          "text": "empty.",
+          "start": 1.37,
+          "end": 1.71
+        }
+      ],
+      "heard": "I looked up. Effie's chair was empty. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-19": {
+      "audio": "audio/story-library-hour/s5-19.mp3",
+      "voice": "I had paid one year a night for that hour.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "had",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "paid",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "one",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "year",
+          "start": 0.61,
+          "end": 0.83
+        },
+        {
+          "text": "a",
+          "start": 0.83,
+          "end": 0.97
+        },
+        {
+          "text": "night",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "for",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "that",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "hour.",
+          "start": 1.49,
+          "end": 1.79
+        }
+      ],
+      "heard": "had paid one year a night for that hour. Stories",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-20": {
+      "audio": "audio/story-library-hour/s5-20.mp3",
+      "voice": "Stories cost one hour unless you read aloud.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Stories",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "cost",
+          "start": 0.19,
+          "end": 0.57
+        },
+        {
+          "text": "one",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "hour",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "unless",
+          "start": 1.11,
+          "end": 1.37
+        },
+        {
+          "text": "you",
+          "start": 1.37,
+          "end": 1.63
+        },
+        {
+          "text": "read",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "aloud.",
+          "start": 1.77,
+          "end": 2.05
+        }
+      ],
+      "heard": "cost one hour unless you read aloud.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-21": {
+      "audio": "audio/story-library-hour/s5-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Her",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-22": {
+      "audio": "audio/story-library-hour/s5-22.mp3",
+      "voice": "Her name was Effie. Comment EFFIE.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "name",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "was",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "Effie.",
+          "start": 0.47,
+          "end": 0.83
+        },
+        {
+          "text": "Comment",
+          "start": 1.11,
+          "end": 1.21
+        },
+        {
+          "text": "EFFIE.",
+          "start": 1.21,
+          "end": 1.73
+        }
+      ],
+      "heard": "name was Effie. Comment Effie.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}
