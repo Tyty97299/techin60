@@ -1,0 +1,32 @@
+name: Sync batch 2026-12-29 docs and CI log
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Pull docs tarball and push docs to main
+        run: |
+          git config user.name "techin60-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          curl -fsSL -o /tmp/docs.tar.gz "https://pomf2.lain.la/f/f68f63gq.tar.gz"
+          tar xzf /tmp/docs.tar.gz -C .
+          git add docs
+          if git diff --cached --quiet; then
+            echo "no docs changes"
+          else
+            git commit -m "docs: batch 2026-12-29 stories, captions, Whisper transcripts and CI log [skip ci]"
+            git pull --rebase --autostash origin main || true
+            git push origin main
+          fi
