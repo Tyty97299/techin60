@@ -1,0 +1,2062 @@
+{
+  "slug": "story-post-tomorrow",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "Can Emma stop tomorrow from taking her brother? In this town, postcards cost one tomorrow, unless you burn them. I am Emma, my brother Nathan is six. Cyrus runs the post office on Bay Street. He wears a blue cap and sells one card each morning. Each card shows one tomorrow before it happens. Burn it, and that tomorrow never comes. Nathan was sick in March. The doctor shook his head. My first card showed a small white coffin. I burned it, Nathan woke up the next morning. In June, a card showed the river and his red shoe. I burned it, my hair turned gray that night. In August, the card showed his name on a stone. Cyrus smiled. Each burn costs one year. Burn the last card or read it. The last card showed Nathan at 80, smiling. Cyrus said, burn it and he stays six. I put the match down. Nathan grew up fast. The card was his whole life. I lost my own. Postcards show one tomorrow unless you burn them. Remember, Nathan. Comment Nathan. alternate",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "script": "Can Emma stop tomorrow from taking her brother?",
+      "heard": "Can Emma stop tomorrow from taking her brother?",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "text": "Emma",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "stop",
+          "start": 0.34,
+          "end": 0.68
+        },
+        {
+          "text": "tomorrow",
+          "start": 0.68,
+          "end": 1.0
+        },
+        {
+          "text": "from",
+          "start": 1.0,
+          "end": 1.38
+        },
+        {
+          "text": "taking",
+          "start": 1.38,
+          "end": 1.6
+        },
+        {
+          "text": "her",
+          "start": 1.6,
+          "end": 1.82
+        },
+        {
+          "text": "brother?",
+          "start": 1.82,
+          "end": 2.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Can",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "Emma",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "stop",
+          "start": 0.29,
+          "end": 0.63
+        },
+        {
+          "text": "tomorrow",
+          "start": 0.63,
+          "end": 0.95
+        },
+        {
+          "text": "from",
+          "start": 0.95,
+          "end": 1.33
+        },
+        {
+          "text": "taking",
+          "start": 1.33,
+          "end": 1.55
+        },
+        {
+          "text": "her",
+          "start": 1.55,
+          "end": 1.77
+        },
+        {
+          "text": "brother?",
+          "start": 1.77,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s4-02",
+      "script": "In this town, postcards cost one tomorrow, unless you burn them.",
+      "heard": "In this town, postcards cost one tomorrow, unless you burn them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 2.7,
+          "end": 2.72
+        },
+        {
+          "text": "this",
+          "start": 2.72,
+          "end": 2.82
+        },
+        {
+          "text": "town,",
+          "start": 2.82,
+          "end": 3.08
+        },
+        {
+          "text": "postcards",
+          "start": 3.28,
+          "end": 3.64
+        },
+        {
+          "text": "cost",
+          "start": 3.64,
+          "end": 3.88
+        },
+        {
+          "text": "one",
+          "start": 3.88,
+          "end": 4.08
+        },
+        {
+          "text": "tomorrow,",
+          "start": 4.08,
+          "end": 4.38
+        },
+        {
+          "text": "unless",
+          "start": 4.6,
+          "end": 4.82
+        },
+        {
+          "text": "you",
+          "start": 4.82,
+          "end": 4.98
+        },
+        {
+          "text": "burn",
+          "start": 4.98,
+          "end": 5.12
+        },
+        {
+          "text": "them.",
+          "start": 5.12,
+          "end": 5.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "postcards",
+          "start": 0.63,
+          "end": 0.99
+        },
+        {
+          "text": "cost",
+          "start": 0.99,
+          "end": 1.23
+        },
+        {
+          "text": "one",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "tomorrow,",
+          "start": 1.43,
+          "end": 1.73
+        },
+        {
+          "text": "unless",
+          "start": 1.95,
+          "end": 2.17
+        },
+        {
+          "text": "you",
+          "start": 2.17,
+          "end": 2.33
+        },
+        {
+          "text": "burn",
+          "start": 2.33,
+          "end": 2.47
+        },
+        {
+          "text": "them.",
+          "start": 2.47,
+          "end": 2.65
+        }
+      ]
+    },
+    {
+      "id": "s4-03",
+      "script": "I am Emma. My brother Nathan is six.",
+      "heard": "I am Emma, my brother Nathan is six.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 6.08,
+          "end": 6.14
+        },
+        {
+          "text": "am",
+          "start": 6.14,
+          "end": 6.26
+        },
+        {
+          "text": "Emma.",
+          "start": 6.26,
+          "end": 6.42
+        },
+        {
+          "text": "My",
+          "start": 6.76,
+          "end": 6.82
+        },
+        {
+          "text": "brother",
+          "start": 6.82,
+          "end": 7.04
+        },
+        {
+          "text": "Nathan",
+          "start": 7.04,
+          "end": 7.18
+        },
+        {
+          "text": "is",
+          "start": 7.18,
+          "end": 7.46
+        },
+        {
+          "text": "six.",
+          "start": 7.46,
+          "end": 7.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "Emma.",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "My",
+          "start": 0.71,
+          "end": 0.77
+        },
+        {
+          "text": "brother",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "Nathan",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "is",
+          "start": 1.13,
+          "end": 1.41
+        },
+        {
+          "text": "six.",
+          "start": 1.41,
+          "end": 1.59
+        }
+      ]
+    },
+    {
+      "id": "s4-04",
+      "script": "Cyrus runs the post office on Bay Street.",
+      "heard": "Cyrus runs the post office on Bay Street.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Cyrus",
+          "start": 9.3,
+          "end": 9.3
+        },
+        {
+          "text": "runs",
+          "start": 9.3,
+          "end": 9.74
+        },
+        {
+          "text": "the",
+          "start": 9.74,
+          "end": 9.96
+        },
+        {
+          "text": "post",
+          "start": 9.96,
+          "end": 10.1
+        },
+        {
+          "text": "office",
+          "start": 10.1,
+          "end": 10.42
+        },
+        {
+          "text": "on",
+          "start": 10.42,
+          "end": 10.7
+        },
+        {
+          "text": "Bay",
+          "start": 10.7,
+          "end": 10.82
+        },
+        {
+          "text": "Street.",
+          "start": 10.82,
+          "end": 11.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Cyrus",
+          "start": 0.25,
+          "end": 0.31
+        },
+        {
+          "text": "runs",
+          "start": 0.25,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "post",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "office",
+          "start": 1.05,
+          "end": 1.37
+        },
+        {
+          "text": "on",
+          "start": 1.37,
+          "end": 1.65
+        },
+        {
+          "text": "Bay",
+          "start": 1.65,
+          "end": 1.77
+        },
+        {
+          "text": "Street.",
+          "start": 1.77,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s4-05",
+      "script": "He wears a blue cap and sells one card each morning.",
+      "heard": "He wears a blue cap and sells one card each morning.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 12.0,
+          "end": 12.14
+        },
+        {
+          "text": "wears",
+          "start": 12.14,
+          "end": 12.28
+        },
+        {
+          "text": "a",
+          "start": 12.28,
+          "end": 12.46
+        },
+        {
+          "text": "blue",
+          "start": 12.46,
+          "end": 12.58
+        },
+        {
+          "text": "cap",
+          "start": 12.58,
+          "end": 12.84
+        },
+        {
+          "text": "and",
+          "start": 12.84,
+          "end": 13.24
+        },
+        {
+          "text": "sells",
+          "start": 13.24,
+          "end": 13.42
+        },
+        {
+          "text": "one",
+          "start": 13.42,
+          "end": 13.72
+        },
+        {
+          "text": "card",
+          "start": 13.72,
+          "end": 14.02
+        },
+        {
+          "text": "each",
+          "start": 14.02,
+          "end": 14.26
+        },
+        {
+          "text": "morning.",
+          "start": 14.26,
+          "end": 14.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wears",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "a",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "blue",
+          "start": 0.41,
+          "end": 0.53
+        },
+        {
+          "text": "cap",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "and",
+          "start": 0.79,
+          "end": 1.19
+        },
+        {
+          "text": "sells",
+          "start": 1.19,
+          "end": 1.37
+        },
+        {
+          "text": "one",
+          "start": 1.37,
+          "end": 1.67
+        },
+        {
+          "text": "card",
+          "start": 1.67,
+          "end": 1.97
+        },
+        {
+          "text": "each",
+          "start": 1.97,
+          "end": 2.21
+        },
+        {
+          "text": "morning.",
+          "start": 2.21,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s4-06",
+      "script": "Each card shows one tomorrow before it happens.",
+      "heard": "Each card shows one tomorrow before it happens.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Each",
+          "start": 15.14,
+          "end": 15.16
+        },
+        {
+          "text": "card",
+          "start": 15.16,
+          "end": 15.5
+        },
+        {
+          "text": "shows",
+          "start": 15.5,
+          "end": 15.76
+        },
+        {
+          "text": "one",
+          "start": 15.76,
+          "end": 16.02
+        },
+        {
+          "text": "tomorrow",
+          "start": 16.02,
+          "end": 16.3
+        },
+        {
+          "text": "before",
+          "start": 16.3,
+          "end": 16.68
+        },
+        {
+          "text": "it",
+          "start": 16.68,
+          "end": 16.9
+        },
+        {
+          "text": "happens.",
+          "start": 16.9,
+          "end": 17.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Each",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "card",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "shows",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.97
+        },
+        {
+          "text": "tomorrow",
+          "start": 0.97,
+          "end": 1.25
+        },
+        {
+          "text": "before",
+          "start": 1.25,
+          "end": 1.63
+        },
+        {
+          "text": "it",
+          "start": 1.63,
+          "end": 1.85
+        },
+        {
+          "text": "happens.",
+          "start": 1.85,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s4-07",
+      "script": "Burn it, and that tomorrow never comes.",
+      "heard": "Burn it, and that tomorrow never comes.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Burn",
+          "start": 18.04,
+          "end": 18.16
+        },
+        {
+          "text": "it,",
+          "start": 18.16,
+          "end": 18.36
+        },
+        {
+          "text": "and",
+          "start": 18.56,
+          "end": 18.64
+        },
+        {
+          "text": "that",
+          "start": 18.64,
+          "end": 18.74
+        },
+        {
+          "text": "tomorrow",
+          "start": 18.74,
+          "end": 19.0
+        },
+        {
+          "text": "never",
+          "start": 19.0,
+          "end": 19.3
+        },
+        {
+          "text": "comes.",
+          "start": 19.3,
+          "end": 19.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Burn",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it,",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "and",
+          "start": 0.51,
+          "end": 0.59
+        },
+        {
+          "text": "that",
+          "start": 0.59,
+          "end": 0.69
+        },
+        {
+          "text": "tomorrow",
+          "start": 0.69,
+          "end": 0.95
+        },
+        {
+          "text": "never",
+          "start": 0.95,
+          "end": 1.25
+        },
+        {
+          "text": "comes.",
+          "start": 1.25,
+          "end": 1.63
+        }
+      ]
+    },
+    {
+      "id": "s4-08",
+      "script": "Nathan was sick in March. The doctor shook his head.",
+      "heard": "Nathan was sick in March. The doctor shook his head.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nathan",
+          "start": 21.02,
+          "end": 21.2
+        },
+        {
+          "text": "was",
+          "start": 21.2,
+          "end": 21.56
+        },
+        {
+          "text": "sick",
+          "start": 21.56,
+          "end": 21.76
+        },
+        {
+          "text": "in",
+          "start": 21.76,
+          "end": 21.92
+        },
+        {
+          "text": "March.",
+          "start": 21.92,
+          "end": 22.1
+        },
+        {
+          "text": "The",
+          "start": 22.54,
+          "end": 22.56
+        },
+        {
+          "text": "doctor",
+          "start": 22.56,
+          "end": 22.74
+        },
+        {
+          "text": "shook",
+          "start": 22.74,
+          "end": 23.12
+        },
+        {
+          "text": "his",
+          "start": 23.12,
+          "end": 23.32
+        },
+        {
+          "text": "head.",
+          "start": 23.32,
+          "end": 23.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nathan",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "was",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "sick",
+          "start": 0.51,
+          "end": 0.71
+        },
+        {
+          "text": "in",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "March.",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "The",
+          "start": 1.49,
+          "end": 1.55
+        },
+        {
+          "text": "doctor",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "shook",
+          "start": 1.69,
+          "end": 2.07
+        },
+        {
+          "text": "his",
+          "start": 2.07,
+          "end": 2.27
+        },
+        {
+          "text": "head.",
+          "start": 2.27,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s4-09",
+      "script": "My first card showed a small white coffin.",
+      "heard": "My first card showed a small white coffin.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 24.0,
+          "end": 24.16
+        },
+        {
+          "text": "first",
+          "start": 24.16,
+          "end": 24.36
+        },
+        {
+          "text": "card",
+          "start": 24.36,
+          "end": 24.62
+        },
+        {
+          "text": "showed",
+          "start": 24.62,
+          "end": 24.88
+        },
+        {
+          "text": "a",
+          "start": 24.88,
+          "end": 25.0
+        },
+        {
+          "text": "small",
+          "start": 25.0,
+          "end": 25.26
+        },
+        {
+          "text": "white",
+          "start": 25.26,
+          "end": 25.52
+        },
+        {
+          "text": "coffin.",
+          "start": 25.52,
+          "end": 25.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "first",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "card",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "showed",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "a",
+          "start": 0.83,
+          "end": 0.95
+        },
+        {
+          "text": "small",
+          "start": 0.95,
+          "end": 1.21
+        },
+        {
+          "text": "white",
+          "start": 1.21,
+          "end": 1.47
+        },
+        {
+          "text": "coffin.",
+          "start": 1.47,
+          "end": 1.75
+        }
+      ]
+    },
+    {
+      "id": "s4-10",
+      "script": "I burned it. Nathan woke up the next morning.",
+      "heard": "I burned it, Nathan woke up the next morning.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 27.02,
+          "end": 27.16
+        },
+        {
+          "text": "burned",
+          "start": 27.16,
+          "end": 27.36
+        },
+        {
+          "text": "it.",
+          "start": 27.36,
+          "end": 27.62
+        },
+        {
+          "text": "Nathan",
+          "start": 27.94,
+          "end": 28.04
+        },
+        {
+          "text": "woke",
+          "start": 28.04,
+          "end": 28.44
+        },
+        {
+          "text": "up",
+          "start": 28.44,
+          "end": 28.6
+        },
+        {
+          "text": "the",
+          "start": 28.6,
+          "end": 28.72
+        },
+        {
+          "text": "next",
+          "start": 28.72,
+          "end": 28.8
+        },
+        {
+          "text": "morning.",
+          "start": 28.8,
+          "end": 29.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "burned",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "it.",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "Nathan",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "woke",
+          "start": 0.99,
+          "end": 1.39
+        },
+        {
+          "text": "up",
+          "start": 1.39,
+          "end": 1.55
+        },
+        {
+          "text": "the",
+          "start": 1.55,
+          "end": 1.67
+        },
+        {
+          "text": "next",
+          "start": 1.67,
+          "end": 1.75
+        },
+        {
+          "text": "morning.",
+          "start": 1.75,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s4-11",
+      "script": "In June a card showed the river and his red shoe.",
+      "heard": "In June, a card showed the river and his red shoe.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 30.06,
+          "end": 30.16
+        },
+        {
+          "text": "June",
+          "start": 30.16,
+          "end": 30.36
+        },
+        {
+          "text": "a",
+          "start": 30.68,
+          "end": 30.7
+        },
+        {
+          "text": "card",
+          "start": 30.7,
+          "end": 30.92
+        },
+        {
+          "text": "showed",
+          "start": 30.92,
+          "end": 31.18
+        },
+        {
+          "text": "the",
+          "start": 31.18,
+          "end": 31.3
+        },
+        {
+          "text": "river",
+          "start": 31.3,
+          "end": 31.48
+        },
+        {
+          "text": "and",
+          "start": 31.48,
+          "end": 31.82
+        },
+        {
+          "text": "his",
+          "start": 31.82,
+          "end": 31.94
+        },
+        {
+          "text": "red",
+          "start": 31.94,
+          "end": 32.12
+        },
+        {
+          "text": "shoe.",
+          "start": 32.12,
+          "end": 32.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "June",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "a",
+          "start": 0.63,
+          "end": 0.69
+        },
+        {
+          "text": "card",
+          "start": 0.65,
+          "end": 0.87
+        },
+        {
+          "text": "showed",
+          "start": 0.87,
+          "end": 1.13
+        },
+        {
+          "text": "the",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "river",
+          "start": 1.25,
+          "end": 1.43
+        },
+        {
+          "text": "and",
+          "start": 1.43,
+          "end": 1.77
+        },
+        {
+          "text": "his",
+          "start": 1.77,
+          "end": 1.89
+        },
+        {
+          "text": "red",
+          "start": 1.89,
+          "end": 2.07
+        },
+        {
+          "text": "shoe.",
+          "start": 2.07,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s4-12",
+      "script": "I burned it. My hair turned gray that night.",
+      "heard": "I burned it, my hair turned gray that night.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 33.06,
+          "end": 33.16
+        },
+        {
+          "text": "burned",
+          "start": 33.16,
+          "end": 33.36
+        },
+        {
+          "text": "it.",
+          "start": 33.36,
+          "end": 33.6
+        },
+        {
+          "text": "My",
+          "start": 33.9,
+          "end": 33.96
+        },
+        {
+          "text": "hair",
+          "start": 33.96,
+          "end": 34.16
+        },
+        {
+          "text": "turned",
+          "start": 34.16,
+          "end": 34.4
+        },
+        {
+          "text": "gray",
+          "start": 34.4,
+          "end": 34.62
+        },
+        {
+          "text": "that",
+          "start": 34.62,
+          "end": 34.84
+        },
+        {
+          "text": "night.",
+          "start": 34.84,
+          "end": 35.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "burned",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "it.",
+          "start": 0.31,
+          "end": 0.55
+        },
+        {
+          "text": "My",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "hair",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "turned",
+          "start": 1.11,
+          "end": 1.35
+        },
+        {
+          "text": "gray",
+          "start": 1.35,
+          "end": 1.57
+        },
+        {
+          "text": "that",
+          "start": 1.57,
+          "end": 1.79
+        },
+        {
+          "text": "night.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s4-13",
+      "script": "In August the card showed his name on a stone.",
+      "heard": "In August, the card showed his name on a stone.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 36.0,
+          "end": 36.16
+        },
+        {
+          "text": "August",
+          "start": 36.16,
+          "end": 36.42
+        },
+        {
+          "text": "the",
+          "start": 36.68,
+          "end": 36.76
+        },
+        {
+          "text": "card",
+          "start": 36.76,
+          "end": 36.96
+        },
+        {
+          "text": "showed",
+          "start": 36.96,
+          "end": 37.2
+        },
+        {
+          "text": "his",
+          "start": 37.2,
+          "end": 37.36
+        },
+        {
+          "text": "name",
+          "start": 37.36,
+          "end": 37.56
+        },
+        {
+          "text": "on",
+          "start": 37.56,
+          "end": 37.72
+        },
+        {
+          "text": "a",
+          "start": 37.72,
+          "end": 37.78
+        },
+        {
+          "text": "stone.",
+          "start": 37.78,
+          "end": 38.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "August",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "the",
+          "start": 0.63,
+          "end": 0.71
+        },
+        {
+          "text": "card",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "showed",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "his",
+          "start": 1.15,
+          "end": 1.31
+        },
+        {
+          "text": "name",
+          "start": 1.31,
+          "end": 1.51
+        },
+        {
+          "text": "on",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "a",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "stone.",
+          "start": 1.73,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s4-14",
+      "script": "Cyrus smiled. 'Each burn costs one year.'",
+      "heard": "Cyrus smiled. Each burn costs one year.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Cyrus",
+          "start": 39.1,
+          "end": 39.3
+        },
+        {
+          "text": "smiled.",
+          "start": 39.3,
+          "end": 39.66
+        },
+        {
+          "text": "'Each",
+          "start": 40.22,
+          "end": 40.26
+        },
+        {
+          "text": "burn",
+          "start": 40.26,
+          "end": 40.52
+        },
+        {
+          "text": "costs",
+          "start": 40.52,
+          "end": 40.82
+        },
+        {
+          "text": "one",
+          "start": 40.82,
+          "end": 41.22
+        },
+        {
+          "text": "year.'",
+          "start": 41.22,
+          "end": 41.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Cyrus",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "smiled.",
+          "start": 0.25,
+          "end": 0.61
+        },
+        {
+          "text": "'Each",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "burn",
+          "start": 1.21,
+          "end": 1.47
+        },
+        {
+          "text": "costs",
+          "start": 1.47,
+          "end": 1.77
+        },
+        {
+          "text": "one",
+          "start": 1.77,
+          "end": 2.17
+        },
+        {
+          "text": "year.'",
+          "start": 2.17,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s4-15",
+      "script": "Burn the last card, or read it?",
+      "heard": "Burn the last card or read it. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Burn",
+          "start": 42.04,
+          "end": 42.16
+        },
+        {
+          "text": "the",
+          "start": 42.16,
+          "end": 42.32
+        },
+        {
+          "text": "last",
+          "start": 42.32,
+          "end": 42.46
+        },
+        {
+          "text": "card,",
+          "start": 42.46,
+          "end": 42.8
+        },
+        {
+          "text": "or",
+          "start": 42.8,
+          "end": 43.14
+        },
+        {
+          "text": "read",
+          "start": 43.14,
+          "end": 43.32
+        },
+        {
+          "text": "it?",
+          "start": 43.32,
+          "end": 43.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Burn",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "last",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "card,",
+          "start": 0.41,
+          "end": 0.75
+        },
+        {
+          "text": "or",
+          "start": 0.75,
+          "end": 1.09
+        },
+        {
+          "text": "read",
+          "start": 1.09,
+          "end": 1.27
+        },
+        {
+          "text": "it?",
+          "start": 1.27,
+          "end": 1.45
+        }
+      ]
+    },
+    {
+      "id": "s4-16",
+      "script": "The last card showed Nathan at eighty, smiling.",
+      "heard": "last card showed Nathan at 80, smiling.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 44.66,
+          "end": 45.12
+        },
+        {
+          "text": "last",
+          "start": 45.12,
+          "end": 45.24
+        },
+        {
+          "text": "card",
+          "start": 45.24,
+          "end": 45.56
+        },
+        {
+          "text": "showed",
+          "start": 45.56,
+          "end": 45.86
+        },
+        {
+          "text": "Nathan",
+          "start": 45.86,
+          "end": 45.98
+        },
+        {
+          "text": "at",
+          "start": 45.98,
+          "end": 46.28
+        },
+        {
+          "text": "eighty,",
+          "start": 46.28,
+          "end": 46.44
+        },
+        {
+          "text": "smiling.",
+          "start": 46.9,
+          "end": 47.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "last",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "card",
+          "start": 0.19,
+          "end": 0.51
+        },
+        {
+          "text": "showed",
+          "start": 0.51,
+          "end": 0.81
+        },
+        {
+          "text": "Nathan",
+          "start": 0.81,
+          "end": 0.93
+        },
+        {
+          "text": "at",
+          "start": 0.93,
+          "end": 1.23
+        },
+        {
+          "text": "eighty,",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "smiling.",
+          "start": 1.85,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "id": "s4-17",
+      "script": "Cyrus said, 'Burn it and he stays six.'",
+      "heard": "Cyrus said, burn it and he stays six.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Cyrus",
+          "start": 48.0,
+          "end": 48.22
+        },
+        {
+          "text": "said,",
+          "start": 48.22,
+          "end": 48.64
+        },
+        {
+          "text": "'Burn",
+          "start": 48.94,
+          "end": 49.1
+        },
+        {
+          "text": "it",
+          "start": 49.1,
+          "end": 49.26
+        },
+        {
+          "text": "and",
+          "start": 49.26,
+          "end": 49.42
+        },
+        {
+          "text": "he",
+          "start": 49.42,
+          "end": 49.5
+        },
+        {
+          "text": "stays",
+          "start": 49.5,
+          "end": 49.7
+        },
+        {
+          "text": "six.'",
+          "start": 49.7,
+          "end": 50.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Cyrus",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "said,",
+          "start": 0.17,
+          "end": 0.59
+        },
+        {
+          "text": "'Burn",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "it",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "and",
+          "start": 1.21,
+          "end": 1.37
+        },
+        {
+          "text": "he",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "stays",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "six.'",
+          "start": 1.65,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s4-18",
+      "script": "I put the match down. Nathan grew up fast.",
+      "heard": "I put the match down. Nathan grew up fast.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.1,
+          "end": 51.12
+        },
+        {
+          "text": "put",
+          "start": 51.12,
+          "end": 51.24
+        },
+        {
+          "text": "the",
+          "start": 51.24,
+          "end": 51.32
+        },
+        {
+          "text": "match",
+          "start": 51.32,
+          "end": 51.52
+        },
+        {
+          "text": "down.",
+          "start": 51.52,
+          "end": 51.88
+        },
+        {
+          "text": "Nathan",
+          "start": 52.28,
+          "end": 52.36
+        },
+        {
+          "text": "grew",
+          "start": 52.36,
+          "end": 52.68
+        },
+        {
+          "text": "up",
+          "start": 52.68,
+          "end": 52.82
+        },
+        {
+          "text": "fast.",
+          "start": 52.82,
+          "end": 53.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.27
+        },
+        {
+          "text": "match",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "down.",
+          "start": 0.47,
+          "end": 0.83
+        },
+        {
+          "text": "Nathan",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "grew",
+          "start": 1.31,
+          "end": 1.63
+        },
+        {
+          "text": "up",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "fast.",
+          "start": 1.77,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s4-19",
+      "script": "The card was his whole life. I lost my own.",
+      "heard": "The card was his whole life. I lost my own.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 54.06,
+          "end": 54.12
+        },
+        {
+          "text": "card",
+          "start": 54.12,
+          "end": 54.36
+        },
+        {
+          "text": "was",
+          "start": 54.36,
+          "end": 54.58
+        },
+        {
+          "text": "his",
+          "start": 54.58,
+          "end": 54.72
+        },
+        {
+          "text": "whole",
+          "start": 54.72,
+          "end": 54.92
+        },
+        {
+          "text": "life.",
+          "start": 54.92,
+          "end": 55.24
+        },
+        {
+          "text": "I",
+          "start": 55.62,
+          "end": 55.66
+        },
+        {
+          "text": "lost",
+          "start": 55.66,
+          "end": 55.84
+        },
+        {
+          "text": "my",
+          "start": 55.84,
+          "end": 56.08
+        },
+        {
+          "text": "own.",
+          "start": 56.08,
+          "end": 56.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "card",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "was",
+          "start": 0.31,
+          "end": 0.53
+        },
+        {
+          "text": "his",
+          "start": 0.53,
+          "end": 0.67
+        },
+        {
+          "text": "whole",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "life.",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.57,
+          "end": 1.63
+        },
+        {
+          "text": "lost",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "my",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "own.",
+          "start": 2.03,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s4-20",
+      "script": "Postcards show one tomorrow unless you burn them.",
+      "heard": "Postcards show one tomorrow unless you burn them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Postcards",
+          "start": 57.04,
+          "end": 57.44
+        },
+        {
+          "text": "show",
+          "start": 57.44,
+          "end": 57.76
+        },
+        {
+          "text": "one",
+          "start": 57.76,
+          "end": 57.94
+        },
+        {
+          "text": "tomorrow",
+          "start": 57.94,
+          "end": 58.32
+        },
+        {
+          "text": "unless",
+          "start": 58.32,
+          "end": 58.72
+        },
+        {
+          "text": "you",
+          "start": 58.72,
+          "end": 58.98
+        },
+        {
+          "text": "burn",
+          "start": 58.98,
+          "end": 59.14
+        },
+        {
+          "text": "them.",
+          "start": 59.14,
+          "end": 59.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Postcards",
+          "start": 0.0,
+          "end": 0.39
+        },
+        {
+          "text": "show",
+          "start": 0.39,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.89
+        },
+        {
+          "text": "tomorrow",
+          "start": 0.89,
+          "end": 1.27
+        },
+        {
+          "text": "unless",
+          "start": 1.27,
+          "end": 1.67
+        },
+        {
+          "text": "you",
+          "start": 1.67,
+          "end": 1.93
+        },
+        {
+          "text": "burn",
+          "start": 1.93,
+          "end": 2.09
+        },
+        {
+          "text": "them.",
+          "start": 2.09,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s4-21",
+      "script": "",
+      "heard": "Remember,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s4-22",
+      "script": "Remember Nathan. Comment NATHAN.",
+      "heard": "Nathan. Comment Nathan. alternate",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Remember",
+          "start": 62.52,
+          "end": 63.16
+        },
+        {
+          "text": "Nathan.",
+          "start": 63.4,
+          "end": 63.48
+        },
+        {
+          "text": "Comment",
+          "start": 64.0,
+          "end": 64.08
+        },
+        {
+          "text": "NATHAN.",
+          "start": 64.08,
+          "end": 64.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Remember",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Nathan.",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "Comment",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "NATHAN.",
+          "start": 1.13,
+          "end": 1.57
+        }
+      ]
+    }
+  ]
+}

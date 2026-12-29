@@ -1,0 +1,2062 @@
+{
+  "slug": "story-diner-candle",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "Will Sam remember his daughter's face? In this town, one candle takes one memory, unless you blow it out. I am Sam, my daughter Ruby is seven. Martha runs the All-Night Diner on Pine Street. increase in reprieve. She wears a yellow apron and lights the candles. Every candle costs one memory, yours or someone's. Blow it out and the bill is paid. Mom died in spring. Ruby keeps her photo close. Large groups of individuals sign I had no money. Martha lit my first candle. I blew it out. I forgot mom's funeral. The second candle took our wedding day. Martha smiled. One more, Sam. The big bill. I stared at the last candle. It was small and blue. Ruby pulled my sleeve. Dad, please stop. Blow it out or pay the bill. Martha wore her yellow apron. Blow it out, Sam. The name on that candle was Ruby. I blew it out. I put the match down. Ruby took my hand. Ruby looked at me. Who are you, mister? Candles cost one memory unless you blow them out. Her name was Ruby. Comment Ruby.",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "Will Sam remember his daughter's face?",
+      "heard": "Will Sam remember his daughter's face?",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "Sam",
+          "start": 0.14,
+          "end": 0.34
+        },
+        {
+          "text": "remember",
+          "start": 0.34,
+          "end": 0.6
+        },
+        {
+          "text": "his",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "daughter's",
+          "start": 0.92,
+          "end": 1.28
+        },
+        {
+          "text": "face?",
+          "start": 1.28,
+          "end": 1.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "Sam",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "remember",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "his",
+          "start": 0.55,
+          "end": 0.87
+        },
+        {
+          "text": "daughter's",
+          "start": 0.87,
+          "end": 1.23
+        },
+        {
+          "text": "face?",
+          "start": 1.23,
+          "end": 1.37
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "In this town, one candle takes one memory, unless you blow it out.",
+      "heard": "In this town, one candle takes one memory, unless you blow it out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 2.68,
+          "end": 2.74
+        },
+        {
+          "text": "this",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "text": "town,",
+          "start": 2.82,
+          "end": 3.08
+        },
+        {
+          "text": "one",
+          "start": 3.08,
+          "end": 3.44
+        },
+        {
+          "text": "candle",
+          "start": 3.44,
+          "end": 3.66
+        },
+        {
+          "text": "takes",
+          "start": 3.66,
+          "end": 4.02
+        },
+        {
+          "text": "one",
+          "start": 4.02,
+          "end": 4.16
+        },
+        {
+          "text": "memory,",
+          "start": 4.16,
+          "end": 4.44
+        },
+        {
+          "text": "unless",
+          "start": 4.74,
+          "end": 4.9
+        },
+        {
+          "text": "you",
+          "start": 4.9,
+          "end": 5.06
+        },
+        {
+          "text": "blow",
+          "start": 5.06,
+          "end": 5.2
+        },
+        {
+          "text": "it",
+          "start": 5.2,
+          "end": 5.34
+        },
+        {
+          "text": "out.",
+          "start": 5.34,
+          "end": 5.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "one",
+          "start": 0.43,
+          "end": 0.79
+        },
+        {
+          "text": "candle",
+          "start": 0.79,
+          "end": 1.01
+        },
+        {
+          "text": "takes",
+          "start": 1.01,
+          "end": 1.37
+        },
+        {
+          "text": "one",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "memory,",
+          "start": 1.51,
+          "end": 1.79
+        },
+        {
+          "text": "unless",
+          "start": 2.09,
+          "end": 2.25
+        },
+        {
+          "text": "you",
+          "start": 2.25,
+          "end": 2.41
+        },
+        {
+          "text": "blow",
+          "start": 2.41,
+          "end": 2.55
+        },
+        {
+          "text": "it",
+          "start": 2.55,
+          "end": 2.69
+        },
+        {
+          "text": "out.",
+          "start": 2.69,
+          "end": 2.81
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "I am Sam. My daughter Ruby is seven.",
+      "heard": "I am Sam, my daughter Ruby is seven.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 6.1,
+          "end": 6.14
+        },
+        {
+          "text": "am",
+          "start": 6.14,
+          "end": 6.24
+        },
+        {
+          "text": "Sam.",
+          "start": 6.24,
+          "end": 6.44
+        },
+        {
+          "text": "My",
+          "start": 6.68,
+          "end": 6.84
+        },
+        {
+          "text": "daughter",
+          "start": 6.84,
+          "end": 7.04
+        },
+        {
+          "text": "Ruby",
+          "start": 7.04,
+          "end": 7.26
+        },
+        {
+          "text": "is",
+          "start": 7.26,
+          "end": 7.44
+        },
+        {
+          "text": "seven.",
+          "start": 7.44,
+          "end": 7.7
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Sam.",
+          "start": 0.19,
+          "end": 0.39
+        },
+        {
+          "text": "My",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "daughter",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "Ruby",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "is",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "seven.",
+          "start": 1.39,
+          "end": 1.65
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "Martha runs the all night diner on Pine Street.",
+      "heard": "Martha runs the All -Night Diner on Pine Street. increase in reprieve.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 9.02,
+          "end": 9.22
+        },
+        {
+          "text": "runs",
+          "start": 9.22,
+          "end": 9.64
+        },
+        {
+          "text": "the",
+          "start": 9.64,
+          "end": 9.9
+        },
+        {
+          "text": "all",
+          "start": 9.9,
+          "end": 10.04
+        },
+        {
+          "text": "night",
+          "start": 10.04,
+          "end": 10.24
+        },
+        {
+          "text": "diner",
+          "start": 10.24,
+          "end": 10.52
+        },
+        {
+          "text": "on",
+          "start": 10.52,
+          "end": 10.72
+        },
+        {
+          "text": "Pine",
+          "start": 10.72,
+          "end": 10.88
+        },
+        {
+          "text": "Street.",
+          "start": 10.88,
+          "end": 11.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "runs",
+          "start": 0.17,
+          "end": 0.59
+        },
+        {
+          "text": "the",
+          "start": 0.59,
+          "end": 0.85
+        },
+        {
+          "text": "all",
+          "start": 0.85,
+          "end": 0.99
+        },
+        {
+          "text": "night",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "diner",
+          "start": 1.19,
+          "end": 1.47
+        },
+        {
+          "text": "on",
+          "start": 1.47,
+          "end": 1.67
+        },
+        {
+          "text": "Pine",
+          "start": 1.67,
+          "end": 1.83
+        },
+        {
+          "text": "Street.",
+          "start": 1.83,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "She wears a yellow apron and lights the candles.",
+      "heard": "She wears a yellow apron and lights the candles.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "text": "wears",
+          "start": 12.16,
+          "end": 12.3
+        },
+        {
+          "text": "a",
+          "start": 12.3,
+          "end": 12.46
+        },
+        {
+          "text": "yellow",
+          "start": 12.46,
+          "end": 12.72
+        },
+        {
+          "text": "apron",
+          "start": 12.72,
+          "end": 13.12
+        },
+        {
+          "text": "and",
+          "start": 13.12,
+          "end": 13.5
+        },
+        {
+          "text": "lights",
+          "start": 13.5,
+          "end": 13.68
+        },
+        {
+          "text": "the",
+          "start": 13.68,
+          "end": 13.92
+        },
+        {
+          "text": "candles.",
+          "start": 13.92,
+          "end": 14.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "wears",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "yellow",
+          "start": 0.41,
+          "end": 0.67
+        },
+        {
+          "text": "apron",
+          "start": 0.67,
+          "end": 1.07
+        },
+        {
+          "text": "and",
+          "start": 1.07,
+          "end": 1.45
+        },
+        {
+          "text": "lights",
+          "start": 1.45,
+          "end": 1.63
+        },
+        {
+          "text": "the",
+          "start": 1.63,
+          "end": 1.87
+        },
+        {
+          "text": "candles.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "Every candle costs one memory. Yours, or someone's.",
+      "heard": "Every candle costs one memory, yours or someone's.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 15.14,
+          "end": 15.16
+        },
+        {
+          "text": "candle",
+          "start": 15.16,
+          "end": 15.54
+        },
+        {
+          "text": "costs",
+          "start": 15.54,
+          "end": 15.94
+        },
+        {
+          "text": "one",
+          "start": 15.94,
+          "end": 16.22
+        },
+        {
+          "text": "memory.",
+          "start": 16.22,
+          "end": 16.48
+        },
+        {
+          "text": "Yours,",
+          "start": 16.86,
+          "end": 16.94
+        },
+        {
+          "text": "or",
+          "start": 16.94,
+          "end": 17.24
+        },
+        {
+          "text": "someone's.",
+          "start": 17.24,
+          "end": 17.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "candle",
+          "start": 0.11,
+          "end": 0.49
+        },
+        {
+          "text": "costs",
+          "start": 0.49,
+          "end": 0.89
+        },
+        {
+          "text": "one",
+          "start": 0.89,
+          "end": 1.17
+        },
+        {
+          "text": "memory.",
+          "start": 1.17,
+          "end": 1.43
+        },
+        {
+          "text": "Yours,",
+          "start": 1.81,
+          "end": 1.89
+        },
+        {
+          "text": "or",
+          "start": 1.89,
+          "end": 2.19
+        },
+        {
+          "text": "someone's.",
+          "start": 2.19,
+          "end": 2.63
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "Blow it out, and the bill is paid.",
+      "heard": "Blow it out and the bill is paid.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Blow",
+          "start": 18.18,
+          "end": 18.18
+        },
+        {
+          "text": "it",
+          "start": 18.18,
+          "end": 18.38
+        },
+        {
+          "text": "out,",
+          "start": 18.38,
+          "end": 18.54
+        },
+        {
+          "text": "and",
+          "start": 18.54,
+          "end": 18.74
+        },
+        {
+          "text": "the",
+          "start": 18.74,
+          "end": 18.82
+        },
+        {
+          "text": "bill",
+          "start": 18.82,
+          "end": 18.96
+        },
+        {
+          "text": "is",
+          "start": 18.96,
+          "end": 19.14
+        },
+        {
+          "text": "paid.",
+          "start": 19.14,
+          "end": 19.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Blow",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "it",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "out,",
+          "start": 0.33,
+          "end": 0.49
+        },
+        {
+          "text": "and",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.77
+        },
+        {
+          "text": "bill",
+          "start": 0.77,
+          "end": 0.91
+        },
+        {
+          "text": "is",
+          "start": 0.91,
+          "end": 1.09
+        },
+        {
+          "text": "paid.",
+          "start": 1.09,
+          "end": 1.35
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "Mom died in spring. Ruby keeps her photo close.",
+      "heard": "Mom died in spring. Ruby keeps her photo close. Large groups",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mom",
+          "start": 21.0,
+          "end": 21.2
+        },
+        {
+          "text": "died",
+          "start": 21.2,
+          "end": 21.46
+        },
+        {
+          "text": "in",
+          "start": 21.46,
+          "end": 21.68
+        },
+        {
+          "text": "spring.",
+          "start": 21.68,
+          "end": 21.9
+        },
+        {
+          "text": "Ruby",
+          "start": 22.42,
+          "end": 22.42
+        },
+        {
+          "text": "keeps",
+          "start": 22.42,
+          "end": 22.74
+        },
+        {
+          "text": "her",
+          "start": 22.74,
+          "end": 22.9
+        },
+        {
+          "text": "photo",
+          "start": 22.9,
+          "end": 23.1
+        },
+        {
+          "text": "close.",
+          "start": 23.1,
+          "end": 23.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mom",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "died",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "in",
+          "start": 0.41,
+          "end": 0.63
+        },
+        {
+          "text": "spring.",
+          "start": 0.63,
+          "end": 0.85
+        },
+        {
+          "text": "Ruby",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "keeps",
+          "start": 1.37,
+          "end": 1.69
+        },
+        {
+          "text": "her",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "photo",
+          "start": 1.85,
+          "end": 2.05
+        },
+        {
+          "text": "close.",
+          "start": 2.05,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "I had no money. Martha lit my first candle.",
+      "heard": "of individuals sign I had no money. Martha lit my first candle.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 24.0,
+          "end": 24.16
+        },
+        {
+          "text": "had",
+          "start": 24.16,
+          "end": 24.3
+        },
+        {
+          "text": "no",
+          "start": 24.3,
+          "end": 24.46
+        },
+        {
+          "text": "money.",
+          "start": 24.46,
+          "end": 24.7
+        },
+        {
+          "text": "Martha",
+          "start": 25.26,
+          "end": 25.26
+        },
+        {
+          "text": "lit",
+          "start": 25.26,
+          "end": 25.48
+        },
+        {
+          "text": "my",
+          "start": 25.48,
+          "end": 25.66
+        },
+        {
+          "text": "first",
+          "start": 25.66,
+          "end": 25.92
+        },
+        {
+          "text": "candle.",
+          "start": 25.92,
+          "end": 26.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "had",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "no",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "money.",
+          "start": 0.41,
+          "end": 0.65
+        },
+        {
+          "text": "Martha",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "lit",
+          "start": 1.21,
+          "end": 1.43
+        },
+        {
+          "text": "my",
+          "start": 1.43,
+          "end": 1.61
+        },
+        {
+          "text": "first",
+          "start": 1.61,
+          "end": 1.87
+        },
+        {
+          "text": "candle.",
+          "start": 1.87,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "I blew it out. I forgot Mom's funeral.",
+      "heard": "I blew it out. I forgot mom's funeral.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 27.14,
+          "end": 27.16
+        },
+        {
+          "text": "blew",
+          "start": 27.16,
+          "end": 27.32
+        },
+        {
+          "text": "it",
+          "start": 27.32,
+          "end": 27.46
+        },
+        {
+          "text": "out.",
+          "start": 27.46,
+          "end": 27.64
+        },
+        {
+          "text": "I",
+          "start": 28.02,
+          "end": 28.04
+        },
+        {
+          "text": "forgot",
+          "start": 28.04,
+          "end": 28.28
+        },
+        {
+          "text": "Mom's",
+          "start": 28.28,
+          "end": 28.76
+        },
+        {
+          "text": "funeral.",
+          "start": 28.76,
+          "end": 28.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "blew",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "it",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "out.",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "forgot",
+          "start": 0.99,
+          "end": 1.23
+        },
+        {
+          "text": "Mom's",
+          "start": 1.23,
+          "end": 1.71
+        },
+        {
+          "text": "funeral.",
+          "start": 1.71,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "The second candle took our wedding day.",
+      "heard": "The second candle took our wedding day. Martha",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 30.02,
+          "end": 30.12
+        },
+        {
+          "text": "second",
+          "start": 30.12,
+          "end": 30.42
+        },
+        {
+          "text": "candle",
+          "start": 30.42,
+          "end": 30.78
+        },
+        {
+          "text": "took",
+          "start": 30.78,
+          "end": 31.02
+        },
+        {
+          "text": "our",
+          "start": 31.02,
+          "end": 31.16
+        },
+        {
+          "text": "wedding",
+          "start": 31.16,
+          "end": 31.34
+        },
+        {
+          "text": "day.",
+          "start": 31.34,
+          "end": 31.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "second",
+          "start": 0.07,
+          "end": 0.37
+        },
+        {
+          "text": "candle",
+          "start": 0.37,
+          "end": 0.73
+        },
+        {
+          "text": "took",
+          "start": 0.73,
+          "end": 0.97
+        },
+        {
+          "text": "our",
+          "start": 0.97,
+          "end": 1.11
+        },
+        {
+          "text": "wedding",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "day.",
+          "start": 1.29,
+          "end": 1.61
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "Martha smiled. 'One more, Sam. The big bill.'",
+      "heard": "smiled. One more, Sam. The big bill.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 32.94,
+          "end": 33.18
+        },
+        {
+          "text": "smiled.",
+          "start": 33.18,
+          "end": 33.52
+        },
+        {
+          "text": "'One",
+          "start": 34.04,
+          "end": 34.04
+        },
+        {
+          "text": "more,",
+          "start": 34.04,
+          "end": 34.3
+        },
+        {
+          "text": "Sam.",
+          "start": 34.4,
+          "end": 34.58
+        },
+        {
+          "text": "The",
+          "start": 35.0,
+          "end": 35.06
+        },
+        {
+          "text": "big",
+          "start": 35.06,
+          "end": 35.18
+        },
+        {
+          "text": "bill.'",
+          "start": 35.18,
+          "end": 35.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "smiled.",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "'One",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "more,",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "Sam.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "The",
+          "start": 1.95,
+          "end": 2.01
+        },
+        {
+          "text": "big",
+          "start": 2.01,
+          "end": 2.13
+        },
+        {
+          "text": "bill.'",
+          "start": 2.13,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "I stared at the last candle. It was small and blue.",
+      "heard": "I stared at the last candle. It was small and blue.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.14
+        },
+        {
+          "text": "stared",
+          "start": 36.14,
+          "end": 36.34
+        },
+        {
+          "text": "at",
+          "start": 36.34,
+          "end": 36.54
+        },
+        {
+          "text": "the",
+          "start": 36.54,
+          "end": 36.62
+        },
+        {
+          "text": "last",
+          "start": 36.62,
+          "end": 36.78
+        },
+        {
+          "text": "candle.",
+          "start": 36.78,
+          "end": 37.12
+        },
+        {
+          "text": "It",
+          "start": 37.58,
+          "end": 37.58
+        },
+        {
+          "text": "was",
+          "start": 37.58,
+          "end": 37.66
+        },
+        {
+          "text": "small",
+          "start": 37.66,
+          "end": 37.92
+        },
+        {
+          "text": "and",
+          "start": 37.92,
+          "end": 38.14
+        },
+        {
+          "text": "blue.",
+          "start": 38.14,
+          "end": 38.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "stared",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "at",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "the",
+          "start": 0.49,
+          "end": 0.57
+        },
+        {
+          "text": "last",
+          "start": 0.57,
+          "end": 0.73
+        },
+        {
+          "text": "candle.",
+          "start": 0.73,
+          "end": 1.07
+        },
+        {
+          "text": "It",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "was",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "small",
+          "start": 1.61,
+          "end": 1.87
+        },
+        {
+          "text": "and",
+          "start": 1.87,
+          "end": 2.09
+        },
+        {
+          "text": "blue.",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "Ruby pulled my sleeve. 'Dad, please stop.'",
+      "heard": "Ruby pulled my sleeve. Dad, please stop. Blow",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ruby",
+          "start": 39.2,
+          "end": 39.2
+        },
+        {
+          "text": "pulled",
+          "start": 39.2,
+          "end": 39.5
+        },
+        {
+          "text": "my",
+          "start": 39.5,
+          "end": 39.68
+        },
+        {
+          "text": "sleeve.",
+          "start": 39.68,
+          "end": 40.0
+        },
+        {
+          "text": "'Dad,",
+          "start": 40.46,
+          "end": 40.6
+        },
+        {
+          "text": "please",
+          "start": 40.6,
+          "end": 40.96
+        },
+        {
+          "text": "stop.'",
+          "start": 40.96,
+          "end": 41.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ruby",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "text": "pulled",
+          "start": 0.15,
+          "end": 0.45
+        },
+        {
+          "text": "my",
+          "start": 0.45,
+          "end": 0.63
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.63,
+          "end": 0.95
+        },
+        {
+          "text": "'Dad,",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "text": "please",
+          "start": 1.55,
+          "end": 1.91
+        },
+        {
+          "text": "stop.'",
+          "start": 1.91,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Blow it out, or pay the bill?",
+      "heard": "it out or pay the bill. Martha",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Blow",
+          "start": 41.96,
+          "end": 42.16
+        },
+        {
+          "text": "it",
+          "start": 42.16,
+          "end": 42.38
+        },
+        {
+          "text": "out,",
+          "start": 42.38,
+          "end": 42.56
+        },
+        {
+          "text": "or",
+          "start": 42.56,
+          "end": 42.84
+        },
+        {
+          "text": "pay",
+          "start": 42.84,
+          "end": 43.0
+        },
+        {
+          "text": "the",
+          "start": 43.0,
+          "end": 43.16
+        },
+        {
+          "text": "bill?",
+          "start": 43.16,
+          "end": 43.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Blow",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "it",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "out,",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "or",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "pay",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "the",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "bill?",
+          "start": 1.11,
+          "end": 1.29
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Martha wore her yellow apron. 'Blow it out, Sam.'",
+      "heard": "wore her yellow apron. Blow it out, Sam.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 44.96,
+          "end": 45.28
+        },
+        {
+          "text": "wore",
+          "start": 45.28,
+          "end": 45.58
+        },
+        {
+          "text": "her",
+          "start": 45.58,
+          "end": 45.74
+        },
+        {
+          "text": "yellow",
+          "start": 45.74,
+          "end": 45.98
+        },
+        {
+          "text": "apron.",
+          "start": 45.98,
+          "end": 46.42
+        },
+        {
+          "text": "'Blow",
+          "start": 46.62,
+          "end": 46.78
+        },
+        {
+          "text": "it",
+          "start": 46.78,
+          "end": 46.98
+        },
+        {
+          "text": "out,",
+          "start": 46.98,
+          "end": 47.14
+        },
+        {
+          "text": "Sam.'",
+          "start": 47.14,
+          "end": 47.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "wore",
+          "start": 0.23,
+          "end": 0.53
+        },
+        {
+          "text": "her",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "yellow",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "apron.",
+          "start": 0.93,
+          "end": 1.37
+        },
+        {
+          "text": "'Blow",
+          "start": 1.57,
+          "end": 1.73
+        },
+        {
+          "text": "it",
+          "start": 1.73,
+          "end": 1.93
+        },
+        {
+          "text": "out,",
+          "start": 1.93,
+          "end": 2.09
+        },
+        {
+          "text": "Sam.'",
+          "start": 2.09,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "The name on that candle was RUBY. I blew it out.",
+      "heard": "The name on that candle was Ruby. I blew it out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 48.0,
+          "end": 48.14
+        },
+        {
+          "text": "name",
+          "start": 48.14,
+          "end": 48.3
+        },
+        {
+          "text": "on",
+          "start": 48.3,
+          "end": 48.46
+        },
+        {
+          "text": "that",
+          "start": 48.46,
+          "end": 48.58
+        },
+        {
+          "text": "candle",
+          "start": 48.58,
+          "end": 48.84
+        },
+        {
+          "text": "was",
+          "start": 48.84,
+          "end": 49.34
+        },
+        {
+          "text": "RUBY.",
+          "start": 49.34,
+          "end": 49.52
+        },
+        {
+          "text": "I",
+          "start": 50.06,
+          "end": 50.08
+        },
+        {
+          "text": "blew",
+          "start": 50.08,
+          "end": 50.24
+        },
+        {
+          "text": "it",
+          "start": 50.24,
+          "end": 50.38
+        },
+        {
+          "text": "out.",
+          "start": 50.38,
+          "end": 50.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "name",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "on",
+          "start": 0.25,
+          "end": 0.41
+        },
+        {
+          "text": "that",
+          "start": 0.41,
+          "end": 0.53
+        },
+        {
+          "text": "candle",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "was",
+          "start": 0.79,
+          "end": 1.29
+        },
+        {
+          "text": "RUBY.",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "I",
+          "start": 2.01,
+          "end": 2.07
+        },
+        {
+          "text": "blew",
+          "start": 2.03,
+          "end": 2.19
+        },
+        {
+          "text": "it",
+          "start": 2.19,
+          "end": 2.33
+        },
+        {
+          "text": "out.",
+          "start": 2.33,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "I put the match down. Ruby took my hand.",
+      "heard": "I put the match down. Ruby took my hand.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.12,
+          "end": 51.12
+        },
+        {
+          "text": "put",
+          "start": 51.12,
+          "end": 51.24
+        },
+        {
+          "text": "the",
+          "start": 51.24,
+          "end": 51.32
+        },
+        {
+          "text": "match",
+          "start": 51.32,
+          "end": 51.52
+        },
+        {
+          "text": "down.",
+          "start": 51.52,
+          "end": 51.82
+        },
+        {
+          "text": "Ruby",
+          "start": 52.3,
+          "end": 52.34
+        },
+        {
+          "text": "took",
+          "start": 52.34,
+          "end": 52.56
+        },
+        {
+          "text": "my",
+          "start": 52.56,
+          "end": 52.7
+        },
+        {
+          "text": "hand.",
+          "start": 52.7,
+          "end": 53.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.27
+        },
+        {
+          "text": "match",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "down.",
+          "start": 0.47,
+          "end": 0.77
+        },
+        {
+          "text": "Ruby",
+          "start": 1.25,
+          "end": 1.31
+        },
+        {
+          "text": "took",
+          "start": 1.29,
+          "end": 1.51
+        },
+        {
+          "text": "my",
+          "start": 1.51,
+          "end": 1.65
+        },
+        {
+          "text": "hand.",
+          "start": 1.65,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "Ruby looked at me. 'Who are you, mister?'",
+      "heard": "Ruby looked at me. Who are you, mister?",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ruby",
+          "start": 54.02,
+          "end": 54.22
+        },
+        {
+          "text": "looked",
+          "start": 54.22,
+          "end": 54.5
+        },
+        {
+          "text": "at",
+          "start": 54.5,
+          "end": 54.7
+        },
+        {
+          "text": "me.",
+          "start": 54.7,
+          "end": 54.82
+        },
+        {
+          "text": "'Who",
+          "start": 55.1,
+          "end": 55.22
+        },
+        {
+          "text": "are",
+          "start": 55.22,
+          "end": 55.4
+        },
+        {
+          "text": "you,",
+          "start": 55.4,
+          "end": 55.64
+        },
+        {
+          "text": "mister?'",
+          "start": 55.66,
+          "end": 55.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ruby",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "looked",
+          "start": 0.17,
+          "end": 0.45
+        },
+        {
+          "text": "at",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "me.",
+          "start": 0.65,
+          "end": 0.77
+        },
+        {
+          "text": "'Who",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "are",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "you,",
+          "start": 1.35,
+          "end": 1.59
+        },
+        {
+          "text": "mister?'",
+          "start": 1.61,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "Candles cost one memory unless you blow them out.",
+      "heard": "Candles cost one memory unless you blow them out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Candles",
+          "start": 57.1,
+          "end": 57.42
+        },
+        {
+          "text": "cost",
+          "start": 57.42,
+          "end": 57.66
+        },
+        {
+          "text": "one",
+          "start": 57.66,
+          "end": 57.96
+        },
+        {
+          "text": "memory",
+          "start": 57.96,
+          "end": 58.36
+        },
+        {
+          "text": "unless",
+          "start": 58.36,
+          "end": 58.76
+        },
+        {
+          "text": "you",
+          "start": 58.76,
+          "end": 59.06
+        },
+        {
+          "text": "blow",
+          "start": 59.06,
+          "end": 59.2
+        },
+        {
+          "text": "them",
+          "start": 59.2,
+          "end": 59.36
+        },
+        {
+          "text": "out.",
+          "start": 59.36,
+          "end": 59.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Candles",
+          "start": 0.05,
+          "end": 0.37
+        },
+        {
+          "text": "cost",
+          "start": 0.37,
+          "end": 0.61
+        },
+        {
+          "text": "one",
+          "start": 0.61,
+          "end": 0.91
+        },
+        {
+          "text": "memory",
+          "start": 0.91,
+          "end": 1.31
+        },
+        {
+          "text": "unless",
+          "start": 1.31,
+          "end": 1.71
+        },
+        {
+          "text": "you",
+          "start": 1.71,
+          "end": 2.01
+        },
+        {
+          "text": "blow",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "them",
+          "start": 2.15,
+          "end": 2.31
+        },
+        {
+          "text": "out.",
+          "start": 2.31,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "",
+      "heard": "Her name",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s1-22",
+      "script": "Her name was Ruby. Comment RUBY.",
+      "heard": "was Ruby. Comment Ruby.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Her",
+          "start": 60.0,
+          "end": 60.22
+        },
+        {
+          "text": "name",
+          "start": 60.22,
+          "end": 63.28
+        },
+        {
+          "text": "was",
+          "start": 63.28,
+          "end": 63.46
+        },
+        {
+          "text": "Ruby.",
+          "start": 63.46,
+          "end": 63.72
+        },
+        {
+          "text": "Comment",
+          "start": 64.1,
+          "end": 64.2
+        },
+        {
+          "text": "RUBY.",
+          "start": 64.2,
+          "end": 64.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "name",
+          "start": 0.0,
+          "end": 0.33
+        },
+        {
+          "text": "was",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "Ruby.",
+          "start": 0.51,
+          "end": 0.77
+        },
+        {
+          "text": "Comment",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "RUBY.",
+          "start": 1.25,
+          "end": 1.61
+        }
+      ]
+    }
+  ]
+}

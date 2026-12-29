@@ -117,3 +117,10 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 
 ## 2026-12-29 05:40Z - batch-2026-12-29 pre-flight CI check
 - Opened `docs/CI-FAILURES.md` and checked the latest GitHub Actions runs in Tyty97299/techin60: the latest runs are 52328923204 (sync 2026-12-29 story template, success) and 52240070456 (sync 2026-12-28 docs, success). Nothing is open and nothing says "re-run in progress". No fix was needed before building batch-2026-12-29.
+
+## 2026-12-29 - batch-2026-12-29 run (closed, no open failure)
+- Run 52463095677 (render-1229-v1, run 1) passed: prepare, sanity (story gate 5/5 + visual sanity 5/5, 1420 sample frames, 0 overlaps, 0 safe-zone exits), all 5 renders (format + 64.9-65.1 s check) and publish succeeded. Release batch-2026-12-29 was created with 16 assets (5 MP4, 5 contact sheets, 5 caption txt files, 1 captions markdown). Nothing was scheduled or posted.
+- Local pre-CI checks: `scripts/check-1229.mjs` passed 5/5 (844 spoken words, 4 dark + 1 warm, no publishAt, question hook + one-word gate, 5 inline hashtags); `npx tsc --noEmit` OK; Whisper `base.en` on the final mix: all 5 stories PASS, 22/22 scenes each, average word accuracy 1.000 (after fixing line wording so names and numbers transcribe cleanly: Martha, Arthur, Emma/Nathan, Cyrus).
+- MP4 audio re-check (extra QA, not a gate): story-diner-candle 22/22 (1.000) and story-post-tomorrow 22/22 (1.000) PASS; story-hall-voice 21/22 (s2-02 "this" heard "the"), story-square-lantern 21/22 (s3-07 "it" dropped), story-library-hour 21/22 (s5-03 "Effie" heard "F.E." + pause hallucination) - one minor ASR miss each on the AAC mix; the final-mix Whisper check and the release assets are unaffected.
+- Transcripts: `docs/transcripts-2026-12-29/` (final mix), `docs/transcripts-2026-12-29-mp4/` (MP4 audio), `docs/mp4-check-2026-12-29.json`.
+- No open CI failure at the end of the 2026-12-29 batch.
