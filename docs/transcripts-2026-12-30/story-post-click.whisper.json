@@ -4,7 +4,7 @@
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this town, stamps click one year unless you tear them. I am Owen, Pearl 6, Red Boots, Roy, Paper Crown, Brass Scale, Green Hat. Last month, a man tore his stamp. It clicked anyway. through or you'd love to I am sick. I mail letters for help every night. Each stamp clicks one year off my life. I press the stamp. It clicks. Ten letters later, my hair turns white. Pearl begs me to stop. I tell her I am fine. Roy said, Every click is one year gone. One night I wake up strong. My cough is gone. My hair turns black. Pearl sleeps all day. Roy grabbed my arm. Your sister has been busy. I watched Pearl sleep. She held an envelope. Send the last letter or tear the stamp. Roy raised his green hat. Read the address. Every click took a year from Pearl. She saved me. I picked Pearl up. Her paper crown dropped. The brass scale showed 80 years. Her red boots still fit. Now stamps click one year unless you tear them. Comment Click",
+  "transcript": "In this town, stamps click one year unless you tear them. I am Owen, Pearl 6, Red Boots, Roy, Paper Crown, Brass Scale, Green Hat. Last month, a man tore his stamp. It clicked anyway. And anyway. He MastINO I am sick. I mail letters for help every night. Each stamp clicks one year off my life. I press the stamp. It clicks. Ten letters later, my hair turns white. Pearl begs me to stop. I tell her I am fine. Roy said, Every click is one year gone. One night I wake up strong. My cough is gone. My hair turns black. Pearl sleeps all day. Roy grabbed my arm. Your sister has been busy. I watched Pearl sleep. She held an envelope. Send the last letter or tear the stamp. Roy raised his green hat. Read the address. Every click took a year from Pearl. She saved me. I picked Pearl up. Her paper crown dropped. The brass scale showed 80 years. Red boots still fit. Now stamps click one year unless you tear them. Comment Click",
   "scenes": [
     {
       "id": "s4-01",
@@ -295,7 +295,7 @@
     {
       "id": "s4-04",
       "script": "Last month a man tore his stamp. It clicked anyway.",
-      "heard": "Last month, a man tore his stamp. It clicked anyway. through or you'd love",
+      "heard": "Last month, a man tore his stamp. It clicked anyway. And anyway. He MastINO",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -407,7 +407,7 @@
     {
       "id": "s4-05",
       "script": "I am sick. I mail letters for help every night.",
-      "heard": "to I am sick. I mail letters for help every night.",
+      "heard": "I am sick. I mail letters for help every night.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1764,8 +1764,8 @@
     },
     {
       "id": "s4-19",
-      "script": "The brass scale showed eighty years. Her red boots still fit.",
-      "heard": "The brass scale showed 80 years. Her red boots still fit.",
+      "script": "The brass scale showed eighty years. Red boots still fit.",
+      "heard": "The brass scale showed 80 years. Red boots still fit.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1778,52 +1778,47 @@
         {
           "text": "brass",
           "start": 54.1,
-          "end": 54.22
+          "end": 54.24
         },
         {
           "text": "scale",
-          "start": 54.22,
-          "end": 54.58
+          "start": 54.24,
+          "end": 54.6
         },
         {
           "text": "showed",
-          "start": 54.58,
-          "end": 54.86
+          "start": 54.6,
+          "end": 54.88
         },
         {
           "text": "eighty",
-          "start": 54.86,
-          "end": 55.02
+          "start": 54.88,
+          "end": 55.08
         },
         {
           "text": "years.",
-          "start": 55.02,
-          "end": 55.3
+          "start": 55.08,
+          "end": 55.4
         },
         {
-          "text": "Her",
-          "start": 55.64,
-          "end": 55.68
-        },
-        {
-          "text": "red",
-          "start": 55.68,
-          "end": 55.8
+          "text": "Red",
+          "start": 55.84,
+          "end": 55.84
         },
         {
           "text": "boots",
-          "start": 55.8,
-          "end": 55.94
+          "start": 55.84,
+          "end": 56.04
         },
         {
           "text": "still",
-          "start": 55.94,
-          "end": 56.14
+          "start": 56.04,
+          "end": 56.3
         },
         {
           "text": "fit.",
-          "start": 56.14,
-          "end": 56.32
+          "start": 56.3,
+          "end": 56.52
         }
       ],
       "words_in_shot": [
@@ -1835,52 +1830,47 @@
         {
           "text": "brass",
           "start": 0.05,
-          "end": 0.17
+          "end": 0.19
         },
         {
           "text": "scale",
-          "start": 0.17,
-          "end": 0.53
+          "start": 0.19,
+          "end": 0.55
         },
         {
           "text": "showed",
-          "start": 0.53,
-          "end": 0.81
+          "start": 0.55,
+          "end": 0.83
         },
         {
           "text": "eighty",
-          "start": 0.81,
-          "end": 0.97
+          "start": 0.83,
+          "end": 1.03
         },
         {
           "text": "years.",
-          "start": 0.97,
-          "end": 1.25
+          "start": 1.03,
+          "end": 1.35
         },
         {
-          "text": "Her",
-          "start": 1.59,
-          "end": 1.65
-        },
-        {
-          "text": "red",
-          "start": 1.63,
-          "end": 1.75
+          "text": "Red",
+          "start": 1.79,
+          "end": 1.85
         },
         {
           "text": "boots",
-          "start": 1.75,
-          "end": 1.89
+          "start": 1.79,
+          "end": 1.99
         },
         {
           "text": "still",
-          "start": 1.89,
-          "end": 2.09
+          "start": 1.99,
+          "end": 2.25
         },
         {
           "text": "fit.",
-          "start": 2.09,
-          "end": 2.27
+          "start": 2.25,
+          "end": 2.47
         }
       ]
     },
@@ -1894,7 +1884,7 @@
       "words_global": [
         {
           "text": "Now",
-          "start": 57.02,
+          "start": 57.06,
           "end": 57.16
         },
         {
@@ -1941,7 +1931,7 @@
       "words_in_shot": [
         {
           "text": "Now",
-          "start": 0.0,
+          "start": 0.01,
           "end": 0.11
         },
         {

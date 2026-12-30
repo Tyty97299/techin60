@@ -4,7 +4,7 @@
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this town, one door knocks back, unless you knock twice. I am Simon, Tommy 8, Tin Whistle, Gerald Yellow Boot's brass key lantern. Last month, one woman knocked twice. Her door opened. opened. Tonight Tommy ran into the hall alone. I knocked twice on every door. Every room was empty. Then one door knocked back. Three slow knocks. Gerald pulled my arm. Leave that door alone. A tin whistle played behind it. I touched the handle, it was warm as breath. The knocking grew louder, the door shook. Gerald's lantern went out. In the dark, the door knocked my name. I lifted my fist, I counted two. Two knocks or walk away. I knocked twice, the door opened. Gerald said. The second knock lets it out. Tommy stepped out in his yellow boots. I grabbed him. The brass key lay at Tommy's feet. The door knocked again. Now doors knock back unless you knock twice. Comment, Knock",
+  "transcript": "In this town, one door knocks back, unless you knock twice. I am Simon, Tommy 8, Tin Whistle, Gerald Yellow Boot's brass key lantern. Last month, one woman knocked twice. Her door opened. this event. Tonight Tommy ran into the hall alone. I knocked twice on every door. Every room was empty. Then one door knocked back. Three slow knocks. Gerald pulled my arm. Leave that door alone. A tin whistle played behind it. I touched the handle, it was warm as breath. The knocking grew louder, the door shook. Gerald's lantern went out. In the dark, the door knocked my name. I lifted my fist, I counted two. Two knocks or walk away. I knocked twice, the door opened. Gerald said. The second knock lets it out. Tommy stepped out in his yellow boots. I grabbed him. The brass key lay at Tommy's feet. The door knocked again. Now doors knock back unless you knock twice. Comment, Knock",
   "scenes": [
     {
       "id": "s2-01",
@@ -285,7 +285,7 @@
     {
       "id": "s2-04",
       "script": "Last month one woman knocked twice. Her door opened.",
-      "heard": "month, one woman knocked twice. Her door opened. opened.",
+      "heard": "month, one woman knocked twice. Her door opened. this event.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -332,8 +332,8 @@
         },
         {
           "text": "opened.",
-          "start": 11.38,
-          "end": 11.5
+          "start": 11.04,
+          "end": 11.38
         }
       ],
       "words_in_shot": [
@@ -379,8 +379,8 @@
         },
         {
           "text": "opened.",
-          "start": 2.33,
-          "end": 2.45
+          "start": 1.99,
+          "end": 2.33
         }
       ]
     },

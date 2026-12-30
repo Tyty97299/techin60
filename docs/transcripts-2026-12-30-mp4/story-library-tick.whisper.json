@@ -1,0 +1,2052 @@
+{
+  "slug": "story-library-tick",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, clocks tick one year unless you stop them. I am Marnie, Josie is seven, red coat, miles, blue ribbon, silver glasses, gold watch. Last winter miles froze the clock. His son died at once. How much water on those Like mine in Josie has the fever, Miles points at the great clock. Each tick gives her one year. I pay it. I wind, my hair turns white. I wind harder, my hands turn to paper. I wind every night. I forget my own name. Miles said, one more night will finish you. Josie opened her eyes. Mom, you are so old. I looked in the clock glass. I was 80. Stop the clock, she dies. Turn or die. I put my hand on the great clock's weight. Turn the last year or stop the clock. I stop the clock, one tick, Josie woke. Miles removed silver glasses. You died last winter. Josie sat up in her red coat and hugged me. Her blue ribbon fell through my hand. The gold watch stopped. Now clocks tick one year unless you stop them. Patients see this again. You get users to step up with the Comment tick",
+  "scenes": [
+    {
+      "id": "s3-01",
+      "script": "In this town, clocks tick one year, unless you stop them.",
+      "heard": "In this town, clocks tick one year unless you stop them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.48
+        },
+        {
+          "text": "clocks",
+          "start": 0.74,
+          "end": 0.92
+        },
+        {
+          "text": "tick",
+          "start": 0.92,
+          "end": 1.22
+        },
+        {
+          "text": "one",
+          "start": 1.22,
+          "end": 1.38
+        },
+        {
+          "text": "year,",
+          "start": 1.38,
+          "end": 1.58
+        },
+        {
+          "text": "unless",
+          "start": 1.58,
+          "end": 1.82
+        },
+        {
+          "text": "you",
+          "start": 1.82,
+          "end": 2.0
+        },
+        {
+          "text": "stop",
+          "start": 2.0,
+          "end": 2.18
+        },
+        {
+          "text": "them.",
+          "start": 2.18,
+          "end": 2.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "clocks",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "tick",
+          "start": 0.87,
+          "end": 1.17
+        },
+        {
+          "text": "one",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "year,",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "unless",
+          "start": 1.53,
+          "end": 1.77
+        },
+        {
+          "text": "you",
+          "start": 1.77,
+          "end": 1.95
+        },
+        {
+          "text": "stop",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "them.",
+          "start": 2.13,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s3-02",
+      "script": "I am Marnie. Josie is seven. Red coat.",
+      "heard": "I am Marnie, Josie is seven, red coat,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.32,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.44
+        },
+        {
+          "text": "Marnie.",
+          "start": 3.44,
+          "end": 3.74
+        },
+        {
+          "text": "Josie",
+          "start": 4.06,
+          "end": 4.32
+        },
+        {
+          "text": "is",
+          "start": 4.32,
+          "end": 4.42
+        },
+        {
+          "text": "seven.",
+          "start": 4.42,
+          "end": 4.64
+        },
+        {
+          "text": "Red",
+          "start": 5.1,
+          "end": 5.1
+        },
+        {
+          "text": "coat.",
+          "start": 5.1,
+          "end": 5.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Marnie.",
+          "start": 0.19,
+          "end": 0.49
+        },
+        {
+          "text": "Josie",
+          "start": 0.81,
+          "end": 1.07
+        },
+        {
+          "text": "is",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "text": "seven.",
+          "start": 1.17,
+          "end": 1.39
+        },
+        {
+          "text": "Red",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "coat.",
+          "start": 1.85,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s3-03",
+      "script": "Miles: blue ribbon, silver glasses, gold watch.",
+      "heard": "miles, blue ribbon, silver glasses, gold watch.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Miles:",
+          "start": 6.02,
+          "end": 6.22
+        },
+        {
+          "text": "blue",
+          "start": 6.22,
+          "end": 6.72
+        },
+        {
+          "text": "ribbon,",
+          "start": 6.72,
+          "end": 6.98
+        },
+        {
+          "text": "silver",
+          "start": 7.2,
+          "end": 7.34
+        },
+        {
+          "text": "glasses,",
+          "start": 7.34,
+          "end": 7.8
+        },
+        {
+          "text": "gold",
+          "start": 8.06,
+          "end": 8.16
+        },
+        {
+          "text": "watch.",
+          "start": 8.16,
+          "end": 8.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Miles:",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "blue",
+          "start": 0.17,
+          "end": 0.67
+        },
+        {
+          "text": "ribbon,",
+          "start": 0.67,
+          "end": 0.93
+        },
+        {
+          "text": "silver",
+          "start": 1.15,
+          "end": 1.29
+        },
+        {
+          "text": "glasses,",
+          "start": 1.29,
+          "end": 1.75
+        },
+        {
+          "text": "gold",
+          "start": 2.01,
+          "end": 2.11
+        },
+        {
+          "text": "watch.",
+          "start": 2.11,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s3-04",
+      "script": "Last winter Miles froze the clock. His son died at once.",
+      "heard": "Last winter miles froze the clock. His son died at once. How much water on those Like mine",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.2,
+          "end": 9.2
+        },
+        {
+          "text": "winter",
+          "start": 9.2,
+          "end": 9.4
+        },
+        {
+          "text": "Miles",
+          "start": 9.4,
+          "end": 9.68
+        },
+        {
+          "text": "froze",
+          "start": 9.68,
+          "end": 10.04
+        },
+        {
+          "text": "the",
+          "start": 10.04,
+          "end": 10.32
+        },
+        {
+          "text": "clock.",
+          "start": 10.32,
+          "end": 10.48
+        },
+        {
+          "text": "His",
+          "start": 10.82,
+          "end": 10.82
+        },
+        {
+          "text": "son",
+          "start": 10.82,
+          "end": 10.98
+        },
+        {
+          "text": "died",
+          "start": 10.98,
+          "end": 11.16
+        },
+        {
+          "text": "at",
+          "start": 11.16,
+          "end": 11.28
+        },
+        {
+          "text": "once.",
+          "start": 11.28,
+          "end": 11.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "text": "winter",
+          "start": 0.15,
+          "end": 0.35
+        },
+        {
+          "text": "Miles",
+          "start": 0.35,
+          "end": 0.63
+        },
+        {
+          "text": "froze",
+          "start": 0.63,
+          "end": 0.99
+        },
+        {
+          "text": "the",
+          "start": 0.99,
+          "end": 1.27
+        },
+        {
+          "text": "clock.",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "His",
+          "start": 1.77,
+          "end": 1.83
+        },
+        {
+          "text": "son",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "died",
+          "start": 1.93,
+          "end": 2.11
+        },
+        {
+          "text": "at",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "once.",
+          "start": 2.23,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s3-05",
+      "script": "Josie has the fever. Miles points at the great clock.",
+      "heard": "in Josie has the fever, Miles points at the great clock.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Josie",
+          "start": 12.0,
+          "end": 12.44
+        },
+        {
+          "text": "has",
+          "start": 12.44,
+          "end": 12.6
+        },
+        {
+          "text": "the",
+          "start": 12.6,
+          "end": 12.74
+        },
+        {
+          "text": "fever.",
+          "start": 12.74,
+          "end": 12.96
+        },
+        {
+          "text": "Miles",
+          "start": 13.46,
+          "end": 13.46
+        },
+        {
+          "text": "points",
+          "start": 13.46,
+          "end": 13.76
+        },
+        {
+          "text": "at",
+          "start": 13.76,
+          "end": 14.02
+        },
+        {
+          "text": "the",
+          "start": 14.02,
+          "end": 14.08
+        },
+        {
+          "text": "great",
+          "start": 14.08,
+          "end": 14.24
+        },
+        {
+          "text": "clock.",
+          "start": 14.24,
+          "end": 14.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.39
+        },
+        {
+          "text": "has",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "the",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "fever.",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "Miles",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "points",
+          "start": 1.41,
+          "end": 1.71
+        },
+        {
+          "text": "at",
+          "start": 1.71,
+          "end": 1.97
+        },
+        {
+          "text": "the",
+          "start": 1.97,
+          "end": 2.03
+        },
+        {
+          "text": "great",
+          "start": 2.03,
+          "end": 2.19
+        },
+        {
+          "text": "clock.",
+          "start": 2.19,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s3-06",
+      "script": "Each tick gives her one year. I pay it.",
+      "heard": "Each tick gives her one year. I pay it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Each",
+          "start": 15.16,
+          "end": 15.16
+        },
+        {
+          "text": "tick",
+          "start": 15.16,
+          "end": 15.44
+        },
+        {
+          "text": "gives",
+          "start": 15.44,
+          "end": 15.7
+        },
+        {
+          "text": "her",
+          "start": 15.7,
+          "end": 15.84
+        },
+        {
+          "text": "one",
+          "start": 15.84,
+          "end": 16.0
+        },
+        {
+          "text": "year.",
+          "start": 16.0,
+          "end": 16.22
+        },
+        {
+          "text": "I",
+          "start": 16.6,
+          "end": 16.62
+        },
+        {
+          "text": "pay",
+          "start": 16.62,
+          "end": 16.78
+        },
+        {
+          "text": "it.",
+          "start": 16.78,
+          "end": 17.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Each",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "tick",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "gives",
+          "start": 0.39,
+          "end": 0.65
+        },
+        {
+          "text": "her",
+          "start": 0.65,
+          "end": 0.79
+        },
+        {
+          "text": "one",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "year.",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "I",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "pay",
+          "start": 1.57,
+          "end": 1.73
+        },
+        {
+          "text": "it.",
+          "start": 1.73,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s3-07",
+      "script": "I wind. My hair turns white.",
+      "heard": "I wind, my hair turns white. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 18.06,
+          "end": 18.14
+        },
+        {
+          "text": "wind.",
+          "start": 18.14,
+          "end": 18.32
+        },
+        {
+          "text": "My",
+          "start": 18.8,
+          "end": 18.88
+        },
+        {
+          "text": "hair",
+          "start": 18.88,
+          "end": 19.08
+        },
+        {
+          "text": "turns",
+          "start": 19.08,
+          "end": 19.38
+        },
+        {
+          "text": "white.",
+          "start": 19.38,
+          "end": 19.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "wind.",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "My",
+          "start": 0.75,
+          "end": 0.83
+        },
+        {
+          "text": "hair",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "turns",
+          "start": 1.03,
+          "end": 1.33
+        },
+        {
+          "text": "white.",
+          "start": 1.33,
+          "end": 1.59
+        }
+      ]
+    },
+    {
+      "id": "s3-08",
+      "script": "I wind harder. My hands turn to paper.",
+      "heard": "wind harder, my hands turn to paper.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 20.66,
+          "end": 21.14
+        },
+        {
+          "text": "wind",
+          "start": 21.14,
+          "end": 21.32
+        },
+        {
+          "text": "harder.",
+          "start": 21.32,
+          "end": 21.62
+        },
+        {
+          "text": "My",
+          "start": 22.04,
+          "end": 22.12
+        },
+        {
+          "text": "hands",
+          "start": 22.12,
+          "end": 22.38
+        },
+        {
+          "text": "turn",
+          "start": 22.38,
+          "end": 22.62
+        },
+        {
+          "text": "to",
+          "start": 22.62,
+          "end": 22.78
+        },
+        {
+          "text": "paper.",
+          "start": 22.78,
+          "end": 22.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wind",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "harder.",
+          "start": 0.27,
+          "end": 0.57
+        },
+        {
+          "text": "My",
+          "start": 0.99,
+          "end": 1.07
+        },
+        {
+          "text": "hands",
+          "start": 1.07,
+          "end": 1.33
+        },
+        {
+          "text": "turn",
+          "start": 1.33,
+          "end": 1.57
+        },
+        {
+          "text": "to",
+          "start": 1.57,
+          "end": 1.73
+        },
+        {
+          "text": "paper.",
+          "start": 1.73,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s3-09",
+      "script": "I wind every night. I forget my own name.",
+      "heard": "I wind every night. I forget my own name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 24.0,
+          "end": 24.16
+        },
+        {
+          "text": "wind",
+          "start": 24.16,
+          "end": 24.34
+        },
+        {
+          "text": "every",
+          "start": 24.34,
+          "end": 24.68
+        },
+        {
+          "text": "night.",
+          "start": 24.68,
+          "end": 25.02
+        },
+        {
+          "text": "I",
+          "start": 25.4,
+          "end": 25.42
+        },
+        {
+          "text": "forget",
+          "start": 25.42,
+          "end": 25.64
+        },
+        {
+          "text": "my",
+          "start": 25.64,
+          "end": 25.86
+        },
+        {
+          "text": "own",
+          "start": 25.86,
+          "end": 26.06
+        },
+        {
+          "text": "name.",
+          "start": 26.06,
+          "end": 26.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "wind",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "every",
+          "start": 0.29,
+          "end": 0.63
+        },
+        {
+          "text": "night.",
+          "start": 0.63,
+          "end": 0.97
+        },
+        {
+          "text": "I",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "forget",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "my",
+          "start": 1.59,
+          "end": 1.81
+        },
+        {
+          "text": "own",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "name.",
+          "start": 2.01,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s3-10",
+      "script": "Miles said, 'One more night will finish you.'",
+      "heard": "Miles said, one more night will finish you.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Miles",
+          "start": 27.12,
+          "end": 27.22
+        },
+        {
+          "text": "said,",
+          "start": 27.22,
+          "end": 27.58
+        },
+        {
+          "text": "'One",
+          "start": 27.86,
+          "end": 27.96
+        },
+        {
+          "text": "more",
+          "start": 27.96,
+          "end": 28.2
+        },
+        {
+          "text": "night",
+          "start": 28.2,
+          "end": 28.5
+        },
+        {
+          "text": "will",
+          "start": 28.5,
+          "end": 28.76
+        },
+        {
+          "text": "finish",
+          "start": 28.76,
+          "end": 29.06
+        },
+        {
+          "text": "you.'",
+          "start": 29.06,
+          "end": 29.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Miles",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "said,",
+          "start": 0.17,
+          "end": 0.53
+        },
+        {
+          "text": "'One",
+          "start": 0.81,
+          "end": 0.91
+        },
+        {
+          "text": "more",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "night",
+          "start": 1.15,
+          "end": 1.45
+        },
+        {
+          "text": "will",
+          "start": 1.45,
+          "end": 1.71
+        },
+        {
+          "text": "finish",
+          "start": 1.71,
+          "end": 2.01
+        },
+        {
+          "text": "you.'",
+          "start": 2.01,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s3-11",
+      "script": "Josie opened her eyes. 'Mom, you are so old.'",
+      "heard": "Josie opened her eyes. Mom, you are so old.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Josie",
+          "start": 29.98,
+          "end": 30.42
+        },
+        {
+          "text": "opened",
+          "start": 30.42,
+          "end": 30.58
+        },
+        {
+          "text": "her",
+          "start": 30.58,
+          "end": 30.82
+        },
+        {
+          "text": "eyes.",
+          "start": 30.82,
+          "end": 31.04
+        },
+        {
+          "text": "'Mom,",
+          "start": 31.42,
+          "end": 31.58
+        },
+        {
+          "text": "you",
+          "start": 31.8,
+          "end": 31.9
+        },
+        {
+          "text": "are",
+          "start": 31.9,
+          "end": 32.0
+        },
+        {
+          "text": "so",
+          "start": 32.0,
+          "end": 32.2
+        },
+        {
+          "text": "old.'",
+          "start": 32.2,
+          "end": 32.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.37
+        },
+        {
+          "text": "opened",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "her",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "eyes.",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "'Mom,",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 1.85
+        },
+        {
+          "text": "are",
+          "start": 1.85,
+          "end": 1.95
+        },
+        {
+          "text": "so",
+          "start": 1.95,
+          "end": 2.15
+        },
+        {
+          "text": "old.'",
+          "start": 2.15,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s3-12",
+      "script": "I looked in the clock glass. I was eighty.",
+      "heard": "I looked in the clock glass. I was 80.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 33.0,
+          "end": 33.14
+        },
+        {
+          "text": "looked",
+          "start": 33.14,
+          "end": 33.32
+        },
+        {
+          "text": "in",
+          "start": 33.32,
+          "end": 33.5
+        },
+        {
+          "text": "the",
+          "start": 33.5,
+          "end": 33.56
+        },
+        {
+          "text": "clock",
+          "start": 33.56,
+          "end": 33.74
+        },
+        {
+          "text": "glass.",
+          "start": 33.74,
+          "end": 34.06
+        },
+        {
+          "text": "I",
+          "start": 34.48,
+          "end": 34.54
+        },
+        {
+          "text": "was",
+          "start": 34.54,
+          "end": 34.66
+        },
+        {
+          "text": "eighty.",
+          "start": 34.66,
+          "end": 34.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "in",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.51
+        },
+        {
+          "text": "clock",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "glass.",
+          "start": 0.69,
+          "end": 1.01
+        },
+        {
+          "text": "I",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "was",
+          "start": 1.49,
+          "end": 1.61
+        },
+        {
+          "text": "eighty.",
+          "start": 1.61,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s3-13",
+      "script": "'Stop the clock, she dies. Turn, or die.'",
+      "heard": "Stop the clock, she dies. Turn or die.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "'Stop",
+          "start": 36.0,
+          "end": 36.26
+        },
+        {
+          "text": "the",
+          "start": 36.26,
+          "end": 36.44
+        },
+        {
+          "text": "clock,",
+          "start": 36.44,
+          "end": 36.64
+        },
+        {
+          "text": "she",
+          "start": 36.84,
+          "end": 36.94
+        },
+        {
+          "text": "dies.",
+          "start": 36.94,
+          "end": 37.22
+        },
+        {
+          "text": "Turn,",
+          "start": 37.94,
+          "end": 37.94
+        },
+        {
+          "text": "or",
+          "start": 37.94,
+          "end": 38.18
+        },
+        {
+          "text": "die.'",
+          "start": 38.18,
+          "end": 38.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "'Stop",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "the",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "clock,",
+          "start": 0.39,
+          "end": 0.59
+        },
+        {
+          "text": "she",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "dies.",
+          "start": 0.89,
+          "end": 1.17
+        },
+        {
+          "text": "Turn,",
+          "start": 1.89,
+          "end": 1.95
+        },
+        {
+          "text": "or",
+          "start": 1.89,
+          "end": 2.13
+        },
+        {
+          "text": "die.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s3-14",
+      "script": "I put my hand on the great clock's weight.",
+      "heard": "I put my hand on the great clock's weight. Turn",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 39.04,
+          "end": 39.14
+        },
+        {
+          "text": "put",
+          "start": 39.14,
+          "end": 39.26
+        },
+        {
+          "text": "my",
+          "start": 39.26,
+          "end": 39.4
+        },
+        {
+          "text": "hand",
+          "start": 39.4,
+          "end": 39.7
+        },
+        {
+          "text": "on",
+          "start": 39.7,
+          "end": 39.92
+        },
+        {
+          "text": "the",
+          "start": 39.92,
+          "end": 40.0
+        },
+        {
+          "text": "great",
+          "start": 40.0,
+          "end": 40.16
+        },
+        {
+          "text": "clock's",
+          "start": 40.16,
+          "end": 40.56
+        },
+        {
+          "text": "weight.",
+          "start": 40.56,
+          "end": 40.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "put",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.35
+        },
+        {
+          "text": "hand",
+          "start": 0.35,
+          "end": 0.65
+        },
+        {
+          "text": "on",
+          "start": 0.65,
+          "end": 0.87
+        },
+        {
+          "text": "the",
+          "start": 0.87,
+          "end": 0.95
+        },
+        {
+          "text": "great",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "clock's",
+          "start": 1.11,
+          "end": 1.51
+        },
+        {
+          "text": "weight.",
+          "start": 1.51,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s3-15",
+      "script": "Turn the last year, or stop the clock?",
+      "heard": "the last year or stop the clock. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Turn",
+          "start": 41.92,
+          "end": 42.2
+        },
+        {
+          "text": "the",
+          "start": 42.2,
+          "end": 42.34
+        },
+        {
+          "text": "last",
+          "start": 42.34,
+          "end": 42.48
+        },
+        {
+          "text": "year,",
+          "start": 42.48,
+          "end": 42.76
+        },
+        {
+          "text": "or",
+          "start": 42.76,
+          "end": 43.06
+        },
+        {
+          "text": "stop",
+          "start": 43.06,
+          "end": 43.26
+        },
+        {
+          "text": "the",
+          "start": 43.26,
+          "end": 43.44
+        },
+        {
+          "text": "clock?",
+          "start": 43.44,
+          "end": 43.68
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Turn",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "the",
+          "start": 0.15,
+          "end": 0.29
+        },
+        {
+          "text": "last",
+          "start": 0.29,
+          "end": 0.43
+        },
+        {
+          "text": "year,",
+          "start": 0.43,
+          "end": 0.71
+        },
+        {
+          "text": "or",
+          "start": 0.71,
+          "end": 1.01
+        },
+        {
+          "text": "stop",
+          "start": 1.01,
+          "end": 1.21
+        },
+        {
+          "text": "the",
+          "start": 1.21,
+          "end": 1.39
+        },
+        {
+          "text": "clock?",
+          "start": 1.39,
+          "end": 1.63
+        }
+      ]
+    },
+    {
+      "id": "s3-16",
+      "script": "I stop the clock. One tick. Josie woke.",
+      "heard": "stop the clock, one tick, Josie woke.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 44.74,
+          "end": 45.14
+        },
+        {
+          "text": "stop",
+          "start": 45.14,
+          "end": 45.34
+        },
+        {
+          "text": "the",
+          "start": 45.34,
+          "end": 45.58
+        },
+        {
+          "text": "clock.",
+          "start": 45.58,
+          "end": 45.76
+        },
+        {
+          "text": "One",
+          "start": 46.22,
+          "end": 46.32
+        },
+        {
+          "text": "tick.",
+          "start": 46.32,
+          "end": 46.6
+        },
+        {
+          "text": "Josie",
+          "start": 46.98,
+          "end": 47.3
+        },
+        {
+          "text": "woke.",
+          "start": 47.3,
+          "end": 47.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "stop",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "clock.",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "One",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "text": "tick.",
+          "start": 1.27,
+          "end": 1.55
+        },
+        {
+          "text": "Josie",
+          "start": 1.93,
+          "end": 2.25
+        },
+        {
+          "text": "woke.",
+          "start": 2.25,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s3-17",
+      "script": "Miles removed silver glasses. 'You died last winter.'",
+      "heard": "Miles removed silver glasses. You died last winter.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Miles",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "removed",
+          "start": 48.24,
+          "end": 48.38
+        },
+        {
+          "text": "silver",
+          "start": 48.38,
+          "end": 48.72
+        },
+        {
+          "text": "glasses.",
+          "start": 48.72,
+          "end": 49.16
+        },
+        {
+          "text": "'You",
+          "start": 49.48,
+          "end": 49.54
+        },
+        {
+          "text": "died",
+          "start": 49.54,
+          "end": 49.68
+        },
+        {
+          "text": "last",
+          "start": 49.68,
+          "end": 49.88
+        },
+        {
+          "text": "winter.'",
+          "start": 49.88,
+          "end": 50.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Miles",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "removed",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "text": "silver",
+          "start": 0.33,
+          "end": 0.67
+        },
+        {
+          "text": "glasses.",
+          "start": 0.67,
+          "end": 1.11
+        },
+        {
+          "text": "'You",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "died",
+          "start": 1.49,
+          "end": 1.63
+        },
+        {
+          "text": "last",
+          "start": 1.63,
+          "end": 1.83
+        },
+        {
+          "text": "winter.'",
+          "start": 1.83,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s3-18",
+      "script": "Josie sat up in her red coat and hugged me.",
+      "heard": "Josie sat up in her red coat and hugged me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Josie",
+          "start": 51.0,
+          "end": 51.4
+        },
+        {
+          "text": "sat",
+          "start": 51.4,
+          "end": 51.62
+        },
+        {
+          "text": "up",
+          "start": 51.62,
+          "end": 51.78
+        },
+        {
+          "text": "in",
+          "start": 51.78,
+          "end": 51.9
+        },
+        {
+          "text": "her",
+          "start": 51.9,
+          "end": 51.98
+        },
+        {
+          "text": "red",
+          "start": 51.98,
+          "end": 52.14
+        },
+        {
+          "text": "coat",
+          "start": 52.14,
+          "end": 52.4
+        },
+        {
+          "text": "and",
+          "start": 52.4,
+          "end": 52.72
+        },
+        {
+          "text": "hugged",
+          "start": 52.72,
+          "end": 52.9
+        },
+        {
+          "text": "me.",
+          "start": 52.9,
+          "end": 53.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "text": "sat",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "up",
+          "start": 0.57,
+          "end": 0.73
+        },
+        {
+          "text": "in",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "text": "her",
+          "start": 0.85,
+          "end": 0.93
+        },
+        {
+          "text": "red",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "coat",
+          "start": 1.09,
+          "end": 1.35
+        },
+        {
+          "text": "and",
+          "start": 1.35,
+          "end": 1.67
+        },
+        {
+          "text": "hugged",
+          "start": 1.67,
+          "end": 1.85
+        },
+        {
+          "text": "me.",
+          "start": 1.85,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s3-19",
+      "script": "Her blue ribbon fell through my hand. The gold watch stopped.",
+      "heard": "Her blue ribbon fell through my hand. The gold watch stopped.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Her",
+          "start": 53.98,
+          "end": 54.12
+        },
+        {
+          "text": "blue",
+          "start": 54.12,
+          "end": 54.26
+        },
+        {
+          "text": "ribbon",
+          "start": 54.26,
+          "end": 54.54
+        },
+        {
+          "text": "fell",
+          "start": 54.54,
+          "end": 54.74
+        },
+        {
+          "text": "through",
+          "start": 54.74,
+          "end": 54.96
+        },
+        {
+          "text": "my",
+          "start": 54.96,
+          "end": 55.12
+        },
+        {
+          "text": "hand.",
+          "start": 55.12,
+          "end": 55.4
+        },
+        {
+          "text": "The",
+          "start": 55.72,
+          "end": 55.76
+        },
+        {
+          "text": "gold",
+          "start": 55.76,
+          "end": 55.9
+        },
+        {
+          "text": "watch",
+          "start": 55.9,
+          "end": 56.1
+        },
+        {
+          "text": "stopped.",
+          "start": 56.1,
+          "end": 56.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "blue",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "ribbon",
+          "start": 0.21,
+          "end": 0.49
+        },
+        {
+          "text": "fell",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "through",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "my",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "hand.",
+          "start": 1.07,
+          "end": 1.35
+        },
+        {
+          "text": "The",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "gold",
+          "start": 1.71,
+          "end": 1.85
+        },
+        {
+          "text": "watch",
+          "start": 1.85,
+          "end": 2.05
+        },
+        {
+          "text": "stopped.",
+          "start": 2.05,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s3-20",
+      "script": "Now clocks tick one year, unless you stop them.",
+      "heard": "Now clocks tick one year unless you stop them. Patients see this again. You get",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.1,
+          "end": 57.18
+        },
+        {
+          "text": "clocks",
+          "start": 57.18,
+          "end": 57.42
+        },
+        {
+          "text": "tick",
+          "start": 57.42,
+          "end": 57.76
+        },
+        {
+          "text": "one",
+          "start": 57.76,
+          "end": 57.94
+        },
+        {
+          "text": "year,",
+          "start": 57.94,
+          "end": 58.2
+        },
+        {
+          "text": "unless",
+          "start": 58.2,
+          "end": 58.54
+        },
+        {
+          "text": "you",
+          "start": 58.54,
+          "end": 58.76
+        },
+        {
+          "text": "stop",
+          "start": 58.76,
+          "end": 58.94
+        },
+        {
+          "text": "them.",
+          "start": 58.94,
+          "end": 59.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "clocks",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "tick",
+          "start": 0.37,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.89
+        },
+        {
+          "text": "year,",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "unless",
+          "start": 1.15,
+          "end": 1.49
+        },
+        {
+          "text": "you",
+          "start": 1.49,
+          "end": 1.71
+        },
+        {
+          "text": "stop",
+          "start": 1.71,
+          "end": 1.89
+        },
+        {
+          "text": "them.",
+          "start": 1.89,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s3-21",
+      "script": "",
+      "heard": "users to step up with the Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s3-22",
+      "script": "Comment TICK.",
+      "heard": "tick",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.84,
+          "end": 63.24
+        },
+        {
+          "text": "TICK.",
+          "start": 63.24,
+          "end": 63.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "TICK.",
+          "start": 0.29,
+          "end": 0.55
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1947 @@
+{
+  "slug": "story-diner-hum",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 0.994,
+  "transcript": "In this town, Candles hum one name unless you hum back. I am Della, Nora Seven, Blue Marble, Victor Red Ribbon's Green Apron Gold Tooth. Last week, a man hummed back. The candle took him. phone ring. chat. Tonight one candle hummed Nora's name. I begged Victor, take my money. He shook his head. Victor said, only a name hummed back works. I hummed back. Nora, the candle went quiet. Nora smiled. Mom, I feel warm. Then the candle hummed again. It hummed my name. The candle hummed louder. Victor backed away. Nora sat up. Mom, why is it humming your name? game. 7 I covered her ears. She pulled my hands down. Norah whispered. I know how to stop it. Hum or let it burn. Victor showed his gold tooth. Last hum wins. Nora gave one last hum. She took my place. I grabbed her red ribbons. They were freezing cold. Victor's green apron blurred. Her blue marble rolled away. Now candles hum one name, unless you hum back. Comment HUM",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "In this town, candles hum one name, unless you hum back.",
+      "heard": "In this town, Candles hum one name unless you hum back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.48
+        },
+        {
+          "text": "candles",
+          "start": 0.72,
+          "end": 1.04
+        },
+        {
+          "text": "hum",
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "text": "one",
+          "start": 1.22,
+          "end": 1.42
+        },
+        {
+          "text": "name,",
+          "start": 1.42,
+          "end": 1.62
+        },
+        {
+          "text": "unless",
+          "start": 1.62,
+          "end": 1.86
+        },
+        {
+          "text": "you",
+          "start": 1.86,
+          "end": 2.04
+        },
+        {
+          "text": "hum",
+          "start": 2.04,
+          "end": 2.16
+        },
+        {
+          "text": "back.",
+          "start": 2.16,
+          "end": 2.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "candles",
+          "start": 0.67,
+          "end": 0.99
+        },
+        {
+          "text": "hum",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "one",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "name,",
+          "start": 1.37,
+          "end": 1.57
+        },
+        {
+          "text": "unless",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "you",
+          "start": 1.81,
+          "end": 1.99
+        },
+        {
+          "text": "hum",
+          "start": 1.99,
+          "end": 2.11
+        },
+        {
+          "text": "back.",
+          "start": 2.11,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "I am Della. Nora, seven. Blue marble.",
+      "heard": "I am Della, Nora Seven, Blue Marble,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.3,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.44
+        },
+        {
+          "text": "Della.",
+          "start": 3.44,
+          "end": 3.68
+        },
+        {
+          "text": "Nora,",
+          "start": 4.08,
+          "end": 4.14
+        },
+        {
+          "text": "seven.",
+          "start": 4.14,
+          "end": 4.52
+        },
+        {
+          "text": "Blue",
+          "start": 4.9,
+          "end": 4.98
+        },
+        {
+          "text": "marble.",
+          "start": 4.98,
+          "end": 5.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Della.",
+          "start": 0.19,
+          "end": 0.43
+        },
+        {
+          "text": "Nora,",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "text": "seven.",
+          "start": 0.89,
+          "end": 1.27
+        },
+        {
+          "text": "Blue",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "text": "marble.",
+          "start": 1.73,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "Victor: red ribbons, green apron, gold tooth.",
+      "heard": "Victor Red Ribbon's Green Apron Gold Tooth.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Victor:",
+          "start": 6.04,
+          "end": 6.18
+        },
+        {
+          "text": "red",
+          "start": 6.18,
+          "end": 6.62
+        },
+        {
+          "text": "ribbons,",
+          "start": 6.62,
+          "end": 7.04
+        },
+        {
+          "text": "green",
+          "start": 7.04,
+          "end": 7.26
+        },
+        {
+          "text": "apron,",
+          "start": 7.26,
+          "end": 7.68
+        },
+        {
+          "text": "gold",
+          "start": 7.68,
+          "end": 7.88
+        },
+        {
+          "text": "tooth.",
+          "start": 7.88,
+          "end": 8.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Victor:",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "red",
+          "start": 0.13,
+          "end": 0.57
+        },
+        {
+          "text": "ribbons,",
+          "start": 0.57,
+          "end": 0.99
+        },
+        {
+          "text": "green",
+          "start": 0.99,
+          "end": 1.21
+        },
+        {
+          "text": "apron,",
+          "start": 1.21,
+          "end": 1.63
+        },
+        {
+          "text": "gold",
+          "start": 1.63,
+          "end": 1.83
+        },
+        {
+          "text": "tooth.",
+          "start": 1.83,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "Last week a man hummed back. The candle took him.",
+      "heard": "Last week, a man hummed back. The candle took him. phone ring. chat.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.08,
+          "end": 9.2
+        },
+        {
+          "text": "week",
+          "start": 9.2,
+          "end": 9.42
+        },
+        {
+          "text": "a",
+          "start": 9.56,
+          "end": 9.6
+        },
+        {
+          "text": "man",
+          "start": 9.6,
+          "end": 9.78
+        },
+        {
+          "text": "hummed",
+          "start": 9.78,
+          "end": 10.1
+        },
+        {
+          "text": "back.",
+          "start": 10.1,
+          "end": 10.3
+        },
+        {
+          "text": "The",
+          "start": 10.64,
+          "end": 10.68
+        },
+        {
+          "text": "candle",
+          "start": 10.68,
+          "end": 10.9
+        },
+        {
+          "text": "took",
+          "start": 10.9,
+          "end": 11.26
+        },
+        {
+          "text": "him.",
+          "start": 11.26,
+          "end": 11.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.03,
+          "end": 0.15
+        },
+        {
+          "text": "week",
+          "start": 0.15,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.51,
+          "end": 0.57
+        },
+        {
+          "text": "man",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "hummed",
+          "start": 0.73,
+          "end": 1.05
+        },
+        {
+          "text": "back.",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "The",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "candle",
+          "start": 1.63,
+          "end": 1.85
+        },
+        {
+          "text": "took",
+          "start": 1.85,
+          "end": 2.21
+        },
+        {
+          "text": "him.",
+          "start": 2.21,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "Tonight one candle hummed Nora's name.",
+      "heard": "Tonight one candle hummed Nora's name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 12.0,
+          "end": 12.2
+        },
+        {
+          "text": "one",
+          "start": 12.2,
+          "end": 12.42
+        },
+        {
+          "text": "candle",
+          "start": 12.42,
+          "end": 12.7
+        },
+        {
+          "text": "hummed",
+          "start": 12.7,
+          "end": 13.32
+        },
+        {
+          "text": "Nora's",
+          "start": 13.32,
+          "end": 13.66
+        },
+        {
+          "text": "name.",
+          "start": 13.66,
+          "end": 13.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "one",
+          "start": 0.15,
+          "end": 0.37
+        },
+        {
+          "text": "candle",
+          "start": 0.37,
+          "end": 0.65
+        },
+        {
+          "text": "hummed",
+          "start": 0.65,
+          "end": 1.27
+        },
+        {
+          "text": "Nora's",
+          "start": 1.27,
+          "end": 1.61
+        },
+        {
+          "text": "name.",
+          "start": 1.61,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "I begged Victor, 'Take my money.' He shook his head.",
+      "heard": "I begged Victor, take my money. He shook his head.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 15.1,
+          "end": 15.16
+        },
+        {
+          "text": "begged",
+          "start": 15.16,
+          "end": 15.34
+        },
+        {
+          "text": "Victor,",
+          "start": 15.34,
+          "end": 15.6
+        },
+        {
+          "text": "'Take",
+          "start": 15.94,
+          "end": 16.14
+        },
+        {
+          "text": "my",
+          "start": 16.14,
+          "end": 16.36
+        },
+        {
+          "text": "money.'",
+          "start": 16.36,
+          "end": 16.68
+        },
+        {
+          "text": "He",
+          "start": 16.92,
+          "end": 16.98
+        },
+        {
+          "text": "shook",
+          "start": 16.98,
+          "end": 17.14
+        },
+        {
+          "text": "his",
+          "start": 17.14,
+          "end": 17.36
+        },
+        {
+          "text": "head.",
+          "start": 17.36,
+          "end": 17.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "begged",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "Victor,",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "'Take",
+          "start": 0.89,
+          "end": 1.09
+        },
+        {
+          "text": "my",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "money.'",
+          "start": 1.31,
+          "end": 1.63
+        },
+        {
+          "text": "He",
+          "start": 1.87,
+          "end": 1.93
+        },
+        {
+          "text": "shook",
+          "start": 1.93,
+          "end": 2.09
+        },
+        {
+          "text": "his",
+          "start": 2.09,
+          "end": 2.31
+        },
+        {
+          "text": "head.",
+          "start": 2.31,
+          "end": 2.55
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "Victor said, 'Only a name hummed back works.'",
+      "heard": "Victor said, only a name hummed back works.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Victor",
+          "start": 18.12,
+          "end": 18.22
+        },
+        {
+          "text": "said,",
+          "start": 18.22,
+          "end": 18.6
+        },
+        {
+          "text": "'Only",
+          "start": 18.84,
+          "end": 19.02
+        },
+        {
+          "text": "a",
+          "start": 19.02,
+          "end": 19.2
+        },
+        {
+          "text": "name",
+          "start": 19.2,
+          "end": 19.42
+        },
+        {
+          "text": "hummed",
+          "start": 19.42,
+          "end": 19.92
+        },
+        {
+          "text": "back",
+          "start": 19.92,
+          "end": 20.08
+        },
+        {
+          "text": "works.'",
+          "start": 20.08,
+          "end": 20.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Victor",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "said,",
+          "start": 0.17,
+          "end": 0.55
+        },
+        {
+          "text": "'Only",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "a",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "name",
+          "start": 1.15,
+          "end": 1.37
+        },
+        {
+          "text": "hummed",
+          "start": 1.37,
+          "end": 1.87
+        },
+        {
+          "text": "back",
+          "start": 1.87,
+          "end": 2.03
+        },
+        {
+          "text": "works.'",
+          "start": 2.03,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "I hummed back, 'Nora.' The candle went quiet.",
+      "heard": "I hummed back. Nora, the candle went quiet.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 21.08,
+          "end": 21.14
+        },
+        {
+          "text": "hummed",
+          "start": 21.14,
+          "end": 21.44
+        },
+        {
+          "text": "back,",
+          "start": 21.44,
+          "end": 21.62
+        },
+        {
+          "text": "'Nora.'",
+          "start": 21.96,
+          "end": 22.1
+        },
+        {
+          "text": "The",
+          "start": 22.44,
+          "end": 22.52
+        },
+        {
+          "text": "candle",
+          "start": 22.52,
+          "end": 22.7
+        },
+        {
+          "text": "went",
+          "start": 22.7,
+          "end": 23.0
+        },
+        {
+          "text": "quiet.",
+          "start": 23.0,
+          "end": 23.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "hummed",
+          "start": 0.09,
+          "end": 0.39
+        },
+        {
+          "text": "back,",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "'Nora.'",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "The",
+          "start": 1.39,
+          "end": 1.47
+        },
+        {
+          "text": "candle",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "went",
+          "start": 1.65,
+          "end": 1.95
+        },
+        {
+          "text": "quiet.",
+          "start": 1.95,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "Nora smiled. 'Mom, I feel warm.'",
+      "heard": "Nora smiled. Mom, I feel warm.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nora",
+          "start": 24.0,
+          "end": 24.24
+        },
+        {
+          "text": "smiled.",
+          "start": 24.24,
+          "end": 24.52
+        },
+        {
+          "text": "'Mom,",
+          "start": 25.08,
+          "end": 25.18
+        },
+        {
+          "text": "I",
+          "start": 25.46,
+          "end": 25.56
+        },
+        {
+          "text": "feel",
+          "start": 25.56,
+          "end": 25.76
+        },
+        {
+          "text": "warm.'",
+          "start": 25.76,
+          "end": 26.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "smiled.",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "'Mom,",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "I",
+          "start": 1.41,
+          "end": 1.51
+        },
+        {
+          "text": "feel",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "warm.'",
+          "start": 1.71,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "Then the candle hummed again. It hummed my name.",
+      "heard": "Then the candle hummed again. It hummed my name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Then",
+          "start": 27.08,
+          "end": 27.16
+        },
+        {
+          "text": "the",
+          "start": 27.16,
+          "end": 27.24
+        },
+        {
+          "text": "candle",
+          "start": 27.24,
+          "end": 27.44
+        },
+        {
+          "text": "hummed",
+          "start": 27.44,
+          "end": 27.92
+        },
+        {
+          "text": "again.",
+          "start": 27.92,
+          "end": 28.1
+        },
+        {
+          "text": "It",
+          "start": 28.46,
+          "end": 28.5
+        },
+        {
+          "text": "hummed",
+          "start": 28.5,
+          "end": 28.8
+        },
+        {
+          "text": "my",
+          "start": 28.8,
+          "end": 28.92
+        },
+        {
+          "text": "name.",
+          "start": 28.92,
+          "end": 29.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Then",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.19
+        },
+        {
+          "text": "candle",
+          "start": 0.19,
+          "end": 0.39
+        },
+        {
+          "text": "hummed",
+          "start": 0.39,
+          "end": 0.87
+        },
+        {
+          "text": "again.",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "It",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "hummed",
+          "start": 1.45,
+          "end": 1.75
+        },
+        {
+          "text": "my",
+          "start": 1.75,
+          "end": 1.87
+        },
+        {
+          "text": "name.",
+          "start": 1.87,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "The candle hummed louder. Victor backed away.",
+      "heard": "The candle hummed louder. Victor backed away.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 30.06,
+          "end": 30.12
+        },
+        {
+          "text": "candle",
+          "start": 30.12,
+          "end": 30.32
+        },
+        {
+          "text": "hummed",
+          "start": 30.32,
+          "end": 30.82
+        },
+        {
+          "text": "louder.",
+          "start": 30.82,
+          "end": 30.94
+        },
+        {
+          "text": "Victor",
+          "start": 31.42,
+          "end": 31.6
+        },
+        {
+          "text": "backed",
+          "start": 31.6,
+          "end": 31.84
+        },
+        {
+          "text": "away.",
+          "start": 31.84,
+          "end": 32.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "candle",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "hummed",
+          "start": 0.27,
+          "end": 0.77
+        },
+        {
+          "text": "louder.",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "Victor",
+          "start": 1.37,
+          "end": 1.55
+        },
+        {
+          "text": "backed",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "away.",
+          "start": 1.79,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "Nora sat up. 'Mom, why is it humming your name?'",
+      "heard": "Nora sat up. Mom, why is it humming your name? game. 7",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nora",
+          "start": 33.0,
+          "end": 33.26
+        },
+        {
+          "text": "sat",
+          "start": 33.26,
+          "end": 33.52
+        },
+        {
+          "text": "up.",
+          "start": 33.52,
+          "end": 33.74
+        },
+        {
+          "text": "'Mom,",
+          "start": 34.02,
+          "end": 34.18
+        },
+        {
+          "text": "why",
+          "start": 34.44,
+          "end": 34.66
+        },
+        {
+          "text": "is",
+          "start": 34.66,
+          "end": 34.86
+        },
+        {
+          "text": "it",
+          "start": 34.86,
+          "end": 34.96
+        },
+        {
+          "text": "humming",
+          "start": 34.96,
+          "end": 35.16
+        },
+        {
+          "text": "your",
+          "start": 35.16,
+          "end": 35.36
+        },
+        {
+          "text": "name?'",
+          "start": 35.36,
+          "end": 35.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "sat",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "up.",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "'Mom,",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "why",
+          "start": 1.39,
+          "end": 1.61
+        },
+        {
+          "text": "is",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "it",
+          "start": 1.81,
+          "end": 1.91
+        },
+        {
+          "text": "humming",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "your",
+          "start": 2.11,
+          "end": 2.31
+        },
+        {
+          "text": "name?'",
+          "start": 2.31,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "I covered her ears. She pulled my hands down.",
+      "heard": "I covered her ears. She pulled my hands down.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.16
+        },
+        {
+          "text": "covered",
+          "start": 36.16,
+          "end": 36.38
+        },
+        {
+          "text": "her",
+          "start": 36.38,
+          "end": 36.58
+        },
+        {
+          "text": "ears.",
+          "start": 36.58,
+          "end": 36.76
+        },
+        {
+          "text": "She",
+          "start": 37.28,
+          "end": 37.3
+        },
+        {
+          "text": "pulled",
+          "start": 37.3,
+          "end": 37.46
+        },
+        {
+          "text": "my",
+          "start": 37.46,
+          "end": 37.66
+        },
+        {
+          "text": "hands",
+          "start": 37.66,
+          "end": 37.9
+        },
+        {
+          "text": "down.",
+          "start": 37.9,
+          "end": 38.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "covered",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "her",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "ears.",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "She",
+          "start": 1.23,
+          "end": 1.29
+        },
+        {
+          "text": "pulled",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "my",
+          "start": 1.41,
+          "end": 1.61
+        },
+        {
+          "text": "hands",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "text": "down.",
+          "start": 1.85,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "Nora whispered, 'I know how to stop it.'",
+      "heard": "Norah whispered. I know how to stop it. Hum",
+      "match": false,
+      "accuracy": 0.875,
+      "mismatches": [
+        {
+          "script": "Nora",
+          "heard": "Norah"
+        }
+      ],
+      "words_global": [
+        {
+          "text": "Nora",
+          "start": 39.0,
+          "end": 39.34
+        },
+        {
+          "text": "whispered,",
+          "start": 39.34,
+          "end": 39.6
+        },
+        {
+          "text": "'I",
+          "start": 40.04,
+          "end": 40.06
+        },
+        {
+          "text": "know",
+          "start": 40.06,
+          "end": 40.24
+        },
+        {
+          "text": "how",
+          "start": 40.24,
+          "end": 40.46
+        },
+        {
+          "text": "to",
+          "start": 40.46,
+          "end": 40.62
+        },
+        {
+          "text": "stop",
+          "start": 40.62,
+          "end": 40.86
+        },
+        {
+          "text": "it.'",
+          "start": 40.86,
+          "end": 41.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "whispered,",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "'I",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "know",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "how",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "to",
+          "start": 1.41,
+          "end": 1.57
+        },
+        {
+          "text": "stop",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "it.'",
+          "start": 1.81,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Hum, or let it burn?",
+      "heard": "or let it burn. Victor",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Hum,",
+          "start": 41.84,
+          "end": 42.22
+        },
+        {
+          "text": "or",
+          "start": 42.22,
+          "end": 42.52
+        },
+        {
+          "text": "let",
+          "start": 42.52,
+          "end": 42.66
+        },
+        {
+          "text": "it",
+          "start": 42.66,
+          "end": 42.78
+        },
+        {
+          "text": "burn?",
+          "start": 42.78,
+          "end": 42.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Hum,",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "or",
+          "start": 0.17,
+          "end": 0.47
+        },
+        {
+          "text": "let",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "text": "it",
+          "start": 0.61,
+          "end": 0.73
+        },
+        {
+          "text": "burn?",
+          "start": 0.73,
+          "end": 0.91
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Victor showed his gold tooth. 'Last hum wins.'",
+      "heard": "showed his gold tooth. Last hum wins.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Victor",
+          "start": 44.72,
+          "end": 45.2
+        },
+        {
+          "text": "showed",
+          "start": 45.2,
+          "end": 45.58
+        },
+        {
+          "text": "his",
+          "start": 45.58,
+          "end": 45.76
+        },
+        {
+          "text": "gold",
+          "start": 45.76,
+          "end": 45.92
+        },
+        {
+          "text": "tooth.",
+          "start": 45.92,
+          "end": 46.26
+        },
+        {
+          "text": "'Last",
+          "start": 46.64,
+          "end": 46.82
+        },
+        {
+          "text": "hum",
+          "start": 46.82,
+          "end": 47.1
+        },
+        {
+          "text": "wins.'",
+          "start": 47.1,
+          "end": 47.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Victor",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "showed",
+          "start": 0.15,
+          "end": 0.53
+        },
+        {
+          "text": "his",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "gold",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "tooth.",
+          "start": 0.87,
+          "end": 1.21
+        },
+        {
+          "text": "'Last",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "hum",
+          "start": 1.77,
+          "end": 2.05
+        },
+        {
+          "text": "wins.'",
+          "start": 2.05,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "Nora gave one last hum. She took my place.",
+      "heard": "Nora gave one last hum. She took my place.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nora",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "gave",
+          "start": 48.24,
+          "end": 48.48
+        },
+        {
+          "text": "one",
+          "start": 48.48,
+          "end": 48.78
+        },
+        {
+          "text": "last",
+          "start": 48.78,
+          "end": 49.0
+        },
+        {
+          "text": "hum.",
+          "start": 49.0,
+          "end": 49.28
+        },
+        {
+          "text": "She",
+          "start": 49.62,
+          "end": 49.7
+        },
+        {
+          "text": "took",
+          "start": 49.7,
+          "end": 49.84
+        },
+        {
+          "text": "my",
+          "start": 49.84,
+          "end": 50.02
+        },
+        {
+          "text": "place.",
+          "start": 50.02,
+          "end": 50.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "gave",
+          "start": 0.19,
+          "end": 0.43
+        },
+        {
+          "text": "one",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "last",
+          "start": 0.73,
+          "end": 0.95
+        },
+        {
+          "text": "hum.",
+          "start": 0.95,
+          "end": 1.23
+        },
+        {
+          "text": "She",
+          "start": 1.57,
+          "end": 1.65
+        },
+        {
+          "text": "took",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "my",
+          "start": 1.79,
+          "end": 1.97
+        },
+        {
+          "text": "place.",
+          "start": 1.97,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "I grabbed her red ribbons. They were freezing cold.",
+      "heard": "I grabbed her red ribbons. They were freezing cold.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.12,
+          "end": 51.14
+        },
+        {
+          "text": "grabbed",
+          "start": 51.14,
+          "end": 51.34
+        },
+        {
+          "text": "her",
+          "start": 51.34,
+          "end": 51.6
+        },
+        {
+          "text": "red",
+          "start": 51.6,
+          "end": 51.78
+        },
+        {
+          "text": "ribbons.",
+          "start": 51.78,
+          "end": 52.2
+        },
+        {
+          "text": "They",
+          "start": 52.52,
+          "end": 52.58
+        },
+        {
+          "text": "were",
+          "start": 52.58,
+          "end": 52.66
+        },
+        {
+          "text": "freezing",
+          "start": 52.66,
+          "end": 52.92
+        },
+        {
+          "text": "cold.",
+          "start": 52.92,
+          "end": 53.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "her",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "red",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "ribbons.",
+          "start": 0.73,
+          "end": 1.15
+        },
+        {
+          "text": "They",
+          "start": 1.47,
+          "end": 1.53
+        },
+        {
+          "text": "were",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "freezing",
+          "start": 1.61,
+          "end": 1.87
+        },
+        {
+          "text": "cold.",
+          "start": 1.87,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "Victor's green apron blurred. Her blue marble rolled away.",
+      "heard": "Victor's green apron blurred. Her blue marble rolled away.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Victor's",
+          "start": 54.18,
+          "end": 54.38
+        },
+        {
+          "text": "green",
+          "start": 54.38,
+          "end": 54.58
+        },
+        {
+          "text": "apron",
+          "start": 54.58,
+          "end": 54.9
+        },
+        {
+          "text": "blurred.",
+          "start": 54.9,
+          "end": 55.12
+        },
+        {
+          "text": "Her",
+          "start": 55.5,
+          "end": 55.52
+        },
+        {
+          "text": "blue",
+          "start": 55.52,
+          "end": 55.66
+        },
+        {
+          "text": "marble",
+          "start": 55.66,
+          "end": 55.9
+        },
+        {
+          "text": "rolled",
+          "start": 55.9,
+          "end": 56.18
+        },
+        {
+          "text": "away.",
+          "start": 56.18,
+          "end": 56.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Victor's",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "green",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "apron",
+          "start": 0.53,
+          "end": 0.85
+        },
+        {
+          "text": "blurred.",
+          "start": 0.85,
+          "end": 1.07
+        },
+        {
+          "text": "Her",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "blue",
+          "start": 1.47,
+          "end": 1.61
+        },
+        {
+          "text": "marble",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "text": "rolled",
+          "start": 1.85,
+          "end": 2.13
+        },
+        {
+          "text": "away.",
+          "start": 2.13,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "Now candles hum one name, unless you hum back.",
+      "heard": "Now candles hum one name, unless you hum back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.08,
+          "end": 57.18
+        },
+        {
+          "text": "candles",
+          "start": 57.18,
+          "end": 57.46
+        },
+        {
+          "text": "hum",
+          "start": 57.46,
+          "end": 57.82
+        },
+        {
+          "text": "one",
+          "start": 57.82,
+          "end": 58.02
+        },
+        {
+          "text": "name,",
+          "start": 58.02,
+          "end": 58.24
+        },
+        {
+          "text": "unless",
+          "start": 58.58,
+          "end": 58.72
+        },
+        {
+          "text": "you",
+          "start": 58.72,
+          "end": 58.9
+        },
+        {
+          "text": "hum",
+          "start": 58.9,
+          "end": 59.02
+        },
+        {
+          "text": "back.",
+          "start": 59.02,
+          "end": 59.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.03,
+          "end": 0.13
+        },
+        {
+          "text": "candles",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "hum",
+          "start": 0.41,
+          "end": 0.77
+        },
+        {
+          "text": "one",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "name,",
+          "start": 0.97,
+          "end": 1.19
+        },
+        {
+          "text": "unless",
+          "start": 1.53,
+          "end": 1.67
+        },
+        {
+          "text": "you",
+          "start": 1.67,
+          "end": 1.85
+        },
+        {
+          "text": "hum",
+          "start": 1.85,
+          "end": 1.97
+        },
+        {
+          "text": "back.",
+          "start": 1.97,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "",
+      "heard": "Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s1-22",
+      "script": "Comment HUM.",
+      "heard": "HUM",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.86,
+          "end": 63.26
+        },
+        {
+          "text": "HUM.",
+          "start": 63.26,
+          "end": 63.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "HUM.",
+          "start": 0.31,
+          "end": 0.79
+        }
+      ]
+    }
+  ]
+}

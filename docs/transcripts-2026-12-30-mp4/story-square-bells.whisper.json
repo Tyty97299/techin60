@@ -1,0 +1,2072 @@
+{
+  "slug": "story-square-bells",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, bells give one hour, unless you ring twice. I am Lottie, eight, red scarf, tin ring. Leo keeps the square. He has a blue coat and silver key. Last winter, Leo rang twice. Everyone saw someone. email at a time left to Nana Gwen went in May, I ring once each night. Nana gets one hour, I only hear wind. I want to see her, Leo shakes his head. Leo said, ring twice, the whole square shares. The whole square, I do not want to share Nana. Leo said, Nana loves this town. I saw a small girl crying by the well. She held an old photo. Her mom was gone too. I took a deep breath, I made up my mind. Leo stepped back, the bells hung still. Ring once for me, or twice for everyone. I turned Leo's silver key, the bells rang twice. Nana stepped out by the well. I was always here. Nana tied my red scarf. She felt warm. My tin ring warmed. Leo's blue coat trembled. Now bells give one hour, unless you ring twice. Comment Bells",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "script": "In this town, bells give one hour, unless you ring twice.",
+      "heard": "In this town, bells give one hour, unless you ring twice.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.24
+        },
+        {
+          "text": "town,",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "bells",
+          "start": 0.68,
+          "end": 0.82
+        },
+        {
+          "text": "give",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "text": "one",
+          "start": 1.08,
+          "end": 1.22
+        },
+        {
+          "text": "hour,",
+          "start": 1.22,
+          "end": 1.48
+        },
+        {
+          "text": "unless",
+          "start": 1.7,
+          "end": 1.82
+        },
+        {
+          "text": "you",
+          "start": 1.82,
+          "end": 1.98
+        },
+        {
+          "text": "ring",
+          "start": 1.98,
+          "end": 2.1
+        },
+        {
+          "text": "twice.",
+          "start": 2.1,
+          "end": 2.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "town,",
+          "start": 0.19,
+          "end": 0.43
+        },
+        {
+          "text": "bells",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "give",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "one",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "hour,",
+          "start": 1.17,
+          "end": 1.43
+        },
+        {
+          "text": "unless",
+          "start": 1.65,
+          "end": 1.77
+        },
+        {
+          "text": "you",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "ring",
+          "start": 1.93,
+          "end": 2.05
+        },
+        {
+          "text": "twice.",
+          "start": 2.05,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s5-02",
+      "script": "I am Lottie, eight. Red scarf, tin ring.",
+      "heard": "I am Lottie, eight, red scarf, tin ring.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.34,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.44
+        },
+        {
+          "text": "Lottie,",
+          "start": 3.44,
+          "end": 3.76
+        },
+        {
+          "text": "eight.",
+          "start": 3.92,
+          "end": 4.02
+        },
+        {
+          "text": "Red",
+          "start": 4.42,
+          "end": 4.46
+        },
+        {
+          "text": "scarf,",
+          "start": 4.46,
+          "end": 4.74
+        },
+        {
+          "text": "tin",
+          "start": 5.04,
+          "end": 5.14
+        },
+        {
+          "text": "ring.",
+          "start": 5.14,
+          "end": 5.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Lottie,",
+          "start": 0.19,
+          "end": 0.51
+        },
+        {
+          "text": "eight.",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "text": "Red",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "scarf,",
+          "start": 1.21,
+          "end": 1.49
+        },
+        {
+          "text": "tin",
+          "start": 1.79,
+          "end": 1.89
+        },
+        {
+          "text": "ring.",
+          "start": 1.89,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s5-03",
+      "script": "Leo keeps the square. He has a blue coat and silver key.",
+      "heard": "Leo keeps the square. He has a blue coat and silver key.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Leo",
+          "start": 6.04,
+          "end": 6.18
+        },
+        {
+          "text": "keeps",
+          "start": 6.18,
+          "end": 6.46
+        },
+        {
+          "text": "the",
+          "start": 6.46,
+          "end": 6.66
+        },
+        {
+          "text": "square.",
+          "start": 6.66,
+          "end": 6.84
+        },
+        {
+          "text": "He",
+          "start": 7.2,
+          "end": 7.26
+        },
+        {
+          "text": "has",
+          "start": 7.26,
+          "end": 7.34
+        },
+        {
+          "text": "a",
+          "start": 7.34,
+          "end": 7.44
+        },
+        {
+          "text": "blue",
+          "start": 7.44,
+          "end": 7.56
+        },
+        {
+          "text": "coat",
+          "start": 7.56,
+          "end": 7.8
+        },
+        {
+          "text": "and",
+          "start": 7.8,
+          "end": 8.02
+        },
+        {
+          "text": "silver",
+          "start": 8.02,
+          "end": 8.24
+        },
+        {
+          "text": "key.",
+          "start": 8.24,
+          "end": 8.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Leo",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "keeps",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "square.",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "He",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "text": "has",
+          "start": 1.21,
+          "end": 1.29
+        },
+        {
+          "text": "a",
+          "start": 1.29,
+          "end": 1.39
+        },
+        {
+          "text": "blue",
+          "start": 1.39,
+          "end": 1.51
+        },
+        {
+          "text": "coat",
+          "start": 1.51,
+          "end": 1.75
+        },
+        {
+          "text": "and",
+          "start": 1.75,
+          "end": 1.97
+        },
+        {
+          "text": "silver",
+          "start": 1.97,
+          "end": 2.19
+        },
+        {
+          "text": "key.",
+          "start": 2.19,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s5-04",
+      "script": "Last winter Leo rang twice. Everyone saw someone.",
+      "heard": "Last winter, Leo rang twice. Everyone saw someone. email at a time",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.12,
+          "end": 9.18
+        },
+        {
+          "text": "winter",
+          "start": 9.18,
+          "end": 9.44
+        },
+        {
+          "text": "Leo",
+          "start": 9.64,
+          "end": 9.7
+        },
+        {
+          "text": "rang",
+          "start": 9.7,
+          "end": 10.0
+        },
+        {
+          "text": "twice.",
+          "start": 10.0,
+          "end": 10.22
+        },
+        {
+          "text": "Everyone",
+          "start": 10.82,
+          "end": 10.88
+        },
+        {
+          "text": "saw",
+          "start": 10.88,
+          "end": 11.22
+        },
+        {
+          "text": "someone.",
+          "start": 11.22,
+          "end": 11.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "winter",
+          "start": 0.13,
+          "end": 0.39
+        },
+        {
+          "text": "Leo",
+          "start": 0.59,
+          "end": 0.65
+        },
+        {
+          "text": "rang",
+          "start": 0.65,
+          "end": 0.95
+        },
+        {
+          "text": "twice.",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "Everyone",
+          "start": 1.77,
+          "end": 1.83
+        },
+        {
+          "text": "saw",
+          "start": 1.83,
+          "end": 2.17
+        },
+        {
+          "text": "someone.",
+          "start": 2.17,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s5-05",
+      "script": "Nana Gwen went in May. I ring once each night.",
+      "heard": "left to Nana Gwen went in May, I ring once each night.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nana",
+          "start": 12.0,
+          "end": 12.26
+        },
+        {
+          "text": "Gwen",
+          "start": 12.26,
+          "end": 12.56
+        },
+        {
+          "text": "went",
+          "start": 12.56,
+          "end": 12.72
+        },
+        {
+          "text": "in",
+          "start": 12.72,
+          "end": 12.86
+        },
+        {
+          "text": "May.",
+          "start": 12.86,
+          "end": 13.02
+        },
+        {
+          "text": "I",
+          "start": 13.42,
+          "end": 13.44
+        },
+        {
+          "text": "ring",
+          "start": 13.44,
+          "end": 13.58
+        },
+        {
+          "text": "once",
+          "start": 13.58,
+          "end": 13.78
+        },
+        {
+          "text": "each",
+          "start": 13.78,
+          "end": 14.04
+        },
+        {
+          "text": "night.",
+          "start": 14.04,
+          "end": 14.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Gwen",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "went",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "in",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "May.",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "I",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "ring",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "once",
+          "start": 1.53,
+          "end": 1.73
+        },
+        {
+          "text": "each",
+          "start": 1.73,
+          "end": 1.99
+        },
+        {
+          "text": "night.",
+          "start": 1.99,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s5-06",
+      "script": "Nana gets one hour. I only hear wind.",
+      "heard": "Nana gets one hour, I only hear wind.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nana",
+          "start": 15.02,
+          "end": 15.24
+        },
+        {
+          "text": "gets",
+          "start": 15.24,
+          "end": 15.48
+        },
+        {
+          "text": "one",
+          "start": 15.48,
+          "end": 15.72
+        },
+        {
+          "text": "hour.",
+          "start": 15.72,
+          "end": 15.96
+        },
+        {
+          "text": "I",
+          "start": 16.26,
+          "end": 16.34
+        },
+        {
+          "text": "only",
+          "start": 16.34,
+          "end": 16.52
+        },
+        {
+          "text": "hear",
+          "start": 16.52,
+          "end": 16.78
+        },
+        {
+          "text": "wind.",
+          "start": 16.78,
+          "end": 17.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "gets",
+          "start": 0.19,
+          "end": 0.43
+        },
+        {
+          "text": "one",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "hour.",
+          "start": 0.67,
+          "end": 0.91
+        },
+        {
+          "text": "I",
+          "start": 1.21,
+          "end": 1.29
+        },
+        {
+          "text": "only",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "hear",
+          "start": 1.47,
+          "end": 1.73
+        },
+        {
+          "text": "wind.",
+          "start": 1.73,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s5-07",
+      "script": "I want to see her. Leo shakes his head.",
+      "heard": "I want to see her, Leo shakes his head.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 18.02,
+          "end": 18.16
+        },
+        {
+          "text": "want",
+          "start": 18.16,
+          "end": 18.3
+        },
+        {
+          "text": "to",
+          "start": 18.3,
+          "end": 18.44
+        },
+        {
+          "text": "see",
+          "start": 18.44,
+          "end": 18.6
+        },
+        {
+          "text": "her.",
+          "start": 18.6,
+          "end": 18.8
+        },
+        {
+          "text": "Leo",
+          "start": 19.1,
+          "end": 19.14
+        },
+        {
+          "text": "shakes",
+          "start": 19.14,
+          "end": 19.42
+        },
+        {
+          "text": "his",
+          "start": 19.42,
+          "end": 19.66
+        },
+        {
+          "text": "head.",
+          "start": 19.66,
+          "end": 19.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "want",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "to",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "text": "see",
+          "start": 0.39,
+          "end": 0.55
+        },
+        {
+          "text": "her.",
+          "start": 0.55,
+          "end": 0.75
+        },
+        {
+          "text": "Leo",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "shakes",
+          "start": 1.09,
+          "end": 1.37
+        },
+        {
+          "text": "his",
+          "start": 1.37,
+          "end": 1.61
+        },
+        {
+          "text": "head.",
+          "start": 1.61,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s5-08",
+      "script": "Leo said, 'Ring twice. The whole square shares.'",
+      "heard": "Leo said, ring twice, the whole square shares.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Leo",
+          "start": 21.08,
+          "end": 21.16
+        },
+        {
+          "text": "said,",
+          "start": 21.16,
+          "end": 21.42
+        },
+        {
+          "text": "'Ring",
+          "start": 21.64,
+          "end": 21.78
+        },
+        {
+          "text": "twice.",
+          "start": 21.78,
+          "end": 22.1
+        },
+        {
+          "text": "The",
+          "start": 22.46,
+          "end": 22.56
+        },
+        {
+          "text": "whole",
+          "start": 22.56,
+          "end": 22.66
+        },
+        {
+          "text": "square",
+          "start": 22.66,
+          "end": 22.9
+        },
+        {
+          "text": "shares.'",
+          "start": 22.9,
+          "end": 23.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Leo",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "'Ring",
+          "start": 0.59,
+          "end": 0.73
+        },
+        {
+          "text": "twice.",
+          "start": 0.73,
+          "end": 1.05
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.51
+        },
+        {
+          "text": "whole",
+          "start": 1.51,
+          "end": 1.61
+        },
+        {
+          "text": "square",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "text": "shares.'",
+          "start": 1.85,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s5-09",
+      "script": "The whole square? I do not want to share Nana.",
+      "heard": "The whole square, I do not want to share Nana.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 24.0,
+          "end": 24.14
+        },
+        {
+          "text": "whole",
+          "start": 24.14,
+          "end": 24.24
+        },
+        {
+          "text": "square?",
+          "start": 24.24,
+          "end": 24.52
+        },
+        {
+          "text": "I",
+          "start": 24.86,
+          "end": 25.0
+        },
+        {
+          "text": "do",
+          "start": 25.0,
+          "end": 25.12
+        },
+        {
+          "text": "not",
+          "start": 25.12,
+          "end": 25.24
+        },
+        {
+          "text": "want",
+          "start": 25.24,
+          "end": 25.42
+        },
+        {
+          "text": "to",
+          "start": 25.42,
+          "end": 25.52
+        },
+        {
+          "text": "share",
+          "start": 25.52,
+          "end": 25.76
+        },
+        {
+          "text": "Nana.",
+          "start": 25.76,
+          "end": 25.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "whole",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "square?",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "I",
+          "start": 0.81,
+          "end": 0.95
+        },
+        {
+          "text": "do",
+          "start": 0.95,
+          "end": 1.07
+        },
+        {
+          "text": "not",
+          "start": 1.07,
+          "end": 1.19
+        },
+        {
+          "text": "want",
+          "start": 1.19,
+          "end": 1.37
+        },
+        {
+          "text": "to",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "text": "share",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "Nana.",
+          "start": 1.71,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s5-10",
+      "script": "Leo said, 'Nana loves this town.'",
+      "heard": "Leo said, Nana loves this town.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Leo",
+          "start": 27.06,
+          "end": 27.16
+        },
+        {
+          "text": "said,",
+          "start": 27.16,
+          "end": 27.56
+        },
+        {
+          "text": "'Nana",
+          "start": 27.82,
+          "end": 28.04
+        },
+        {
+          "text": "loves",
+          "start": 28.04,
+          "end": 28.44
+        },
+        {
+          "text": "this",
+          "start": 28.44,
+          "end": 28.78
+        },
+        {
+          "text": "town.'",
+          "start": 28.78,
+          "end": 29.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Leo",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.51
+        },
+        {
+          "text": "'Nana",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "loves",
+          "start": 0.99,
+          "end": 1.39
+        },
+        {
+          "text": "this",
+          "start": 1.39,
+          "end": 1.73
+        },
+        {
+          "text": "town.'",
+          "start": 1.73,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s5-11",
+      "script": "I saw a small girl crying by the well.",
+      "heard": "I saw a small girl crying by the well. She",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 30.08,
+          "end": 30.14
+        },
+        {
+          "text": "saw",
+          "start": 30.14,
+          "end": 30.28
+        },
+        {
+          "text": "a",
+          "start": 30.28,
+          "end": 30.38
+        },
+        {
+          "text": "small",
+          "start": 30.38,
+          "end": 30.54
+        },
+        {
+          "text": "girl",
+          "start": 30.54,
+          "end": 30.82
+        },
+        {
+          "text": "crying",
+          "start": 30.82,
+          "end": 31.14
+        },
+        {
+          "text": "by",
+          "start": 31.14,
+          "end": 31.44
+        },
+        {
+          "text": "the",
+          "start": 31.44,
+          "end": 31.58
+        },
+        {
+          "text": "well.",
+          "start": 31.58,
+          "end": 31.72
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "saw",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "a",
+          "start": 0.23,
+          "end": 0.33
+        },
+        {
+          "text": "small",
+          "start": 0.33,
+          "end": 0.49
+        },
+        {
+          "text": "girl",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "crying",
+          "start": 0.77,
+          "end": 1.09
+        },
+        {
+          "text": "by",
+          "start": 1.09,
+          "end": 1.39
+        },
+        {
+          "text": "the",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "well.",
+          "start": 1.53,
+          "end": 1.67
+        }
+      ]
+    },
+    {
+      "id": "s5-12",
+      "script": "She held an old photo. Her mom was gone too.",
+      "heard": "held an old photo. Her mom was gone too.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 32.74,
+          "end": 33.18
+        },
+        {
+          "text": "held",
+          "start": 33.18,
+          "end": 33.36
+        },
+        {
+          "text": "an",
+          "start": 33.36,
+          "end": 33.54
+        },
+        {
+          "text": "old",
+          "start": 33.54,
+          "end": 33.66
+        },
+        {
+          "text": "photo.",
+          "start": 33.66,
+          "end": 34.0
+        },
+        {
+          "text": "Her",
+          "start": 34.4,
+          "end": 34.46
+        },
+        {
+          "text": "mom",
+          "start": 34.46,
+          "end": 34.68
+        },
+        {
+          "text": "was",
+          "start": 34.68,
+          "end": 34.86
+        },
+        {
+          "text": "gone",
+          "start": 34.86,
+          "end": 35.06
+        },
+        {
+          "text": "too.",
+          "start": 35.06,
+          "end": 35.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "held",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "an",
+          "start": 0.31,
+          "end": 0.49
+        },
+        {
+          "text": "old",
+          "start": 0.49,
+          "end": 0.61
+        },
+        {
+          "text": "photo.",
+          "start": 0.61,
+          "end": 0.95
+        },
+        {
+          "text": "Her",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "mom",
+          "start": 1.41,
+          "end": 1.63
+        },
+        {
+          "text": "was",
+          "start": 1.63,
+          "end": 1.81
+        },
+        {
+          "text": "gone",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "too.",
+          "start": 2.01,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s5-13",
+      "script": "I took a deep breath. I made up my mind.",
+      "heard": "I took a deep breath, I made up my mind.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.16
+        },
+        {
+          "text": "took",
+          "start": 36.16,
+          "end": 36.3
+        },
+        {
+          "text": "a",
+          "start": 36.3,
+          "end": 36.42
+        },
+        {
+          "text": "deep",
+          "start": 36.42,
+          "end": 36.56
+        },
+        {
+          "text": "breath.",
+          "start": 36.56,
+          "end": 36.84
+        },
+        {
+          "text": "I",
+          "start": 37.22,
+          "end": 37.32
+        },
+        {
+          "text": "made",
+          "start": 37.32,
+          "end": 37.44
+        },
+        {
+          "text": "up",
+          "start": 37.44,
+          "end": 37.58
+        },
+        {
+          "text": "my",
+          "start": 37.58,
+          "end": 37.72
+        },
+        {
+          "text": "mind.",
+          "start": 37.72,
+          "end": 38.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "took",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.37
+        },
+        {
+          "text": "deep",
+          "start": 0.37,
+          "end": 0.51
+        },
+        {
+          "text": "breath.",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "I",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "text": "made",
+          "start": 1.27,
+          "end": 1.39
+        },
+        {
+          "text": "up",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "my",
+          "start": 1.53,
+          "end": 1.67
+        },
+        {
+          "text": "mind.",
+          "start": 1.67,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s5-14",
+      "script": "Leo stepped back. The bells hung still.",
+      "heard": "Leo stepped back, the bells hung still.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Leo",
+          "start": 39.04,
+          "end": 39.18
+        },
+        {
+          "text": "stepped",
+          "start": 39.18,
+          "end": 39.5
+        },
+        {
+          "text": "back.",
+          "start": 39.5,
+          "end": 39.84
+        },
+        {
+          "text": "The",
+          "start": 40.16,
+          "end": 40.24
+        },
+        {
+          "text": "bells",
+          "start": 40.24,
+          "end": 40.38
+        },
+        {
+          "text": "hung",
+          "start": 40.38,
+          "end": 40.66
+        },
+        {
+          "text": "still.",
+          "start": 40.66,
+          "end": 41.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Leo",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "stepped",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "back.",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "text": "bells",
+          "start": 1.19,
+          "end": 1.33
+        },
+        {
+          "text": "hung",
+          "start": 1.33,
+          "end": 1.61
+        },
+        {
+          "text": "still.",
+          "start": 1.61,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s5-15",
+      "script": "Ring once for me, or twice for everyone?",
+      "heard": "Ring once for me, or twice for everyone.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ring",
+          "start": 42.0,
+          "end": 42.16
+        },
+        {
+          "text": "once",
+          "start": 42.16,
+          "end": 42.34
+        },
+        {
+          "text": "for",
+          "start": 42.34,
+          "end": 42.6
+        },
+        {
+          "text": "me,",
+          "start": 42.6,
+          "end": 42.74
+        },
+        {
+          "text": "or",
+          "start": 42.96,
+          "end": 43.14
+        },
+        {
+          "text": "twice",
+          "start": 43.14,
+          "end": 43.28
+        },
+        {
+          "text": "for",
+          "start": 43.28,
+          "end": 43.62
+        },
+        {
+          "text": "everyone?",
+          "start": 43.62,
+          "end": 43.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ring",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "once",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "for",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "me,",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 1.09
+        },
+        {
+          "text": "twice",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "for",
+          "start": 1.23,
+          "end": 1.57
+        },
+        {
+          "text": "everyone?",
+          "start": 1.57,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s5-16",
+      "script": "I turned Leo's silver key. The bells rang twice.",
+      "heard": "I turned Leo's silver key, the bells rang twice.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 45.02,
+          "end": 45.14
+        },
+        {
+          "text": "turned",
+          "start": 45.14,
+          "end": 45.36
+        },
+        {
+          "text": "Leo's",
+          "start": 45.36,
+          "end": 45.76
+        },
+        {
+          "text": "silver",
+          "start": 45.76,
+          "end": 45.88
+        },
+        {
+          "text": "key.",
+          "start": 45.88,
+          "end": 46.2
+        },
+        {
+          "text": "The",
+          "start": 46.48,
+          "end": 46.56
+        },
+        {
+          "text": "bells",
+          "start": 46.56,
+          "end": 46.72
+        },
+        {
+          "text": "rang",
+          "start": 46.72,
+          "end": 47.04
+        },
+        {
+          "text": "twice.",
+          "start": 47.04,
+          "end": 47.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "turned",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Leo's",
+          "start": 0.31,
+          "end": 0.71
+        },
+        {
+          "text": "silver",
+          "start": 0.71,
+          "end": 0.83
+        },
+        {
+          "text": "key.",
+          "start": 0.83,
+          "end": 1.15
+        },
+        {
+          "text": "The",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "text": "bells",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "rang",
+          "start": 1.67,
+          "end": 1.99
+        },
+        {
+          "text": "twice.",
+          "start": 1.99,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s5-17",
+      "script": "Nana stepped out by the well. 'I was always here.'",
+      "heard": "Nana stepped out by the well. I was always here.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nana",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "stepped",
+          "start": 48.24,
+          "end": 48.5
+        },
+        {
+          "text": "out",
+          "start": 48.5,
+          "end": 48.74
+        },
+        {
+          "text": "by",
+          "start": 48.74,
+          "end": 48.9
+        },
+        {
+          "text": "the",
+          "start": 48.9,
+          "end": 49.02
+        },
+        {
+          "text": "well.",
+          "start": 49.02,
+          "end": 49.18
+        },
+        {
+          "text": "'I",
+          "start": 49.46,
+          "end": 49.56
+        },
+        {
+          "text": "was",
+          "start": 49.56,
+          "end": 49.66
+        },
+        {
+          "text": "always",
+          "start": 49.66,
+          "end": 49.9
+        },
+        {
+          "text": "here.'",
+          "start": 49.9,
+          "end": 50.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "stepped",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "out",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "by",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "the",
+          "start": 0.85,
+          "end": 0.97
+        },
+        {
+          "text": "well.",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "'I",
+          "start": 1.41,
+          "end": 1.51
+        },
+        {
+          "text": "was",
+          "start": 1.51,
+          "end": 1.61
+        },
+        {
+          "text": "always",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "text": "here.'",
+          "start": 1.85,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s5-18",
+      "script": "Nana tied my red scarf. She felt warm.",
+      "heard": "Nana tied my red scarf. She felt warm.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nana",
+          "start": 51.0,
+          "end": 51.22
+        },
+        {
+          "text": "tied",
+          "start": 51.22,
+          "end": 51.48
+        },
+        {
+          "text": "my",
+          "start": 51.48,
+          "end": 51.74
+        },
+        {
+          "text": "red",
+          "start": 51.74,
+          "end": 51.94
+        },
+        {
+          "text": "scarf.",
+          "start": 51.94,
+          "end": 52.2
+        },
+        {
+          "text": "She",
+          "start": 52.72,
+          "end": 52.78
+        },
+        {
+          "text": "felt",
+          "start": 52.78,
+          "end": 52.96
+        },
+        {
+          "text": "warm.",
+          "start": 52.96,
+          "end": 53.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "tied",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "red",
+          "start": 0.69,
+          "end": 0.89
+        },
+        {
+          "text": "scarf.",
+          "start": 0.89,
+          "end": 1.15
+        },
+        {
+          "text": "She",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "felt",
+          "start": 1.73,
+          "end": 1.91
+        },
+        {
+          "text": "warm.",
+          "start": 1.91,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s5-19",
+      "script": "My tin ring warmed. Leo's blue coat trembled.",
+      "heard": "My tin ring warmed. Leo's blue coat trembled.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 54.12,
+          "end": 54.14
+        },
+        {
+          "text": "tin",
+          "start": 54.14,
+          "end": 54.34
+        },
+        {
+          "text": "ring",
+          "start": 54.34,
+          "end": 54.56
+        },
+        {
+          "text": "warmed.",
+          "start": 54.56,
+          "end": 54.88
+        },
+        {
+          "text": "Leo's",
+          "start": 55.32,
+          "end": 55.58
+        },
+        {
+          "text": "blue",
+          "start": 55.58,
+          "end": 55.7
+        },
+        {
+          "text": "coat",
+          "start": 55.7,
+          "end": 55.94
+        },
+        {
+          "text": "trembled.",
+          "start": 55.94,
+          "end": 56.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "tin",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "ring",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "warmed.",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "Leo's",
+          "start": 1.27,
+          "end": 1.53
+        },
+        {
+          "text": "blue",
+          "start": 1.53,
+          "end": 1.65
+        },
+        {
+          "text": "coat",
+          "start": 1.65,
+          "end": 1.89
+        },
+        {
+          "text": "trembled.",
+          "start": 1.89,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s5-20",
+      "script": "Now bells give one hour, unless you ring twice.",
+      "heard": "Now bells give one hour, unless you ring twice.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.2,
+          "end": 57.2
+        },
+        {
+          "text": "bells",
+          "start": 57.2,
+          "end": 57.38
+        },
+        {
+          "text": "give",
+          "start": 57.38,
+          "end": 57.74
+        },
+        {
+          "text": "one",
+          "start": 57.74,
+          "end": 57.92
+        },
+        {
+          "text": "hour,",
+          "start": 57.92,
+          "end": 58.18
+        },
+        {
+          "text": "unless",
+          "start": 58.52,
+          "end": 58.6
+        },
+        {
+          "text": "you",
+          "start": 58.6,
+          "end": 58.84
+        },
+        {
+          "text": "ring",
+          "start": 58.84,
+          "end": 58.98
+        },
+        {
+          "text": "twice.",
+          "start": 58.98,
+          "end": 59.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "text": "bells",
+          "start": 0.15,
+          "end": 0.33
+        },
+        {
+          "text": "give",
+          "start": 0.33,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "hour,",
+          "start": 0.87,
+          "end": 1.13
+        },
+        {
+          "text": "unless",
+          "start": 1.47,
+          "end": 1.55
+        },
+        {
+          "text": "you",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "ring",
+          "start": 1.79,
+          "end": 1.93
+        },
+        {
+          "text": "twice.",
+          "start": 1.93,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s5-21",
+      "script": "",
+      "heard": "Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s5-22",
+      "script": "Comment BELLS.",
+      "heard": "Bells",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.82,
+          "end": 63.22
+        },
+        {
+          "text": "BELLS.",
+          "start": 63.22,
+          "end": 63.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "BELLS.",
+          "start": 0.27,
+          "end": 0.71
+        }
+      ]
+    }
+  ]
+}

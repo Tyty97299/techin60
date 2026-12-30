@@ -17,7 +17,7 @@ Five new Part 1 stories for 2026-12-30 under **In this fucking town**. Each is 6
 - `story-diner-hum`: blue marble (4.88 s -> 55.52 s); red ribbons (6.16 s -> 51.58 s); green apron (7.02 s -> 54.36 s); gold tooth (7.66 s -> 45.74 s)
 - `story-hall-knock`: tin whistle (4.88 s -> 24.12 s); yellow boots (6.24 s -> 52.06 s); brass key (7.10 s -> 54.10 s); lantern (7.54 s -> 33.50 s)
 - `story-library-tick`: red coat (5.08 s -> 51.98 s); blue ribbon (6.20 s -> 54.10 s); silver glasses (7.18 s -> 48.38 s); gold watch (8.06 s -> 55.74 s)
-- `story-post-click`: red boots (4.78 s -> 55.68 s); paper crown (6.50 s -> 52.18 s); brass scale (7.10 s -> 54.10 s); green hat (7.76 s -> 45.66 s)
+- `story-post-click`: red boots (4.78 s -> 55.84 s); paper crown (6.50 s -> 52.18 s); brass scale (7.10 s -> 54.10 s); green hat (7.76 s -> 45.66 s)
 - `story-square-bells`: red scarf (4.42 s -> 51.72 s); tin ring (5.02 s -> 54.12 s); blue coat (7.40 s -> 55.56 s); silver key (8.00 s -> 45.74 s)
 \n## Voice and sound\n
 - Engine: **Kokoro v1.0** (`kokoro-onnx 0.6.1`, 24 kHz), different voices for narrator and characters; SFX sit under the voice; no music bed.

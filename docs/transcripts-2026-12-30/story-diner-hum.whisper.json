@@ -4,7 +4,7 @@
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this town, Candles hum one name unless you hum back. I am Della, Nora Seven, Blue Marble, Victor Red Ribbon's Green Apron Gold Tooth. Last week, a man hummed back. The candle took him. time. 7 Tonight one candle hummed Nora's name. I begged Victor, take my money. He shook his head. Victor said, only a name hummed back works. I hummed back. Nora, the candle went quiet. Nora smiled. Mom, I feel warm. Then the candle hummed again. It hummed my name. The candle hummed louder. Victor backed away. Nora sat up. Mom, why is it humming your name? game. Okay. I covered her ears. She pulled my hands down. Nora whispered, I know how to stop it. Hum or let it burn. Victor showed his gold tooth. Last hum wins. Nora gave one last hum. She took my place. I grabbed her red ribbons. They were freezing cold. Victor's green apron blurred. Her blue marble rolled away. Now candles hum one name, unless you hum back. Comment HUM",
+  "transcript": "In this town, Candles hum one name unless you hum back. I am Della, Nora Seven, Blue Marble, Victor Red Ribbon's Green Apron Gold Tooth. Last week, a man hummed back. The candle took him. lithium. Tonight one candle hummed Nora's name. I begged Victor, take my money. He shook his head. Victor said, only a name hummed back works. I hummed back. Nora, the candle went quiet. Nora smiled. Mom, I feel warm. Then the candle hummed again. It hummed my name. The candle hummed louder. Victor backed away. Nora sat up. Mom, why is it humming your name? the TV than your Laugh management Mario I covered her ears. She pulled my hands down. She whispered, I know how to stop it. Hum or let it burn? Victor showed his gold tooth. Last hum wins. Nora gave one last hum. She took my place. I grabbed her red ribbons. They were freezing cold. Victor's green apron blurred. Her blue marble rolled away. Now candles hum one name, unless you hum back. Comment HUM",
   "scenes": [
     {
       "id": "s1-01",
@@ -295,7 +295,7 @@
     {
       "id": "s1-04",
       "script": "Last week a man hummed back. The candle took him.",
-      "heard": "Last week, a man hummed back. The candle took him. time. 7",
+      "heard": "Last week, a man hummed back. The candle took him. lithium.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1031,7 +1031,7 @@
     {
       "id": "s1-12",
       "script": "Nora sat up. 'Mom, why is it humming your name?'",
-      "heard": "sat up. Mom, why is it humming your name? game. Okay.",
+      "heard": "sat up. Mom, why is it humming your name? the TV than your Laugh",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1143,7 +1143,7 @@
     {
       "id": "s1-13",
       "script": "I covered her ears. She pulled my hands down.",
-      "heard": "I covered her ears. She pulled my hands down.",
+      "heard": "management Mario I covered her ears. She pulled my hands down.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1244,112 +1244,112 @@
     },
     {
       "id": "s1-14",
-      "script": "Nora whispered, 'I know how to stop it.'",
-      "heard": "Nora whispered, I know how to stop it. Hum",
+      "script": "She whispered, 'I know how to stop it.'",
+      "heard": "She whispered, I know how to stop it. Hum",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
-          "text": "Nora",
-          "start": 39.0,
-          "end": 39.22
+          "text": "She",
+          "start": 39.02,
+          "end": 39.16
         },
         {
           "text": "whispered,",
-          "start": 39.22,
-          "end": 39.56
+          "start": 39.16,
+          "end": 39.34
         },
         {
           "text": "'I",
-          "start": 40.02,
-          "end": 40.04
+          "start": 39.86,
+          "end": 39.92
         },
         {
           "text": "know",
-          "start": 40.04,
-          "end": 40.22
+          "start": 39.92,
+          "end": 40.1
         },
         {
           "text": "how",
-          "start": 40.22,
-          "end": 40.44
+          "start": 40.1,
+          "end": 40.32
         },
         {
           "text": "to",
-          "start": 40.44,
-          "end": 40.6
+          "start": 40.32,
+          "end": 40.46
         },
         {
           "text": "stop",
-          "start": 40.6,
-          "end": 40.84
+          "start": 40.46,
+          "end": 40.72
         },
         {
           "text": "it.'",
-          "start": 40.84,
-          "end": 41.08
+          "start": 40.72,
+          "end": 40.94
         }
       ],
       "words_in_shot": [
         {
-          "text": "Nora",
+          "text": "She",
           "start": 0.0,
-          "end": 0.17
+          "end": 0.11
         },
         {
           "text": "whispered,",
-          "start": 0.17,
-          "end": 0.51
+          "start": 0.11,
+          "end": 0.29
         },
         {
           "text": "'I",
-          "start": 0.97,
-          "end": 1.03
+          "start": 0.81,
+          "end": 0.87
         },
         {
           "text": "know",
-          "start": 0.99,
-          "end": 1.17
+          "start": 0.87,
+          "end": 1.05
         },
         {
           "text": "how",
-          "start": 1.17,
-          "end": 1.39
+          "start": 1.05,
+          "end": 1.27
         },
         {
           "text": "to",
-          "start": 1.39,
-          "end": 1.55
+          "start": 1.27,
+          "end": 1.41
         },
         {
           "text": "stop",
-          "start": 1.55,
-          "end": 1.79
+          "start": 1.41,
+          "end": 1.67
         },
         {
           "text": "it.'",
-          "start": 1.79,
-          "end": 2.03
+          "start": 1.67,
+          "end": 1.89
         }
       ]
     },
     {
       "id": "s1-15",
       "script": "Hum, or let it burn?",
-      "heard": "or let it burn. Victor",
+      "heard": "or let it burn? Victor",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
           "text": "Hum,",
-          "start": 41.84,
-          "end": 42.2
+          "start": 41.78,
+          "end": 42.22
         },
         {
           "text": "or",
-          "start": 42.2,
+          "start": 42.22,
           "end": 42.5
         },
         {
@@ -1372,11 +1372,11 @@
         {
           "text": "Hum,",
           "start": 0.0,
-          "end": 0.15
+          "end": 0.17
         },
         {
           "text": "or",
-          "start": 0.15,
+          "start": 0.17,
           "end": 0.45
         },
         {
@@ -1406,12 +1406,12 @@
       "words_global": [
         {
           "text": "Victor",
-          "start": 44.7,
-          "end": 45.18
+          "start": 44.76,
+          "end": 45.2
         },
         {
           "text": "showed",
-          "start": 45.18,
+          "start": 45.2,
           "end": 45.56
         },
         {
@@ -1449,11 +1449,11 @@
         {
           "text": "Victor",
           "start": 0.0,
-          "end": 0.13
+          "end": 0.15
         },
         {
           "text": "showed",
-          "start": 0.13,
+          "start": 0.15,
           "end": 0.51
         },
         {
