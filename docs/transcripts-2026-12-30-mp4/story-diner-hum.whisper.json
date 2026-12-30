@@ -2,9 +2,9 @@
   "slug": "story-diner-hum",
   "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
   "scenes_checked": 22,
-  "scenes_matched": 21,
-  "avg_word_accuracy": 0.994,
-  "transcript": "In this town, Candles hum one name unless you hum back. I am Della, Nora Seven, Blue Marble, Victor Red Ribbon's Green Apron Gold Tooth. Last week, a man hummed back. The candle took him. phone ring. chat. Tonight one candle hummed Nora's name. I begged Victor, take my money. He shook his head. Victor said, only a name hummed back works. I hummed back. Nora, the candle went quiet. Nora smiled. Mom, I feel warm. Then the candle hummed again. It hummed my name. The candle hummed louder. Victor backed away. Nora sat up. Mom, why is it humming your name? game. 7 I covered her ears. She pulled my hands down. Norah whispered. I know how to stop it. Hum or let it burn. Victor showed his gold tooth. Last hum wins. Nora gave one last hum. She took my place. I grabbed her red ribbons. They were freezing cold. Victor's green apron blurred. Her blue marble rolled away. Now candles hum one name, unless you hum back. Comment HUM",
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, Candles hum one name unless you hum back. I am Della, Nora Seven, Blue Marble, Victor Red Ribbon's Green Apron Gold Tooth. Last week, a man hummed back. The candle took him. You willn't want to. You need a good BramCom. Tonight one candle hummed Nora's name. I begged Victor, take my money. He shook his head. Victor said, only a name hummed back works. I hummed back. Nora, the candle went quiet. Nora smiled. Mom, I feel warm. Then the candle hummed again. It hummed my name. The candle hummed louder. Victor backed away. Nora sat up. Mom, why is it humming your name? your team. I covered her ears. She pulled my hands down. She whispered, I know how to stop it. Hum or let it burn. Victor showed his gold tooth. Last hum wins. Nora gave one last hum. She took my place. I grabbed her red ribbons. They were freezing cold. Victor's green apron blurred. Her blue marble rolled away. Now candles hum one name, unless you hum back. Comment HUM",
   "scenes": [
     {
       "id": "s1-01",
@@ -295,7 +295,7 @@
     {
       "id": "s1-04",
       "script": "Last week a man hummed back. The candle took him.",
-      "heard": "Last week, a man hummed back. The candle took him. phone ring. chat.",
+      "heard": "Last week, a man hummed back. The candle took him. You willn't want to. You need a good BramCom .suit",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1031,7 +1031,7 @@
     {
       "id": "s1-12",
       "script": "Nora sat up. 'Mom, why is it humming your name?'",
-      "heard": "Nora sat up. Mom, why is it humming your name? game. 7",
+      "heard": "Nora sat up. Mom, why is it humming your name? your team.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1244,98 +1244,93 @@
     },
     {
       "id": "s1-14",
-      "script": "Nora whispered, 'I know how to stop it.'",
-      "heard": "Norah whispered. I know how to stop it. Hum",
-      "match": false,
-      "accuracy": 0.875,
-      "mismatches": [
-        {
-          "script": "Nora",
-          "heard": "Norah"
-        }
-      ],
+      "script": "She whispered, 'I know how to stop it.'",
+      "heard": "She whispered, I know how to stop it. Hum",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
       "words_global": [
         {
-          "text": "Nora",
-          "start": 39.0,
-          "end": 39.34
+          "text": "She",
+          "start": 39.04,
+          "end": 39.18
         },
         {
           "text": "whispered,",
-          "start": 39.34,
-          "end": 39.6
+          "start": 39.18,
+          "end": 39.36
         },
         {
           "text": "'I",
-          "start": 40.04,
-          "end": 40.06
+          "start": 39.88,
+          "end": 39.92
         },
         {
           "text": "know",
-          "start": 40.06,
-          "end": 40.24
+          "start": 39.92,
+          "end": 40.12
         },
         {
           "text": "how",
-          "start": 40.24,
-          "end": 40.46
+          "start": 40.12,
+          "end": 40.34
         },
         {
           "text": "to",
-          "start": 40.46,
-          "end": 40.62
+          "start": 40.34,
+          "end": 40.48
         },
         {
           "text": "stop",
-          "start": 40.62,
-          "end": 40.86
+          "start": 40.48,
+          "end": 40.72
         },
         {
           "text": "it.'",
-          "start": 40.86,
-          "end": 41.08
+          "start": 40.72,
+          "end": 40.96
         }
       ],
       "words_in_shot": [
         {
-          "text": "Nora",
+          "text": "She",
           "start": 0.0,
-          "end": 0.29
+          "end": 0.13
         },
         {
           "text": "whispered,",
-          "start": 0.29,
-          "end": 0.55
+          "start": 0.13,
+          "end": 0.31
         },
         {
           "text": "'I",
-          "start": 0.99,
-          "end": 1.05
+          "start": 0.83,
+          "end": 0.89
         },
         {
           "text": "know",
-          "start": 1.01,
-          "end": 1.19
+          "start": 0.87,
+          "end": 1.07
         },
         {
           "text": "how",
-          "start": 1.19,
-          "end": 1.41
+          "start": 1.07,
+          "end": 1.29
         },
         {
           "text": "to",
-          "start": 1.41,
-          "end": 1.57
+          "start": 1.29,
+          "end": 1.43
         },
         {
           "text": "stop",
-          "start": 1.57,
-          "end": 1.81
+          "start": 1.43,
+          "end": 1.67
         },
         {
           "text": "it.'",
-          "start": 1.81,
-          "end": 2.03
+          "start": 1.67,
+          "end": 1.91
         }
       ]
     },
@@ -1349,7 +1344,7 @@
       "words_global": [
         {
           "text": "Hum,",
-          "start": 41.84,
+          "start": 41.78,
           "end": 42.22
         },
         {
@@ -1411,7 +1406,7 @@
       "words_global": [
         {
           "text": "Victor",
-          "start": 44.72,
+          "start": 44.76,
           "end": 45.2
         },
         {

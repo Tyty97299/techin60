@@ -127,3 +127,8 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 
 ## 2026-12-30 05:45Z - batch-2026-12-30 pre-flight CI check
 - Opened `docs/CI-FAILURES.md` on main and checked the latest GitHub Actions runs in Tyty97299/techin60: the latest runs are 52466192738 (sync batch 2026-12-29 docs, success) and 52463095677 (render-1229-v1, success). Nothing is open and nothing says "re-run in progress". No fix was needed before building batch-2026-12-30.
+
+## 2026-12-30 07:20Z - batch-2026-12-30 build result
+- Built and released batch-2026-12-30 (5 new "In this fucking town" stories, 65.00 s each): run 52699221506 (workflow render-1230-v1.yml) completed success. Release https://github.com/Tyty97299/techin60/releases/tag/batch-2026-12-30 has 22 assets: 5 MP4, 5 contact sheets, 5 story JSON with plants, 5 caption txt, batch-2026-12-30.json, captions-batch-2026-12-30.md. No IPA. Nothing scheduled or posted (publishAt null).
+- Checks: template gate scripts/check-1230.mjs 5/5 OK; visual sanity scripts/sanity.mjs 5/5 PASS (1415 frames, 0 overlaps, 0 safe-zone exits); tsc OK; Whisper base.en on the final mix 22/22 lines word for word in all 5 stories (accuracy 1.0); Whisper base.en on every rendered MP4 22/22 lines word for word in all 5 stories (accuracy 1.0).
+- Failures hit and fixed during the build (all closed): Kokoro speed >1.4 and odd names made Whisper mishear lines; fixed by safe names, shorter lines and speed cap 1.46. MP4 AAC pass misheard "Nora" as "Norah" in story-diner-hum s1-14 and "red boots" as "ribbut" in story-post-click s4-19; fixed by rewording those two lines, re-mixing and re-rendering. Re-run 52699221506 passes.

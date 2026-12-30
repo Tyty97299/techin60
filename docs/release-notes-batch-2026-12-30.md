@@ -30,11 +30,11 @@ Five new Part 1 stories for 2026-12-30 under **In this fucking town**. Each is 6
 `openai-whisper` `base.en` run locally on the final mix of every story and again on every rendered MP4:\n
 | Story | Mix lines word for word | Avg accuracy (mix) | MP4 lines word for word | Avg accuracy (MP4) |
 | --- | --- | --- | --- | --- |
-| `story-diner-hum` | 22/22 | 1.0 | ?/? | ? |
-| `story-hall-knock` | 22/22 | 1.0 | ?/? | ? |
-| `story-library-tick` | 22/22 | 1.0 | ?/? | ? |
-| `story-post-click` | 22/22 | 1.0 | ?/? | ? |
-| `story-square-bells` | 22/22 | 1.0 | ?/? | ? |
+| `story-diner-hum` | 22/22 | 1.0 | 22/22 | 1.0 |
+| `story-hall-knock` | 22/22 | 1.0 | 22/22 | 1.0 |
+| `story-library-tick` | 22/22 | 1.0 | 22/22 | 1.0 |
+| `story-post-click` | 22/22 | 1.0 | 22/22 | 1.0 |
+| `story-square-bells` | 22/22 | 1.0 | 22/22 | 1.0 |
 \n## Checks\n
 - Template gate: `node scripts/check-1230.mjs` - 5/5 OK (own word at rule + payoff, plants said once before 9.0 s and paid off by 54.2 s, 'Now ...' closing on frame-one angle, 1-2 word title + first seven words + rule card to the last frame, hard cut to the exception at 9.0 s with locked camera, camera moves only in shots 5-13, twist 45.0 s, spoken + big one-word comment gate at 62.9 s).
 - Visual sanity: `node scripts/sanity.mjs <5 slugs>` - 5/5 PASS, 0 overlaps, 0 safe-zone exits, captions >= 48 px.
