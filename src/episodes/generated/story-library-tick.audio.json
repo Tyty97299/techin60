@@ -1,0 +1,1257 @@
+{
+  "slug": "story-library-tick",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s3-01": {
+      "audio": "audio/story-library-tick/s3-01.mp3",
+      "voice": "In this town, clocks tick one year, unless you stop them.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "clocks",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "tick",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "one",
+          "start": 1.15,
+          "end": 1.33
+        },
+        {
+          "text": "year,",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "unless",
+          "start": 1.53,
+          "end": 1.77
+        },
+        {
+          "text": "you",
+          "start": 1.77,
+          "end": 1.95
+        },
+        {
+          "text": "stop",
+          "start": 1.95,
+          "end": 2.11
+        },
+        {
+          "text": "them.",
+          "start": 2.11,
+          "end": 2.33
+        }
+      ],
+      "heard": "In this town, clocks tick one year unless you stop them.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-02": {
+      "audio": "audio/story-library-tick/s3-02.mp3",
+      "voice": "I am Marnie. Josie is seven. Red coat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Marnie.",
+          "start": 0.17,
+          "end": 0.47
+        },
+        {
+          "text": "Josie",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "is",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "seven.",
+          "start": 1.15,
+          "end": 1.37
+        },
+        {
+          "text": "Red",
+          "start": 1.83,
+          "end": 1.89
+        },
+        {
+          "text": "coat.",
+          "start": 1.83,
+          "end": 2.13
+        }
+      ],
+      "heard": "I am Marnie, Josie is seven, red coat,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-03": {
+      "audio": "audio/story-library-tick/s3-03.mp3",
+      "voice": "Miles: blue ribbon, silver glasses, gold watch.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miles:",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "blue",
+          "start": 0.15,
+          "end": 0.65
+        },
+        {
+          "text": "ribbon,",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "silver",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "glasses,",
+          "start": 1.27,
+          "end": 1.75
+        },
+        {
+          "text": "gold",
+          "start": 2.01,
+          "end": 2.09
+        },
+        {
+          "text": "watch.",
+          "start": 2.09,
+          "end": 2.37
+        }
+      ],
+      "heard": "miles, blue ribbon, silver glasses, gold watch.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-04": {
+      "audio": "audio/story-library-tick/s3-04.mp3",
+      "voice": "Last winter Miles froze the clock. His son died at once.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "winter",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "Miles",
+          "start": 0.33,
+          "end": 0.63
+        },
+        {
+          "text": "froze",
+          "start": 0.63,
+          "end": 0.99
+        },
+        {
+          "text": "the",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "clock.",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "His",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "son",
+          "start": 1.77,
+          "end": 1.91
+        },
+        {
+          "text": "died",
+          "start": 1.91,
+          "end": 2.09
+        },
+        {
+          "text": "at",
+          "start": 2.09,
+          "end": 2.21
+        },
+        {
+          "text": "once.",
+          "start": 2.21,
+          "end": 2.33
+        }
+      ],
+      "heard": "Last winter miles froze the clock. His son died at once. for joining us in our",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-05": {
+      "audio": "audio/story-library-tick/s3-05.mp3",
+      "voice": "Josie has the fever. Miles points at the great clock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.37
+        },
+        {
+          "text": "has",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "the",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "fever.",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "Miles",
+          "start": 1.39,
+          "end": 1.45
+        },
+        {
+          "text": "points",
+          "start": 1.39,
+          "end": 1.69
+        },
+        {
+          "text": "at",
+          "start": 1.69,
+          "end": 1.95
+        },
+        {
+          "text": "the",
+          "start": 1.95,
+          "end": 2.01
+        },
+        {
+          "text": "great",
+          "start": 2.01,
+          "end": 2.19
+        },
+        {
+          "text": "clock.",
+          "start": 2.19,
+          "end": 2.43
+        }
+      ],
+      "heard": "world Josie has the fever, Miles points at the great clock.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-06": {
+      "audio": "audio/story-library-tick/s3-06.mp3",
+      "voice": "Each tick gives her one year. I pay it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Each",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "tick",
+          "start": 0.09,
+          "end": 0.37
+        },
+        {
+          "text": "gives",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "her",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "one",
+          "start": 0.77,
+          "end": 0.93
+        },
+        {
+          "text": "year.",
+          "start": 0.93,
+          "end": 1.15
+        },
+        {
+          "text": "I",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "pay",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "it.",
+          "start": 1.71,
+          "end": 1.93
+        }
+      ],
+      "heard": "Each tick gives her one year. I pay it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-07": {
+      "audio": "audio/story-library-tick/s3-07.mp3",
+      "voice": "I wind. My hair turns white.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "wind.",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "My",
+          "start": 0.71,
+          "end": 0.81
+        },
+        {
+          "text": "hair",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "turns",
+          "start": 1.01,
+          "end": 1.31
+        },
+        {
+          "text": "white.",
+          "start": 1.31,
+          "end": 1.57
+        }
+      ],
+      "heard": "I wind, my hair turns white. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-08": {
+      "audio": "audio/story-library-tick/s3-08.mp3",
+      "voice": "I wind harder. My hands turn to paper.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wind",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "harder.",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "My",
+          "start": 0.97,
+          "end": 1.05
+        },
+        {
+          "text": "hands",
+          "start": 1.05,
+          "end": 1.31
+        },
+        {
+          "text": "turn",
+          "start": 1.31,
+          "end": 1.55
+        },
+        {
+          "text": "to",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "paper.",
+          "start": 1.71,
+          "end": 1.89
+        }
+      ],
+      "heard": "wind harder, my hands turn to paper.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-09": {
+      "audio": "audio/story-library-tick/s3-09.mp3",
+      "voice": "I wind every night. I forget my own name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "wind",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "every",
+          "start": 0.27,
+          "end": 0.61
+        },
+        {
+          "text": "night.",
+          "start": 0.61,
+          "end": 0.95
+        },
+        {
+          "text": "I",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "forget",
+          "start": 1.35,
+          "end": 1.57
+        },
+        {
+          "text": "my",
+          "start": 1.57,
+          "end": 1.79
+        },
+        {
+          "text": "own",
+          "start": 1.79,
+          "end": 2.01
+        },
+        {
+          "text": "name.",
+          "start": 2.01,
+          "end": 2.25
+        }
+      ],
+      "heard": "I wind every night. I forget my own name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-10": {
+      "audio": "audio/story-library-tick/s3-10.mp3",
+      "voice": "Miles said, 'One more night will finish you.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miles",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "'One",
+          "start": 0.87,
+          "end": 0.93
+        },
+        {
+          "text": "more",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "text": "night",
+          "start": 1.13,
+          "end": 1.45
+        },
+        {
+          "text": "will",
+          "start": 1.45,
+          "end": 1.69
+        },
+        {
+          "text": "finish",
+          "start": 1.69,
+          "end": 1.99
+        },
+        {
+          "text": "you.'",
+          "start": 1.99,
+          "end": 2.35
+        }
+      ],
+      "heard": "Miles said, one more night will finish you. Josie",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-11": {
+      "audio": "audio/story-library-tick/s3-11.mp3",
+      "voice": "Josie opened her eyes. 'Mom, you are so old.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "text": "opened",
+          "start": 0.35,
+          "end": 0.53
+        },
+        {
+          "text": "her",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "eyes.",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "'Mom,",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "you",
+          "start": 1.73,
+          "end": 1.83
+        },
+        {
+          "text": "are",
+          "start": 1.83,
+          "end": 1.93
+        },
+        {
+          "text": "so",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "old.'",
+          "start": 2.13,
+          "end": 2.37
+        }
+      ],
+      "heard": "opened her eyes. Mom, you are so old.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-12": {
+      "audio": "audio/story-library-tick/s3-12.mp3",
+      "voice": "I looked in the clock glass. I was eighty.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "looked",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "in",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "the",
+          "start": 0.43,
+          "end": 0.51
+        },
+        {
+          "text": "clock",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "glass.",
+          "start": 0.67,
+          "end": 0.99
+        },
+        {
+          "text": "I",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "was",
+          "start": 1.47,
+          "end": 1.59
+        },
+        {
+          "text": "eighty.",
+          "start": 1.59,
+          "end": 1.79
+        }
+      ],
+      "heard": "I looked in the clock glass. I was 80.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-13": {
+      "audio": "audio/story-library-tick/s3-13.mp3",
+      "voice": "'Stop the clock, she dies. Turn, or die.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "'Stop",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "clock,",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "she",
+          "start": 0.75,
+          "end": 0.87
+        },
+        {
+          "text": "dies.",
+          "start": 0.87,
+          "end": 1.17
+        },
+        {
+          "text": "Turn,",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "or",
+          "start": 1.85,
+          "end": 2.13
+        },
+        {
+          "text": "die.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ],
+      "heard": "Stop the clock, she dies, turn or die.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-14": {
+      "audio": "audio/story-library-tick/s3-14.mp3",
+      "voice": "I put my hand on the great clock's weight.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.33
+        },
+        {
+          "text": "hand",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "on",
+          "start": 0.65,
+          "end": 0.85
+        },
+        {
+          "text": "the",
+          "start": 0.85,
+          "end": 0.93
+        },
+        {
+          "text": "great",
+          "start": 0.93,
+          "end": 1.11
+        },
+        {
+          "text": "clock's",
+          "start": 1.11,
+          "end": 1.49
+        },
+        {
+          "text": "weight.",
+          "start": 1.49,
+          "end": 1.69
+        }
+      ],
+      "heard": "I put my hand on the great clock's weight. Turn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-15": {
+      "audio": "audio/story-library-tick/s3-15.mp3",
+      "voice": "Turn the last year, or stop the clock?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Turn",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.27
+        },
+        {
+          "text": "last",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "year,",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "or",
+          "start": 0.69,
+          "end": 0.99
+        },
+        {
+          "text": "stop",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "the",
+          "start": 1.19,
+          "end": 1.39
+        },
+        {
+          "text": "clock?",
+          "start": 1.39,
+          "end": 1.63
+        }
+      ],
+      "heard": "the last year or stop the clock. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-16": {
+      "audio": "audio/story-library-tick/s3-16.mp3",
+      "voice": "I stop the clock. One tick. Josie woke.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "stop",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.51
+        },
+        {
+          "text": "clock.",
+          "start": 0.51,
+          "end": 0.71
+        },
+        {
+          "text": "One",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "tick.",
+          "start": 1.25,
+          "end": 1.55
+        },
+        {
+          "text": "Josie",
+          "start": 1.91,
+          "end": 2.23
+        },
+        {
+          "text": "woke.",
+          "start": 2.23,
+          "end": 2.45
+        }
+      ],
+      "heard": "stop the clock, one tick, Josie Woke.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-17": {
+      "audio": "audio/story-library-tick/s3-17.mp3",
+      "voice": "Miles removed silver glasses. 'You died last winter.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Miles",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "removed",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "text": "silver",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "glasses.",
+          "start": 0.65,
+          "end": 1.11
+        },
+        {
+          "text": "'You",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "died",
+          "start": 1.47,
+          "end": 1.61
+        },
+        {
+          "text": "last",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "winter.'",
+          "start": 1.81,
+          "end": 2.21
+        }
+      ],
+      "heard": "Miles removed silver glasses. You died last winter.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-18": {
+      "audio": "audio/story-library-tick/s3-18.mp3",
+      "voice": "Josie sat up in her red coat and hugged me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Josie",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "text": "sat",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "up",
+          "start": 0.57,
+          "end": 0.73
+        },
+        {
+          "text": "in",
+          "start": 0.73,
+          "end": 0.83
+        },
+        {
+          "text": "her",
+          "start": 0.83,
+          "end": 0.93
+        },
+        {
+          "text": "red",
+          "start": 0.93,
+          "end": 1.07
+        },
+        {
+          "text": "coat",
+          "start": 1.07,
+          "end": 1.35
+        },
+        {
+          "text": "and",
+          "start": 1.35,
+          "end": 1.65
+        },
+        {
+          "text": "hugged",
+          "start": 1.65,
+          "end": 1.83
+        },
+        {
+          "text": "me.",
+          "start": 1.83,
+          "end": 2.07
+        }
+      ],
+      "heard": "Josie sat up in her red coat and hugged me. Her",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-19": {
+      "audio": "audio/story-library-tick/s3-19.mp3",
+      "voice": "Her blue ribbon fell through my hand. The gold watch stopped.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "blue",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "ribbon",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "fell",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "text": "through",
+          "start": 0.69,
+          "end": 0.89
+        },
+        {
+          "text": "my",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "hand.",
+          "start": 1.05,
+          "end": 1.33
+        },
+        {
+          "text": "The",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "gold",
+          "start": 1.69,
+          "end": 1.83
+        },
+        {
+          "text": "watch",
+          "start": 1.83,
+          "end": 2.03
+        },
+        {
+          "text": "stopped.",
+          "start": 2.03,
+          "end": 2.39
+        }
+      ],
+      "heard": "blue ribbon fell through my hand. The gold watch stopped.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-20": {
+      "audio": "audio/story-library-tick/s3-20.mp3",
+      "voice": "Now clocks tick one year, unless you stop them.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "clocks",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "tick",
+          "start": 0.35,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "year,",
+          "start": 0.87,
+          "end": 1.13
+        },
+        {
+          "text": "unless",
+          "start": 1.13,
+          "end": 1.49
+        },
+        {
+          "text": "you",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "stop",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "them.",
+          "start": 1.87,
+          "end": 2.13
+        }
+      ],
+      "heard": "Now clocks tick one year unless you stop them.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-21": {
+      "audio": "audio/story-library-tick/s3-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-22": {
+      "audio": "audio/story-library-tick/s3-22.mp3",
+      "voice": "Comment TICK.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.816,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "TICK.",
+          "start": 0.27,
+          "end": 0.53
+        }
+      ],
+      "heard": "tick",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

@@ -1,0 +1,1247 @@
+{
+  "slug": "story-post-click",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s4-01": {
+      "audio": "audio/story-post-click/s4-01.mp3",
+      "voice": "In this town, stamps click one year, unless you tear them.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "stamps",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "click",
+          "start": 0.85,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "year,",
+          "start": 1.35,
+          "end": 1.59
+        },
+        {
+          "text": "unless",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "you",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "text": "tear",
+          "start": 2.01,
+          "end": 2.17
+        },
+        {
+          "text": "them.",
+          "start": 2.17,
+          "end": 2.35
+        }
+      ],
+      "heard": "In this town, stamps click one year unless you tear them.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-02": {
+      "audio": "audio/story-post-click/s4-02.mp3",
+      "voice": "I am Owen. Pearl, six. Red boots.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Owen.",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "Pearl,",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "six.",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "Red",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "boots.",
+          "start": 1.61,
+          "end": 1.89
+        }
+      ],
+      "heard": "I am Owen, Pearl 6, Red Boots, Roy,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-03": {
+      "audio": "audio/story-post-click/s4-03.mp3",
+      "voice": "Roy: paper crown, brass scale, green hat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Roy:",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "paper",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "crown,",
+          "start": 0.53,
+          "end": 0.87
+        },
+        {
+          "text": "brass",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "scale,",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "green",
+          "start": 1.71,
+          "end": 1.83
+        },
+        {
+          "text": "hat.",
+          "start": 1.83,
+          "end": 2.09
+        }
+      ],
+      "heard": "Paper Crown, Brass Scale, Green Hat.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-04": {
+      "audio": "audio/story-post-click/s4-04.mp3",
+      "voice": "Last month a man tore his stamp. It clicked anyway.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "month",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.45,
+          "end": 0.55
+        },
+        {
+          "text": "man",
+          "start": 0.55,
+          "end": 0.75
+        },
+        {
+          "text": "tore",
+          "start": 0.75,
+          "end": 0.97
+        },
+        {
+          "text": "his",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "stamp.",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "It",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "clicked",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "anyway.",
+          "start": 1.95,
+          "end": 2.35
+        }
+      ],
+      "heard": "Last month, a man tore his stamp. It clicked anyway. through or you'd love",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-05": {
+      "audio": "audio/story-post-click/s4-05.mp3",
+      "voice": "I am sick. I mail letters for help every night.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.11,
+          "end": 0.21
+        },
+        {
+          "text": "sick.",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "I",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "mail",
+          "start": 0.87,
+          "end": 1.01
+        },
+        {
+          "text": "letters",
+          "start": 1.01,
+          "end": 1.29
+        },
+        {
+          "text": "for",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "help",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "every",
+          "start": 1.77,
+          "end": 2.01
+        },
+        {
+          "text": "night.",
+          "start": 2.01,
+          "end": 2.35
+        }
+      ],
+      "heard": "to I am sick. I mail letters for help every night.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-06": {
+      "audio": "audio/story-post-click/s4-06.mp3",
+      "voice": "Each stamp clicks one year off my life.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Each",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "stamp",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "clicks",
+          "start": 0.39,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "year",
+          "start": 0.93,
+          "end": 1.11
+        },
+        {
+          "text": "off",
+          "start": 1.11,
+          "end": 1.27
+        },
+        {
+          "text": "my",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "life.",
+          "start": 1.43,
+          "end": 1.69
+        }
+      ],
+      "heard": "Each stamp clicks one year off my life.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-07": {
+      "audio": "audio/story-post-click/s4-07.mp3",
+      "voice": "I press the stamp. It clicks.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "press",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "the",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "stamp.",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "It",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "clicks.",
+          "start": 1.03,
+          "end": 1.25
+        }
+      ],
+      "heard": "I press the stamp. It clicks. Ten",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-08": {
+      "audio": "audio/story-post-click/s4-08.mp3",
+      "voice": "Ten letters later, my hair turns white.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ten",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "letters",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "later,",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "my",
+          "start": 0.95,
+          "end": 1.05
+        },
+        {
+          "text": "hair",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "turns",
+          "start": 1.25,
+          "end": 1.53
+        },
+        {
+          "text": "white.",
+          "start": 1.53,
+          "end": 1.77
+        }
+      ],
+      "heard": "letters later, my hair turns white.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-09": {
+      "audio": "audio/story-post-click/s4-09.mp3",
+      "voice": "Pearl begs me to stop. I tell her I am fine.",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Pearl",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "begs",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "me",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "to",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "stop.",
+          "start": 0.73,
+          "end": 1.01
+        },
+        {
+          "text": "I",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "tell",
+          "start": 1.39,
+          "end": 1.57
+        },
+        {
+          "text": "her",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "I",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "am",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "fine.",
+          "start": 1.99,
+          "end": 2.25
+        }
+      ],
+      "heard": "Pearl begs me to stop. I tell her I am fine.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-10": {
+      "audio": "audio/story-post-click/s4-10.mp3",
+      "voice": "Roy said, 'Every click is one year gone.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Roy",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "'Every",
+          "start": 0.75,
+          "end": 0.83
+        },
+        {
+          "text": "click",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "is",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "one",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "year",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "gone.'",
+          "start": 1.85,
+          "end": 2.15
+        }
+      ],
+      "heard": "Roy said, Every click is one year gone. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-11": {
+      "audio": "audio/story-post-click/s4-11.mp3",
+      "voice": "One night I wake up strong. My cough is gone.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "night",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "I",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "wake",
+          "start": 0.51,
+          "end": 0.63
+        },
+        {
+          "text": "up",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "strong.",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "My",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "cough",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "is",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "gone.",
+          "start": 1.95,
+          "end": 2.17
+        }
+      ],
+      "heard": "night I wake up strong. My cough is gone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-12": {
+      "audio": "audio/story-post-click/s4-12.mp3",
+      "voice": "My hair turns black. Pearl sleeps all day.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "hair",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "turns",
+          "start": 0.29,
+          "end": 0.57
+        },
+        {
+          "text": "black.",
+          "start": 0.57,
+          "end": 0.89
+        },
+        {
+          "text": "Pearl",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "sleeps",
+          "start": 1.39,
+          "end": 1.65
+        },
+        {
+          "text": "all",
+          "start": 1.65,
+          "end": 1.97
+        },
+        {
+          "text": "day.",
+          "start": 1.97,
+          "end": 2.19
+        }
+      ],
+      "heard": "My hair turns black. Pearl sleeps all day.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-13": {
+      "audio": "audio/story-post-click/s4-13.mp3",
+      "voice": "Roy grabbed my arm. 'Your sister has been busy.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Roy",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "grabbed",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "my",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "arm.",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "'Your",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "sister",
+          "start": 1.23,
+          "end": 1.53
+        },
+        {
+          "text": "has",
+          "start": 1.53,
+          "end": 1.85
+        },
+        {
+          "text": "been",
+          "start": 1.85,
+          "end": 2.11
+        },
+        {
+          "text": "busy.'",
+          "start": 2.11,
+          "end": 2.37
+        }
+      ],
+      "heard": "Roy grabbed my arm. Your sister has been busy.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-14": {
+      "audio": "audio/story-post-click/s4-14.mp3",
+      "voice": "I watched Pearl sleep. She held an envelope.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "watched",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Pearl",
+          "start": 0.31,
+          "end": 0.55
+        },
+        {
+          "text": "sleep.",
+          "start": 0.55,
+          "end": 0.87
+        },
+        {
+          "text": "She",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "held",
+          "start": 1.33,
+          "end": 1.55
+        },
+        {
+          "text": "an",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "envelope.",
+          "start": 1.69,
+          "end": 1.89
+        }
+      ],
+      "heard": "I watched Pearl sleep. She held an envelope. Send",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-15": {
+      "audio": "audio/story-post-click/s4-15.mp3",
+      "voice": "Send the last letter, or tear the stamp?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Send",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "last",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "letter,",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "or",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "tear",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "the",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "stamp?",
+          "start": 1.43,
+          "end": 1.69
+        }
+      ],
+      "heard": "the last letter or tear the stamp. Roy",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-16": {
+      "audio": "audio/story-post-click/s4-16.mp3",
+      "voice": "Roy raised his green hat. 'Read the address.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Roy",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "raised",
+          "start": 0.13,
+          "end": 0.39
+        },
+        {
+          "text": "his",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "green",
+          "start": 0.61,
+          "end": 0.81
+        },
+        {
+          "text": "hat.",
+          "start": 0.81,
+          "end": 1.15
+        },
+        {
+          "text": "'Read",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "text": "the",
+          "start": 1.53,
+          "end": 1.83
+        },
+        {
+          "text": "address.'",
+          "start": 1.83,
+          "end": 2.15
+        }
+      ],
+      "heard": "raised his green hat. Read the address.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-17": {
+      "audio": "audio/story-post-click/s4-17.mp3",
+      "voice": "Every click took a year from Pearl. She saved me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "click",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "took",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "a",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "text": "year",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "from",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "Pearl.",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "She",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "saved",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "me.",
+          "start": 2.01,
+          "end": 2.35
+        }
+      ],
+      "heard": "Every click took a year from Pearl. She saved me.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-18": {
+      "audio": "audio/story-post-click/s4-18.mp3",
+      "voice": "I picked Pearl up. Her paper crown dropped.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "picked",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "Pearl",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "up.",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "Her",
+          "start": 1.11,
+          "end": 1.17
+        },
+        {
+          "text": "paper",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "crown",
+          "start": 1.31,
+          "end": 1.69
+        },
+        {
+          "text": "dropped.",
+          "start": 1.69,
+          "end": 2.05
+        }
+      ],
+      "heard": "I picked Pearl up. Her paper crown dropped.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-19": {
+      "audio": "audio/story-post-click/s4-19.mp3",
+      "voice": "The brass scale showed eighty years. Her red boots still fit.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "brass",
+          "start": 0.05,
+          "end": 0.17
+        },
+        {
+          "text": "scale",
+          "start": 0.17,
+          "end": 0.53
+        },
+        {
+          "text": "showed",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "eighty",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "years.",
+          "start": 0.97,
+          "end": 1.25
+        },
+        {
+          "text": "Her",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "red",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "boots",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "still",
+          "start": 1.89,
+          "end": 2.09
+        },
+        {
+          "text": "fit.",
+          "start": 2.09,
+          "end": 2.27
+        }
+      ],
+      "heard": "The brass scale showed 80 years. Her red boots still fit.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-20": {
+      "audio": "audio/story-post-click/s4-20.mp3",
+      "voice": "Now stamps click one year, unless you tear them.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "stamps",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "click",
+          "start": 0.35,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.95
+        },
+        {
+          "text": "year,",
+          "start": 0.95,
+          "end": 1.19
+        },
+        {
+          "text": "unless",
+          "start": 1.19,
+          "end": 1.57
+        },
+        {
+          "text": "you",
+          "start": 1.57,
+          "end": 1.79
+        },
+        {
+          "text": "tear",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "them.",
+          "start": 1.95,
+          "end": 2.15
+        }
+      ],
+      "heard": "Now stamps click one year unless you tear them.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-21": {
+      "audio": "audio/story-post-click/s4-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s4-22": {
+      "audio": "audio/story-post-click/s4-22.mp3",
+      "voice": "Comment CLICK.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.864,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "CLICK.",
+          "start": 0.27,
+          "end": 0.55
+        }
+      ],
+      "heard": "Click",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

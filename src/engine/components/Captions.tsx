@@ -8,6 +8,7 @@ import type {Scene, SceneAudio} from '../types';
 const INK = '#12203A';
 
 const normWord = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+const NUM_TOKEN = /^(\d[\d,]*|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)$/;
 
 /**
  * Big, high-contrast lower-third captions (min 48 px, thick 6 px dark outline
@@ -45,6 +46,7 @@ export const CaptionsView: React.FC<{
   // Whole clause stays on one card: fewer lines get 54 px, longer clauses step down to 48 px.
   const fontSize = chunkText.length > 66 ? 48 : chunkText.length > 52 ? 50 : chunkText.length > 36 ? 52 : 54;
   const key = keyWord ? normWord(keyWord) : '';
+  const names = (scene.captionNames || []).map(normWord);
 
   // Index of the word being spoken right now (-1 before the first word).
   let current = -1;
@@ -88,21 +90,27 @@ export const CaptionsView: React.FC<{
       >
         {active.words.map((w, i) => {
           const isCurrent = i === current;
-          const isKey = key.length > 0 && normWord(w.text) === key;
+          const nw = normWord(w.text);
+          const isKey = key.length > 0 && nw === key;
+          const isName = names.includes(nw);
+          const isNum = NUM_TOKEN.test(nw);
+          const isAccent = isKey || isName || isNum;
           return (
             <span
               key={`${w.text}-${i}`}
               style={{
                 display: 'inline-block',
                 margin: '0 0.17em',
-                color: isKey ? accent : '#FFFFFF',
-                WebkitTextStroke: isKey ? '6px #081020' : isCurrent ? '5px #12203A' : '6px #12203A',
+                color: isAccent ? accent : '#FFFFFF',
+                WebkitTextStroke: isAccent ? '6px #081020' : isCurrent ? '5px #12203A' : '6px #12203A',
                 paintOrder: 'stroke fill',
                 ...(isKey
                   ? {padding: '0 8px 2px', transform: 'scale(1.08)', textShadow: '0 3px 0 rgba(8,16,32,0.4)'}
                   : isCurrent
                     ? {background: INK, borderRadius: 14, padding: '0 10px 2px'}
-                    : {}),
+                    : isAccent
+                      ? {padding: '0 4px 2px'}
+                      : {}),
               }}
             >
               {w.text}

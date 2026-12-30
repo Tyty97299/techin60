@@ -1,0 +1,2688 @@
+{
+  "slug": "story-post-click",
+  "title": "One Click",
+  "topic": "In this town, stamps click one year, unless you tear them.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-30",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2026-12-30",
+  "experiment": "Own word CLICK spoken at the rule (0.8 s), at the twist payoff (48.0 s) and in the closing line, with a signature stamp click; 4 plants (red boots, paper crown, brass scale, green hat) said once by 9 s and all paid off by 54 s; closing line 'Now stamps click one year, unless you tear them.' on frame one's angle; first frame shows hero big, rule card, 2-word title ONE CLICK and the first seven words; hard cut to the exception at 9.0 s with a locked camera, camera moves only in the escalation block (shots 5-13); twist at 45.0 s; small payoff at 51 s; caption question 'Can Owen save his sister?'.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-30: rule line on frame 1 and line 1 (finished by 3.2 s, number + loophole + own word), rule card on screen to the last frame, 2-word title + first 7 words on screen, hero big by 1.5 s, hard cut to the exception at 9.0 s with a locked camera, camera moves only in the escalation block (shots 5-13), plants paid off, twist at 45.0 s, closing line 'Now ...' on frame one's angle, silent sting, one-word comment gate COMMENT CLICK.",
+  "hookType": "rule-own-word",
+  "hookScore": 8.8,
+  "altHooks": [
+    "In this town, stamps click one year, unless you tear them.",
+    "Now stamps click one year, unless you tear them.",
+    "Send the last letter, or tear the stamp?"
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "CLICK",
+  "commentWord": "CLICK",
+  "ownWord": "CLICK",
+  "sigSfx": "click",
+  "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+  "closingLine": "Now stamps click one year, unless you tear them.",
+  "titleWords": [
+    "One",
+    "Click"
+  ],
+  "captionQuestion": "Can Owen save his sister?",
+  "vote": "SEND or TEAR",
+  "warm": false,
+  "storyNumber": 4,
+  "rule": "In this town, stamps click one year, unless you tear them.",
+  "keyNoun": "click",
+  "endRepeat": "ONE YEAR",
+  "names": [
+    "Owen",
+    "Pearl",
+    "Roy"
+  ],
+  "accent": "#FFC44D",
+  "accent2": "#FF5A4E",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "Post office stamps click one year unless you tear them. Can Owen save his sister? PART 1. Made-up story. Comment CLICK if you want the rest. #inthistown #storytime #postoffice #brotherstory #twistending",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#postoffice",
+    "#brotherstory",
+    "#twistending"
+  ],
+  "shotSummary": "22 shots in the post office on Bay Street: Owen (hero) is sick and mails letters for help while raising his little sister Pearl (six); Roy in his green hat runs the post office, where every stamp clicks one year off the sender's life, unless you tear it; the exception is shown at 9.0 s (a man tore a stamp and it clicked anyway); Owen wakes up strong while Pearl sleeps, and Roy shows him the letters: every click took a year from Pearl, who saved him; the closing line repeats the rule on frame one's angle and the gate is Comment CLICK.",
+  "plants": [
+    {
+      "name": "red boots",
+      "timeIn": 4.78,
+      "saidIn": "shot 2",
+      "timePaidOff": 55.68,
+      "paidOffIn": "shot 19"
+    },
+    {
+      "name": "paper crown",
+      "timeIn": 6.5,
+      "saidIn": "shot 3",
+      "timePaidOff": 52.18,
+      "paidOffIn": "shot 18"
+    },
+    {
+      "name": "brass scale",
+      "timeIn": 7.1,
+      "saidIn": "shot 3",
+      "timePaidOff": 54.1,
+      "paidOffIn": "shot 19"
+    },
+    {
+      "name": "green hat",
+      "timeIn": 7.76,
+      "saidIn": "shot 3",
+      "timePaidOff": 45.66,
+      "paidOffIn": "shot 16"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s4-01",
+      "voice": "In this town, stamps click one year, unless you tear them.",
+      "keyWord": "click",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "open",
+      "seconds": 3.2,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.3,
+      "hook": {
+        "style": "rule",
+        "big": "ONE CLICK",
+        "small": "IN THIS TOWN, STAMPS CLICK ONE YEAR,"
+      },
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 0.12,
+          "name": "click",
+          "volume": 0.14
+        },
+        {
+          "at": 2.25,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 190,
+          "y": 540,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "First frame: the rule line, rule card, 2-word title, first seven words, PART 1; hero big and readable; locked camera, no cut."
+    },
+    {
+      "id": "s4-02",
+      "voice": "I am Owen. Pearl, six. Red boots.",
+      "keyWord": "Pearl",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "stake",
+      "seconds": 2.8,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "PEARL, 6",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-03",
+      "voice": "Roy: paper crown, brass scale, green hat.",
+      "keyWord": "Roy",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-04",
+      "voice": "Last month a man tore his stamp. It clicked anyway.",
+      "keyWord": "tore",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "exception",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT CLICKED ANYWAY",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at postOffice."
+    },
+    {
+      "id": "s4-05",
+      "voice": "I am sick. I mail letters for help every night.",
+      "keyWord": "sick",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "I AM SICK",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-06",
+      "voice": "Each stamp clicks one year off my life.",
+      "keyWord": "clicks",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at postOffice."
+    },
+    {
+      "id": "s4-07",
+      "voice": "I press the stamp. It clicks.",
+      "keyWord": "clicks",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE YEAR GONE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-08",
+      "voice": "Ten letters later, my hair turns white.",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TEN LETTERS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-09",
+      "voice": "Pearl begs me to stop. I tell her I am fine.",
+      "keyWord": "stop",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-10",
+      "voice": "Roy said, 'Every click is one year gone.'",
+      "keyWord": "click",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "fear"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE YEAR GONE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at postOffice."
+    },
+    {
+      "id": "s4-11",
+      "voice": "One night I wake up strong. My cough is gone.",
+      "keyWord": "strong",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "I FEEL STRONG",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at postOffice."
+    },
+    {
+      "id": "s4-12",
+      "voice": "My hair turns black. Pearl sleeps all day.",
+      "keyWord": "black",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-13",
+      "voice": "Roy grabbed my arm. 'Your sister has been busy.'",
+      "keyWord": "sister",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "YOUR SISTER?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at postOffice.",
+      "voiceSpeed": 1.214
+    },
+    {
+      "id": "s4-14",
+      "voice": "I watched Pearl sleep. She held an envelope.",
+      "keyWord": "envelope",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-15",
+      "voice": "Send the last letter, or tear the stamp?",
+      "keyWord": "tear",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SEND or TEAR?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at postOffice."
+    },
+    {
+      "id": "s4-16",
+      "voice": "Roy raised his green hat. 'Read the address.'",
+      "keyWord": "address",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "twist": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "click",
+          "volume": 0.15
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "READ THE ADDRESS",
+          "x": 280,
+          "y": 420,
+          "rot": -5,
+          "size": 42,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at postOffice.",
+      "voiceSpeed": 1.178
+    },
+    {
+      "id": "s4-17",
+      "voice": "Every click took a year from Pearl. She saved me.",
+      "keyWord": "click",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        },
+        {
+          "at": 0.1,
+          "name": "click",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "PEARL SAVED ME",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at postOffice."
+    },
+    {
+      "id": "s4-18",
+      "voice": "I picked Pearl up. Her paper crown dropped.",
+      "keyWord": "crown",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -2,
+          1.56,
+          5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at postOffice."
+    },
+    {
+      "id": "s4-19",
+      "voice": "The brass scale showed eighty years. Her red boots still fit.",
+      "keyWord": "eighty",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "consequence": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "EIGHTY YEARS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at postOffice.",
+      "voiceSpeed": 1.323
+    },
+    {
+      "id": "s4-20",
+      "voice": "Now stamps click one year, unless you tear them.",
+      "keyWord": "click",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "closing",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.24
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "click",
+          "volume": 0.13
+        },
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "shot": "wide shot at postOffice."
+    },
+    {
+      "id": "s4-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25,
+        "flashAt": 0.0,
+        "shake": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "PEARL PAID FOR HIM",
+          "x": 540,
+          "y": 1200,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, locked low cut, flash, boom/bell and a burst sticker; own word again on screen."
+    },
+    {
+      "id": "s4-22",
+      "voice": "Comment CLICK.",
+      "keyWord": "CLICK",
+      "type": "story3d",
+      "set": "postOffice",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT CLICK",
+        "word": "CLICK",
+        "repeat": "ONE YEAR"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "voiceSpeed": 1.17,
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, STAMPS CLICK ONE YEAR, UNLESS YOU TEAR THEM.",
+      "captionNames": [
+        "Owen",
+        "Pearl",
+        "Roy"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "STAMPS CLICK YEARS"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.12,
+          "name": "click",
+          "volume": 0.12
+        }
+      ],
+      "shot": "One-word comment gate on frame one's angle: IN THIS FUCKING TOWN, loop pill (ONE YEAR), PART 1, MADE-UP STORY and COMMENT CLICK big on screen; spoken \"Comment CLICK.\" in the last 2.1 s; rule card stays to the last frame."
+    }
+  ]
+}

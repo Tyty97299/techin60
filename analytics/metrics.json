@@ -312,5 +312,38 @@
       "86 s videos (2.6% completion)"
     ],
     "decision": "Batch-2026-12-29 builds 5 new 'In this fucking town' rule stories (4 dark + 1 warm), each in one place with one choice, a named person at risk by 6 s, a yes/no question hook on frame 1 and line 1, a gut-punch twist at 45.0 s and a one-word comment gate. Ranking output: docs/rank-2026-12-29.txt."
+  },
+  "learning_2026_12_30": {
+    "date": "2026-12-30",
+    "source": "analytics/metrics.json numbers already on file (TikTok @tylian.dev via Zernio, last real pull 2026-12-21); no new numbers were invented.",
+    "winner": "story-elevator-remembers",
+    "winningPattern": "In this town rule story with one choice inside one place (1,285 views / 60 likes / 2 saves; 7.55x account average in docs/rank-2026-12-30.txt).",
+    "kept": [
+      "In this town story format only",
+      "one story in one place",
+      "65 s (1950 frames), never 86 s",
+      "named person at risk by 6.0 s",
+      "one fresh comment word per video",
+      "5 hashtags max inline, include #inthistown",
+      "twist near the end at 45.0 s",
+      "Kokoro multi-voice, no music"
+    ],
+    "upgrades_2026_12_30": [
+      "One ownable sound or word: heard inside the first 5 s at the rule, again at the payoff, and it is the comment word",
+      "Plants listed in each story JSON (name, time in, time paid off): 3-5 details said once before the trouble, each paid off by the end",
+      "Closing line is 'Now ...' plus the rule in about eight words, over frame one's angle",
+      "First frame: hero big and readable by 1.5 s, rule visible, on-screen title 1-2 words only; first seven words written word for word; rule card on screen to the last frame",
+      "Hard cut to the exception at 9-14 s and lock the camera on the horror beat; camera moves belong in the escalation block only"
+    ],
+    "dropped": [
+      "exaggerated tech videos",
+      "what-if videos",
+      "explainer videos",
+      "rule-only hooks with no person",
+      "type your name comment bait",
+      "86 s videos",
+      "question-hook-only opening without the rule on frame 1 (replaced by the 2026-12-30 rule-on-frame-1 template)"
+    ],
+    "decision": "Batch-2026-12-30 builds 5 new 'In this fucking town' rule stories (4 dark + 1 warm) with own word = comment word (HUM, KNOCK, TICK, CLICK, BELLS), 4 plants per story, 'Now ...' closing on frame one's angle, 2-word title + rule card to the last frame, hard cut to the exception at 9.0 s with locked camera, camera moves only in the escalation block. Nothing scheduled or posted (publishAt null). Ranking output: docs/rank-2026-12-30.txt."
   }
 }

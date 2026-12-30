@@ -1,0 +1,1267 @@
+{
+  "slug": "story-square-bells",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "oldman": "am_onyx",
+    "woman": "bf_emma"
+  },
+  "scenes": {
+    "s5-01": {
+      "audio": "audio/story-square-bells/s5-01.mp3",
+      "voice": "In this town, bells give one hour, unless you ring twice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "bells",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "text": "give",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "one",
+          "start": 1.01,
+          "end": 1.15
+        },
+        {
+          "text": "hour,",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "unless",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 1.91
+        },
+        {
+          "text": "ring",
+          "start": 1.91,
+          "end": 2.03
+        },
+        {
+          "text": "twice.",
+          "start": 2.03,
+          "end": 2.19
+        }
+      ],
+      "heard": "In this town, bells give one hour, unless you ring twice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-02": {
+      "audio": "audio/story-square-bells/s5-02.mp3",
+      "voice": "I am Lottie, eight. Red scarf, tin ring.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "Lottie,",
+          "start": 0.17,
+          "end": 0.49
+        },
+        {
+          "text": "eight.",
+          "start": 0.65,
+          "end": 0.75
+        },
+        {
+          "text": "Red",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "scarf,",
+          "start": 1.19,
+          "end": 1.47
+        },
+        {
+          "text": "tin",
+          "start": 1.77,
+          "end": 1.89
+        },
+        {
+          "text": "ring.",
+          "start": 1.89,
+          "end": 2.13
+        }
+      ],
+      "heard": "I am Lottie, eight, red scarf, tin ring.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-03": {
+      "audio": "audio/story-square-bells/s5-03.mp3",
+      "voice": "Leo keeps the square. He has a blue coat and silver key.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "keeps",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.39,
+          "end": 0.59
+        },
+        {
+          "text": "square.",
+          "start": 0.59,
+          "end": 0.77
+        },
+        {
+          "text": "He",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "text": "has",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "a",
+          "start": 1.27,
+          "end": 1.35
+        },
+        {
+          "text": "blue",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "coat",
+          "start": 1.51,
+          "end": 1.73
+        },
+        {
+          "text": "and",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "silver",
+          "start": 1.95,
+          "end": 2.17
+        },
+        {
+          "text": "key.",
+          "start": 2.17,
+          "end": 2.47
+        }
+      ],
+      "heard": "Leo keeps the square. He has a blue coat and silver key.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-04": {
+      "audio": "audio/story-square-bells/s5-04.mp3",
+      "voice": "Last winter Leo rang twice. Everyone saw someone.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "winter",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "Leo",
+          "start": 0.57,
+          "end": 0.63
+        },
+        {
+          "text": "rang",
+          "start": 0.63,
+          "end": 0.93
+        },
+        {
+          "text": "twice.",
+          "start": 0.93,
+          "end": 1.15
+        },
+        {
+          "text": "Everyone",
+          "start": 1.77,
+          "end": 1.83
+        },
+        {
+          "text": "saw",
+          "start": 1.81,
+          "end": 2.15
+        },
+        {
+          "text": "someone.",
+          "start": 2.15,
+          "end": 2.47
+        }
+      ],
+      "heard": "Last winter, Leo rang twice. Everyone saw someone. mi",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-05": {
+      "audio": "audio/story-square-bells/s5-05.mp3",
+      "voice": "Nana Gwen went in May. I ring once each night.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Gwen",
+          "start": 0.19,
+          "end": 0.51
+        },
+        {
+          "text": "went",
+          "start": 0.51,
+          "end": 0.65
+        },
+        {
+          "text": "in",
+          "start": 0.65,
+          "end": 0.79
+        },
+        {
+          "text": "May.",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "I",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "ring",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "once",
+          "start": 1.51,
+          "end": 1.73
+        },
+        {
+          "text": "each",
+          "start": 1.73,
+          "end": 1.97
+        },
+        {
+          "text": "night.",
+          "start": 1.97,
+          "end": 2.19
+        }
+      ],
+      "heard": "Nana Gwen went in May, I ring once each night.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-06": {
+      "audio": "audio/story-square-bells/s5-06.mp3",
+      "voice": "Nana gets one hour. I only hear wind.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "gets",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "one",
+          "start": 0.41,
+          "end": 0.67
+        },
+        {
+          "text": "hour.",
+          "start": 0.67,
+          "end": 0.89
+        },
+        {
+          "text": "I",
+          "start": 1.21,
+          "end": 1.29
+        },
+        {
+          "text": "only",
+          "start": 1.29,
+          "end": 1.47
+        },
+        {
+          "text": "hear",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "wind.",
+          "start": 1.71,
+          "end": 1.95
+        }
+      ],
+      "heard": "Nana gets one hour, I only hear wind.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-07": {
+      "audio": "audio/story-square-bells/s5-07.mp3",
+      "voice": "I want to see her. Leo shakes his head.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "want",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "to",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "see",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "her.",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "Leo",
+          "start": 1.03,
+          "end": 1.09
+        },
+        {
+          "text": "shakes",
+          "start": 1.09,
+          "end": 1.35
+        },
+        {
+          "text": "his",
+          "start": 1.35,
+          "end": 1.59
+        },
+        {
+          "text": "head.",
+          "start": 1.59,
+          "end": 1.85
+        }
+      ],
+      "heard": "I want to see her, Leo shakes his head.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-08": {
+      "audio": "audio/story-square-bells/s5-08.mp3",
+      "voice": "Leo said, 'Ring twice. The whole square shares.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "'Ring",
+          "start": 0.57,
+          "end": 0.71
+        },
+        {
+          "text": "twice.",
+          "start": 0.71,
+          "end": 1.03
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.49
+        },
+        {
+          "text": "whole",
+          "start": 1.49,
+          "end": 1.61
+        },
+        {
+          "text": "square",
+          "start": 1.61,
+          "end": 1.83
+        },
+        {
+          "text": "shares.'",
+          "start": 1.83,
+          "end": 2.21
+        }
+      ],
+      "heard": "Leo said, ring twice, the whole square shares.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-09": {
+      "audio": "audio/story-square-bells/s5-09.mp3",
+      "voice": "The whole square? I do not want to share Nana.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "whole",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "square?",
+          "start": 0.17,
+          "end": 0.45
+        },
+        {
+          "text": "I",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "do",
+          "start": 0.95,
+          "end": 1.05
+        },
+        {
+          "text": "not",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "want",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "to",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "share",
+          "start": 1.45,
+          "end": 1.71
+        },
+        {
+          "text": "Nana.",
+          "start": 1.71,
+          "end": 1.91
+        }
+      ],
+      "heard": "The whole square, I do not want to share Nana.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-10": {
+      "audio": "audio/story-square-bells/s5-10.mp3",
+      "voice": "Leo said, 'Nana loves this town.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.49
+        },
+        {
+          "text": "'Nana",
+          "start": 0.77,
+          "end": 0.99
+        },
+        {
+          "text": "loves",
+          "start": 0.99,
+          "end": 1.37
+        },
+        {
+          "text": "this",
+          "start": 1.37,
+          "end": 1.71
+        },
+        {
+          "text": "town.'",
+          "start": 1.71,
+          "end": 2.05
+        }
+      ],
+      "heard": "Leo said, Nana loves this town.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-11": {
+      "audio": "audio/story-square-bells/s5-11.mp3",
+      "voice": "I saw a small girl crying by the well.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "saw",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "a",
+          "start": 0.21,
+          "end": 0.31
+        },
+        {
+          "text": "small",
+          "start": 0.31,
+          "end": 0.47
+        },
+        {
+          "text": "girl",
+          "start": 0.47,
+          "end": 0.75
+        },
+        {
+          "text": "crying",
+          "start": 0.75,
+          "end": 1.09
+        },
+        {
+          "text": "by",
+          "start": 1.09,
+          "end": 1.37
+        },
+        {
+          "text": "the",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "well.",
+          "start": 1.51,
+          "end": 1.65
+        }
+      ],
+      "heard": "I saw a small girl crying by the well. She",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-12": {
+      "audio": "audio/story-square-bells/s5-12.mp3",
+      "voice": "She held an old photo. Her mom was gone too.",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "an",
+          "start": 0.31,
+          "end": 0.47
+        },
+        {
+          "text": "old",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "text": "photo.",
+          "start": 0.61,
+          "end": 0.93
+        },
+        {
+          "text": "Her",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "mom",
+          "start": 1.39,
+          "end": 1.61
+        },
+        {
+          "text": "was",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "gone",
+          "start": 1.79,
+          "end": 1.99
+        },
+        {
+          "text": "too.",
+          "start": 1.99,
+          "end": 2.23
+        }
+      ],
+      "heard": "held an old photo. Her mom was gone too.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-13": {
+      "audio": "audio/story-square-bells/s5-13.mp3",
+      "voice": "I took a deep breath. I made up my mind.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "took",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.35
+        },
+        {
+          "text": "deep",
+          "start": 0.35,
+          "end": 0.49
+        },
+        {
+          "text": "breath.",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "I",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "made",
+          "start": 1.25,
+          "end": 1.39
+        },
+        {
+          "text": "up",
+          "start": 1.39,
+          "end": 1.51
+        },
+        {
+          "text": "my",
+          "start": 1.51,
+          "end": 1.65
+        },
+        {
+          "text": "mind.",
+          "start": 1.65,
+          "end": 2.01
+        }
+      ],
+      "heard": "I took a deep breath, I made up my mind.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-14": {
+      "audio": "audio/story-square-bells/s5-14.mp3",
+      "voice": "Leo stepped back. The bells hung still.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.208,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Leo",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "stepped",
+          "start": 0.11,
+          "end": 0.43
+        },
+        {
+          "text": "back.",
+          "start": 0.43,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.09,
+          "end": 1.19
+        },
+        {
+          "text": "bells",
+          "start": 1.19,
+          "end": 1.31
+        },
+        {
+          "text": "hung",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "still.",
+          "start": 1.59,
+          "end": 1.95
+        }
+      ],
+      "heard": "Leo stepped back, the bells hung still.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-15": {
+      "audio": "audio/story-square-bells/s5-15.mp3",
+      "voice": "Ring once for me, or twice for everyone?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ring",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "once",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "for",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "me,",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "twice",
+          "start": 1.07,
+          "end": 1.21
+        },
+        {
+          "text": "for",
+          "start": 1.21,
+          "end": 1.55
+        },
+        {
+          "text": "everyone?",
+          "start": 1.55,
+          "end": 1.89
+        }
+      ],
+      "heard": "Ring once for me, or twice for everyone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-16": {
+      "audio": "audio/story-square-bells/s5-16.mp3",
+      "voice": "I turned Leo's silver key. The bells rang twice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "turned",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Leo's",
+          "start": 0.29,
+          "end": 0.69
+        },
+        {
+          "text": "silver",
+          "start": 0.69,
+          "end": 0.81
+        },
+        {
+          "text": "key.",
+          "start": 0.81,
+          "end": 1.13
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.49
+        },
+        {
+          "text": "bells",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "rang",
+          "start": 1.65,
+          "end": 1.97
+        },
+        {
+          "text": "twice.",
+          "start": 1.97,
+          "end": 2.25
+        }
+      ],
+      "heard": "I turned Leo's silver key, the bells rang twice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-17": {
+      "audio": "audio/story-square-bells/s5-17.mp3",
+      "voice": "Nana stepped out by the well. 'I was always here.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "woman",
+      "voiceIds": [
+        "narrator",
+        "woman"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "stepped",
+          "start": 0.19,
+          "end": 0.43
+        },
+        {
+          "text": "out",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "by",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "the",
+          "start": 0.85,
+          "end": 0.95
+        },
+        {
+          "text": "well.",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "'I",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "was",
+          "start": 1.49,
+          "end": 1.59
+        },
+        {
+          "text": "always",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "here.'",
+          "start": 1.83,
+          "end": 2.21
+        }
+      ],
+      "heard": "Nana stepped out by the well. I was always here.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-18": {
+      "audio": "audio/story-square-bells/s5-18.mp3",
+      "voice": "Nana tied my red scarf. She felt warm.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nana",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "tied",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "my",
+          "start": 0.41,
+          "end": 0.67
+        },
+        {
+          "text": "red",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "scarf.",
+          "start": 0.87,
+          "end": 1.11
+        },
+        {
+          "text": "She",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "felt",
+          "start": 1.71,
+          "end": 1.89
+        },
+        {
+          "text": "warm.",
+          "start": 1.89,
+          "end": 2.21
+        }
+      ],
+      "heard": "Nana tied my red scarf. She felt warm.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-19": {
+      "audio": "audio/story-square-bells/s5-19.mp3",
+      "voice": "My tin ring warmed. Leo's blue coat trembled.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "tin",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "ring",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "warmed.",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "Leo's",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "blue",
+          "start": 1.51,
+          "end": 1.63
+        },
+        {
+          "text": "coat",
+          "start": 1.63,
+          "end": 1.89
+        },
+        {
+          "text": "trembled.",
+          "start": 1.89,
+          "end": 2.37
+        }
+      ],
+      "heard": "My tin ring warmed. Leo's blue coat trembled.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-20": {
+      "audio": "audio/story-square-bells/s5-20.mp3",
+      "voice": "Now bells give one hour, unless you ring twice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "bells",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "give",
+          "start": 0.31,
+          "end": 0.67
+        },
+        {
+          "text": "one",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "hour,",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "unless",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "you",
+          "start": 1.55,
+          "end": 1.77
+        },
+        {
+          "text": "ring",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "twice.",
+          "start": 1.93,
+          "end": 2.17
+        }
+      ],
+      "heard": "Now bells give one hour, unless you ring twice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-21": {
+      "audio": "audio/story-square-bells/s5-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-22": {
+      "audio": "audio/story-square-bells/s5-22.mp3",
+      "voice": "Comment BELLS.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.864,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "BELLS.",
+          "start": 0.25,
+          "end": 0.69
+        }
+      ],
+      "heard": "Bells",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

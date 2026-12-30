@@ -1,0 +1,2032 @@
+{
+  "slug": "story-post-click",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, stamps click one year unless you tear them. I am Owen, Pearl 6, Red Boots, Roy, Paper Crown, Brass Scale, Green Hat. Last month, a man tore his stamp. It clicked anyway. through or you'd love to I am sick. I mail letters for help every night. Each stamp clicks one year off my life. I press the stamp. It clicks. Ten letters later, my hair turns white. Pearl begs me to stop. I tell her I am fine. Roy said, Every click is one year gone. One night I wake up strong. My cough is gone. My hair turns black. Pearl sleeps all day. Roy grabbed my arm. Your sister has been busy. I watched Pearl sleep. She held an envelope. Send the last letter or tear the stamp. Roy raised his green hat. Read the address. Every click took a year from Pearl. She saved me. I picked Pearl up. Her paper crown dropped. The brass scale showed 80 years. Her red boots still fit. Now stamps click one year unless you tear them. Comment Click",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "script": "In this town, stamps click one year, unless you tear them.",
+      "heard": "In this town, stamps click one year unless you tear them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "this",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "town,",
+          "start": 0.2,
+          "end": 0.46
+        },
+        {
+          "text": "stamps",
+          "start": 0.74,
+          "end": 0.9
+        },
+        {
+          "text": "click",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "text": "one",
+          "start": 1.18,
+          "end": 1.4
+        },
+        {
+          "text": "year,",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "text": "unless",
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "text": "you",
+          "start": 1.88,
+          "end": 2.06
+        },
+        {
+          "text": "tear",
+          "start": 2.06,
+          "end": 2.22
+        },
+        {
+          "text": "them.",
+          "start": 2.22,
+          "end": 2.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "stamps",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "click",
+          "start": 0.85,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "year,",
+          "start": 1.35,
+          "end": 1.59
+        },
+        {
+          "text": "unless",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "you",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "text": "tear",
+          "start": 2.01,
+          "end": 2.17
+        },
+        {
+          "text": "them.",
+          "start": 2.17,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s4-02",
+      "script": "I am Owen. Pearl, six. Red boots.",
+      "heard": "I am Owen, Pearl 6, Red Boots, Roy,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.28,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.42
+        },
+        {
+          "text": "Owen.",
+          "start": 3.42,
+          "end": 3.6
+        },
+        {
+          "text": "Pearl,",
+          "start": 4.04,
+          "end": 4.06
+        },
+        {
+          "text": "six.",
+          "start": 4.06,
+          "end": 4.34
+        },
+        {
+          "text": "Red",
+          "start": 4.78,
+          "end": 4.86
+        },
+        {
+          "text": "boots.",
+          "start": 4.86,
+          "end": 5.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Owen.",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "Pearl,",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "six.",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "Red",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "boots.",
+          "start": 1.61,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s4-03",
+      "script": "Roy: paper crown, brass scale, green hat.",
+      "heard": "Paper Crown, Brass Scale, Green Hat.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Roy:",
+          "start": 5.92,
+          "end": 6.18
+        },
+        {
+          "text": "paper",
+          "start": 6.5,
+          "end": 6.58
+        },
+        {
+          "text": "crown,",
+          "start": 6.58,
+          "end": 6.92
+        },
+        {
+          "text": "brass",
+          "start": 7.1,
+          "end": 7.22
+        },
+        {
+          "text": "scale,",
+          "start": 7.22,
+          "end": 7.52
+        },
+        {
+          "text": "green",
+          "start": 7.76,
+          "end": 7.88
+        },
+        {
+          "text": "hat.",
+          "start": 7.88,
+          "end": 8.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Roy:",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "paper",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "text": "crown,",
+          "start": 0.53,
+          "end": 0.87
+        },
+        {
+          "text": "brass",
+          "start": 1.05,
+          "end": 1.17
+        },
+        {
+          "text": "scale,",
+          "start": 1.17,
+          "end": 1.47
+        },
+        {
+          "text": "green",
+          "start": 1.71,
+          "end": 1.83
+        },
+        {
+          "text": "hat.",
+          "start": 1.83,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s4-04",
+      "script": "Last month a man tore his stamp. It clicked anyway.",
+      "heard": "Last month, a man tore his stamp. It clicked anyway. through or you'd love",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.02,
+          "end": 9.18
+        },
+        {
+          "text": "month",
+          "start": 9.18,
+          "end": 9.42
+        },
+        {
+          "text": "a",
+          "start": 9.5,
+          "end": 9.6
+        },
+        {
+          "text": "man",
+          "start": 9.6,
+          "end": 9.8
+        },
+        {
+          "text": "tore",
+          "start": 9.8,
+          "end": 10.02
+        },
+        {
+          "text": "his",
+          "start": 10.02,
+          "end": 10.2
+        },
+        {
+          "text": "stamp.",
+          "start": 10.2,
+          "end": 10.48
+        },
+        {
+          "text": "It",
+          "start": 10.8,
+          "end": 10.84
+        },
+        {
+          "text": "clicked",
+          "start": 10.84,
+          "end": 11.0
+        },
+        {
+          "text": "anyway.",
+          "start": 11.0,
+          "end": 11.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "month",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.45,
+          "end": 0.55
+        },
+        {
+          "text": "man",
+          "start": 0.55,
+          "end": 0.75
+        },
+        {
+          "text": "tore",
+          "start": 0.75,
+          "end": 0.97
+        },
+        {
+          "text": "his",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "stamp.",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "It",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "clicked",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "anyway.",
+          "start": 1.95,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s4-05",
+      "script": "I am sick. I mail letters for help every night.",
+      "heard": "to I am sick. I mail letters for help every night.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "text": "am",
+          "start": 12.16,
+          "end": 12.26
+        },
+        {
+          "text": "sick.",
+          "start": 12.26,
+          "end": 12.52
+        },
+        {
+          "text": "I",
+          "start": 12.9,
+          "end": 12.92
+        },
+        {
+          "text": "mail",
+          "start": 12.92,
+          "end": 13.06
+        },
+        {
+          "text": "letters",
+          "start": 13.06,
+          "end": 13.34
+        },
+        {
+          "text": "for",
+          "start": 13.34,
+          "end": 13.62
+        },
+        {
+          "text": "help",
+          "start": 13.62,
+          "end": 13.82
+        },
+        {
+          "text": "every",
+          "start": 13.82,
+          "end": 14.06
+        },
+        {
+          "text": "night.",
+          "start": 14.06,
+          "end": 14.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.11,
+          "end": 0.21
+        },
+        {
+          "text": "sick.",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "I",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "mail",
+          "start": 0.87,
+          "end": 1.01
+        },
+        {
+          "text": "letters",
+          "start": 1.01,
+          "end": 1.29
+        },
+        {
+          "text": "for",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "help",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "every",
+          "start": 1.77,
+          "end": 2.01
+        },
+        {
+          "text": "night.",
+          "start": 2.01,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s4-06",
+      "script": "Each stamp clicks one year off my life.",
+      "heard": "Each stamp clicks one year off my life.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Each",
+          "start": 15.16,
+          "end": 15.16
+        },
+        {
+          "text": "stamp",
+          "start": 15.16,
+          "end": 15.44
+        },
+        {
+          "text": "clicks",
+          "start": 15.44,
+          "end": 15.74
+        },
+        {
+          "text": "one",
+          "start": 15.74,
+          "end": 15.98
+        },
+        {
+          "text": "year",
+          "start": 15.98,
+          "end": 16.16
+        },
+        {
+          "text": "off",
+          "start": 16.16,
+          "end": 16.32
+        },
+        {
+          "text": "my",
+          "start": 16.32,
+          "end": 16.48
+        },
+        {
+          "text": "life.",
+          "start": 16.48,
+          "end": 16.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Each",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "stamp",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "clicks",
+          "start": 0.39,
+          "end": 0.69
+        },
+        {
+          "text": "one",
+          "start": 0.69,
+          "end": 0.93
+        },
+        {
+          "text": "year",
+          "start": 0.93,
+          "end": 1.11
+        },
+        {
+          "text": "off",
+          "start": 1.11,
+          "end": 1.27
+        },
+        {
+          "text": "my",
+          "start": 1.27,
+          "end": 1.43
+        },
+        {
+          "text": "life.",
+          "start": 1.43,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s4-07",
+      "script": "I press the stamp. It clicks.",
+      "heard": "I press the stamp. It clicks. Ten",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 18.04,
+          "end": 18.12
+        },
+        {
+          "text": "press",
+          "start": 18.12,
+          "end": 18.26
+        },
+        {
+          "text": "the",
+          "start": 18.26,
+          "end": 18.48
+        },
+        {
+          "text": "stamp.",
+          "start": 18.48,
+          "end": 18.72
+        },
+        {
+          "text": "It",
+          "start": 19.06,
+          "end": 19.08
+        },
+        {
+          "text": "clicks.",
+          "start": 19.08,
+          "end": 19.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "press",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "the",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "stamp.",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "It",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "clicks.",
+          "start": 1.03,
+          "end": 1.25
+        }
+      ]
+    },
+    {
+      "id": "s4-08",
+      "script": "Ten letters later, my hair turns white.",
+      "heard": "letters later, my hair turns white.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ten",
+          "start": 20.68,
+          "end": 21.16
+        },
+        {
+          "text": "letters",
+          "start": 21.16,
+          "end": 21.38
+        },
+        {
+          "text": "later,",
+          "start": 21.38,
+          "end": 21.66
+        },
+        {
+          "text": "my",
+          "start": 22.0,
+          "end": 22.1
+        },
+        {
+          "text": "hair",
+          "start": 22.1,
+          "end": 22.3
+        },
+        {
+          "text": "turns",
+          "start": 22.3,
+          "end": 22.58
+        },
+        {
+          "text": "white.",
+          "start": 22.58,
+          "end": 22.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ten",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "letters",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "later,",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "my",
+          "start": 0.95,
+          "end": 1.05
+        },
+        {
+          "text": "hair",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "turns",
+          "start": 1.25,
+          "end": 1.53
+        },
+        {
+          "text": "white.",
+          "start": 1.53,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s4-09",
+      "script": "Pearl begs me to stop. I tell her I am fine.",
+      "heard": "Pearl begs me to stop. I tell her I am fine.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Pearl",
+          "start": 24.0,
+          "end": 24.18
+        },
+        {
+          "text": "begs",
+          "start": 24.18,
+          "end": 24.42
+        },
+        {
+          "text": "me",
+          "start": 24.42,
+          "end": 24.68
+        },
+        {
+          "text": "to",
+          "start": 24.68,
+          "end": 24.78
+        },
+        {
+          "text": "stop.",
+          "start": 24.78,
+          "end": 25.06
+        },
+        {
+          "text": "I",
+          "start": 25.42,
+          "end": 25.44
+        },
+        {
+          "text": "tell",
+          "start": 25.44,
+          "end": 25.62
+        },
+        {
+          "text": "her",
+          "start": 25.62,
+          "end": 25.82
+        },
+        {
+          "text": "I",
+          "start": 25.82,
+          "end": 25.92
+        },
+        {
+          "text": "am",
+          "start": 25.92,
+          "end": 26.04
+        },
+        {
+          "text": "fine.",
+          "start": 26.04,
+          "end": 26.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Pearl",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "begs",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "me",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "to",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "stop.",
+          "start": 0.73,
+          "end": 1.01
+        },
+        {
+          "text": "I",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "tell",
+          "start": 1.39,
+          "end": 1.57
+        },
+        {
+          "text": "her",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "I",
+          "start": 1.77,
+          "end": 1.87
+        },
+        {
+          "text": "am",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "fine.",
+          "start": 1.99,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s4-10",
+      "script": "Roy said, 'Every click is one year gone.'",
+      "heard": "Roy said, Every click is one year gone. One",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Roy",
+          "start": 27.12,
+          "end": 27.16
+        },
+        {
+          "text": "said,",
+          "start": 27.16,
+          "end": 27.5
+        },
+        {
+          "text": "'Every",
+          "start": 27.8,
+          "end": 27.88
+        },
+        {
+          "text": "click",
+          "start": 27.88,
+          "end": 28.22
+        },
+        {
+          "text": "is",
+          "start": 28.22,
+          "end": 28.42
+        },
+        {
+          "text": "one",
+          "start": 28.42,
+          "end": 28.64
+        },
+        {
+          "text": "year",
+          "start": 28.64,
+          "end": 28.9
+        },
+        {
+          "text": "gone.'",
+          "start": 28.9,
+          "end": 29.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Roy",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.45
+        },
+        {
+          "text": "'Every",
+          "start": 0.75,
+          "end": 0.83
+        },
+        {
+          "text": "click",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "is",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "one",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "year",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "gone.'",
+          "start": 1.85,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s4-11",
+      "script": "One night I wake up strong. My cough is gone.",
+      "heard": "night I wake up strong. My cough is gone.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "One",
+          "start": 29.92,
+          "end": 30.16
+        },
+        {
+          "text": "night",
+          "start": 30.16,
+          "end": 30.38
+        },
+        {
+          "text": "I",
+          "start": 30.38,
+          "end": 30.56
+        },
+        {
+          "text": "wake",
+          "start": 30.56,
+          "end": 30.68
+        },
+        {
+          "text": "up",
+          "start": 30.68,
+          "end": 30.84
+        },
+        {
+          "text": "strong.",
+          "start": 30.84,
+          "end": 31.12
+        },
+        {
+          "text": "My",
+          "start": 31.56,
+          "end": 31.6
+        },
+        {
+          "text": "cough",
+          "start": 31.6,
+          "end": 31.8
+        },
+        {
+          "text": "is",
+          "start": 31.8,
+          "end": 32.0
+        },
+        {
+          "text": "gone.",
+          "start": 32.0,
+          "end": 32.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "night",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "I",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "wake",
+          "start": 0.51,
+          "end": 0.63
+        },
+        {
+          "text": "up",
+          "start": 0.63,
+          "end": 0.79
+        },
+        {
+          "text": "strong.",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "My",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "cough",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "is",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "gone.",
+          "start": 1.95,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s4-12",
+      "script": "My hair turns black. Pearl sleeps all day.",
+      "heard": "My hair turns black. Pearl sleeps all day.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 33.04,
+          "end": 33.12
+        },
+        {
+          "text": "hair",
+          "start": 33.12,
+          "end": 33.34
+        },
+        {
+          "text": "turns",
+          "start": 33.34,
+          "end": 33.62
+        },
+        {
+          "text": "black.",
+          "start": 33.62,
+          "end": 33.94
+        },
+        {
+          "text": "Pearl",
+          "start": 34.4,
+          "end": 34.44
+        },
+        {
+          "text": "sleeps",
+          "start": 34.44,
+          "end": 34.7
+        },
+        {
+          "text": "all",
+          "start": 34.7,
+          "end": 35.02
+        },
+        {
+          "text": "day.",
+          "start": 35.02,
+          "end": 35.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "hair",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "turns",
+          "start": 0.29,
+          "end": 0.57
+        },
+        {
+          "text": "black.",
+          "start": 0.57,
+          "end": 0.89
+        },
+        {
+          "text": "Pearl",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "text": "sleeps",
+          "start": 1.39,
+          "end": 1.65
+        },
+        {
+          "text": "all",
+          "start": 1.65,
+          "end": 1.97
+        },
+        {
+          "text": "day.",
+          "start": 1.97,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s4-13",
+      "script": "Roy grabbed my arm. 'Your sister has been busy.'",
+      "heard": "Roy grabbed my arm. Your sister has been busy.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Roy",
+          "start": 36.0,
+          "end": 36.18
+        },
+        {
+          "text": "grabbed",
+          "start": 36.18,
+          "end": 36.38
+        },
+        {
+          "text": "my",
+          "start": 36.38,
+          "end": 36.7
+        },
+        {
+          "text": "arm.",
+          "start": 36.7,
+          "end": 36.96
+        },
+        {
+          "text": "'Your",
+          "start": 37.22,
+          "end": 37.28
+        },
+        {
+          "text": "sister",
+          "start": 37.28,
+          "end": 37.58
+        },
+        {
+          "text": "has",
+          "start": 37.58,
+          "end": 37.9
+        },
+        {
+          "text": "been",
+          "start": 37.9,
+          "end": 38.16
+        },
+        {
+          "text": "busy.'",
+          "start": 38.16,
+          "end": 38.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Roy",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "grabbed",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "text": "my",
+          "start": 0.33,
+          "end": 0.65
+        },
+        {
+          "text": "arm.",
+          "start": 0.65,
+          "end": 0.91
+        },
+        {
+          "text": "'Your",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "sister",
+          "start": 1.23,
+          "end": 1.53
+        },
+        {
+          "text": "has",
+          "start": 1.53,
+          "end": 1.85
+        },
+        {
+          "text": "been",
+          "start": 1.85,
+          "end": 2.11
+        },
+        {
+          "text": "busy.'",
+          "start": 2.11,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s4-14",
+      "script": "I watched Pearl sleep. She held an envelope.",
+      "heard": "I watched Pearl sleep. She held an envelope. Send",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 39.04,
+          "end": 39.14
+        },
+        {
+          "text": "watched",
+          "start": 39.14,
+          "end": 39.36
+        },
+        {
+          "text": "Pearl",
+          "start": 39.36,
+          "end": 39.6
+        },
+        {
+          "text": "sleep.",
+          "start": 39.6,
+          "end": 39.92
+        },
+        {
+          "text": "She",
+          "start": 40.36,
+          "end": 40.38
+        },
+        {
+          "text": "held",
+          "start": 40.38,
+          "end": 40.6
+        },
+        {
+          "text": "an",
+          "start": 40.6,
+          "end": 40.74
+        },
+        {
+          "text": "envelope.",
+          "start": 40.74,
+          "end": 40.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "watched",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Pearl",
+          "start": 0.31,
+          "end": 0.55
+        },
+        {
+          "text": "sleep.",
+          "start": 0.55,
+          "end": 0.87
+        },
+        {
+          "text": "She",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "held",
+          "start": 1.33,
+          "end": 1.55
+        },
+        {
+          "text": "an",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "envelope.",
+          "start": 1.69,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s4-15",
+      "script": "Send the last letter, or tear the stamp?",
+      "heard": "the last letter or tear the stamp. Roy",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Send",
+          "start": 41.94,
+          "end": 42.18
+        },
+        {
+          "text": "the",
+          "start": 42.18,
+          "end": 42.34
+        },
+        {
+          "text": "last",
+          "start": 42.34,
+          "end": 42.5
+        },
+        {
+          "text": "letter,",
+          "start": 42.5,
+          "end": 42.76
+        },
+        {
+          "text": "or",
+          "start": 42.76,
+          "end": 43.1
+        },
+        {
+          "text": "tear",
+          "start": 43.1,
+          "end": 43.28
+        },
+        {
+          "text": "the",
+          "start": 43.28,
+          "end": 43.48
+        },
+        {
+          "text": "stamp?",
+          "start": 43.48,
+          "end": 43.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Send",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.29
+        },
+        {
+          "text": "last",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "letter,",
+          "start": 0.45,
+          "end": 0.71
+        },
+        {
+          "text": "or",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "tear",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "the",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "stamp?",
+          "start": 1.43,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s4-16",
+      "script": "Roy raised his green hat. 'Read the address.'",
+      "heard": "raised his green hat. Read the address.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Roy",
+          "start": 44.66,
+          "end": 45.18
+        },
+        {
+          "text": "raised",
+          "start": 45.18,
+          "end": 45.44
+        },
+        {
+          "text": "his",
+          "start": 45.44,
+          "end": 45.66
+        },
+        {
+          "text": "green",
+          "start": 45.66,
+          "end": 45.86
+        },
+        {
+          "text": "hat.",
+          "start": 45.86,
+          "end": 46.2
+        },
+        {
+          "text": "'Read",
+          "start": 46.5,
+          "end": 46.58
+        },
+        {
+          "text": "the",
+          "start": 46.58,
+          "end": 46.88
+        },
+        {
+          "text": "address.'",
+          "start": 46.88,
+          "end": 47.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Roy",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "raised",
+          "start": 0.13,
+          "end": 0.39
+        },
+        {
+          "text": "his",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "text": "green",
+          "start": 0.61,
+          "end": 0.81
+        },
+        {
+          "text": "hat.",
+          "start": 0.81,
+          "end": 1.15
+        },
+        {
+          "text": "'Read",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "text": "the",
+          "start": 1.53,
+          "end": 1.83
+        },
+        {
+          "text": "address.'",
+          "start": 1.83,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s4-17",
+      "script": "Every click took a year from Pearl. She saved me.",
+      "heard": "Every click took a year from Pearl. She saved me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Every",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "click",
+          "start": 48.24,
+          "end": 48.5
+        },
+        {
+          "text": "took",
+          "start": 48.5,
+          "end": 48.72
+        },
+        {
+          "text": "a",
+          "start": 48.72,
+          "end": 48.82
+        },
+        {
+          "text": "year",
+          "start": 48.82,
+          "end": 49.0
+        },
+        {
+          "text": "from",
+          "start": 49.0,
+          "end": 49.22
+        },
+        {
+          "text": "Pearl.",
+          "start": 49.22,
+          "end": 49.38
+        },
+        {
+          "text": "She",
+          "start": 49.8,
+          "end": 49.86
+        },
+        {
+          "text": "saved",
+          "start": 49.86,
+          "end": 50.06
+        },
+        {
+          "text": "me.",
+          "start": 50.06,
+          "end": 50.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "click",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "took",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "a",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "text": "year",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "from",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "Pearl.",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "She",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "saved",
+          "start": 1.81,
+          "end": 2.01
+        },
+        {
+          "text": "me.",
+          "start": 2.01,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s4-18",
+      "script": "I picked Pearl up. Her paper crown dropped.",
+      "heard": "I picked Pearl up. Her paper crown dropped.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.1,
+          "end": 51.12
+        },
+        {
+          "text": "picked",
+          "start": 51.12,
+          "end": 51.3
+        },
+        {
+          "text": "Pearl",
+          "start": 51.3,
+          "end": 51.54
+        },
+        {
+          "text": "up.",
+          "start": 51.54,
+          "end": 51.82
+        },
+        {
+          "text": "Her",
+          "start": 52.16,
+          "end": 52.18
+        },
+        {
+          "text": "paper",
+          "start": 52.18,
+          "end": 52.36
+        },
+        {
+          "text": "crown",
+          "start": 52.36,
+          "end": 52.74
+        },
+        {
+          "text": "dropped.",
+          "start": 52.74,
+          "end": 53.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "picked",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "Pearl",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "up.",
+          "start": 0.49,
+          "end": 0.77
+        },
+        {
+          "text": "Her",
+          "start": 1.11,
+          "end": 1.17
+        },
+        {
+          "text": "paper",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "crown",
+          "start": 1.31,
+          "end": 1.69
+        },
+        {
+          "text": "dropped.",
+          "start": 1.69,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s4-19",
+      "script": "The brass scale showed eighty years. Her red boots still fit.",
+      "heard": "The brass scale showed 80 years. Her red boots still fit.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 54.06,
+          "end": 54.1
+        },
+        {
+          "text": "brass",
+          "start": 54.1,
+          "end": 54.22
+        },
+        {
+          "text": "scale",
+          "start": 54.22,
+          "end": 54.58
+        },
+        {
+          "text": "showed",
+          "start": 54.58,
+          "end": 54.86
+        },
+        {
+          "text": "eighty",
+          "start": 54.86,
+          "end": 55.02
+        },
+        {
+          "text": "years.",
+          "start": 55.02,
+          "end": 55.3
+        },
+        {
+          "text": "Her",
+          "start": 55.64,
+          "end": 55.68
+        },
+        {
+          "text": "red",
+          "start": 55.68,
+          "end": 55.8
+        },
+        {
+          "text": "boots",
+          "start": 55.8,
+          "end": 55.94
+        },
+        {
+          "text": "still",
+          "start": 55.94,
+          "end": 56.14
+        },
+        {
+          "text": "fit.",
+          "start": 56.14,
+          "end": 56.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "brass",
+          "start": 0.05,
+          "end": 0.17
+        },
+        {
+          "text": "scale",
+          "start": 0.17,
+          "end": 0.53
+        },
+        {
+          "text": "showed",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "eighty",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "years.",
+          "start": 0.97,
+          "end": 1.25
+        },
+        {
+          "text": "Her",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "red",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "boots",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "still",
+          "start": 1.89,
+          "end": 2.09
+        },
+        {
+          "text": "fit.",
+          "start": 2.09,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s4-20",
+      "script": "Now stamps click one year, unless you tear them.",
+      "heard": "Now stamps click one year unless you tear them.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.02,
+          "end": 57.16
+        },
+        {
+          "text": "stamps",
+          "start": 57.16,
+          "end": 57.4
+        },
+        {
+          "text": "click",
+          "start": 57.4,
+          "end": 57.76
+        },
+        {
+          "text": "one",
+          "start": 57.76,
+          "end": 58.0
+        },
+        {
+          "text": "year,",
+          "start": 58.0,
+          "end": 58.24
+        },
+        {
+          "text": "unless",
+          "start": 58.24,
+          "end": 58.62
+        },
+        {
+          "text": "you",
+          "start": 58.62,
+          "end": 58.84
+        },
+        {
+          "text": "tear",
+          "start": 58.84,
+          "end": 59.0
+        },
+        {
+          "text": "them.",
+          "start": 59.0,
+          "end": 59.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "stamps",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "click",
+          "start": 0.35,
+          "end": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.95
+        },
+        {
+          "text": "year,",
+          "start": 0.95,
+          "end": 1.19
+        },
+        {
+          "text": "unless",
+          "start": 1.19,
+          "end": 1.57
+        },
+        {
+          "text": "you",
+          "start": 1.57,
+          "end": 1.79
+        },
+        {
+          "text": "tear",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "them.",
+          "start": 1.95,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s4-21",
+      "script": "",
+      "heard": "Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s4-22",
+      "script": "Comment CLICK.",
+      "heard": "Click",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.82,
+          "end": 63.22
+        },
+        {
+          "text": "CLICK.",
+          "start": 63.22,
+          "end": 63.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "CLICK.",
+          "start": 0.27,
+          "end": 0.55
+        }
+      ]
+    }
+  ]
+}

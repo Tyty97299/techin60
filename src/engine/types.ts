@@ -95,6 +95,8 @@ type SceneBase = {
   look?: LookType;
   /** Big punch words shown over the scene (works with captionStyle "none"). */
   punchWords?: PunchWordConfig[];
+  /** Words (names) coloured in the word-timed captions (batch 2026-12-30+). */
+  captionNames?: string[];
 };
 
 /** (a) Full-screen image with a slow Ken Burns zoom / pan. */
@@ -320,7 +322,7 @@ export type EndCardScene = SceneBase & {
 
 /** (i) "In this town..." 3D story scene: blocky 3D characters in a lit set, moving 3D camera. */
 export type StoryVec3 = [number, number, number];
-export type StoryCamMove = 'push' | 'pull' | 'orbit' | 'snap' | 'whip';
+export type StoryCamMove = 'push' | 'pull' | 'orbit' | 'snap' | 'whip' | 'still';
 export type StoryCamSpec = {from: StoryVec3; to: StoryVec3; lookFrom: StoryVec3; lookTo: StoryVec3; fov?: number; move?: StoryCamMove; fovFrom?: number; fovTo?: number};
 export type StoryLook =
   | 'hero'
@@ -422,6 +424,8 @@ export type Story3DScene = SceneBase & {
   cam2?: StoryCamSpec & {at: number};
   /** Optional third camera set-up (used on the 4.2 s end lockup). */
   cam3?: StoryCamSpec & {at: number};
+  /** Rule card shown on every shot to the last frame (batch 2026-12-30+). */
+  ruleCard?: string;
   /** Shot variety tags (checked by scripts/check-story-shots.mjs). */
   framing?: StoryFraming;
   move?: StoryCamMove;

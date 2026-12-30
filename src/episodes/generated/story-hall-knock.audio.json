@@ -1,0 +1,1151 @@
+{
+  "slug": "story-hall-knock",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-hall-knock/s2-01.mp3",
+      "voice": "In this town, one door knocks back, unless you knock twice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "one",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "door",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "knocks",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "back,",
+          "start": 1.15,
+          "end": 1.51
+        },
+        {
+          "text": "unless",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "you",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "knock",
+          "start": 2.05,
+          "end": 2.19
+        },
+        {
+          "text": "twice.",
+          "start": 2.19,
+          "end": 2.41
+        }
+      ],
+      "heard": "In this town, one door knocks back, unless you knock twice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-hall-knock/s2-02.mp3",
+      "voice": "I am Simon. Tommy, eight. Tin whistle.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "Simon.",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "Tommy,",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "eight.",
+          "start": 0.93,
+          "end": 1.23
+        },
+        {
+          "text": "Tin",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "whistle.",
+          "start": 1.75,
+          "end": 2.09
+        }
+      ],
+      "heard": "I am Simon, Tommy 8, Tin Whistle,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-hall-knock/s2-03.mp3",
+      "voice": "Gerald: yellow boots, brass key, lantern.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.064,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gerald:",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "yellow",
+          "start": 0.19,
+          "end": 0.69
+        },
+        {
+          "text": "boots,",
+          "start": 0.69,
+          "end": 1.05
+        },
+        {
+          "text": "brass",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "key,",
+          "start": 1.23,
+          "end": 1.49
+        },
+        {
+          "text": "lantern.",
+          "start": 1.49,
+          "end": 1.69
+        }
+      ],
+      "heard": "Gerald Yellow Boot's brass key lantern. Last",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-hall-knock/s2-04.mp3",
+      "voice": "Last month one woman knocked twice. Her door opened.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "month",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "one",
+          "start": 0.39,
+          "end": 0.63
+        },
+        {
+          "text": "woman",
+          "start": 0.63,
+          "end": 0.77
+        },
+        {
+          "text": "knocked",
+          "start": 0.77,
+          "end": 1.05
+        },
+        {
+          "text": "twice.",
+          "start": 1.05,
+          "end": 1.33
+        },
+        {
+          "text": "Her",
+          "start": 1.81,
+          "end": 1.87
+        },
+        {
+          "text": "door",
+          "start": 1.83,
+          "end": 1.99
+        },
+        {
+          "text": "opened.",
+          "start": 2.33,
+          "end": 2.45
+        }
+      ],
+      "heard": "month, one woman knocked twice. Her door opened. opened.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-hall-knock/s2-05.mp3",
+      "voice": "Tonight Tommy ran into the hall alone.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Tommy",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "ran",
+          "start": 0.51,
+          "end": 1.05
+        },
+        {
+          "text": "into",
+          "start": 1.05,
+          "end": 1.25
+        },
+        {
+          "text": "the",
+          "start": 1.25,
+          "end": 1.37
+        },
+        {
+          "text": "hall",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "alone.",
+          "start": 1.51,
+          "end": 1.81
+        }
+      ],
+      "heard": "Tonight Tommy ran into the hall alone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-hall-knock/s2-06.mp3",
+      "voice": "I knocked twice on every door. Every room was empty.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "knocked",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "twice",
+          "start": 0.21,
+          "end": 0.53
+        },
+        {
+          "text": "on",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "every",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "door.",
+          "start": 0.95,
+          "end": 1.27
+        },
+        {
+          "text": "Every",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "text": "room",
+          "start": 1.67,
+          "end": 2.01
+        },
+        {
+          "text": "was",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "empty.",
+          "start": 2.15,
+          "end": 2.47
+        }
+      ],
+      "heard": "I knocked twice on every door. Every room was empty.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-hall-knock/s2-07.mp3",
+      "voice": "Then one door knocked back. Three slow knocks.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "one",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "door",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "knocked",
+          "start": 0.49,
+          "end": 0.69
+        },
+        {
+          "text": "back.",
+          "start": 0.69,
+          "end": 1.07
+        },
+        {
+          "text": "Three",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "slow",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "knocks.",
+          "start": 1.71,
+          "end": 2.03
+        }
+      ],
+      "heard": "Then one door knocked back. Three slow knocks.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-hall-knock/s2-08.mp3",
+      "voice": "Gerald pulled my arm. 'Leave that door alone.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gerald",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "pulled",
+          "start": 0.21,
+          "end": 0.53
+        },
+        {
+          "text": "my",
+          "start": 0.53,
+          "end": 0.75
+        },
+        {
+          "text": "arm.",
+          "start": 0.75,
+          "end": 1.07
+        },
+        {
+          "text": "'Leave",
+          "start": 1.31,
+          "end": 1.43
+        },
+        {
+          "text": "that",
+          "start": 1.43,
+          "end": 1.67
+        },
+        {
+          "text": "door",
+          "start": 1.67,
+          "end": 1.95
+        },
+        {
+          "text": "alone.'",
+          "start": 1.95,
+          "end": 2.45
+        }
+      ],
+      "heard": "Gerald pulled my arm. Leave that door alone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-hall-knock/s2-09.mp3",
+      "voice": "A tin whistle played behind it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.584,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "tin",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "whistle",
+          "start": 0.25,
+          "end": 0.49
+        },
+        {
+          "text": "played",
+          "start": 0.49,
+          "end": 0.83
+        },
+        {
+          "text": "behind",
+          "start": 0.83,
+          "end": 1.15
+        },
+        {
+          "text": "it.",
+          "start": 1.15,
+          "end": 1.35
+        }
+      ],
+      "heard": "A tin whistle played behind it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-hall-knock/s2-10.mp3",
+      "voice": "I touched the handle. It was warm as breath.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "touched",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "the",
+          "start": 0.27,
+          "end": 0.51
+        },
+        {
+          "text": "handle.",
+          "start": 0.51,
+          "end": 0.75
+        },
+        {
+          "text": "It",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "text": "was",
+          "start": 1.19,
+          "end": 1.29
+        },
+        {
+          "text": "warm",
+          "start": 1.29,
+          "end": 1.55
+        },
+        {
+          "text": "as",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "breath.",
+          "start": 1.75,
+          "end": 1.99
+        }
+      ],
+      "heard": "I touched the handle, it was warm as breath.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-hall-knock/s2-11.mp3",
+      "voice": "The knocking grew louder. The door shook.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "knocking",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "grew",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "louder.",
+          "start": 0.61,
+          "end": 0.87
+        },
+        {
+          "text": "The",
+          "start": 1.25,
+          "end": 1.31
+        },
+        {
+          "text": "door",
+          "start": 1.31,
+          "end": 1.43
+        },
+        {
+          "text": "shook.",
+          "start": 1.43,
+          "end": 1.75
+        }
+      ],
+      "heard": "The knocking grew louder, the door shook.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-hall-knock/s2-12.mp3",
+      "voice": "Gerald's lantern went out.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gerald's",
+          "start": 0.0,
+          "end": 0.45
+        },
+        {
+          "text": "lantern",
+          "start": 0.45,
+          "end": 0.63
+        },
+        {
+          "text": "went",
+          "start": 0.63,
+          "end": 0.97
+        },
+        {
+          "text": "out.",
+          "start": 0.97,
+          "end": 1.23
+        }
+      ],
+      "heard": "Gerald's lantern went out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-hall-knock/s2-13.mp3",
+      "voice": "In the dark, the door knocked my name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "the",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "dark,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "text": "door",
+          "start": 0.75,
+          "end": 0.93
+        },
+        {
+          "text": "knocked",
+          "start": 0.93,
+          "end": 1.13
+        },
+        {
+          "text": "my",
+          "start": 1.13,
+          "end": 1.41
+        },
+        {
+          "text": "name.",
+          "start": 1.41,
+          "end": 1.59
+        }
+      ],
+      "heard": "In the dark, the door knocked my name. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-hall-knock/s2-14.mp3",
+      "voice": "I lifted my fist. I counted two.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "lifted",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "my",
+          "start": 0.27,
+          "end": 0.51
+        },
+        {
+          "text": "fist.",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "I",
+          "start": 1.11,
+          "end": 1.23
+        },
+        {
+          "text": "counted",
+          "start": 1.23,
+          "end": 1.53
+        },
+        {
+          "text": "two.",
+          "start": 1.53,
+          "end": 1.83
+        }
+      ],
+      "heard": "lifted my fist, I counted two. Two",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-hall-knock/s2-15.mp3",
+      "voice": "Two knocks, or walk away?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.344,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "knocks,",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "or",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "walk",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "away?",
+          "start": 0.77,
+          "end": 1.03
+        }
+      ],
+      "heard": "knocks or walk away. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-hall-knock/s2-16.mp3",
+      "voice": "I knocked twice. The door opened.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "knocked",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "twice.",
+          "start": 0.27,
+          "end": 0.59
+        },
+        {
+          "text": "The",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "door",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "opened.",
+          "start": 1.29,
+          "end": 1.65
+        }
+      ],
+      "heard": "knocked twice, the door opened.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-hall-knock/s2-17.mp3",
+      "voice": "Gerald said, 'The second knock lets it out.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Gerald",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "said,",
+          "start": 0.19,
+          "end": 0.59
+        },
+        {
+          "text": "'The",
+          "start": 0.93,
+          "end": 0.99
+        },
+        {
+          "text": "second",
+          "start": 0.95,
+          "end": 1.23
+        },
+        {
+          "text": "knock",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "lets",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "it",
+          "start": 1.79,
+          "end": 2.05
+        },
+        {
+          "text": "out.'",
+          "start": 2.05,
+          "end": 2.23
+        }
+      ],
+      "heard": "Gerald said. The second knock lets it out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-hall-knock/s2-18.mp3",
+      "voice": "Tommy stepped out in his yellow boots. I grabbed him.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tommy",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "stepped",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "out",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "in",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "his",
+          "start": 0.89,
+          "end": 1.01
+        },
+        {
+          "text": "yellow",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "boots.",
+          "start": 1.19,
+          "end": 1.47
+        },
+        {
+          "text": "I",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "grabbed",
+          "start": 1.91,
+          "end": 2.09
+        },
+        {
+          "text": "him.",
+          "start": 2.09,
+          "end": 2.43
+        }
+      ],
+      "heard": "Tommy stepped out in his yellow boots. I grabbed him.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-hall-knock/s2-19.mp3",
+      "voice": "The brass key lay at Tommy's feet. The door knocked again.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "brass",
+          "start": 0.05,
+          "end": 0.23
+        },
+        {
+          "text": "key",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "lay",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "at",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "Tommy's",
+          "start": 0.79,
+          "end": 1.13
+        },
+        {
+          "text": "feet.",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "The",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "text": "door",
+          "start": 1.65,
+          "end": 1.83
+        },
+        {
+          "text": "knocked",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "text": "again.",
+          "start": 2.01,
+          "end": 2.45
+        }
+      ],
+      "heard": "The brass key lay at Tommy's feet. The door knocked again.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-hall-knock/s2-20.mp3",
+      "voice": "Now doors knock back unless you knock twice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "doors",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "knock",
+          "start": 0.35,
+          "end": 0.61
+        },
+        {
+          "text": "back",
+          "start": 0.61,
+          "end": 0.91
+        },
+        {
+          "text": "unless",
+          "start": 0.91,
+          "end": 1.17
+        },
+        {
+          "text": "you",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "knock",
+          "start": 1.33,
+          "end": 1.49
+        },
+        {
+          "text": "twice.",
+          "start": 1.49,
+          "end": 1.71
+        }
+      ],
+      "heard": "Now doors knock back unless you knock twice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-hall-knock/s2-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-22": {
+      "audio": "audio/story-hall-knock/s2-22.mp3",
+      "voice": "Comment. Knock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.248,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "Knock.",
+          "start": 0.61,
+          "end": 0.85
+        }
+      ],
+      "heard": "Knock",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

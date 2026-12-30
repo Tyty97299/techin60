@@ -1,0 +1,1206 @@
+{
+  "slug": "story-diner-hum",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-diner-hum/s1-01.mp3",
+      "voice": "In this town, candles hum one name, unless you hum back.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "candles",
+          "start": 0.67,
+          "end": 0.97
+        },
+        {
+          "text": "hum",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "one",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "name,",
+          "start": 1.35,
+          "end": 1.55
+        },
+        {
+          "text": "unless",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "you",
+          "start": 1.79,
+          "end": 1.97
+        },
+        {
+          "text": "hum",
+          "start": 1.97,
+          "end": 2.09
+        },
+        {
+          "text": "back.",
+          "start": 2.09,
+          "end": 2.29
+        }
+      ],
+      "heard": "In this town, Candles hum one name unless you hum back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-diner-hum/s1-02.mp3",
+      "voice": "I am Della. Nora, seven. Blue marble.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Della.",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "Nora,",
+          "start": 0.81,
+          "end": 0.87
+        },
+        {
+          "text": "seven.",
+          "start": 0.87,
+          "end": 1.25
+        },
+        {
+          "text": "Blue",
+          "start": 1.63,
+          "end": 1.71
+        },
+        {
+          "text": "marble.",
+          "start": 1.71,
+          "end": 1.93
+        }
+      ],
+      "heard": "I am Della, Nora Seven, Blue Marble,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-diner-hum/s1-03.mp3",
+      "voice": "Victor: red ribbons, green apron, gold tooth.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Victor:",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "red",
+          "start": 0.11,
+          "end": 0.55
+        },
+        {
+          "text": "ribbons,",
+          "start": 0.55,
+          "end": 0.97
+        },
+        {
+          "text": "green",
+          "start": 0.97,
+          "end": 1.19
+        },
+        {
+          "text": "apron,",
+          "start": 1.19,
+          "end": 1.61
+        },
+        {
+          "text": "gold",
+          "start": 1.61,
+          "end": 1.81
+        },
+        {
+          "text": "tooth.",
+          "start": 1.81,
+          "end": 2.09
+        }
+      ],
+      "heard": "Victor Red Ribbon's Green Apron Gold Tooth.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-diner-hum/s1-04.mp3",
+      "voice": "Last week a man hummed back. The candle took him.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.01,
+          "end": 0.13
+        },
+        {
+          "text": "week",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "a",
+          "start": 0.51,
+          "end": 0.57
+        },
+        {
+          "text": "man",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "hummed",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "back.",
+          "start": 1.05,
+          "end": 1.23
+        },
+        {
+          "text": "The",
+          "start": 1.57,
+          "end": 1.63
+        },
+        {
+          "text": "candle",
+          "start": 1.61,
+          "end": 1.83
+        },
+        {
+          "text": "took",
+          "start": 1.83,
+          "end": 2.21
+        },
+        {
+          "text": "him.",
+          "start": 2.21,
+          "end": 2.43
+        }
+      ],
+      "heard": "Last week, a man hummed back. The candle took him. time. 7",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-diner-hum/s1-05.mp3",
+      "voice": "Tonight one candle hummed Nora's name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "one",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "candle",
+          "start": 0.35,
+          "end": 0.63
+        },
+        {
+          "text": "hummed",
+          "start": 0.63,
+          "end": 1.25
+        },
+        {
+          "text": "Nora's",
+          "start": 1.25,
+          "end": 1.59
+        },
+        {
+          "text": "name.",
+          "start": 1.59,
+          "end": 1.77
+        }
+      ],
+      "heard": "Tonight one candle hummed Nora's name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-diner-hum/s1-06.mp3",
+      "voice": "I begged Victor, 'Take my money.' He shook his head.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "begged",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "Victor,",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "'Take",
+          "start": 0.87,
+          "end": 1.07
+        },
+        {
+          "text": "my",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "money.'",
+          "start": 1.29,
+          "end": 1.61
+        },
+        {
+          "text": "He",
+          "start": 1.87,
+          "end": 1.93
+        },
+        {
+          "text": "shook",
+          "start": 1.93,
+          "end": 2.07
+        },
+        {
+          "text": "his",
+          "start": 2.07,
+          "end": 2.29
+        },
+        {
+          "text": "head.",
+          "start": 2.29,
+          "end": 2.53
+        }
+      ],
+      "heard": "I begged Victor, take my money. He shook his head.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-diner-hum/s1-07.mp3",
+      "voice": "Victor said, 'Only a name hummed back works.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Victor",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.53
+        },
+        {
+          "text": "'Only",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "a",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "name",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "hummed",
+          "start": 1.35,
+          "end": 1.85
+        },
+        {
+          "text": "back",
+          "start": 1.85,
+          "end": 2.03
+        },
+        {
+          "text": "works.'",
+          "start": 2.03,
+          "end": 2.33
+        }
+      ],
+      "heard": "Victor said, only a name hummed back works.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-diner-hum/s1-08.mp3",
+      "voice": "I hummed back, 'Nora.' The candle went quiet.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "hummed",
+          "start": 0.07,
+          "end": 0.37
+        },
+        {
+          "text": "back,",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "text": "'Nora.'",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "The",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "candle",
+          "start": 1.45,
+          "end": 1.63
+        },
+        {
+          "text": "went",
+          "start": 1.63,
+          "end": 1.93
+        },
+        {
+          "text": "quiet.",
+          "start": 1.93,
+          "end": 2.27
+        }
+      ],
+      "heard": "I hummed back. Nora, the candle went quiet.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-diner-hum/s1-09.mp3",
+      "voice": "Nora smiled. 'Mom, I feel warm.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "smiled.",
+          "start": 0.17,
+          "end": 0.47
+        },
+        {
+          "text": "'Mom,",
+          "start": 1.01,
+          "end": 1.11
+        },
+        {
+          "text": "I",
+          "start": 1.39,
+          "end": 1.49
+        },
+        {
+          "text": "feel",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "warm.'",
+          "start": 1.69,
+          "end": 2.01
+        }
+      ],
+      "heard": "Nora smiled. Mom, I feel warm.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-diner-hum/s1-10.mp3",
+      "voice": "Then the candle hummed again. It hummed my name.",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "the",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "candle",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "text": "hummed",
+          "start": 0.37,
+          "end": 0.85
+        },
+        {
+          "text": "again.",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "It",
+          "start": 1.39,
+          "end": 1.45
+        },
+        {
+          "text": "hummed",
+          "start": 1.43,
+          "end": 1.73
+        },
+        {
+          "text": "my",
+          "start": 1.73,
+          "end": 1.85
+        },
+        {
+          "text": "name.",
+          "start": 1.85,
+          "end": 2.05
+        }
+      ],
+      "heard": "Then the candle hummed again. It hummed my name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-diner-hum/s1-11.mp3",
+      "voice": "The candle hummed louder. Victor backed away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "candle",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "hummed",
+          "start": 0.25,
+          "end": 0.75
+        },
+        {
+          "text": "louder.",
+          "start": 0.75,
+          "end": 0.87
+        },
+        {
+          "text": "Victor",
+          "start": 1.37,
+          "end": 1.53
+        },
+        {
+          "text": "backed",
+          "start": 1.53,
+          "end": 1.77
+        },
+        {
+          "text": "away.",
+          "start": 1.77,
+          "end": 2.11
+        }
+      ],
+      "heard": "The candle hummed louder. Victor backed away. Nora",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-diner-hum/s1-12.mp3",
+      "voice": "Nora sat up. 'Mom, why is it humming your name?'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "sat",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "up.",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "'Mom,",
+          "start": 0.97,
+          "end": 1.11
+        },
+        {
+          "text": "why",
+          "start": 1.37,
+          "end": 1.61
+        },
+        {
+          "text": "is",
+          "start": 1.61,
+          "end": 1.79
+        },
+        {
+          "text": "it",
+          "start": 1.79,
+          "end": 1.89
+        },
+        {
+          "text": "humming",
+          "start": 1.89,
+          "end": 2.09
+        },
+        {
+          "text": "your",
+          "start": 2.09,
+          "end": 2.29
+        },
+        {
+          "text": "name?'",
+          "start": 2.29,
+          "end": 2.47
+        }
+      ],
+      "heard": "sat up. Mom, why is it humming your name? game. Okay.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-diner-hum/s1-13.mp3",
+      "voice": "I covered her ears. She pulled my hands down.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "covered",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "her",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "ears.",
+          "start": 0.51,
+          "end": 0.71
+        },
+        {
+          "text": "She",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "pulled",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "my",
+          "start": 1.39,
+          "end": 1.59
+        },
+        {
+          "text": "hands",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "down.",
+          "start": 1.83,
+          "end": 2.15
+        }
+      ],
+      "heard": "I covered her ears. She pulled my hands down.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-diner-hum/s1-14.mp3",
+      "voice": "Nora whispered, 'I know how to stop it.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "whispered,",
+          "start": 0.17,
+          "end": 0.51
+        },
+        {
+          "text": "'I",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "know",
+          "start": 0.99,
+          "end": 1.17
+        },
+        {
+          "text": "how",
+          "start": 1.17,
+          "end": 1.39
+        },
+        {
+          "text": "to",
+          "start": 1.39,
+          "end": 1.55
+        },
+        {
+          "text": "stop",
+          "start": 1.55,
+          "end": 1.79
+        },
+        {
+          "text": "it.'",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ],
+      "heard": "Nora whispered, I know how to stop it. Hum",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-diner-hum/s1-15.mp3",
+      "voice": "Hum, or let it burn?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.296,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Hum,",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "or",
+          "start": 0.15,
+          "end": 0.45
+        },
+        {
+          "text": "let",
+          "start": 0.45,
+          "end": 0.59
+        },
+        {
+          "text": "it",
+          "start": 0.59,
+          "end": 0.71
+        },
+        {
+          "text": "burn?",
+          "start": 0.71,
+          "end": 0.91
+        }
+      ],
+      "heard": "or let it burn. Victor",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-diner-hum/s1-16.mp3",
+      "voice": "Victor showed his gold tooth. 'Last hum wins.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Victor",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "showed",
+          "start": 0.13,
+          "end": 0.51
+        },
+        {
+          "text": "his",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "gold",
+          "start": 0.69,
+          "end": 0.87
+        },
+        {
+          "text": "tooth.",
+          "start": 0.87,
+          "end": 1.19
+        },
+        {
+          "text": "'Last",
+          "start": 1.57,
+          "end": 1.75
+        },
+        {
+          "text": "hum",
+          "start": 1.75,
+          "end": 2.03
+        },
+        {
+          "text": "wins.'",
+          "start": 2.03,
+          "end": 2.33
+        }
+      ],
+      "heard": "showed his gold tooth. Last hum wins.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-diner-hum/s1-17.mp3",
+      "voice": "Nora gave one last hum. She took my place.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.616,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nora",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "gave",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "one",
+          "start": 0.43,
+          "end": 0.71
+        },
+        {
+          "text": "last",
+          "start": 0.71,
+          "end": 0.93
+        },
+        {
+          "text": "hum.",
+          "start": 0.93,
+          "end": 1.21
+        },
+        {
+          "text": "She",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "text": "took",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "text": "my",
+          "start": 1.77,
+          "end": 1.95
+        },
+        {
+          "text": "place.",
+          "start": 1.95,
+          "end": 2.25
+        }
+      ],
+      "heard": "Nora gave one last hum. She took my place.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-diner-hum/s1-18.mp3",
+      "voice": "I grabbed her red ribbons. They were freezing cold.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "grabbed",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "her",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "red",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "ribbons.",
+          "start": 0.71,
+          "end": 1.13
+        },
+        {
+          "text": "They",
+          "start": 1.47,
+          "end": 1.53
+        },
+        {
+          "text": "were",
+          "start": 1.51,
+          "end": 1.59
+        },
+        {
+          "text": "freezing",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "cold.",
+          "start": 1.85,
+          "end": 2.29
+        }
+      ],
+      "heard": "I grabbed her red ribbons. They were freezing cold.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-diner-hum/s1-19.mp3",
+      "voice": "Victor's green apron blurred. Her blue marble rolled away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Victor's",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "green",
+          "start": 0.31,
+          "end": 0.51
+        },
+        {
+          "text": "apron",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "blurred.",
+          "start": 0.83,
+          "end": 1.05
+        },
+        {
+          "text": "Her",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "blue",
+          "start": 1.47,
+          "end": 1.59
+        },
+        {
+          "text": "marble",
+          "start": 1.59,
+          "end": 1.83
+        },
+        {
+          "text": "rolled",
+          "start": 1.83,
+          "end": 2.11
+        },
+        {
+          "text": "away.",
+          "start": 2.11,
+          "end": 2.43
+        }
+      ],
+      "heard": "Victor's green apron blurred. Her blue marble rolled away.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-diner-hum/s1-20.mp3",
+      "voice": "Now candles hum one name, unless you hum back.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.01,
+          "end": 0.11
+        },
+        {
+          "text": "candles",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "hum",
+          "start": 0.39,
+          "end": 0.75
+        },
+        {
+          "text": "one",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "text": "name,",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "unless",
+          "start": 1.51,
+          "end": 1.65
+        },
+        {
+          "text": "you",
+          "start": 1.65,
+          "end": 1.83
+        },
+        {
+          "text": "hum",
+          "start": 1.83,
+          "end": 1.95
+        },
+        {
+          "text": "back.",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ],
+      "heard": "Now candles hum one name, unless you hum back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-diner-hum/s1-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-22": {
+      "audio": "audio/story-diner-hum/s1-22.mp3",
+      "voice": "Comment HUM.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.152,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "HUM.",
+          "start": 0.29,
+          "end": 0.77
+        }
+      ],
+      "heard": "HUM",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

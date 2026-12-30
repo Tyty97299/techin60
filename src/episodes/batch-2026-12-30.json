@@ -1,0 +1,101 @@
+{
+  "release": "batch-2026-12-30",
+  "channelName": "In this fucking town",
+  "date": "2026-12-30",
+  "format": "In This Town - 5 stories (65 s, Kokoro multi-voice, own word + plants + locked exception + Now-closing, 2026-12-30)",
+  "ctaWords": {
+    "story-diner-hum": "HUM",
+    "story-hall-knock": "KNOCK",
+    "story-library-tick": "TICK",
+    "story-post-click": "CLICK",
+    "story-square-bells": "BELLS"
+  },
+  "mix": "4 dark + 1 warm",
+  "episodes": [
+    {
+      "slug": "story-diner-hum",
+      "slot": null,
+      "rule": "In this town, candles hum one name, unless you hum back.",
+      "closing": "Now candles hum one name, unless you hum back.",
+      "title": "The Hum",
+      "ownWord": "HUM",
+      "commentWord": "HUM",
+      "vote": "HUM or BURN",
+      "warm": false,
+      "plants": [
+        "blue marble",
+        "red ribbons",
+        "green apron",
+        "gold tooth"
+      ]
+    },
+    {
+      "slug": "story-hall-knock",
+      "slot": null,
+      "rule": "In this town, one door knocks back, unless you knock twice.",
+      "closing": "Now doors knock back unless you knock twice.",
+      "title": "One Knock",
+      "ownWord": "KNOCK",
+      "commentWord": "KNOCK",
+      "vote": "KNOCK or WALK",
+      "warm": false,
+      "plants": [
+        "tin whistle",
+        "yellow boots",
+        "brass key",
+        "lantern"
+      ]
+    },
+    {
+      "slug": "story-library-tick",
+      "slot": null,
+      "rule": "In this town, clocks tick one year, unless you stop them.",
+      "closing": "Now clocks tick one year, unless you stop them.",
+      "title": "The Tick",
+      "ownWord": "TICK",
+      "commentWord": "TICK",
+      "vote": "TURN or STOP",
+      "warm": false,
+      "plants": [
+        "red coat",
+        "blue ribbon",
+        "silver glasses",
+        "gold watch"
+      ]
+    },
+    {
+      "slug": "story-post-click",
+      "slot": null,
+      "rule": "In this town, stamps click one year, unless you tear them.",
+      "closing": "Now stamps click one year, unless you tear them.",
+      "title": "One Click",
+      "ownWord": "CLICK",
+      "commentWord": "CLICK",
+      "vote": "SEND or TEAR",
+      "warm": false,
+      "plants": [
+        "red boots",
+        "paper crown",
+        "brass scale",
+        "green hat"
+      ]
+    },
+    {
+      "slug": "story-square-bells",
+      "slot": null,
+      "rule": "In this town, bells give one hour, unless you ring twice.",
+      "closing": "Now bells give one hour, unless you ring twice.",
+      "title": "Two Rings",
+      "ownWord": "BELLS",
+      "commentWord": "BELLS",
+      "vote": "ONCE or TWICE",
+      "warm": true,
+      "plants": [
+        "red scarf",
+        "tin ring",
+        "blue coat",
+        "silver key"
+      ]
+    }
+  ]
+}

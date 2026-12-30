@@ -124,3 +124,6 @@ uploaded by the failed run (the gate stops before the contact sheet and upload).
 - MP4 audio re-check (extra QA, not a gate): story-diner-candle 22/22 (1.000) and story-post-tomorrow 22/22 (1.000) PASS; story-hall-voice 21/22 (s2-02 "this" heard "the"), story-square-lantern 21/22 (s3-07 "it" dropped), story-library-hour 21/22 (s5-03 "Effie" heard "F.E." + pause hallucination) - one minor ASR miss each on the AAC mix; the final-mix Whisper check and the release assets are unaffected.
 - Transcripts: `docs/transcripts-2026-12-29/` (final mix), `docs/transcripts-2026-12-29-mp4/` (MP4 audio), `docs/mp4-check-2026-12-29.json`.
 - No open CI failure at the end of the 2026-12-29 batch.
+
+## 2026-12-30 05:45Z - batch-2026-12-30 pre-flight CI check
+- Opened `docs/CI-FAILURES.md` on main and checked the latest GitHub Actions runs in Tyty97299/techin60: the latest runs are 52466192738 (sync batch 2026-12-29 docs, success) and 52463095677 (render-1229-v1, success). Nothing is open and nothing says "re-run in progress". No fix was needed before building batch-2026-12-30.

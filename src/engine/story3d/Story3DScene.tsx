@@ -620,6 +620,43 @@ export const Story3DView: React.FC<{
     <AbsoluteFill style={{background: bg.bottom, overflow: 'hidden'}}>
       {body}
       {scene.stickers?.length ? <Stickers items={scene.stickers} t={t} duration={duration} /> : null}
+      {scene.ruleCard ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: 48,
+            right: 48,
+            top: 150,
+            display: 'flex',
+            justifyContent: 'center',
+            pointerEvents: 'none',
+          }}
+        >
+          <div
+            data-sanity="1"
+            style={{
+              maxWidth: 984,
+              boxSizing: 'border-box',
+              padding: '6px 16px 7px',
+              borderRadius: 18,
+              background: '#081020',
+              border: `3px solid ${palette.accent}`,
+              fontFamily: theme.fonts.body,
+              color: '#FFFDF7',
+              fontWeight: 900,
+              fontSize: Math.min(28, Math.max(18, Math.floor((984 - 32) / (Math.max(1, (scene.ruleCard || '').length) * 0.68)))),
+              letterSpacing: 0.6,
+              lineHeight: 1.0,
+              textTransform: 'uppercase',
+              textAlign: 'center',
+              whiteSpace: 'nowrap',
+              boxShadow: '0 5px 0 rgba(2,6,16,0.45)',
+            }}
+          >
+            {scene.ruleCard}
+          </div>
+        </div>
+      ) : null}
       {scene.hook ? (
         scene.hook.style === 'question' ? (
           <div
