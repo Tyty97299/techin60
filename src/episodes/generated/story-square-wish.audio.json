@@ -1,0 +1,1253 @@
+{
+  "slug": "story-square-wish",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s5-01": {
+      "audio": "audio/story-square-wish/s5-01.mp3",
+      "voice": "In this town, one wish comes from wells, unless you give it away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.856,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "one",
+          "start": 0.47,
+          "end": 0.75
+        },
+        {
+          "text": "wish",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "text": "comes",
+          "start": 0.95,
+          "end": 1.23
+        },
+        {
+          "text": "from",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "wells,",
+          "start": 1.39,
+          "end": 1.55
+        },
+        {
+          "text": "unless",
+          "start": 1.95,
+          "end": 2.05
+        },
+        {
+          "text": "you",
+          "start": 2.05,
+          "end": 2.23
+        },
+        {
+          "text": "give",
+          "start": 2.23,
+          "end": 2.33
+        },
+        {
+          "text": "it",
+          "start": 2.33,
+          "end": 2.43
+        },
+        {
+          "text": "away.",
+          "start": 2.43,
+          "end": 2.59
+        }
+      ],
+      "heard": "In this town, one wish comes from Wells, unless you give it away.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-02": {
+      "audio": "audio/story-square-wish/s5-02.mp3",
+      "voice": "I am Mia. Finn is seven. Red kite.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Mia.",
+          "start": 0.17,
+          "end": 0.31
+        },
+        {
+          "text": "Finn",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "is",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "seven.",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "Red",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "kite.",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ],
+      "heard": "I am Mia. Finn is 7. Red kite.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-03": {
+      "audio": "audio/story-square-wish/s5-03.mp3",
+      "voice": "Oscar: green scarf, brass bucket, paper star.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Oscar:",
+          "start": 0.01,
+          "end": 0.19
+        },
+        {
+          "text": "green",
+          "start": 0.19,
+          "end": 0.65
+        },
+        {
+          "text": "scarf,",
+          "start": 0.65,
+          "end": 1.17
+        },
+        {
+          "text": "brass",
+          "start": 1.17,
+          "end": 1.41
+        },
+        {
+          "text": "bucket,",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "paper",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "star.",
+          "start": 1.95,
+          "end": 2.27
+        }
+      ],
+      "heard": "Oscar Green Scarf Brass Bucket Paper Star.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-04": {
+      "audio": "audio/story-square-wish/s5-04.mp3",
+      "voice": "Last summer Oscar gave his wish away. The shop stayed open.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "summer",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "Oscar",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "text": "gave",
+          "start": 0.67,
+          "end": 0.97
+        },
+        {
+          "text": "his",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "wish",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "away.",
+          "start": 1.25,
+          "end": 1.51
+        },
+        {
+          "text": "The",
+          "start": 1.81,
+          "end": 1.87
+        },
+        {
+          "text": "shop",
+          "start": 1.85,
+          "end": 1.99
+        },
+        {
+          "text": "stayed",
+          "start": 1.99,
+          "end": 2.25
+        },
+        {
+          "text": "open.",
+          "start": 2.25,
+          "end": 2.51
+        }
+      ],
+      "heard": "Last summer, Oscar gave his wish away. The shop stayed open. in. 7",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-05": {
+      "audio": "audio/story-square-wish/s5-05.mp3",
+      "voice": "Our flower shop is closing. I wish for money.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.448,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "flower",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "shop",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "is",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "closing.",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "I",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "wish",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "for",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "text": "money.",
+          "start": 1.91,
+          "end": 2.17
+        }
+      ],
+      "heard": "Our flower shop is closing. I wish for money.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-06": {
+      "audio": "audio/story-square-wish/s5-06.mp3",
+      "voice": "Oscar said, 'The well takes one wish each moon.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Oscar",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.57
+        },
+        {
+          "text": "'The",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "well",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "takes",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "one",
+          "start": 1.25,
+          "end": 1.57
+        },
+        {
+          "text": "wish",
+          "start": 1.57,
+          "end": 1.83
+        },
+        {
+          "text": "each",
+          "start": 1.83,
+          "end": 2.09
+        },
+        {
+          "text": "moon.'",
+          "start": 2.09,
+          "end": 2.37
+        }
+      ],
+      "heard": "Oscar said the well takes one wish each moon.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-07": {
+      "audio": "audio/story-square-wish/s5-07.mp3",
+      "voice": "I wrote my wish on a paper star.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "wrote",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "my",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "wish",
+          "start": 0.37,
+          "end": 0.61
+        },
+        {
+          "text": "on",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "a",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "paper",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "star.",
+          "start": 0.99,
+          "end": 1.45
+        }
+      ],
+      "heard": "I wrote my wish on a paper star. Finn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-08": {
+      "audio": "audio/story-square-wish/s5-08.mp3",
+      "voice": "Finn whispered, 'I wish Mom did not work so hard.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Finn",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "whispered,",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "'I",
+          "start": 0.81,
+          "end": 0.89
+        },
+        {
+          "text": "wish",
+          "start": 0.89,
+          "end": 1.07
+        },
+        {
+          "text": "Mom",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "did",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "not",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "work",
+          "start": 1.77,
+          "end": 1.97
+        },
+        {
+          "text": "so",
+          "start": 1.97,
+          "end": 2.17
+        },
+        {
+          "text": "hard.'",
+          "start": 2.17,
+          "end": 2.53
+        }
+      ],
+      "heard": "whispered, I wish mom did not work so hard.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-09": {
+      "audio": "audio/story-square-wish/s5-09.mp3",
+      "voice": "I held my star over the brass bucket.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 1.968,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "star",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "over",
+          "start": 0.67,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.11
+        },
+        {
+          "text": "brass",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "bucket.",
+          "start": 1.29,
+          "end": 1.69
+        }
+      ],
+      "heard": "I held my star over the brass bucket. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-10": {
+      "audio": "audio/story-square-wish/s5-10.mp3",
+      "voice": "My hands shook. I could not drop it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "hands",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "shook.",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.95,
+          "end": 1.03
+        },
+        {
+          "text": "could",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "not",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "drop",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "it.",
+          "start": 1.51,
+          "end": 1.75
+        }
+      ],
+      "heard": "hands shook, I could not drop it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-11": {
+      "audio": "audio/story-square-wish/s5-11.mp3",
+      "voice": "Oscar said, 'One wish only buys one thing.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Oscar",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.53
+        },
+        {
+          "text": "'One",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "text": "wish",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "only",
+          "start": 1.11,
+          "end": 1.41
+        },
+        {
+          "text": "buys",
+          "start": 1.41,
+          "end": 1.77
+        },
+        {
+          "text": "one",
+          "start": 1.77,
+          "end": 2.13
+        },
+        {
+          "text": "thing.'",
+          "start": 2.13,
+          "end": 2.47
+        }
+      ],
+      "heard": "Oscar said, One wish only buys one thing. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-12": {
+      "audio": "audio/story-square-wish/s5-12.mp3",
+      "voice": "I looked at Finn and his torn red kite.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "at",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "Finn",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "and",
+          "start": 0.53,
+          "end": 0.91
+        },
+        {
+          "text": "his",
+          "start": 0.91,
+          "end": 1.03
+        },
+        {
+          "text": "torn",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "red",
+          "start": 1.23,
+          "end": 1.53
+        },
+        {
+          "text": "kite.",
+          "start": 1.53,
+          "end": 1.85
+        }
+      ],
+      "heard": "looked at Finn and his torn red kite.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-13": {
+      "audio": "audio/story-square-wish/s5-13.mp3",
+      "voice": "I dropped my star and wished for Finn instead.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "dropped",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "star",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "and",
+          "start": 0.73,
+          "end": 1.05
+        },
+        {
+          "text": "wished",
+          "start": 1.05,
+          "end": 1.19
+        },
+        {
+          "text": "for",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "Finn",
+          "start": 1.41,
+          "end": 1.61
+        },
+        {
+          "text": "instead.",
+          "start": 1.61,
+          "end": 1.87
+        }
+      ],
+      "heard": "I dropped my star and wished for Finn instead.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-14": {
+      "audio": "audio/story-square-wish/s5-14.mp3",
+      "voice": "The well went still. Then two lights rose.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.232,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "well",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "went",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "still.",
+          "start": 0.39,
+          "end": 0.65
+        },
+        {
+          "text": "Then",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "two",
+          "start": 1.09,
+          "end": 1.25
+        },
+        {
+          "text": "lights",
+          "start": 1.25,
+          "end": 1.47
+        },
+        {
+          "text": "rose.",
+          "start": 1.47,
+          "end": 1.81
+        }
+      ],
+      "heard": "The well went still, then two lights rose.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-15": {
+      "audio": "audio/story-square-wish/s5-15.mp3",
+      "voice": "Wish for gold, or give it away?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.728,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Wish",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "for",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "gold,",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.53,
+          "end": 0.91
+        },
+        {
+          "text": "give",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "it",
+          "start": 1.07,
+          "end": 1.21
+        },
+        {
+          "text": "away?",
+          "start": 1.21,
+          "end": 1.43
+        }
+      ],
+      "heard": "Wish for gold or give it away. His",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-16": {
+      "audio": "audio/story-square-wish/s5-16.mp3",
+      "voice": "His green scarf glowed. My wish came back.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "green",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "scarf",
+          "start": 0.29,
+          "end": 0.61
+        },
+        {
+          "text": "glowed.",
+          "start": 0.61,
+          "end": 1.09
+        },
+        {
+          "text": "My",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "wish",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "came",
+          "start": 1.69,
+          "end": 1.89
+        },
+        {
+          "text": "back.",
+          "start": 1.89,
+          "end": 2.15
+        }
+      ],
+      "heard": "green scarf glowed. My wish came back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-17": {
+      "audio": "audio/story-square-wish/s5-17.mp3",
+      "voice": "Oscar laughed. 'A wish given away counts double.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Oscar",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "laughed.",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "'A",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "wish",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "given",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "away",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "counts",
+          "start": 1.73,
+          "end": 2.11
+        },
+        {
+          "text": "double.'",
+          "start": 2.11,
+          "end": 2.51
+        }
+      ],
+      "heard": "Oscar laughed. A wish given away counts double.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-18": {
+      "audio": "audio/story-square-wish/s5-18.mp3",
+      "voice": "Our flower shop stayed open. Finn laughed.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Our",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "flower",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "shop",
+          "start": 0.21,
+          "end": 0.61
+        },
+        {
+          "text": "stayed",
+          "start": 0.61,
+          "end": 0.89
+        },
+        {
+          "text": "open.",
+          "start": 0.89,
+          "end": 1.25
+        },
+        {
+          "text": "Finn",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "laughed.",
+          "start": 1.61,
+          "end": 1.91
+        }
+      ],
+      "heard": "Our flower shop stayed open. Finn laughed.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-19": {
+      "audio": "audio/story-square-wish/s5-19.mp3",
+      "voice": "Mom came home early. The shop bell rang all day.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mom",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "came",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "home",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "early.",
+          "start": 0.57,
+          "end": 0.91
+        },
+        {
+          "text": "The",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "shop",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "bell",
+          "start": 1.53,
+          "end": 1.79
+        },
+        {
+          "text": "rang",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "all",
+          "start": 2.03,
+          "end": 2.31
+        },
+        {
+          "text": "day.",
+          "start": 2.31,
+          "end": 2.53
+        }
+      ],
+      "heard": "Mom came home early. The shop bell rang all day.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-20": {
+      "audio": "audio/story-square-wish/s5-20.mp3",
+      "voice": "Now one wish comes from wells, unless you share it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "one",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "wish",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "comes",
+          "start": 0.55,
+          "end": 0.79
+        },
+        {
+          "text": "from",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "wells,",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "unless",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "you",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "share",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "it.",
+          "start": 2.11,
+          "end": 2.33
+        }
+      ],
+      "heard": "Now one wish comes from Wells, unless you share it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-21": {
+      "audio": "audio/story-square-wish/s5-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s5-22": {
+      "audio": "audio/story-square-wish/s5-22.mp3",
+      "voice": "Comment WISH.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.84,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "WISH.",
+          "start": 0.27,
+          "end": 0.49
+        }
+      ],
+      "heard": "Wish",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

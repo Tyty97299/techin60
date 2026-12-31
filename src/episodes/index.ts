@@ -239,6 +239,17 @@ import storyPostClickV13Audio from './generated/story-post-click.audio.json';
 import storyPostClickV13 from './story-post-click.json';
 import storySquareBellsV13Audio from './generated/story-square-bells.audio.json';
 import storySquareBellsV13 from './story-square-bells.json';
+// "In this fucking town" storytime niche - batch-2026-12-31 (5 new stories, own word + plants + locked exception + Now-closing, 65 s)
+import storyDinerBurnV14Audio from './generated/story-diner-burn.audio.json';
+import storyDinerBurnV14 from './story-diner-burn.json';
+import storyHallScreamV14Audio from './generated/story-hall-scream.audio.json';
+import storyHallScreamV14 from './story-hall-scream.json';
+import storyLibraryChimeV14Audio from './generated/story-library-chime.audio.json';
+import storyLibraryChimeV14 from './story-library-chime.json';
+import storyPostBiteV14Audio from './generated/story-post-bite.audio.json';
+import storyPostBiteV14 from './story-post-bite.json';
+import storySquareWishV14Audio from './generated/story-square-wish.audio.json';
+import storySquareWishV14 from './story-square-wish.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -378,6 +389,12 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   'story-library-tick': entry(storyLibraryTickV13, storyLibraryTickV13Audio),
   'story-post-click': entry(storyPostClickV13, storyPostClickV13Audio),
   'story-square-bells': entry(storySquareBellsV13, storySquareBellsV13Audio),
+  // "In this fucking town" storytime niche - batch-2026-12-31 (5 new stories, own word + plants + locked exception + Now-closing, 65 s)
+  'story-diner-burn': entry(storyDinerBurnV14, storyDinerBurnV14Audio),
+  'story-hall-scream': entry(storyHallScreamV14, storyHallScreamV14Audio),
+  'story-library-chime': entry(storyLibraryChimeV14, storyLibraryChimeV14Audio),
+  'story-post-bite': entry(storyPostBiteV14, storyPostBiteV14Audio),
+  'story-square-wish': entry(storySquareWishV14, storySquareWishV14Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

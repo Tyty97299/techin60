@@ -1,0 +1,1210 @@
+{
+  "slug": "story-library-chime",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s3-01": {
+      "audio": "audio/story-library-chime/s3-01.mp3",
+      "voice": "In this town, clocks chime one minute early, unless you answer.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "clocks",
+          "start": 0.69,
+          "end": 0.85
+        },
+        {
+          "text": "chime",
+          "start": 0.85,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.13,
+          "end": 1.31
+        },
+        {
+          "text": "minute",
+          "start": 1.31,
+          "end": 1.47
+        },
+        {
+          "text": "early,",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "unless",
+          "start": 1.95,
+          "end": 2.07
+        },
+        {
+          "text": "you",
+          "start": 2.07,
+          "end": 2.25
+        },
+        {
+          "text": "answer.",
+          "start": 2.25,
+          "end": 2.43
+        }
+      ],
+      "heard": "In this town, clocks chime one minute early, unless you answer.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-02": {
+      "audio": "audio/story-library-chime/s3-02.mp3",
+      "voice": "I am Clara. Ben is seven. Blue cap.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "Clara.",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "Ben",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "is",
+          "start": 0.95,
+          "end": 1.09
+        },
+        {
+          "text": "seven.",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "Blue",
+          "start": 1.79,
+          "end": 1.85
+        },
+        {
+          "text": "cap.",
+          "start": 1.79,
+          "end": 2.01
+        }
+      ],
+      "heard": "I am Clara. Ben is seven. Blue cap.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-03": {
+      "audio": "audio/story-library-chime/s3-03.mp3",
+      "voice": "Edgar: yellow scarf, gray glove, pocket watch.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Edgar:",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "yellow",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "scarf,",
+          "start": 0.53,
+          "end": 0.87
+        },
+        {
+          "text": "gray",
+          "start": 1.17,
+          "end": 1.29
+        },
+        {
+          "text": "glove,",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "pocket",
+          "start": 1.81,
+          "end": 1.99
+        },
+        {
+          "text": "watch.",
+          "start": 1.99,
+          "end": 2.21
+        }
+      ],
+      "heard": "Edgar, yellow scarf, gray glove, pocket watch.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-04": {
+      "audio": "audio/story-library-chime/s3-04.mp3",
+      "voice": "Last month a man answered ten chimes. He died right there.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.496,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "month",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "a",
+          "start": 0.27,
+          "end": 0.41
+        },
+        {
+          "text": "man",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "answered",
+          "start": 0.55,
+          "end": 0.83
+        },
+        {
+          "text": "ten",
+          "start": 0.83,
+          "end": 0.97
+        },
+        {
+          "text": "chimes.",
+          "start": 0.97,
+          "end": 1.29
+        },
+        {
+          "text": "He",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "died",
+          "start": 1.63,
+          "end": 1.79
+        },
+        {
+          "text": "right",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "there.",
+          "start": 2.03,
+          "end": 2.25
+        }
+      ],
+      "heard": "Last month, a man answered 10 chimes. He died right there. and let me Scarra down, 8",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-05": {
+      "audio": "audio/story-library-chime/s3-05.mp3",
+      "voice": "Tonight Ben's clock began to chime.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Ben's",
+          "start": 0.23,
+          "end": 0.63
+        },
+        {
+          "text": "clock",
+          "start": 0.63,
+          "end": 0.81
+        },
+        {
+          "text": "began",
+          "start": 0.81,
+          "end": 1.15
+        },
+        {
+          "text": "to",
+          "start": 1.15,
+          "end": 1.31
+        },
+        {
+          "text": "chime.",
+          "start": 1.31,
+          "end": 1.67
+        }
+      ],
+      "heard": "Tonight Ben's clock began to chime.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-06": {
+      "audio": "audio/story-library-chime/s3-06.mp3",
+      "voice": "I touched it and said, 'I answer.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 1.848,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "touched",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "it",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "and",
+          "start": 0.53,
+          "end": 0.61
+        },
+        {
+          "text": "said,",
+          "start": 0.61,
+          "end": 0.85
+        },
+        {
+          "text": "'I",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "answer.'",
+          "start": 1.19,
+          "end": 1.51
+        }
+      ],
+      "heard": "I touched it and said, I answer. One",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-07": {
+      "audio": "audio/story-library-chime/s3-07.mp3",
+      "voice": "One minute passed. Ben stopped shaking.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "minute",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "passed.",
+          "start": 0.35,
+          "end": 0.65
+        },
+        {
+          "text": "Ben",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "stopped",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "shaking.",
+          "start": 1.39,
+          "end": 1.83
+        }
+      ],
+      "heard": "minute passed, Ben stopped shaking.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-08": {
+      "audio": "audio/story-library-chime/s3-08.mp3",
+      "voice": "Edgar said, 'Each answer costs one minute of yours.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Edgar",
+          "start": 0.01,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.45
+        },
+        {
+          "text": "'Each",
+          "start": 0.73,
+          "end": 0.81
+        },
+        {
+          "text": "answer",
+          "start": 0.81,
+          "end": 1.07
+        },
+        {
+          "text": "costs",
+          "start": 1.07,
+          "end": 1.37
+        },
+        {
+          "text": "one",
+          "start": 1.37,
+          "end": 1.73
+        },
+        {
+          "text": "minute",
+          "start": 1.73,
+          "end": 2.01
+        },
+        {
+          "text": "of",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "yours.'",
+          "start": 2.15,
+          "end": 2.35
+        }
+      ],
+      "heard": "Edgar said, each answer costs one minute of yours.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-09": {
+      "audio": "audio/story-library-chime/s3-09.mp3",
+      "voice": "I did not stop. I answered again and again.",
+      "speaker": "hero",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "hero"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "did",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "not",
+          "start": 0.15,
+          "end": 0.29
+        },
+        {
+          "text": "stop.",
+          "start": 0.29,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "answered",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "again",
+          "start": 1.23,
+          "end": 1.55
+        },
+        {
+          "text": "and",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "again.",
+          "start": 1.75,
+          "end": 1.99
+        }
+      ],
+      "heard": "I did not stop. I answered again and again. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-10": {
+      "audio": "audio/story-library-chime/s3-10.mp3",
+      "voice": "My hands went cold. My hair turned gray.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "hands",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "went",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "cold.",
+          "start": 0.55,
+          "end": 0.83
+        },
+        {
+          "text": "My",
+          "start": 1.25,
+          "end": 1.31
+        },
+        {
+          "text": "hair",
+          "start": 1.27,
+          "end": 1.49
+        },
+        {
+          "text": "turned",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "gray.",
+          "start": 1.69,
+          "end": 2.01
+        }
+      ],
+      "heard": "hands went cold. My hair turned gray.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-11": {
+      "audio": "audio/story-library-chime/s3-11.mp3",
+      "voice": "Ben opened his eyes. 'Sis, you look so tired.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ben",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "opened",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "his",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "eyes.",
+          "start": 0.59,
+          "end": 0.79
+        },
+        {
+          "text": "'Sis,",
+          "start": 1.25,
+          "end": 1.39
+        },
+        {
+          "text": "you",
+          "start": 1.53,
+          "end": 1.65
+        },
+        {
+          "text": "look",
+          "start": 1.65,
+          "end": 1.77
+        },
+        {
+          "text": "so",
+          "start": 1.77,
+          "end": 1.95
+        },
+        {
+          "text": "tired.'",
+          "start": 1.95,
+          "end": 2.49
+        }
+      ],
+      "heard": "Ben opened his eyes. Sis, you look so tired.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-12": {
+      "audio": "audio/story-library-chime/s3-12.mp3",
+      "voice": "Edgar showed his pocket watch. 'Sixty chimes, Clara.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Edgar",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "showed",
+          "start": 0.07,
+          "end": 0.39
+        },
+        {
+          "text": "his",
+          "start": 0.39,
+          "end": 0.51
+        },
+        {
+          "text": "pocket",
+          "start": 0.51,
+          "end": 0.75
+        },
+        {
+          "text": "watch.",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "'Sixty",
+          "start": 1.33,
+          "end": 1.59
+        },
+        {
+          "text": "chimes,",
+          "start": 1.59,
+          "end": 2.05
+        },
+        {
+          "text": "Clara.'",
+          "start": 2.05,
+          "end": 2.31
+        }
+      ],
+      "heard": "Edgar showed his pocket watch. Sixty chimes, Clara.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-13": {
+      "audio": "audio/story-library-chime/s3-13.mp3",
+      "voice": "Edgar said, 'Stop now, or your hour is gone.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Edgar",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.45
+        },
+        {
+          "text": "'Stop",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "now,",
+          "start": 0.95,
+          "end": 1.25
+        },
+        {
+          "text": "or",
+          "start": 1.25,
+          "end": 1.51
+        },
+        {
+          "text": "your",
+          "start": 1.51,
+          "end": 1.63
+        },
+        {
+          "text": "hour",
+          "start": 1.63,
+          "end": 1.91
+        },
+        {
+          "text": "is",
+          "start": 1.91,
+          "end": 2.15
+        },
+        {
+          "text": "gone.'",
+          "start": 2.15,
+          "end": 2.41
+        }
+      ],
+      "heard": "Edgar said, stop now or your hour is gone.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-14": {
+      "audio": "audio/story-library-chime/s3-14.mp3",
+      "voice": "I put my hand on Ben's small clock.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.872,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "put",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "my",
+          "start": 0.19,
+          "end": 0.31
+        },
+        {
+          "text": "hand",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "text": "on",
+          "start": 0.57,
+          "end": 0.71
+        },
+        {
+          "text": "Ben's",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "small",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "clock.",
+          "start": 1.21,
+          "end": 1.57
+        }
+      ],
+      "heard": "I put my hand on Ben's small clock. Answer",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-15": {
+      "audio": "audio/story-library-chime/s3-15.mp3",
+      "voice": "Answer the last chime, or let him go?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Answer",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "the",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "last",
+          "start": 0.35,
+          "end": 0.51
+        },
+        {
+          "text": "chime,",
+          "start": 0.51,
+          "end": 0.91
+        },
+        {
+          "text": "or",
+          "start": 0.91,
+          "end": 1.29
+        },
+        {
+          "text": "let",
+          "start": 1.29,
+          "end": 1.41
+        },
+        {
+          "text": "him",
+          "start": 1.41,
+          "end": 1.53
+        },
+        {
+          "text": "go?",
+          "start": 1.53,
+          "end": 1.75
+        }
+      ],
+      "heard": "the last chime or let him go.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-16": {
+      "audio": "audio/story-library-chime/s3-16.mp3",
+      "voice": "I answered the last chime. Ben sat up.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "answered",
+          "start": 0.07,
+          "end": 0.33
+        },
+        {
+          "text": "the",
+          "start": 0.33,
+          "end": 0.51
+        },
+        {
+          "text": "last",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "chime.",
+          "start": 0.67,
+          "end": 1.11
+        },
+        {
+          "text": "Ben",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "text": "sat",
+          "start": 1.47,
+          "end": 1.69
+        },
+        {
+          "text": "up.",
+          "start": 1.69,
+          "end": 1.97
+        }
+      ],
+      "heard": "I answered the last chime, Ben sat up.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-17": {
+      "audio": "audio/story-library-chime/s3-17.mp3",
+      "voice": "Edgar lifted his gray glove. 'Your hour is spent.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Edgar",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "lifted",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.71
+        },
+        {
+          "text": "gray",
+          "start": 0.71,
+          "end": 0.93
+        },
+        {
+          "text": "glove.",
+          "start": 0.93,
+          "end": 1.23
+        },
+        {
+          "text": "'Your",
+          "start": 1.57,
+          "end": 1.63
+        },
+        {
+          "text": "hour",
+          "start": 1.63,
+          "end": 1.83
+        },
+        {
+          "text": "is",
+          "start": 1.83,
+          "end": 2.13
+        },
+        {
+          "text": "spent.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ],
+      "heard": "Edgar lifted his gray glove. Your hour is spent. Ben",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-18": {
+      "audio": "audio/story-library-chime/s3-18.mp3",
+      "voice": "Ben hugged me in his blue cap.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.56,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ben",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "hugged",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "me",
+          "start": 0.37,
+          "end": 0.63
+        },
+        {
+          "text": "in",
+          "start": 0.63,
+          "end": 0.71
+        },
+        {
+          "text": "his",
+          "start": 0.71,
+          "end": 0.81
+        },
+        {
+          "text": "blue",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "cap.",
+          "start": 0.99,
+          "end": 1.27
+        }
+      ],
+      "heard": "hugged me in his blue cap. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-19": {
+      "audio": "audio/story-library-chime/s3-19.mp3",
+      "voice": "My yellow scarf fell. My heart stopped at sixty.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "yellow",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "scarf",
+          "start": 0.31,
+          "end": 0.61
+        },
+        {
+          "text": "fell.",
+          "start": 0.61,
+          "end": 0.95
+        },
+        {
+          "text": "My",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "heart",
+          "start": 1.37,
+          "end": 1.57
+        },
+        {
+          "text": "stopped",
+          "start": 1.57,
+          "end": 1.85
+        },
+        {
+          "text": "at",
+          "start": 1.85,
+          "end": 2.09
+        },
+        {
+          "text": "sixty.",
+          "start": 2.09,
+          "end": 2.27
+        }
+      ],
+      "heard": "yellow scarf fell. My heart stopped at 60.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-20": {
+      "audio": "audio/story-library-chime/s3-20.mp3",
+      "voice": "Now clocks chime one minute early, unless you answer.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "clocks",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "chime",
+          "start": 0.37,
+          "end": 0.81
+        },
+        {
+          "text": "one",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "minute",
+          "start": 1.01,
+          "end": 1.21
+        },
+        {
+          "text": "early,",
+          "start": 1.21,
+          "end": 1.45
+        },
+        {
+          "text": "unless",
+          "start": 1.83,
+          "end": 1.95
+        },
+        {
+          "text": "you",
+          "start": 1.95,
+          "end": 2.19
+        },
+        {
+          "text": "answer.",
+          "start": 2.19,
+          "end": 2.41
+        }
+      ],
+      "heard": "Now clocks chime one minute early, unless you answer. another",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-21": {
+      "audio": "audio/story-library-chime/s3-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s3-22": {
+      "audio": "audio/story-library-chime/s3-22.mp3",
+      "voice": "Comment CHIME.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 0.888,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "CHIME.",
+          "start": 0.25,
+          "end": 0.73
+        }
+      ],
+      "heard": "Chime",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

@@ -1,0 +1,1225 @@
+{
+  "slug": "story-diner-burn",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-diner-burn/s1-01.mp3",
+      "voice": "In this town, candles burn one secret, unless you share it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.952,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "candles",
+          "start": 0.71,
+          "end": 0.87
+        },
+        {
+          "text": "burn",
+          "start": 0.87,
+          "end": 1.23
+        },
+        {
+          "text": "one",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "secret,",
+          "start": 1.47,
+          "end": 1.73
+        },
+        {
+          "text": "unless",
+          "start": 1.73,
+          "end": 2.23
+        },
+        {
+          "text": "you",
+          "start": 2.23,
+          "end": 2.47
+        },
+        {
+          "text": "share",
+          "start": 2.47,
+          "end": 2.67
+        },
+        {
+          "text": "it.",
+          "start": 2.67,
+          "end": 2.83
+        }
+      ],
+      "heard": "In this town, candles burn one secret unless you share it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-diner-burn/s1-02.mp3",
+      "voice": "I am June. Liam is eight. Blue cup.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.304,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "June.",
+          "start": 0.17,
+          "end": 0.35
+        },
+        {
+          "text": "Liam",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "text": "is",
+          "start": 0.89,
+          "end": 1.11
+        },
+        {
+          "text": "eight.",
+          "start": 1.11,
+          "end": 1.31
+        },
+        {
+          "text": "Blue",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "cup.",
+          "start": 1.75,
+          "end": 1.99
+        }
+      ],
+      "heard": "I am June, Liam is eight, Blue Cup, Martin",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-diner-burn/s1-03.mp3",
+      "voice": "Martin: red jacket, brass coin, paper hat.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martin:",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "red",
+          "start": 0.17,
+          "end": 0.55
+        },
+        {
+          "text": "jacket,",
+          "start": 0.55,
+          "end": 0.89
+        },
+        {
+          "text": "brass",
+          "start": 1.23,
+          "end": 1.33
+        },
+        {
+          "text": "coin,",
+          "start": 1.33,
+          "end": 1.59
+        },
+        {
+          "text": "paper",
+          "start": 1.59,
+          "end": 1.93
+        },
+        {
+          "text": "hat.",
+          "start": 1.93,
+          "end": 2.17
+        }
+      ],
+      "heard": "Red Jacket, Brass Coin Paper Hat.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-diner-burn/s1-04.mp3",
+      "voice": "Last spring a man kept a secret. The candle burned him.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "spring",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "a",
+          "start": 0.59,
+          "end": 0.67
+        },
+        {
+          "text": "man",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "kept",
+          "start": 0.85,
+          "end": 1.03
+        },
+        {
+          "text": "a",
+          "start": 1.03,
+          "end": 1.17
+        },
+        {
+          "text": "secret.",
+          "start": 1.17,
+          "end": 1.41
+        },
+        {
+          "text": "The",
+          "start": 1.71,
+          "end": 1.77
+        },
+        {
+          "text": "candle",
+          "start": 1.73,
+          "end": 1.91
+        },
+        {
+          "text": "burned",
+          "start": 1.91,
+          "end": 2.33
+        },
+        {
+          "text": "him.",
+          "start": 2.33,
+          "end": 2.57
+        }
+      ],
+      "heard": "Last spring, a man kept a secret, the candle burned him.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-diner-burn/s1-05.mp3",
+      "voice": "Tonight one candle burned my Liam's name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "one",
+          "start": 0.21,
+          "end": 0.47
+        },
+        {
+          "text": "candle",
+          "start": 0.47,
+          "end": 0.75
+        },
+        {
+          "text": "burned",
+          "start": 0.75,
+          "end": 1.23
+        },
+        {
+          "text": "my",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "Liam's",
+          "start": 1.51,
+          "end": 1.87
+        },
+        {
+          "text": "name.",
+          "start": 1.87,
+          "end": 2.03
+        }
+      ],
+      "heard": "Tonight, one candle burned my Liam's name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-diner-burn/s1-06.mp3",
+      "voice": "Liam said, 'Mom, I lied at school today.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Liam",
+          "start": 0.01,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "'Mom,",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "I",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "text": "lied",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "at",
+          "start": 1.53,
+          "end": 1.73
+        },
+        {
+          "text": "school",
+          "start": 1.73,
+          "end": 1.89
+        },
+        {
+          "text": "today.'",
+          "start": 1.89,
+          "end": 2.25
+        }
+      ],
+      "heard": "Liam said, Mom, I lied at school today.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-diner-burn/s1-07.mp3",
+      "voice": "Martin said, 'Every secret feeds the flame.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martin",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "said,",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "'Every",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "text": "secret",
+          "start": 0.89,
+          "end": 1.27
+        },
+        {
+          "text": "feeds",
+          "start": 1.27,
+          "end": 1.69
+        },
+        {
+          "text": "the",
+          "start": 1.69,
+          "end": 2.07
+        },
+        {
+          "text": "flame.'",
+          "start": 2.07,
+          "end": 2.35
+        }
+      ],
+      "heard": "Martin said, every secret feeds the flame.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-diner-burn/s1-08.mp3",
+      "voice": "I said, 'Tell me, Liam. I will not be angry.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "said,",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "'Tell",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "me,",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "text": "Liam.",
+          "start": 0.91,
+          "end": 1.15
+        },
+        {
+          "text": "I",
+          "start": 1.45,
+          "end": 1.57
+        },
+        {
+          "text": "will",
+          "start": 1.57,
+          "end": 1.67
+        },
+        {
+          "text": "not",
+          "start": 1.67,
+          "end": 1.81
+        },
+        {
+          "text": "be",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "angry.'",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ],
+      "heard": "I said, tell me Liam, I will not be angry.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-diner-burn/s1-09.mp3",
+      "voice": "He whispered it. The candle went out.",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.992,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "whispered",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "it.",
+          "start": 0.27,
+          "end": 0.59
+        },
+        {
+          "text": "The",
+          "start": 0.85,
+          "end": 0.95
+        },
+        {
+          "text": "candle",
+          "start": 0.95,
+          "end": 1.15
+        },
+        {
+          "text": "went",
+          "start": 1.15,
+          "end": 1.43
+        },
+        {
+          "text": "out.",
+          "start": 1.43,
+          "end": 1.67
+        }
+      ],
+      "heard": "He whispered it, the candle went out.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-diner-burn/s1-10.mp3",
+      "voice": "Then my own candle flared. It burned my name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "my",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "own",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "candle",
+          "start": 0.43,
+          "end": 0.67
+        },
+        {
+          "text": "flared.",
+          "start": 0.67,
+          "end": 1.07
+        },
+        {
+          "text": "It",
+          "start": 1.57,
+          "end": 1.63
+        },
+        {
+          "text": "burned",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "my",
+          "start": 1.77,
+          "end": 1.99
+        },
+        {
+          "text": "name.",
+          "start": 1.99,
+          "end": 2.23
+        }
+      ],
+      "heard": "Then my own candle flared. It burned my name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-diner-burn/s1-11.mp3",
+      "voice": "Martin stepped back. 'This one is yours.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martin",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "stepped",
+          "start": 0.19,
+          "end": 0.51
+        },
+        {
+          "text": "back.",
+          "start": 0.51,
+          "end": 0.87
+        },
+        {
+          "text": "'This",
+          "start": 1.11,
+          "end": 1.33
+        },
+        {
+          "text": "one",
+          "start": 1.33,
+          "end": 1.55
+        },
+        {
+          "text": "is",
+          "start": 1.55,
+          "end": 1.77
+        },
+        {
+          "text": "yours.'",
+          "start": 1.77,
+          "end": 2.09
+        }
+      ],
+      "heard": "Martin stepped back. This one is yours. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-diner-burn/s1-12.mp3",
+      "voice": "I have kept one secret for nine years.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "have",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "kept",
+          "start": 0.17,
+          "end": 0.33
+        },
+        {
+          "text": "one",
+          "start": 0.33,
+          "end": 0.61
+        },
+        {
+          "text": "secret",
+          "start": 0.61,
+          "end": 0.85
+        },
+        {
+          "text": "for",
+          "start": 0.85,
+          "end": 1.17
+        },
+        {
+          "text": "nine",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "years.",
+          "start": 1.37,
+          "end": 1.67
+        }
+      ],
+      "heard": "have kept one secret for nine years.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-diner-burn/s1-13.mp3",
+      "voice": "Liam pulled my sleeve. 'Mom, please tell me.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Liam",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "pulled",
+          "start": 0.19,
+          "end": 0.41
+        },
+        {
+          "text": "my",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "sleeve.",
+          "start": 0.59,
+          "end": 0.89
+        },
+        {
+          "text": "'Mom,",
+          "start": 1.39,
+          "end": 1.57
+        },
+        {
+          "text": "please",
+          "start": 1.59,
+          "end": 1.97
+        },
+        {
+          "text": "tell",
+          "start": 1.97,
+          "end": 2.23
+        },
+        {
+          "text": "me.'",
+          "start": 2.23,
+          "end": 2.43
+        }
+      ],
+      "heard": "Liam pulled my sleeve. Mom, please tell me.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-diner-burn/s1-14.mp3",
+      "voice": "I held his hand. The flame grew tall.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "his",
+          "start": 0.25,
+          "end": 0.43
+        },
+        {
+          "text": "hand.",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "The",
+          "start": 1.05,
+          "end": 1.13
+        },
+        {
+          "text": "flame",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "grew",
+          "start": 1.35,
+          "end": 1.59
+        },
+        {
+          "text": "tall.",
+          "start": 1.59,
+          "end": 1.89
+        }
+      ],
+      "heard": "I held his hand, the flame grew tall. Burn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-diner-burn/s1-15.mp3",
+      "voice": "Burn the secret, or share it?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.488,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Burn",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "the",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "secret,",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "or",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "share",
+          "start": 0.81,
+          "end": 1.03
+        },
+        {
+          "text": "it?",
+          "start": 1.03,
+          "end": 1.31
+        }
+      ],
+      "heard": "the secret or share it. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-diner-burn/s1-16.mp3",
+      "voice": "I spoke my secret. The candle began to burn.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "spoke",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "my",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "secret.",
+          "start": 0.51,
+          "end": 0.85
+        },
+        {
+          "text": "The",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "text": "candle",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "began",
+          "start": 1.53,
+          "end": 1.99
+        },
+        {
+          "text": "to",
+          "start": 1.99,
+          "end": 2.21
+        },
+        {
+          "text": "burn.",
+          "start": 2.21,
+          "end": 2.41
+        }
+      ],
+      "heard": "spoke my secret. The candle began to burn. bird. 8 7",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-diner-burn/s1-17.mp3",
+      "voice": "Martin held up a brass coin. 'Sharing cannot burn you.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martin",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "held",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "up",
+          "start": 0.43,
+          "end": 0.57
+        },
+        {
+          "text": "a",
+          "start": 0.57,
+          "end": 0.65
+        },
+        {
+          "text": "brass",
+          "start": 0.65,
+          "end": 0.85
+        },
+        {
+          "text": "coin.",
+          "start": 0.85,
+          "end": 1.19
+        },
+        {
+          "text": "'Sharing",
+          "start": 1.47,
+          "end": 1.67
+        },
+        {
+          "text": "cannot",
+          "start": 1.67,
+          "end": 1.91
+        },
+        {
+          "text": "burn",
+          "start": 1.91,
+          "end": 2.33
+        },
+        {
+          "text": "you.'",
+          "start": 2.33,
+          "end": 2.59
+        }
+      ],
+      "heard": "Martin held up a brass coin. Sharing cannot burn you.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-diner-burn/s1-18.mp3",
+      "voice": "Liam put on his red jacket and hugged me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Liam",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "put",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "on",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "his",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "text": "red",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "jacket",
+          "start": 0.81,
+          "end": 1.13
+        },
+        {
+          "text": "and",
+          "start": 1.13,
+          "end": 1.55
+        },
+        {
+          "text": "hugged",
+          "start": 1.55,
+          "end": 1.73
+        },
+        {
+          "text": "me.",
+          "start": 1.73,
+          "end": 1.97
+        }
+      ],
+      "heard": "Liam put on his red jacket and hugged me. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-diner-burn/s1-19.mp3",
+      "voice": "My blue cup turned to ash. My paper hat floated.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "blue",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "cup",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "turned",
+          "start": 0.51,
+          "end": 0.73
+        },
+        {
+          "text": "to",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "ash.",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "My",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "paper",
+          "start": 1.55,
+          "end": 1.81
+        },
+        {
+          "text": "hat",
+          "start": 1.81,
+          "end": 2.07
+        },
+        {
+          "text": "floated.",
+          "start": 2.07,
+          "end": 2.31
+        }
+      ],
+      "heard": "blue cup turned to ash. My paper hat floated.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-diner-burn/s1-20.mp3",
+      "voice": "Now candles burn one secret, unless you share it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "candles",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "burn",
+          "start": 0.35,
+          "end": 0.79
+        },
+        {
+          "text": "one",
+          "start": 0.79,
+          "end": 1.03
+        },
+        {
+          "text": "secret,",
+          "start": 1.03,
+          "end": 1.31
+        },
+        {
+          "text": "unless",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "text": "you",
+          "start": 1.95,
+          "end": 2.21
+        },
+        {
+          "text": "share",
+          "start": 2.21,
+          "end": 2.41
+        },
+        {
+          "text": "it.",
+          "start": 2.41,
+          "end": 2.59
+        }
+      ],
+      "heard": "Now candles burn one secret, unless you share it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-diner-burn/s1-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-22": {
+      "audio": "audio/story-diner-burn/s1-22.mp3",
+      "voice": "Comment. Burn.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.2,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "Burn.",
+          "start": 0.59,
+          "end": 0.79
+        }
+      ],
+      "heard": "Burn",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

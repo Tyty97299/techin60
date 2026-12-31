@@ -1,0 +1,101 @@
+{
+  "release": "batch-2026-12-31",
+  "channelName": "In this fucking town",
+  "date": "2026-12-31",
+  "format": "In This Town - 5 stories (65 s, Kokoro multi-voice, own word + plants + locked exception + Now-closing, 2026-12-31)",
+  "ctaWords": {
+    "story-diner-burn": "BURN",
+    "story-hall-scream": "SCREAM",
+    "story-library-chime": "CHIME",
+    "story-post-bite": "BITE",
+    "story-square-wish": "WISH"
+  },
+  "mix": "4 dark + 1 warm",
+  "episodes": [
+    {
+      "slug": "story-diner-burn",
+      "slot": null,
+      "rule": "In this town, candles burn one secret, unless you share it.",
+      "closing": "Now candles burn one secret, unless you share it.",
+      "title": "The Secret",
+      "ownWord": "BURN",
+      "commentWord": "BURN",
+      "vote": "BURN or SHARE",
+      "warm": false,
+      "plants": [
+        "blue cup",
+        "red jacket",
+        "brass coin",
+        "paper hat"
+      ]
+    },
+    {
+      "slug": "story-hall-scream",
+      "slot": null,
+      "rule": "In this town, doors always scream back one name, unless you laugh.",
+      "closing": "Now doors always scream back, unless you laugh.",
+      "title": "One Scream",
+      "ownWord": "SCREAM",
+      "commentWord": "SCREAM",
+      "vote": "SCREAM or LAUGH",
+      "warm": false,
+      "plants": [
+        "yellow ball",
+        "red hat",
+        "tin badge",
+        "brass horn"
+      ]
+    },
+    {
+      "slug": "story-library-chime",
+      "slot": null,
+      "rule": "In this town, clocks chime one minute early, unless you answer.",
+      "closing": "Now clocks chime one minute early, unless you answer.",
+      "title": "Sixty Chimes",
+      "ownWord": "CHIME",
+      "commentWord": "CHIME",
+      "vote": "ANSWER or WAIT",
+      "warm": false,
+      "plants": [
+        "blue cap",
+        "yellow scarf",
+        "gray glove",
+        "pocket watch"
+      ]
+    },
+    {
+      "slug": "story-post-bite",
+      "slot": null,
+      "rule": "In this town, mailboxes bite one hand, unless you feed them.",
+      "closing": "Now mailboxes bite one hand, unless you feed them.",
+      "title": "One Bite",
+      "ownWord": "BITE",
+      "commentWord": "BITE",
+      "vote": "FEED or KEEP",
+      "warm": false,
+      "plants": [
+        "red mitten",
+        "silver locket",
+        "brass button",
+        "old sack"
+      ]
+    },
+    {
+      "slug": "story-square-wish",
+      "slot": null,
+      "rule": "In this town, one wish comes from wells, unless you give it away.",
+      "closing": "Now one wish comes from wells, unless you share it.",
+      "title": "Given Away",
+      "ownWord": "WISH",
+      "commentWord": "WISH",
+      "vote": "GOLD or GIVE",
+      "warm": true,
+      "plants": [
+        "red kite",
+        "green scarf",
+        "brass bucket",
+        "paper star"
+      ]
+    }
+  ]
+}

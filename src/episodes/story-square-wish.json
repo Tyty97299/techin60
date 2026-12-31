@@ -1,0 +1,2678 @@
+{
+  "slug": "story-square-wish",
+  "title": "Given Away",
+  "topic": "In this town, one wish comes from wells, unless you give it away.",
+  "niche": "in-this-town",
+  "release": "batch-2026-12-31",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2026-12-31",
+  "experiment": "The warm story. Own word WISH spoken at the rule (0.7 s), at the twist (45.0 s) and in the closing line, with a signature ding; 4 plants (red kite, green scarf, brass bucket, paper star) said once by 9 s and all paid off by 51 s; closing line 'Now one wish comes from wells, unless you share it.' on frame one's angle; first frame shows hero big, rule card, 2-word title GIVEN AWAY and the first seven words; hard cut to the exception at 9.0 s with a locked camera, camera moves only in the escalation block (shots 5-13); twist at 45.0 s; small payoff at 51 s; caption question 'Can Mia save her family's flower shop?'.",
+  "trickShot": "",
+  "styleCheck": "Style check 2026-12-31: rule line on frame 1 and line 1 (finished by 3.2 s, number + loophole + own word), rule card on screen to the last frame, 2-word title + first 7 words on screen, hero big by 1.5 s, hard cut to the exception at 9.0 s with a locked camera, camera moves only in the escalation block (shots 5-13), plants paid off, twist at 45.0 s, closing line 'Now ...' on frame one's angle, silent sting, one-word comment gate COMMENT WISH.",
+  "hookType": "rule-own-word",
+  "hookScore": 8.8,
+  "altHooks": [
+    "In this town, one wish comes from wells, unless you give it away.",
+    "Now one wish comes from wells, unless you share it.",
+    "Wish for gold, or give it away?"
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "WISH",
+  "commentWord": "WISH",
+  "ownWord": "WISH",
+  "sigSfx": "ding",
+  "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+  "closingLine": "Now one wish comes from wells, unless you share it.",
+  "titleWords": [
+    "Given",
+    "Away"
+  ],
+  "captionQuestion": "Can Mia save her family's flower shop?",
+  "vote": "GOLD or GIVE",
+  "warm": true,
+  "storyNumber": 5,
+  "rule": "In this town, one wish comes from wells, unless you give it away.",
+  "keyNoun": "wish",
+  "endRepeat": "ONE WISH",
+  "names": [
+    "Mia",
+    "Finn",
+    "Oscar"
+  ],
+  "accent": "#FFD75A",
+  "accent2": "#7FC8FF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "One wish comes from the town well unless you give it away. Can Mia save her family's flower shop? PART 1. Made-up story. Comment WISH if you want the rest. #inthistown #storytime #wishingwell #warmstory #heartwarming",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#wishingwell",
+    "#warmstory",
+    "#heartwarming"
+  ],
+  "shotSummary": "22 shots in the town square: Mia (hero) and her little brother Finn (seven) must save their flower shop; Oscar keeps the square, where one wish comes from the wells, unless you give it away; the exception is shown at 9.0 s (Oscar gave his wish to a stranger and the well saved his shop); Mia writes her wish for money on a paper star, then hears Finn wish for their mom; she gives her wish to Finn, and the well gives both wishes back; the closing line repeats the rule on frame one's angle and the gate is Comment WISH.",
+  "plants": [
+    {
+      "name": "red kite",
+      "timeIn": 4.9,
+      "saidIn": "shot 2",
+      "timePaidOff": 34.28,
+      "paidOffIn": "shot 12"
+    },
+    {
+      "name": "green scarf",
+      "timeIn": 6.24,
+      "saidIn": "shot 3",
+      "timePaidOff": 45.16,
+      "paidOffIn": "shot 16"
+    },
+    {
+      "name": "brass bucket",
+      "timeIn": 7.22,
+      "saidIn": "shot 3",
+      "timePaidOff": 25.16,
+      "paidOffIn": "shot 9"
+    },
+    {
+      "name": "paper star",
+      "timeIn": 7.78,
+      "saidIn": "shot 3",
+      "timePaidOff": 18.94,
+      "paidOffIn": "shot 7"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s5-01",
+      "voice": "In this town, one wish comes from wells, unless you give it away.",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "open",
+      "seconds": 3.2,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.3,
+      "hook": {
+        "style": "rule",
+        "big": "GIVEN AWAY",
+        "small": "IN THIS TOWN, ONE WISH COMES FROM"
+      },
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.14
+        },
+        {
+          "at": 2.25,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 190,
+          "y": 540,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "First frame: the rule line, rule card, 2-word title, first seven words, PART 1; hero big and readable; locked camera, no cut."
+    },
+    {
+      "id": "s5-02",
+      "voice": "I am Mia. Finn is seven. Red kite.",
+      "keyWord": "Finn",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "stake",
+      "seconds": 2.8,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FINN, 7",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s5-03",
+      "voice": "Oscar: green scarf, brass bucket, paper star.",
+      "keyWord": "Oscar",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s5-04",
+      "voice": "Last summer Oscar gave his wish away. The shop stayed open.",
+      "keyWord": "gave",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "exception",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HE GAVE IT AWAY",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s5-05",
+      "voice": "Our flower shop is closing. I wish for money.",
+      "keyWord": "money",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE WISH",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s5-06",
+      "voice": "Oscar said, 'The well takes one wish each moon.'",
+      "keyWord": "moon",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s5-07",
+      "voice": "I wrote my wish on a paper star.",
+      "keyWord": "star",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY WISH",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s5-08",
+      "voice": "Finn whispered, 'I wish Mom did not work so hard.'",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FINN'S WISH",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s5-09",
+      "voice": "I held my star over the brass bucket.",
+      "keyWord": "bucket",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s5-10",
+      "voice": "My hands shook. I could not drop it.",
+      "keyWord": "shook",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at wellSquare."
+    },
+    {
+      "id": "s5-11",
+      "voice": "Oscar said, 'One wish only buys one thing.'",
+      "keyWord": "buys",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s5-12",
+      "voice": "I looked at Finn and his torn red kite.",
+      "keyWord": "kite",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s5-13",
+      "voice": "I dropped my star and wished for Finn instead.",
+      "keyWord": "wished",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "hero",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "I WISHED FOR FINN",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s5-14",
+      "voice": "The well went still. Then two lights rose.",
+      "keyWord": "lights",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TWO LIGHTS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s5-15",
+      "voice": "Wish for gold, or give it away?",
+      "keyWord": "give",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GOLD or GIVE?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at wellSquare."
+    },
+    {
+      "id": "s5-16",
+      "voice": "His green scarf glowed. My wish came back.",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "ding",
+          "volume": 0.15
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "IT GAVE IT BACK",
+          "x": 280,
+          "y": 420,
+          "rot": -5,
+          "size": 44,
+          "color": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at wellSquare."
+    },
+    {
+      "id": "s5-17",
+      "voice": "Oscar laughed. 'A wish given away counts double.'",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        },
+        {
+          "at": 0.1,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "COUNTS DOUBLE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at wellSquare."
+    },
+    {
+      "id": "s5-18",
+      "voice": "Our flower shop stayed open. Finn laughed.",
+      "keyWord": "open",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -2,
+          1.56,
+          5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at wellSquare."
+    },
+    {
+      "id": "s5-19",
+      "voice": "Mom came home early. The shop bell rang all day.",
+      "keyWord": "home",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "consequence": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "wave"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MOM CAME HOME",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at wellSquare."
+    },
+    {
+      "id": "s5-20",
+      "voice": "Now one wish comes from wells, unless you share it.",
+      "keyWord": "wish",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "closing",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.13
+        },
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "shot": "wide shot at wellSquare."
+    },
+    {
+      "id": "s5-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "sparks",
+        "dark": 0.27,
+        "flashAt": 0.0,
+        "shake": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "bell",
+          "volume": 0.24
+        },
+        {
+          "at": 0.06,
+          "name": "ding",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "GIVE IT AWAY",
+          "x": 540,
+          "y": 1200,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, locked low cut, flash, boom/bell and a burst sticker; own word again on screen."
+    },
+    {
+      "id": "s5-22",
+      "voice": "Comment WISH.",
+      "keyWord": "WISH",
+      "type": "story3d",
+      "set": "wellSquare",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "to": [
+          0.0,
+          1.62,
+          6.1
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT WISH",
+        "word": "WISH",
+        "repeat": "ONE WISH"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.95,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "happy"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "happy"
+        }
+      ],
+      "voiceSpeed": 1.17,
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE WISH COMES FROM WELLS, UNLESS YOU GIVE IT AWAY.",
+      "captionNames": [
+        "Mia",
+        "Finn",
+        "Oscar"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "WELLS GRANT WISHES"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "sparks",
+        "dark": 0.27
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.12
+        }
+      ],
+      "shot": "One-word comment gate on frame one's angle: IN THIS FUCKING TOWN, loop pill (ONE WISH), PART 1, MADE-UP STORY and COMMENT WISH big on screen; spoken \"Comment WISH.\" in the last 2.1 s; rule card stays to the last frame."
+    }
+  ]
+}

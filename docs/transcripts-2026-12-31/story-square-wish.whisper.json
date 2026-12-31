@@ -1,0 +1,2042 @@
+{
+  "slug": "story-square-wish",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 22,
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, one wish comes from Wells, unless you give it away. I am Mia. Finn is 7. Red kite. Oscar Green Scarf Brass Bucket Paper Star. Last summer, Oscar gave his wish away. The shop stayed open. in. 7 Our flower shop is closing. I wish for money. Oscar said the well takes one wish each moon. I wrote my wish on a paper star. Finn whispered, I wish mom did not work so hard. I held my star over the brass bucket. My hands shook, I could not drop it. Oscar said, One wish only buys one thing. I looked at Finn and his torn red kite. I dropped my star and wished for Finn instead. The well went still, then two lights rose. Wish for gold or give it away. His green scarf glowed. My wish came back. Oscar laughed. A wish given away counts double. Our flower shop stayed open. Finn laughed. Mom came home early. The shop bell rang all day. Now one wish comes from Wells, unless you share it. Comment Wish",
+  "scenes": [
+    {
+      "id": "s5-01",
+      "script": "In this town, one wish comes from wells, unless you give it away.",
+      "heard": "In this town, one wish comes from Wells, unless you give it away.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "this",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "town,",
+          "start": 0.2,
+          "end": 0.44
+        },
+        {
+          "text": "one",
+          "start": 0.52,
+          "end": 0.8
+        },
+        {
+          "text": "wish",
+          "start": 0.8,
+          "end": 1.0
+        },
+        {
+          "text": "comes",
+          "start": 1.0,
+          "end": 1.28
+        },
+        {
+          "text": "from",
+          "start": 1.28,
+          "end": 1.44
+        },
+        {
+          "text": "wells,",
+          "start": 1.44,
+          "end": 1.6
+        },
+        {
+          "text": "unless",
+          "start": 2.0,
+          "end": 2.1
+        },
+        {
+          "text": "you",
+          "start": 2.1,
+          "end": 2.28
+        },
+        {
+          "text": "give",
+          "start": 2.28,
+          "end": 2.38
+        },
+        {
+          "text": "it",
+          "start": 2.38,
+          "end": 2.48
+        },
+        {
+          "text": "away.",
+          "start": 2.48,
+          "end": 2.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "one",
+          "start": 0.47,
+          "end": 0.75
+        },
+        {
+          "text": "wish",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "text": "comes",
+          "start": 0.95,
+          "end": 1.23
+        },
+        {
+          "text": "from",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "wells,",
+          "start": 1.39,
+          "end": 1.55
+        },
+        {
+          "text": "unless",
+          "start": 1.95,
+          "end": 2.05
+        },
+        {
+          "text": "you",
+          "start": 2.05,
+          "end": 2.23
+        },
+        {
+          "text": "give",
+          "start": 2.23,
+          "end": 2.33
+        },
+        {
+          "text": "it",
+          "start": 2.33,
+          "end": 2.43
+        },
+        {
+          "text": "away.",
+          "start": 2.43,
+          "end": 2.59
+        }
+      ]
+    },
+    {
+      "id": "s5-02",
+      "script": "I am Mia. Finn is seven. Red kite.",
+      "heard": "I am Mia. Finn is 7. Red kite.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.32,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.42
+        },
+        {
+          "text": "Mia.",
+          "start": 3.42,
+          "end": 3.56
+        },
+        {
+          "text": "Finn",
+          "start": 4.04,
+          "end": 4.04
+        },
+        {
+          "text": "is",
+          "start": 4.04,
+          "end": 4.2
+        },
+        {
+          "text": "seven.",
+          "start": 4.2,
+          "end": 4.38
+        },
+        {
+          "text": "Red",
+          "start": 4.9,
+          "end": 4.9
+        },
+        {
+          "text": "kite.",
+          "start": 4.9,
+          "end": 5.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Mia.",
+          "start": 0.17,
+          "end": 0.31
+        },
+        {
+          "text": "Finn",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "is",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "seven.",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "Red",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "kite.",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s5-03",
+      "script": "Oscar: green scarf, brass bucket, paper star.",
+      "heard": "Oscar Green Scarf Brass Bucket Paper Star.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Oscar:",
+          "start": 6.06,
+          "end": 6.24
+        },
+        {
+          "text": "green",
+          "start": 6.24,
+          "end": 6.7
+        },
+        {
+          "text": "scarf,",
+          "start": 6.7,
+          "end": 7.22
+        },
+        {
+          "text": "brass",
+          "start": 7.22,
+          "end": 7.46
+        },
+        {
+          "text": "bucket,",
+          "start": 7.46,
+          "end": 7.78
+        },
+        {
+          "text": "paper",
+          "start": 7.78,
+          "end": 8.0
+        },
+        {
+          "text": "star.",
+          "start": 8.0,
+          "end": 8.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Oscar:",
+          "start": 0.01,
+          "end": 0.19
+        },
+        {
+          "text": "green",
+          "start": 0.19,
+          "end": 0.65
+        },
+        {
+          "text": "scarf,",
+          "start": 0.65,
+          "end": 1.17
+        },
+        {
+          "text": "brass",
+          "start": 1.17,
+          "end": 1.41
+        },
+        {
+          "text": "bucket,",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "paper",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "star.",
+          "start": 1.95,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s5-04",
+      "script": "Last summer Oscar gave his wish away. The shop stayed open.",
+      "heard": "Last summer, Oscar gave his wish away. The shop stayed open. in. 7",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.18,
+          "end": 9.18
+        },
+        {
+          "text": "summer",
+          "start": 9.18,
+          "end": 9.42
+        },
+        {
+          "text": "Oscar",
+          "start": 9.6,
+          "end": 9.72
+        },
+        {
+          "text": "gave",
+          "start": 9.72,
+          "end": 10.02
+        },
+        {
+          "text": "his",
+          "start": 10.02,
+          "end": 10.2
+        },
+        {
+          "text": "wish",
+          "start": 10.2,
+          "end": 10.3
+        },
+        {
+          "text": "away.",
+          "start": 10.3,
+          "end": 10.56
+        },
+        {
+          "text": "The",
+          "start": 10.86,
+          "end": 10.9
+        },
+        {
+          "text": "shop",
+          "start": 10.9,
+          "end": 11.04
+        },
+        {
+          "text": "stayed",
+          "start": 11.04,
+          "end": 11.3
+        },
+        {
+          "text": "open.",
+          "start": 11.3,
+          "end": 11.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "summer",
+          "start": 0.13,
+          "end": 0.37
+        },
+        {
+          "text": "Oscar",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "text": "gave",
+          "start": 0.67,
+          "end": 0.97
+        },
+        {
+          "text": "his",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "wish",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "away.",
+          "start": 1.25,
+          "end": 1.51
+        },
+        {
+          "text": "The",
+          "start": 1.81,
+          "end": 1.87
+        },
+        {
+          "text": "shop",
+          "start": 1.85,
+          "end": 1.99
+        },
+        {
+          "text": "stayed",
+          "start": 1.99,
+          "end": 2.25
+        },
+        {
+          "text": "open.",
+          "start": 2.25,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s5-05",
+      "script": "Our flower shop is closing. I wish for money.",
+      "heard": "Our flower shop is closing. I wish for money.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Our",
+          "start": 12.0,
+          "end": 12.14
+        },
+        {
+          "text": "flower",
+          "start": 12.14,
+          "end": 12.28
+        },
+        {
+          "text": "shop",
+          "start": 12.28,
+          "end": 12.66
+        },
+        {
+          "text": "is",
+          "start": 12.66,
+          "end": 12.82
+        },
+        {
+          "text": "closing.",
+          "start": 12.82,
+          "end": 13.02
+        },
+        {
+          "text": "I",
+          "start": 13.6,
+          "end": 13.6
+        },
+        {
+          "text": "wish",
+          "start": 13.6,
+          "end": 13.76
+        },
+        {
+          "text": "for",
+          "start": 13.76,
+          "end": 13.96
+        },
+        {
+          "text": "money.",
+          "start": 13.96,
+          "end": 14.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "flower",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "shop",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "is",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "closing.",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "I",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "wish",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "for",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "text": "money.",
+          "start": 1.91,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s5-06",
+      "script": "Oscar said, 'The well takes one wish each moon.'",
+      "heard": "Oscar said the well takes one wish each moon.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Oscar",
+          "start": 15.1,
+          "end": 15.16
+        },
+        {
+          "text": "said,",
+          "start": 15.16,
+          "end": 15.62
+        },
+        {
+          "text": "'The",
+          "start": 15.62,
+          "end": 15.88
+        },
+        {
+          "text": "well",
+          "start": 15.88,
+          "end": 16.04
+        },
+        {
+          "text": "takes",
+          "start": 16.04,
+          "end": 16.3
+        },
+        {
+          "text": "one",
+          "start": 16.3,
+          "end": 16.62
+        },
+        {
+          "text": "wish",
+          "start": 16.62,
+          "end": 16.88
+        },
+        {
+          "text": "each",
+          "start": 16.88,
+          "end": 17.14
+        },
+        {
+          "text": "moon.'",
+          "start": 17.14,
+          "end": 17.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Oscar",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.57
+        },
+        {
+          "text": "'The",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "well",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "takes",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "one",
+          "start": 1.25,
+          "end": 1.57
+        },
+        {
+          "text": "wish",
+          "start": 1.57,
+          "end": 1.83
+        },
+        {
+          "text": "each",
+          "start": 1.83,
+          "end": 2.09
+        },
+        {
+          "text": "moon.'",
+          "start": 2.09,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s5-07",
+      "script": "I wrote my wish on a paper star.",
+      "heard": "I wrote my wish on a paper star. Finn",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 18.1,
+          "end": 18.12
+        },
+        {
+          "text": "wrote",
+          "start": 18.12,
+          "end": 18.24
+        },
+        {
+          "text": "my",
+          "start": 18.24,
+          "end": 18.42
+        },
+        {
+          "text": "wish",
+          "start": 18.42,
+          "end": 18.66
+        },
+        {
+          "text": "on",
+          "start": 18.66,
+          "end": 18.84
+        },
+        {
+          "text": "a",
+          "start": 18.84,
+          "end": 18.94
+        },
+        {
+          "text": "paper",
+          "start": 18.94,
+          "end": 19.04
+        },
+        {
+          "text": "star.",
+          "start": 19.04,
+          "end": 19.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "wrote",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "my",
+          "start": 0.19,
+          "end": 0.37
+        },
+        {
+          "text": "wish",
+          "start": 0.37,
+          "end": 0.61
+        },
+        {
+          "text": "on",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "a",
+          "start": 0.79,
+          "end": 0.89
+        },
+        {
+          "text": "paper",
+          "start": 0.89,
+          "end": 0.99
+        },
+        {
+          "text": "star.",
+          "start": 0.99,
+          "end": 1.45
+        }
+      ]
+    },
+    {
+      "id": "s5-08",
+      "script": "Finn whispered, 'I wish Mom did not work so hard.'",
+      "heard": "whispered, I wish mom did not work so hard.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Finn",
+          "start": 20.96,
+          "end": 21.18
+        },
+        {
+          "text": "whispered,",
+          "start": 21.18,
+          "end": 21.4
+        },
+        {
+          "text": "'I",
+          "start": 21.86,
+          "end": 21.94
+        },
+        {
+          "text": "wish",
+          "start": 21.94,
+          "end": 22.12
+        },
+        {
+          "text": "Mom",
+          "start": 22.12,
+          "end": 22.36
+        },
+        {
+          "text": "did",
+          "start": 22.36,
+          "end": 22.64
+        },
+        {
+          "text": "not",
+          "start": 22.64,
+          "end": 22.82
+        },
+        {
+          "text": "work",
+          "start": 22.82,
+          "end": 23.02
+        },
+        {
+          "text": "so",
+          "start": 23.02,
+          "end": 23.22
+        },
+        {
+          "text": "hard.'",
+          "start": 23.22,
+          "end": 23.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Finn",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "whispered,",
+          "start": 0.13,
+          "end": 0.35
+        },
+        {
+          "text": "'I",
+          "start": 0.81,
+          "end": 0.89
+        },
+        {
+          "text": "wish",
+          "start": 0.89,
+          "end": 1.07
+        },
+        {
+          "text": "Mom",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "did",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "not",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "work",
+          "start": 1.77,
+          "end": 1.97
+        },
+        {
+          "text": "so",
+          "start": 1.97,
+          "end": 2.17
+        },
+        {
+          "text": "hard.'",
+          "start": 2.17,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s5-09",
+      "script": "I held my star over the brass bucket.",
+      "heard": "I held my star over the brass bucket. My",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 24.0,
+          "end": 24.12
+        },
+        {
+          "text": "held",
+          "start": 24.12,
+          "end": 24.26
+        },
+        {
+          "text": "my",
+          "start": 24.26,
+          "end": 24.44
+        },
+        {
+          "text": "star",
+          "start": 24.44,
+          "end": 24.72
+        },
+        {
+          "text": "over",
+          "start": 24.72,
+          "end": 25.06
+        },
+        {
+          "text": "the",
+          "start": 25.06,
+          "end": 25.16
+        },
+        {
+          "text": "brass",
+          "start": 25.16,
+          "end": 25.34
+        },
+        {
+          "text": "bucket.",
+          "start": 25.34,
+          "end": 25.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "star",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "over",
+          "start": 0.67,
+          "end": 1.01
+        },
+        {
+          "text": "the",
+          "start": 1.01,
+          "end": 1.11
+        },
+        {
+          "text": "brass",
+          "start": 1.11,
+          "end": 1.29
+        },
+        {
+          "text": "bucket.",
+          "start": 1.29,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s5-10",
+      "script": "My hands shook. I could not drop it.",
+      "heard": "hands shook, I could not drop it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 26.74,
+          "end": 27.14
+        },
+        {
+          "text": "hands",
+          "start": 27.14,
+          "end": 27.38
+        },
+        {
+          "text": "shook.",
+          "start": 27.38,
+          "end": 27.64
+        },
+        {
+          "text": "I",
+          "start": 28.0,
+          "end": 28.08
+        },
+        {
+          "text": "could",
+          "start": 28.08,
+          "end": 28.18
+        },
+        {
+          "text": "not",
+          "start": 28.18,
+          "end": 28.32
+        },
+        {
+          "text": "drop",
+          "start": 28.32,
+          "end": 28.56
+        },
+        {
+          "text": "it.",
+          "start": 28.56,
+          "end": 28.8
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "hands",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "shook.",
+          "start": 0.33,
+          "end": 0.59
+        },
+        {
+          "text": "I",
+          "start": 0.95,
+          "end": 1.03
+        },
+        {
+          "text": "could",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "not",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "drop",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "it.",
+          "start": 1.51,
+          "end": 1.75
+        }
+      ]
+    },
+    {
+      "id": "s5-11",
+      "script": "Oscar said, 'One wish only buys one thing.'",
+      "heard": "Oscar said, One wish only buys one thing. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Oscar",
+          "start": 30.0,
+          "end": 30.18
+        },
+        {
+          "text": "said,",
+          "start": 30.18,
+          "end": 30.58
+        },
+        {
+          "text": "'One",
+          "start": 30.84,
+          "end": 30.96
+        },
+        {
+          "text": "wish",
+          "start": 30.96,
+          "end": 31.16
+        },
+        {
+          "text": "only",
+          "start": 31.16,
+          "end": 31.46
+        },
+        {
+          "text": "buys",
+          "start": 31.46,
+          "end": 31.82
+        },
+        {
+          "text": "one",
+          "start": 31.82,
+          "end": 32.18
+        },
+        {
+          "text": "thing.'",
+          "start": 32.18,
+          "end": 32.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Oscar",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.53
+        },
+        {
+          "text": "'One",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "text": "wish",
+          "start": 0.91,
+          "end": 1.11
+        },
+        {
+          "text": "only",
+          "start": 1.11,
+          "end": 1.41
+        },
+        {
+          "text": "buys",
+          "start": 1.41,
+          "end": 1.77
+        },
+        {
+          "text": "one",
+          "start": 1.77,
+          "end": 2.13
+        },
+        {
+          "text": "thing.'",
+          "start": 2.13,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "id": "s5-12",
+      "script": "I looked at Finn and his torn red kite.",
+      "heard": "looked at Finn and his torn red kite.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 32.92,
+          "end": 33.14
+        },
+        {
+          "text": "looked",
+          "start": 33.14,
+          "end": 33.28
+        },
+        {
+          "text": "at",
+          "start": 33.28,
+          "end": 33.42
+        },
+        {
+          "text": "Finn",
+          "start": 33.42,
+          "end": 33.58
+        },
+        {
+          "text": "and",
+          "start": 33.58,
+          "end": 33.96
+        },
+        {
+          "text": "his",
+          "start": 33.96,
+          "end": 34.08
+        },
+        {
+          "text": "torn",
+          "start": 34.08,
+          "end": 34.28
+        },
+        {
+          "text": "red",
+          "start": 34.28,
+          "end": 34.58
+        },
+        {
+          "text": "kite.",
+          "start": 34.58,
+          "end": 34.9
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "at",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "Finn",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "and",
+          "start": 0.53,
+          "end": 0.91
+        },
+        {
+          "text": "his",
+          "start": 0.91,
+          "end": 1.03
+        },
+        {
+          "text": "torn",
+          "start": 1.03,
+          "end": 1.23
+        },
+        {
+          "text": "red",
+          "start": 1.23,
+          "end": 1.53
+        },
+        {
+          "text": "kite.",
+          "start": 1.53,
+          "end": 1.85
+        }
+      ]
+    },
+    {
+      "id": "s5-13",
+      "script": "I dropped my star and wished for Finn instead.",
+      "heard": "I dropped my star and wished for Finn instead.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.12
+        },
+        {
+          "text": "dropped",
+          "start": 36.12,
+          "end": 36.26
+        },
+        {
+          "text": "my",
+          "start": 36.26,
+          "end": 36.48
+        },
+        {
+          "text": "star",
+          "start": 36.48,
+          "end": 36.78
+        },
+        {
+          "text": "and",
+          "start": 36.78,
+          "end": 37.1
+        },
+        {
+          "text": "wished",
+          "start": 37.1,
+          "end": 37.24
+        },
+        {
+          "text": "for",
+          "start": 37.24,
+          "end": 37.46
+        },
+        {
+          "text": "Finn",
+          "start": 37.46,
+          "end": 37.66
+        },
+        {
+          "text": "instead.",
+          "start": 37.66,
+          "end": 37.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "dropped",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "star",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "and",
+          "start": 0.73,
+          "end": 1.05
+        },
+        {
+          "text": "wished",
+          "start": 1.05,
+          "end": 1.19
+        },
+        {
+          "text": "for",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "Finn",
+          "start": 1.41,
+          "end": 1.61
+        },
+        {
+          "text": "instead.",
+          "start": 1.61,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s5-14",
+      "script": "The well went still. Then two lights rose.",
+      "heard": "The well went still, then two lights rose.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 39.08,
+          "end": 39.12
+        },
+        {
+          "text": "well",
+          "start": 39.12,
+          "end": 39.26
+        },
+        {
+          "text": "went",
+          "start": 39.26,
+          "end": 39.44
+        },
+        {
+          "text": "still.",
+          "start": 39.44,
+          "end": 39.7
+        },
+        {
+          "text": "Then",
+          "start": 40.06,
+          "end": 40.14
+        },
+        {
+          "text": "two",
+          "start": 40.14,
+          "end": 40.3
+        },
+        {
+          "text": "lights",
+          "start": 40.3,
+          "end": 40.52
+        },
+        {
+          "text": "rose.",
+          "start": 40.52,
+          "end": 40.86
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "well",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "went",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "still.",
+          "start": 0.39,
+          "end": 0.65
+        },
+        {
+          "text": "Then",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "two",
+          "start": 1.09,
+          "end": 1.25
+        },
+        {
+          "text": "lights",
+          "start": 1.25,
+          "end": 1.47
+        },
+        {
+          "text": "rose.",
+          "start": 1.47,
+          "end": 1.81
+        }
+      ]
+    },
+    {
+      "id": "s5-15",
+      "script": "Wish for gold, or give it away?",
+      "heard": "Wish for gold or give it away. His",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Wish",
+          "start": 41.98,
+          "end": 42.12
+        },
+        {
+          "text": "for",
+          "start": 42.12,
+          "end": 42.34
+        },
+        {
+          "text": "gold,",
+          "start": 42.34,
+          "end": 42.58
+        },
+        {
+          "text": "or",
+          "start": 42.58,
+          "end": 42.96
+        },
+        {
+          "text": "give",
+          "start": 42.96,
+          "end": 43.12
+        },
+        {
+          "text": "it",
+          "start": 43.12,
+          "end": 43.26
+        },
+        {
+          "text": "away?",
+          "start": 43.26,
+          "end": 43.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Wish",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "for",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "gold,",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.53,
+          "end": 0.91
+        },
+        {
+          "text": "give",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "it",
+          "start": 1.07,
+          "end": 1.21
+        },
+        {
+          "text": "away?",
+          "start": 1.21,
+          "end": 1.43
+        }
+      ]
+    },
+    {
+      "id": "s5-16",
+      "script": "His green scarf glowed. My wish came back.",
+      "heard": "green scarf glowed. My wish came back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "His",
+          "start": 44.8,
+          "end": 45.16
+        },
+        {
+          "text": "green",
+          "start": 45.16,
+          "end": 45.34
+        },
+        {
+          "text": "scarf",
+          "start": 45.34,
+          "end": 45.66
+        },
+        {
+          "text": "glowed.",
+          "start": 45.66,
+          "end": 46.14
+        },
+        {
+          "text": "My",
+          "start": 46.5,
+          "end": 46.54
+        },
+        {
+          "text": "wish",
+          "start": 46.54,
+          "end": 46.74
+        },
+        {
+          "text": "came",
+          "start": 46.74,
+          "end": 46.94
+        },
+        {
+          "text": "back.",
+          "start": 46.94,
+          "end": 47.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "His",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "green",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "scarf",
+          "start": 0.29,
+          "end": 0.61
+        },
+        {
+          "text": "glowed.",
+          "start": 0.61,
+          "end": 1.09
+        },
+        {
+          "text": "My",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "wish",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "came",
+          "start": 1.69,
+          "end": 1.89
+        },
+        {
+          "text": "back.",
+          "start": 1.89,
+          "end": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s5-17",
+      "script": "Oscar laughed. 'A wish given away counts double.'",
+      "heard": "Oscar laughed. A wish given away counts double.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Oscar",
+          "start": 48.0,
+          "end": 48.34
+        },
+        {
+          "text": "laughed.",
+          "start": 48.34,
+          "end": 48.54
+        },
+        {
+          "text": "'A",
+          "start": 49.02,
+          "end": 49.04
+        },
+        {
+          "text": "wish",
+          "start": 49.04,
+          "end": 49.2
+        },
+        {
+          "text": "given",
+          "start": 49.2,
+          "end": 49.46
+        },
+        {
+          "text": "away",
+          "start": 49.46,
+          "end": 49.78
+        },
+        {
+          "text": "counts",
+          "start": 49.78,
+          "end": 50.16
+        },
+        {
+          "text": "double.'",
+          "start": 50.16,
+          "end": 50.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Oscar",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "laughed.",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "'A",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "wish",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "given",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "away",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "counts",
+          "start": 1.73,
+          "end": 2.11
+        },
+        {
+          "text": "double.'",
+          "start": 2.11,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s5-18",
+      "script": "Our flower shop stayed open. Finn laughed.",
+      "heard": "Our flower shop stayed open. Finn laughed.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Our",
+          "start": 51.1,
+          "end": 51.12
+        },
+        {
+          "text": "flower",
+          "start": 51.12,
+          "end": 51.26
+        },
+        {
+          "text": "shop",
+          "start": 51.26,
+          "end": 51.66
+        },
+        {
+          "text": "stayed",
+          "start": 51.66,
+          "end": 51.94
+        },
+        {
+          "text": "open.",
+          "start": 51.94,
+          "end": 52.3
+        },
+        {
+          "text": "Finn",
+          "start": 52.58,
+          "end": 52.66
+        },
+        {
+          "text": "laughed.",
+          "start": 52.66,
+          "end": 52.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Our",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "flower",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "shop",
+          "start": 0.21,
+          "end": 0.61
+        },
+        {
+          "text": "stayed",
+          "start": 0.61,
+          "end": 0.89
+        },
+        {
+          "text": "open.",
+          "start": 0.89,
+          "end": 1.25
+        },
+        {
+          "text": "Finn",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "laughed.",
+          "start": 1.61,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s5-19",
+      "script": "Mom came home early. The shop bell rang all day.",
+      "heard": "Mom came home early. The shop bell rang all day.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mom",
+          "start": 54.02,
+          "end": 54.16
+        },
+        {
+          "text": "came",
+          "start": 54.16,
+          "end": 54.42
+        },
+        {
+          "text": "home",
+          "start": 54.42,
+          "end": 54.62
+        },
+        {
+          "text": "early.",
+          "start": 54.62,
+          "end": 54.96
+        },
+        {
+          "text": "The",
+          "start": 55.36,
+          "end": 55.38
+        },
+        {
+          "text": "shop",
+          "start": 55.38,
+          "end": 55.58
+        },
+        {
+          "text": "bell",
+          "start": 55.58,
+          "end": 55.84
+        },
+        {
+          "text": "rang",
+          "start": 55.84,
+          "end": 56.08
+        },
+        {
+          "text": "all",
+          "start": 56.08,
+          "end": 56.36
+        },
+        {
+          "text": "day.",
+          "start": 56.36,
+          "end": 56.58
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mom",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "came",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "home",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "early.",
+          "start": 0.57,
+          "end": 0.91
+        },
+        {
+          "text": "The",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "shop",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "bell",
+          "start": 1.53,
+          "end": 1.79
+        },
+        {
+          "text": "rang",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "all",
+          "start": 2.03,
+          "end": 2.31
+        },
+        {
+          "text": "day.",
+          "start": 2.31,
+          "end": 2.53
+        }
+      ]
+    },
+    {
+      "id": "s5-20",
+      "script": "Now one wish comes from wells, unless you share it.",
+      "heard": "Now one wish comes from Wells, unless you share it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.08,
+          "end": 57.14
+        },
+        {
+          "text": "one",
+          "start": 57.14,
+          "end": 57.4
+        },
+        {
+          "text": "wish",
+          "start": 57.4,
+          "end": 57.6
+        },
+        {
+          "text": "comes",
+          "start": 57.6,
+          "end": 57.84
+        },
+        {
+          "text": "from",
+          "start": 57.84,
+          "end": 58.02
+        },
+        {
+          "text": "wells,",
+          "start": 58.02,
+          "end": 58.18
+        },
+        {
+          "text": "unless",
+          "start": 58.6,
+          "end": 58.74
+        },
+        {
+          "text": "you",
+          "start": 58.74,
+          "end": 58.96
+        },
+        {
+          "text": "share",
+          "start": 58.96,
+          "end": 59.16
+        },
+        {
+          "text": "it.",
+          "start": 59.16,
+          "end": 59.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "one",
+          "start": 0.09,
+          "end": 0.35
+        },
+        {
+          "text": "wish",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "comes",
+          "start": 0.55,
+          "end": 0.79
+        },
+        {
+          "text": "from",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "wells,",
+          "start": 0.97,
+          "end": 1.13
+        },
+        {
+          "text": "unless",
+          "start": 1.55,
+          "end": 1.69
+        },
+        {
+          "text": "you",
+          "start": 1.69,
+          "end": 1.91
+        },
+        {
+          "text": "share",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "it.",
+          "start": 2.11,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s5-21",
+      "script": "",
+      "heard": "Comment",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s5-22",
+      "script": "Comment WISH.",
+      "heard": "Wish",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment",
+          "start": 61.82,
+          "end": 63.22
+        },
+        {
+          "text": "WISH.",
+          "start": 63.22,
+          "end": 63.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "WISH.",
+          "start": 0.27,
+          "end": 0.49
+        }
+      ]
+    }
+  ]
+}
