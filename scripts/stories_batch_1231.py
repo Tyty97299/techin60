@@ -343,7 +343,7 @@ STORIES.append({
     "set": "postOffice",
     "accent": "#FFC44D",
     "accent2": "#FF5A4E",
-    "rule": "In this town, mailboxes bite one hand, unless you feed them.",
+    "rule": "In this town, a mailbox bites one hand, unless you feed it.",
     "closing": "Now mailboxes bite one hand, unless you feed them.",
     "word": "BITE",
     "sigSfx": "click",
@@ -363,7 +363,7 @@ STORIES.append({
     "signText": "MAILBOXES BITE HANDS",
     "dark": (0.30, 0.24, 0.25),
     "shots": [
-        ("In this town, mailboxes bite one hand, unless you feed them.", "bite", "child:sad,hero:fear,elder:blank",
+        ("In this town, a mailbox bites one hand, unless you feed it.", "bite", "child:sad,hero:fear,elder:blank",
          {"stickers": [part_tag()]}),
         ("I am Rosa. Sarah is six. Red mitten.", "Sarah", "hero:fear,child:sad",
          {"stickers": [burst("SARAH, 6", 560, 330, 50)]}),

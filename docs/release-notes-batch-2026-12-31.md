@@ -5,7 +5,7 @@ Five new Part 1 stories for 2026-12-31 under **In this fucking town**. Each is 6
 | 1 | The Secret | `story-diner-burn` | `candleDiner` | no | **BURN** | In this town, candles burn one secret, unless you share it. | Now candles burn one secret, unless you share it. | BURN or SHARE |
 | 2 | One Scream | `story-hall-scream` | `doorHall` | no | **SCREAM** | In this town, doors always scream back one name, unless you laugh. | Now doors always scream back, unless you laugh. | SCREAM or LAUGH |
 | 3 | Sixty Chimes | `story-library-chime` | `clockLibrary` | no | **CHIME** | In this town, clocks chime one minute early, unless you answer. | Now clocks chime one minute early, unless you answer. | ANSWER or WAIT |
-| 4 | One Bite | `story-post-bite` | `postOffice` | no | **BITE** | In this town, mailboxes bite one hand, unless you feed them. | Now mailboxes bite one hand, unless you feed them. | FEED or KEEP |
+| 4 | One Bite | `story-post-bite` | `postOffice` | no | **BITE** | In this town, a mailbox bites one hand, unless you feed it. | Now mailboxes bite one hand, unless you feed them. | FEED or KEEP |
 | 5 | Given Away | `story-square-wish` | `wellSquare` | yes | **WISH** | In this town, one wish comes from wells, unless you give it away. | Now one wish comes from wells, unless you share it. | GOLD or GIVE |
 \n## Captions (yes/no question + one-word gate + 5 hashtags inline)\n
 - `story-diner-burn`: Diner candles burn one secret unless you share it. Can June tell her son the truth? PART 1. Made-up story. Comment BURN if you want the rest. #inthistown #storytime #dinerstory #familytwist #twistending  \n  **Question:** Can June tell her son the truth?  **Comment word:** BURN
@@ -17,7 +17,7 @@ Five new Part 1 stories for 2026-12-31 under **In this fucking town**. Each is 6
 - `story-diner-burn`: blue cup (5.00 s -> 54.14 s); red jacket (6.22 s -> 51.72 s); brass coin (7.28 s -> 48.70 s); paper hat (7.64 s -> 55.60 s)
 - `story-hall-scream`: yellow ball (4.84 s -> 25.50 s); red hat (6.28 s -> 30.68 s); tin badge (6.72 s -> 52.06 s); brass horn (7.20 s -> 54.34 s)
 - `story-library-chime`: blue cap (5.04 s -> 51.86 s); yellow scarf (6.42 s -> 54.14 s); gray glove (7.22 s -> 48.76 s); pocket watch (7.86 s -> 33.56 s)
-- `story-post-bite`: red mitten (5.06 s -> 54.14 s); silver locket (7.24 s -> 37.14 s); brass button (7.76 s -> 55.50 s); old sack (6.44 s -> 33.70 s)
+- `story-post-bite`: red mitten (5.06 s -> 54.14 s); silver locket (7.26 s -> 37.14 s); brass button (7.76 s -> 55.50 s); old sack (6.44 s -> 33.70 s)
 - `story-square-wish`: red kite (4.90 s -> 34.28 s); green scarf (6.24 s -> 45.16 s); brass bucket (7.22 s -> 25.16 s); paper star (7.78 s -> 18.94 s)
 \n## Voice and sound\n
 - Engine: **Kokoro v1.0** (`kokoro-onnx 0.6.1`, 24 kHz), different voices for narrator and characters; SFX sit under the voice; no music bed.

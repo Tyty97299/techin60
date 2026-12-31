@@ -1,0 +1,2091 @@
+{
+  "slug": "story-post-bite",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 0.992,
+  "transcript": "In this town, mailbox is by one hand unless you feed them. I am Rosa. Sarah is six. Red Mitten. Peter, old sack. Silver Locket Brass Button. Last spring, a man fed a box 10 rings. It bit him. . . Tonight Sarah wrote a letter to our mom. The red mailbox bit her hand. She screamed. Peter said. Each hand buys one letter. I fed the red box a letter of my own. The box bit through my hand, it bit off two fingers. Sarah held up a letter. Mom wrote back. The letter was in my handwriting, not moms. Peter opened his old sack. Now the box is fed. head. ready tefl 9 Inside the sack, a silver locket with mom's face. I held Sarah's face in my hands. Feed the last letter or keep your hand. The letter said, feed me Sarah. I will bite her gently. It a currently. Peter opened the lid. The box wants to bite. I grabbed Sarah's hand and pulled her back. Her red mitten slipped off. Her brass button rolled out. Now mailboxes bite one hand, unless you feed them. Good night, everyone. Comment, bite",
+  "scenes": [
+    {
+      "id": "s4-01",
+      "script": "In this town, mailboxes bite one hand, unless you feed them.",
+      "heard": "In this town, mailbox is by one hand unless you feed them.",
+      "match": false,
+      "accuracy": 0.818,
+      "mismatches": [
+        {
+          "script": "mailboxes",
+          "heard": "mailbox"
+        },
+        {
+          "script": "bite",
+          "heard": "is"
+        }
+      ],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.46
+        },
+        {
+          "text": "mailboxes",
+          "start": 0.82,
+          "end": 0.88
+        },
+        {
+          "text": "bite",
+          "start": 0.88,
+          "end": 1.18
+        },
+        {
+          "text": "one",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "text": "hand,",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "text": "unless",
+          "start": 1.7,
+          "end": 2.16
+        },
+        {
+          "text": "you",
+          "start": 2.16,
+          "end": 2.34
+        },
+        {
+          "text": "feed",
+          "start": 2.34,
+          "end": 2.5
+        },
+        {
+          "text": "them.",
+          "start": 2.5,
+          "end": 2.66
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "mailboxes",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "bite",
+          "start": 0.83,
+          "end": 1.13
+        },
+        {
+          "text": "one",
+          "start": 1.27,
+          "end": 1.39
+        },
+        {
+          "text": "hand,",
+          "start": 1.39,
+          "end": 1.65
+        },
+        {
+          "text": "unless",
+          "start": 1.65,
+          "end": 2.11
+        },
+        {
+          "text": "you",
+          "start": 2.11,
+          "end": 2.29
+        },
+        {
+          "text": "feed",
+          "start": 2.29,
+          "end": 2.45
+        },
+        {
+          "text": "them.",
+          "start": 2.45,
+          "end": 2.61
+        }
+      ]
+    },
+    {
+      "id": "s4-02",
+      "script": "I am Rosa. Sarah is six. Red mitten.",
+      "heard": "I am Rosa. Sarah is six. Red Mitten.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.34,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.42
+        },
+        {
+          "text": "Rosa.",
+          "start": 3.42,
+          "end": 3.58
+        },
+        {
+          "text": "Sarah",
+          "start": 4.26,
+          "end": 4.26
+        },
+        {
+          "text": "is",
+          "start": 4.26,
+          "end": 4.44
+        },
+        {
+          "text": "six.",
+          "start": 4.44,
+          "end": 4.6
+        },
+        {
+          "text": "Red",
+          "start": 5.08,
+          "end": 5.08
+        },
+        {
+          "text": "mitten.",
+          "start": 5.08,
+          "end": 5.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Rosa.",
+          "start": 0.17,
+          "end": 0.33
+        },
+        {
+          "text": "Sarah",
+          "start": 1.01,
+          "end": 1.07
+        },
+        {
+          "text": "is",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "six.",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "Red",
+          "start": 1.83,
+          "end": 1.89
+        },
+        {
+          "text": "mitten.",
+          "start": 1.83,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s4-03",
+      "script": "Peter: old sack, silver locket, brass button.",
+      "heard": "Peter, old sack. Silver Locket Brass Button.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Peter:",
+          "start": 6.3,
+          "end": 6.3
+        },
+        {
+          "text": "old",
+          "start": 6.46,
+          "end": 6.62
+        },
+        {
+          "text": "sack,",
+          "start": 6.62,
+          "end": 6.92
+        },
+        {
+          "text": "silver",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "text": "locket,",
+          "start": 7.44,
+          "end": 7.78
+        },
+        {
+          "text": "brass",
+          "start": 7.78,
+          "end": 8.02
+        },
+        {
+          "text": "button.",
+          "start": 8.02,
+          "end": 8.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Peter:",
+          "start": 0.25,
+          "end": 0.31
+        },
+        {
+          "text": "old",
+          "start": 0.41,
+          "end": 0.57
+        },
+        {
+          "text": "sack,",
+          "start": 0.57,
+          "end": 0.87
+        },
+        {
+          "text": "silver",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "locket,",
+          "start": 1.39,
+          "end": 1.73
+        },
+        {
+          "text": "brass",
+          "start": 1.73,
+          "end": 1.97
+        },
+        {
+          "text": "button.",
+          "start": 1.97,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s4-04",
+      "script": "Last spring a man fed a box ten rings. It bit him.",
+      "heard": "Last spring, a man fed a box 10 rings. It bit him. . .",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.08,
+          "end": 9.2
+        },
+        {
+          "text": "spring",
+          "start": 9.2,
+          "end": 9.46
+        },
+        {
+          "text": "a",
+          "start": 9.66,
+          "end": 9.7
+        },
+        {
+          "text": "man",
+          "start": 9.7,
+          "end": 9.86
+        },
+        {
+          "text": "fed",
+          "start": 9.86,
+          "end": 10.06
+        },
+        {
+          "text": "a",
+          "start": 10.06,
+          "end": 10.18
+        },
+        {
+          "text": "box",
+          "start": 10.18,
+          "end": 10.3
+        },
+        {
+          "text": "ten",
+          "start": 10.3,
+          "end": 10.64
+        },
+        {
+          "text": "rings.",
+          "start": 10.64,
+          "end": 10.84
+        },
+        {
+          "text": "It",
+          "start": 11.24,
+          "end": 11.26
+        },
+        {
+          "text": "bit",
+          "start": 11.26,
+          "end": 11.4
+        },
+        {
+          "text": "him.",
+          "start": 11.4,
+          "end": 11.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.03,
+          "end": 0.15
+        },
+        {
+          "text": "spring",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "a",
+          "start": 0.61,
+          "end": 0.67
+        },
+        {
+          "text": "man",
+          "start": 0.65,
+          "end": 0.81
+        },
+        {
+          "text": "fed",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "a",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "box",
+          "start": 1.13,
+          "end": 1.25
+        },
+        {
+          "text": "ten",
+          "start": 1.25,
+          "end": 1.59
+        },
+        {
+          "text": "rings.",
+          "start": 1.59,
+          "end": 1.79
+        },
+        {
+          "text": "It",
+          "start": 2.19,
+          "end": 2.25
+        },
+        {
+          "text": "bit",
+          "start": 2.21,
+          "end": 2.35
+        },
+        {
+          "text": "him.",
+          "start": 2.35,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s4-05",
+      "script": "Tonight Sarah wrote a letter to our mom.",
+      "heard": "Tonight Sarah wrote a letter to our mom.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 12.0,
+          "end": 12.3
+        },
+        {
+          "text": "Sarah",
+          "start": 12.3,
+          "end": 12.6
+        },
+        {
+          "text": "wrote",
+          "start": 12.6,
+          "end": 12.96
+        },
+        {
+          "text": "a",
+          "start": 12.96,
+          "end": 13.06
+        },
+        {
+          "text": "letter",
+          "start": 13.06,
+          "end": 13.24
+        },
+        {
+          "text": "to",
+          "start": 13.24,
+          "end": 13.4
+        },
+        {
+          "text": "our",
+          "start": 13.4,
+          "end": 13.52
+        },
+        {
+          "text": "mom.",
+          "start": 13.52,
+          "end": 13.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Sarah",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "wrote",
+          "start": 0.55,
+          "end": 0.91
+        },
+        {
+          "text": "a",
+          "start": 0.91,
+          "end": 1.01
+        },
+        {
+          "text": "letter",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "to",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "our",
+          "start": 1.35,
+          "end": 1.47
+        },
+        {
+          "text": "mom.",
+          "start": 1.47,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s4-06",
+      "script": "The red mailbox bit her hand. She screamed.",
+      "heard": "The red mailbox bit her hand. She screamed.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 15.06,
+          "end": 15.12
+        },
+        {
+          "text": "red",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "text": "mailbox",
+          "start": 15.28,
+          "end": 15.6
+        },
+        {
+          "text": "bit",
+          "start": 15.6,
+          "end": 16.04
+        },
+        {
+          "text": "her",
+          "start": 16.04,
+          "end": 16.14
+        },
+        {
+          "text": "hand.",
+          "start": 16.14,
+          "end": 16.44
+        },
+        {
+          "text": "She",
+          "start": 16.76,
+          "end": 16.84
+        },
+        {
+          "text": "screamed.",
+          "start": 16.84,
+          "end": 17.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "red",
+          "start": 0.07,
+          "end": 0.23
+        },
+        {
+          "text": "mailbox",
+          "start": 0.23,
+          "end": 0.55
+        },
+        {
+          "text": "bit",
+          "start": 0.55,
+          "end": 0.99
+        },
+        {
+          "text": "her",
+          "start": 0.99,
+          "end": 1.09
+        },
+        {
+          "text": "hand.",
+          "start": 1.09,
+          "end": 1.39
+        },
+        {
+          "text": "She",
+          "start": 1.71,
+          "end": 1.79
+        },
+        {
+          "text": "screamed.",
+          "start": 1.79,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s4-07",
+      "script": "Peter said, 'Each hand buys one letter.'",
+      "heard": "Peter said. Each hand buys one letter.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Peter",
+          "start": 18.1,
+          "end": 18.18
+        },
+        {
+          "text": "said,",
+          "start": 18.18,
+          "end": 18.52
+        },
+        {
+          "text": "'Each",
+          "start": 18.8,
+          "end": 18.96
+        },
+        {
+          "text": "hand",
+          "start": 18.96,
+          "end": 19.24
+        },
+        {
+          "text": "buys",
+          "start": 19.24,
+          "end": 19.6
+        },
+        {
+          "text": "one",
+          "start": 19.6,
+          "end": 19.96
+        },
+        {
+          "text": "letter.'",
+          "start": 19.96,
+          "end": 20.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Peter",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "'Each",
+          "start": 0.75,
+          "end": 0.91
+        },
+        {
+          "text": "hand",
+          "start": 0.91,
+          "end": 1.19
+        },
+        {
+          "text": "buys",
+          "start": 1.19,
+          "end": 1.55
+        },
+        {
+          "text": "one",
+          "start": 1.55,
+          "end": 1.91
+        },
+        {
+          "text": "letter.'",
+          "start": 1.91,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s4-08",
+      "script": "I fed the red box a letter of my own.",
+      "heard": "I fed the red box a letter of my own.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 21.04,
+          "end": 21.14
+        },
+        {
+          "text": "fed",
+          "start": 21.14,
+          "end": 21.28
+        },
+        {
+          "text": "the",
+          "start": 21.28,
+          "end": 21.42
+        },
+        {
+          "text": "red",
+          "start": 21.42,
+          "end": 21.62
+        },
+        {
+          "text": "box",
+          "start": 21.62,
+          "end": 21.98
+        },
+        {
+          "text": "a",
+          "start": 21.98,
+          "end": 22.22
+        },
+        {
+          "text": "letter",
+          "start": 22.22,
+          "end": 22.36
+        },
+        {
+          "text": "of",
+          "start": 22.36,
+          "end": 22.54
+        },
+        {
+          "text": "my",
+          "start": 22.54,
+          "end": 22.64
+        },
+        {
+          "text": "own.",
+          "start": 22.64,
+          "end": 22.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "fed",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "the",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "red",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "box",
+          "start": 0.57,
+          "end": 0.93
+        },
+        {
+          "text": "a",
+          "start": 0.93,
+          "end": 1.17
+        },
+        {
+          "text": "letter",
+          "start": 1.17,
+          "end": 1.31
+        },
+        {
+          "text": "of",
+          "start": 1.31,
+          "end": 1.49
+        },
+        {
+          "text": "my",
+          "start": 1.49,
+          "end": 1.59
+        },
+        {
+          "text": "own.",
+          "start": 1.59,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s4-09",
+      "script": "The box bit through my hand. It bit off two fingers.",
+      "heard": "The box bit through my hand, it bit off two fingers.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 24.0,
+          "end": 24.14
+        },
+        {
+          "text": "box",
+          "start": 24.14,
+          "end": 24.32
+        },
+        {
+          "text": "bit",
+          "start": 24.32,
+          "end": 24.62
+        },
+        {
+          "text": "through",
+          "start": 24.62,
+          "end": 24.84
+        },
+        {
+          "text": "my",
+          "start": 24.84,
+          "end": 24.98
+        },
+        {
+          "text": "hand.",
+          "start": 24.98,
+          "end": 25.3
+        },
+        {
+          "text": "It",
+          "start": 25.56,
+          "end": 25.68
+        },
+        {
+          "text": "bit",
+          "start": 25.68,
+          "end": 25.8
+        },
+        {
+          "text": "off",
+          "start": 25.8,
+          "end": 25.96
+        },
+        {
+          "text": "two",
+          "start": 25.96,
+          "end": 26.16
+        },
+        {
+          "text": "fingers.",
+          "start": 26.16,
+          "end": 26.48
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "box",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "bit",
+          "start": 0.27,
+          "end": 0.57
+        },
+        {
+          "text": "through",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "my",
+          "start": 0.79,
+          "end": 0.93
+        },
+        {
+          "text": "hand.",
+          "start": 0.93,
+          "end": 1.25
+        },
+        {
+          "text": "It",
+          "start": 1.51,
+          "end": 1.63
+        },
+        {
+          "text": "bit",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "off",
+          "start": 1.75,
+          "end": 1.91
+        },
+        {
+          "text": "two",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "text": "fingers.",
+          "start": 2.11,
+          "end": 2.43
+        }
+      ]
+    },
+    {
+      "id": "s4-10",
+      "script": "Sarah held up a letter. 'Mom wrote back.'",
+      "heard": "Sarah held up a letter. Mom wrote back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sarah",
+          "start": 27.1,
+          "end": 27.24
+        },
+        {
+          "text": "held",
+          "start": 27.24,
+          "end": 27.58
+        },
+        {
+          "text": "up",
+          "start": 27.58,
+          "end": 27.74
+        },
+        {
+          "text": "a",
+          "start": 27.74,
+          "end": 27.8
+        },
+        {
+          "text": "letter.",
+          "start": 27.8,
+          "end": 28.02
+        },
+        {
+          "text": "'Mom",
+          "start": 28.26,
+          "end": 28.5
+        },
+        {
+          "text": "wrote",
+          "start": 28.5,
+          "end": 28.76
+        },
+        {
+          "text": "back.'",
+          "start": 28.76,
+          "end": 29.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sarah",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "held",
+          "start": 0.19,
+          "end": 0.53
+        },
+        {
+          "text": "up",
+          "start": 0.53,
+          "end": 0.69
+        },
+        {
+          "text": "a",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "text": "letter.",
+          "start": 0.75,
+          "end": 0.97
+        },
+        {
+          "text": "'Mom",
+          "start": 1.21,
+          "end": 1.45
+        },
+        {
+          "text": "wrote",
+          "start": 1.45,
+          "end": 1.71
+        },
+        {
+          "text": "back.'",
+          "start": 1.71,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s4-11",
+      "script": "The letter was in my handwriting, not Mom's.",
+      "heard": "The letter was in my handwriting, not moms. Peter",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 30.0,
+          "end": 30.1
+        },
+        {
+          "text": "letter",
+          "start": 30.1,
+          "end": 30.32
+        },
+        {
+          "text": "was",
+          "start": 30.32,
+          "end": 30.52
+        },
+        {
+          "text": "in",
+          "start": 30.52,
+          "end": 30.64
+        },
+        {
+          "text": "my",
+          "start": 30.64,
+          "end": 30.74
+        },
+        {
+          "text": "handwriting,",
+          "start": 30.74,
+          "end": 31.0
+        },
+        {
+          "text": "not",
+          "start": 31.66,
+          "end": 31.8
+        },
+        {
+          "text": "Mom's.",
+          "start": 31.8,
+          "end": 32.02
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "letter",
+          "start": 0.05,
+          "end": 0.27
+        },
+        {
+          "text": "was",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "in",
+          "start": 0.47,
+          "end": 0.59
+        },
+        {
+          "text": "my",
+          "start": 0.59,
+          "end": 0.69
+        },
+        {
+          "text": "handwriting,",
+          "start": 0.69,
+          "end": 0.95
+        },
+        {
+          "text": "not",
+          "start": 1.61,
+          "end": 1.75
+        },
+        {
+          "text": "Mom's.",
+          "start": 1.75,
+          "end": 1.97
+        }
+      ]
+    },
+    {
+      "id": "s4-12",
+      "script": "Peter opened his old sack. 'Now the box is fed.'",
+      "heard": "opened his old sack. Now the box is fed. head. ready",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Peter",
+          "start": 32.96,
+          "end": 33.2
+        },
+        {
+          "text": "opened",
+          "start": 33.2,
+          "end": 33.5
+        },
+        {
+          "text": "his",
+          "start": 33.5,
+          "end": 33.72
+        },
+        {
+          "text": "old",
+          "start": 33.72,
+          "end": 33.86
+        },
+        {
+          "text": "sack.",
+          "start": 33.86,
+          "end": 34.14
+        },
+        {
+          "text": "'Now",
+          "start": 34.4,
+          "end": 34.6
+        },
+        {
+          "text": "the",
+          "start": 34.6,
+          "end": 34.78
+        },
+        {
+          "text": "box",
+          "start": 34.78,
+          "end": 34.96
+        },
+        {
+          "text": "is",
+          "start": 34.96,
+          "end": 35.24
+        },
+        {
+          "text": "fed.'",
+          "start": 35.24,
+          "end": 35.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Peter",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "opened",
+          "start": 0.15,
+          "end": 0.45
+        },
+        {
+          "text": "his",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "old",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "sack.",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "'Now",
+          "start": 1.35,
+          "end": 1.55
+        },
+        {
+          "text": "the",
+          "start": 1.55,
+          "end": 1.73
+        },
+        {
+          "text": "box",
+          "start": 1.73,
+          "end": 1.91
+        },
+        {
+          "text": "is",
+          "start": 1.91,
+          "end": 2.19
+        },
+        {
+          "text": "fed.'",
+          "start": 2.19,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s4-13",
+      "script": "Inside the sack: a silver locket with Mom's face.",
+      "heard": "tefl Inside the sack, a silver locket with mom's face.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Inside",
+          "start": 36.0,
+          "end": 36.28
+        },
+        {
+          "text": "the",
+          "start": 36.28,
+          "end": 36.46
+        },
+        {
+          "text": "sack:",
+          "start": 36.46,
+          "end": 36.66
+        },
+        {
+          "text": "a",
+          "start": 37.02,
+          "end": 37.14
+        },
+        {
+          "text": "silver",
+          "start": 37.14,
+          "end": 37.36
+        },
+        {
+          "text": "locket",
+          "start": 37.36,
+          "end": 37.78
+        },
+        {
+          "text": "with",
+          "start": 37.78,
+          "end": 37.96
+        },
+        {
+          "text": "Mom's",
+          "start": 37.96,
+          "end": 38.34
+        },
+        {
+          "text": "face.",
+          "start": 38.34,
+          "end": 38.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Inside",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "the",
+          "start": 0.23,
+          "end": 0.41
+        },
+        {
+          "text": "sack:",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "a",
+          "start": 0.97,
+          "end": 1.09
+        },
+        {
+          "text": "silver",
+          "start": 1.09,
+          "end": 1.31
+        },
+        {
+          "text": "locket",
+          "start": 1.31,
+          "end": 1.73
+        },
+        {
+          "text": "with",
+          "start": 1.73,
+          "end": 1.91
+        },
+        {
+          "text": "Mom's",
+          "start": 1.91,
+          "end": 2.29
+        },
+        {
+          "text": "face.",
+          "start": 2.29,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s4-14",
+      "script": "I held Sarah's face in my hands.",
+      "heard": "I held Sarah's face in my hands. Feed",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 39.1,
+          "end": 39.12
+        },
+        {
+          "text": "held",
+          "start": 39.12,
+          "end": 39.3
+        },
+        {
+          "text": "Sarah's",
+          "start": 39.3,
+          "end": 39.72
+        },
+        {
+          "text": "face",
+          "start": 39.72,
+          "end": 39.92
+        },
+        {
+          "text": "in",
+          "start": 39.92,
+          "end": 40.08
+        },
+        {
+          "text": "my",
+          "start": 40.08,
+          "end": 40.18
+        },
+        {
+          "text": "hands.",
+          "start": 40.18,
+          "end": 40.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "Sarah's",
+          "start": 0.25,
+          "end": 0.67
+        },
+        {
+          "text": "face",
+          "start": 0.67,
+          "end": 0.87
+        },
+        {
+          "text": "in",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "my",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "hands.",
+          "start": 1.13,
+          "end": 1.47
+        }
+      ]
+    },
+    {
+      "id": "s4-15",
+      "script": "Feed the last letter, or keep your hand?",
+      "heard": "the last letter or keep your hand. The",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Feed",
+          "start": 41.9,
+          "end": 42.18
+        },
+        {
+          "text": "the",
+          "start": 42.18,
+          "end": 42.32
+        },
+        {
+          "text": "last",
+          "start": 42.32,
+          "end": 42.48
+        },
+        {
+          "text": "letter,",
+          "start": 42.48,
+          "end": 42.74
+        },
+        {
+          "text": "or",
+          "start": 42.74,
+          "end": 43.06
+        },
+        {
+          "text": "keep",
+          "start": 43.06,
+          "end": 43.22
+        },
+        {
+          "text": "your",
+          "start": 43.22,
+          "end": 43.38
+        },
+        {
+          "text": "hand?",
+          "start": 43.38,
+          "end": 43.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Feed",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.13,
+          "end": 0.27
+        },
+        {
+          "text": "last",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "letter,",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "or",
+          "start": 0.69,
+          "end": 1.01
+        },
+        {
+          "text": "keep",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "your",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "hand?",
+          "start": 1.33,
+          "end": 1.59
+        }
+      ]
+    },
+    {
+      "id": "s4-16",
+      "script": "The letter said, 'Feed me Sarah. I will bite her gently.'",
+      "heard": "letter said, feed me Sarah. I will bite her gently. It a currently.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 44.78,
+          "end": 45.12
+        },
+        {
+          "text": "letter",
+          "start": 45.12,
+          "end": 45.26
+        },
+        {
+          "text": "said,",
+          "start": 45.26,
+          "end": 45.6
+        },
+        {
+          "text": "'Feed",
+          "start": 45.84,
+          "end": 45.96
+        },
+        {
+          "text": "me",
+          "start": 45.96,
+          "end": 46.1
+        },
+        {
+          "text": "Sarah.",
+          "start": 46.1,
+          "end": 46.36
+        },
+        {
+          "text": "I",
+          "start": 46.7,
+          "end": 46.76
+        },
+        {
+          "text": "will",
+          "start": 46.76,
+          "end": 46.84
+        },
+        {
+          "text": "bite",
+          "start": 46.84,
+          "end": 47.0
+        },
+        {
+          "text": "her",
+          "start": 47.0,
+          "end": 47.22
+        },
+        {
+          "text": "gently.'",
+          "start": 47.22,
+          "end": 47.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "letter",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "said,",
+          "start": 0.21,
+          "end": 0.55
+        },
+        {
+          "text": "'Feed",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "text": "me",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "Sarah.",
+          "start": 1.05,
+          "end": 1.31
+        },
+        {
+          "text": "I",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "will",
+          "start": 1.71,
+          "end": 1.79
+        },
+        {
+          "text": "bite",
+          "start": 1.79,
+          "end": 1.95
+        },
+        {
+          "text": "her",
+          "start": 1.95,
+          "end": 2.17
+        },
+        {
+          "text": "gently.'",
+          "start": 2.17,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s4-17",
+      "script": "Peter opened the lid. 'The box wants to bite.'",
+      "heard": "Peter opened the lid. The box wants to bite.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Peter",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "opened",
+          "start": 48.24,
+          "end": 48.5
+        },
+        {
+          "text": "the",
+          "start": 48.5,
+          "end": 48.78
+        },
+        {
+          "text": "lid.",
+          "start": 48.78,
+          "end": 48.96
+        },
+        {
+          "text": "'The",
+          "start": 49.26,
+          "end": 49.32
+        },
+        {
+          "text": "box",
+          "start": 49.32,
+          "end": 49.5
+        },
+        {
+          "text": "wants",
+          "start": 49.5,
+          "end": 49.92
+        },
+        {
+          "text": "to",
+          "start": 49.92,
+          "end": 50.12
+        },
+        {
+          "text": "bite.'",
+          "start": 50.12,
+          "end": 50.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Peter",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "opened",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.73
+        },
+        {
+          "text": "lid.",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "text": "'The",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "box",
+          "start": 1.27,
+          "end": 1.45
+        },
+        {
+          "text": "wants",
+          "start": 1.45,
+          "end": 1.87
+        },
+        {
+          "text": "to",
+          "start": 1.87,
+          "end": 2.07
+        },
+        {
+          "text": "bite.'",
+          "start": 2.07,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s4-18",
+      "script": "I grabbed Sarah's hand and pulled her back.",
+      "heard": "I grabbed Sarah's hand and pulled her back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 51.04,
+          "end": 51.14
+        },
+        {
+          "text": "grabbed",
+          "start": 51.14,
+          "end": 51.38
+        },
+        {
+          "text": "Sarah's",
+          "start": 51.38,
+          "end": 51.82
+        },
+        {
+          "text": "hand",
+          "start": 51.82,
+          "end": 52.06
+        },
+        {
+          "text": "and",
+          "start": 52.06,
+          "end": 52.24
+        },
+        {
+          "text": "pulled",
+          "start": 52.24,
+          "end": 52.46
+        },
+        {
+          "text": "her",
+          "start": 52.46,
+          "end": 52.62
+        },
+        {
+          "text": "back.",
+          "start": 52.62,
+          "end": 52.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "Sarah's",
+          "start": 0.33,
+          "end": 0.77
+        },
+        {
+          "text": "hand",
+          "start": 0.77,
+          "end": 1.01
+        },
+        {
+          "text": "and",
+          "start": 1.01,
+          "end": 1.19
+        },
+        {
+          "text": "pulled",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "her",
+          "start": 1.41,
+          "end": 1.57
+        },
+        {
+          "text": "back.",
+          "start": 1.57,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s4-19",
+      "script": "Her red mitten slipped off. Her brass button rolled out.",
+      "heard": "Her red mitten slipped off. Her brass button rolled out.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Her",
+          "start": 54.04,
+          "end": 54.16
+        },
+        {
+          "text": "red",
+          "start": 54.16,
+          "end": 54.34
+        },
+        {
+          "text": "mitten",
+          "start": 54.34,
+          "end": 54.6
+        },
+        {
+          "text": "slipped",
+          "start": 54.6,
+          "end": 54.84
+        },
+        {
+          "text": "off.",
+          "start": 54.84,
+          "end": 55.1
+        },
+        {
+          "text": "Her",
+          "start": 55.48,
+          "end": 55.52
+        },
+        {
+          "text": "brass",
+          "start": 55.52,
+          "end": 55.7
+        },
+        {
+          "text": "button",
+          "start": 55.7,
+          "end": 56.08
+        },
+        {
+          "text": "rolled",
+          "start": 56.08,
+          "end": 56.28
+        },
+        {
+          "text": "out.",
+          "start": 56.28,
+          "end": 56.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "red",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "mitten",
+          "start": 0.29,
+          "end": 0.55
+        },
+        {
+          "text": "slipped",
+          "start": 0.55,
+          "end": 0.79
+        },
+        {
+          "text": "off.",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "Her",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "brass",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "button",
+          "start": 1.65,
+          "end": 2.03
+        },
+        {
+          "text": "rolled",
+          "start": 2.03,
+          "end": 2.23
+        },
+        {
+          "text": "out.",
+          "start": 2.23,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s4-20",
+      "script": "Now mailboxes bite one hand, unless you feed them.",
+      "heard": "Now mailboxes bite one hand, unless you feed them. Good night, everyone.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.1,
+          "end": 57.18
+        },
+        {
+          "text": "mailboxes",
+          "start": 57.18,
+          "end": 57.7
+        },
+        {
+          "text": "bite",
+          "start": 57.7,
+          "end": 58.02
+        },
+        {
+          "text": "one",
+          "start": 58.02,
+          "end": 58.22
+        },
+        {
+          "text": "hand,",
+          "start": 58.22,
+          "end": 58.5
+        },
+        {
+          "text": "unless",
+          "start": 58.88,
+          "end": 59.02
+        },
+        {
+          "text": "you",
+          "start": 59.02,
+          "end": 59.26
+        },
+        {
+          "text": "feed",
+          "start": 59.26,
+          "end": 59.44
+        },
+        {
+          "text": "them.",
+          "start": 59.44,
+          "end": 59.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.05,
+          "end": 0.13
+        },
+        {
+          "text": "mailboxes",
+          "start": 0.13,
+          "end": 0.65
+        },
+        {
+          "text": "bite",
+          "start": 0.65,
+          "end": 0.97
+        },
+        {
+          "text": "one",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "hand,",
+          "start": 1.17,
+          "end": 1.45
+        },
+        {
+          "text": "unless",
+          "start": 1.83,
+          "end": 1.97
+        },
+        {
+          "text": "you",
+          "start": 1.97,
+          "end": 2.21
+        },
+        {
+          "text": "feed",
+          "start": 2.21,
+          "end": 2.39
+        },
+        {
+          "text": "them.",
+          "start": 2.39,
+          "end": 2.59
+        }
+      ]
+    },
+    {
+      "id": "s4-21",
+      "script": "",
+      "heard": "Comment,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s4-22",
+      "script": "Comment. Bite.",
+      "heard": "bite",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment.",
+          "start": 62.32,
+          "end": 63.16
+        },
+        {
+          "text": "Bite.",
+          "start": 63.58,
+          "end": 63.78
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "Bite.",
+          "start": 0.63,
+          "end": 0.83
+        }
+      ]
+    }
+  ]
+}
