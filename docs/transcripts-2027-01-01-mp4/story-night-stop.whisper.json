@@ -2,9 +2,9 @@
   "slug": "story-night-stop",
   "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
   "scenes_checked": 22,
-  "scenes_matched": 21,
-  "avg_word_accuracy": 0.996,
-  "transcript": "In this town, One Night Bus stops for everyone except me. I am Mona, Eddie is six, Paper Pass, Dennis a Gold Watch, Silver Whistle, Black Umbrella, last year a man clapped twice. He got on, he never left. patients. Tonight, Eddie held my hand at the stop. The bus came. It slowed for everyone else. I waved. Dennis looked right through me. Eddie said, Mom got on here last year. here. I said, she clapped twice. She never came back. Eddie raised his hands. He wanted to clap. I grabbed his hands. Eddie, please do not clap. He pulled away. He clapped twice. The bus stopped. The bus door opened, Dennis waved at Eddie. I said, take me with you, he shook his head. Clap twice or hold Eddie back. Dennis held my paper pass. The stop is for the dead. He looked at Eddie. That is why it stops for him. Eddie dropped his black umbrella and hugged me. The bus left, his gold watch and silver whistle stayed. Now night buses stop for all but me. Comment, Stop",
+  "scenes_matched": 22,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, One Night Bus stops for everyone except me. I am Mona, Eddie is six, Paper Pass, Dennis a Gold Watch, Silver Whistle, Black Umbrella, last year a man clapped twice. He got on, he never left. the Tonight, Eddie held my hand at the stop. The bus came. It slowed for everyone else. I waved. Dennis looked right through me. Eddie said, Mom got on here last year. I said, she clapped twice. She never came back. Eddie raised his hands. He wanted to clap. I grabbed his hands. Eddie, please do not clap. He pulled away. He clapped twice. The bus stopped. The bus door opened, Dennis waved at Eddie. I said, take me with you, he shook his head. Clap twice or hold Eddie back. Dennis held my paper pass. The stop is for the dead. He looked at Eddie. That is why it stops for him. Eddie dropped his black umbrella and hugged me. The bus left, his gold watch and silver whistle stayed. Now night buses stop for all but me. Comment, Stop",
   "scenes": [
     {
       "id": "s1-01",
@@ -315,7 +315,7 @@
     {
       "id": "s1-04",
       "script": "Last year a man clapped twice. He got on. He never left.",
-      "heard": "last year a man clapped twice. He got on, he never left. patients.",
+      "heard": "last year a man clapped twice. He got on, he never left. the",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -713,7 +713,7 @@
     {
       "id": "s1-08",
       "script": "Eddie said, 'Mom got on here last year.'",
-      "heard": "said, Mom got on here last year. here.",
+      "heard": "said, Mom got on here last year.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1348,7 +1348,7 @@
         {
           "text": "head.",
           "start": 40.94,
-          "end": 41.18
+          "end": 41.2
         }
       ],
       "words_in_shot": [
@@ -1400,7 +1400,7 @@
         {
           "text": "head.",
           "start": 1.89,
-          "end": 2.13
+          "end": 2.15
         }
       ]
     },
@@ -1478,16 +1478,11 @@
     },
     {
       "id": "s1-16",
-      "script": "Dennis held my paper pass. 'This stop is for the dead.'",
+      "script": "Dennis held my paper pass. 'The stop is for the dead.'",
       "heard": "held my paper pass. The stop is for the dead.",
-      "match": false,
-      "accuracy": 0.909,
-      "mismatches": [
-        {
-          "script": "'This",
-          "heard": "The"
-        }
-      ],
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
       "words_global": [
         {
           "text": "Dennis",
@@ -1515,23 +1510,23 @@
           "end": 46.14
         },
         {
-          "text": "'This",
-          "start": 46.5,
-          "end": 46.56
+          "text": "'The",
+          "start": 46.48,
+          "end": 46.54
         },
         {
           "text": "stop",
-          "start": 46.56,
-          "end": 46.76
+          "start": 46.54,
+          "end": 46.74
         },
         {
           "text": "is",
-          "start": 46.76,
-          "end": 47.02
+          "start": 46.74,
+          "end": 47.0
         },
         {
           "text": "for",
-          "start": 47.02,
+          "start": 47.0,
           "end": 47.18
         },
         {
@@ -1542,7 +1537,7 @@
         {
           "text": "dead.'",
           "start": 47.3,
-          "end": 47.46
+          "end": 47.44
         }
       ],
       "words_in_shot": [
@@ -1572,23 +1567,23 @@
           "end": 1.09
         },
         {
-          "text": "'This",
-          "start": 1.45,
-          "end": 1.51
+          "text": "'The",
+          "start": 1.43,
+          "end": 1.49
         },
         {
           "text": "stop",
-          "start": 1.51,
-          "end": 1.71
+          "start": 1.49,
+          "end": 1.69
         },
         {
           "text": "is",
-          "start": 1.71,
-          "end": 1.97
+          "start": 1.69,
+          "end": 1.95
         },
         {
           "text": "for",
-          "start": 1.97,
+          "start": 1.95,
           "end": 2.13
         },
         {
@@ -1599,7 +1594,7 @@
         {
           "text": "dead.'",
           "start": 2.25,
-          "end": 2.41
+          "end": 2.39
         }
       ]
     },

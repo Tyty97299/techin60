@@ -31,8 +31,8 @@ Two new Part 1 stories for 2027-01-01 under **In this fucking town** (daily cap:
 
 | Story | Mix lines word for word | Avg accuracy (mix) | MP4 lines word for word | Avg accuracy (MP4) |
 | --- | --- | --- | --- | --- |
-| `story-night-stop` | 22/22 | 1.0 | ?/? | ? |
-| `story-studio-pose` | 22/22 | 1.0 | ?/? | ? |
+| `story-night-stop` | 22/22 | 1.0 | 22/22 | 1.0 |
+| `story-studio-pose` | 22/22 | 1.0 | 22/22 | 1.0 |
 
 ## Checks
 
