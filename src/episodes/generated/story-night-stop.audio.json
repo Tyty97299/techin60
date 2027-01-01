@@ -1,0 +1,1265 @@
+{
+  "slug": "story-night-stop",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s1-01": {
+      "audio": "audio/story-night-stop/s1-01.mp3",
+      "voice": "In this town, one night bus stops for everyone except me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "one",
+          "start": 0.81,
+          "end": 0.89
+        },
+        {
+          "text": "night",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "bus",
+          "start": 1.05,
+          "end": 1.19
+        },
+        {
+          "text": "stops",
+          "start": 1.19,
+          "end": 1.43
+        },
+        {
+          "text": "for",
+          "start": 1.43,
+          "end": 1.65
+        },
+        {
+          "text": "everyone",
+          "start": 1.65,
+          "end": 1.99
+        },
+        {
+          "text": "except",
+          "start": 1.99,
+          "end": 2.17
+        },
+        {
+          "text": "me.",
+          "start": 2.17,
+          "end": 2.45
+        }
+      ],
+      "heard": "In this town, One Night Bus stops for everyone except me.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-02": {
+      "audio": "audio/story-night-stop/s1-02.mp3",
+      "voice": "I am Mona. Eddie is six. Paper pass.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "Mona.",
+          "start": 0.17,
+          "end": 0.49
+        },
+        {
+          "text": "Eddie",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "is",
+          "start": 0.79,
+          "end": 0.95
+        },
+        {
+          "text": "six.",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "Paper",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "pass.",
+          "start": 1.65,
+          "end": 1.93
+        }
+      ],
+      "heard": "I am Mona, Eddie is six, Paper Pass, Dennis",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-03": {
+      "audio": "audio/story-night-stop/s1-03.mp3",
+      "voice": "Dennis: a gold watch. Silver whistle. Black umbrella.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Dennis:",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "a",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "gold",
+          "start": 0.43,
+          "end": 0.55
+        },
+        {
+          "text": "watch.",
+          "start": 0.55,
+          "end": 0.81
+        },
+        {
+          "text": "Silver",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "whistle.",
+          "start": 1.39,
+          "end": 1.73
+        },
+        {
+          "text": "Black",
+          "start": 2.15,
+          "end": 2.21
+        },
+        {
+          "text": "umbrella.",
+          "start": 2.15,
+          "end": 2.47
+        }
+      ],
+      "heard": "a Gold Watch, Silver Whistle, Black Umbrella,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-04": {
+      "audio": "audio/story-night-stop/s1-04.mp3",
+      "voice": "Last year a man clapped twice. He got on. He never left.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.11,
+          "end": 0.17
+        },
+        {
+          "text": "year",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "a",
+          "start": 0.29,
+          "end": 0.37
+        },
+        {
+          "text": "man",
+          "start": 0.37,
+          "end": 0.51
+        },
+        {
+          "text": "clapped",
+          "start": 0.51,
+          "end": 0.79
+        },
+        {
+          "text": "twice.",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "He",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "got",
+          "start": 1.43,
+          "end": 1.55
+        },
+        {
+          "text": "on.",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "He",
+          "start": 2.07,
+          "end": 2.13
+        },
+        {
+          "text": "never",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "left.",
+          "start": 2.23,
+          "end": 2.49
+        }
+      ],
+      "heard": "last year a man clapped twice. He got on, he never left. But reliable until",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-05": {
+      "audio": "audio/story-night-stop/s1-05.mp3",
+      "voice": "Tonight Eddie held my hand at the stop.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.016,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Eddie",
+          "start": 0.27,
+          "end": 0.49
+        },
+        {
+          "text": "held",
+          "start": 0.49,
+          "end": 0.79
+        },
+        {
+          "text": "my",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "hand",
+          "start": 0.97,
+          "end": 1.23
+        },
+        {
+          "text": "at",
+          "start": 1.23,
+          "end": 1.35
+        },
+        {
+          "text": "the",
+          "start": 1.35,
+          "end": 1.43
+        },
+        {
+          "text": "stop.",
+          "start": 1.43,
+          "end": 1.69
+        }
+      ],
+      "heard": "Tonight, Eddie held my hand at the stop.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-06": {
+      "audio": "audio/story-night-stop/s1-06.mp3",
+      "voice": "The bus came. It slowed for everyone else.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "bus",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "text": "came.",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "It",
+          "start": 0.87,
+          "end": 0.93
+        },
+        {
+          "text": "slowed",
+          "start": 0.93,
+          "end": 1.15
+        },
+        {
+          "text": "for",
+          "start": 1.15,
+          "end": 1.47
+        },
+        {
+          "text": "everyone",
+          "start": 1.47,
+          "end": 1.69
+        },
+        {
+          "text": "else.",
+          "start": 1.69,
+          "end": 1.93
+        }
+      ],
+      "heard": "The bus came. It slowed for everyone else.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-07": {
+      "audio": "audio/story-night-stop/s1-07.mp3",
+      "voice": "I waved. Dennis looked right through me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "waved.",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "Dennis",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "looked",
+          "start": 0.85,
+          "end": 1.11
+        },
+        {
+          "text": "right",
+          "start": 1.11,
+          "end": 1.41
+        },
+        {
+          "text": "through",
+          "start": 1.41,
+          "end": 1.69
+        },
+        {
+          "text": "me.",
+          "start": 1.69,
+          "end": 1.89
+        }
+      ],
+      "heard": "I waved. Dennis looked right through me. Eddie",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-08": {
+      "audio": "audio/story-night-stop/s1-08.mp3",
+      "voice": "Eddie said, 'Mom got on here last year.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Eddie",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.41
+        },
+        {
+          "text": "'Mom",
+          "start": 0.63,
+          "end": 0.87
+        },
+        {
+          "text": "got",
+          "start": 0.87,
+          "end": 1.15
+        },
+        {
+          "text": "on",
+          "start": 1.15,
+          "end": 1.35
+        },
+        {
+          "text": "here",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "last",
+          "start": 1.53,
+          "end": 1.73
+        },
+        {
+          "text": "year.'",
+          "start": 1.73,
+          "end": 2.09
+        }
+      ],
+      "heard": "said, Mom got on here last year. You're asleep.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-09": {
+      "audio": "audio/story-night-stop/s1-09.mp3",
+      "voice": "I said, 'She clapped twice. She never came back.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "'She",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "text": "clapped",
+          "start": 0.75,
+          "end": 1.05
+        },
+        {
+          "text": "twice.",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "She",
+          "start": 1.83,
+          "end": 1.89
+        },
+        {
+          "text": "never",
+          "start": 1.85,
+          "end": 1.99
+        },
+        {
+          "text": "came",
+          "start": 1.99,
+          "end": 2.27
+        },
+        {
+          "text": "back.'",
+          "start": 2.27,
+          "end": 2.57
+        }
+      ],
+      "heard": "I said, she clapped twice. She never came back.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-10": {
+      "audio": "audio/story-night-stop/s1-10.mp3",
+      "voice": "Eddie raised his hands. He wanted to clap.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Eddie",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "raised",
+          "start": 0.07,
+          "end": 0.37
+        },
+        {
+          "text": "his",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "hands.",
+          "start": 0.57,
+          "end": 0.85
+        },
+        {
+          "text": "He",
+          "start": 1.25,
+          "end": 1.33
+        },
+        {
+          "text": "wanted",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "to",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "clap.",
+          "start": 1.69,
+          "end": 2.01
+        }
+      ],
+      "heard": "Eddie raised his hands. He wanted to clap. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-11": {
+      "audio": "audio/story-night-stop/s1-11.mp3",
+      "voice": "I grabbed his hands. 'Eddie, please do not clap.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.592,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "grabbed",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "his",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "hands.",
+          "start": 0.55,
+          "end": 0.81
+        },
+        {
+          "text": "'Eddie,",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "please",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "do",
+          "start": 1.75,
+          "end": 1.91
+        },
+        {
+          "text": "not",
+          "start": 1.91,
+          "end": 2.05
+        },
+        {
+          "text": "clap.'",
+          "start": 2.05,
+          "end": 2.37
+        }
+      ],
+      "heard": "grabbed his hands. Eddie, please do not clap. He",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-12": {
+      "audio": "audio/story-night-stop/s1-12.mp3",
+      "voice": "He pulled away. He clapped twice. The bus stopped.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "pulled",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "away.",
+          "start": 0.21,
+          "end": 0.51
+        },
+        {
+          "text": "He",
+          "start": 0.87,
+          "end": 0.93
+        },
+        {
+          "text": "clapped",
+          "start": 0.91,
+          "end": 1.19
+        },
+        {
+          "text": "twice.",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "text": "The",
+          "start": 1.89,
+          "end": 1.95
+        },
+        {
+          "text": "bus",
+          "start": 1.93,
+          "end": 2.03
+        },
+        {
+          "text": "stopped.",
+          "start": 2.03,
+          "end": 2.33
+        }
+      ],
+      "heard": "pulled away. He clapped twice. The bus stopped.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-13": {
+      "audio": "audio/story-night-stop/s1-13.mp3",
+      "voice": "The bus door opened. Dennis waved at Eddie.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "bus",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "door",
+          "start": 0.21,
+          "end": 0.45
+        },
+        {
+          "text": "opened.",
+          "start": 0.45,
+          "end": 0.87
+        },
+        {
+          "text": "Dennis",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "waved",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "at",
+          "start": 1.61,
+          "end": 1.93
+        },
+        {
+          "text": "Eddie.",
+          "start": 1.93,
+          "end": 2.11
+        }
+      ],
+      "heard": "The bus door opened, Dennis waved at Eddie.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-14": {
+      "audio": "audio/story-night-stop/s1-14.mp3",
+      "voice": "I said, 'Take me with you.' He shook his head.",
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "voiceIds": [
+        "narrator",
+        "hero"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.07,
+          "end": 0.31
+        },
+        {
+          "text": "'Take",
+          "start": 0.63,
+          "end": 0.73
+        },
+        {
+          "text": "me",
+          "start": 0.73,
+          "end": 0.87
+        },
+        {
+          "text": "with",
+          "start": 0.87,
+          "end": 1.01
+        },
+        {
+          "text": "you.'",
+          "start": 1.01,
+          "end": 1.17
+        },
+        {
+          "text": "He",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "text": "shook",
+          "start": 1.51,
+          "end": 1.67
+        },
+        {
+          "text": "his",
+          "start": 1.67,
+          "end": 1.87
+        },
+        {
+          "text": "head.",
+          "start": 1.87,
+          "end": 2.13
+        }
+      ],
+      "heard": "I said, take me with you, he shook his head.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-15": {
+      "audio": "audio/story-night-stop/s1-15.mp3",
+      "voice": "Clap twice, or hold Eddie back?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.728,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Clap",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "twice,",
+          "start": 0.23,
+          "end": 0.37
+        },
+        {
+          "text": "or",
+          "start": 0.37,
+          "end": 0.81
+        },
+        {
+          "text": "hold",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "Eddie",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "back?",
+          "start": 1.13,
+          "end": 1.45
+        }
+      ],
+      "heard": "Clap twice or hold Eddie back. Dennis",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-16": {
+      "audio": "audio/story-night-stop/s1-16.mp3",
+      "voice": "Dennis held my paper pass. 'This stop is for the dead.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Dennis",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "held",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "my",
+          "start": 0.39,
+          "end": 0.57
+        },
+        {
+          "text": "paper",
+          "start": 0.57,
+          "end": 0.79
+        },
+        {
+          "text": "pass.",
+          "start": 0.79,
+          "end": 1.07
+        },
+        {
+          "text": "'This",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "stop",
+          "start": 1.49,
+          "end": 1.75
+        },
+        {
+          "text": "is",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "for",
+          "start": 1.95,
+          "end": 2.11
+        },
+        {
+          "text": "the",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "dead.'",
+          "start": 2.23,
+          "end": 2.39
+        }
+      ],
+      "heard": "held my paper pass. This stop is for the dead.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-17": {
+      "audio": "audio/story-night-stop/s1-17.mp3",
+      "voice": "He looked at Eddie. 'That is why it stops for him.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "looked",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "at",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "Eddie.",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "'That",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "is",
+          "start": 1.15,
+          "end": 1.25
+        },
+        {
+          "text": "why",
+          "start": 1.25,
+          "end": 1.49
+        },
+        {
+          "text": "it",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "stops",
+          "start": 1.69,
+          "end": 1.95
+        },
+        {
+          "text": "for",
+          "start": 1.95,
+          "end": 2.27
+        },
+        {
+          "text": "him.'",
+          "start": 2.27,
+          "end": 2.47
+        }
+      ],
+      "heard": "He looked at Eddie. That is why it stops for him.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-18": {
+      "audio": "audio/story-night-stop/s1-18.mp3",
+      "voice": "Eddie dropped his black umbrella and hugged me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.256,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Eddie",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "dropped",
+          "start": 0.09,
+          "end": 0.39
+        },
+        {
+          "text": "his",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "black",
+          "start": 0.67,
+          "end": 0.89
+        },
+        {
+          "text": "umbrella",
+          "start": 0.89,
+          "end": 1.11
+        },
+        {
+          "text": "and",
+          "start": 1.11,
+          "end": 1.63
+        },
+        {
+          "text": "hugged",
+          "start": 1.63,
+          "end": 1.81
+        },
+        {
+          "text": "me.",
+          "start": 1.81,
+          "end": 2.03
+        }
+      ],
+      "heard": "Eddie dropped his black umbrella and hugged me.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-19": {
+      "audio": "audio/story-night-stop/s1-19.mp3",
+      "voice": "The bus left. His gold watch and silver whistle stayed.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.664,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "bus",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "left.",
+          "start": 0.17,
+          "end": 0.43
+        },
+        {
+          "text": "His",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "text": "gold",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "watch",
+          "start": 1.03,
+          "end": 1.29
+        },
+        {
+          "text": "and",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "silver",
+          "start": 1.57,
+          "end": 1.79
+        },
+        {
+          "text": "whistle",
+          "start": 1.79,
+          "end": 2.03
+        },
+        {
+          "text": "stayed.",
+          "start": 2.03,
+          "end": 2.35
+        }
+      ],
+      "heard": "The bus left, his gold watch and silver whistle stayed.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-20": {
+      "audio": "audio/story-night-stop/s1-20.mp3",
+      "voice": "Now night buses stop for all but me.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.944,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "night",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "buses",
+          "start": 0.31,
+          "end": 0.67
+        },
+        {
+          "text": "stop",
+          "start": 0.67,
+          "end": 1.07
+        },
+        {
+          "text": "for",
+          "start": 1.07,
+          "end": 1.33
+        },
+        {
+          "text": "all",
+          "start": 1.33,
+          "end": 1.43
+        },
+        {
+          "text": "but",
+          "start": 1.43,
+          "end": 1.55
+        },
+        {
+          "text": "me.",
+          "start": 1.55,
+          "end": 1.69
+        }
+      ],
+      "heard": "Now night buses stop for all but me.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-21": {
+      "audio": "audio/story-night-stop/s1-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s1-22": {
+      "audio": "audio/story-night-stop/s1-22.mp3",
+      "voice": "Comment. Stop.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.248,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "Stop.",
+          "start": 0.61,
+          "end": 0.89
+        }
+      ],
+      "heard": "Stop",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

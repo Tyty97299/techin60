@@ -1,0 +1,103 @@
+{
+  "release": "batch-2027-01-01",
+  "channelName": "In this fucking town",
+  "date": "2027-01-01",
+  "format": "In This Town - 2 stories (65 s, Kokoro multi-voice, shot-1 motion + 11-word spoken rule + shape rotation + caption under 40 chars + word on ask card, 2027-01-01)",
+  "ctaWords": {
+    "story-night-stop": "STOP",
+    "story-studio-pose": "POSE"
+  },
+  "mix": "2 dark (daily cap: 2 videos a day)",
+  "ruleShapes": {
+    "story-night-stop": "everyone-but-me",
+    "story-studio-pose": "stronger-with-length"
+  },
+  "episodes": [
+    {
+      "slug": "story-night-stop",
+      "slot": null,
+      "rule": "In this town, one night bus stops for everyone except me, unless you clap twice.",
+      "ruleVoice": "In this town, one night bus stops for everyone except me.",
+      "closing": "Now night buses stop for all but me.",
+      "title": "Night Bus",
+      "ownWord": "STOP",
+      "commentWord": "STOP",
+      "ruleShape": "everyone-but-me",
+      "vote": "CLAP or HOLD",
+      "warm": false,
+      "plants": [
+        {
+          "name": "paper pass",
+          "timeIn": 4.9,
+          "saidIn": "shot 2",
+          "timePaidOff": 45.62,
+          "paidOffIn": "shot 16"
+        },
+        {
+          "name": "gold watch",
+          "timeIn": 6.48,
+          "saidIn": "shot 3",
+          "timePaidOff": 54.92,
+          "paidOffIn": "shot 19"
+        },
+        {
+          "name": "silver whistle",
+          "timeIn": 7.28,
+          "saidIn": "shot 3",
+          "timePaidOff": 55.62,
+          "paidOffIn": "shot 19"
+        },
+        {
+          "name": "black umbrella",
+          "timeIn": 8.2,
+          "saidIn": "shot 3",
+          "timePaidOff": 51.72,
+          "paidOffIn": "shot 18"
+        }
+      ]
+    },
+    {
+      "slug": "story-studio-pose",
+      "slot": null,
+      "rule": "In this town, the longer you pose, the more it takes, unless you blink.",
+      "ruleVoice": "In this town, the longer you pose, the more it takes.",
+      "closing": "Now the longer you pose, the more it takes.",
+      "title": "Hold Still",
+      "ownWord": "POSE",
+      "commentWord": "POSE",
+      "ruleShape": "stronger-with-length",
+      "vote": "POSE or BLINK",
+      "warm": false,
+      "plants": [
+        {
+          "name": "red bow",
+          "timeIn": 5.04,
+          "saidIn": "shot 2",
+          "timePaidOff": 24.16,
+          "paidOffIn": "shot 9"
+        },
+        {
+          "name": "yellow apron",
+          "timeIn": 6.4,
+          "saidIn": "shot 3",
+          "timePaidOff": 54.4,
+          "paidOffIn": "shot 19"
+        },
+        {
+          "name": "round glasses",
+          "timeIn": 7.18,
+          "saidIn": "shot 3",
+          "timePaidOff": 46.6,
+          "paidOffIn": "shot 16"
+        },
+        {
+          "name": "white gloves",
+          "timeIn": 7.8,
+          "saidIn": "shot 3",
+          "timePaidOff": 55.54,
+          "paidOffIn": "shot 19"
+        }
+      ]
+    }
+  ]
+}

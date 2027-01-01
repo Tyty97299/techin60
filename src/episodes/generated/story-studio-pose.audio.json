@@ -1,0 +1,1249 @@
+{
+  "slug": "story-studio-pose",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-studio-pose/s2-01.mp3",
+      "voice": "In this town, the longer you pose, the more it takes.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "town,",
+          "start": 0.15,
+          "end": 0.39
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "text": "longer",
+          "start": 0.77,
+          "end": 0.97
+        },
+        {
+          "text": "you",
+          "start": 0.97,
+          "end": 1.17
+        },
+        {
+          "text": "pose,",
+          "start": 1.17,
+          "end": 1.35
+        },
+        {
+          "text": "the",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "more",
+          "start": 1.69,
+          "end": 1.83
+        },
+        {
+          "text": "it",
+          "start": 1.83,
+          "end": 1.95
+        },
+        {
+          "text": "takes.",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ],
+      "heard": "In this town, the longer you pose, the more it takes.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-studio-pose/s2-02.mp3",
+      "voice": "I am Rita. Archie is seven. Red bow.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Rita.",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "Archie",
+          "start": 0.93,
+          "end": 0.99
+        },
+        {
+          "text": "is",
+          "start": 0.93,
+          "end": 1.11
+        },
+        {
+          "text": "seven.",
+          "start": 1.11,
+          "end": 1.33
+        },
+        {
+          "text": "Red",
+          "start": 1.79,
+          "end": 1.85
+        },
+        {
+          "text": "bow.",
+          "start": 1.79,
+          "end": 2.03
+        }
+      ],
+      "heard": "I am Rita, Archie is seven, Red Bow,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-studio-pose/s2-03.mp3",
+      "voice": "Harold wore a yellow apron, round glasses, white gloves.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Harold",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "wore",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "a",
+          "start": 0.25,
+          "end": 0.35
+        },
+        {
+          "text": "yellow",
+          "start": 0.35,
+          "end": 0.53
+        },
+        {
+          "text": "apron,",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "round",
+          "start": 1.13,
+          "end": 1.21
+        },
+        {
+          "text": "glasses,",
+          "start": 1.21,
+          "end": 1.49
+        },
+        {
+          "text": "white",
+          "start": 1.75,
+          "end": 1.85
+        },
+        {
+          "text": "gloves.",
+          "start": 1.85,
+          "end": 2.01
+        }
+      ],
+      "heard": "Harold wore a yellow apron, round glasses, white gloves. Last",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-studio-pose/s2-04.mp3",
+      "voice": "Last month one man froze too long. The camera kept his face.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "month",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "one",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "man",
+          "start": 0.45,
+          "end": 0.59
+        },
+        {
+          "text": "froze",
+          "start": 0.59,
+          "end": 0.75
+        },
+        {
+          "text": "too",
+          "start": 0.75,
+          "end": 0.93
+        },
+        {
+          "text": "long.",
+          "start": 0.93,
+          "end": 1.09
+        },
+        {
+          "text": "The",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "camera",
+          "start": 1.43,
+          "end": 1.57
+        },
+        {
+          "text": "kept",
+          "start": 1.57,
+          "end": 1.75
+        },
+        {
+          "text": "his",
+          "start": 1.75,
+          "end": 1.89
+        },
+        {
+          "text": "face.",
+          "start": 1.89,
+          "end": 2.05
+        }
+      ],
+      "heard": "month, one man froze too long. The camera kept his face. know more. More if you",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-studio-pose/s2-05.mp3",
+      "voice": "Tonight Harold asked me to sit for a portrait.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Harold",
+          "start": 0.41,
+          "end": 0.49
+        },
+        {
+          "text": "asked",
+          "start": 0.49,
+          "end": 0.81
+        },
+        {
+          "text": "me",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "to",
+          "start": 1.09,
+          "end": 1.17
+        },
+        {
+          "text": "sit",
+          "start": 1.17,
+          "end": 1.33
+        },
+        {
+          "text": "for",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "a",
+          "start": 1.53,
+          "end": 1.59
+        },
+        {
+          "text": "portrait.",
+          "start": 1.59,
+          "end": 1.89
+        }
+      ],
+      "heard": "like this video, Tonight, Harold asked me to sit for a portrait.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-studio-pose/s2-06.mp3",
+      "voice": "I stood under the light. He started the timer.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.28,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "stood",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "under",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "the",
+          "start": 0.45,
+          "end": 0.61
+        },
+        {
+          "text": "light.",
+          "start": 0.61,
+          "end": 0.81
+        },
+        {
+          "text": "He",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "started",
+          "start": 1.25,
+          "end": 1.51
+        },
+        {
+          "text": "the",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "timer.",
+          "start": 1.69,
+          "end": 1.93
+        }
+      ],
+      "heard": "I stood under the light. He started the timer. Harold",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-studio-pose/s2-07.mp3",
+      "voice": "Harold said, 'Do not blink. Keep the pose.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Harold",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.53
+        },
+        {
+          "text": "'Do",
+          "start": 0.81,
+          "end": 0.87
+        },
+        {
+          "text": "not",
+          "start": 0.87,
+          "end": 1.05
+        },
+        {
+          "text": "blink.",
+          "start": 1.05,
+          "end": 1.31
+        },
+        {
+          "text": "Keep",
+          "start": 1.77,
+          "end": 1.85
+        },
+        {
+          "text": "the",
+          "start": 1.85,
+          "end": 2.03
+        },
+        {
+          "text": "pose.'",
+          "start": 2.03,
+          "end": 2.27
+        }
+      ],
+      "heard": "said, do not blink. Keep the pose.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-studio-pose/s2-08.mp3",
+      "voice": "The camera clicked. My fingers went numb.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.16,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "camera",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "clicked.",
+          "start": 0.25,
+          "end": 0.65
+        },
+        {
+          "text": "My",
+          "start": 1.03,
+          "end": 1.09
+        },
+        {
+          "text": "fingers",
+          "start": 1.07,
+          "end": 1.39
+        },
+        {
+          "text": "went",
+          "start": 1.39,
+          "end": 1.65
+        },
+        {
+          "text": "numb.",
+          "start": 1.65,
+          "end": 1.89
+        }
+      ],
+      "heard": "The camera clicked. My fingers went numb.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-studio-pose/s2-09.mp3",
+      "voice": "My red bow slipped off. My feet would not move.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "red",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "bow",
+          "start": 0.27,
+          "end": 0.51
+        },
+        {
+          "text": "slipped",
+          "start": 0.51,
+          "end": 0.69
+        },
+        {
+          "text": "off.",
+          "start": 0.69,
+          "end": 1.03
+        },
+        {
+          "text": "My",
+          "start": 1.39,
+          "end": 1.45
+        },
+        {
+          "text": "feet",
+          "start": 1.41,
+          "end": 1.65
+        },
+        {
+          "text": "would",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "not",
+          "start": 1.79,
+          "end": 1.91
+        },
+        {
+          "text": "move.",
+          "start": 1.91,
+          "end": 2.35
+        }
+      ],
+      "heard": "My red bow slipped off. My feet would not move.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-studio-pose/s2-10.mp3",
+      "voice": "Harold said, 'Two minutes. Your smile is next.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Harold",
+          "start": 0.01,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.47
+        },
+        {
+          "text": "'Two",
+          "start": 0.69,
+          "end": 0.79
+        },
+        {
+          "text": "minutes.",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "Your",
+          "start": 1.05,
+          "end": 1.43
+        },
+        {
+          "text": "smile",
+          "start": 1.43,
+          "end": 1.79
+        },
+        {
+          "text": "is",
+          "start": 1.79,
+          "end": 2.07
+        },
+        {
+          "text": "next.'",
+          "start": 2.07,
+          "end": 2.33
+        }
+      ],
+      "heard": "Harold said, two minutes, your smile is next. My",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-studio-pose/s2-11.mp3",
+      "voice": "My knees went stiff. I tried to blink.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "knees",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "went",
+          "start": 0.31,
+          "end": 0.53
+        },
+        {
+          "text": "stiff.",
+          "start": 0.53,
+          "end": 0.83
+        },
+        {
+          "text": "I",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "tried",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "to",
+          "start": 1.43,
+          "end": 1.59
+        },
+        {
+          "text": "blink.",
+          "start": 1.59,
+          "end": 1.77
+        }
+      ],
+      "heard": "knees went stiff. I tried to blink. Harold",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-studio-pose/s2-12.mp3",
+      "voice": "Harold grabbed my chin. 'No blinking, Rita.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Harold",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "grabbed",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "my",
+          "start": 0.45,
+          "end": 0.81
+        },
+        {
+          "text": "chin.",
+          "start": 0.81,
+          "end": 1.05
+        },
+        {
+          "text": "'No",
+          "start": 1.39,
+          "end": 1.51
+        },
+        {
+          "text": "blinking,",
+          "start": 1.51,
+          "end": 1.89
+        },
+        {
+          "text": "Rita.'",
+          "start": 1.89,
+          "end": 2.33
+        }
+      ],
+      "heard": "grabbed my chin. No blinking Rita.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-studio-pose/s2-13.mp3",
+      "voice": "Archie ran to me. He yelled, 'Please blink!'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Archie",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "ran",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "text": "to",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "me.",
+          "start": 0.65,
+          "end": 0.79
+        },
+        {
+          "text": "He",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "text": "yelled,",
+          "start": 1.15,
+          "end": 1.37
+        },
+        {
+          "text": "'Please",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "blink!'",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ],
+      "heard": "Archie ran to me. He yelled, please blink. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-studio-pose/s2-14.mp3",
+      "voice": "I tried to hold the pose. My eyes closed.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "tried",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "to",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "text": "hold",
+          "start": 0.45,
+          "end": 0.63
+        },
+        {
+          "text": "the",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "text": "pose.",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "My",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "eyes",
+          "start": 1.49,
+          "end": 1.73
+        },
+        {
+          "text": "closed.",
+          "start": 1.73,
+          "end": 2.01
+        }
+      ],
+      "heard": "tried to hold the pose. My eyes closed.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-studio-pose/s2-15.mp3",
+      "voice": "Hold the pose, or blink for Archie?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Hold",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "pose,",
+          "start": 0.25,
+          "end": 0.53
+        },
+        {
+          "text": "or",
+          "start": 0.53,
+          "end": 0.87
+        },
+        {
+          "text": "blink",
+          "start": 0.87,
+          "end": 1.03
+        },
+        {
+          "text": "for",
+          "start": 1.03,
+          "end": 1.27
+        },
+        {
+          "text": "Archie?",
+          "start": 1.27,
+          "end": 1.47
+        }
+      ],
+      "heard": "Hold the pose or blink for Archie. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-studio-pose/s2-16.mp3",
+      "voice": "I blinked. The pose broke. Harold's round glasses fell.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.376,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "blinked.",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "The",
+          "start": 0.67,
+          "end": 0.73
+        },
+        {
+          "text": "pose",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "text": "broke.",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "Harold's",
+          "start": 1.37,
+          "end": 1.55
+        },
+        {
+          "text": "round",
+          "start": 1.55,
+          "end": 1.65
+        },
+        {
+          "text": "glasses",
+          "start": 1.65,
+          "end": 1.93
+        },
+        {
+          "text": "fell.",
+          "start": 1.93,
+          "end": 2.11
+        }
+      ],
+      "heard": "blinked. The pose broke. Harold's round glasses fell.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-studio-pose/s2-17.mp3",
+      "voice": "He said, 'The longer I posed, the more it took.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.712,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "'The",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "text": "longer",
+          "start": 0.69,
+          "end": 0.97
+        },
+        {
+          "text": "I",
+          "start": 0.97,
+          "end": 1.23
+        },
+        {
+          "text": "posed,",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "the",
+          "start": 1.83,
+          "end": 1.89
+        },
+        {
+          "text": "more",
+          "start": 1.85,
+          "end": 1.99
+        },
+        {
+          "text": "it",
+          "start": 1.99,
+          "end": 2.11
+        },
+        {
+          "text": "took.'",
+          "start": 2.11,
+          "end": 2.39
+        }
+      ],
+      "heard": "He said, the longer I posed, the more it took.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-studio-pose/s2-18.mp3",
+      "voice": "Archie grabbed my hand and pulled me away.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Archie",
+          "start": 0.0,
+          "end": 0.21
+        },
+        {
+          "text": "grabbed",
+          "start": 0.21,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.75
+        },
+        {
+          "text": "hand",
+          "start": 0.75,
+          "end": 1.05
+        },
+        {
+          "text": "and",
+          "start": 1.05,
+          "end": 1.33
+        },
+        {
+          "text": "pulled",
+          "start": 1.33,
+          "end": 1.53
+        },
+        {
+          "text": "me",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "text": "away.",
+          "start": 1.69,
+          "end": 1.99
+        }
+      ],
+      "heard": "Archie grabbed my hand and pulled me away. Harold's",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-studio-pose/s2-19.mp3",
+      "voice": "Harold's yellow apron fell. His white gloves waved.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Harold's",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "text": "yellow",
+          "start": 0.35,
+          "end": 0.53
+        },
+        {
+          "text": "apron",
+          "start": 0.53,
+          "end": 0.93
+        },
+        {
+          "text": "fell.",
+          "start": 0.93,
+          "end": 1.15
+        },
+        {
+          "text": "His",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "white",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "gloves",
+          "start": 1.69,
+          "end": 1.95
+        },
+        {
+          "text": "waved.",
+          "start": 1.95,
+          "end": 2.25
+        }
+      ],
+      "heard": "yellow apron fell. His white gloves waved.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-studio-pose/s2-20.mp3",
+      "voice": "Now the longer you pose, the more it takes.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "longer",
+          "start": 0.27,
+          "end": 0.55
+        },
+        {
+          "text": "you",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "text": "pose,",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "the",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "text": "more",
+          "start": 1.35,
+          "end": 1.51
+        },
+        {
+          "text": "it",
+          "start": 1.51,
+          "end": 1.61
+        },
+        {
+          "text": "takes.",
+          "start": 1.61,
+          "end": 1.91
+        }
+      ],
+      "heard": "Now the longer you pose, the more it takes.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-studio-pose/s2-21.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-22": {
+      "audio": "audio/story-studio-pose/s2-22.mp3",
+      "voice": "Comment. Pose.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.272,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "Pose.",
+          "start": 0.63,
+          "end": 0.87
+        }
+      ],
+      "heard": "pose",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

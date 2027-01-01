@@ -1,0 +1,2660 @@
+{
+  "slug": "story-night-stop",
+  "title": "Night Bus",
+  "topic": "In this town, one night bus stops for everyone except me, unless you clap twice.",
+  "niche": "in-this-town",
+  "release": "batch-2027-01-01",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2027-01-01",
+  "experiment": "Rule shape everyone-but-me: the night bus stops for everyone except Mona. Own word STOP spoken at the rule (0.6 s), at the twist ('This stop is for the dead', 45.0 s) and in the closing line ('Now night buses stop for all but me.'), with a signature bell; 4 plants (paper pass, gold watch, silver whistle, black umbrella) said once by 9 s and all paid off by 57 s; spoken rule cut to 11 words, the rest (unless you clap twice) sits on the rule card only; shot 1 is a moving push-in on Mona waving at the bus; twist at 45.0 s; caption hook 38 chars, no question, with STOP inside the first 40 chars.",
+  "trickShot": "",
+  "styleCheck": "Style check 2027-01-01: shot 1 has motion (push-in on the hero caught mid-action, hero big and centred, rule card on them), spoken rule line cut to 11 words (rest of the rule on the rule card only), rule card on screen to the last frame, 2-word title + first 7 spoken words on screen, hard cut to the exception at 9.0 s with a locked camera, camera moves in the escalation block (shots 5-13), plants paid off, twist at 45.0 s, closing line 'Now ...' on frame one's angle, silent sting, comment gate COMMENT STOP on the ask card and inside the first 40 caption characters, caption hook under 40 characters with no question mark, rule shape everyone-but-me.",
+  "hookType": "rule-own-word",
+  "hookScore": 8.8,
+  "altHooks": [
+    "In this town, one night bus stops for everyone except me.",
+    "Now night buses stop for all but me.",
+    "Clap twice, or hold Eddie back?"
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "STOP",
+  "commentWord": "STOP",
+  "ownWord": "STOP",
+  "ruleShape": "everyone-but-me",
+  "sigSfx": "bell",
+  "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+  "ruleVoice": "In this town, one night bus stops for everyone except me.",
+  "closingLine": "Now night buses stop for all but me.",
+  "titleWords": [
+    "Night",
+    "Bus"
+  ],
+  "captionHook": "One night bus will stop for all but me",
+  "vote": "CLAP or HOLD",
+  "warm": false,
+  "storyNumber": 1,
+  "rule": "In this town, one night bus stops for everyone except me, unless you clap twice.",
+  "keyNoun": "stop",
+  "endRepeat": "ONE STOP",
+  "names": [
+    "Mona",
+    "Eddie",
+    "Dennis"
+  ],
+  "accent": "#B8F03A",
+  "accent2": "#A26BFF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "One night bus will stop for all but me #inthistown #storytime #nightbus #twistending #horrorstory",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#nightbus",
+    "#twistending",
+    "#horrorstory"
+  ],
+  "shotSummary": "22 shots at the night bus stop on Elm Street: Mona (hero) waits every night with her little brother Eddie (eight), where one night bus stops for everyone except her, unless you clap twice; Dennis the driver (gold watch, silver whistle, black umbrella) looks right through her; the exception is shown at 9.0 s (a man clapped twice, got on and never left); Eddie claps twice to reach their mom and the bus stops for him; Dennis shows Mona her paper pass: this stop is for the dead, and that is why it stops for Eddie; Eddie drops his black umbrella and hugs her, the bus leaves, and Dennis's gold watch and silver whistle stay behind; rule shape: everyone-but-me; closing line on frame one's angle; gate Comment STOP.",
+  "plants": [
+    {
+      "name": "paper pass",
+      "timeIn": 4.9,
+      "saidIn": "shot 2",
+      "timePaidOff": 45.62,
+      "paidOffIn": "shot 16"
+    },
+    {
+      "name": "gold watch",
+      "timeIn": 6.48,
+      "saidIn": "shot 3",
+      "timePaidOff": 54.92,
+      "paidOffIn": "shot 19"
+    },
+    {
+      "name": "silver whistle",
+      "timeIn": 7.28,
+      "saidIn": "shot 3",
+      "timePaidOff": 55.62,
+      "paidOffIn": "shot 19"
+    },
+    {
+      "name": "black umbrella",
+      "timeIn": 8.2,
+      "saidIn": "shot 3",
+      "timePaidOff": 51.72,
+      "paidOffIn": "shot 18"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, one night bus stops for everyone except me.",
+      "keyWord": "stop",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "open",
+      "seconds": 3.2,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "fear",
+          "pose": "wave"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.3,
+      "hook": {
+        "style": "rule",
+        "big": "NIGHT BUS",
+        "small": "IN THIS TOWN, ONE NIGHT BUS STOPS"
+      },
+      "wideSet": true,
+      "heroAction": "wave",
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 0.12,
+          "name": "bell",
+          "volume": 0.14
+        },
+        {
+          "at": 2.25,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 190,
+          "y": 540,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "First frame with motion: push-in on the hero caught mid-action, big and centred, with the rule card over them, the 11-word rule line, 2-word title, first seven spoken words and PART 1; no cut."
+    },
+    {
+      "id": "s1-02",
+      "voice": "I am Mona. Eddie is six. Paper pass.",
+      "keyWord": "Eddie",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "stake",
+      "seconds": 2.8,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "EDDIE, 6",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at nightBus."
+    },
+    {
+      "id": "s1-03",
+      "voice": "Dennis: a gold watch. Silver whistle. Black umbrella.",
+      "keyWord": "Dennis",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at nightBus."
+    },
+    {
+      "id": "s1-04",
+      "voice": "Last year a man clapped twice. He got on. He never left.",
+      "keyWord": "clapped",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "exception",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HE NEVER LEFT",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at nightBus.",
+      "voiceSpeed": 1.34
+    },
+    {
+      "id": "s1-05",
+      "voice": "Tonight Eddie held my hand at the stop.",
+      "keyWord": "Eddie",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "child",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at nightBus."
+    },
+    {
+      "id": "s1-06",
+      "voice": "The bus came. It slowed for everyone else.",
+      "keyWord": "bus",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "EVERYONE ELSE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at nightBus."
+    },
+    {
+      "id": "s1-07",
+      "voice": "I waved. Dennis looked right through me.",
+      "keyWord": "waved",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "wave"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at nightBus."
+    },
+    {
+      "id": "s1-08",
+      "voice": "Eddie said, 'Mom got on here last year.'",
+      "keyWord": "Mom",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at nightBus."
+    },
+    {
+      "id": "s1-09",
+      "voice": "I said, 'She clapped twice. She never came back.'",
+      "keyWord": "clapped",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at nightBus."
+    },
+    {
+      "id": "s1-10",
+      "voice": "Eddie raised his hands. He wanted to clap.",
+      "keyWord": "clap",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at nightBus."
+    },
+    {
+      "id": "s1-11",
+      "voice": "I grabbed his hands. 'Eddie, please do not clap.'",
+      "keyWord": "clap",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at nightBus."
+    },
+    {
+      "id": "s1-12",
+      "voice": "He pulled away. He clapped twice. The bus stopped.",
+      "keyWord": "clapped",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "TWO CLAPS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at nightBus.",
+      "voiceSpeed": 1.24
+    },
+    {
+      "id": "s1-13",
+      "voice": "The bus door opened. Dennis waved at Eddie.",
+      "keyWord": "door",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "beat3",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly",
+          "pose": "wave"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at nightBus."
+    },
+    {
+      "id": "s1-14",
+      "voice": "I said, 'Take me with you.' He shook his head.",
+      "keyWord": "head",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "turn",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "to": [
+          2.87,
+          1.75,
+          6.79
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 57,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -1.72,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": -0.86,
+          "z": 0.78,
+          "rot": 7,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.91,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at nightBus."
+    },
+    {
+      "id": "s1-15",
+      "voice": "Clap twice, or hold Eddie back?",
+      "keyWord": "Clap",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "CLAP or HOLD?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at nightBus."
+    },
+    {
+      "id": "s1-16",
+      "voice": "Dennis held my paper pass. 'This stop is for the dead.'",
+      "keyWord": "stop",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "twist": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "bell",
+          "volume": 0.15
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONLY FOR THE DEAD",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at nightBus.",
+      "voiceSpeed": 1.3
+    },
+    {
+      "id": "s1-17",
+      "voice": "He looked at Eddie. 'That is why it stops for him.'",
+      "keyWord": "stops",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "shock"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        },
+        {
+          "at": 0.1,
+          "name": "bell",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT STOPS FOR HIM",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at nightBus."
+    },
+    {
+      "id": "s1-18",
+      "voice": "Eddie dropped his black umbrella and hugged me.",
+      "keyWord": "Eddie",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -2,
+          1.56,
+          5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at nightBus."
+    },
+    {
+      "id": "s1-19",
+      "voice": "The bus left. His gold watch and silver whistle stayed.",
+      "keyWord": "coat",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "consequence": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THEY STAYED",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at nightBus.",
+      "voiceSpeed": 1.3
+    },
+    {
+      "id": "s1-20",
+      "voice": "Now night buses stop for all but me.",
+      "keyWord": "stop",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "closing",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "bell",
+          "volume": 0.13
+        },
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "shot": "wide shot at nightBus."
+    },
+    {
+      "id": "s1-21",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.5,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": -0.5,
+          "z": 0.78,
+          "rot": 5,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.5,
+          "z": 0.91,
+          "rot": -5,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.3,
+        "flashAt": 0.0,
+        "shake": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT STOPS FOR THE DEAD",
+          "x": 540,
+          "y": 1200,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, locked low cut, flash, boom/bell and a burst sticker; own word again on screen."
+    },
+    {
+      "id": "s1-22",
+      "voice": "Comment. Stop.",
+      "keyWord": "STOP",
+      "type": "story3d",
+      "set": "nightBus",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT STOP",
+        "word": "STOP",
+        "repeat": "ONE STOP"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -1.05,
+          "z": 0.78,
+          "rot": 12,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 1.05,
+          "z": 0.78,
+          "rot": -12,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "voiceSpeed": 1.17,
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, ONE NIGHT BUS STOPS FOR EVERYONE EXCEPT ME, UNLESS YOU CLAP TWICE.",
+      "captionNames": [
+        "Mona",
+        "Eddie",
+        "Dennis"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "NIGHT BUS"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.12,
+          "name": "bell",
+          "volume": 0.13
+        }
+      ],
+      "shot": "Ask card on frame one's angle: IN THIS FUCKING TOWN, loop pill (ONE STOP), PART 1, MADE-UP STORY and COMMENT STOP big on screen; spoken \"Comment STOP.\" in the last 2.1 s; rule card stays to the last frame."
+    }
+  ]
+}

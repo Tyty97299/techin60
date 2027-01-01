@@ -413,6 +413,8 @@ export const Story3DView: React.FC<{
   const bg = BG_STYLES[scene.set] ?? BG_STYLES.elevatorHall;
   const fx = scene.fx ?? {};
   void scene.cam3;
+  // Long rules (for example a spoken 11-word rule with the rest on the card) wrap to two lines.
+  const ruleTall = !!scene.ruleCard && scene.ruleCard.length > 64;
 
   // ---- camera (with optional hard cut to cam2) ----
   // ---- camera: multi-cut chain (cam -> cam2 -> cam3), each with its own move ----
@@ -644,12 +646,12 @@ export const Story3DView: React.FC<{
               fontFamily: theme.fonts.body,
               color: '#FFFDF7',
               fontWeight: 900,
-              fontSize: Math.min(28, Math.max(18, Math.floor((984 - 32) / (Math.max(1, (scene.ruleCard || '').length) * 0.68)))),
+              fontSize: ruleTall ? 25 : Math.min(28, Math.max(18, Math.floor((984 - 32) / (Math.max(1, (scene.ruleCard || '').length) * 0.68)))),
               letterSpacing: 0.6,
-              lineHeight: 1.0,
+              lineHeight: ruleTall ? 1.08 : 1.0,
               textTransform: 'uppercase',
               textAlign: 'center',
-              whiteSpace: 'nowrap',
+              whiteSpace: ruleTall ? 'normal' : 'nowrap',
               boxShadow: '0 5px 0 rgba(2,6,16,0.45)',
             }}
           >
@@ -727,7 +729,7 @@ export const Story3DView: React.FC<{
             position: 'absolute',
             left: 48,
             right: 48,
-            top: 206,
+            top: ruleTall ? 236 : 206,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
@@ -786,7 +788,7 @@ export const Story3DView: React.FC<{
             position: 'absolute',
             left: 48,
             right: 48,
-            top: 206,
+            top: ruleTall ? 236 : 206,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
