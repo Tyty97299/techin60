@@ -1,0 +1,2067 @@
+{
+  "slug": "story-night-stop",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 0.996,
+  "transcript": "In this town, One Night Bus stops for everyone except me. I am Mona, Eddie is six, Paper Pass, Dennis a Gold Watch, Silver Whistle, Black Umbrella, last year a man clapped twice. He got on, he never left. patients. Tonight, Eddie held my hand at the stop. The bus came. It slowed for everyone else. I waved. Dennis looked right through me. Eddie said, Mom got on here last year. here. I said, she clapped twice. She never came back. Eddie raised his hands. He wanted to clap. I grabbed his hands. Eddie, please do not clap. He pulled away. He clapped twice. The bus stopped. The bus door opened, Dennis waved at Eddie. I said, take me with you, he shook his head. Clap twice or hold Eddie back. Dennis held my paper pass. The stop is for the dead. He looked at Eddie. That is why it stops for him. Eddie dropped his black umbrella and hugged me. The bus left, his gold watch and silver whistle stayed. Now night buses stop for all but me. Comment, Stop",
+  "scenes": [
+    {
+      "id": "s1-01",
+      "script": "In this town, one night bus stops for everyone except me.",
+      "heard": "In this town, One Night Bus stops for everyone except me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.46
+        },
+        {
+          "text": "one",
+          "start": 0.76,
+          "end": 0.96
+        },
+        {
+          "text": "night",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "text": "bus",
+          "start": 1.12,
+          "end": 1.26
+        },
+        {
+          "text": "stops",
+          "start": 1.26,
+          "end": 1.5
+        },
+        {
+          "text": "for",
+          "start": 1.5,
+          "end": 1.7
+        },
+        {
+          "text": "everyone",
+          "start": 1.7,
+          "end": 2.06
+        },
+        {
+          "text": "except",
+          "start": 2.06,
+          "end": 2.24
+        },
+        {
+          "text": "me.",
+          "start": 2.24,
+          "end": 2.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "one",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "night",
+          "start": 0.91,
+          "end": 1.07
+        },
+        {
+          "text": "bus",
+          "start": 1.07,
+          "end": 1.21
+        },
+        {
+          "text": "stops",
+          "start": 1.21,
+          "end": 1.45
+        },
+        {
+          "text": "for",
+          "start": 1.45,
+          "end": 1.65
+        },
+        {
+          "text": "everyone",
+          "start": 1.65,
+          "end": 2.01
+        },
+        {
+          "text": "except",
+          "start": 2.01,
+          "end": 2.19
+        },
+        {
+          "text": "me.",
+          "start": 2.19,
+          "end": 2.45
+        }
+      ]
+    },
+    {
+      "id": "s1-02",
+      "script": "I am Mona. Eddie is six. Paper pass.",
+      "heard": "I am Mona, Eddie is six, Paper Pass, Dennis",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.3,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.44
+        },
+        {
+          "text": "Mona.",
+          "start": 3.44,
+          "end": 3.76
+        },
+        {
+          "text": "Eddie",
+          "start": 4.06,
+          "end": 4.06
+        },
+        {
+          "text": "is",
+          "start": 4.06,
+          "end": 4.22
+        },
+        {
+          "text": "six.",
+          "start": 4.22,
+          "end": 4.4
+        },
+        {
+          "text": "Paper",
+          "start": 4.92,
+          "end": 4.92
+        },
+        {
+          "text": "pass.",
+          "start": 4.92,
+          "end": 5.2
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.19
+        },
+        {
+          "text": "Mona.",
+          "start": 0.19,
+          "end": 0.51
+        },
+        {
+          "text": "Eddie",
+          "start": 0.81,
+          "end": 0.87
+        },
+        {
+          "text": "is",
+          "start": 0.81,
+          "end": 0.97
+        },
+        {
+          "text": "six.",
+          "start": 0.97,
+          "end": 1.15
+        },
+        {
+          "text": "Paper",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "pass.",
+          "start": 1.67,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-03",
+      "script": "Dennis: a gold watch. Silver whistle. Black umbrella.",
+      "heard": "a Gold Watch, Silver Whistle, Black Umbrella,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Dennis:",
+          "start": 5.74,
+          "end": 6.2
+        },
+        {
+          "text": "a",
+          "start": 6.2,
+          "end": 6.5
+        },
+        {
+          "text": "gold",
+          "start": 6.5,
+          "end": 6.62
+        },
+        {
+          "text": "watch.",
+          "start": 6.62,
+          "end": 6.88
+        },
+        {
+          "text": "Silver",
+          "start": 7.3,
+          "end": 7.46
+        },
+        {
+          "text": "whistle.",
+          "start": 7.46,
+          "end": 7.78
+        },
+        {
+          "text": "Black",
+          "start": 8.2,
+          "end": 8.22
+        },
+        {
+          "text": "umbrella.",
+          "start": 8.22,
+          "end": 8.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Dennis:",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "a",
+          "start": 0.15,
+          "end": 0.45
+        },
+        {
+          "text": "gold",
+          "start": 0.45,
+          "end": 0.57
+        },
+        {
+          "text": "watch.",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "Silver",
+          "start": 1.25,
+          "end": 1.41
+        },
+        {
+          "text": "whistle.",
+          "start": 1.41,
+          "end": 1.73
+        },
+        {
+          "text": "Black",
+          "start": 2.15,
+          "end": 2.21
+        },
+        {
+          "text": "umbrella.",
+          "start": 2.17,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s1-04",
+      "script": "Last year a man clapped twice. He got on. He never left.",
+      "heard": "last year a man clapped twice. He got on, he never left. patients.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 9.18,
+          "end": 9.18
+        },
+        {
+          "text": "year",
+          "start": 9.18,
+          "end": 9.36
+        },
+        {
+          "text": "a",
+          "start": 9.36,
+          "end": 9.44
+        },
+        {
+          "text": "man",
+          "start": 9.44,
+          "end": 9.58
+        },
+        {
+          "text": "clapped",
+          "start": 9.58,
+          "end": 9.86
+        },
+        {
+          "text": "twice.",
+          "start": 9.86,
+          "end": 10.06
+        },
+        {
+          "text": "He",
+          "start": 10.5,
+          "end": 10.5
+        },
+        {
+          "text": "got",
+          "start": 10.5,
+          "end": 10.62
+        },
+        {
+          "text": "on.",
+          "start": 10.62,
+          "end": 10.82
+        },
+        {
+          "text": "He",
+          "start": 11.14,
+          "end": 11.18
+        },
+        {
+          "text": "never",
+          "start": 11.18,
+          "end": 11.3
+        },
+        {
+          "text": "left.",
+          "start": 11.3,
+          "end": 11.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "text": "year",
+          "start": 0.13,
+          "end": 0.31
+        },
+        {
+          "text": "a",
+          "start": 0.31,
+          "end": 0.39
+        },
+        {
+          "text": "man",
+          "start": 0.39,
+          "end": 0.53
+        },
+        {
+          "text": "clapped",
+          "start": 0.53,
+          "end": 0.81
+        },
+        {
+          "text": "twice.",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "He",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "got",
+          "start": 1.45,
+          "end": 1.57
+        },
+        {
+          "text": "on.",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "He",
+          "start": 2.09,
+          "end": 2.15
+        },
+        {
+          "text": "never",
+          "start": 2.13,
+          "end": 2.25
+        },
+        {
+          "text": "left.",
+          "start": 2.25,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s1-05",
+      "script": "Tonight Eddie held my hand at the stop.",
+      "heard": "Tonight, Eddie held my hand at the stop.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 12.0,
+          "end": 12.32
+        },
+        {
+          "text": "Eddie",
+          "start": 12.34,
+          "end": 12.56
+        },
+        {
+          "text": "held",
+          "start": 12.56,
+          "end": 12.86
+        },
+        {
+          "text": "my",
+          "start": 12.86,
+          "end": 13.04
+        },
+        {
+          "text": "hand",
+          "start": 13.04,
+          "end": 13.3
+        },
+        {
+          "text": "at",
+          "start": 13.3,
+          "end": 13.42
+        },
+        {
+          "text": "the",
+          "start": 13.42,
+          "end": 13.5
+        },
+        {
+          "text": "stop.",
+          "start": 13.5,
+          "end": 13.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "Eddie",
+          "start": 0.29,
+          "end": 0.51
+        },
+        {
+          "text": "held",
+          "start": 0.51,
+          "end": 0.81
+        },
+        {
+          "text": "my",
+          "start": 0.81,
+          "end": 0.99
+        },
+        {
+          "text": "hand",
+          "start": 0.99,
+          "end": 1.25
+        },
+        {
+          "text": "at",
+          "start": 1.25,
+          "end": 1.37
+        },
+        {
+          "text": "the",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "text": "stop.",
+          "start": 1.45,
+          "end": 1.71
+        }
+      ]
+    },
+    {
+      "id": "s1-06",
+      "script": "The bus came. It slowed for everyone else.",
+      "heard": "The bus came. It slowed for everyone else.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 15.02,
+          "end": 15.12
+        },
+        {
+          "text": "bus",
+          "start": 15.12,
+          "end": 15.26
+        },
+        {
+          "text": "came.",
+          "start": 15.26,
+          "end": 15.54
+        },
+        {
+          "text": "It",
+          "start": 15.94,
+          "end": 16.0
+        },
+        {
+          "text": "slowed",
+          "start": 16.0,
+          "end": 16.22
+        },
+        {
+          "text": "for",
+          "start": 16.22,
+          "end": 16.54
+        },
+        {
+          "text": "everyone",
+          "start": 16.54,
+          "end": 16.74
+        },
+        {
+          "text": "else.",
+          "start": 16.74,
+          "end": 17.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "bus",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "came.",
+          "start": 0.21,
+          "end": 0.49
+        },
+        {
+          "text": "It",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "text": "slowed",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "for",
+          "start": 1.17,
+          "end": 1.49
+        },
+        {
+          "text": "everyone",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "else.",
+          "start": 1.69,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s1-07",
+      "script": "I waved. Dennis looked right through me.",
+      "heard": "I waved. Dennis looked right through me. Eddie",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 18.02,
+          "end": 18.16
+        },
+        {
+          "text": "waved.",
+          "start": 18.16,
+          "end": 18.38
+        },
+        {
+          "text": "Dennis",
+          "start": 18.84,
+          "end": 18.92
+        },
+        {
+          "text": "looked",
+          "start": 18.92,
+          "end": 19.18
+        },
+        {
+          "text": "right",
+          "start": 19.18,
+          "end": 19.48
+        },
+        {
+          "text": "through",
+          "start": 19.48,
+          "end": 19.76
+        },
+        {
+          "text": "me.",
+          "start": 19.76,
+          "end": 19.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "waved.",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "Dennis",
+          "start": 0.79,
+          "end": 0.87
+        },
+        {
+          "text": "looked",
+          "start": 0.87,
+          "end": 1.13
+        },
+        {
+          "text": "right",
+          "start": 1.13,
+          "end": 1.43
+        },
+        {
+          "text": "through",
+          "start": 1.43,
+          "end": 1.71
+        },
+        {
+          "text": "me.",
+          "start": 1.71,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s1-08",
+      "script": "Eddie said, 'Mom got on here last year.'",
+      "heard": "said, Mom got on here last year. here.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Eddie",
+          "start": 20.96,
+          "end": 21.16
+        },
+        {
+          "text": "said,",
+          "start": 21.16,
+          "end": 21.46
+        },
+        {
+          "text": "'Mom",
+          "start": 21.7,
+          "end": 21.94
+        },
+        {
+          "text": "got",
+          "start": 21.94,
+          "end": 22.22
+        },
+        {
+          "text": "on",
+          "start": 22.22,
+          "end": 22.42
+        },
+        {
+          "text": "here",
+          "start": 22.42,
+          "end": 22.6
+        },
+        {
+          "text": "last",
+          "start": 22.6,
+          "end": 22.8
+        },
+        {
+          "text": "year.'",
+          "start": 22.8,
+          "end": 23.16
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Eddie",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "'Mom",
+          "start": 0.65,
+          "end": 0.89
+        },
+        {
+          "text": "got",
+          "start": 0.89,
+          "end": 1.17
+        },
+        {
+          "text": "on",
+          "start": 1.17,
+          "end": 1.37
+        },
+        {
+          "text": "here",
+          "start": 1.37,
+          "end": 1.55
+        },
+        {
+          "text": "last",
+          "start": 1.55,
+          "end": 1.75
+        },
+        {
+          "text": "year.'",
+          "start": 1.75,
+          "end": 2.11
+        }
+      ]
+    },
+    {
+      "id": "s1-09",
+      "script": "I said, 'She clapped twice. She never came back.'",
+      "heard": "I said, she clapped twice. She never came back.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 24.0,
+          "end": 24.16
+        },
+        {
+          "text": "said,",
+          "start": 24.16,
+          "end": 24.4
+        },
+        {
+          "text": "'She",
+          "start": 24.7,
+          "end": 24.8
+        },
+        {
+          "text": "clapped",
+          "start": 24.8,
+          "end": 25.12
+        },
+        {
+          "text": "twice.",
+          "start": 25.12,
+          "end": 25.36
+        },
+        {
+          "text": "She",
+          "start": 25.9,
+          "end": 25.92
+        },
+        {
+          "text": "never",
+          "start": 25.92,
+          "end": 26.06
+        },
+        {
+          "text": "came",
+          "start": 26.06,
+          "end": 26.32
+        },
+        {
+          "text": "back.'",
+          "start": 26.32,
+          "end": 26.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "'She",
+          "start": 0.65,
+          "end": 0.75
+        },
+        {
+          "text": "clapped",
+          "start": 0.75,
+          "end": 1.07
+        },
+        {
+          "text": "twice.",
+          "start": 1.07,
+          "end": 1.31
+        },
+        {
+          "text": "She",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "never",
+          "start": 1.87,
+          "end": 2.01
+        },
+        {
+          "text": "came",
+          "start": 2.01,
+          "end": 2.27
+        },
+        {
+          "text": "back.'",
+          "start": 2.27,
+          "end": 2.59
+        }
+      ]
+    },
+    {
+      "id": "s1-10",
+      "script": "Eddie raised his hands. He wanted to clap.",
+      "heard": "Eddie raised his hands. He wanted to clap. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Eddie",
+          "start": 27.14,
+          "end": 27.14
+        },
+        {
+          "text": "raised",
+          "start": 27.14,
+          "end": 27.44
+        },
+        {
+          "text": "his",
+          "start": 27.44,
+          "end": 27.64
+        },
+        {
+          "text": "hands.",
+          "start": 27.64,
+          "end": 27.92
+        },
+        {
+          "text": "He",
+          "start": 28.3,
+          "end": 28.4
+        },
+        {
+          "text": "wanted",
+          "start": 28.4,
+          "end": 28.58
+        },
+        {
+          "text": "to",
+          "start": 28.58,
+          "end": 28.76
+        },
+        {
+          "text": "clap.",
+          "start": 28.76,
+          "end": 29.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Eddie",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "raised",
+          "start": 0.09,
+          "end": 0.39
+        },
+        {
+          "text": "his",
+          "start": 0.39,
+          "end": 0.59
+        },
+        {
+          "text": "hands.",
+          "start": 0.59,
+          "end": 0.87
+        },
+        {
+          "text": "He",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "wanted",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "to",
+          "start": 1.53,
+          "end": 1.71
+        },
+        {
+          "text": "clap.",
+          "start": 1.71,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s1-11",
+      "script": "I grabbed his hands. 'Eddie, please do not clap.'",
+      "heard": "grabbed his hands. Eddie, please do not clap. He",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 29.78,
+          "end": 30.14
+        },
+        {
+          "text": "grabbed",
+          "start": 30.14,
+          "end": 30.3
+        },
+        {
+          "text": "his",
+          "start": 30.3,
+          "end": 30.62
+        },
+        {
+          "text": "hands.",
+          "start": 30.62,
+          "end": 30.88
+        },
+        {
+          "text": "'Eddie,",
+          "start": 31.3,
+          "end": 31.38
+        },
+        {
+          "text": "please",
+          "start": 31.62,
+          "end": 31.82
+        },
+        {
+          "text": "do",
+          "start": 31.82,
+          "end": 31.98
+        },
+        {
+          "text": "not",
+          "start": 31.98,
+          "end": 32.1
+        },
+        {
+          "text": "clap.'",
+          "start": 32.1,
+          "end": 32.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "his",
+          "start": 0.25,
+          "end": 0.57
+        },
+        {
+          "text": "hands.",
+          "start": 0.57,
+          "end": 0.83
+        },
+        {
+          "text": "'Eddie,",
+          "start": 1.25,
+          "end": 1.33
+        },
+        {
+          "text": "please",
+          "start": 1.57,
+          "end": 1.77
+        },
+        {
+          "text": "do",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "not",
+          "start": 1.93,
+          "end": 2.05
+        },
+        {
+          "text": "clap.'",
+          "start": 2.05,
+          "end": 2.39
+        }
+      ]
+    },
+    {
+      "id": "s1-12",
+      "script": "He pulled away. He clapped twice. The bus stopped.",
+      "heard": "pulled away. He clapped twice. The bus stopped.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 32.96,
+          "end": 33.14
+        },
+        {
+          "text": "pulled",
+          "start": 33.14,
+          "end": 33.28
+        },
+        {
+          "text": "away.",
+          "start": 33.28,
+          "end": 33.56
+        },
+        {
+          "text": "He",
+          "start": 33.94,
+          "end": 33.98
+        },
+        {
+          "text": "clapped",
+          "start": 33.98,
+          "end": 34.26
+        },
+        {
+          "text": "twice.",
+          "start": 34.26,
+          "end": 34.48
+        },
+        {
+          "text": "The",
+          "start": 34.96,
+          "end": 35.0
+        },
+        {
+          "text": "bus",
+          "start": 35.0,
+          "end": 35.1
+        },
+        {
+          "text": "stopped.",
+          "start": 35.1,
+          "end": 35.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "pulled",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "away.",
+          "start": 0.23,
+          "end": 0.51
+        },
+        {
+          "text": "He",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "text": "clapped",
+          "start": 0.93,
+          "end": 1.21
+        },
+        {
+          "text": "twice.",
+          "start": 1.21,
+          "end": 1.43
+        },
+        {
+          "text": "The",
+          "start": 1.91,
+          "end": 1.97
+        },
+        {
+          "text": "bus",
+          "start": 1.95,
+          "end": 2.05
+        },
+        {
+          "text": "stopped.",
+          "start": 2.05,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s1-13",
+      "script": "The bus door opened. Dennis waved at Eddie.",
+      "heard": "The bus door opened, Dennis waved at Eddie.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 36.0,
+          "end": 36.14
+        },
+        {
+          "text": "bus",
+          "start": 36.14,
+          "end": 36.28
+        },
+        {
+          "text": "door",
+          "start": 36.28,
+          "end": 36.52
+        },
+        {
+          "text": "opened.",
+          "start": 36.52,
+          "end": 36.94
+        },
+        {
+          "text": "Dennis",
+          "start": 37.34,
+          "end": 37.42
+        },
+        {
+          "text": "waved",
+          "start": 37.42,
+          "end": 37.68
+        },
+        {
+          "text": "at",
+          "start": 37.68,
+          "end": 37.98
+        },
+        {
+          "text": "Eddie.",
+          "start": 37.98,
+          "end": 38.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "bus",
+          "start": 0.09,
+          "end": 0.23
+        },
+        {
+          "text": "door",
+          "start": 0.23,
+          "end": 0.47
+        },
+        {
+          "text": "opened.",
+          "start": 0.47,
+          "end": 0.89
+        },
+        {
+          "text": "Dennis",
+          "start": 1.29,
+          "end": 1.37
+        },
+        {
+          "text": "waved",
+          "start": 1.37,
+          "end": 1.63
+        },
+        {
+          "text": "at",
+          "start": 1.63,
+          "end": 1.93
+        },
+        {
+          "text": "Eddie.",
+          "start": 1.93,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s1-14",
+      "script": "I said, 'Take me with you.' He shook his head.",
+      "heard": "I said, take me with you, he shook his head.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 39.1,
+          "end": 39.14
+        },
+        {
+          "text": "said,",
+          "start": 39.14,
+          "end": 39.38
+        },
+        {
+          "text": "'Take",
+          "start": 39.7,
+          "end": 39.8
+        },
+        {
+          "text": "me",
+          "start": 39.8,
+          "end": 39.94
+        },
+        {
+          "text": "with",
+          "start": 39.94,
+          "end": 40.08
+        },
+        {
+          "text": "you.'",
+          "start": 40.08,
+          "end": 40.24
+        },
+        {
+          "text": "He",
+          "start": 40.5,
+          "end": 40.58
+        },
+        {
+          "text": "shook",
+          "start": 40.58,
+          "end": 40.72
+        },
+        {
+          "text": "his",
+          "start": 40.72,
+          "end": 40.94
+        },
+        {
+          "text": "head.",
+          "start": 40.94,
+          "end": 41.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "'Take",
+          "start": 0.65,
+          "end": 0.75
+        },
+        {
+          "text": "me",
+          "start": 0.75,
+          "end": 0.89
+        },
+        {
+          "text": "with",
+          "start": 0.89,
+          "end": 1.03
+        },
+        {
+          "text": "you.'",
+          "start": 1.03,
+          "end": 1.19
+        },
+        {
+          "text": "He",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "text": "shook",
+          "start": 1.53,
+          "end": 1.67
+        },
+        {
+          "text": "his",
+          "start": 1.67,
+          "end": 1.89
+        },
+        {
+          "text": "head.",
+          "start": 1.89,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s1-15",
+      "script": "Clap twice, or hold Eddie back?",
+      "heard": "Clap twice or hold Eddie back. Dennis",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Clap",
+          "start": 42.06,
+          "end": 42.28
+        },
+        {
+          "text": "twice,",
+          "start": 42.28,
+          "end": 42.44
+        },
+        {
+          "text": "or",
+          "start": 42.44,
+          "end": 42.86
+        },
+        {
+          "text": "hold",
+          "start": 42.86,
+          "end": 43.06
+        },
+        {
+          "text": "Eddie",
+          "start": 43.06,
+          "end": 43.2
+        },
+        {
+          "text": "back?",
+          "start": 43.2,
+          "end": 43.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Clap",
+          "start": 0.01,
+          "end": 0.23
+        },
+        {
+          "text": "twice,",
+          "start": 0.23,
+          "end": 0.39
+        },
+        {
+          "text": "or",
+          "start": 0.39,
+          "end": 0.81
+        },
+        {
+          "text": "hold",
+          "start": 0.81,
+          "end": 1.01
+        },
+        {
+          "text": "Eddie",
+          "start": 1.01,
+          "end": 1.15
+        },
+        {
+          "text": "back?",
+          "start": 1.15,
+          "end": 1.45
+        }
+      ]
+    },
+    {
+      "id": "s1-16",
+      "script": "Dennis held my paper pass. 'This stop is for the dead.'",
+      "heard": "held my paper pass. The stop is for the dead.",
+      "match": false,
+      "accuracy": 0.909,
+      "mismatches": [
+        {
+          "script": "'This",
+          "heard": "The"
+        }
+      ],
+      "words_global": [
+        {
+          "text": "Dennis",
+          "start": 44.78,
+          "end": 45.22
+        },
+        {
+          "text": "held",
+          "start": 45.22,
+          "end": 45.46
+        },
+        {
+          "text": "my",
+          "start": 45.46,
+          "end": 45.64
+        },
+        {
+          "text": "paper",
+          "start": 45.64,
+          "end": 45.86
+        },
+        {
+          "text": "pass.",
+          "start": 45.86,
+          "end": 46.14
+        },
+        {
+          "text": "'This",
+          "start": 46.5,
+          "end": 46.56
+        },
+        {
+          "text": "stop",
+          "start": 46.56,
+          "end": 46.76
+        },
+        {
+          "text": "is",
+          "start": 46.76,
+          "end": 47.02
+        },
+        {
+          "text": "for",
+          "start": 47.02,
+          "end": 47.18
+        },
+        {
+          "text": "the",
+          "start": 47.18,
+          "end": 47.3
+        },
+        {
+          "text": "dead.'",
+          "start": 47.3,
+          "end": 47.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Dennis",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "held",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "my",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "paper",
+          "start": 0.59,
+          "end": 0.81
+        },
+        {
+          "text": "pass.",
+          "start": 0.81,
+          "end": 1.09
+        },
+        {
+          "text": "'This",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "stop",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "is",
+          "start": 1.71,
+          "end": 1.97
+        },
+        {
+          "text": "for",
+          "start": 1.97,
+          "end": 2.13
+        },
+        {
+          "text": "the",
+          "start": 2.13,
+          "end": 2.25
+        },
+        {
+          "text": "dead.'",
+          "start": 2.25,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s1-17",
+      "script": "He looked at Eddie. 'That is why it stops for him.'",
+      "heard": "He looked at Eddie. That is why it stops for him.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 48.0,
+          "end": 48.16
+        },
+        {
+          "text": "looked",
+          "start": 48.16,
+          "end": 48.34
+        },
+        {
+          "text": "at",
+          "start": 48.34,
+          "end": 48.54
+        },
+        {
+          "text": "Eddie.",
+          "start": 48.54,
+          "end": 48.68
+        },
+        {
+          "text": "'That",
+          "start": 49.12,
+          "end": 49.22
+        },
+        {
+          "text": "is",
+          "start": 49.22,
+          "end": 49.32
+        },
+        {
+          "text": "why",
+          "start": 49.32,
+          "end": 49.56
+        },
+        {
+          "text": "it",
+          "start": 49.56,
+          "end": 49.76
+        },
+        {
+          "text": "stops",
+          "start": 49.76,
+          "end": 50.0
+        },
+        {
+          "text": "for",
+          "start": 50.0,
+          "end": 50.34
+        },
+        {
+          "text": "him.'",
+          "start": 50.34,
+          "end": 50.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "looked",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "at",
+          "start": 0.29,
+          "end": 0.49
+        },
+        {
+          "text": "Eddie.",
+          "start": 0.49,
+          "end": 0.63
+        },
+        {
+          "text": "'That",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "text": "is",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "text": "why",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "it",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "stops",
+          "start": 1.71,
+          "end": 1.95
+        },
+        {
+          "text": "for",
+          "start": 1.95,
+          "end": 2.29
+        },
+        {
+          "text": "him.'",
+          "start": 2.29,
+          "end": 2.49
+        }
+      ]
+    },
+    {
+      "id": "s1-18",
+      "script": "Eddie dropped his black umbrella and hugged me.",
+      "heard": "Eddie dropped his black umbrella and hugged me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Eddie",
+          "start": 51.08,
+          "end": 51.16
+        },
+        {
+          "text": "dropped",
+          "start": 51.16,
+          "end": 51.46
+        },
+        {
+          "text": "his",
+          "start": 51.46,
+          "end": 51.74
+        },
+        {
+          "text": "black",
+          "start": 51.74,
+          "end": 51.94
+        },
+        {
+          "text": "umbrella",
+          "start": 51.94,
+          "end": 52.28
+        },
+        {
+          "text": "and",
+          "start": 52.28,
+          "end": 52.68
+        },
+        {
+          "text": "hugged",
+          "start": 52.68,
+          "end": 52.88
+        },
+        {
+          "text": "me.",
+          "start": 52.88,
+          "end": 53.1
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Eddie",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "text": "dropped",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "his",
+          "start": 0.41,
+          "end": 0.69
+        },
+        {
+          "text": "black",
+          "start": 0.69,
+          "end": 0.89
+        },
+        {
+          "text": "umbrella",
+          "start": 0.89,
+          "end": 1.23
+        },
+        {
+          "text": "and",
+          "start": 1.23,
+          "end": 1.63
+        },
+        {
+          "text": "hugged",
+          "start": 1.63,
+          "end": 1.83
+        },
+        {
+          "text": "me.",
+          "start": 1.83,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s1-19",
+      "script": "The bus left. His gold watch and silver whistle stayed.",
+      "heard": "The bus left, his gold watch and silver whistle stayed.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 54.02,
+          "end": 54.12
+        },
+        {
+          "text": "bus",
+          "start": 54.12,
+          "end": 54.24
+        },
+        {
+          "text": "left.",
+          "start": 54.24,
+          "end": 54.5
+        },
+        {
+          "text": "His",
+          "start": 54.9,
+          "end": 54.94
+        },
+        {
+          "text": "gold",
+          "start": 54.94,
+          "end": 55.1
+        },
+        {
+          "text": "watch",
+          "start": 55.1,
+          "end": 55.34
+        },
+        {
+          "text": "and",
+          "start": 55.34,
+          "end": 55.64
+        },
+        {
+          "text": "silver",
+          "start": 55.64,
+          "end": 55.84
+        },
+        {
+          "text": "whistle",
+          "start": 55.84,
+          "end": 56.1
+        },
+        {
+          "text": "stayed.",
+          "start": 56.1,
+          "end": 56.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "bus",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "text": "left.",
+          "start": 0.19,
+          "end": 0.45
+        },
+        {
+          "text": "His",
+          "start": 0.85,
+          "end": 0.91
+        },
+        {
+          "text": "gold",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "watch",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "and",
+          "start": 1.29,
+          "end": 1.59
+        },
+        {
+          "text": "silver",
+          "start": 1.59,
+          "end": 1.79
+        },
+        {
+          "text": "whistle",
+          "start": 1.79,
+          "end": 2.05
+        },
+        {
+          "text": "stayed.",
+          "start": 2.05,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s1-20",
+      "script": "Now night buses stop for all but me.",
+      "heard": "Now night buses stop for all but me.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.2,
+          "end": 57.2
+        },
+        {
+          "text": "night",
+          "start": 57.2,
+          "end": 57.4
+        },
+        {
+          "text": "buses",
+          "start": 57.4,
+          "end": 57.74
+        },
+        {
+          "text": "stop",
+          "start": 57.74,
+          "end": 58.14
+        },
+        {
+          "text": "for",
+          "start": 58.14,
+          "end": 58.4
+        },
+        {
+          "text": "all",
+          "start": 58.4,
+          "end": 58.5
+        },
+        {
+          "text": "but",
+          "start": 58.5,
+          "end": 58.62
+        },
+        {
+          "text": "me.",
+          "start": 58.62,
+          "end": 58.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "text": "night",
+          "start": 0.15,
+          "end": 0.35
+        },
+        {
+          "text": "buses",
+          "start": 0.35,
+          "end": 0.69
+        },
+        {
+          "text": "stop",
+          "start": 0.69,
+          "end": 1.09
+        },
+        {
+          "text": "for",
+          "start": 1.09,
+          "end": 1.35
+        },
+        {
+          "text": "all",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "text": "but",
+          "start": 1.45,
+          "end": 1.57
+        },
+        {
+          "text": "me.",
+          "start": 1.57,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s1-21",
+      "script": "",
+      "heard": "Comment,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s1-22",
+      "script": "Comment. Stop.",
+      "heard": "Stop",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment.",
+          "start": 62.22,
+          "end": 63.14
+        },
+        {
+          "text": "Stop.",
+          "start": 63.6,
+          "end": 63.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Stop.",
+          "start": 0.65,
+          "end": 0.89
+        }
+      ]
+    }
+  ]
+}

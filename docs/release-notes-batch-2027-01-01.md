@@ -17,7 +17,7 @@ Two new Part 1 stories for 2027-01-01 under **In this fucking town** (daily cap:
 ## Plants and payoffs
 
 - `story-night-stop`: paper pass (4.90 s -> 45.62 s); gold watch (6.48 s -> 54.92 s); silver whistle (7.28 s -> 55.62 s); black umbrella (8.20 s -> 51.72 s)
-- `story-studio-pose`: red bow (5.04 s -> 24.16 s); yellow apron (6.40 s -> 54.40 s); round glasses (7.18 s -> 46.60 s); white gloves (7.80 s -> 55.54 s)
+- `story-studio-pose`: red bow (5.04 s -> 24.16 s); yellow apron (6.40 s -> 54.40 s); round glasses (7.18 s -> 46.46 s); white gloves (7.80 s -> 55.54 s)
 
 ## Voice and sound
 

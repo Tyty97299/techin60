@@ -1,0 +1,2037 @@
+{
+  "slug": "story-studio-pose",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the MP4 audio)",
+  "scenes_checked": 22,
+  "scenes_matched": 21,
+  "avg_word_accuracy": 0.995,
+  "transcript": "In this town, the longer you pose, the more it takes. I am Rita, Archie is seven, Red Bow, Harold wore a yellow apron, round glasses, white gloves. Last month, one man froze too long. The camera kept his face.RA Osahahia 11 14 21 Ghost Kenny Tonight, Harold asked me to sit for a portrait. I stood under the light. He started the timer. Harold said, do not blink. Keep the pose. The camera clicked. My fingers went numb. My red bow slipped off. My feet would not move. Harold said, two minutes, your smile is next. My knees went stiff. I tried to blink. Harold grabbed my chin. No blinking, Rita. Archie ran to me. He yelled, please blink. I tried to hold the pose. My eyes closed. Hold the pose or blink for Archie. I blinked. The pose broke. Herald's round glasses fell. He said, the longer I posed, the more it took. Archie grabbed my hand and pulled me away. Harold's yellow apron fell. His white gloves waved. Now the longer you pose, the more it takes. Comment, pose",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "script": "In this town, the longer you pose, the more it takes.",
+      "heard": "In this town, the longer you pose, the more it takes.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "this",
+          "start": 0.14,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.46
+        },
+        {
+          "text": "the",
+          "start": 0.72,
+          "end": 0.84
+        },
+        {
+          "text": "longer",
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "text": "you",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "pose,",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "text": "the",
+          "start": 1.74,
+          "end": 1.76
+        },
+        {
+          "text": "more",
+          "start": 1.76,
+          "end": 1.9
+        },
+        {
+          "text": "it",
+          "start": 1.9,
+          "end": 2.02
+        },
+        {
+          "text": "takes.",
+          "start": 2.02,
+          "end": 2.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "this",
+          "start": 0.09,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "longer",
+          "start": 0.79,
+          "end": 0.99
+        },
+        {
+          "text": "you",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "pose,",
+          "start": 1.19,
+          "end": 1.37
+        },
+        {
+          "text": "the",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "text": "more",
+          "start": 1.71,
+          "end": 1.85
+        },
+        {
+          "text": "it",
+          "start": 1.85,
+          "end": 1.97
+        },
+        {
+          "text": "takes.",
+          "start": 1.97,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s2-02",
+      "script": "I am Rita. Archie is seven. Red bow.",
+      "heard": "I am Rita, Archie is seven, Red Bow,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.32,
+          "end": 3.34
+        },
+        {
+          "text": "am",
+          "start": 3.34,
+          "end": 3.46
+        },
+        {
+          "text": "Rita.",
+          "start": 3.46,
+          "end": 3.62
+        },
+        {
+          "text": "Archie",
+          "start": 4.2,
+          "end": 4.2
+        },
+        {
+          "text": "is",
+          "start": 4.2,
+          "end": 4.38
+        },
+        {
+          "text": "seven.",
+          "start": 4.38,
+          "end": 4.6
+        },
+        {
+          "text": "Red",
+          "start": 5.02,
+          "end": 5.04
+        },
+        {
+          "text": "bow.",
+          "start": 5.04,
+          "end": 5.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "am",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "Rita.",
+          "start": 0.21,
+          "end": 0.37
+        },
+        {
+          "text": "Archie",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "text": "is",
+          "start": 0.95,
+          "end": 1.13
+        },
+        {
+          "text": "seven.",
+          "start": 1.13,
+          "end": 1.35
+        },
+        {
+          "text": "Red",
+          "start": 1.77,
+          "end": 1.83
+        },
+        {
+          "text": "bow.",
+          "start": 1.79,
+          "end": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s2-03",
+      "script": "Harold wore a yellow apron, round glasses, white gloves.",
+      "heard": "Harold wore a yellow apron, round glasses, white gloves. Last",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Harold",
+          "start": 6.1,
+          "end": 6.14
+        },
+        {
+          "text": "wore",
+          "start": 6.14,
+          "end": 6.32
+        },
+        {
+          "text": "a",
+          "start": 6.32,
+          "end": 6.42
+        },
+        {
+          "text": "yellow",
+          "start": 6.42,
+          "end": 6.6
+        },
+        {
+          "text": "apron,",
+          "start": 6.6,
+          "end": 6.88
+        },
+        {
+          "text": "round",
+          "start": 7.22,
+          "end": 7.28
+        },
+        {
+          "text": "glasses,",
+          "start": 7.28,
+          "end": 7.54
+        },
+        {
+          "text": "white",
+          "start": 7.8,
+          "end": 7.92
+        },
+        {
+          "text": "gloves.",
+          "start": 7.92,
+          "end": 8.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Harold",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "wore",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "a",
+          "start": 0.27,
+          "end": 0.37
+        },
+        {
+          "text": "yellow",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "text": "apron,",
+          "start": 0.55,
+          "end": 0.83
+        },
+        {
+          "text": "round",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "text": "glasses,",
+          "start": 1.23,
+          "end": 1.49
+        },
+        {
+          "text": "white",
+          "start": 1.75,
+          "end": 1.87
+        },
+        {
+          "text": "gloves.",
+          "start": 1.87,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s2-04",
+      "script": "Last month one man froze too long. The camera kept his face.",
+      "heard": "month, one man froze too long. The camera kept his face. 12 12 Lara 11 Bio Kenny",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 8.9,
+          "end": 9.16
+        },
+        {
+          "text": "month",
+          "start": 9.16,
+          "end": 9.3
+        },
+        {
+          "text": "one",
+          "start": 9.34,
+          "end": 9.5
+        },
+        {
+          "text": "man",
+          "start": 9.5,
+          "end": 9.66
+        },
+        {
+          "text": "froze",
+          "start": 9.66,
+          "end": 9.82
+        },
+        {
+          "text": "too",
+          "start": 9.82,
+          "end": 10.0
+        },
+        {
+          "text": "long.",
+          "start": 10.0,
+          "end": 10.16
+        },
+        {
+          "text": "The",
+          "start": 10.48,
+          "end": 10.48
+        },
+        {
+          "text": "camera",
+          "start": 10.48,
+          "end": 10.64
+        },
+        {
+          "text": "kept",
+          "start": 10.64,
+          "end": 10.8
+        },
+        {
+          "text": "his",
+          "start": 10.8,
+          "end": 10.96
+        },
+        {
+          "text": "face.",
+          "start": 10.96,
+          "end": 11.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "month",
+          "start": 0.11,
+          "end": 0.25
+        },
+        {
+          "text": "one",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "man",
+          "start": 0.45,
+          "end": 0.61
+        },
+        {
+          "text": "froze",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "too",
+          "start": 0.77,
+          "end": 0.95
+        },
+        {
+          "text": "long.",
+          "start": 0.95,
+          "end": 1.11
+        },
+        {
+          "text": "The",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "text": "camera",
+          "start": 1.43,
+          "end": 1.59
+        },
+        {
+          "text": "kept",
+          "start": 1.59,
+          "end": 1.75
+        },
+        {
+          "text": "his",
+          "start": 1.75,
+          "end": 1.91
+        },
+        {
+          "text": "face.",
+          "start": 1.91,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s2-05",
+      "script": "Tonight Harold asked me to sit for a portrait.",
+      "heard": "Tonight, Harold asked me to sit for a portrait.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 12.0,
+          "end": 12.3
+        },
+        {
+          "text": "Harold",
+          "start": 12.46,
+          "end": 12.56
+        },
+        {
+          "text": "asked",
+          "start": 12.56,
+          "end": 12.88
+        },
+        {
+          "text": "me",
+          "start": 12.88,
+          "end": 13.14
+        },
+        {
+          "text": "to",
+          "start": 13.14,
+          "end": 13.24
+        },
+        {
+          "text": "sit",
+          "start": 13.24,
+          "end": 13.4
+        },
+        {
+          "text": "for",
+          "start": 13.4,
+          "end": 13.58
+        },
+        {
+          "text": "a",
+          "start": 13.58,
+          "end": 13.66
+        },
+        {
+          "text": "portrait.",
+          "start": 13.66,
+          "end": 13.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "Harold",
+          "start": 0.41,
+          "end": 0.51
+        },
+        {
+          "text": "asked",
+          "start": 0.51,
+          "end": 0.83
+        },
+        {
+          "text": "me",
+          "start": 0.83,
+          "end": 1.09
+        },
+        {
+          "text": "to",
+          "start": 1.09,
+          "end": 1.19
+        },
+        {
+          "text": "sit",
+          "start": 1.19,
+          "end": 1.35
+        },
+        {
+          "text": "for",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "a",
+          "start": 1.53,
+          "end": 1.61
+        },
+        {
+          "text": "portrait.",
+          "start": 1.61,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-06",
+      "script": "I stood under the light. He started the timer.",
+      "heard": "I stood under the light. He started the timer. Harold",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 15.08,
+          "end": 15.14
+        },
+        {
+          "text": "stood",
+          "start": 15.14,
+          "end": 15.36
+        },
+        {
+          "text": "under",
+          "start": 15.36,
+          "end": 15.52
+        },
+        {
+          "text": "the",
+          "start": 15.52,
+          "end": 15.68
+        },
+        {
+          "text": "light.",
+          "start": 15.68,
+          "end": 15.88
+        },
+        {
+          "text": "He",
+          "start": 16.26,
+          "end": 16.32
+        },
+        {
+          "text": "started",
+          "start": 16.32,
+          "end": 16.56
+        },
+        {
+          "text": "the",
+          "start": 16.56,
+          "end": 16.76
+        },
+        {
+          "text": "timer.",
+          "start": 16.76,
+          "end": 16.98
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "stood",
+          "start": 0.09,
+          "end": 0.31
+        },
+        {
+          "text": "under",
+          "start": 0.31,
+          "end": 0.47
+        },
+        {
+          "text": "the",
+          "start": 0.47,
+          "end": 0.63
+        },
+        {
+          "text": "light.",
+          "start": 0.63,
+          "end": 0.83
+        },
+        {
+          "text": "He",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "started",
+          "start": 1.27,
+          "end": 1.51
+        },
+        {
+          "text": "the",
+          "start": 1.51,
+          "end": 1.71
+        },
+        {
+          "text": "timer.",
+          "start": 1.71,
+          "end": 1.93
+        }
+      ]
+    },
+    {
+      "id": "s2-07",
+      "script": "Harold said, 'Do not blink. Keep the pose.'",
+      "heard": "said, do not blink. Keep the pose.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Harold",
+          "start": 17.94,
+          "end": 18.22
+        },
+        {
+          "text": "said,",
+          "start": 18.22,
+          "end": 18.6
+        },
+        {
+          "text": "'Do",
+          "start": 18.88,
+          "end": 18.94
+        },
+        {
+          "text": "not",
+          "start": 18.94,
+          "end": 19.12
+        },
+        {
+          "text": "blink.",
+          "start": 19.12,
+          "end": 19.38
+        },
+        {
+          "text": "Keep",
+          "start": 19.84,
+          "end": 19.92
+        },
+        {
+          "text": "the",
+          "start": 19.92,
+          "end": 20.1
+        },
+        {
+          "text": "pose.'",
+          "start": 20.1,
+          "end": 20.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Harold",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "said,",
+          "start": 0.17,
+          "end": 0.55
+        },
+        {
+          "text": "'Do",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "text": "not",
+          "start": 0.89,
+          "end": 1.07
+        },
+        {
+          "text": "blink.",
+          "start": 1.07,
+          "end": 1.33
+        },
+        {
+          "text": "Keep",
+          "start": 1.79,
+          "end": 1.87
+        },
+        {
+          "text": "the",
+          "start": 1.87,
+          "end": 2.05
+        },
+        {
+          "text": "pose.'",
+          "start": 2.05,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s2-08",
+      "script": "The camera clicked. My fingers went numb.",
+      "heard": "The camera clicked. My fingers went numb.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 21.02,
+          "end": 21.12
+        },
+        {
+          "text": "camera",
+          "start": 21.12,
+          "end": 21.32
+        },
+        {
+          "text": "clicked.",
+          "start": 21.32,
+          "end": 21.72
+        },
+        {
+          "text": "My",
+          "start": 22.1,
+          "end": 22.14
+        },
+        {
+          "text": "fingers",
+          "start": 22.14,
+          "end": 22.46
+        },
+        {
+          "text": "went",
+          "start": 22.46,
+          "end": 22.72
+        },
+        {
+          "text": "numb.",
+          "start": 22.72,
+          "end": 22.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "camera",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "clicked.",
+          "start": 0.27,
+          "end": 0.67
+        },
+        {
+          "text": "My",
+          "start": 1.05,
+          "end": 1.11
+        },
+        {
+          "text": "fingers",
+          "start": 1.09,
+          "end": 1.41
+        },
+        {
+          "text": "went",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "numb.",
+          "start": 1.67,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-09",
+      "script": "My red bow slipped off. My feet would not move.",
+      "heard": "My red bow slipped off. My feet would not move.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 24.0,
+          "end": 24.16
+        },
+        {
+          "text": "red",
+          "start": 24.16,
+          "end": 24.34
+        },
+        {
+          "text": "bow",
+          "start": 24.34,
+          "end": 24.58
+        },
+        {
+          "text": "slipped",
+          "start": 24.58,
+          "end": 24.76
+        },
+        {
+          "text": "off.",
+          "start": 24.76,
+          "end": 25.1
+        },
+        {
+          "text": "My",
+          "start": 25.46,
+          "end": 25.48
+        },
+        {
+          "text": "feet",
+          "start": 25.48,
+          "end": 25.72
+        },
+        {
+          "text": "would",
+          "start": 25.72,
+          "end": 25.86
+        },
+        {
+          "text": "not",
+          "start": 25.86,
+          "end": 25.98
+        },
+        {
+          "text": "move.",
+          "start": 25.98,
+          "end": 26.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "red",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "bow",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "slipped",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "off.",
+          "start": 0.71,
+          "end": 1.05
+        },
+        {
+          "text": "My",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "feet",
+          "start": 1.43,
+          "end": 1.67
+        },
+        {
+          "text": "would",
+          "start": 1.67,
+          "end": 1.81
+        },
+        {
+          "text": "not",
+          "start": 1.81,
+          "end": 1.93
+        },
+        {
+          "text": "move.",
+          "start": 1.93,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s2-10",
+      "script": "Harold said, 'Two minutes. Your smile is next.'",
+      "heard": "Harold said, two minutes, your smile is next.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Harold",
+          "start": 27.06,
+          "end": 27.2
+        },
+        {
+          "text": "said,",
+          "start": 27.2,
+          "end": 27.52
+        },
+        {
+          "text": "'Two",
+          "start": 27.76,
+          "end": 27.84
+        },
+        {
+          "text": "minutes.",
+          "start": 27.84,
+          "end": 28.1
+        },
+        {
+          "text": "Your",
+          "start": 28.1,
+          "end": 28.52
+        },
+        {
+          "text": "smile",
+          "start": 28.52,
+          "end": 28.86
+        },
+        {
+          "text": "is",
+          "start": 28.86,
+          "end": 29.14
+        },
+        {
+          "text": "next.'",
+          "start": 29.14,
+          "end": 29.38
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Harold",
+          "start": 0.01,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.47
+        },
+        {
+          "text": "'Two",
+          "start": 0.71,
+          "end": 0.79
+        },
+        {
+          "text": "minutes.",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "Your",
+          "start": 1.05,
+          "end": 1.47
+        },
+        {
+          "text": "smile",
+          "start": 1.47,
+          "end": 1.81
+        },
+        {
+          "text": "is",
+          "start": 1.81,
+          "end": 2.09
+        },
+        {
+          "text": "next.'",
+          "start": 2.09,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s2-11",
+      "script": "My knees went stiff. I tried to blink.",
+      "heard": "My knees went stiff. I tried to blink. Harold",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 29.98,
+          "end": 30.16
+        },
+        {
+          "text": "knees",
+          "start": 30.16,
+          "end": 30.38
+        },
+        {
+          "text": "went",
+          "start": 30.38,
+          "end": 30.58
+        },
+        {
+          "text": "stiff.",
+          "start": 30.58,
+          "end": 30.88
+        },
+        {
+          "text": "I",
+          "start": 31.24,
+          "end": 31.3
+        },
+        {
+          "text": "tried",
+          "start": 31.3,
+          "end": 31.5
+        },
+        {
+          "text": "to",
+          "start": 31.5,
+          "end": 31.66
+        },
+        {
+          "text": "blink.",
+          "start": 31.66,
+          "end": 31.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "knees",
+          "start": 0.11,
+          "end": 0.33
+        },
+        {
+          "text": "went",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "stiff.",
+          "start": 0.53,
+          "end": 0.83
+        },
+        {
+          "text": "I",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "text": "tried",
+          "start": 1.25,
+          "end": 1.45
+        },
+        {
+          "text": "to",
+          "start": 1.45,
+          "end": 1.61
+        },
+        {
+          "text": "blink.",
+          "start": 1.61,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "id": "s2-12",
+      "script": "Harold grabbed my chin. 'No blinking, Rita.'",
+      "heard": "grabbed my chin. No blinking, Rita.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Harold",
+          "start": 32.8,
+          "end": 33.24
+        },
+        {
+          "text": "grabbed",
+          "start": 33.24,
+          "end": 33.52
+        },
+        {
+          "text": "my",
+          "start": 33.52,
+          "end": 33.86
+        },
+        {
+          "text": "chin.",
+          "start": 33.86,
+          "end": 34.12
+        },
+        {
+          "text": "'No",
+          "start": 34.44,
+          "end": 34.58
+        },
+        {
+          "text": "blinking,",
+          "start": 34.58,
+          "end": 34.96
+        },
+        {
+          "text": "Rita.'",
+          "start": 35.32,
+          "end": 35.42
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Harold",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "grabbed",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "my",
+          "start": 0.47,
+          "end": 0.81
+        },
+        {
+          "text": "chin.",
+          "start": 0.81,
+          "end": 1.07
+        },
+        {
+          "text": "'No",
+          "start": 1.39,
+          "end": 1.53
+        },
+        {
+          "text": "blinking,",
+          "start": 1.53,
+          "end": 1.91
+        },
+        {
+          "text": "Rita.'",
+          "start": 2.27,
+          "end": 2.37
+        }
+      ]
+    },
+    {
+      "id": "s2-13",
+      "script": "Archie ran to me. He yelled, 'Please blink!'",
+      "heard": "Archie ran to me. He yelled, please blink. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Archie",
+          "start": 36.0,
+          "end": 36.32
+        },
+        {
+          "text": "ran",
+          "start": 36.32,
+          "end": 36.5
+        },
+        {
+          "text": "to",
+          "start": 36.5,
+          "end": 36.72
+        },
+        {
+          "text": "me.",
+          "start": 36.72,
+          "end": 36.84
+        },
+        {
+          "text": "He",
+          "start": 37.2,
+          "end": 37.2
+        },
+        {
+          "text": "yelled,",
+          "start": 37.2,
+          "end": 37.44
+        },
+        {
+          "text": "'Please",
+          "start": 37.82,
+          "end": 38.0
+        },
+        {
+          "text": "blink!'",
+          "start": 38.0,
+          "end": 38.24
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Archie",
+          "start": 0.0,
+          "end": 0.27
+        },
+        {
+          "text": "ran",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "to",
+          "start": 0.45,
+          "end": 0.67
+        },
+        {
+          "text": "me.",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "text": "He",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "text": "yelled,",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "'Please",
+          "start": 1.77,
+          "end": 1.95
+        },
+        {
+          "text": "blink!'",
+          "start": 1.95,
+          "end": 2.19
+        }
+      ]
+    },
+    {
+      "id": "s2-14",
+      "script": "I tried to hold the pose. My eyes closed.",
+      "heard": "tried to hold the pose. My eyes closed.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 38.66,
+          "end": 39.14
+        },
+        {
+          "text": "tried",
+          "start": 39.14,
+          "end": 39.32
+        },
+        {
+          "text": "to",
+          "start": 39.32,
+          "end": 39.5
+        },
+        {
+          "text": "hold",
+          "start": 39.5,
+          "end": 39.7
+        },
+        {
+          "text": "the",
+          "start": 39.7,
+          "end": 39.82
+        },
+        {
+          "text": "pose.",
+          "start": 39.82,
+          "end": 40.08
+        },
+        {
+          "text": "My",
+          "start": 40.5,
+          "end": 40.56
+        },
+        {
+          "text": "eyes",
+          "start": 40.56,
+          "end": 40.8
+        },
+        {
+          "text": "closed.",
+          "start": 40.8,
+          "end": 41.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "tried",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "to",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "text": "hold",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.77
+        },
+        {
+          "text": "pose.",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "My",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "eyes",
+          "start": 1.51,
+          "end": 1.75
+        },
+        {
+          "text": "closed.",
+          "start": 1.75,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s2-15",
+      "script": "Hold the pose, or blink for Archie?",
+      "heard": "Hold the pose or blink for Archie. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Hold",
+          "start": 42.0,
+          "end": 42.16
+        },
+        {
+          "text": "the",
+          "start": 42.16,
+          "end": 42.32
+        },
+        {
+          "text": "pose,",
+          "start": 42.32,
+          "end": 42.6
+        },
+        {
+          "text": "or",
+          "start": 42.6,
+          "end": 42.94
+        },
+        {
+          "text": "blink",
+          "start": 42.94,
+          "end": 43.1
+        },
+        {
+          "text": "for",
+          "start": 43.1,
+          "end": 43.34
+        },
+        {
+          "text": "Archie?",
+          "start": 43.34,
+          "end": 43.54
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Hold",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "pose,",
+          "start": 0.27,
+          "end": 0.55
+        },
+        {
+          "text": "or",
+          "start": 0.55,
+          "end": 0.89
+        },
+        {
+          "text": "blink",
+          "start": 0.89,
+          "end": 1.05
+        },
+        {
+          "text": "for",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "Archie?",
+          "start": 1.29,
+          "end": 1.49
+        }
+      ]
+    },
+    {
+      "id": "s2-16",
+      "script": "I blinked. The pose broke. Harold's round glasses fell.",
+      "heard": "blinked. The pose broke. Herald's round glasses fell.",
+      "match": false,
+      "accuracy": 0.889,
+      "mismatches": [
+        {
+          "script": "Harold's",
+          "heard": "Herald's"
+        }
+      ],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 44.66,
+          "end": 45.14
+        },
+        {
+          "text": "blinked.",
+          "start": 45.14,
+          "end": 45.26
+        },
+        {
+          "text": "The",
+          "start": 45.72,
+          "end": 45.74
+        },
+        {
+          "text": "pose",
+          "start": 45.74,
+          "end": 45.84
+        },
+        {
+          "text": "broke.",
+          "start": 45.84,
+          "end": 46.1
+        },
+        {
+          "text": "Harold's",
+          "start": 46.44,
+          "end": 46.64
+        },
+        {
+          "text": "round",
+          "start": 46.64,
+          "end": 46.7
+        },
+        {
+          "text": "glasses",
+          "start": 46.7,
+          "end": 47.0
+        },
+        {
+          "text": "fell.",
+          "start": 47.0,
+          "end": 47.18
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "blinked.",
+          "start": 0.09,
+          "end": 0.21
+        },
+        {
+          "text": "The",
+          "start": 0.67,
+          "end": 0.73
+        },
+        {
+          "text": "pose",
+          "start": 0.69,
+          "end": 0.79
+        },
+        {
+          "text": "broke.",
+          "start": 0.79,
+          "end": 1.05
+        },
+        {
+          "text": "Harold's",
+          "start": 1.39,
+          "end": 1.59
+        },
+        {
+          "text": "round",
+          "start": 1.59,
+          "end": 1.65
+        },
+        {
+          "text": "glasses",
+          "start": 1.65,
+          "end": 1.95
+        },
+        {
+          "text": "fell.",
+          "start": 1.95,
+          "end": 2.13
+        }
+      ]
+    },
+    {
+      "id": "s2-17",
+      "script": "He said, 'The longer I posed, the more it took.'",
+      "heard": "He said, the longer I posed, the more it took.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 48.0,
+          "end": 48.16
+        },
+        {
+          "text": "said,",
+          "start": 48.16,
+          "end": 48.42
+        },
+        {
+          "text": "'The",
+          "start": 48.76,
+          "end": 48.76
+        },
+        {
+          "text": "longer",
+          "start": 48.76,
+          "end": 49.04
+        },
+        {
+          "text": "I",
+          "start": 49.04,
+          "end": 49.28
+        },
+        {
+          "text": "posed,",
+          "start": 49.28,
+          "end": 49.52
+        },
+        {
+          "text": "the",
+          "start": 49.9,
+          "end": 49.9
+        },
+        {
+          "text": "more",
+          "start": 49.9,
+          "end": 50.06
+        },
+        {
+          "text": "it",
+          "start": 50.06,
+          "end": 50.18
+        },
+        {
+          "text": "took.'",
+          "start": 50.18,
+          "end": 50.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "text": "said,",
+          "start": 0.11,
+          "end": 0.37
+        },
+        {
+          "text": "'The",
+          "start": 0.71,
+          "end": 0.77
+        },
+        {
+          "text": "longer",
+          "start": 0.71,
+          "end": 0.99
+        },
+        {
+          "text": "I",
+          "start": 0.99,
+          "end": 1.23
+        },
+        {
+          "text": "posed,",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "the",
+          "start": 1.85,
+          "end": 1.91
+        },
+        {
+          "text": "more",
+          "start": 1.85,
+          "end": 2.01
+        },
+        {
+          "text": "it",
+          "start": 2.01,
+          "end": 2.13
+        },
+        {
+          "text": "took.'",
+          "start": 2.13,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s2-18",
+      "script": "Archie grabbed my hand and pulled me away.",
+      "heard": "Archie grabbed my hand and pulled me away. Harold's",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Archie",
+          "start": 51.02,
+          "end": 51.28
+        },
+        {
+          "text": "grabbed",
+          "start": 51.28,
+          "end": 51.5
+        },
+        {
+          "text": "my",
+          "start": 51.5,
+          "end": 51.82
+        },
+        {
+          "text": "hand",
+          "start": 51.82,
+          "end": 52.12
+        },
+        {
+          "text": "and",
+          "start": 52.12,
+          "end": 52.4
+        },
+        {
+          "text": "pulled",
+          "start": 52.4,
+          "end": 52.6
+        },
+        {
+          "text": "me",
+          "start": 52.6,
+          "end": 52.76
+        },
+        {
+          "text": "away.",
+          "start": 52.76,
+          "end": 53.04
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Archie",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "grabbed",
+          "start": 0.23,
+          "end": 0.45
+        },
+        {
+          "text": "my",
+          "start": 0.45,
+          "end": 0.77
+        },
+        {
+          "text": "hand",
+          "start": 0.77,
+          "end": 1.07
+        },
+        {
+          "text": "and",
+          "start": 1.07,
+          "end": 1.35
+        },
+        {
+          "text": "pulled",
+          "start": 1.35,
+          "end": 1.55
+        },
+        {
+          "text": "me",
+          "start": 1.55,
+          "end": 1.71
+        },
+        {
+          "text": "away.",
+          "start": 1.71,
+          "end": 1.99
+        }
+      ]
+    },
+    {
+      "id": "s2-19",
+      "script": "Harold's yellow apron fell. His white gloves waved.",
+      "heard": "yellow apron fell. His white gloves waved.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Harold's",
+          "start": 53.96,
+          "end": 54.4
+        },
+        {
+          "text": "yellow",
+          "start": 54.4,
+          "end": 54.6
+        },
+        {
+          "text": "apron",
+          "start": 54.6,
+          "end": 55.0
+        },
+        {
+          "text": "fell.",
+          "start": 55.0,
+          "end": 55.22
+        },
+        {
+          "text": "His",
+          "start": 55.52,
+          "end": 55.56
+        },
+        {
+          "text": "white",
+          "start": 55.56,
+          "end": 55.78
+        },
+        {
+          "text": "gloves",
+          "start": 55.78,
+          "end": 56.0
+        },
+        {
+          "text": "waved.",
+          "start": 56.0,
+          "end": 56.32
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Harold's",
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "text": "yellow",
+          "start": 0.35,
+          "end": 0.55
+        },
+        {
+          "text": "apron",
+          "start": 0.55,
+          "end": 0.95
+        },
+        {
+          "text": "fell.",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "text": "His",
+          "start": 1.47,
+          "end": 1.53
+        },
+        {
+          "text": "white",
+          "start": 1.51,
+          "end": 1.73
+        },
+        {
+          "text": "gloves",
+          "start": 1.73,
+          "end": 1.95
+        },
+        {
+          "text": "waved.",
+          "start": 1.95,
+          "end": 2.27
+        }
+      ]
+    },
+    {
+      "id": "s2-20",
+      "script": "Now the longer you pose, the more it takes.",
+      "heard": "Now the longer you pose, the more it takes.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 57.1,
+          "end": 57.16
+        },
+        {
+          "text": "the",
+          "start": 57.16,
+          "end": 57.34
+        },
+        {
+          "text": "longer",
+          "start": 57.34,
+          "end": 57.62
+        },
+        {
+          "text": "you",
+          "start": 57.62,
+          "end": 57.8
+        },
+        {
+          "text": "pose,",
+          "start": 57.8,
+          "end": 58.0
+        },
+        {
+          "text": "the",
+          "start": 58.36,
+          "end": 58.42
+        },
+        {
+          "text": "more",
+          "start": 58.42,
+          "end": 58.56
+        },
+        {
+          "text": "it",
+          "start": 58.56,
+          "end": 58.68
+        },
+        {
+          "text": "takes.",
+          "start": 58.68,
+          "end": 58.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.29
+        },
+        {
+          "text": "longer",
+          "start": 0.29,
+          "end": 0.57
+        },
+        {
+          "text": "you",
+          "start": 0.57,
+          "end": 0.75
+        },
+        {
+          "text": "pose,",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "text": "the",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "text": "more",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "text": "it",
+          "start": 1.51,
+          "end": 1.63
+        },
+        {
+          "text": "takes.",
+          "start": 1.63,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-21",
+      "script": "",
+      "heard": "Comment,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s2-22",
+      "script": "Comment. Pose.",
+      "heard": "pose",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment.",
+          "start": 62.52,
+          "end": 63.24
+        },
+        {
+          "text": "Pose.",
+          "start": 63.6,
+          "end": 63.84
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "Pose.",
+          "start": 0.65,
+          "end": 0.89
+        }
+      ]
+    }
+  ]
+}

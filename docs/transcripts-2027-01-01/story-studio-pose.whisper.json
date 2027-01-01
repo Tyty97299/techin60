@@ -4,7 +4,7 @@
   "scenes_checked": 22,
   "scenes_matched": 22,
   "avg_word_accuracy": 1.0,
-  "transcript": "In this town, the longer you pose, the more it takes. I am Rita, Archie is seven, Red Bow, Harold wore a yellow apron, round glasses, white gloves. Last month, one man froze too long. The camera kept his face. know more. More if you like this video, Tonight, Harold asked me to sit for a portrait. I stood under the light. He started the timer. Harold said, do not blink. Keep the pose. The camera clicked. My fingers went numb. My red bow slipped off. My feet would not move. Harold said, two minutes, your smile is next. My knees went stiff. I tried to blink. Harold grabbed my chin. No blinking Rita. Archie ran to me. He yelled, please blink. I tried to hold the pose. My eyes closed. Hold the pose or blink for Archie. I blinked. The pose broke. Harold's round glasses fell. He said, the longer I posed, the more it took. Archie grabbed my hand and pulled me away. Harold's yellow apron fell. His white gloves waved. Now the longer you pose, the more it takes. Comment, pose",
+  "transcript": "In this town, the longer you pose, the more it takes. I am Rita, Archie is seven, Red Bow, Harold wore a yellow apron, round glasses, white gloves. Last month, one man froze too long. The camera kept his face. dies. 3 Tonight, Harold asked me to sit for a portrait. I stood under the light. He started the timer. Harold said, do not blink. Keep the pose. The camera clicked. My fingers went numb. My red bow slipped off. My feet would not move. Harold said, two minutes, your smile is next. My knees went stiff. I tried to blink. Harold grabbed my chin. No blinking Rita. Archie ran to me. He yelled, please blink. I tried to hold the pose. My eyes closed. Hold the pose or blink for Archie. I blinked. The pose broke. His round glasses fell. He said, the longer I posed, the more it took. Archie grabbed my hand and pulled me away. Harold's yellow apron fell. His white gloves waved. Now the longer you pose, the more it takes. Comment, pose",
   "scenes": [
     {
       "id": "s2-01",
@@ -325,7 +325,7 @@
     {
       "id": "s2-04",
       "script": "Last month one man froze too long. The camera kept his face.",
-      "heard": "month, one man froze too long. The camera kept his face. know more. More if you",
+      "heard": "month, one man froze too long. The camera kept his face. dies. 3",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -457,7 +457,7 @@
     {
       "id": "s2-05",
       "script": "Tonight Harold asked me to sit for a portrait.",
-      "heard": "like this video, Tonight, Harold asked me to sit for a portrait.",
+      "heard": "Tonight, Harold asked me to sit for a portrait.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
@@ -1312,17 +1312,17 @@
       "words_global": [
         {
           "text": "I",
-          "start": 38.64,
+          "start": 38.66,
           "end": 39.12
         },
         {
           "text": "tried",
           "start": 39.12,
-          "end": 39.3
+          "end": 39.32
         },
         {
           "text": "to",
-          "start": 39.3,
+          "start": 39.32,
           "end": 39.5
         },
         {
@@ -1365,11 +1365,11 @@
         {
           "text": "tried",
           "start": 0.07,
-          "end": 0.25
+          "end": 0.27
         },
         {
           "text": "to",
-          "start": 0.25,
+          "start": 0.27,
           "end": 0.45
         },
         {
@@ -1488,15 +1488,15 @@
     },
     {
       "id": "s2-16",
-      "script": "I blinked. The pose broke. Harold's round glasses fell.",
-      "heard": "blinked. The pose broke. Harold's round glasses fell.",
+      "script": "I blinked. The pose broke. His round glasses fell.",
+      "heard": "blinked. The pose broke. His round glasses fell.",
       "match": true,
       "accuracy": 1.0,
       "mismatches": [],
       "words_global": [
         {
           "text": "I",
-          "start": 44.64,
+          "start": 44.66,
           "end": 45.12
         },
         {
@@ -1506,7 +1506,7 @@
         },
         {
           "text": "The",
-          "start": 45.72,
+          "start": 45.7,
           "end": 45.72
         },
         {
@@ -1517,27 +1517,27 @@
         {
           "text": "broke.",
           "start": 45.82,
-          "end": 46.08
+          "end": 46.06
         },
         {
-          "text": "Harold's",
+          "text": "His",
           "start": 46.42,
-          "end": 46.6
+          "end": 46.46
         },
         {
           "text": "round",
-          "start": 46.6,
-          "end": 46.7
+          "start": 46.46,
+          "end": 46.56
         },
         {
           "text": "glasses",
-          "start": 46.7,
-          "end": 46.98
+          "start": 46.56,
+          "end": 46.84
         },
         {
           "text": "fell.",
-          "start": 46.98,
-          "end": 47.16
+          "start": 46.84,
+          "end": 47.06
         }
       ],
       "words_in_shot": [
@@ -1553,8 +1553,8 @@
         },
         {
           "text": "The",
-          "start": 0.67,
-          "end": 0.73
+          "start": 0.65,
+          "end": 0.71
         },
         {
           "text": "pose",
@@ -1564,27 +1564,27 @@
         {
           "text": "broke.",
           "start": 0.77,
-          "end": 1.03
+          "end": 1.01
         },
         {
-          "text": "Harold's",
+          "text": "His",
           "start": 1.37,
-          "end": 1.55
+          "end": 1.43
         },
         {
           "text": "round",
-          "start": 1.55,
-          "end": 1.65
+          "start": 1.41,
+          "end": 1.51
         },
         {
           "text": "glasses",
-          "start": 1.65,
-          "end": 1.93
+          "start": 1.51,
+          "end": 1.79
         },
         {
           "text": "fell.",
-          "start": 1.93,
-          "end": 2.11
+          "start": 1.79,
+          "end": 2.01
         }
       ]
     },
