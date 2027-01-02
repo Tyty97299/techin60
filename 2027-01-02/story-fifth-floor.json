@@ -1,0 +1,3777 @@
+{
+  "slug": "story-fifth-floor",
+  "title": "Fifth Floor",
+  "topic": "In this town, the library has four floors, unless you count the fifth.",
+  "niche": "in-this-town",
+  "release": "batch-2027-01-02",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2027-01-02",
+  "experiment": "Rule shape levels: the library has floors, and each floor above four costs one memory per step. Own word COUNT spoken at the rule (0.8 s), at the twist ('We count the reader too', 75.0 s) and in the closing line ('Now libraries have four floors, unless you count.'), with signature SFX ding; 3 plants (red scarf, green stamp, brass key) said once by 9 s and paid off by 72 s, two of them before 60 s; spoken rule cut to 11 words, the rest (the fifth) sits on the rule card only; shot 1 is a moving push-in on Lena pointing up at the clock; one new escalation beat (shots 14-24, 39-72 s) with second witness Evan and the smaller rule (each step takes one memory); twist at 75.0 s (74.3 % of 101 s); caption hook 30 chars, no question, with COUNT and town inside.",
+  "trickShot": "",
+  "styleCheck": "Style check 2027-01-02 (long-form, 101 s, 34 shots): shot 1 has motion (push-in on the hero caught mid-action, hero big and centred, rule card on them), title + first 7 spoken words on screen from frame 1 (rule card readable by 1.5 s), spoken rule line 11 words (rest on the card), no cut before 3.2 s, hard cut to the locked exception at 9.0 s, camera moves in the escalation block (shots 5-13) and the new escalation beat (shots 14-24, single moving camera, second witness + smaller rule), one small payoff before 60 s, twist at 75.0 s (74.3 % of runtime), 'Now ...' closing line on frame one's angle, silent sting, comment gate COMMENT COUNT on the ask card with FOLLOW FOR PART 2, loop frame on frame one's angle with blank faces, caption hook under 40 chars with no question mark and gate word + town inside, rule shape levels.",
+  "hookType": "rule-own-word",
+  "hookScore": 8.8,
+  "altHooks": [
+    "In this town, the library has four floors, unless you count.",
+    "Now libraries have four floors, unless you count.",
+    "Climb through, or turn back?"
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "COUNT",
+  "commentWord": "COUNT",
+  "ownWord": "COUNT",
+  "ruleShape": "levels",
+  "sigSfx": "ding",
+  "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+  "ruleVoice": "In this town, the library has four floors, unless you count.",
+  "closingLine": "Now libraries have four floors, unless you count.",
+  "titleWords": [
+    "Fifth",
+    "Floor"
+  ],
+  "captionHook": "Count five floors in this town",
+  "vote": "CLIMB or TURN",
+  "warm": false,
+  "storyNumber": 1,
+  "rule": "In this town, the library has four floors, unless you count the fifth.",
+  "keyNoun": "count",
+  "endRepeat": "ONE COUNT",
+  "names": [
+    "Lena",
+    "Milo",
+    "Edith",
+    "Evan"
+  ],
+  "accent": "#F4C95D",
+  "accent2": "#4FD8FF",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "Count five floors in this town #inthistown #storytime #clocklibrary #twistending #horrorstory",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#clocklibrary",
+    "#twistending",
+    "#horrorstory"
+  ],
+  "shotSummary": "34 shots in the clock library on King Street: Lena (hero) brings her little brother Milo (eight) to find their missing mom, where the library has four floors unless you count the fifth; the exception is shown at 9.0 s (a man counted five floors and never came down); Edith the librarian (green stamp, brass key) stamps books; the first escalation block tightens the climb (floors four has no windows, a book shows Lena's name); the NEW escalation beat at 39-72 s adds a second witness, Evan, an eight-year-old who climbed for his mom and lost one memory per step, and the smaller rule (each step up takes one memory); Lena forgets her address and Milo's birthday, the brass key turns cold, and a door opens on Mom reading at a table; Lena steps through and Mom says they count the reader too; Milo pulls her back and a book on the step says Run; rule shape: levels; closing line on frame one's angle; gate Comment COUNT.",
+  "plants": [
+    {
+      "name": "red scarf",
+      "timeIn": 5.0,
+      "saidIn": "shot 2",
+      "timePaidOff": 24.44,
+      "paidOffIn": "shot 9"
+    },
+    {
+      "name": "green stamp",
+      "timeIn": 7.46,
+      "saidIn": "shot 3",
+      "timePaidOff": 45.1,
+      "paidOffIn": "shot 16"
+    },
+    {
+      "name": "brass key",
+      "timeIn": 6.14,
+      "saidIn": "shot 3",
+      "timePaidOff": 63.1,
+      "paidOffIn": "shot 22"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1-01",
+      "voice": "In this town, the library has four floors, unless you count.",
+      "keyWord": "count",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "open",
+      "seconds": 3.2,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "fear",
+          "pose": "point"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.3,
+      "hook": {
+        "style": "rule",
+        "big": "FIFTH FLOOR",
+        "small": "IN THIS TOWN, THE LIBRARY HAS FOUR"
+      },
+      "wideSet": true,
+      "heroAction": "point",
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.14
+        },
+        {
+          "at": 2.25,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 190,
+          "y": 540,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "First frame with motion: push-in on the hero caught mid-action, big and centred, with the rule card over them, the 11-word rule line, 2-word title, first seven spoken words and PART 1; no cut."
+    },
+    {
+      "id": "s1-02",
+      "voice": "I am Lena. Milo is eight. Red scarf.",
+      "keyWord": "Milo",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "stake",
+      "seconds": 2.8,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MILO, 8",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-03",
+      "voice": "My brass key. Edith held a green stamp.",
+      "keyWord": "Edith",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s1-04",
+      "voice": "Last year one man counted five floors. He never came down.",
+      "keyWord": "counted",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "exception",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.22,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HE NEVER CAME DOWN",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at clockLibrary.",
+      "voiceSpeed": 1.391
+    },
+    {
+      "id": "s1-05",
+      "voice": "Tonight I brought Milo to find our mom.",
+      "keyWord": "Milo",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s1-06",
+      "voice": "She came here in spring. She read one book.",
+      "keyWord": "book",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s1-07",
+      "voice": "She called me. She said, 'The top floor is warm.'",
+      "keyWord": "warm",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE TOP FLOOR",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-08",
+      "voice": "Four floors. The sign says so. We climbed fast.",
+      "keyWord": "climbed",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary.",
+      "voiceSpeed": 1.276
+    },
+    {
+      "id": "s1-09",
+      "voice": "Milo's red scarf caught on the rail. I pulled it free.",
+      "keyWord": "scarf",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY RED SCARF",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceSpeed": 1.178
+    },
+    {
+      "id": "s1-10",
+      "voice": "On floor three, the lights went out. Milo held my hand.",
+      "keyWord": "lights",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at clockLibrary.",
+      "voiceSpeed": 1.305
+    },
+    {
+      "id": "s1-11",
+      "voice": "Floor four was warm. There were no windows.",
+      "keyWord": "windows",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s1-12",
+      "voice": "A book lay open on a desk. It had my name.",
+      "keyWord": "name",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-13",
+      "voice": "At the back of the room, a boy sat facing the wall.",
+      "keyWord": "boy",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s1-14",
+      "voice": "He turned around. He was eight, like Milo.",
+      "keyWord": "eight",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-15",
+      "voice": "He said, 'I came for my mom. My name is Evan.'",
+      "keyWord": "Evan",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary.",
+      "voiceSpeed": 1.416
+    },
+    {
+      "id": "s1-16",
+      "voice": "A green stamp glowed on the back of his hand.",
+      "keyWord": "stamp",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "A GREEN STAMP",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s1-17",
+      "voice": "Evan said, 'Each step up takes one memory.'",
+      "keyWord": "memory",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "kid",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE MEMORY PER STEP",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 44,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s1-18",
+      "voice": "I took one step. The clock struck once.",
+      "keyWord": "step",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s1-19",
+      "voice": "I forgot our address. I forgot our door.",
+      "keyWord": "address",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "I FORGOT OUR ADDRESS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 44,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-20",
+      "voice": "I took the next step. I forgot Milo's birthday.",
+      "keyWord": "birthday",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s1-21",
+      "voice": "Milo said, 'Lena! The kitchen clock!'",
+      "keyWord": "clock",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s1-22",
+      "voice": "The brass key in my pocket turned ice cold.",
+      "keyWord": "brass",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ICE COLD",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s1-23",
+      "voice": "The stairs stopped. A door stood where the wall was.",
+      "keyWord": "door",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "kid",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-24",
+      "voice": "I opened it. Mom sat at a table, reading a book.",
+      "keyWord": "Mom",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MOM",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s1-25",
+      "voice": "Climb through, or turn back?",
+      "keyWord": "Climb",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "CLIMB or TURN?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s1-26",
+      "voice": "I stepped through. Mom looked up and smiled.",
+      "keyWord": "smiled",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "ding",
+          "volume": 0.15
+        }
+      ],
+      "shot": "high shot at clockLibrary."
+    },
+    {
+      "id": "s1-27",
+      "voice": "She said, 'Lena, sit down. We count the reader too.'",
+      "keyWord": "count",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "hero",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "mum",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        },
+        {
+          "at": 0.1,
+          "name": "ding",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SIT DOWN, LENA",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary.",
+      "voiceSpeed": 1.243
+    },
+    {
+      "id": "s1-28",
+      "voice": "Milo grabbed my arm and pulled me back.",
+      "keyWord": "arm",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -2,
+          1.56,
+          5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "mum",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at clockLibrary."
+    },
+    {
+      "id": "s1-29",
+      "voice": "The door shut. The stairs went down and down.",
+      "keyWord": "shut",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "consequence": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at clockLibrary."
+    },
+    {
+      "id": "s1-30",
+      "voice": "A book on the step said, 'Run.'",
+      "keyWord": "book",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "aftermath",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "RUN",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at clockLibrary."
+    },
+    {
+      "id": "s1-31",
+      "voice": "We ran. Behind us, the clock counted five.",
+      "keyWord": "counted",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "aftermath",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "run"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "run"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at clockLibrary."
+    },
+    {
+      "id": "s1-32",
+      "voice": "Now libraries have four floors, unless you count.",
+      "keyWord": "count",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "closing",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.13
+        },
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "shot": "wide shot at clockLibrary."
+    },
+    {
+      "id": "s1-33",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.3,
+        "flashAt": 0.0,
+        "shake": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT COUNTS THE READER",
+          "x": 540,
+          "y": 1200,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, locked low cut, flash, boom/bell and a burst sticker; own word again on screen."
+    },
+    {
+      "id": "s1-34",
+      "voice": "Comment. Count.",
+      "keyWord": "COUNT",
+      "type": "story3d",
+      "set": "clockLibrary",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT COUNT",
+        "word": "COUNT",
+        "repeat": "ONE COUNT",
+        "follow": "FOLLOW FOR PART 2"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "voiceSpeed": 1.25,
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, THE LIBRARY HAS FOUR FLOORS, UNLESS YOU COUNT THE FIFTH.",
+      "captionNames": [
+        "Lena",
+        "Milo",
+        "Edith",
+        "Evan"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "CLOCK LIBRARY"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.12,
+          "name": "ding",
+          "volume": 0.13
+        }
+      ],
+      "shot": "Ask card on frame one's angle (loop frame): wide everyday set, blank faces, IN THIS FUCKING TOWN, loop pill (ONE COUNT), PART 1, MADE-UP STORY, COMMENT COUNT and FOLLOW FOR PART 2 big on screen; spoken \"Comment COUNT.\"; rule card stays to the last frame."
+    }
+  ]
+}

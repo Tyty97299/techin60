@@ -1,0 +1,3778 @@
+{
+  "slug": "story-one-song",
+  "title": "One Song",
+  "topic": "In this town, the jukebox sings once, unless you feed it a silver coin.",
+  "niche": "in-this-town",
+  "release": "batch-2027-01-02",
+  "channelName": "In this fucking town",
+  "template": "in-this-town-2027-01-02",
+  "experiment": "Rule shape one-use-only: the jukebox sings only once for a coin, unless you feed it. Own word FEED spoken at the rule (0.8 s), at the twist ('It had come to feed', 75.0 s) and in the closing line ('Now the jukebox sings once, unless you feed it.'), with signature SFX boing; 3 plants (red cap, blue cup, silver dollar) said once by 9 s and paid off by 72 s, two of them before 60 s; spoken rule cut to 11 words, the rest (a silver coin) sits on the rule card only; shot 1 is a moving push-in on Tessa pressing the jukebox button; one new escalation beat (shots 14-24, 39-72 s) with second witness Ruth and Martha's smaller rule; twist at 75.0 s (74.3 % of 101 s); caption hook 30 chars, no question, with FEED and town inside.",
+  "trickShot": "",
+  "styleCheck": "Style check 2027-01-02 (long-form, 101 s, 34 shots): shot 1 has motion (push-in on the hero caught mid-action, hero big and centred, rule card on them), title + first 7 spoken words on screen from frame 1 (rule card readable by 1.5 s), spoken rule line 11 words (rest on the card), no cut before 3.2 s, hard cut to the locked exception at 9.0 s, camera moves in the escalation block (shots 5-13) and the new escalation beat (shots 14-24, single moving camera, second witness + smaller rule), one small payoff before 60 s, twist at 75.0 s (74.3 % of runtime), 'Now ...' closing line on frame one's angle, silent sting, comment gate COMMENT FEED on the ask card with FOLLOW FOR PART 2, loop frame on frame one's angle with blank faces, caption hook under 40 chars with no question mark and gate word + town inside, rule shape one-use-only.",
+  "hookType": "rule-own-word",
+  "hookScore": 8.8,
+  "altHooks": [
+    "In this town, the jukebox sings once, unless you feed it.",
+    "Now the jukebox sings once, unless you feed it.",
+    "Feed it, or grab Sam and run?"
+  ],
+  "chosenHookIndex": 0,
+  "ctaWord": "FEED",
+  "commentWord": "FEED",
+  "ownWord": "FEED",
+  "ruleShape": "one-use-only",
+  "sigSfx": "boing",
+  "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+  "ruleVoice": "In this town, the jukebox sings once, unless you feed it.",
+  "closingLine": "Now the jukebox sings once, unless you feed it.",
+  "titleWords": [
+    "One",
+    "Song"
+  ],
+  "captionHook": "Never feed this town's jukebox",
+  "vote": "FEED or RUN",
+  "warm": false,
+  "storyNumber": 2,
+  "rule": "In this town, the jukebox sings once, unless you feed it a silver coin.",
+  "keyNoun": "feed",
+  "endRepeat": "ONE COIN",
+  "names": [
+    "Tessa",
+    "Sam",
+    "Martha",
+    "Ruth"
+  ],
+  "accent": "#FF86B0",
+  "accent2": "#FFE066",
+  "voiceEngine": "kokoro-onnx 0.6.1 (Kokoro v1.0, 24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "other": "af_nicole"
+  },
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "voiceStart": 0.05,
+  "voiceTail": 0.08,
+  "captionStyle": "viral",
+  "publishAt": null,
+  "captionLine": "Never feed this town's jukebox #inthistown #storytime #jukebox #twistending #horrorstory",
+  "hashtags": [
+    "#inthistown",
+    "#storytime",
+    "#jukebox",
+    "#twistending",
+    "#horrorstory"
+  ],
+  "shotSummary": "34 shots in the candle diner: Tessa (hero) and her little brother Sam (nine) come back to hear their missing mom's song, where the jukebox sings once unless you feed it; the exception is shown at 9.0 s (a man fed it, it sang, and he never got up); Martha the owner (blue cup, silver dollar) warns them; the first escalation block tightens the trap (one song left, the glass goes dark, Mom fed it a coin); the NEW escalation beat at 39-72 s adds a second witness, Ruth, who fed it once and has sat in the corner booth for ten years, and the smaller rule (once it sings, it starts to feed); Tessa pushes a coin in, Mom's voice plays, Sam's eyes go white, Tessa's silver dollar drops and the singing stops, then a new song starts in Tessa's own voice; Martha says it feeds on Tessa now; Tessa grabs Sam and runs; the jukebox had not come to sing, it had come to feed; Ruth stands up; a page on the counter lists every name it took, and Mom's name is crossed out with Tessa's next; rule shape: one-use-only; closing line on frame one's angle; gate Comment FEED.",
+  "plants": [
+    {
+      "name": "red cap",
+      "timeIn": 5.0,
+      "saidIn": "shot 2",
+      "timePaidOff": 24.36,
+      "paidOffIn": "shot 9"
+    },
+    {
+      "name": "blue cup",
+      "timeIn": 7.08,
+      "saidIn": "shot 3",
+      "timePaidOff": 45.12,
+      "paidOffIn": "shot 16"
+    },
+    {
+      "name": "silver dollar",
+      "timeIn": 6.12,
+      "saidIn": "shot 3",
+      "timePaidOff": 63.58,
+      "paidOffIn": "shot 22"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s2-01",
+      "voice": "In this town, the jukebox sings once, unless you feed it.",
+      "keyWord": "feed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "open",
+      "seconds": 3.2,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "fear",
+          "pose": "press"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "touch": true,
+      "voiceStart": 0.05,
+      "voiceSpeed": 1.3,
+      "hook": {
+        "style": "rule",
+        "big": "ONE SONG",
+        "small": "IN THIS TOWN, THE JUKEBOX SINGS ONCE,"
+      },
+      "wideSet": true,
+      "heroAction": "press",
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.3
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "whoosh",
+          "volume": 0.03
+        },
+        {
+          "at": 0.12,
+          "name": "boing",
+          "volume": 0.14
+        },
+        {
+          "at": 2.25,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "tag",
+          "text": "PART 1",
+          "x": 190,
+          "y": 540,
+          "rot": -3,
+          "size": 42,
+          "color": "#FFE14D",
+          "at": -0.2
+        }
+      ],
+      "shot": "First frame with motion: push-in on the hero caught mid-action, big and centred, with the rule card over them, the 11-word rule line, 2-word title, first seven spoken words and PART 1; no cut."
+    },
+    {
+      "id": "s2-02",
+      "voice": "I am Tessa. Sam is nine. Red cap.",
+      "keyWord": "Sam",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "stake",
+      "seconds": 2.8,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.4
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.56,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.56,
+          "z": 0.78,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad",
+          "from": [
+            2.96,
+            1.68
+          ],
+          "pose": "walk"
+        }
+      ],
+      "walk": true,
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "SAM, 9",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-03",
+      "voice": "My silver dollar. A blue cup sat on the counter.",
+      "keyWord": "cup",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "people",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "elder",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "voiceSpeed": 1.26,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s2-04",
+      "voice": "Last month a man fed it. It sang. He never got up.",
+      "keyWord": "fed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "exception",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "lookTo": [
+          0.15,
+          1.45,
+          0.9
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.22,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HE NEVER GOT UP",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at candleDiner.",
+      "voiceSpeed": 1.284
+    },
+    {
+      "id": "s2-05",
+      "voice": "Tonight Sam and I came to hear our mother's song.",
+      "keyWord": "song",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -3.7,
+          2.05,
+          6.51
+        ],
+        "to": [
+          2.15,
+          1.8,
+          7.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 60
+      },
+      "cam2": {
+        "move": "push",
+        "from": [
+          -1.1,
+          1.6,
+          6.8
+        ],
+        "to": [
+          -0.4,
+          1.5,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s2-06",
+      "voice": "Martha said, 'Your mom played it every Friday night.'",
+      "keyWord": "Friday",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          0.42,
+          0.86,
+          5.14
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner.",
+      "voiceSpeed": 1.225
+    },
+    {
+      "id": "s2-07",
+      "voice": "The jukebox sat by the window. It had one song left.",
+      "keyWord": "jukebox",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "ONE SONG LEFT",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner.",
+      "voiceSpeed": 1.233
+    },
+    {
+      "id": "s2-08",
+      "voice": "I held my coin tight. I did not feed it.",
+      "keyWord": "coin",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          2.1,
+          1.6,
+          4.57
+        ],
+        "to": [
+          0.53,
+          1.76,
+          4.93
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s2-09",
+      "voice": "Sam's red cap fell off. He did not pick it up.",
+      "keyWord": "cap",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MY RED CAP",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-10",
+      "voice": "He climbed on a stool. He pressed the big button.",
+      "keyWord": "button",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s2-11",
+      "voice": "Nothing played. The glass went dark.",
+      "keyWord": "dark",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.35,
+          1.2,
+          4.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s2-12",
+      "voice": "Martha grabbed my arm. 'Your mom fed it a coin.'",
+      "keyWord": "arm",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          -0.72,
+          1.72,
+          5.18
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "MOM FED IT",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner.",
+      "voiceSpeed": 1.227
+    },
+    {
+      "id": "s2-13",
+      "voice": "The corner booth lamp turned on by itself.",
+      "keyWord": "lamp",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat1",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "snap",
+      "cam": {
+        "move": "snap",
+        "from": [
+          0.9,
+          1.62,
+          5.2
+        ],
+        "to": [
+          0.3,
+          1.48,
+          4.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 50,
+        "fovFrom": 56,
+        "fovTo": 44
+      },
+      "cam2": {
+        "move": "pull",
+        "from": [
+          0.25,
+          1.48,
+          4.7
+        ],
+        "to": [
+          0.8,
+          1.66,
+          5.5
+        ],
+        "lookFrom": [
+          0.15,
+          1.4,
+          1
+        ],
+        "lookTo": [
+          0.15,
+          1.4,
+          1
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s2-14",
+      "voice": "The jukebox clicked. A woman sat in the corner booth.",
+      "keyWord": "woman",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-15",
+      "voice": "She said, 'My name is Ruth. I fed it once.'",
+      "keyWord": "Ruth",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "other",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner.",
+      "voiceSpeed": 1.386
+    },
+    {
+      "id": "s2-16",
+      "voice": "The blue cup was full of silver coins.",
+      "keyWord": "cup",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          -0.51,
+          1,
+          5.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FULL OF COINS",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s2-17",
+      "voice": "Ruth said, 'One song kept me here ten years.'",
+      "keyWord": "years",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "other",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "high shot at candleDiner.",
+      "voiceSpeed": 1.206
+    },
+    {
+      "id": "s2-18",
+      "voice": "Sam said, 'Play the song again.'",
+      "keyWord": "play",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          2.15,
+          8.4
+        ],
+        "to": [
+          -0.35,
+          1.6,
+          7
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 58
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s2-19",
+      "voice": "I pushed a coin in. The jukebox sang.",
+      "keyWord": "pushed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0,
+          1.58,
+          4.95
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-20",
+      "voice": "It was Mom's voice. She sang our kitchen song.",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -0.74,
+          1.62,
+          5.15
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s2-21",
+      "voice": "Sam stepped closer. His eyes went white.",
+      "keyWord": "white",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.35,
+          1.02,
+          4.5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "HIS EYES WENT WHITE",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 44,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s2-22",
+      "voice": "I dropped my silver dollar. The singing stopped.",
+      "keyWord": "dollar",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "THE SINGING STOPPED",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 44,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s2-23",
+      "voice": "Then a new song started. It was my own voice.",
+      "keyWord": "voice",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "june",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-24",
+      "voice": "Martha said, 'It feeds on you, Tessa.'",
+      "keyWord": "Tessa",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "beat2",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          1.08,
+          1.56,
+          4.72
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT FEEDS ON YOU",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "insert shot at candleDiner."
+    },
+    {
+      "id": "s2-25",
+      "voice": "Feed it, or grab Sam and run?",
+      "keyWord": "Feed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "vote",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "to": [
+          -2.13,
+          1.78,
+          4.32
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          2.2,
+          1.64,
+          5
+        ],
+        "to": [
+          2.2,
+          1.64,
+          5
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "vote": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "FEED or RUN?",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s2-26",
+      "voice": "I grabbed Sam. The song got louder.",
+      "keyWord": "Sam",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "high",
+      "move": "pull",
+      "cam": {
+        "move": "pull",
+        "from": [
+          0.35,
+          2.95,
+          5.1
+        ],
+        "to": [
+          0.7,
+          3.45,
+          5.9
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54
+      },
+      "cam2": {
+        "move": "orbit",
+        "from": [
+          1.77,
+          3.05,
+          5.74
+        ],
+        "to": [
+          -0.95,
+          3.35,
+          5.54
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 54,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "twist": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "fear",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.08,
+          "name": "boing",
+          "volume": 0.15
+        }
+      ],
+      "shot": "high shot at candleDiner."
+    },
+    {
+      "id": "s2-27",
+      "voice": "The jukebox stopped singing. It had come to feed.",
+      "keyWord": "feed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "twist",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "orbit",
+      "cam": {
+        "move": "orbit",
+        "from": [
+          -1.51,
+          1.68,
+          5.16
+        ],
+        "to": [
+          1.33,
+          1.56,
+          5.47
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48
+      },
+      "cam2": {
+        "move": "snap",
+        "from": [
+          -1.75,
+          1.72,
+          5.4
+        ],
+        "to": [
+          -1.35,
+          1.62,
+          4.75
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 48,
+        "fovFrom": 56,
+        "fovTo": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "twist": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.15,
+          "name": "boom",
+          "volume": 0.16
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        },
+        {
+          "at": 0.1,
+          "name": "boing",
+          "volume": 0.18
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT CAME TO FEED",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner."
+    },
+    {
+      "id": "s2-28",
+      "voice": "I pulled the plug. The music died. Sam blinked.",
+      "keyWord": "plug",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "resolve",
+      "seconds": 3.0,
+      "framing": "insert",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "to": [
+          -1.76,
+          1.72,
+          4.76
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -2,
+          1.56,
+          5
+        ],
+        "to": [
+          -2,
+          1.56,
+          5
+        ],
+        "lookFrom": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "lookTo": [
+          0.1,
+          1.42,
+          1.05
+        ],
+        "fov": 46,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "resolve": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "happy",
+          "pose": "touch"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad",
+          "pose": "touch"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "touch": true,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "insert shot at candleDiner.",
+      "voiceSpeed": 1.194
+    },
+    {
+      "id": "s2-29",
+      "voice": "Ruth stood up. She had been sitting for ten years.",
+      "keyWord": "years",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "consequence",
+      "seconds": 3.0,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "to": [
+          1.91,
+          0.82,
+          5.23
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "to": [
+          -1.9,
+          1,
+          5.6
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "consequence": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "june",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "blank"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "low shot at candleDiner."
+    },
+    {
+      "id": "s2-30",
+      "voice": "A page lay open on the counter. It listed every name.",
+      "keyWord": "page",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "aftermath",
+      "seconds": 3.0,
+      "framing": "two",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "to": [
+          0.5,
+          1.68,
+          5.8
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 46
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "to": [
+          1.81,
+          1.6,
+          5.2
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "fear"
+        },
+        {
+          "look": "elder",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sly"
+        },
+        {
+          "look": "child",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sad"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "EVERY NAME",
+          "x": 560,
+          "y": 330,
+          "rot": -4,
+          "size": 50,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "two shot at candleDiner.",
+      "voiceSpeed": 1.276
+    },
+    {
+      "id": "s2-31",
+      "voice": "Mom's name was crossed out. Mine was next.",
+      "keyWord": "crossed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "aftermath",
+      "seconds": 3.0,
+      "framing": "ots",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          -1.9,
+          1.75,
+          5.3
+        ],
+        "to": [
+          -1.3,
+          1.62,
+          4.6
+        ],
+        "lookFrom": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "lookTo": [
+          0.1,
+          1.5,
+          1.1
+        ],
+        "fov": 47
+      },
+      "speaker": "narrator",
+      "cliffhanger": true,
+      "cast": [
+        {
+          "look": "hero",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "shock"
+        },
+        {
+          "look": "child",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "sad"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.25,
+          "name": "pop",
+          "volume": 0.16
+        }
+      ],
+      "shot": "ots shot at candleDiner."
+    },
+    {
+      "id": "s2-32",
+      "voice": "Now the jukebox sings once, unless you feed it.",
+      "keyWord": "feed",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "closing",
+      "seconds": 3.0,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "speaker": "narrator",
+      "callback": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.98,
+          "rot": 0,
+          "scale": 0.98,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.25,
+        "burst": 0.0,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.38,
+        "particles": "dust",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "boing",
+          "volume": 0.13
+        },
+        {
+          "at": 0.3,
+          "name": "pop",
+          "volume": 0.12
+        }
+      ],
+      "shot": "wide shot at candleDiner."
+    },
+    {
+      "id": "s2-33",
+      "voice": "",
+      "keyWord": "",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "sting",
+      "seconds": 2.9,
+      "framing": "low",
+      "move": "still",
+      "cam": {
+        "move": "still",
+        "from": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "to": [
+          0.9,
+          0.86,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 49
+      },
+      "cam2": {
+        "move": "still",
+        "from": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "to": [
+          -1.58,
+          1.05,
+          5.1
+        ],
+        "lookFrom": [
+          0,
+          1.55,
+          0.4
+        ],
+        "lookTo": [
+          0,
+          1.55,
+          0.4
+        ],
+        "fov": 50,
+        "at": 1.5
+      },
+      "speaker": "narrator",
+      "sting": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25,
+        "flashAt": 0.0,
+        "shake": 0.28
+      },
+      "sfx": [
+        {
+          "at": 0.0,
+          "name": "boom",
+          "volume": 0.24
+        },
+        {
+          "at": 0.06,
+          "name": "bell",
+          "volume": 0.2
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "burst",
+          "text": "IT WAS NEVER SINGING",
+          "x": 540,
+          "y": 1200,
+          "rot": -4,
+          "size": 54,
+          "bg": "#FFE14D"
+        }
+      ],
+      "shot": "Extra sting: silent, locked low cut, flash, boom/bell and a burst sticker; own word again on screen."
+    },
+    {
+      "id": "s2-34",
+      "voice": "Comment. Feed.",
+      "keyWord": "FEED",
+      "type": "story3d",
+      "set": "candleDiner",
+      "beat": "ask",
+      "seconds": 2.1,
+      "framing": "wide",
+      "move": "push",
+      "cam": {
+        "move": "push",
+        "from": [
+          0.0,
+          1.62,
+          6.35
+        ],
+        "to": [
+          0.0,
+          1.52,
+          5.45
+        ],
+        "lookFrom": [
+          0,
+          1.42,
+          0.55
+        ],
+        "lookTo": [
+          0,
+          1.42,
+          0.55
+        ],
+        "fov": 50
+      },
+      "end": {
+        "label": "IN THIS FUCKING TOWN",
+        "note": "PART 1 • MADE-UP STORY",
+        "prompt": "COMMENT FEED",
+        "word": "FEED",
+        "repeat": "ONE COIN",
+        "follow": "FOLLOW FOR PART 2"
+      },
+      "speaker": "narrator",
+      "ask": true,
+      "cast": [
+        {
+          "look": "child",
+          "x": -0.8,
+          "z": 0.91,
+          "rot": 14,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "hero",
+          "x": 0,
+          "z": 0.78,
+          "rot": 0,
+          "scale": 0.85,
+          "face": "blank"
+        },
+        {
+          "look": "elder",
+          "x": 0.8,
+          "z": 0.91,
+          "rot": -14,
+          "scale": 0.85,
+          "face": "sly"
+        }
+      ],
+      "voiceSpeed": 1.25,
+      "wideSet": true,
+      "ruleCard": "IN THIS TOWN, THE JUKEBOX SINGS ONCE, UNLESS YOU FEED IT A SILVER COIN.",
+      "captionNames": [
+        "Tessa",
+        "Sam",
+        "Martha",
+        "Ruth"
+      ],
+      "props": {
+        "hum": 0.85,
+        "burst": 0.45,
+        "signText": "CANDLE DINER"
+      },
+      "fx": {
+        "fog": 0.44,
+        "particles": "embers",
+        "dark": 0.25
+      },
+      "sfx": [
+        {
+          "at": 0.02,
+          "name": "pop",
+          "volume": 0.18
+        },
+        {
+          "at": 0.12,
+          "name": "boing",
+          "volume": 0.13
+        }
+      ],
+      "shot": "Ask card on frame one's angle (loop frame): wide everyday set, blank faces, IN THIS FUCKING TOWN, loop pill (ONE COIN), PART 1, MADE-UP STORY, COMMENT FEED and FOLLOW FOR PART 2 big on screen; spoken \"Comment FEED.\"; rule card stays to the last frame."
+    }
+  ]
+}
