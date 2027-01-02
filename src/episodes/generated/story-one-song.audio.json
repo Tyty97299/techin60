@@ -1,0 +1,2013 @@
+{
+  "slug": "story-one-song",
+  "voice": "kokoro-multivoice",
+  "rate": "kokoro",
+  "voiceStyle": "kokoro-storytime",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro v1.0 (24 kHz)",
+  "voices": {
+    "narrator": "af_heart",
+    "hero": "af_bella",
+    "child": "af_sky",
+    "oldman": "am_onyx",
+    "other": "af_nicole"
+  },
+  "scenes": {
+    "s2-01": {
+      "audio": "audio/story-one-song/s2-01.mp3",
+      "voice": "In this town, the jukebox sings once, unless you feed it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.57,
+          "end": 0.67
+        },
+        {
+          "text": "jukebox",
+          "start": 0.67,
+          "end": 1.01
+        },
+        {
+          "text": "sings",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "once,",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "unless",
+          "start": 1.87,
+          "end": 2.03
+        },
+        {
+          "text": "you",
+          "start": 2.03,
+          "end": 2.23
+        },
+        {
+          "text": "feed",
+          "start": 2.23,
+          "end": 2.41
+        },
+        {
+          "text": "it.",
+          "start": 2.41,
+          "end": 2.51
+        }
+      ],
+      "heard": "In this town, the jukebox sings once, unless you feed it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-02": {
+      "audio": "audio/story-one-song/s2-02.mp3",
+      "voice": "I am Tessa. Sam is nine. Red cap.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "Tessa.",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "Sam",
+          "start": 0.87,
+          "end": 0.95
+        },
+        {
+          "text": "is",
+          "start": 0.95,
+          "end": 1.07
+        },
+        {
+          "text": "nine.",
+          "start": 1.07,
+          "end": 1.27
+        },
+        {
+          "text": "Red",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "cap.",
+          "start": 1.75,
+          "end": 2.03
+        }
+      ],
+      "heard": "I am Tessa, Sam is nine, red cap, my",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-03": {
+      "audio": "audio/story-one-song/s2-03.mp3",
+      "voice": "My silver dollar. A blue cup sat on the counter.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.4,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "silver",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "dollar.",
+          "start": 0.29,
+          "end": 0.69
+        },
+        {
+          "text": "A",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "blue",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "cup",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "sat",
+          "start": 1.39,
+          "end": 1.59
+        },
+        {
+          "text": "on",
+          "start": 1.59,
+          "end": 1.73
+        },
+        {
+          "text": "the",
+          "start": 1.73,
+          "end": 1.79
+        },
+        {
+          "text": "counter.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ],
+      "heard": "silver dollar, a blue cup sat on the counter.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-04": {
+      "audio": "audio/story-one-song/s2-04.mp3",
+      "voice": "Last month a man fed it. It sang. He never got up.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.832,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "month",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "a",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "man",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "fed",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "it.",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "It",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "sang.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "He",
+          "start": 1.91,
+          "end": 2.01
+        },
+        {
+          "text": "never",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "got",
+          "start": 2.15,
+          "end": 2.39
+        },
+        {
+          "text": "up.",
+          "start": 2.39,
+          "end": 2.55
+        }
+      ],
+      "heard": "Last month, a man fed it, it sang, he never got up.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-05": {
+      "audio": "audio/story-one-song/s2-05.mp3",
+      "voice": "Tonight Sam and I came to hear our mother's song.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.136,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Sam",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "and",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "I",
+          "start": 0.69,
+          "end": 0.83
+        },
+        {
+          "text": "came",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "to",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "hear",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "our",
+          "start": 1.27,
+          "end": 1.39
+        },
+        {
+          "text": "mother's",
+          "start": 1.39,
+          "end": 1.71
+        },
+        {
+          "text": "song.",
+          "start": 1.71,
+          "end": 1.89
+        }
+      ],
+      "heard": "Tonight, Sam and I came to hear our mother's song.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-06": {
+      "audio": "audio/story-one-song/s2-06.mp3",
+      "voice": "Martha said, 'Your mom played it every Friday night.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.784,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "'Your",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "mom",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "played",
+          "start": 1.03,
+          "end": 1.41
+        },
+        {
+          "text": "it",
+          "start": 1.41,
+          "end": 1.57
+        },
+        {
+          "text": "every",
+          "start": 1.57,
+          "end": 1.83
+        },
+        {
+          "text": "Friday",
+          "start": 1.83,
+          "end": 2.13
+        },
+        {
+          "text": "night.'",
+          "start": 2.13,
+          "end": 2.59
+        }
+      ],
+      "heard": "Martha said, Your mom played it every Friday night.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-07": {
+      "audio": "audio/story-one-song/s2-07.mp3",
+      "voice": "The jukebox sat by the window. It had one song left.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "jukebox",
+          "start": 0.05,
+          "end": 0.43
+        },
+        {
+          "text": "sat",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "by",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "the",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "window.",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "It",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "text": "had",
+          "start": 1.63,
+          "end": 1.73
+        },
+        {
+          "text": "one",
+          "start": 1.73,
+          "end": 1.93
+        },
+        {
+          "text": "song",
+          "start": 1.93,
+          "end": 2.17
+        },
+        {
+          "text": "left.",
+          "start": 2.17,
+          "end": 2.47
+        }
+      ],
+      "heard": "The jukebox sat by the window. It had one song left.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-08": {
+      "audio": "audio/story-one-song/s2-08.mp3",
+      "voice": "I held my coin tight. I did not feed it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.352,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "coin",
+          "start": 0.39,
+          "end": 0.63
+        },
+        {
+          "text": "tight.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "I",
+          "start": 1.25,
+          "end": 1.37
+        },
+        {
+          "text": "did",
+          "start": 1.37,
+          "end": 1.49
+        },
+        {
+          "text": "not",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "feed",
+          "start": 1.65,
+          "end": 1.89
+        },
+        {
+          "text": "it.",
+          "start": 1.89,
+          "end": 2.09
+        }
+      ],
+      "heard": "I held my coin tight. I did not feed it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-09": {
+      "audio": "audio/story-one-song/s2-09.mp3",
+      "voice": "Sam's red cap fell off. He did not pick it up.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.64,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sam's",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "red",
+          "start": 0.31,
+          "end": 0.43
+        },
+        {
+          "text": "cap",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "fell",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "off.",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "text": "He",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "did",
+          "start": 1.57,
+          "end": 1.69
+        },
+        {
+          "text": "not",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "pick",
+          "start": 1.85,
+          "end": 2.07
+        },
+        {
+          "text": "it",
+          "start": 2.07,
+          "end": 2.19
+        },
+        {
+          "text": "up.",
+          "start": 2.19,
+          "end": 2.35
+        }
+      ],
+      "heard": "Sam's red cap fell off. He did not pick it up.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-10": {
+      "audio": "audio/story-one-song/s2-10.mp3",
+      "voice": "He climbed on a stool. He pressed the big button.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "climbed",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "on",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "a",
+          "start": 0.55,
+          "end": 0.63
+        },
+        {
+          "text": "stool.",
+          "start": 0.63,
+          "end": 0.81
+        },
+        {
+          "text": "He",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "pressed",
+          "start": 1.27,
+          "end": 1.41
+        },
+        {
+          "text": "the",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "big",
+          "start": 1.67,
+          "end": 1.79
+        },
+        {
+          "text": "button.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ],
+      "heard": "He climbed on a stool. He pressed the big button. Nothing",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-11": {
+      "audio": "audio/story-one-song/s2-11.mp3",
+      "voice": "Nothing played. The glass went dark.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.04,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Nothing",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "played.",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "glass",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "went",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "dark.",
+          "start": 1.41,
+          "end": 1.69
+        }
+      ],
+      "heard": "played. The glass went dark. Martha",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-12": {
+      "audio": "audio/story-one-song/s2-12.mp3",
+      "voice": "Martha grabbed my arm. 'Your mom fed it a coin.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "grabbed",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "arm.",
+          "start": 0.73,
+          "end": 0.99
+        },
+        {
+          "text": "'Your",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "mom",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "fed",
+          "start": 1.59,
+          "end": 1.87
+        },
+        {
+          "text": "it",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "a",
+          "start": 1.99,
+          "end": 2.07
+        },
+        {
+          "text": "coin.'",
+          "start": 2.07,
+          "end": 2.29
+        }
+      ],
+      "heard": "grabbed my arm. Your mom fed it a coin.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-13": {
+      "audio": "audio/story-one-song/s2-13.mp3",
+      "voice": "The corner booth lamp turned on by itself.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.088,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "corner",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "booth",
+          "start": 0.21,
+          "end": 0.49
+        },
+        {
+          "text": "lamp",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "turned",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "on",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "by",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "itself.",
+          "start": 1.39,
+          "end": 1.69
+        }
+      ],
+      "heard": "The corner booth lamp turned on by itself.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-14": {
+      "audio": "audio/story-one-song/s2-14.mp3",
+      "voice": "The jukebox clicked. A woman sat in the corner booth.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.76,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "jukebox",
+          "start": 0.07,
+          "end": 0.45
+        },
+        {
+          "text": "clicked.",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.11,
+          "end": 1.23
+        },
+        {
+          "text": "woman",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "sat",
+          "start": 1.43,
+          "end": 1.71
+        },
+        {
+          "text": "in",
+          "start": 1.71,
+          "end": 1.89
+        },
+        {
+          "text": "the",
+          "start": 1.89,
+          "end": 1.97
+        },
+        {
+          "text": "corner",
+          "start": 1.97,
+          "end": 2.15
+        },
+        {
+          "text": "booth.",
+          "start": 2.15,
+          "end": 2.41
+        }
+      ],
+      "heard": "The jukebox clicked, a woman sat in the corner booth.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-15": {
+      "audio": "audio/story-one-song/s2-15.mp3",
+      "voice": "She said, 'My name is Ruth. I fed it once.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "other",
+      "voiceIds": [
+        "narrator",
+        "other"
+      ],
+      "duration": 2.688,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "'My",
+          "start": 0.55,
+          "end": 0.61
+        },
+        {
+          "text": "name",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "is",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "Ruth.",
+          "start": 1.03,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "fed",
+          "start": 1.69,
+          "end": 1.89
+        },
+        {
+          "text": "it",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "once.'",
+          "start": 2.05,
+          "end": 2.25
+        }
+      ],
+      "heard": "She said, my name is Ruth. I fed it once.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-16": {
+      "audio": "audio/story-one-song/s2-16.mp3",
+      "voice": "The blue cup was full of silver coins.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.896,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "blue",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "cup",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "was",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "full",
+          "start": 0.59,
+          "end": 0.77
+        },
+        {
+          "text": "of",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "silver",
+          "start": 0.89,
+          "end": 1.13
+        },
+        {
+          "text": "coins.",
+          "start": 1.13,
+          "end": 1.45
+        }
+      ],
+      "heard": "The blue cup was full of silver coins.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-17": {
+      "audio": "audio/story-one-song/s2-17.mp3",
+      "voice": "Ruth said, 'One song kept me here ten years.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "other",
+      "voiceIds": [
+        "narrator",
+        "other"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ruth",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "'One",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "song",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "kept",
+          "start": 1.17,
+          "end": 1.55
+        },
+        {
+          "text": "me",
+          "start": 1.55,
+          "end": 1.77
+        },
+        {
+          "text": "here",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "ten",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "years.'",
+          "start": 2.13,
+          "end": 2.57
+        }
+      ],
+      "heard": "Ruth said, one song kept me here ten years. Sam",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-18": {
+      "audio": "audio/story-one-song/s2-18.mp3",
+      "voice": "Sam said, 'Play the song again.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "child",
+      "voiceIds": [
+        "narrator",
+        "child"
+      ],
+      "duration": 1.92,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sam",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "said,",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "'Play",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "text": "the",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "text": "song",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "again.'",
+          "start": 1.29,
+          "end": 1.59
+        }
+      ],
+      "heard": "said, play the song again.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-19": {
+      "audio": "audio/story-one-song/s2-19.mp3",
+      "voice": "I pushed a coin in. The jukebox sang.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.112,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "pushed",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "a",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "coin",
+          "start": 0.43,
+          "end": 0.59
+        },
+        {
+          "text": "in.",
+          "start": 0.59,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "jukebox",
+          "start": 1.13,
+          "end": 1.47
+        },
+        {
+          "text": "sang.",
+          "start": 1.47,
+          "end": 1.77
+        }
+      ],
+      "heard": "I pushed a coin in, the jukebox sang. It",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-20": {
+      "audio": "audio/story-one-song/s2-20.mp3",
+      "voice": "It was Mom's voice. She sang our kitchen song.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.52,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "It",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "was",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "Mom's",
+          "start": 0.15,
+          "end": 0.59
+        },
+        {
+          "text": "voice.",
+          "start": 0.59,
+          "end": 0.79
+        },
+        {
+          "text": "She",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "sang",
+          "start": 1.31,
+          "end": 1.49
+        },
+        {
+          "text": "our",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "kitchen",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "song.",
+          "start": 1.85,
+          "end": 2.23
+        }
+      ],
+      "heard": "was mom's voice. She sang our kitchen song.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-21": {
+      "audio": "audio/story-one-song/s2-21.mp3",
+      "voice": "Sam stepped closer. His eyes went white.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Sam",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "stepped",
+          "start": 0.19,
+          "end": 0.39
+        },
+        {
+          "text": "closer.",
+          "start": 0.39,
+          "end": 0.73
+        },
+        {
+          "text": "His",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "eyes",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "went",
+          "start": 1.53,
+          "end": 1.75
+        },
+        {
+          "text": "white.",
+          "start": 1.75,
+          "end": 1.95
+        }
+      ],
+      "heard": "Sam stepped closer, his eyes went white.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-22": {
+      "audio": "audio/story-one-song/s2-22.mp3",
+      "voice": "I dropped my silver dollar. The singing stopped.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.424,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "dropped",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "my",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "silver",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "dollar.",
+          "start": 0.73,
+          "end": 1.07
+        },
+        {
+          "text": "The",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "singing",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "stopped.",
+          "start": 1.69,
+          "end": 2.01
+        }
+      ],
+      "heard": "I dropped my silver dollar, the singing stopped.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-23": {
+      "audio": "audio/story-one-song/s2-23.mp3",
+      "voice": "Then a new song started. It was my own voice.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.568,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "a",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "new",
+          "start": 0.25,
+          "end": 0.37
+        },
+        {
+          "text": "song",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "started.",
+          "start": 0.57,
+          "end": 1.01
+        },
+        {
+          "text": "It",
+          "start": 1.29,
+          "end": 1.37
+        },
+        {
+          "text": "was",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "text": "my",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "own",
+          "start": 1.65,
+          "end": 1.87
+        },
+        {
+          "text": "voice.",
+          "start": 1.87,
+          "end": 2.17
+        }
+      ],
+      "heard": "Then a new song started, it was my own voice.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-24": {
+      "audio": "audio/story-one-song/s2-24.mp3",
+      "voice": "Martha said, 'It feeds on you, Tessa.'",
+      "speaker": "narrator",
+      "quoteSpeaker": "oldman",
+      "voiceIds": [
+        "narrator",
+        "oldman"
+      ],
+      "duration": 2.328,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Martha",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "'It",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "text": "feeds",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "text": "on",
+          "start": 1.05,
+          "end": 1.37
+        },
+        {
+          "text": "you,",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "Tessa.'",
+          "start": 1.59,
+          "end": 1.91
+        }
+      ],
+      "heard": "Martha said, It feeds on you, Tessa.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-25": {
+      "audio": "audio/story-one-song/s2-25.mp3",
+      "voice": "Feed it, or grab Sam and run?",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.704,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Feed",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "it,",
+          "start": 0.17,
+          "end": 0.33
+        },
+        {
+          "text": "or",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "grab",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "Sam",
+          "start": 0.77,
+          "end": 1.05
+        },
+        {
+          "text": "and",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "run?",
+          "start": 1.21,
+          "end": 1.39
+        }
+      ],
+      "heard": "Feed it or grab Sam and run. I",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-26": {
+      "audio": "audio/story-one-song/s2-26.mp3",
+      "voice": "I grabbed Sam. The song got louder.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.184,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Sam.",
+          "start": 0.29,
+          "end": 0.71
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "song",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "got",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "louder.",
+          "start": 1.57,
+          "end": 1.87
+        }
+      ],
+      "heard": "grabbed Sam, the song got louder.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-27": {
+      "audio": "audio/story-one-song/s2-27.mp3",
+      "voice": "The jukebox stopped singing. It had come to feed.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "jukebox",
+          "start": 0.07,
+          "end": 0.43
+        },
+        {
+          "text": "stopped",
+          "start": 0.43,
+          "end": 0.65
+        },
+        {
+          "text": "singing.",
+          "start": 0.65,
+          "end": 0.99
+        },
+        {
+          "text": "It",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "had",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "come",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "to",
+          "start": 1.65,
+          "end": 1.85
+        },
+        {
+          "text": "feed.",
+          "start": 1.85,
+          "end": 2.07
+        }
+      ],
+      "heard": "The jukebox stopped singing. It had come to feed.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-28": {
+      "audio": "audio/story-one-song/s2-28.mp3",
+      "voice": "I pulled the plug. The music died. Sam blinked.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.808,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "pulled",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "plug.",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "music",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "died.",
+          "start": 1.21,
+          "end": 1.57
+        },
+        {
+          "text": "Sam",
+          "start": 1.99,
+          "end": 2.15
+        },
+        {
+          "text": "blinked.",
+          "start": 2.15,
+          "end": 2.35
+        }
+      ],
+      "heard": "I pulled the plug. The music died. Sam blinked. find the link. tap to connect.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-29": {
+      "audio": "audio/story-one-song/s2-29.mp3",
+      "voice": "Ruth stood up. She had been sitting for ten years.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.544,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Ruth",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "stood",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "up.",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "She",
+          "start": 0.93,
+          "end": 1.01
+        },
+        {
+          "text": "had",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "been",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "sitting",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "for",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "ten",
+          "start": 1.71,
+          "end": 1.93
+        },
+        {
+          "text": "years.",
+          "start": 1.93,
+          "end": 2.21
+        }
+      ],
+      "heard": "Ruth stood up. She had been sitting for 10 years.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-30": {
+      "audio": "audio/story-one-song/s2-30.mp3",
+      "voice": "A page lay open on the counter. It listed every name.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.736,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "page",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "lay",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "open",
+          "start": 0.47,
+          "end": 0.73
+        },
+        {
+          "text": "on",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "the",
+          "start": 0.89,
+          "end": 0.97
+        },
+        {
+          "text": "counter.",
+          "start": 0.97,
+          "end": 1.27
+        },
+        {
+          "text": "It",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "text": "listed",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "every",
+          "start": 1.79,
+          "end": 2.13
+        },
+        {
+          "text": "name.",
+          "start": 2.13,
+          "end": 2.51
+        }
+      ],
+      "heard": "A page lay open on the counter. It listed every name.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-31": {
+      "audio": "audio/story-one-song/s2-31.mp3",
+      "voice": "Mom's name was crossed out. Mine was next.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Mom's",
+          "start": 0.05,
+          "end": 0.35
+        },
+        {
+          "text": "name",
+          "start": 0.35,
+          "end": 0.51
+        },
+        {
+          "text": "was",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "crossed",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "out.",
+          "start": 0.85,
+          "end": 1.17
+        },
+        {
+          "text": "Mine",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "was",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "next.",
+          "start": 1.81,
+          "end": 2.03
+        }
+      ],
+      "heard": "Mom's name was crossed out. Mine was next.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-32": {
+      "audio": "audio/story-one-song/s2-32.mp3",
+      "voice": "Now the jukebox sings once, unless you feed it.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 2.472,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "jukebox",
+          "start": 0.31,
+          "end": 0.69
+        },
+        {
+          "text": "sings",
+          "start": 0.69,
+          "end": 0.97
+        },
+        {
+          "text": "once,",
+          "start": 0.97,
+          "end": 1.35
+        },
+        {
+          "text": "unless",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 1.99
+        },
+        {
+          "text": "feed",
+          "start": 1.99,
+          "end": 2.17
+        },
+        {
+          "text": "it.",
+          "start": 2.17,
+          "end": 2.31
+        }
+      ],
+      "heard": "Now the jukebox sings once, unless you feed it.",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-33": {
+      "audio": "audio/story-one-song/s2-33.mp3",
+      "voice": "",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [],
+      "duration": 0.192,
+      "voiceStart": 0.05,
+      "words": [],
+      "heard": "Comment,",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    },
+    "s2-34": {
+      "audio": "audio/story-one-song/s2-34.mp3",
+      "voice": "Comment. Feed.",
+      "speaker": "narrator",
+      "quoteSpeaker": null,
+      "voiceIds": [
+        "narrator"
+      ],
+      "duration": 1.224,
+      "voiceStart": 0.05,
+      "words": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "Feed.",
+          "start": 0.63,
+          "end": 0.81
+        }
+      ],
+      "heard": "feed",
+      "whisperMatch": true,
+      "whisperAccuracy": 1.0
+    }
+  }
+}

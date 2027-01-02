@@ -924,6 +924,30 @@ export const Story3DView: React.FC<{
             {scene.end.prompt ?? 'Comment PART 2 if you want the rest'}
           </div>
           )}
+          {scene.end.follow ? (
+            <div
+              data-sanity="1"
+              style={{
+                marginTop: 2,
+                padding: '12px 30px 14px',
+                borderRadius: 999,
+                background: '#081020',
+                border: `5px solid ${palette.accent}`,
+                fontFamily: theme.fonts.body,
+                color: '#FFFFFF',
+                fontWeight: 900,
+                fontSize: 34,
+                letterSpacing: 3,
+                lineHeight: 1.05,
+                textTransform: 'uppercase',
+                textAlign: 'center',
+                whiteSpace: 'nowrap',
+                boxShadow: '0 8px 0 rgba(2,6,16,0.4)',
+              }}
+            >
+              {scene.end.follow}
+            </div>
+          ) : null}
         </div>
       ) : null}
     </AbsoluteFill>

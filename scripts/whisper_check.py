@@ -57,13 +57,16 @@ def decode(path: Path, sr: int = SR) -> np.ndarray:
 def build_mix(slug: str) -> tuple[Path, list[float]]:
     ep = json.loads((EP / f"{slug}.json").read_text())
     man = json.loads((EP / "generated" / f"{slug}.audio.json").read_text())
-    total = 65.0
-    buf = np.zeros(int(total * SR), dtype=np.float32)
     starts = []
     frame = 0
     for sc in ep["scenes"]:
+        starts.append(frame / 30.0)
+        frame += int(round(sc["seconds"] * 30))
+    total = frame / 30.0
+    buf = np.zeros(int(round(total * SR)), dtype=np.float32)
+    frame = 0
+    for sc in ep["scenes"]:
         t0 = frame / 30.0
-        starts.append(t0)
         m = man["scenes"][sc["id"]]
         x = decode(ROOT / "public" / m["audio"])
         pos = int(round((t0 + m.get("voiceStart", 0.05)) * SR))
@@ -185,14 +188,15 @@ def check(slug: str, ep: dict, heard: list[dict], text: str, starts: list[float]
         for tok in sc["voice"].split():
             tokens.append(tok)
             owner.append(ci)
-    times, g_mism = align_tokens(tokens, heard, 65.0)
+    total_s = sum(sc["seconds"] for sc in scenes)
+    times, g_mism = align_tokens(tokens, heard, total_s)
     rows = []
     bad_scenes = {}
     for ci, sc in enumerate(scenes):
         idx = [i for i, o in enumerate(owner) if o == ci]
         toks = [tokens[i] for i in idx]
         a = starts[ci]
-        b = starts[ci + 1] if ci + 1 < len(starts) else 65.0
+        b = starts[ci + 1] if ci + 1 < len(starts) else total_s
         hw = [w for w in heard if a - 0.02 <= w["start"] < b - 0.02]
         lines_heard = " ".join(w["text"] for w in hw)
         words = []

@@ -255,6 +255,11 @@ import storyNightStopV15Audio from './generated/story-night-stop.audio.json';
 import storyNightStopV15 from './story-night-stop.json';
 import storyStudioPoseV15Audio from './generated/story-studio-pose.audio.json';
 import storyStudioPoseV15 from './story-studio-pose.json';
+// "In this fucking town" storytime niche - batch-2027-01-02 (2 new stories, 101 s long-form, 34 shots, one new escalation beat per story, twist at 74 %, rule shapes levels + one-use-only)
+import storyFifthFloorV16Audio from './generated/story-fifth-floor.audio.json';
+import storyFifthFloorV16 from './story-fifth-floor.json';
+import storyOneSongV16Audio from './generated/story-one-song.audio.json';
+import storyOneSongV16 from './story-one-song.json';
 
 export type EpisodeEntry = {script: EpisodeScript; audio: AudioManifest};
 
@@ -403,6 +408,9 @@ export const EPISODES: Record<string, EpisodeEntry> = {
   // "In this fucking town" storytime niche - batch-2027-01-01 (2 new stories: shot-1 motion + 11-word spoken rule + shape rotation + caption under 40 chars + word on ask card, 65 s)
   'story-night-stop': entry(storyNightStopV15, storyNightStopV15Audio),
   'story-studio-pose': entry(storyStudioPoseV15, storyStudioPoseV15Audio),
+  // "In this fucking town" storytime niche - batch-2027-01-02 (2 new stories, 101 s long-form, 34 shots)
+  'story-fifth-floor': entry(storyFifthFloorV16, storyFifthFloorV16Audio),
+  'story-one-song': entry(storyOneSongV16, storyOneSongV16Audio),
   'story-lost-voice': entry(storyLostVoiceV2, storyLostVoiceV2Audio),
   'story-wrong-mum': entry(storyWrongMumV2, storyWrongMumV2Audio),
   'story-old-room': entry(storyOldRoomV2, storyOldRoomV2Audio),

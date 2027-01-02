@@ -1,0 +1,3316 @@
+{
+  "slug": "story-one-song",
+  "model": "openai-whisper base.en (CPU, word_timestamps=True, on the final mix)",
+  "scenes_checked": 34,
+  "scenes_matched": 34,
+  "avg_word_accuracy": 1.0,
+  "transcript": "In this town, the jukebox sings once, unless you feed it. I am Tessa, Sam is nine, red cap, my silver dollar, a blue cup sat on the counter. Last month, a man fed it, it sang, he never got up. Tonight, Sam and I came to hear our mother's song. Martha said, Your mom played it every Friday night. The jukebox sat by the window. It had one song left. I held my coin tight. I did not feed it. Sam's red cap fell off. He did not pick it up. He climbed on a stool. He pressed the big button. Nothing played. The glass went dark. Martha grabbed my arm. Your mom fed it a coin. The corner booth lamp turned on by itself. The jukebox clicked, a woman sat in the corner booth. She said, my name is Ruth. I fed it once. The blue cup was full of silver coins. Ruth said, one song kept me here ten years. Sam said, play the song again. I pushed a coin in, the jukebox sang. It was mom's voice. She sang our kitchen song. Sam stepped closer, his eyes went white. I dropped my silver dollar, the singing stopped. Then a new song started, it was my own voice. Martha said, It feeds on you, Tessa. Feed it or grab Sam and run. I grabbed Sam, the song got louder. The jukebox stopped singing. It had come to feed. I pulled the plug. The music died. Sam blinked. find the link. tap to connect. Ruth stood up. She had been sitting for 10 years. A page lay open on the counter. It listed every name. Mom's name was crossed out. Mine was next. Now the jukebox sings once, unless you feed it. Comment, feed",
+  "scenes": [
+    {
+      "id": "s2-01",
+      "script": "In this town, the jukebox sings once, unless you feed it.",
+      "heard": "In this town, the jukebox sings once, unless you feed it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "this",
+          "start": 0.12,
+          "end": 0.22
+        },
+        {
+          "text": "town,",
+          "start": 0.22,
+          "end": 0.46
+        },
+        {
+          "text": "the",
+          "start": 0.62,
+          "end": 0.72
+        },
+        {
+          "text": "jukebox",
+          "start": 0.72,
+          "end": 1.06
+        },
+        {
+          "text": "sings",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "text": "once,",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "text": "unless",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "you",
+          "start": 2.08,
+          "end": 2.28
+        },
+        {
+          "text": "feed",
+          "start": 2.28,
+          "end": 2.46
+        },
+        {
+          "text": "it.",
+          "start": 2.46,
+          "end": 2.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "this",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "town,",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "the",
+          "start": 0.57,
+          "end": 0.67
+        },
+        {
+          "text": "jukebox",
+          "start": 0.67,
+          "end": 1.01
+        },
+        {
+          "text": "sings",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "once,",
+          "start": 1.23,
+          "end": 1.51
+        },
+        {
+          "text": "unless",
+          "start": 1.87,
+          "end": 2.03
+        },
+        {
+          "text": "you",
+          "start": 2.03,
+          "end": 2.23
+        },
+        {
+          "text": "feed",
+          "start": 2.23,
+          "end": 2.41
+        },
+        {
+          "text": "it.",
+          "start": 2.41,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s2-02",
+      "script": "I am Tessa. Sam is nine. Red cap.",
+      "heard": "I am Tessa, Sam is nine, red cap, my",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 3.28,
+          "end": 3.32
+        },
+        {
+          "text": "am",
+          "start": 3.32,
+          "end": 3.42
+        },
+        {
+          "text": "Tessa.",
+          "start": 3.42,
+          "end": 3.64
+        },
+        {
+          "text": "Sam",
+          "start": 4.12,
+          "end": 4.2
+        },
+        {
+          "text": "is",
+          "start": 4.2,
+          "end": 4.32
+        },
+        {
+          "text": "nine.",
+          "start": 4.32,
+          "end": 4.52
+        },
+        {
+          "text": "Red",
+          "start": 5.0,
+          "end": 5.0
+        },
+        {
+          "text": "cap.",
+          "start": 5.0,
+          "end": 5.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "am",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "Tessa.",
+          "start": 0.17,
+          "end": 0.39
+        },
+        {
+          "text": "Sam",
+          "start": 0.87,
+          "end": 0.95
+        },
+        {
+          "text": "is",
+          "start": 0.95,
+          "end": 1.07
+        },
+        {
+          "text": "nine.",
+          "start": 1.07,
+          "end": 1.27
+        },
+        {
+          "text": "Red",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "text": "cap.",
+          "start": 1.75,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s2-03",
+      "script": "My silver dollar. A blue cup sat on the counter.",
+      "heard": "silver dollar, a blue cup sat on the counter.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "My",
+          "start": 5.96,
+          "end": 6.12
+        },
+        {
+          "text": "silver",
+          "start": 6.12,
+          "end": 6.34
+        },
+        {
+          "text": "dollar.",
+          "start": 6.34,
+          "end": 6.74
+        },
+        {
+          "text": "A",
+          "start": 6.98,
+          "end": 7.08
+        },
+        {
+          "text": "blue",
+          "start": 7.08,
+          "end": 7.2
+        },
+        {
+          "text": "cup",
+          "start": 7.2,
+          "end": 7.44
+        },
+        {
+          "text": "sat",
+          "start": 7.44,
+          "end": 7.64
+        },
+        {
+          "text": "on",
+          "start": 7.64,
+          "end": 7.78
+        },
+        {
+          "text": "the",
+          "start": 7.78,
+          "end": 7.84
+        },
+        {
+          "text": "counter.",
+          "start": 7.84,
+          "end": 8.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "My",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "silver",
+          "start": 0.07,
+          "end": 0.29
+        },
+        {
+          "text": "dollar.",
+          "start": 0.29,
+          "end": 0.69
+        },
+        {
+          "text": "A",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "blue",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "text": "cup",
+          "start": 1.15,
+          "end": 1.39
+        },
+        {
+          "text": "sat",
+          "start": 1.39,
+          "end": 1.59
+        },
+        {
+          "text": "on",
+          "start": 1.59,
+          "end": 1.73
+        },
+        {
+          "text": "the",
+          "start": 1.73,
+          "end": 1.79
+        },
+        {
+          "text": "counter.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s2-04",
+      "script": "Last month a man fed it. It sang. He never got up.",
+      "heard": "Last month, a man fed it, it sang, he never got up.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Last",
+          "start": 8.98,
+          "end": 9.14
+        },
+        {
+          "text": "month",
+          "start": 9.14,
+          "end": 9.38
+        },
+        {
+          "text": "a",
+          "start": 9.42,
+          "end": 9.58
+        },
+        {
+          "text": "man",
+          "start": 9.58,
+          "end": 9.76
+        },
+        {
+          "text": "fed",
+          "start": 9.76,
+          "end": 9.96
+        },
+        {
+          "text": "it.",
+          "start": 9.96,
+          "end": 10.1
+        },
+        {
+          "text": "It",
+          "start": 10.3,
+          "end": 10.4
+        },
+        {
+          "text": "sang.",
+          "start": 10.4,
+          "end": 10.58
+        },
+        {
+          "text": "He",
+          "start": 10.96,
+          "end": 11.06
+        },
+        {
+          "text": "never",
+          "start": 11.06,
+          "end": 11.2
+        },
+        {
+          "text": "got",
+          "start": 11.2,
+          "end": 11.44
+        },
+        {
+          "text": "up.",
+          "start": 11.44,
+          "end": 11.6
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Last",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "month",
+          "start": 0.09,
+          "end": 0.33
+        },
+        {
+          "text": "a",
+          "start": 0.37,
+          "end": 0.53
+        },
+        {
+          "text": "man",
+          "start": 0.53,
+          "end": 0.71
+        },
+        {
+          "text": "fed",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "it.",
+          "start": 0.91,
+          "end": 1.05
+        },
+        {
+          "text": "It",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "text": "sang.",
+          "start": 1.35,
+          "end": 1.53
+        },
+        {
+          "text": "He",
+          "start": 1.91,
+          "end": 2.01
+        },
+        {
+          "text": "never",
+          "start": 2.01,
+          "end": 2.15
+        },
+        {
+          "text": "got",
+          "start": 2.15,
+          "end": 2.39
+        },
+        {
+          "text": "up.",
+          "start": 2.39,
+          "end": 2.55
+        }
+      ]
+    },
+    {
+      "id": "s2-05",
+      "script": "Tonight Sam and I came to hear our mother's song.",
+      "heard": "Tonight, Sam and I came to hear our mother's song.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Tonight",
+          "start": 12.0,
+          "end": 12.24
+        },
+        {
+          "text": "Sam",
+          "start": 12.46,
+          "end": 12.6
+        },
+        {
+          "text": "and",
+          "start": 12.6,
+          "end": 12.74
+        },
+        {
+          "text": "I",
+          "start": 12.74,
+          "end": 12.88
+        },
+        {
+          "text": "came",
+          "start": 12.88,
+          "end": 13.04
+        },
+        {
+          "text": "to",
+          "start": 13.04,
+          "end": 13.18
+        },
+        {
+          "text": "hear",
+          "start": 13.18,
+          "end": 13.32
+        },
+        {
+          "text": "our",
+          "start": 13.32,
+          "end": 13.44
+        },
+        {
+          "text": "mother's",
+          "start": 13.44,
+          "end": 13.76
+        },
+        {
+          "text": "song.",
+          "start": 13.76,
+          "end": 13.94
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "Sam",
+          "start": 0.41,
+          "end": 0.55
+        },
+        {
+          "text": "and",
+          "start": 0.55,
+          "end": 0.69
+        },
+        {
+          "text": "I",
+          "start": 0.69,
+          "end": 0.83
+        },
+        {
+          "text": "came",
+          "start": 0.83,
+          "end": 0.99
+        },
+        {
+          "text": "to",
+          "start": 0.99,
+          "end": 1.13
+        },
+        {
+          "text": "hear",
+          "start": 1.13,
+          "end": 1.27
+        },
+        {
+          "text": "our",
+          "start": 1.27,
+          "end": 1.39
+        },
+        {
+          "text": "mother's",
+          "start": 1.39,
+          "end": 1.71
+        },
+        {
+          "text": "song.",
+          "start": 1.71,
+          "end": 1.89
+        }
+      ]
+    },
+    {
+      "id": "s2-06",
+      "script": "Martha said, 'Your mom played it every Friday night.'",
+      "heard": "Martha said, Your mom played it every Friday night.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 14.98,
+          "end": 15.2
+        },
+        {
+          "text": "said,",
+          "start": 15.2,
+          "end": 15.56
+        },
+        {
+          "text": "'Your",
+          "start": 15.82,
+          "end": 15.88
+        },
+        {
+          "text": "mom",
+          "start": 15.88,
+          "end": 16.08
+        },
+        {
+          "text": "played",
+          "start": 16.08,
+          "end": 16.46
+        },
+        {
+          "text": "it",
+          "start": 16.46,
+          "end": 16.62
+        },
+        {
+          "text": "every",
+          "start": 16.62,
+          "end": 16.88
+        },
+        {
+          "text": "Friday",
+          "start": 16.88,
+          "end": 17.18
+        },
+        {
+          "text": "night.'",
+          "start": 17.18,
+          "end": 17.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "'Your",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "text": "mom",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "text": "played",
+          "start": 1.03,
+          "end": 1.41
+        },
+        {
+          "text": "it",
+          "start": 1.41,
+          "end": 1.57
+        },
+        {
+          "text": "every",
+          "start": 1.57,
+          "end": 1.83
+        },
+        {
+          "text": "Friday",
+          "start": 1.83,
+          "end": 2.13
+        },
+        {
+          "text": "night.'",
+          "start": 2.13,
+          "end": 2.59
+        }
+      ]
+    },
+    {
+      "id": "s2-07",
+      "script": "The jukebox sat by the window. It had one song left.",
+      "heard": "The jukebox sat by the window. It had one song left.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 18.08,
+          "end": 18.1
+        },
+        {
+          "text": "jukebox",
+          "start": 18.1,
+          "end": 18.48
+        },
+        {
+          "text": "sat",
+          "start": 18.48,
+          "end": 18.78
+        },
+        {
+          "text": "by",
+          "start": 18.78,
+          "end": 18.98
+        },
+        {
+          "text": "the",
+          "start": 18.98,
+          "end": 19.08
+        },
+        {
+          "text": "window.",
+          "start": 19.08,
+          "end": 19.26
+        },
+        {
+          "text": "It",
+          "start": 19.6,
+          "end": 19.68
+        },
+        {
+          "text": "had",
+          "start": 19.68,
+          "end": 19.78
+        },
+        {
+          "text": "one",
+          "start": 19.78,
+          "end": 19.98
+        },
+        {
+          "text": "song",
+          "start": 19.98,
+          "end": 20.22
+        },
+        {
+          "text": "left.",
+          "start": 20.22,
+          "end": 20.52
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "jukebox",
+          "start": 0.05,
+          "end": 0.43
+        },
+        {
+          "text": "sat",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "by",
+          "start": 0.73,
+          "end": 0.93
+        },
+        {
+          "text": "the",
+          "start": 0.93,
+          "end": 1.03
+        },
+        {
+          "text": "window.",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "text": "It",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "text": "had",
+          "start": 1.63,
+          "end": 1.73
+        },
+        {
+          "text": "one",
+          "start": 1.73,
+          "end": 1.93
+        },
+        {
+          "text": "song",
+          "start": 1.93,
+          "end": 2.17
+        },
+        {
+          "text": "left.",
+          "start": 2.17,
+          "end": 2.47
+        }
+      ]
+    },
+    {
+      "id": "s2-08",
+      "script": "I held my coin tight. I did not feed it.",
+      "heard": "I held my coin tight. I did not feed it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 21.02,
+          "end": 21.12
+        },
+        {
+          "text": "held",
+          "start": 21.12,
+          "end": 21.26
+        },
+        {
+          "text": "my",
+          "start": 21.26,
+          "end": 21.44
+        },
+        {
+          "text": "coin",
+          "start": 21.44,
+          "end": 21.68
+        },
+        {
+          "text": "tight.",
+          "start": 21.68,
+          "end": 21.96
+        },
+        {
+          "text": "I",
+          "start": 22.3,
+          "end": 22.42
+        },
+        {
+          "text": "did",
+          "start": 22.42,
+          "end": 22.54
+        },
+        {
+          "text": "not",
+          "start": 22.54,
+          "end": 22.7
+        },
+        {
+          "text": "feed",
+          "start": 22.7,
+          "end": 22.94
+        },
+        {
+          "text": "it.",
+          "start": 22.94,
+          "end": 23.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "held",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "my",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "text": "coin",
+          "start": 0.39,
+          "end": 0.63
+        },
+        {
+          "text": "tight.",
+          "start": 0.63,
+          "end": 0.91
+        },
+        {
+          "text": "I",
+          "start": 1.25,
+          "end": 1.37
+        },
+        {
+          "text": "did",
+          "start": 1.37,
+          "end": 1.49
+        },
+        {
+          "text": "not",
+          "start": 1.49,
+          "end": 1.65
+        },
+        {
+          "text": "feed",
+          "start": 1.65,
+          "end": 1.89
+        },
+        {
+          "text": "it.",
+          "start": 1.89,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s2-09",
+      "script": "Sam's red cap fell off. He did not pick it up.",
+      "heard": "Sam's red cap fell off. He did not pick it up.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sam's",
+          "start": 24.0,
+          "end": 24.36
+        },
+        {
+          "text": "red",
+          "start": 24.36,
+          "end": 24.48
+        },
+        {
+          "text": "cap",
+          "start": 24.48,
+          "end": 24.74
+        },
+        {
+          "text": "fell",
+          "start": 24.74,
+          "end": 24.96
+        },
+        {
+          "text": "off.",
+          "start": 24.96,
+          "end": 25.18
+        },
+        {
+          "text": "He",
+          "start": 25.6,
+          "end": 25.62
+        },
+        {
+          "text": "did",
+          "start": 25.62,
+          "end": 25.74
+        },
+        {
+          "text": "not",
+          "start": 25.74,
+          "end": 25.9
+        },
+        {
+          "text": "pick",
+          "start": 25.9,
+          "end": 26.12
+        },
+        {
+          "text": "it",
+          "start": 26.12,
+          "end": 26.24
+        },
+        {
+          "text": "up.",
+          "start": 26.24,
+          "end": 26.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sam's",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "red",
+          "start": 0.31,
+          "end": 0.43
+        },
+        {
+          "text": "cap",
+          "start": 0.43,
+          "end": 0.69
+        },
+        {
+          "text": "fell",
+          "start": 0.69,
+          "end": 0.91
+        },
+        {
+          "text": "off.",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "text": "He",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "text": "did",
+          "start": 1.57,
+          "end": 1.69
+        },
+        {
+          "text": "not",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "pick",
+          "start": 1.85,
+          "end": 2.07
+        },
+        {
+          "text": "it",
+          "start": 2.07,
+          "end": 2.19
+        },
+        {
+          "text": "up.",
+          "start": 2.19,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s2-10",
+      "script": "He climbed on a stool. He pressed the big button.",
+      "heard": "He climbed on a stool. He pressed the big button. Nothing",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "He",
+          "start": 27.02,
+          "end": 27.12
+        },
+        {
+          "text": "climbed",
+          "start": 27.12,
+          "end": 27.3
+        },
+        {
+          "text": "on",
+          "start": 27.3,
+          "end": 27.6
+        },
+        {
+          "text": "a",
+          "start": 27.6,
+          "end": 27.68
+        },
+        {
+          "text": "stool.",
+          "start": 27.68,
+          "end": 27.86
+        },
+        {
+          "text": "He",
+          "start": 28.26,
+          "end": 28.32
+        },
+        {
+          "text": "pressed",
+          "start": 28.32,
+          "end": 28.46
+        },
+        {
+          "text": "the",
+          "start": 28.46,
+          "end": 28.72
+        },
+        {
+          "text": "big",
+          "start": 28.72,
+          "end": 28.84
+        },
+        {
+          "text": "button.",
+          "start": 28.84,
+          "end": 29.14
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "He",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "climbed",
+          "start": 0.07,
+          "end": 0.25
+        },
+        {
+          "text": "on",
+          "start": 0.25,
+          "end": 0.55
+        },
+        {
+          "text": "a",
+          "start": 0.55,
+          "end": 0.63
+        },
+        {
+          "text": "stool.",
+          "start": 0.63,
+          "end": 0.81
+        },
+        {
+          "text": "He",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "text": "pressed",
+          "start": 1.27,
+          "end": 1.41
+        },
+        {
+          "text": "the",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "text": "big",
+          "start": 1.67,
+          "end": 1.79
+        },
+        {
+          "text": "button.",
+          "start": 1.79,
+          "end": 2.09
+        }
+      ]
+    },
+    {
+      "id": "s2-11",
+      "script": "Nothing played. The glass went dark.",
+      "heard": "played. The glass went dark. Martha",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Nothing",
+          "start": 29.96,
+          "end": 30.3
+        },
+        {
+          "text": "played.",
+          "start": 30.3,
+          "end": 30.56
+        },
+        {
+          "text": "The",
+          "start": 31.02,
+          "end": 31.04
+        },
+        {
+          "text": "glass",
+          "start": 31.04,
+          "end": 31.2
+        },
+        {
+          "text": "went",
+          "start": 31.2,
+          "end": 31.46
+        },
+        {
+          "text": "dark.",
+          "start": 31.46,
+          "end": 31.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Nothing",
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "text": "played.",
+          "start": 0.25,
+          "end": 0.51
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.03
+        },
+        {
+          "text": "glass",
+          "start": 0.99,
+          "end": 1.15
+        },
+        {
+          "text": "went",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "text": "dark.",
+          "start": 1.41,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s2-12",
+      "script": "Martha grabbed my arm. 'Your mom fed it a coin.'",
+      "heard": "grabbed my arm. Your mom fed it a coin.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 32.96,
+          "end": 33.2
+        },
+        {
+          "text": "grabbed",
+          "start": 33.2,
+          "end": 33.48
+        },
+        {
+          "text": "my",
+          "start": 33.48,
+          "end": 33.78
+        },
+        {
+          "text": "arm.",
+          "start": 33.78,
+          "end": 34.04
+        },
+        {
+          "text": "'Your",
+          "start": 34.28,
+          "end": 34.36
+        },
+        {
+          "text": "mom",
+          "start": 34.36,
+          "end": 34.64
+        },
+        {
+          "text": "fed",
+          "start": 34.64,
+          "end": 34.92
+        },
+        {
+          "text": "it",
+          "start": 34.92,
+          "end": 35.04
+        },
+        {
+          "text": "a",
+          "start": 35.04,
+          "end": 35.12
+        },
+        {
+          "text": "coin.'",
+          "start": 35.12,
+          "end": 35.34
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "grabbed",
+          "start": 0.15,
+          "end": 0.43
+        },
+        {
+          "text": "my",
+          "start": 0.43,
+          "end": 0.73
+        },
+        {
+          "text": "arm.",
+          "start": 0.73,
+          "end": 0.99
+        },
+        {
+          "text": "'Your",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "mom",
+          "start": 1.31,
+          "end": 1.59
+        },
+        {
+          "text": "fed",
+          "start": 1.59,
+          "end": 1.87
+        },
+        {
+          "text": "it",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "a",
+          "start": 1.99,
+          "end": 2.07
+        },
+        {
+          "text": "coin.'",
+          "start": 2.07,
+          "end": 2.29
+        }
+      ]
+    },
+    {
+      "id": "s2-13",
+      "script": "The corner booth lamp turned on by itself.",
+      "heard": "The corner booth lamp turned on by itself.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 36.0,
+          "end": 36.12
+        },
+        {
+          "text": "corner",
+          "start": 36.12,
+          "end": 36.26
+        },
+        {
+          "text": "booth",
+          "start": 36.26,
+          "end": 36.54
+        },
+        {
+          "text": "lamp",
+          "start": 36.54,
+          "end": 36.8
+        },
+        {
+          "text": "turned",
+          "start": 36.8,
+          "end": 37.06
+        },
+        {
+          "text": "on",
+          "start": 37.06,
+          "end": 37.28
+        },
+        {
+          "text": "by",
+          "start": 37.28,
+          "end": 37.44
+        },
+        {
+          "text": "itself.",
+          "start": 37.44,
+          "end": 37.74
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "corner",
+          "start": 0.07,
+          "end": 0.21
+        },
+        {
+          "text": "booth",
+          "start": 0.21,
+          "end": 0.49
+        },
+        {
+          "text": "lamp",
+          "start": 0.49,
+          "end": 0.75
+        },
+        {
+          "text": "turned",
+          "start": 0.75,
+          "end": 1.01
+        },
+        {
+          "text": "on",
+          "start": 1.01,
+          "end": 1.23
+        },
+        {
+          "text": "by",
+          "start": 1.23,
+          "end": 1.39
+        },
+        {
+          "text": "itself.",
+          "start": 1.39,
+          "end": 1.69
+        }
+      ]
+    },
+    {
+      "id": "s2-14",
+      "script": "The jukebox clicked. A woman sat in the corner booth.",
+      "heard": "The jukebox clicked, a woman sat in the corner booth.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 39.04,
+          "end": 39.12
+        },
+        {
+          "text": "jukebox",
+          "start": 39.12,
+          "end": 39.5
+        },
+        {
+          "text": "clicked.",
+          "start": 39.5,
+          "end": 39.84
+        },
+        {
+          "text": "A",
+          "start": 40.16,
+          "end": 40.28
+        },
+        {
+          "text": "woman",
+          "start": 40.28,
+          "end": 40.48
+        },
+        {
+          "text": "sat",
+          "start": 40.48,
+          "end": 40.76
+        },
+        {
+          "text": "in",
+          "start": 40.76,
+          "end": 40.94
+        },
+        {
+          "text": "the",
+          "start": 40.94,
+          "end": 41.02
+        },
+        {
+          "text": "corner",
+          "start": 41.02,
+          "end": 41.2
+        },
+        {
+          "text": "booth.",
+          "start": 41.2,
+          "end": 41.46
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "jukebox",
+          "start": 0.07,
+          "end": 0.45
+        },
+        {
+          "text": "clicked.",
+          "start": 0.45,
+          "end": 0.79
+        },
+        {
+          "text": "A",
+          "start": 1.11,
+          "end": 1.23
+        },
+        {
+          "text": "woman",
+          "start": 1.23,
+          "end": 1.43
+        },
+        {
+          "text": "sat",
+          "start": 1.43,
+          "end": 1.71
+        },
+        {
+          "text": "in",
+          "start": 1.71,
+          "end": 1.89
+        },
+        {
+          "text": "the",
+          "start": 1.89,
+          "end": 1.97
+        },
+        {
+          "text": "corner",
+          "start": 1.97,
+          "end": 2.15
+        },
+        {
+          "text": "booth.",
+          "start": 2.15,
+          "end": 2.41
+        }
+      ]
+    },
+    {
+      "id": "s2-15",
+      "script": "She said, 'My name is Ruth. I fed it once.'",
+      "heard": "She said, my name is Ruth. I fed it once.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "She",
+          "start": 42.04,
+          "end": 42.14
+        },
+        {
+          "text": "said,",
+          "start": 42.14,
+          "end": 42.32
+        },
+        {
+          "text": "'My",
+          "start": 42.6,
+          "end": 42.66
+        },
+        {
+          "text": "name",
+          "start": 42.66,
+          "end": 42.82
+        },
+        {
+          "text": "is",
+          "start": 42.82,
+          "end": 43.08
+        },
+        {
+          "text": "Ruth.",
+          "start": 43.08,
+          "end": 43.24
+        },
+        {
+          "text": "I",
+          "start": 43.72,
+          "end": 43.74
+        },
+        {
+          "text": "fed",
+          "start": 43.74,
+          "end": 43.94
+        },
+        {
+          "text": "it",
+          "start": 43.94,
+          "end": 44.1
+        },
+        {
+          "text": "once.'",
+          "start": 44.1,
+          "end": 44.3
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "She",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "said,",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "'My",
+          "start": 0.55,
+          "end": 0.61
+        },
+        {
+          "text": "name",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "text": "is",
+          "start": 0.77,
+          "end": 1.03
+        },
+        {
+          "text": "Ruth.",
+          "start": 1.03,
+          "end": 1.19
+        },
+        {
+          "text": "I",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "text": "fed",
+          "start": 1.69,
+          "end": 1.89
+        },
+        {
+          "text": "it",
+          "start": 1.89,
+          "end": 2.05
+        },
+        {
+          "text": "once.'",
+          "start": 2.05,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "id": "s2-16",
+      "script": "The blue cup was full of silver coins.",
+      "heard": "The blue cup was full of silver coins.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 45.1,
+          "end": 45.12
+        },
+        {
+          "text": "blue",
+          "start": 45.12,
+          "end": 45.22
+        },
+        {
+          "text": "cup",
+          "start": 45.22,
+          "end": 45.46
+        },
+        {
+          "text": "was",
+          "start": 45.46,
+          "end": 45.64
+        },
+        {
+          "text": "full",
+          "start": 45.64,
+          "end": 45.82
+        },
+        {
+          "text": "of",
+          "start": 45.82,
+          "end": 45.94
+        },
+        {
+          "text": "silver",
+          "start": 45.94,
+          "end": 46.18
+        },
+        {
+          "text": "coins.",
+          "start": 46.18,
+          "end": 46.5
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "blue",
+          "start": 0.07,
+          "end": 0.17
+        },
+        {
+          "text": "cup",
+          "start": 0.17,
+          "end": 0.41
+        },
+        {
+          "text": "was",
+          "start": 0.41,
+          "end": 0.59
+        },
+        {
+          "text": "full",
+          "start": 0.59,
+          "end": 0.77
+        },
+        {
+          "text": "of",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "text": "silver",
+          "start": 0.89,
+          "end": 1.13
+        },
+        {
+          "text": "coins.",
+          "start": 1.13,
+          "end": 1.45
+        }
+      ]
+    },
+    {
+      "id": "s2-17",
+      "script": "Ruth said, 'One song kept me here ten years.'",
+      "heard": "Ruth said, one song kept me here ten years. Sam",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ruth",
+          "start": 48.0,
+          "end": 48.18
+        },
+        {
+          "text": "said,",
+          "start": 48.18,
+          "end": 48.48
+        },
+        {
+          "text": "'One",
+          "start": 48.84,
+          "end": 48.88
+        },
+        {
+          "text": "song",
+          "start": 48.88,
+          "end": 49.22
+        },
+        {
+          "text": "kept",
+          "start": 49.22,
+          "end": 49.6
+        },
+        {
+          "text": "me",
+          "start": 49.6,
+          "end": 49.82
+        },
+        {
+          "text": "here",
+          "start": 49.82,
+          "end": 49.98
+        },
+        {
+          "text": "ten",
+          "start": 49.98,
+          "end": 50.18
+        },
+        {
+          "text": "years.'",
+          "start": 50.18,
+          "end": 50.62
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ruth",
+          "start": 0.0,
+          "end": 0.13
+        },
+        {
+          "text": "said,",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "'One",
+          "start": 0.79,
+          "end": 0.85
+        },
+        {
+          "text": "song",
+          "start": 0.83,
+          "end": 1.17
+        },
+        {
+          "text": "kept",
+          "start": 1.17,
+          "end": 1.55
+        },
+        {
+          "text": "me",
+          "start": 1.55,
+          "end": 1.77
+        },
+        {
+          "text": "here",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "text": "ten",
+          "start": 1.93,
+          "end": 2.13
+        },
+        {
+          "text": "years.'",
+          "start": 2.13,
+          "end": 2.57
+        }
+      ]
+    },
+    {
+      "id": "s2-18",
+      "script": "Sam said, 'Play the song again.'",
+      "heard": "said, play the song again.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sam",
+          "start": 50.96,
+          "end": 51.24
+        },
+        {
+          "text": "said,",
+          "start": 51.24,
+          "end": 51.52
+        },
+        {
+          "text": "'Play",
+          "start": 51.78,
+          "end": 51.9
+        },
+        {
+          "text": "the",
+          "start": 51.9,
+          "end": 52.1
+        },
+        {
+          "text": "song",
+          "start": 52.1,
+          "end": 52.34
+        },
+        {
+          "text": "again.'",
+          "start": 52.34,
+          "end": 52.64
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sam",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "said,",
+          "start": 0.19,
+          "end": 0.47
+        },
+        {
+          "text": "'Play",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "text": "the",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "text": "song",
+          "start": 1.05,
+          "end": 1.29
+        },
+        {
+          "text": "again.'",
+          "start": 1.29,
+          "end": 1.59
+        }
+      ]
+    },
+    {
+      "id": "s2-19",
+      "script": "I pushed a coin in. The jukebox sang.",
+      "heard": "I pushed a coin in, the jukebox sang. It",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 54.0,
+          "end": 54.14
+        },
+        {
+          "text": "pushed",
+          "start": 54.14,
+          "end": 54.32
+        },
+        {
+          "text": "a",
+          "start": 54.32,
+          "end": 54.48
+        },
+        {
+          "text": "coin",
+          "start": 54.48,
+          "end": 54.64
+        },
+        {
+          "text": "in.",
+          "start": 54.64,
+          "end": 54.84
+        },
+        {
+          "text": "The",
+          "start": 55.08,
+          "end": 55.18
+        },
+        {
+          "text": "jukebox",
+          "start": 55.18,
+          "end": 55.52
+        },
+        {
+          "text": "sang.",
+          "start": 55.52,
+          "end": 55.82
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "pushed",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "text": "a",
+          "start": 0.27,
+          "end": 0.43
+        },
+        {
+          "text": "coin",
+          "start": 0.43,
+          "end": 0.59
+        },
+        {
+          "text": "in.",
+          "start": 0.59,
+          "end": 0.79
+        },
+        {
+          "text": "The",
+          "start": 1.03,
+          "end": 1.13
+        },
+        {
+          "text": "jukebox",
+          "start": 1.13,
+          "end": 1.47
+        },
+        {
+          "text": "sang.",
+          "start": 1.47,
+          "end": 1.77
+        }
+      ]
+    },
+    {
+      "id": "s2-20",
+      "script": "It was Mom's voice. She sang our kitchen song.",
+      "heard": "was mom's voice. She sang our kitchen song.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "It",
+          "start": 56.88,
+          "end": 57.12
+        },
+        {
+          "text": "was",
+          "start": 57.12,
+          "end": 57.2
+        },
+        {
+          "text": "Mom's",
+          "start": 57.2,
+          "end": 57.64
+        },
+        {
+          "text": "voice.",
+          "start": 57.64,
+          "end": 57.84
+        },
+        {
+          "text": "She",
+          "start": 58.32,
+          "end": 58.36
+        },
+        {
+          "text": "sang",
+          "start": 58.36,
+          "end": 58.54
+        },
+        {
+          "text": "our",
+          "start": 58.54,
+          "end": 58.74
+        },
+        {
+          "text": "kitchen",
+          "start": 58.74,
+          "end": 58.9
+        },
+        {
+          "text": "song.",
+          "start": 58.9,
+          "end": 59.28
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "It",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "was",
+          "start": 0.07,
+          "end": 0.15
+        },
+        {
+          "text": "Mom's",
+          "start": 0.15,
+          "end": 0.59
+        },
+        {
+          "text": "voice.",
+          "start": 0.59,
+          "end": 0.79
+        },
+        {
+          "text": "She",
+          "start": 1.27,
+          "end": 1.33
+        },
+        {
+          "text": "sang",
+          "start": 1.31,
+          "end": 1.49
+        },
+        {
+          "text": "our",
+          "start": 1.49,
+          "end": 1.69
+        },
+        {
+          "text": "kitchen",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "text": "song.",
+          "start": 1.85,
+          "end": 2.23
+        }
+      ]
+    },
+    {
+      "id": "s2-21",
+      "script": "Sam stepped closer. His eyes went white.",
+      "heard": "Sam stepped closer, his eyes went white.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Sam",
+          "start": 60.0,
+          "end": 60.24
+        },
+        {
+          "text": "stepped",
+          "start": 60.24,
+          "end": 60.44
+        },
+        {
+          "text": "closer.",
+          "start": 60.44,
+          "end": 60.78
+        },
+        {
+          "text": "His",
+          "start": 61.28,
+          "end": 61.36
+        },
+        {
+          "text": "eyes",
+          "start": 61.36,
+          "end": 61.58
+        },
+        {
+          "text": "went",
+          "start": 61.58,
+          "end": 61.8
+        },
+        {
+          "text": "white.",
+          "start": 61.8,
+          "end": 62.0
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Sam",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "stepped",
+          "start": 0.19,
+          "end": 0.39
+        },
+        {
+          "text": "closer.",
+          "start": 0.39,
+          "end": 0.73
+        },
+        {
+          "text": "His",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "text": "eyes",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "text": "went",
+          "start": 1.53,
+          "end": 1.75
+        },
+        {
+          "text": "white.",
+          "start": 1.75,
+          "end": 1.95
+        }
+      ]
+    },
+    {
+      "id": "s2-22",
+      "script": "I dropped my silver dollar. The singing stopped.",
+      "heard": "I dropped my silver dollar, the singing stopped.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 63.06,
+          "end": 63.12
+        },
+        {
+          "text": "dropped",
+          "start": 63.12,
+          "end": 63.32
+        },
+        {
+          "text": "my",
+          "start": 63.32,
+          "end": 63.58
+        },
+        {
+          "text": "silver",
+          "start": 63.58,
+          "end": 63.78
+        },
+        {
+          "text": "dollar.",
+          "start": 63.78,
+          "end": 64.12
+        },
+        {
+          "text": "The",
+          "start": 64.5,
+          "end": 64.56
+        },
+        {
+          "text": "singing",
+          "start": 64.56,
+          "end": 64.74
+        },
+        {
+          "text": "stopped.",
+          "start": 64.74,
+          "end": 65.06
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "text": "dropped",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "my",
+          "start": 0.27,
+          "end": 0.53
+        },
+        {
+          "text": "silver",
+          "start": 0.53,
+          "end": 0.73
+        },
+        {
+          "text": "dollar.",
+          "start": 0.73,
+          "end": 1.07
+        },
+        {
+          "text": "The",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "text": "singing",
+          "start": 1.51,
+          "end": 1.69
+        },
+        {
+          "text": "stopped.",
+          "start": 1.69,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "id": "s2-23",
+      "script": "Then a new song started. It was my own voice.",
+      "heard": "Then a new song started, it was my own voice.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Then",
+          "start": 66.12,
+          "end": 66.14
+        },
+        {
+          "text": "a",
+          "start": 66.14,
+          "end": 66.3
+        },
+        {
+          "text": "new",
+          "start": 66.3,
+          "end": 66.42
+        },
+        {
+          "text": "song",
+          "start": 66.42,
+          "end": 66.62
+        },
+        {
+          "text": "started.",
+          "start": 66.62,
+          "end": 67.06
+        },
+        {
+          "text": "It",
+          "start": 67.34,
+          "end": 67.42
+        },
+        {
+          "text": "was",
+          "start": 67.42,
+          "end": 67.52
+        },
+        {
+          "text": "my",
+          "start": 67.52,
+          "end": 67.7
+        },
+        {
+          "text": "own",
+          "start": 67.7,
+          "end": 67.92
+        },
+        {
+          "text": "voice.",
+          "start": 67.92,
+          "end": 68.22
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Then",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "a",
+          "start": 0.09,
+          "end": 0.25
+        },
+        {
+          "text": "new",
+          "start": 0.25,
+          "end": 0.37
+        },
+        {
+          "text": "song",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "text": "started.",
+          "start": 0.57,
+          "end": 1.01
+        },
+        {
+          "text": "It",
+          "start": 1.29,
+          "end": 1.37
+        },
+        {
+          "text": "was",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "text": "my",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "own",
+          "start": 1.65,
+          "end": 1.87
+        },
+        {
+          "text": "voice.",
+          "start": 1.87,
+          "end": 2.17
+        }
+      ]
+    },
+    {
+      "id": "s2-24",
+      "script": "Martha said, 'It feeds on you, Tessa.'",
+      "heard": "Martha said, It feeds on you, Tessa.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Martha",
+          "start": 69.14,
+          "end": 69.2
+        },
+        {
+          "text": "said,",
+          "start": 69.2,
+          "end": 69.56
+        },
+        {
+          "text": "'It",
+          "start": 69.88,
+          "end": 69.9
+        },
+        {
+          "text": "feeds",
+          "start": 69.9,
+          "end": 70.1
+        },
+        {
+          "text": "on",
+          "start": 70.1,
+          "end": 70.42
+        },
+        {
+          "text": "you,",
+          "start": 70.42,
+          "end": 70.64
+        },
+        {
+          "text": "Tessa.'",
+          "start": 70.64,
+          "end": 70.96
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Martha",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "text": "said,",
+          "start": 0.15,
+          "end": 0.51
+        },
+        {
+          "text": "'It",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "text": "feeds",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "text": "on",
+          "start": 1.05,
+          "end": 1.37
+        },
+        {
+          "text": "you,",
+          "start": 1.37,
+          "end": 1.59
+        },
+        {
+          "text": "Tessa.'",
+          "start": 1.59,
+          "end": 1.91
+        }
+      ]
+    },
+    {
+      "id": "s2-25",
+      "script": "Feed it, or grab Sam and run?",
+      "heard": "Feed it or grab Sam and run. I",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Feed",
+          "start": 72.0,
+          "end": 72.22
+        },
+        {
+          "text": "it,",
+          "start": 72.22,
+          "end": 72.38
+        },
+        {
+          "text": "or",
+          "start": 72.38,
+          "end": 72.58
+        },
+        {
+          "text": "grab",
+          "start": 72.58,
+          "end": 72.82
+        },
+        {
+          "text": "Sam",
+          "start": 72.82,
+          "end": 73.1
+        },
+        {
+          "text": "and",
+          "start": 73.1,
+          "end": 73.26
+        },
+        {
+          "text": "run?",
+          "start": 73.26,
+          "end": 73.44
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Feed",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "text": "it,",
+          "start": 0.17,
+          "end": 0.33
+        },
+        {
+          "text": "or",
+          "start": 0.33,
+          "end": 0.53
+        },
+        {
+          "text": "grab",
+          "start": 0.53,
+          "end": 0.77
+        },
+        {
+          "text": "Sam",
+          "start": 0.77,
+          "end": 1.05
+        },
+        {
+          "text": "and",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "run?",
+          "start": 1.21,
+          "end": 1.39
+        }
+      ]
+    },
+    {
+      "id": "s2-26",
+      "script": "I grabbed Sam. The song got louder.",
+      "heard": "grabbed Sam, the song got louder.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 74.94,
+          "end": 75.14
+        },
+        {
+          "text": "grabbed",
+          "start": 75.14,
+          "end": 75.34
+        },
+        {
+          "text": "Sam.",
+          "start": 75.34,
+          "end": 75.76
+        },
+        {
+          "text": "The",
+          "start": 76.02,
+          "end": 76.12
+        },
+        {
+          "text": "song",
+          "start": 76.12,
+          "end": 76.34
+        },
+        {
+          "text": "got",
+          "start": 76.34,
+          "end": 76.62
+        },
+        {
+          "text": "louder.",
+          "start": 76.62,
+          "end": 76.92
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "text": "grabbed",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "Sam.",
+          "start": 0.29,
+          "end": 0.71
+        },
+        {
+          "text": "The",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "text": "song",
+          "start": 1.07,
+          "end": 1.29
+        },
+        {
+          "text": "got",
+          "start": 1.29,
+          "end": 1.57
+        },
+        {
+          "text": "louder.",
+          "start": 1.57,
+          "end": 1.87
+        }
+      ]
+    },
+    {
+      "id": "s2-27",
+      "script": "The jukebox stopped singing. It had come to feed.",
+      "heard": "The jukebox stopped singing. It had come to feed.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "The",
+          "start": 78.04,
+          "end": 78.12
+        },
+        {
+          "text": "jukebox",
+          "start": 78.12,
+          "end": 78.48
+        },
+        {
+          "text": "stopped",
+          "start": 78.48,
+          "end": 78.7
+        },
+        {
+          "text": "singing.",
+          "start": 78.7,
+          "end": 79.04
+        },
+        {
+          "text": "It",
+          "start": 79.42,
+          "end": 79.46
+        },
+        {
+          "text": "had",
+          "start": 79.46,
+          "end": 79.52
+        },
+        {
+          "text": "come",
+          "start": 79.52,
+          "end": 79.7
+        },
+        {
+          "text": "to",
+          "start": 79.7,
+          "end": 79.9
+        },
+        {
+          "text": "feed.",
+          "start": 79.9,
+          "end": 80.12
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "text": "jukebox",
+          "start": 0.07,
+          "end": 0.43
+        },
+        {
+          "text": "stopped",
+          "start": 0.43,
+          "end": 0.65
+        },
+        {
+          "text": "singing.",
+          "start": 0.65,
+          "end": 0.99
+        },
+        {
+          "text": "It",
+          "start": 1.37,
+          "end": 1.43
+        },
+        {
+          "text": "had",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "text": "come",
+          "start": 1.47,
+          "end": 1.65
+        },
+        {
+          "text": "to",
+          "start": 1.65,
+          "end": 1.85
+        },
+        {
+          "text": "feed.",
+          "start": 1.85,
+          "end": 2.07
+        }
+      ]
+    },
+    {
+      "id": "s2-28",
+      "script": "I pulled the plug. The music died. Sam blinked.",
+      "heard": "I pulled the plug. The music died. Sam blinked. find the link. tap to connect.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "I",
+          "start": 81.1,
+          "end": 81.14
+        },
+        {
+          "text": "pulled",
+          "start": 81.14,
+          "end": 81.34
+        },
+        {
+          "text": "the",
+          "start": 81.34,
+          "end": 81.5
+        },
+        {
+          "text": "plug.",
+          "start": 81.5,
+          "end": 81.74
+        },
+        {
+          "text": "The",
+          "start": 82.04,
+          "end": 82.1
+        },
+        {
+          "text": "music",
+          "start": 82.1,
+          "end": 82.26
+        },
+        {
+          "text": "died.",
+          "start": 82.26,
+          "end": 82.62
+        },
+        {
+          "text": "Sam",
+          "start": 83.04,
+          "end": 83.2
+        },
+        {
+          "text": "blinked.",
+          "start": 83.2,
+          "end": 83.4
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "I",
+          "start": 0.05,
+          "end": 0.11
+        },
+        {
+          "text": "pulled",
+          "start": 0.09,
+          "end": 0.29
+        },
+        {
+          "text": "the",
+          "start": 0.29,
+          "end": 0.45
+        },
+        {
+          "text": "plug.",
+          "start": 0.45,
+          "end": 0.69
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.05
+        },
+        {
+          "text": "music",
+          "start": 1.05,
+          "end": 1.21
+        },
+        {
+          "text": "died.",
+          "start": 1.21,
+          "end": 1.57
+        },
+        {
+          "text": "Sam",
+          "start": 1.99,
+          "end": 2.15
+        },
+        {
+          "text": "blinked.",
+          "start": 2.15,
+          "end": 2.35
+        }
+      ]
+    },
+    {
+      "id": "s2-29",
+      "script": "Ruth stood up. She had been sitting for ten years.",
+      "heard": "Ruth stood up. She had been sitting for 10 years.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Ruth",
+          "start": 84.0,
+          "end": 84.2
+        },
+        {
+          "text": "stood",
+          "start": 84.2,
+          "end": 84.46
+        },
+        {
+          "text": "up.",
+          "start": 84.46,
+          "end": 84.66
+        },
+        {
+          "text": "She",
+          "start": 84.98,
+          "end": 85.06
+        },
+        {
+          "text": "had",
+          "start": 85.06,
+          "end": 85.14
+        },
+        {
+          "text": "been",
+          "start": 85.14,
+          "end": 85.28
+        },
+        {
+          "text": "sitting",
+          "start": 85.28,
+          "end": 85.52
+        },
+        {
+          "text": "for",
+          "start": 85.52,
+          "end": 85.76
+        },
+        {
+          "text": "ten",
+          "start": 85.76,
+          "end": 85.98
+        },
+        {
+          "text": "years.",
+          "start": 85.98,
+          "end": 86.26
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Ruth",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "text": "stood",
+          "start": 0.15,
+          "end": 0.41
+        },
+        {
+          "text": "up.",
+          "start": 0.41,
+          "end": 0.61
+        },
+        {
+          "text": "She",
+          "start": 0.93,
+          "end": 1.01
+        },
+        {
+          "text": "had",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "text": "been",
+          "start": 1.09,
+          "end": 1.23
+        },
+        {
+          "text": "sitting",
+          "start": 1.23,
+          "end": 1.47
+        },
+        {
+          "text": "for",
+          "start": 1.47,
+          "end": 1.71
+        },
+        {
+          "text": "ten",
+          "start": 1.71,
+          "end": 1.93
+        },
+        {
+          "text": "years.",
+          "start": 1.93,
+          "end": 2.21
+        }
+      ]
+    },
+    {
+      "id": "s2-30",
+      "script": "A page lay open on the counter. It listed every name.",
+      "heard": "A page lay open on the counter. It listed every name.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "A",
+          "start": 87.08,
+          "end": 87.1
+        },
+        {
+          "text": "page",
+          "start": 87.1,
+          "end": 87.3
+        },
+        {
+          "text": "lay",
+          "start": 87.3,
+          "end": 87.52
+        },
+        {
+          "text": "open",
+          "start": 87.52,
+          "end": 87.78
+        },
+        {
+          "text": "on",
+          "start": 87.78,
+          "end": 87.94
+        },
+        {
+          "text": "the",
+          "start": 87.94,
+          "end": 88.02
+        },
+        {
+          "text": "counter.",
+          "start": 88.02,
+          "end": 88.32
+        },
+        {
+          "text": "It",
+          "start": 88.66,
+          "end": 88.7
+        },
+        {
+          "text": "listed",
+          "start": 88.7,
+          "end": 88.84
+        },
+        {
+          "text": "every",
+          "start": 88.84,
+          "end": 89.18
+        },
+        {
+          "text": "name.",
+          "start": 89.18,
+          "end": 89.56
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "A",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "text": "page",
+          "start": 0.05,
+          "end": 0.25
+        },
+        {
+          "text": "lay",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "text": "open",
+          "start": 0.47,
+          "end": 0.73
+        },
+        {
+          "text": "on",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "the",
+          "start": 0.89,
+          "end": 0.97
+        },
+        {
+          "text": "counter.",
+          "start": 0.97,
+          "end": 1.27
+        },
+        {
+          "text": "It",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "text": "listed",
+          "start": 1.65,
+          "end": 1.79
+        },
+        {
+          "text": "every",
+          "start": 1.79,
+          "end": 2.13
+        },
+        {
+          "text": "name.",
+          "start": 2.13,
+          "end": 2.51
+        }
+      ]
+    },
+    {
+      "id": "s2-31",
+      "script": "Mom's name was crossed out. Mine was next.",
+      "heard": "Mom's name was crossed out. Mine was next.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Mom's",
+          "start": 90.1,
+          "end": 90.4
+        },
+        {
+          "text": "name",
+          "start": 90.4,
+          "end": 90.56
+        },
+        {
+          "text": "was",
+          "start": 90.56,
+          "end": 90.72
+        },
+        {
+          "text": "crossed",
+          "start": 90.72,
+          "end": 90.9
+        },
+        {
+          "text": "out.",
+          "start": 90.9,
+          "end": 91.22
+        },
+        {
+          "text": "Mine",
+          "start": 91.56,
+          "end": 91.62
+        },
+        {
+          "text": "was",
+          "start": 91.62,
+          "end": 91.86
+        },
+        {
+          "text": "next.",
+          "start": 91.86,
+          "end": 92.08
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Mom's",
+          "start": 0.05,
+          "end": 0.35
+        },
+        {
+          "text": "name",
+          "start": 0.35,
+          "end": 0.51
+        },
+        {
+          "text": "was",
+          "start": 0.51,
+          "end": 0.67
+        },
+        {
+          "text": "crossed",
+          "start": 0.67,
+          "end": 0.85
+        },
+        {
+          "text": "out.",
+          "start": 0.85,
+          "end": 1.17
+        },
+        {
+          "text": "Mine",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "text": "was",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "next.",
+          "start": 1.81,
+          "end": 2.03
+        }
+      ]
+    },
+    {
+      "id": "s2-32",
+      "script": "Now the jukebox sings once, unless you feed it.",
+      "heard": "Now the jukebox sings once, unless you feed it.",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Now",
+          "start": 93.12,
+          "end": 93.16
+        },
+        {
+          "text": "the",
+          "start": 93.16,
+          "end": 93.36
+        },
+        {
+          "text": "jukebox",
+          "start": 93.36,
+          "end": 93.74
+        },
+        {
+          "text": "sings",
+          "start": 93.74,
+          "end": 94.02
+        },
+        {
+          "text": "once,",
+          "start": 94.02,
+          "end": 94.4
+        },
+        {
+          "text": "unless",
+          "start": 94.68,
+          "end": 94.8
+        },
+        {
+          "text": "you",
+          "start": 94.8,
+          "end": 95.04
+        },
+        {
+          "text": "feed",
+          "start": 95.04,
+          "end": 95.22
+        },
+        {
+          "text": "it.",
+          "start": 95.22,
+          "end": 95.36
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Now",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "text": "the",
+          "start": 0.11,
+          "end": 0.31
+        },
+        {
+          "text": "jukebox",
+          "start": 0.31,
+          "end": 0.69
+        },
+        {
+          "text": "sings",
+          "start": 0.69,
+          "end": 0.97
+        },
+        {
+          "text": "once,",
+          "start": 0.97,
+          "end": 1.35
+        },
+        {
+          "text": "unless",
+          "start": 1.63,
+          "end": 1.75
+        },
+        {
+          "text": "you",
+          "start": 1.75,
+          "end": 1.99
+        },
+        {
+          "text": "feed",
+          "start": 1.99,
+          "end": 2.17
+        },
+        {
+          "text": "it.",
+          "start": 2.17,
+          "end": 2.31
+        }
+      ]
+    },
+    {
+      "id": "s2-33",
+      "script": "",
+      "heard": "Comment,",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [],
+      "words_in_shot": []
+    },
+    {
+      "id": "s2-34",
+      "script": "Comment. Feed.",
+      "heard": "feed",
+      "match": true,
+      "accuracy": 1.0,
+      "mismatches": [],
+      "words_global": [
+        {
+          "text": "Comment.",
+          "start": 98.56,
+          "end": 99.24
+        },
+        {
+          "text": "Feed.",
+          "start": 99.58,
+          "end": 99.76
+        }
+      ],
+      "words_in_shot": [
+        {
+          "text": "Comment.",
+          "start": 0.0,
+          "end": 0.29
+        },
+        {
+          "text": "Feed.",
+          "start": 0.63,
+          "end": 0.81
+        }
+      ]
+    }
+  ]
+}

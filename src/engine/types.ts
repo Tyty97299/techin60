@@ -442,7 +442,7 @@ export type Story3DScene = SceneBase & {
   hook?: {big: string; small?: string; style?: 'rule' | 'question'};
   /** End-of-part lockup: PART 1, made-up story, comment prompt.
    *  word (batch 2026-12-29+): one-word comment gate shown big (COMMENT + WORD). */
-  end?: {label?: string; note?: string; prompt?: string; repeat?: string; word?: string};
+  end?: {label?: string; note?: string; prompt?: string; repeat?: string; word?: string; follow?: string};
   /** Small comic stickers drawn in screen space (speed lines, ZZZ, ???, clock, 1 HOUR LATER). */
   stickers?: StorySticker[];
 };

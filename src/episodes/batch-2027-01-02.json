@@ -1,0 +1,53 @@
+{
+  "release": "batch-2027-01-02",
+  "channelName": "In this fucking town",
+  "date": "2027-01-02",
+  "format": "In This Town - 2 stories (101 s long-form, 34 shots, Kokoro multi-voice, one new escalation beat per story, twist at 74 %, rule shapes levels + one-use-only, ask card with gate word + follow line, 2027-01-02)",
+  "ctaWords": {
+    "story-fifth-floor": "COUNT",
+    "story-one-song": "FEED"
+  },
+  "mix": "2 dark (daily cap: 2 videos a day)",
+  "ruleShapes": {
+    "story-fifth-floor": "levels",
+    "story-one-song": "one-use-only"
+  },
+  "episodes": [
+    {
+      "slug": "story-fifth-floor",
+      "slot": null,
+      "rule": "In this town, the library has four floors, unless you count the fifth.",
+      "ruleVoice": "In this town, the library has four floors, unless you count.",
+      "closing": "Now libraries have four floors, unless you count.",
+      "title": "Fifth Floor",
+      "ownWord": "COUNT",
+      "commentWord": "COUNT",
+      "ruleShape": "levels",
+      "vote": "CLIMB or TURN",
+      "warm": false,
+      "plants": [
+        "red scarf",
+        "green stamp",
+        "brass key"
+      ]
+    },
+    {
+      "slug": "story-one-song",
+      "slot": null,
+      "rule": "In this town, the jukebox sings once, unless you feed it a silver coin.",
+      "ruleVoice": "In this town, the jukebox sings once, unless you feed it.",
+      "closing": "Now the jukebox sings once, unless you feed it.",
+      "title": "One Song",
+      "ownWord": "FEED",
+      "commentWord": "FEED",
+      "ruleShape": "one-use-only",
+      "vote": "FEED or RUN",
+      "warm": false,
+      "plants": [
+        "red cap",
+        "blue cup",
+        "silver dollar"
+      ]
+    }
+  ]
+}
