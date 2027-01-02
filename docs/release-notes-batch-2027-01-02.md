@@ -31,8 +31,8 @@ Two new Part 1 stories for 2027-01-02 under **In this fucking town** (daily cap:
 
 | Story | Mix lines word for word | Avg accuracy (mix) | MP4 lines word for word | Avg accuracy (MP4) |
 | --- | --- | --- | --- | --- |
-| `story-fifth-floor` | 34/34 | 1.0 | ?/? | ? |
-| `story-one-song` | 34/34 | 1.0 | ?/? | ? |
+| `story-fifth-floor` | 34/34 | 1.0 | 34/34 | 1.0 |
+| `story-one-song` | 34/34 | 1.0 | 34/34 | 1.0 |
 
 ## Checks
 
